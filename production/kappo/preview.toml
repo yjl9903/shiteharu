@@ -1,0 +1,28 @@
+version = 1
+title = "KAPPO"
+thumbnail_width = 800
+
+[media]
+original = "deliverables/KAPPO.mp4"
+rendered = "deliverables/KAPPO.mp4"
+
+[timeline]
+file = "transcript/work/segments.toml"
+collection = "segments"
+source_text = "ja"
+text = "ja"
+
+[labels]
+original = "人声版 · 音频播放"
+rendered = "同源画面 · 未烧录字幕"
+source_text = "日文原词"
+text = "字幕工作稿"
+
+[content]
+description = "对照人声版音频检查日文歌词的逐行起止时间；点击歌词定位播放。"
+notes = ["时间轴已由用户确认；字幕使用用户提供的日文原词。两侧使用同一份固定封面视频。", "歌词在下方字幕区显示，尚未烧录进视频。"]
+
+[content.video]
+channel = "MOTTO MUSIC / 佐々木喫茶 / してはる"
+published = "2026-11-05"
+url = "https://linkco.re/8SYaeuQg"

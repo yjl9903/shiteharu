@@ -34,7 +34,7 @@
 | [2年分の動画データが消失【嘘でしょ】【どうして】【さよなら】【ガチ】【助けて】](https://www.youtube.com/watch?v=gRbl5l1pN4o) | ⬜ | ⬜ | — |
 | [深夜３時の新宿バッティングセンターに行こう](https://www.youtube.com/watch?v=rTZXfrUcbuQ) | ⬜ | ⬜ | — |
 | [流れ星 ( 鈍行 )](https://www.youtube.com/watch?v=8G1zcOd-BUg) | ⬜ | ⬜ | — |
-| [同接1万を置き去りにした初配信、その裏側とは…](https://www.youtube.com/watch?v=-JWRBhLtfaA) | ✅ | [⬜](production/hatsuhaishin/README.md) | — |
+| [同接1万を置き去りにした初配信、その裏側とは…](https://www.youtube.com/watch?v=-JWRBhLtfaA) | ✅ | [🚧](production/hatsuhaishin/README.md) | — |
 | [2ヶ月で10万人達成した新人Vtuberです【重大告知】](https://www.youtube.com/watch?v=1PbnU2ovMno) | ⬜ | ⬜ | — |
 | [インプレゾンビを逆手に取ろう【バズった皆へ】](https://www.youtube.com/watch?v=ndcISorEKfc) | ⬜ | ⬜ | — |
 | [今から終電で夜光虫を見に行こう](https://www.youtube.com/watch?v=pymx0y02qy8) | ⬜ | ⬜ | — |
@@ -86,11 +86,17 @@
 | [初お誕生日配信です【お知らせもあるよ】](https://www.youtube.com/watch?v=mRy-lBqgxxc) | ⬜ | ⬜ | — |
 | [してはる初配信2](https://www.youtube.com/watch?v=31na5EOFzXA) | ⬜ | ⬜ | — |
 
+## 音乐
+
+| 曲目 | 艺人 | 资料 |
+| --- | --- | --- |
+| [KAPPO](https://linkco.re/8SYaeuQg?lang=en) | MOTTO MUSIC、佐々木喫茶、してはる | [歌曲信息与封面](production/kappo/README.md) |
+
 ## 工具
 
 | 工具 | 功能与用途 |
 | --- | --- |
 | [yt-dlp](https://github.com/yt-dlp/yt-dlp) | 命令行音视频下载工具，用于下载 YouTube 等平台的原片，也可保存视频信息及平台提供的字幕。 |
 | [rajio](https://github.com/yjl9903/rajio) | 面向 AI agent 的日语音视频字幕工作流工具，用于提取音频、日语转写与校对、简体中文翻译与润色，并导出日文／中文 SRT 和双语 ASS 字幕。 |
-| [Forge](tools/forge/README.md) | 构建 ASS/SRT 字幕、准备字体与演出效果、渲染视频、生成截图和片段对照，并打包交付工程。 |
+| [Forge](tools/forge/README.md) | 构建 ASS/SRT 字幕、准备字体与演出效果、渲染视频、生成截图和片段对照。 |
 | [Loupe](tools/loupe/README.md) | 在浏览器中对照原片与成片，搜索字幕、检查字体覆盖，并自动同步工程更新。 |

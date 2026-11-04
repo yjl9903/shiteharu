@@ -3,7 +3,7 @@ const $ = id => document.getElementById(id);
 const node = (tag, text, cls) => {const e=document.createElement(tag);if(text!==undefined)e.textContent=text;if(cls)e.className=cls;return e;};
 const original=$('original'), rendered=$('rendered');
 let snapshot, selected='', busy=false, loading=false, mediaReady=false, refreshPending=false;
-let looping=false, scrubbing=false, resumeAfterSeek=false, sentencePlayback=false;
+let looping=false, scrubbing=false, resumeAfterSeek=false, sentencePlayback=false, followPlayback=true;
 const icons={
   check:'<path d="m5 12 4 4L19 6"/>',
   spinner:'<path d="M20 12a8 8 0 1 1-8-8"/>',
@@ -77,28 +77,51 @@ const duration=()=>Math.min(snapshot.media.original.duration,snapshot.media.rend
 async function json(url){const r=await fetch(url,{cache:'no-store'});if(!r.ok)throw Error(`读取失败 (${r.status})`);return r.json();}
 function playerStatus(message='',pending=false){$('playerStatus').textContent=message;$('playerStatus').hidden=!message;$('playerStatus').classList.toggle('loading-status',pending);}
 function pause(){sentencePlayback=false;original.pause();rendered.pause();playState();}
-function seek(t){if(!snapshot)return;t=Math.max(0,Math.min(t,duration()));original.currentTime=t;rendered.currentTime=t;updateTime();}
-function updateTime(){if(!snapshot)return;const time=original.currentTime,total=duration();$('seek').value=time;$('seek').style.setProperty('--progress',`${total?time/total*100:0}%`);$('seek').setAttribute('aria-valuetext',`${formatTime(time)} / ${formatTime(total)}`);$('time').textContent=`${formatTime(time)} / ${formatTime(total)}`;$('time').title=`${time.toFixed(3)} / ${total.toFixed(3)} 秒`;}
-async function play(){if(!snapshot||loading||!mediaReady)return;try{await Promise.all([original.play(),rendered.play()]);playState();playerStatus();}catch(error){pause();playerStatus('播放失败：'+error.message);}}
+function seek(t,follow=true){if(!snapshot)return;if(follow){followPlayback=true;sentencePlayback=false;loopState(false);}t=Math.max(0,Math.min(t,duration()));original.currentTime=t;rendered.currentTime=t;updateTime();}
+function updateTime(){if(!snapshot)return;const time=original.currentTime,total=duration();$('seek').value=time;$('seek').style.setProperty('--progress',`${total?time/total*100:0}%`);$('seek').setAttribute('aria-valuetext',`${formatTime(time)} / ${formatTime(total)}`);$('time').textContent=`${formatTime(time)} / ${formatTime(total)}`;$('time').title=`${time.toFixed(3)} / ${total.toFixed(3)} 秒`;updateCaption();}
+async function play(){if(!snapshot||loading||!mediaReady)return;if(!sentencePlayback)followPlayback=true;try{await Promise.all([original.play(),rendered.play()]);playState();playerStatus();}catch(error){pause();playerStatus('播放失败：'+error.message);}}
 function jump(id){
   const e=snapshot?.timeline.find(row=>row.id===id);if(!e||loading||!mediaReady)return;
-  selected=id;pause();seek(e.start);detail();drawNavigation();if(looping)replay();
+  selected=id;followPlayback=false;pause();seek(e.start,false);detail();drawNavigation();if(looping)replay();
 }
-function replay(){const e=selectedEvent();if(!e||loading||!mediaReady)return;pause();seek(e.start);sentencePlayback=true;play();}
+function replay(){const e=selectedEvent();if(!e||loading||!mediaReady)return;pause();followPlayback=false;seek(e.start,false);sentencePlayback=true;play();}
 function drawNavigation(events=filtered()){
   const index=events.findIndex(e=>e.id===selected),options=events.map(e=>{const text=Array.from((e.text||e.source_text||'').replace(/\s+/g,' ').trim());return new Option(text.slice(0,18).join('')+(text.length>18?'…':''),e.id);});
-  if(index<0){const placeholder=new Option(events.length?'选择结果':'没有匹配字幕','');placeholder.disabled=true;options.unshift(placeholder);}
-  $('event').replaceChildren(...options);$('event').value=index<0?'':selected;$('event').disabled=!events.length||!mediaReady;
+  if(index<0){const current=selectedEvent(),placeholder=new Option(current?`当前 · ${current.text||current.source_text}`:events.length?'选择结果':'没有匹配字幕',current?.id||'');placeholder.disabled=true;options.unshift(placeholder);}
+  $('event').replaceChildren(...options);$('event').value=selectedEvent()?selected:'';$('event').disabled=!events.length||!mediaReady;
   $('previous').disabled=!mediaReady||index<=0;$('next').disabled=!mediaReady||!events.length||index===events.length-1;
   $('replay').disabled=$('loop').disabled=!mediaReady||!selectedEvent();
 }
 function detail(){
   const e=selectedEvent(),l=labels();$('current').replaceChildren();
   if(!e){$('current').append(node('p','没有匹配的字幕','muted'));return;}
-  const meta=node('div',undefined,'caption-meta');meta.append(node('span','所选字幕'),node('strong',e.id),node('span',`${e.start.toFixed(3)} — ${e.end.toFixed(3)} s`));
+  const meta=node('div',undefined,'caption-meta'),badge=node('span',undefined,'caption-status');badge.id='captionStatus';badge.setAttribute('role','status');
+  meta.append(node('span','当前字幕'),node('strong',e.id),node('span',`${e.start.toFixed(3)} — ${e.end.toFixed(3)} s`),badge);
   const text=node('div',undefined,'caption-text');
   for(const [label,value] of [[l.source_text,e.source_text],[l.text,e.text]]){const row=node('div',undefined,'caption-row');row.append(node('span',label,'caption-language'),node('p',value));text.append(row);}
-  $('current').append(meta,text);
+  $('current').append(meta,text);captionStatus();
+}
+// Keep the current overlapping cue until it ends; in gaps preview the next cue.
+function captionAt(time){
+  const rows=snapshot.timeline,current=selectedEvent();
+  return (current&&current.start<=time&&time<current.end?current:undefined)
+    ||rows.find(e=>e.start<=time&&time<e.end)
+    ||rows.find(e=>e.start>time)||rows.at(-1);
+}
+function captionStatus(){
+  const e=selectedEvent(),badge=$('captionStatus');if(!e||!badge)return;
+  const time=original.currentTime;
+  // Waiting/finished are timeline states, independent of the transport pause state.
+  const state=loading?'loading':time<e.start?'waiting':time>=e.end?'ended':original.paused?'paused':'playing';
+  const text={loading:'载入中',waiting:'等待开始',ended:'本句结束',paused:'已暂停',playing:'播放中'}[state];
+  if(badge.dataset.state!==state){badge.dataset.state=state;badge.textContent=text;}
+}
+function updateCaption(){
+  if(followPlayback&&!looping&&!sentencePlayback){
+    const e=captionAt(original.currentTime);
+    if(e&&e.id!==selected){selected=e.id;detail();drawNavigation();}
+  }
+  captionStatus();
 }
 function filtered(){const q=$('search').value.trim().toLowerCase(),role=$('role').value,focus=new Set(snapshot.content.focus_ids||[]);return snapshot.timeline.filter(e=>(!q||[e.id,e.text,e.source_text,...e.font_roles].join(' ').toLowerCase().includes(q))&&(!role||e.font_roles.includes(role))&&(!$('focus').checked||focus.has(e.id)));}
 function preciseTime(seconds){const ms=Math.max(0,Math.round(seconds*1000));return `${formatTime(Math.floor(ms/1000))}.${String(ms%1000).padStart(3,'0')}`;}
@@ -177,7 +200,7 @@ async function apply(next){
     if(!next.timeline.some(e=>e.id===selected))selected=next.timeline[0]?.id||'';
     detail();draw(true);
     await Promise.all([loadVideo(original,next.media.original.url),loadVideo(rendered,next.media.rendered.url)]);
-    playerAvailable(true);drawNavigation();seek(t);original.playbackRate=rendered.playbackRate=+$('rate').value;
+    playerAvailable(true);drawNavigation();seek(t,false);original.playbackRate=rendered.playbackRate=+$('rate').value;
     loading=false;playerStatus();if(playing)await play();
   }catch(error){playerStatus('视频载入失败：'+error.message);throw error;}finally{loading=false;}
 }
@@ -248,7 +271,7 @@ original.addEventListener('ended',pause);rendered.addEventListener('ended',pause
 for(const video of [original,rendered])video.addEventListener('error',()=>{playerStatus('视频加载失败，请检查服务和配置输入。');});
 function tick(){
   if(snapshot&&!loading){
-    if(!original.paused){const e=selectedEvent();if(looping&&e&&original.currentTime>=e.end)seek(e.start);else if(sentencePlayback&&e&&original.currentTime>=e.end){pause();seek(e.end);}else if(!rendered.seeking&&Math.abs(original.currentTime-rendered.currentTime)>.075)rendered.currentTime=original.currentTime;if(!original.paused&&rendered.paused&&!rendered.ended)rendered.play().catch(()=>{});}
+    if(!original.paused){const e=selectedEvent();if(looping&&e&&original.currentTime>=e.end)seek(e.start,false);else if(sentencePlayback&&e&&original.currentTime>=e.end){pause();seek(e.end,false);}else if(!rendered.seeking&&Math.abs(original.currentTime-rendered.currentTime)>.075)rendered.currentTime=original.currentTime;if(!original.paused&&rendered.paused&&!rendered.ended)rendered.play().catch(()=>{});}
     updateTime();
   }requestAnimationFrame(tick);
 }

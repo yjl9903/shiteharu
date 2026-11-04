@@ -91,6 +91,17 @@ select option{background:#fff;color:#202b36;font-size:13px;font-weight:400}
 .current-caption{min-height:130px;margin-top:12px;padding:0}
 .caption-meta{display:flex;flex-wrap:wrap;align-items:baseline;gap:12px;margin-bottom:14px;font-size:11px;color:var(--muted);font-variant-numeric:tabular-nums}
 .caption-meta strong{font-size:13px;color:#202b36;font-weight:600}
+.caption-status{display:inline-flex;align-items:center;gap:6px;white-space:nowrap;padding:3px 9px;border-radius:12px;background:#f0f3f5;color:var(--muted);font-size:11px;line-height:16px;transition:background-color .18s ease,color .18s ease}
+.caption-status::before{content:"";width:6px;height:6px;border-radius:50%;background:currentColor}
+.caption-status[data-state=playing]{background:#eaf3ed;color:var(--accent)}
+.caption-status[data-state=waiting]{background:#fff4df;color:#8a6218}
+.caption-status[data-state=playing]::before{animation:caption-pulse 1.4s ease-in-out infinite}
+.caption-status[data-state=waiting]::before{animation:caption-breathe 2.4s ease-in-out infinite}
+.current-caption .caption-text{animation:caption-enter .18s ease-out}
+@keyframes caption-pulse{0%,100%{box-shadow:0 0 0 0 #24633d00}50%{box-shadow:0 0 0 4px #24633d20}}
+@keyframes caption-breathe{0%,100%{opacity:.45}50%{opacity:1}}
+@keyframes caption-enter{from{opacity:.35;transform:translateY(4px)}to{opacity:1;transform:translateY(0)}}
+@media(prefers-reduced-motion:reduce){.caption-status{transition:none}.caption-status::before,.current-caption .caption-text{animation:none!important}}
 .caption-text{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:16px}
 .caption-row{min-width:0;margin:0}
 .caption-row:last-child{margin-bottom:0}

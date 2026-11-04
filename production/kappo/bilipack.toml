@@ -1,0 +1,35 @@
+# 素材路径相对于本文件；仅投稿人声版固定封面视频。
+[video]
+file = "deliverables/KAPPO.mp4"
+
+[cover]
+file = "cover.png"
+wide_position = [50, 50]
+standard_position = [50, 50]
+
+[info]
+title = "KAPPO feat. してはる"
+category = "动画"
+tags = ["してはる", "KAPPO", "佐々木喫茶", "音乐", "VTuber"]
+declaration = "内容为转载"
+source = "https://linkco.re/8SYaeuQg"
+description = '''演唱: してはる
+词曲: 佐々木喫茶
+发行: MOTTO MUSIC
+插画: プ栓
+
+自购分享, 音乐及封面版权归原权利人所有, 请支持官方发行.
+
+官方发行页：https://linkco.re/8SYaeuQg
+'''
+
+[display]
+watermark = false
+visibility = "公开可见"
+hide_from_profile = false
+
+[interaction]
+dynamic = "KAPPO feat. してはる"
+comments = true
+danmaku = true
+selected_comments = false

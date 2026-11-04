@@ -1,0 +1,320 @@
+version = 1
+
+[source]
+kind = "transcript"
+status = "timing_confirmed"
+lyrics = "transcript/raw/lyrics.ja.txt"
+timing = "transcript/raw/lyrics.scribe.json"
+
+[[segments]]
+id = "k001"
+start = 17.86
+end = 20.88
+ja = "心はドキっとしてても歩いて行こっか"
+
+[[segments]]
+id = "k002"
+start = 21.44
+end = 24.4
+ja = "知らない木陰に汚れたトカゲの親子"
+
+[[segments]]
+id = "k003"
+start = 24.54
+end = 28.06
+ja = "世の無情嘆いている"
+
+[[segments]]
+id = "k004"
+start = 28.54
+end = 31.6
+ja = "通知は無視してスクロールどこまでいこか"
+
+[[segments]]
+id = "k005"
+start = 32.1
+end = 34.86
+ja = "彼方に瞬く星さえ欠伸をしてる"
+
+[[segments]]
+id = "k006"
+start = 35.24
+end = 38.66
+ja = "そんな風でGOODでやっとりますが"
+
+[[segments]]
+id = "k007"
+start = 39.2
+end = 41.92
+ja = "全く全く遺憾であります"
+
+[[segments]]
+id = "k008"
+start = 42.72
+end = 45.54
+ja = "うるさいうるさいノイズが倍です"
+
+[[segments]]
+id = "k009"
+start = 46.26
+end = 48.12
+ja = "誰かが誰かをあーだのこーだの"
+
+[[segments]]
+id = "k010"
+start = 48.12
+end = 49.2
+ja = "言ったり言われたり"
+
+[[segments]]
+id = "k011"
+start = 49.2
+end = 49.92
+ja = "ほらやっぱり"
+
+[[segments]]
+id = "k012"
+start = 49.92
+end = 51.88
+ja = "ちょーっとゆっくりいい湯で"
+
+[[segments]]
+id = "k013"
+start = 51.88
+end = 52.88
+ja = "良いきもち"
+
+[[segments]]
+id = "k014"
+start = 53.44
+end = 56.22
+ja = "闊歩闊歩で今日はどんだけ進もう"
+
+[[segments]]
+id = "k015"
+start = 57
+end = 60.0
+ja = "ちゃんとちゃんとじゃ大概どーにもなんないよ"
+
+[[segments]]
+id = "k016"
+start = 60.52
+end = 63.5
+ja = "あと何歩で胸中満たされる？"
+
+[[segments]]
+id = "k017"
+start = 63.66
+end = 67.2
+ja = "ぷんぷんしてばっかじゃそんなんこわいこわいよ"
+
+[[segments]]
+id = "k018"
+start = 67.64
+end = 70.76
+ja = "闊歩闊歩で今日もバッテリー終わり"
+
+[[segments]]
+id = "k019"
+start = 71.2
+end = 74.32
+ja = "BAD入ったら一旦さようならです"
+
+[[segments]]
+id = "k020"
+start = 74.74
+end = 77.66
+ja = "キャットみたく怠惰じゃ怒られる"
+
+[[segments]]
+id = "k021"
+start = 77.86
+end = 80.14
+ja = "人生は行ったり来たり"
+
+[[segments]]
+id = "k022"
+start = 80.14
+end = 83.02
+ja = "ごめんごめんごめんごめんって"
+
+[[segments]]
+id = "k023"
+start = 83.02
+end = 84.16
+ja = "謝ったふりー"
+
+[[segments]]
+id = "k024"
+start = 85.42
+end = 88.42
+ja = "メモリーガッツリ消えても歩いて行こっか"
+
+[[segments]]
+id = "k025"
+start = 88.98
+end = 91.96
+ja = "未練はビシっと断ち切る粋な面持ち"
+
+[[segments]]
+id = "k026"
+start = 92.08
+end = 95.62
+ja = "そんな風でGOODでやっとりますが"
+
+[[segments]]
+id = "k027"
+start = 96.04
+end = 98.76
+ja = "決死の覚悟でこのままログアウト"
+
+[[segments]]
+id = "k028"
+start = 99.72
+end = 102.0
+ja = "やっぱり気になるあの子の動向"
+
+[[segments]]
+id = "k029"
+start = 103.36
+end = 105.32
+ja = "誰かが誰かをいいとか悪いとか"
+
+[[segments]]
+id = "k030"
+start = 105.38
+end = 106.8
+ja = "がんばれとか言っとりますけど"
+
+[[segments]]
+id = "k031"
+start = 106.8
+end = 108.52
+ja = "ちょーっと今日だけ聞いてよ"
+
+[[segments]]
+id = "k032"
+start = 108.52
+end = 109.76
+ja = "良いところ"
+
+[[segments]]
+id = "k033"
+start = 110.32
+end = 113.1
+ja = "闊歩闊歩で今日はどんだけ進もう"
+
+[[segments]]
+id = "k034"
+start = 113.96
+end = 116.88
+ja = "@と現実行ったり来たり"
+
+[[segments]]
+id = "k035"
+start = 117.52
+end = 120.38
+ja = "あと何ギガバイトで満たされる？"
+
+[[segments]]
+id = "k036"
+start = 120.54
+end = 124.1
+ja = "ずっとストレージは全然足んない足んないよ"
+
+[[segments]]
+id = "k037"
+start = 124.52
+end = 127.3
+ja = "闊歩闊歩で今日も夕陽が落ちる"
+
+[[segments]]
+id = "k038"
+start = 128.12
+end = 131.099
+ja = "BAD入ったら一回落ち着いてこ"
+
+[[segments]]
+id = "k039"
+start = 131.7
+end = 134.76
+ja = "たーんと食べなさいな人気の味わい"
+
+[[segments]]
+id = "k040"
+start = 134.76
+end = 137.04
+ja = "見解は行ったり来たり"
+
+[[segments]]
+id = "k041"
+start = 137.04
+end = 139.86
+ja = "どーなん？どーなん？って"
+
+[[segments]]
+id = "k042"
+start = 139.86
+end = 140.86
+ja = "絡まってるWORLD"
+
+[[segments]]
+id = "k043"
+start = 154.76
+end = 157.76
+ja = "闊歩闊歩で今日はどんだけ進もう"
+
+[[segments]]
+id = "k044"
+start = 158.34
+end = 161.42
+ja = "ちゃんとちゃんとじゃ大概どーにもなんないよ"
+
+[[segments]]
+id = "k045"
+start = 161.94
+end = 164.88
+ja = "あと何歩で胸中満たされる？"
+
+[[segments]]
+id = "k046"
+start = 165.14
+end = 168.3
+ja = "ぷんぷんしてばっかじゃそんなんこわいこわいよ"
+
+[[segments]]
+id = "k047"
+start = 168.98
+end = 171.98
+ja = "闊歩闊歩で今日もバッテリー終わり"
+
+[[segments]]
+id = "k048"
+start = 172.54
+end = 175.76
+ja = "BAD入ったら一旦さようならです"
+
+[[segments]]
+id = "k049"
+start = 176.1
+end = 178.88
+ja = "キャットみたく怠惰じゃ怒られる"
+
+[[segments]]
+id = "k050"
+start = 179.52
+end = 181.46
+ja = "人生は行ったり来たり"
+
+[[segments]]
+id = "k051"
+start = 181.46
+end = 184.32
+ja = "ごめんごめんごめんごめんって"
+
+[[segments]]
+id = "k052"
+start = 184.32
+end = 185.32
+ja = "謝ったふりー"
+
