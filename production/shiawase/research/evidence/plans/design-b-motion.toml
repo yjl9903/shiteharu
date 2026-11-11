@@ -1,0 +1,6 @@
+windows = [{start=99.46,end=101.54},{start=137.9,end=142.71},{start=147.1,end=148.55},{start=151.5,end=153.5},{start=153.8,end=155.34}]
+crop = [0,760,1920,320]
+width = 640
+stride = 3
+columns = 4
+groups_per_sheet = 1

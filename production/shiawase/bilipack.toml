@@ -1,0 +1,46 @@
+# 所有素材路径均相对于此文件所在目录。
+# 视频固定引用当前交付文件；导出覆盖完成后再导入投稿页。
+# 中文字幕已经烧录，不再自动导入 SRT。
+[video]
+file = "deliverables/zh.performance.1080p.mp4"
+
+[cover]
+file = "deliverables/cover.jpg"
+
+[info]
+title = "【熟肉】听说有『能让人幸福的药』 してはる"
+category = "动画"
+tags = ["してはる", "VTuber", "伪纪录片", "モキュメンタリー", "幸福药", "中文字幕"]
+declaration = "内容为转载"
+source = "https://www.youtube.com/watch?v=Mz2iziPWG1U"
+description = '''
+喜欢的东西，你会先吃，还是留到最后？
+
+原视频：してはる 『幸せになれる薬』があるらしい
+翻译和字幕制作：GPT-6.1 Sol high effort by codex
+制作工作流开源：https://github.com/yjl9903/rajio https://github.com/yjl9903/shiteharu
+
+简介：
+好きなものは先に食べちゃう派ですか？
+最後に残しておく派ですか？
+
+私はねー...
+--------------------------------------
+グッズ販売してはる屋さん
+https://shiteharu.booth.pm
+
+LINEスタンプ屋さん
+https://store.line.me/stickershop/pro...
+
+ツイッター屋さん
+https://x.com/popico_pi
+--------------------------------------
+
+#Vtuber #モキュメンタリー
+'''
+
+[interaction]
+dynamic = "听说有『能让人幸福的药』"
+comments = true
+danmaku = true
+selected_comments = false

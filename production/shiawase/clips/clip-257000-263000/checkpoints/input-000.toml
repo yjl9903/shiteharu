@@ -1,0 +1,202 @@
+version = 1
+status = "done"
+input_index = 0
+audio = "source.m4a"
+start = 257
+end = 263
+provider = "elevenlabs"
+model = "scribe_v2"
+segmenter = "integrated"
+started_at = "2026-11-10T15:33:57.806Z"
+completed_at = "2026-11-10T15:34:01.637Z"
+
+[response]
+languageCode = "jpn"
+languageProbability = 1
+text = "さて、あ、今日の分で最後だ。買いに行かなきゃ。"
+transcriptionId = "MIHyDkOjNiOw3MWX3j8r"
+audioDurationSecs = 6
+
+[[response.words]]
+text = "さ"
+start = 0.56
+end = 0.7
+type = "word"
+speakerId = "speaker_0"
+logprob = -0.000016689160474925302
+
+[[response.words]]
+text = "て"
+start = 0.7
+end = 0.86
+type = "word"
+speakerId = "speaker_0"
+logprob = -0.000016689160474925302
+
+[[response.words]]
+text = "、"
+start = 0.86
+end = 0.86
+type = "word"
+speakerId = "speaker_0"
+logprob = -0.0626489594578743
+
+[[response.words]]
+text = "あ"
+start = 1.6
+end = 1.74
+type = "word"
+speakerId = "speaker_0"
+logprob = -0.2521117627620697
+
+[[response.words]]
+text = "、"
+start = 1.74
+end = 1.74
+type = "word"
+speakerId = "speaker_0"
+logprob = -0.000003814689989667386
+
+[[response.words]]
+text = "今"
+start = 2.1
+end = 2.18
+type = "word"
+speakerId = "speaker_0"
+logprob = -0.0000010728830375228426
+
+[[response.words]]
+text = "日"
+start = 2.2
+end = 2.3
+type = "word"
+speakerId = "speaker_0"
+logprob = -0.0000010728830375228426
+
+[[response.words]]
+text = "の"
+start = 2.3
+end = 2.42
+type = "word"
+speakerId = "speaker_0"
+logprob = -0.0000010728830375228426
+
+[[response.words]]
+text = "分"
+start = 2.42
+end = 2.58
+type = "word"
+speakerId = "speaker_0"
+logprob = -0.00002610649426060263
+
+[[response.words]]
+text = "で"
+start = 2.64
+end = 2.72
+type = "word"
+speakerId = "speaker_0"
+logprob = -1.1920928244535389e-7
+
+[[response.words]]
+text = "最"
+start = 2.72
+end = 2.94
+type = "word"
+speakerId = "speaker_0"
+logprob = -0.000008106198947643861
+
+[[response.words]]
+text = "後"
+start = 2.94
+end = 3.06
+type = "word"
+speakerId = "speaker_0"
+logprob = -0.000008106198947643861
+
+[[response.words]]
+text = "だ"
+start = 3.06
+end = 3.18
+type = "word"
+speakerId = "speaker_0"
+logprob = -0.000004410734163684538
+
+[[response.words]]
+text = "。"
+start = 3.18
+end = 3.18
+type = "word"
+speakerId = "speaker_0"
+logprob = -0.000015258672647178173
+
+[[response.words]]
+text = "買"
+start = 3.92
+end = 3.98
+type = "word"
+speakerId = "speaker_0"
+logprob = -0.000038980677345534787
+
+[[response.words]]
+text = "い"
+start = 3.98
+end = 4.08
+type = "word"
+speakerId = "speaker_0"
+logprob = -0.000038980677345534787
+
+[[response.words]]
+text = "に"
+start = 4.12
+end = 4.18
+type = "word"
+speakerId = "speaker_0"
+logprob = -0.0006971312686800957
+
+[[response.words]]
+text = "行"
+start = 4.18
+end = 4.34
+type = "word"
+speakerId = "speaker_0"
+logprob = -0.0006971312686800957
+
+[[response.words]]
+text = "か"
+start = 4.34
+end = 4.42
+type = "word"
+speakerId = "speaker_0"
+logprob = -0.00022075122979003936
+
+[[response.words]]
+text = "な"
+start = 4.42
+end = 4.56
+type = "word"
+speakerId = "speaker_0"
+logprob = -0.00022075122979003936
+
+[[response.words]]
+text = "き"
+start = 4.56
+end = 4.64
+type = "word"
+speakerId = "speaker_0"
+logprob = -0.000008583032467868179
+
+[[response.words]]
+text = "ゃ"
+start = 4.64
+end = 4.72
+type = "word"
+speakerId = "speaker_0"
+logprob = -0.000008583032467868179
+
+[[response.words]]
+text = "。"
+start = 4.72
+end = 4.72
+type = "word"
+speakerId = "speaker_0"
+logprob = -0.00016878610767889768

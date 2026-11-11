@@ -1,0 +1,6 @@
+windows = [{start=262.2,end=263.2},{start=265.8,end=266.6}]
+crop = [0,980,1920,100]
+width = 960
+stride = 1
+columns = 2
+groups_per_sheet = 8

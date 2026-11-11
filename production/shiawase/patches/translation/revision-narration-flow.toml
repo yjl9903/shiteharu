@@ -1,0 +1,134 @@
+created_by = "main"
+summary = "全片中日对照通读后，调整口语节奏、跨句承接与结尾自我安慰的语气。"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s7"
+zh = "还真有呢"
+reason = "承接前面的听说与药名，去掉这么个东西的空泛复述，保留向观众分享传闻的语气。"
+
+[[operations]]
+op = "edit"
+segment_id = "a003"
+zh = "一转眼居然连"
+reason = "あれよあれよ的重点是转眼间的惊讶，承接项目负责人、都当上了，减少反复听说。"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s17"
+zh = "半年前遇到个不错的人 现在都同居了"
+reason = "将心仪、已经同居改为更接近朋友近况口播的说法，保留发展很快的轻快语气。"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s19"
+zh = "公司宾果游戏抽中的\n那趟出国旅行"
+reason = "按原文名词短语承接下一句行くらしいですよ，让中文连读为抽中的那趟旅行、说是过阵子就去。"
+
+[[operations]]
+op = "edit"
+segment_id = "a010"
+zh = "多少还是有点好奇吧"
+reason = "気になる偏向忍不住在意、好奇；心动将购买欲说得更强。"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s38"
+zh = "她好像是碰巧进了家药店\n人家送了点试用装"
+reason = "以口语交代店家赠送试用药，减少拿到一份试用品的说明文感。"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s55"
+zh = "再说了"
+reason = "将ていうかそもそも的补充说明译成自然口语连接，承接平时不常吃药、看不懂说明书。"
+
+[[operations]]
+op = "edit"
+segment_id = "a015"
+zh = "我平时就不怎么吃药"
+reason = "用就交代原本的习惯，与前后说明看不懂的语气衔接，去掉没有明确并列对象的也。"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s64"
+zh = "啊 好像是"
+reason = "保留看通知时的停顿，分开啊与后面的判断。"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s65"
+zh = "给我药的那个朋友发来的"
+reason = "分药在中文里偏向配发药品，这里用给我药的朋友自然回指先前送药的人。"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s78"
+zh = "可怎么都没找着"
+reason = "将全然見当たらなかった转为寻找无果的日常口语，减少但完全的直译连接。"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s79"
+zh = "结果也没问出什么"
+reason = "承接街采访问的回答，分からず仕舞い是在说没打听明白，避免与前后的没找到机械重复。"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s80"
+zh = "一无所获啊"
+reason = "保留収穫なし的总结语气，以更自然的中文句尾收束这次寻找。"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s82"
+zh = "回来的路上倒是发现家不错的店"
+reason = "用发现体现归途偶遇另一家店的转折，区别前面一直在找的药店。"
+
+[[operations]]
+op = "edit"
+segment_id = "b010"
+zh = "她好像是这么想的"
+reason = "补出朋友这一主语，明确药效减弱后算了的态度是旁白对朋友的转述。"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s95"
+zh = "汇报一下进展"
+reason = "進捗です带有一本正经汇报的语气，不写成新闻播报式的最新进展。"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s96"
+zh = "那之后过了几周\n一直没能联系上她"
+reason = "以时间经过和明确的朋友指代承接下文，去掉一直都与泛指人的生硬说法。"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s97"
+zh = "不过也慢慢知道些情况了"
+reason = "ちょっとずつ掴めてきた表示逐渐知道一些，并非已经完全弄清；补上与失联的转折承接。"
+
+[[operations]]
+op = "edit"
+segment_id = "b012"
+zh = "航班出岔子\n还分了手"
+reason = "压缩不足一秒内的连续列举，用分手自然包含恋人关系，保留航班问题与分手两项信息。"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s110"
+zh = "啊 说个题外话"
+reason = "采用自然口语的题外话，保留叙述者将明显相关之事说成无关的反差。"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s112"
+zh = "过得可顺了"
+reason = "調子いい在近期尽遇好事的上下文里是日子顺利，比身体状态式的状态好更贴切。"
+
+[[operations]]
+op = "edit"
+segment_id = "b014"
+zh = "多亏平时积德行善"
+reason = "用中文常见的自夸因果套语对应日頃の行い，承接下一句日积月累，保留不知危险将至的得意。"

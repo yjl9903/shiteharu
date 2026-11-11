@@ -1,0 +1,21 @@
+directory = "research/fonts"
+
+[fracture]
+original = "../../fonts/genkai/Genkaimincho.ttf"
+fallback = "../../fonts/mincho/SourceHanSerifSC-Heavy.otf"
+original_label = "Genkai Mincho original outline"
+fallback_label = "Source Han Serif SC Heavy + static fracture approximation"
+license = "../../fonts/mincho/LICENSE.txt"
+fallback_license_name = "OFL-SourceHanSerif.txt"
+original_license_name = "OFL-Genkai.txt"
+original_license_note = "Derivative design: FLOP DESIGN / Genkai Mincho (https://booth.pm/ja/items/1028548)."
+
+[[fracture.jobs]]
+family = "ShiawaseFractureSC"
+text = "该不会是把「placebo（安慰剂）」念错了吧"
+melt = false
+
+[fracture.provenance]
+original_source = "https://booth.pm/ja/items/1028548"
+sc_source = "https://github.com/adobe-fonts/source-han-serif"
+limitation = "Limited caption font. Missing simplified Chinese glyphs use deterministic fractured Source Han Serif outlines; not an identification of the original video font."

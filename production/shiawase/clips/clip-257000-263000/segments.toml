@@ -1,0 +1,217 @@
+version = 1
+
+[source]
+kind = "transcript"
+generated_at = "2026-11-10T15:34:01.638Z"
+
+[[segments]]
+id = "1-s1"
+start = 257.56
+end = 257.86
+speaker = "speaker_0"
+ja = "さて、"
+
+[[segments.words]]
+text = "さ"
+start = 257.56
+end = 257.7
+speaker = "speaker_0"
+confidence = 0.9999833109787883
+type = "word"
+
+[[segments.words]]
+text = "て"
+start = 257.7
+end = 257.86
+speaker = "speaker_0"
+confidence = 0.9999833109787883
+type = "word"
+
+[[segments.words]]
+text = "、"
+start = 257.86
+end = 257.86
+speaker = "speaker_0"
+confidence = 0.9392731387746822
+type = "word"
+
+[[segments]]
+id = "1-s2"
+start = 258.6
+end = 258.74
+speaker = "speaker_0"
+ja = "あ、"
+
+[[segments.words]]
+text = "あ"
+start = 258.6
+end = 258.74
+speaker = "speaker_0"
+confidence = 0.7771578759042835
+type = "word"
+
+[[segments.words]]
+text = "、"
+start = 258.74
+end = 258.74
+speaker = "speaker_0"
+confidence = 0.9999961853172863
+type = "word"
+
+[[segments]]
+id = "1-s3"
+start = 259.1
+end = 260.18
+speaker = "speaker_0"
+ja = "今日の分で最後だ。"
+
+[[segments.words]]
+text = "今"
+start = 259.1
+end = 259.18
+speaker = "speaker_0"
+confidence = 0.999998927117538
+type = "word"
+
+[[segments.words]]
+text = "日"
+start = 259.2
+end = 259.3
+speaker = "speaker_0"
+confidence = 0.999998927117538
+type = "word"
+
+[[segments.words]]
+text = "の"
+start = 259.3
+end = 259.42
+speaker = "speaker_0"
+confidence = 0.999998927117538
+type = "word"
+
+[[segments.words]]
+text = "分"
+start = 259.42
+end = 259.58
+speaker = "speaker_0"
+confidence = 0.9999738938465109
+type = "word"
+
+[[segments.words]]
+text = "で"
+start = 259.64
+end = 259.72
+speaker = "speaker_0"
+confidence = 0.9999998807907247
+type = "word"
+
+[[segments.words]]
+text = "最"
+start = 259.72
+end = 259.94
+speaker = "speaker_0"
+confidence = 0.9999918938339075
+type = "word"
+
+[[segments.words]]
+text = "後"
+start = 259.94
+end = 260.06
+speaker = "speaker_0"
+confidence = 0.9999918938339075
+type = "word"
+
+[[segments.words]]
+text = "だ"
+start = 260.06
+end = 260.18
+speaker = "speaker_0"
+confidence = 0.9999955892755635
+type = "word"
+
+[[segments.words]]
+text = "。"
+start = 260.18
+end = 260.18
+speaker = "speaker_0"
+confidence = 0.9999847414437658
+type = "word"
+
+[[segments]]
+id = "1-s4"
+start = 260.92
+end = 261.72
+speaker = "speaker_0"
+ja = "買いに行かなきゃ。"
+
+[[segments.words]]
+text = "買"
+start = 260.92
+end = 260.98
+speaker = "speaker_0"
+confidence = 0.9999610200823912
+type = "word"
+
+[[segments.words]]
+text = "い"
+start = 260.98
+end = 261.08
+speaker = "speaker_0"
+confidence = 0.9999610200823912
+type = "word"
+
+[[segments.words]]
+text = "に"
+start = 261.12
+end = 261.18
+speaker = "speaker_0"
+confidence = 0.9993031116708659
+type = "word"
+
+[[segments.words]]
+text = "行"
+start = 261.18
+end = 261.34
+speaker = "speaker_0"
+confidence = 0.9993031116708659
+type = "word"
+
+[[segments.words]]
+text = "か"
+start = 261.34
+end = 261.42
+speaker = "speaker_0"
+confidence = 0.9997792731339699
+type = "word"
+
+[[segments.words]]
+text = "な"
+start = 261.42
+end = 261.56
+speaker = "speaker_0"
+confidence = 0.9997792731339699
+type = "word"
+
+[[segments.words]]
+text = "き"
+start = 261.56
+end = 261.64
+speaker = "speaker_0"
+confidence = 0.9999914170043662
+type = "word"
+
+[[segments.words]]
+text = "ゃ"
+start = 261.64
+end = 261.72
+speaker = "speaker_0"
+confidence = 0.9999914170043662
+type = "word"
+
+[[segments.words]]
+text = "。"
+start = 261.72
+end = 261.72
+speaker = "speaker_0"
+confidence = 0.9998312281358948
+type = "word"

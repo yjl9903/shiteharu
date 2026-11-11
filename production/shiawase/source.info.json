@@ -1,0 +1,93 @@
+{
+  "id": "Mz2iziPWG1U",
+  "title": "『幸せになれる薬』があるらしい",
+  "channel": "してはる ",
+  "channel_id": "UCm9fknC7ObBFKCtEXN-6Hgg",
+  "channel_url": "https://www.youtube.com/channel/UCm9fknC7ObBFKCtEXN-6Hgg",
+  "webpage_url": "https://www.youtube.com/watch?v=Mz2iziPWG1U",
+  "upload_date": "20261110",
+  "duration": 275,
+  "description": "好きなものは先に食べちゃう派ですか？\n最後に残しておく派ですか？\n\n私はねー...\n--------------------------------------\nグッズ販売してはる屋さん\nhttps://shiteharu.booth.pm\n\nLINEスタンプ屋さん\nhttps://store.line.me/stickershop/pro...\n\nツイッター屋さん\nhttps://x.com/popico_pi\n--------------------------------------\n\n#Vtuber #モキュメンタリー",
+  "thumbnail": "https://i.ytimg.com/vi/Mz2iziPWG1U/maxresdefault.jpg",
+  "published_at": "2026-11-10T20:00:12+08:00",
+  "download": {
+    "date": "2026-11-10",
+    "yt_dlp_version": "2026.10.26",
+    "ffmpeg_version": "9.0.2",
+    "node_version": "24.22.2",
+    "ejs_version": "0.8.0",
+    "selector": "bestvideo+bestaudio",
+    "format_id": "399+251",
+    "max_available_height": 1080,
+    "selected_formats": [
+      {
+        "format_id": "399",
+        "ext": "mp4",
+        "width": 1920,
+        "height": 1080,
+        "fps": 30,
+        "vcodec": "av01.0.08M.08",
+        "acodec": "none",
+        "tbr": 965.795,
+        "filesize": 33167944,
+        "format_note": "1080p",
+        "protocol": "https",
+        "asr": null,
+        "audio_channels": null
+      },
+      {
+        "format_id": "251",
+        "ext": "webm",
+        "width": null,
+        "height": null,
+        "fps": null,
+        "vcodec": "none",
+        "acodec": "opus",
+        "tbr": 134.46,
+        "filesize": 4618053,
+        "format_note": "medium",
+        "protocol": "https",
+        "asr": 48000,
+        "audio_channels": 2
+      }
+    ],
+    "media": "../../downloads/『幸せになれる薬』があるらしい [Mz2iziPWG1U].mkv",
+    "info_file": "../../downloads/『幸せになれる薬』があるらしい [Mz2iziPWG1U].info.json",
+    "description_file": "../../downloads/『幸せになれる薬』があるらしい [Mz2iziPWG1U].description",
+    "thumbnail_file": "../../downloads/『幸せになれる薬』があるらしい [Mz2iziPWG1U].webp",
+    "aria2_version": "1.37.0",
+    "media_sha256": "1528660abc7ecc092db77e4077d1d10b0874e49bcee06c5018cd561c851f2fcc",
+    "media_bytes": 37755699,
+    "probe": {
+      "programs": [],
+      "stream_groups": [],
+      "streams": [
+        {
+          "index": 0,
+          "codec_name": "av1",
+          "codec_type": "video",
+          "width": 1920,
+          "height": 1080,
+          "pix_fmt": "yuv420p",
+          "r_frame_rate": "30000/1001",
+          "avg_frame_rate": "30000/1001",
+          "time_base": "1/1000"
+        },
+        {
+          "index": 1,
+          "codec_name": "opus",
+          "codec_type": "audio",
+          "sample_rate": "48000",
+          "channels": 2,
+          "r_frame_rate": "0/0",
+          "avg_frame_rate": "0/0",
+          "time_base": "1/1000"
+        }
+      ],
+      "format": {
+        "duration": "274.761000",
+        "size": "37755699"
+      }
+    }
+  }
+}

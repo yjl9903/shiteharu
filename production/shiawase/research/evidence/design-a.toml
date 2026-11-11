@@ -1,0 +1,53 @@
+scope = "0–88.422秒逐项演出取舍；正式采用参数见design/events-a.toml。"
+font_basis = "胖圆对应Resource Han Rounded Heavy；传统明朝对应Source Han Serif SC Heavy；书法用OFL Ma Shan Zheng原生笔画、小幅扩笔和独立字距近似。未用庞门（许可档案未核实），未隐式系统回退。 药名误读句采用源界轮廓及思源补字的静态破损派生，字形来源见共享字体记录。"
+coverage = "47条主轨、aside-human、聊天A五项及盒面四个信息层。静态主轨逐项有字体、大小、颜色、描边阴影、坐标、缩放旋转与硬切记录。"
+source_boundary_basis = "a-boundaries连续相邻帧与a-detail；新design-a-motion全帧窗口复核特殊字效。取样联系表不等于全片逐帧认证。"
+
+[[handling]]
+id = "line-a-03"
+decision = "采用主要意思补译，见正式设计"
+reason = "可辨そろそろ買い足…／たから，译为差不多也该再买些了；中段仍遮挡，不声称完整恢复原句。"
+source_style = "白气泡黑色细无衬线，两行静态，角色遮中段。"
+source_boxes = [[190,510,715,680]]
+evidence = ["frames/design/a/stills/1-s32.jpg","frames/design/a/stills/a011.jpg", "frames/review/revisions/chat/source-obscured-sheet.jpg"]
+timing_status = "frame-confirmed"
+start = 76.944
+end = 80.881
+
+[[handling]]
+id = "line-a-04"
+decision = "采用主要意思补译，见正式设计"
+reason = "可辨一緒に幸せになろ…，译为一起变幸福吧；原句完整尾词仍遮挡，不补写日文。"
+source_style = "下侧白气泡黑色细无衬线，静态单行，末尾遮挡。"
+source_boxes = [[190,825,815,910]]
+evidence = ["frames/design/a/stills/1-s32.jpg","frames/design/a/stills/a011.jpg", "frames/review/revisions/chat/source-obscured-sheet.jpg"]
+timing_status = "frame-confirmed"
+start = 76.944
+end = 80.881
+
+[[handling]]
+id = "box-front-latin-number-category"
+decision = "保留烧录包装源图"
+reason = "PRAESUMO SERIES / P-01、PRAESUMO®、48錠、经口片剂／薄膜包衣和第2类医药品不再新增大段译层；品牌Latin和数字直接可读，‘48片’及剂型不承载本片新增伏笔。日文药名、宣传语、三项说明及完整注意事项已分别采用，避免盒景铺满重复字。"
+source_style = "深蓝品牌印刷、数字及框线，无独立动画；盒面是带透视的原道具图片。"
+source_boxes = [[390,225,1460,300],[1060,430,1630,505]]
+evidence = ["frames/design/a/stills/1-s34.jpg","frames/design/a/stills/1-s37.jpg"]
+timing_status = "frame-confirmed"
+start = 80.881
+end = 88.422
+
+[[handling]]
+id = "a012-latin-duplicate"
+decision = "ASS透明事件，SRT保留正文"
+reason = "原画正好显示与中文稿相同的praesumo；完全相同Latin不再重复叠加，原字承担该单元视觉。正式事件仍记录时间、字体类别和边界。"
+evidence = ["frames/design/a/motion/sheet-003.jpg"]
+timing_status = "frame-confirmed"
+
+[[handling]]
+id = "street-logo"
+decision = "保留源图原名"
+reason = "69.670–73.874秒街景片中创作者标志为してはる，按既定专名不翻译，不添口播式中文。"
+source_style = "街景中央淡白线条式原名标志，不另造中文或重画。"
+source_boxes = [[820,465,1105,650]]
+evidence = ["frames/source/overview/000070.000.jpg","frames/source/overview/000072.000.jpg","frames/source/transcript-a/boundaries/sheet-008.jpg","frames/source/transcript-a/boundaries/sheet-009.jpg"]
+timing_status = "scene-boundary-confirmed-logo-onset-not-fitted"

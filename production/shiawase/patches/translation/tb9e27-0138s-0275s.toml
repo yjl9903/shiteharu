@@ -1,0 +1,298 @@
+created_by = "tb9e27"
+start = 137.971
+end = 274.761
+summary = "后半段中文初稿；保留源画分句、时间、语气字幕与两行信息。"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s69"
+zh = "明明前不久还在"
+
+[[operations]]
+op = "edit"
+segment_id = "b001"
+zh = "却突然连店都消失了"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s70"
+zh = "听说是这么回事"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s71"
+zh = "就这么凭空消失了？"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s72"
+zh = "又不是智齿！"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s73"
+zh = "又不是《三只小猪》里的老大！"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s75"
+zh = "《飞屋环游记》"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s76"
+zh = "于是我去找了一趟"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s77"
+zh = "听说原来就在这附近"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s78"
+zh = "但完全没找到呢"
+
+[[operations]]
+op = "edit"
+segment_id = "b002"
+zh = "啊 这个我不清楚"
+
+[[operations]]
+op = "edit"
+segment_id = "b003"
+zh = "什么 新开的店？"
+
+[[operations]]
+op = "edit"
+segment_id = "b004"
+zh = "没听说过呢"
+
+[[operations]]
+op = "edit"
+segment_id = "b005"
+zh = "你说这一带？"
+
+[[operations]]
+op = "edit"
+segment_id = "b006"
+zh = "是这个药…"
+skip_checks = [{code="subtitle_gap_too_short",reason="174.074旧句、174.107新句；街采字幕连续切换。"},{code="ja_terminal_punctuation",reason="174.107–175.575源画确有末尾省略号，保留问话迟疑。"},{code="zh_terminal_punctuation",reason="原画问话以省略号迟疑收尾，中文保留同一停顿，不删字幕或改时序。"}]
+
+[[operations]]
+op = "edit"
+segment_id = "b007"
+zh = "好像…没见过"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s79"
+zh = "结果还是没找到"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s80"
+zh = "一无所获呢"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s81"
+zh = "不过呢"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s82"
+zh = "回来的路上倒是找到家不错的店"
+
+[[operations]]
+op = "edit"
+segment_id = "b008"
+zh = "也算没白跑 回家咯"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s83"
+zh = "我回来了（好快）"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s84"
+zh = "那个"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s85"
+zh = "店最后还是没找到"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s86"
+zh = "药也差不多不管用了"
+
+[[operations]]
+op = "edit"
+segment_id = "b009"
+zh = "那就算了～"
+
+[[operations]]
+op = "edit"
+segment_id = "b010"
+zh = "好像是这么想的"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s87"
+zh = "可怎么突然"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s88"
+zh = "连消息都不回了"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s89"
+zh = "幸福感爆棚 日子过得太充实"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s91"
+zh = "就联系不上人了"
+
+[[operations]]
+op = "edit"
+segment_id = "b011"
+zh = "也有这种情况吧～"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s92"
+zh = "啊 不过出国旅行\n好像是去不成了"
+skip_checks = [{code="subtitle_gap_too_short",reason="204.905旧句、204.938新句；原画连续切换。"},{code="zh_line_break_can_merge_soft",reason="原画为两行上短下长，中文对应同一分行和转折节奏。"}]
+
+[[operations]]
+op = "edit"
+segment_id = "1-s93"
+zh = "好像是飞机没能起飞"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s94"
+zh = "也会有这种事嘛"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s95"
+zh = "说说最新进展"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s96"
+zh = "那之后好几个星期\n一直都联系不上人"
+skip_checks = [{code="subtitle_gap_too_short",reason="218.085旧句、218.118新句；原画连续切换。"},{code="zh_line_break_can_merge_soft",reason="原画上行交代数周，下行交代失联；中文按两行对应，不合为一行。"}]
+
+[[operations]]
+op = "edit"
+segment_id = "1-s97"
+zh = "总算慢慢弄清情况了"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s99"
+zh = "好像是工作上出了大岔子\n连项目都得叫停了"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s100"
+zh = "还辞了工作"
+
+[[operations]]
+op = "edit"
+segment_id = "b012"
+zh = "飞机也出了问题\n还和恋人分手了"
+skip_checks = [{code="subtitle_gap_too_short",reason="229.463旧句、229.496新句；原画连续切换。"},{code="ja_reading_speed_limit",reason="源画229.496–230.464仅0.968秒显示两行22字；按源画保留，不延长至下一句。"},{code="zh_line_break_can_merge_soft",reason="源画两行同时呈现飞机故障和恋人分手；中文保留两项信息及两行，不合句或延长时序。"}]
+
+[[operations]]
+op = "edit"
+segment_id = "1-s101"
+zh = "现在暂时回老家住了"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s102"
+zh = "还从楼梯上摔下来骨折了"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s103"
+zh = "还差点被诬陷了"
+
+[[operations]]
+op = "edit"
+segment_id = "b013"
+zh = "看来遇上了不少糟心事"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s104"
+zh = "哎呀"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s105"
+zh = "大起大落"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s108"
+zh = "明明之前还一帆风顺"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s109"
+zh = "人生还真是说不准啊"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s110"
+zh = "啊 说件不相干的事"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s111"
+zh = "说起来 我最近也净遇上好事"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s112"
+zh = "状态可好了"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s113"
+zh = "哎呀 果然还是"
+
+[[operations]]
+op = "edit"
+segment_id = "b014"
+zh = "多亏平时做了好事"
+
+[[operations]]
+op = "edit"
+segment_id = "b015"
+zh = "毕竟都是日积月累的"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s114"
+zh = "好了～"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s115"
+zh = "啊 今天吃完就没了"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s117"
+zh = "得去买了"

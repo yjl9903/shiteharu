@@ -1,0 +1,59 @@
+[[clips]]
+name = "opening"
+start = 0
+end = 10.5
+label = "开场问候、愿望巨字与药名"
+
+[[clips]]
+name = "scroll"
+start = 44.6
+end = 56.4
+label = "巨大横滚与不做人旁注"
+
+[[clips]]
+name = "package"
+start = 76.7
+end = 91.7
+label = "聊天、药盒与读错药名"
+
+[[clips]]
+name = "of-course"
+start = 96.2
+end = 102.1
+label = "最后一盒、破损字旁注和并发口播"
+
+[[clips]]
+name = "focus"
+start = 113.2
+end = 127.5
+label = "失焦说明书、巨大宋体与柔影"
+
+[[clips]]
+name = "vanished"
+start = 139.2
+end = 155.4
+label = "诈骗店旁注、渐隐吐槽和电影名擦出"
+
+[[clips]]
+name = "street"
+start = 166.4
+end = 180
+label = "街采小字与源分句"
+
+[[clips]]
+name = "messages"
+start = 187.5
+end = 204.95
+label = "回家、聊天滚动和失联"
+
+[[clips]]
+name = "fall"
+start = 229.3
+end = 246.2
+label = "飞机漏句、骨折冤罪与急升急降"
+
+[[clips]]
+name = "ending"
+start = 251.6
+end = 267
+label = "结尾、黑屏口播和免责声明"

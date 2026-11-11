@@ -1,0 +1,8 @@
+created_by = "main"
+summary = "去掉1-s34中文中多加的波浪线。"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s34"
+zh = "锵锵"
+reason = "按用户修订，源画此处没有波浪线。"

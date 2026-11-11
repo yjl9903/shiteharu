@@ -1,0 +1,306 @@
+created_by = "ta4d83"
+start = 0
+end = 137.971
+summary = "前半74条简体中文初稿；保留原画分句、分行与时序，不改日文及既存例外。"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s1"
+zh = "汪上好～"
+[[operations]]
+op = "edit"
+segment_id = "1-s2"
+zh = "好想变幸福啊～～～！"
+[[operations]]
+op = "edit"
+segment_id = "1-s4"
+zh = "大家也是吧"
+[[operations]]
+op = "edit"
+segment_id = "a001"
+zh = "你们知道吗"
+[[operations]]
+op = "edit"
+segment_id = "1-s5"
+zh = "听说这世上"
+[[operations]]
+op = "edit"
+segment_id = "1-s6"
+zh = "「能让人幸福的药」"
+[[operations]]
+op = "edit"
+segment_id = "1-s7"
+zh = "还真有这么个东西"
+[[operations]]
+op = "edit"
+segment_id = "1-s8"
+zh = "最近有个朋友发现了"
+[[operations]]
+op = "edit"
+segment_id = "a002"
+zh = "就偷偷告诉了我"
+[[operations]]
+op = "edit"
+segment_id = "1-s9"
+zh = "据说效果好得不得了"
+[[operations]]
+op = "edit"
+segment_id = "1-s10"
+zh = "本以为工作汇报搞砸了\n还为此郁闷不已"
+[[operations]]
+op = "edit"
+segment_id = "1-s11"
+zh = "结果又被夸「活跃了现场气氛」"
+[[operations]]
+op = "edit"
+segment_id = "a003"
+zh = "听说一转眼连"
+[[operations]]
+op = "edit"
+segment_id = "1-s12"
+zh = "项目负责人"
+[[operations]]
+op = "edit"
+segment_id = "a004"
+zh = "都当上了"
+[[operations]]
+op = "edit"
+segment_id = "1-s13"
+zh = "业绩也是一路飙升"
+[[operations]]
+op = "edit"
+segment_id = "a005"
+zh = "听说这次还要发奖金"
+[[operations]]
+op = "edit"
+segment_id = "1-s14"
+zh = "真期待能蹭她一顿呢～"
+[[operations]]
+op = "edit"
+segment_id = "1-s15"
+zh = "既然都让我知道了"
+[[operations]]
+op = "edit"
+segment_id = "a006"
+zh = "那可得请我吃顿饭"
+[[operations]]
+op = "edit"
+segment_id = "1-s16"
+zh = "还有私生活！"
+[[operations]]
+op = "edit"
+segment_id = "1-s17"
+zh = "半年前遇到了心仪的人如今正在同居"
+[[operations]]
+op = "edit"
+segment_id = "1-s18"
+zh = "据说都快结婚了"
+[[operations]]
+op = "edit"
+segment_id = "1-s19"
+zh = "公司宾果大会上抽中了\n一趟海外旅行"
+skip_checks = [{code="subtitle_gap_too_short",reason="原画40.274/40.307秒の連続切替。"},{code="ja_line_break_can_merge_soft",reason="原画はこの位置で二行表示。原画の分行を保持。"},{code="zh_line_break_can_merge_soft",reason="已对照原画两行；中文对应公司宾果大会与海外旅行的原画分行，不合并。"}]
+[[operations]]
+op = "edit"
+segment_id = "1-s20"
+zh = "说是过阵子就去"
+[[operations]]
+op = "edit"
+segment_id = "1-s21"
+zh = "另外怕冷的毛病也好了"
+[[operations]]
+op = "edit"
+segment_id = "1-s22"
+zh = "还有视力变好了个子长高了腰痛消失了每天早间运势占卜谁排第一血型和生日就跟着变成谁的"
+skip_checks = [{code="subtitle_gap_too_short",reason="原画46.713/46.747秒で横スクロール開始。"},{code="ja_line_hard_limit",reason="原画の一続きの巨大横スクロール全文。静的字幕の字数制限で分割しない。"},{code="zh_line_hard_limit",reason="原画为一口气堆叠的巨大单行横滚，中文保留整句及横滚长度，不按静态行长拆散。"}]
+[[operations]]
+op = "edit"
+segment_id = "a007"
+zh = "据说是这样"
+[[operations]]
+op = "edit"
+segment_id = "1-s24"
+zh = "输血怕是会很麻烦"
+[[operations]]
+op = "edit"
+segment_id = "1-s25"
+zh = "幸运女孩可不会遇上意外！"
+[[operations]]
+op = "edit"
+segment_id = "a008"
+zh = "据说是这样"
+[[operations]]
+op = "edit"
+segment_id = "1-s26"
+zh = "不是这也太"
+[[operations]]
+op = "edit"
+segment_id = "a009"
+zh = "什么好事都让她占了吧"
+[[operations]]
+op = "edit"
+segment_id = "1-s27"
+zh = "可都说成这样了"
+[[operations]]
+op = "edit"
+segment_id = "a010"
+zh = "多少还是有点心动吧"
+[[operations]]
+op = "edit"
+segment_id = "1-s28"
+zh = "细问之下才知道"
+[[operations]]
+op = "edit"
+segment_id = "1-s29"
+zh = "这东西在普通药局\n是买不到的"
+skip_checks = [{code="subtitle_gap_too_short",reason="原画66.466/66.500秒の連続切替。"},{code="ja_line_break_can_merge_soft",reason="原画はこの位置で二行表示。原画の分行を保持。"},{code="zh_line_break_can_merge_soft",reason="已对照原画两行；中文分别对应普通药局与无法买到的源画分行。"}]
+[[operations]]
+op = "edit"
+segment_id = "1-s30"
+zh = "于是"
+[[operations]]
+op = "edit"
+segment_id = "1-s31"
+zh = "我就找朋友要了一盒"
+[[operations]]
+op = "edit"
+segment_id = "1-s32"
+zh = "正好她也想着"
+[[operations]]
+op = "edit"
+segment_id = "a011"
+zh = "差不多该再去买了"
+[[operations]]
+op = "edit"
+segment_id = "1-s33"
+zh = "真走运"
+[[operations]]
+op = "edit"
+segment_id = "1-s34"
+zh = "锵锵～"
+[[operations]]
+op = "edit"
+segment_id = "1-s35"
+zh = "就是这个"
+[[operations]]
+op = "edit"
+segment_id = "a012"
+zh = "praesumo"
+[[operations]]
+op = "edit"
+segment_id = "1-s36"
+zh = "该不会是把「placebo 安慰剂」念错了吧"
+[[operations]]
+op = "edit"
+segment_id = "1-s37"
+zh = "我还真有点这么怀疑"
+[[operations]]
+op = "edit"
+segment_id = "1-s38"
+zh = "她好像是偶然进了家药局\n拿到了一份试用品"
+[[operations]]
+op = "edit"
+segment_id = "1-s39"
+zh = "用了觉得还不错"
+[[operations]]
+op = "edit"
+segment_id = "1-s40"
+zh = "之后就开始几盒几盒地买了"
+[[operations]]
+op = "edit"
+segment_id = "1-s41"
+zh = "她买得太狠了前阵子终于"
+[[operations]]
+op = "edit"
+segment_id = "a013"
+zh = "「啊这是最后一盒了」"
+[[operations]]
+op = "edit"
+segment_id = "1-s42"
+zh = "据说人家都这么跟她说了"
+reason = "仅依主转写与局部转写一致内容翻译；仍未独立听审。"
+[[operations]]
+op = "edit"
+segment_id = "1-s43"
+zh = "看起来倒像是\n市面上能买到的药"
+skip_checks = [{code="zh_line_break_can_merge_soft",reason="已对照原画两行；中文对应外观与市售药品的原画分行，不合并。"}]
+[[operations]]
+op = "edit"
+segment_id = "1-s44"
+zh = "那就赶紧打开看看吧"
+[[operations]]
+op = "edit"
+segment_id = "1-s45"
+zh = "里面有说明书呢"
+[[operations]]
+op = "edit"
+segment_id = "1-s47"
+zh = "我看看"
+[[operations]]
+op = "edit"
+segment_id = "1-s49"
+zh = "嗯嗯嗯"
+[[operations]]
+op = "edit"
+segment_id = "a014"
+zh = "嗯——"
+[[operations]]
+op = "edit"
+segment_id = "1-s54"
+zh = "对不上焦"
+[[operations]]
+op = "edit"
+segment_id = "1-s55"
+zh = "而且说起来"
+[[operations]]
+op = "edit"
+segment_id = "a015"
+zh = "我平时也不怎么吃药"
+[[operations]]
+op = "edit"
+segment_id = "1-s56"
+zh = "看不懂说明书"
+[[operations]]
+op = "edit"
+segment_id = "1-s57"
+zh = "背面呢"
+[[operations]]
+op = "edit"
+segment_id = "1-s58"
+zh = "嗯——"
+[[operations]]
+op = "edit"
+segment_id = "1-s60"
+zh = "写的都是外语"
+[[operations]]
+op = "edit"
+segment_id = "a016"
+zh = "完全看不懂"
+[[operations]]
+op = "edit"
+segment_id = "1-s61"
+zh = "哎呀"
+[[operations]]
+op = "edit"
+segment_id = "1-s62"
+zh = "LINE"
+[[operations]]
+op = "edit"
+segment_id = "1-s63"
+zh = "不好意思"
+[[operations]]
+op = "edit"
+segment_id = "a017"
+zh = "来消息了"
+[[operations]]
+op = "edit"
+segment_id = "1-s64"
+zh = "啊好像是"
+[[operations]]
+op = "edit"
+segment_id = "1-s65"
+zh = "给我分药的那个朋友发来的"
+[[operations]]
+op = "edit"
+segment_id = "1-s68"
+zh = "好像是找不到那家药局了"

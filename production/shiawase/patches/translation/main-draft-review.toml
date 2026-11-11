@@ -1,0 +1,27 @@
+created_by = "main"
+summary = "统一前后句衔接与赠药语义，保持全部源画边界。"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s26"
+zh = "不是 再怎么说"
+
+[[operations]]
+op = "edit"
+segment_id = "a009"
+zh = "也不至于什么都管用吧"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s17"
+zh = "半年前遇到心仪的人 现在正在同居"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s31"
+zh = "朋友就分了我一盒"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s36"
+zh = "该不会是把「placebo（安慰剂）」念错了吧"

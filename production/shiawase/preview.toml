@@ -1,0 +1,42 @@
+version = 1
+title = "『幸せになれる薬』があるらしい"
+fonts = "design/fonts.toml"
+thumbnail_width = 960
+duration_tolerance = 0.25
+
+[stills]
+forge = "forge.toml"
+
+[media]
+original = "../../downloads/『幸せになれる薬』があるらしい [Mz2iziPWG1U].mkv"
+rendered = "deliverables/zh.performance.1080p.mp4"
+
+[timeline]
+file = "translation/work/segments.toml"
+collection = "segments"
+source_text = "ja"
+text = "zh"
+defaults = "design/defaults.toml"
+defaults_key = "default"
+overlays = ["design/events-*.toml"]
+overlay_collection = "events"
+supplemental_flag = "supplemental"
+supplemental_source_text = "text_ja"
+supplemental_text = "text_zh"
+
+[labels]
+original = "原片 · 内嵌日文"
+rendered = "中文演出预览"
+source_text = "日文"
+text = "中文"
+
+[content]
+description = "幸福药，中日字幕及原画演出对照。"
+notes = ["原片为伪纪录片，保留原音与内嵌日文。", "字幕时间以源画为准；无法确认的遮挡与失焦文字不补猜。字体和动画近似差异见工程设计说明。"]
+
+[content.video]
+channel = "してはる"
+channel_url = "https://www.youtube.com/channel/UCm9fknC7ObBFKCtEXN-6Hgg"
+published = "2026-11-10"
+url = "https://www.youtube.com/watch?v=Mz2iziPWG1U"
+description = "好きなものは先に食べちゃう派ですか？\n最後に残しておく派ですか？\n\n私はねー...\n\n#Vtuber #モキュメンタリー"

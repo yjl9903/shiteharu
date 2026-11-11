@@ -1,0 +1,630 @@
+created_by = "a7c91e"
+start = 0
+end = 138
+summary = "原画字幕に合わせて源字と表示単位を復元。原音は未聴査、s42のみASR参照の画面字幕なし口播。"
+# Evidence actually inspected: frames/source/overview/sheet-000.jpg through sheet-005.jpg;
+# frames/source/transcript-a/boundaries/sheet-000.jpg through sheet-017.jpg (adjacent decoded frames
+# around each one-second-window maximum mask change, not an exhaustive film pass);
+# frames/source/transcript-a/detail/review-00.jpg through review-10.jpg (full frame sequence only for
+# windows 0,7,8,9,10; other detail windows sampled every fourth decoded frame).
+# Source boundaries use first observed new-caption PTS. Continuous on-screen changes
+# intentionally have no inserted gaps. Unseen microtext is not inferred.
+
+[[operations]]
+op = "delete"
+segment_id = "1-s3"
+[[operations]]
+op = "delete"
+segment_id = "1-s23"
+[[operations]]
+op = "delete"
+segment_id = "1-s46"
+[[operations]]
+op = "delete"
+segment_id = "1-s48"
+[[operations]]
+op = "delete"
+segment_id = "1-s50"
+[[operations]]
+op = "delete"
+segment_id = "1-s51"
+[[operations]]
+op = "delete"
+segment_id = "1-s52"
+[[operations]]
+op = "delete"
+segment_id = "1-s53"
+[[operations]]
+op = "delete"
+segment_id = "1-s59"
+[[operations]]
+op = "delete"
+segment_id = "1-s66"
+[[operations]]
+op = "delete"
+segment_id = "1-s67"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s1"
+start = 0.0
+end = 1.235
+ja = "ばんわんこ～"
+[[operations]]
+op = "edit"
+segment_id = "1-s2"
+start = 1.235
+end = 3.937
+ja = "しあわせになりた～～～い！"
+skip_checks = [{code="subtitle_gap_too_short",reason="原画1.201/1.235秒で連続切替を確認。人工的な空白を挿入しない。"}]
+[[operations]]
+op = "edit"
+segment_id = "1-s4"
+start = 3.937
+end = 5.472
+ja = "ですよね、みなさん"
+skip_checks = [{code="subtitle_gap_too_short",reason="原画3.904/3.937秒で連続切替を確認。"},{code="ja_common_punctuation",reason="原画の「ですよね、みなさん」を保持。"}]
+[[operations]]
+op = "edit"
+segment_id = "1-s5"
+start = 6.440
+end = 7.441
+ja = "どうやら巷には"
+skip_checks = [{code="subtitle_gap_too_short",reason="原画6.406/6.440秒の連続切替。"}]
+[[operations]]
+op = "edit"
+segment_id = "1-s6"
+start = 7.441
+end = 9.443
+ja = "「幸せになれる薬」"
+skip_checks = [{code="subtitle_gap_too_short",reason="原画7.407/7.441秒の連続切替。"}]
+[[operations]]
+op = "edit"
+segment_id = "1-s7"
+start = 9.443
+end = 10.311
+ja = "あるらしいんですよ"
+skip_checks = [{code="subtitle_gap_too_short",reason="原画9.409/9.443秒の連続切替。"}]
+[[operations]]
+op = "edit"
+segment_id = "1-s8"
+start = 10.311
+end = 11.979
+ja = "最近友人が見つけたらしくて"
+skip_checks = [{code="subtitle_gap_too_short",reason="原画10.277/10.311秒の連続切替。"}]
+[[operations]]
+op = "edit"
+segment_id = "1-s9"
+start = 13.814
+end = 16.016
+ja = "これがめちゃくちゃいいらしい"
+skip_checks = [{code="subtitle_gap_too_short",reason="原画13.780/13.814秒の連続切替。"}]
+[[operations]]
+op = "edit"
+segment_id = "1-s10"
+start = 16.016
+end = 18.719
+ja = "仕事で「失敗した」って\n落ち込んでたプレゼンが"
+skip_checks = [{code="subtitle_gap_too_short",reason="原画15.983/16.016秒の連続切替。"},{code="ja_line_break_can_merge_soft",reason="原画はこの位置で二行表示。原画の分行を保持。"}]
+[[operations]]
+op = "edit"
+segment_id = "1-s11"
+start = 18.719
+end = 21.655
+ja = "「場の空気を和ませた」とかって再評価されて"
+skip_checks = [{code="subtitle_gap_too_short",reason="原画18.685/18.719秒の連続切替。"}]
+[[operations]]
+op = "edit"
+segment_id = "1-s12"
+start = 22.956
+end = 24.157
+ja = "プロジェクトリーダー"
+skip_checks = [{code="subtitle_gap_too_short",reason="原画22.923/22.956秒の連続切替。"}]
+[[operations]]
+op = "edit"
+segment_id = "1-s13"
+start = 25.392
+end = 26.560
+ja = "業績もブチ上げで"
+skip_checks = [{code="subtitle_gap_too_short",reason="原画25.359/25.392秒の連続切替。"}]
+[[operations]]
+op = "edit"
+segment_id = "1-s14"
+start = 28.262
+end = 30.631
+ja = "たかるのが楽しみですね～"
+skip_checks = [{code="subtitle_gap_too_short",reason="原画28.228/28.262秒の連続切替。"}]
+[[operations]]
+op = "edit"
+segment_id = "1-s15"
+start = 30.631
+end = 31.732
+ja = "知ってしまったからには"
+skip_checks = [{code="subtitle_gap_too_short",reason="原画30.597/30.631秒の連続切替。"}]
+[[operations]]
+op = "edit"
+segment_id = "1-s16"
+start = 33.333
+end = 34.635
+ja = "さらに私生活！"
+skip_checks = [{code="subtitle_gap_too_short",reason="原画33.300/33.333秒の連続切替。"}]
+[[operations]]
+op = "edit"
+segment_id = "1-s17"
+start = 34.635
+end = 38.071
+ja = "半年くらい前にいい人が現れてから今同棲中で"
+skip_checks = [{code="subtitle_gap_too_short",reason="原画34.601/34.635秒の連続切替。"}]
+[[operations]]
+op = "edit"
+segment_id = "1-s18"
+start = 38.071
+end = 40.307
+ja = "もう結婚目前なんだとか"
+skip_checks = [{code="subtitle_gap_too_short",reason="原画38.038/38.071秒の連続切替。"}]
+[[operations]]
+op = "edit"
+segment_id = "1-s19"
+start = 40.307
+end = 43.277
+ja = "で今度社内のビンゴ大会で\n当たった海外旅行"
+skip_checks = [{code="subtitle_gap_too_short",reason="原画40.274/40.307秒の連続切替。"},{code="ja_line_break_can_merge_soft",reason="原画はこの位置で二行表示。原画の分行を保持。"}]
+[[operations]]
+op = "edit"
+segment_id = "1-s20"
+start = 43.277
+end = 44.878
+ja = "行くらしいですよ"
+skip_checks = [{code="subtitle_gap_too_short",reason="原画43.243/43.277秒の連続切替。"}]
+[[operations]]
+op = "edit"
+segment_id = "1-s21"
+start = 44.878
+end = 46.747
+ja = "あとは冷え性が治ったりとか"
+skip_checks = [{code="subtitle_gap_too_short",reason="原画44.845/44.878秒の連続切替。"}]
+[[operations]]
+op = "edit"
+segment_id = "1-s22"
+start = 46.747
+end = 53.153
+ja = "あと視力も上がって背も伸びて腰痛が消えて毎日朝の運勢占いランキング一位に合わせて血液型と誕生日が変わる"
+skip_checks = [{code="subtitle_gap_too_short",reason="原画46.713/46.747秒で横スクロール開始。"},{code="ja_line_hard_limit",reason="原画の一続きの巨大横スクロール全文。静的字幕の字数制限で分割しない。"}]
+[[operations]]
+op = "edit"
+segment_id = "1-s24"
+start = 54.388
+end = 56.223
+ja = "輸血とか大変そうですが"
+skip_checks = [{code="subtitle_gap_too_short",reason="原画54.354/54.388秒の連続切替。"}]
+[[operations]]
+op = "edit"
+segment_id = "1-s25"
+start = 56.223
+end = 58.492
+ja = "ラッキーガールに事故など起こらない！"
+skip_checks = [{code="subtitle_gap_too_short",reason="原画56.189/56.223秒の連続切替。"}]
+[[operations]]
+op = "edit"
+segment_id = "1-s26"
+start = 59.259
+end = 60.761
+ja = "いやまあさすがに"
+skip_checks = [{code="subtitle_gap_too_short",reason="原画59.226/59.259秒の連続切替。"}]
+[[operations]]
+op = "edit"
+segment_id = "1-s27"
+start = 61.995
+end = 63.130
+ja = "でもここまで言われると"
+skip_checks = [{code="subtitle_gap_too_short",reason="原画61.962/61.995秒の連続切替。"}]
+[[operations]]
+op = "edit"
+segment_id = "1-s28"
+start = 65.165
+end = 66.500
+ja = "詳細を聞いたらどうやら"
+skip_checks = [{code="subtitle_gap_too_short",reason="原画65.132/65.165秒の連続切替。"}]
+[[operations]]
+op = "edit"
+segment_id = "1-s29"
+start = 66.500
+end = 69.670
+ja = "普通の薬局では\n手に入らない代物なんだとか"
+skip_checks = [{code="subtitle_gap_too_short",reason="原画66.466/66.500秒の連続切替。"},{code="ja_line_break_can_merge_soft",reason="原画はこの位置で二行表示。原画の分行を保持。"}]
+[[operations]]
+op = "edit"
+segment_id = "1-s30"
+start = 73.874
+end = 74.675
+ja = "ということで"
+[[operations]]
+op = "edit"
+segment_id = "1-s31"
+start = 74.675
+end = 76.944
+ja = "友人に一箱分けてもらいました"
+skip_checks = [{code="subtitle_gap_too_short",reason="原画74.641/74.675秒の連続切替。"}]
+[[operations]]
+op = "edit"
+segment_id = "1-s32"
+start = 76.944
+end = 77.611
+ja = "ちょうどそろそろ"
+skip_checks = [{code="subtitle_gap_too_short",reason="原画76.910/76.944秒の連続切替。"}]
+[[operations]]
+op = "edit"
+segment_id = "1-s33"
+start = 79.513
+end = 80.881
+ja = "ラッキー"
+skip_checks = [{code="subtitle_gap_too_short",reason="原画79.479/79.513秒の連続切替。"}]
+[[operations]]
+op = "edit"
+segment_id = "1-s34"
+start = 80.881
+end = 82.015
+ja = "タラーン"
+skip_checks = [{code="subtitle_gap_too_short",reason="原画80.847/80.881秒の連続切替。"}]
+[[operations]]
+op = "edit"
+segment_id = "1-s35"
+start = 82.015
+end = 82.783
+ja = "こちら"
+skip_checks = [{code="subtitle_gap_too_short",reason="原画81.982/82.015秒の連続切替。"}]
+[[operations]]
+op = "edit"
+segment_id = "1-s36"
+start = 83.951
+end = 86.787
+ja = "『placebo』の読み間違いなんじゃないのぉ"
+skip_checks = [{code="subtitle_gap_too_short",reason="原画83.917/83.951秒の連続切替。"}]
+[[operations]]
+op = "edit"
+segment_id = "1-s37"
+start = 86.787
+end = 88.422
+ja = "とかちょっと思っちゃいますね"
+skip_checks = [{code="subtitle_gap_too_short",reason="原画86.753/86.787秒の連続切替。"}]
+[[operations]]
+op = "edit"
+segment_id = "1-s38"
+start = 88.422
+end = 91.625
+ja = "たまたま入った薬局で\nお試しで貰ったみたいなんですけど"
+skip_checks = [{code="subtitle_gap_too_short",reason="原画88.388/88.422秒の連続切替。"}]
+[[operations]]
+op = "edit"
+segment_id = "1-s39"
+start = 91.625
+end = 93.393
+ja = "使ってみたら良かったらしくて"
+skip_checks = [{code="subtitle_gap_too_short",reason="原画91.592/91.625秒の連続切替。"}]
+[[operations]]
+op = "edit"
+segment_id = "1-s40"
+start = 93.393
+end = 96.296
+ja = "それから箱をまとめ買いしてるみたいです"
+skip_checks = [{code="subtitle_gap_too_short",reason="原画93.360/93.393秒の連続切替。"}]
+[[operations]]
+op = "edit"
+segment_id = "1-s41"
+start = 96.296
+end = 97.931
+ja = "買い占めすぎてこの間ついに"
+skip_checks = [{code="subtitle_gap_too_short",reason="原画96.263/96.296秒の連続切替。"}]
+[[operations]]
+op = "edit"
+segment_id = "1-s42"
+start = 99.600
+end = 101.440
+ja = "とかって言われたらしいです"
+reason = "画面は独立旁注「そりゃそう」。口播のみASRを保持し、原音未聴査として報告。"
+[[operations]]
+op = "edit"
+segment_id = "1-s43"
+start = 101.535
+end = 104.738
+ja = "見た目は普通に\n市販されてそうな感じがしますが"
+[[operations]]
+op = "edit"
+segment_id = "1-s44"
+start = 104.738
+end = 108.108
+ja = "さっそく中見てみますか"
+skip_checks = [{code="subtitle_gap_too_short",reason="原画104.705/104.738秒の連続切替。"}]
+[[operations]]
+op = "edit"
+segment_id = "1-s45"
+start = 108.108
+end = 110.577
+ja = "説明書入ってますね"
+skip_checks = [{code="subtitle_gap_too_short",reason="原画108.075/108.108秒の連続切替。"}]
+[[operations]]
+op = "edit"
+segment_id = "1-s47"
+start = 110.577
+end = 111.645
+ja = "えーと"
+skip_checks = [{code="subtitle_gap_too_short",reason="原画110.544/110.577秒の連続切替。"}]
+[[operations]]
+op = "edit"
+segment_id = "1-s49"
+start = 111.645
+end = 113.480
+ja = "うんうんうん"
+skip_checks = [{code="subtitle_gap_too_short",reason="原画111.612/111.645秒の連続切替。"}]
+[[operations]]
+op = "edit"
+segment_id = "1-s54"
+start = 114.748
+end = 116.283
+ja = "ピントが合わない"
+skip_checks = [{code="subtitle_gap_too_short",reason="原画114.715/114.748秒の連続切替。"}]
+[[operations]]
+op = "edit"
+segment_id = "1-s55"
+start = 116.283
+end = 117.050
+ja = "ていうかそもそも"
+skip_checks = [{code="subtitle_gap_too_short",reason="原画116.249/116.283秒の連続切替。"}]
+[[operations]]
+op = "edit"
+segment_id = "1-s56"
+start = 119.086
+end = 121.154
+ja = "説明書が読めない"
+skip_checks = [{code="subtitle_gap_too_short",reason="原画119.052/119.086秒の連続切替。"}]
+[[operations]]
+op = "edit"
+segment_id = "1-s57"
+start = 121.154
+end = 122.556
+ja = "裏は"
+skip_checks = [{code="subtitle_gap_too_short",reason="原画121.121/121.154秒の連続切替。"}]
+[[operations]]
+op = "edit"
+segment_id = "1-s58"
+start = 122.556
+end = 123.724
+ja = "うーん"
+skip_checks = [{code="subtitle_gap_too_short",reason="原画122.522/122.556秒の連続切替。"}]
+[[operations]]
+op = "edit"
+segment_id = "1-s60"
+start = 123.724
+end = 125.392
+ja = "外国語で書いてあって"
+skip_checks = [{code="subtitle_gap_too_short",reason="原画123.690/123.724秒の連続切替。"}]
+[[operations]]
+op = "edit"
+segment_id = "1-s61"
+start = 127.394
+end = 127.995
+ja = "アチャ"
+skip_checks = [{code="subtitle_gap_too_short",reason="原画127.361/127.394秒の連続切替。"}]
+[[operations]]
+op = "edit"
+segment_id = "1-s62"
+start = 127.995
+end = 128.862
+ja = "LINE"
+skip_checks = [{code="subtitle_gap_too_short",reason="原画127.961/127.995秒の連続切替。"}]
+[[operations]]
+op = "edit"
+segment_id = "1-s63"
+start = 128.862
+end = 129.596
+ja = "スミマセン"
+skip_checks = [{code="subtitle_gap_too_short",reason="原画128.829/128.862秒の連続切替。"}]
+[[operations]]
+op = "edit"
+segment_id = "1-s64"
+start = 130.564
+end = 131.698
+ja = "あーなんか"
+skip_checks = [{code="subtitle_gap_too_short",reason="原画130.530/130.564秒の連続切替。"}]
+[[operations]]
+op = "edit"
+segment_id = "1-s65"
+start = 131.698
+end = 135.168
+ja = "あのお薬分けてくれた友人からなんですけど"
+skip_checks = [{code="subtitle_gap_too_short",reason="原画131.665/131.698秒の連続切替。"}]
+[[operations]]
+op = "edit"
+segment_id = "1-s68"
+start = 135.168
+end = 137.971
+ja = "どうやらあの薬局が見つからないみたいで"
+skip_checks = [{code="subtitle_gap_too_short",reason="原画135.135/135.168秒の連続切替。"}]
+
+[[operations]]
+op = "insert"
+segment_id = "a001"
+start = 5.472
+end = 6.440
+speaker = "speaker_0"
+ja = "知ってますか"
+[[operations]]
+op = "edit"
+segment_id = "a001"
+skip_checks = [{code="subtitle_gap_too_short",reason="原画5.439/5.472秒の連続切替。"}]
+[[operations]]
+op = "insert"
+segment_id = "a002"
+start = 11.979
+end = 13.814
+speaker = "speaker_0"
+ja = "こっそり教えてくれたんですけど"
+[[operations]]
+op = "edit"
+segment_id = "a002"
+skip_checks = [{code="subtitle_gap_too_short",reason="原画11.945/11.979秒の連続切替。"}]
+[[operations]]
+op = "insert"
+segment_id = "a003"
+start = 21.655
+end = 22.956
+speaker = "speaker_0"
+ja = "あれよあれよで今なんか"
+[[operations]]
+op = "edit"
+segment_id = "a003"
+skip_checks = [{code="subtitle_gap_too_short",reason="原画21.622/21.655秒の連続切替。"}]
+[[operations]]
+op = "insert"
+segment_id = "a004"
+start = 24.157
+end = 25.392
+speaker = "speaker_0"
+ja = "とかしてるみたいです"
+[[operations]]
+op = "edit"
+segment_id = "a004"
+skip_checks = [{code="subtitle_gap_too_short",reason="原画24.124/24.157秒の連続切替。"}]
+[[operations]]
+op = "insert"
+segment_id = "a005"
+start = 26.560
+end = 28.262
+speaker = "speaker_0"
+ja = "今度ボーナスが入るらしいので"
+[[operations]]
+op = "edit"
+segment_id = "a005"
+skip_checks = [{code="subtitle_gap_too_short",reason="原画26.527/26.560秒の連続切替。"}]
+[[operations]]
+op = "insert"
+segment_id = "a006"
+start = 31.732
+end = 33.333
+speaker = "speaker_0"
+ja = "奢ってもらわないと"
+[[operations]]
+op = "edit"
+segment_id = "a006"
+skip_checks = [{code="subtitle_gap_too_short",reason="原画31.698/31.732秒の連続切替。"}]
+[[operations]]
+op = "insert"
+segment_id = "a007"
+start = 53.153
+end = 54.388
+speaker = "speaker_0"
+ja = "らしいです"
+[[operations]]
+op = "edit"
+segment_id = "a007"
+skip_checks = [{code="subtitle_gap_too_short",reason="原画53.120/53.153秒で横スクロールから通常字幕へ切替。"}]
+[[operations]]
+op = "insert"
+segment_id = "a008"
+start = 58.492
+end = 59.259
+speaker = "speaker_0"
+ja = "みたいです"
+[[operations]]
+op = "edit"
+segment_id = "a008"
+skip_checks = [{code="subtitle_gap_too_short",reason="原画58.458/58.492秒の連続切替。"}]
+[[operations]]
+op = "insert"
+segment_id = "a009"
+start = 60.761
+end = 61.995
+speaker = "speaker_0"
+ja = "なんでもかんでもすぎる"
+[[operations]]
+op = "edit"
+segment_id = "a009"
+skip_checks = [{code="subtitle_gap_too_short",reason="原画60.727/60.761秒の連続切替。"}]
+[[operations]]
+op = "insert"
+segment_id = "a010"
+start = 63.130
+end = 65.165
+speaker = "speaker_0"
+ja = "ちょっと気になっちゃいますよね"
+[[operations]]
+op = "edit"
+segment_id = "a010"
+skip_checks = [{code="subtitle_gap_too_short",reason="原画63.096/63.130秒の連続切替。"}]
+[[operations]]
+op = "insert"
+segment_id = "a011"
+start = 77.611
+end = 79.513
+speaker = "speaker_0"
+ja = "買いに行こうと思っていたらしくて"
+[[operations]]
+op = "edit"
+segment_id = "a011"
+skip_checks = [{code="subtitle_gap_too_short",reason="原画77.578/77.611秒の連続切替。"}]
+[[operations]]
+op = "insert"
+segment_id = "a012"
+start = 82.783
+end = 83.951
+speaker = "speaker_0"
+ja = "praesumo"
+[[operations]]
+op = "edit"
+segment_id = "a012"
+skip_checks = [{code="subtitle_gap_too_short",reason="原画82.749/82.783秒の連続切替。小文字の商品名字幕を保持。"}]
+[[operations]]
+op = "insert"
+segment_id = "a013"
+start = 97.931
+end = 99.466
+speaker = "speaker_0"
+ja = "「あこれで最後ですよ」"
+[[operations]]
+op = "edit"
+segment_id = "a013"
+skip_checks = [{code="subtitle_gap_too_short",reason="原画97.898/97.931秒の連続切替。"}]
+[[operations]]
+op = "insert"
+segment_id = "a014"
+start = 113.480
+end = 114.748
+speaker = "speaker_0"
+ja = "うーん"
+[[operations]]
+op = "edit"
+segment_id = "a014"
+skip_checks = [{code="subtitle_gap_too_short",reason="原画113.447/113.480秒の連続切替。"}]
+[[operations]]
+op = "insert"
+segment_id = "a015"
+start = 117.050
+end = 119.086
+speaker = "speaker_0"
+ja = "普段お薬とかあんまり飲まないせいで"
+[[operations]]
+op = "edit"
+segment_id = "a015"
+skip_checks = [{code="subtitle_gap_too_short",reason="原画117.017/117.050秒の連続切替。"}]
+[[operations]]
+op = "insert"
+segment_id = "a016"
+start = 125.392
+end = 127.394
+speaker = "speaker_0"
+ja = "読める気がしない"
+[[operations]]
+op = "edit"
+segment_id = "a016"
+skip_checks = [{code="subtitle_gap_too_short",reason="原画125.359/125.392秒の連続切替。"}]
+[[operations]]
+op = "insert"
+segment_id = "a017"
+start = 129.596
+end = 130.564
+speaker = "speaker_0"
+ja = "通知が"
+[[operations]]
+op = "edit"
+segment_id = "a017"
+skip_checks = [{code="subtitle_gap_too_short",reason="原画129.563/129.596秒の連続切替。"}]

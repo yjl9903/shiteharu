@@ -1,0 +1,227 @@
+[Script Info]
+Title: 『幸せになれる薬』があるらしい
+ScriptType: v4.00+
+PlayResX: 1920
+PlayResY: 1080
+WrapStyle: 2
+ScaledBorderAndShadow: yes
+YCbCr Matrix: TV.709
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,MiSans,58,&H00FFFFFF,&H00FFFFFF,&H00000000,&H90000000,-1,0,0,0,100,100,0,0,1,3.5,1,2,60,60,265,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.00,0:00:01.23,Default,1-s1,0,0,0,,{\an2\fnResource Han Rounded CN Heavy\fs128\b0\fscx100.00\fscy100\fsp0\bord5.84\shad0.7\1c&HFFFFFF&\3c&H000000&\frz0\pos(960,938)}汪上好～
+Dialogue: -1,0:00:01.23,0:00:03.93,Default,1-s2,0,0,0,,{\an8\fnSource Han Serif SC Heavy\fs230\b0\fscx76.52\fscy100\fsp0\bord10.5\shad0\1c&HFFFFFF&\3c&HFFFFFF&\frz0\pos(960,-14)\blur0}好想变幸福啊～～～！
+Dialogue: 0,0:00:01.23,0:00:03.93,Default,1-s2,0,0,0,,{\an8\fnSource Han Serif SC Heavy\fs230\b0\fscx76.52\fscy100\fsp0\bord6.95\shad1.87\1c&HFFFFFF&\3c&H000000&\frz0\pos(960,-14)}好想变幸福啊～～～！
+Dialogue: 0,0:00:03.93,0:00:05.47,Default,1-s4,0,0,0,,{\an2\fnResource Han Rounded CN Heavy\fs128\b0\fscx100.00\fscy100\fsp0\bord5.84\shad0.7\1c&HFFFFFF&\3c&H000000&\frz0\pos(960,938)}大家也是吧
+Dialogue: 0,0:00:05.47,0:00:06.44,Default,a001,0,0,0,,{\an2\fnResource Han Rounded CN Heavy\fs128\b0\fscx100.00\fscy100\fsp0\bord5.84\shad0.7\1c&HFFFFFF&\3c&H000000&\frz0\pos(960,938)}你们知道吗
+Dialogue: 0,0:00:06.44,0:00:07.44,Default,1-s5,0,0,0,,{\an2\fnResource Han Rounded CN Heavy\fs128\b0\fscx100.00\fscy100\fsp0\bord5.84\shad0.7\1c&HFFFFFF&\3c&H000000&\frz0\pos(960,938)}听说这世上
+Dialogue: -1,0:00:07.44,0:00:09.44,Default,1-s6,0,0,0,,{\an8\fnSource Han Serif SC Heavy\fs238\b0\fscx82.17\fscy100\fsp0\bord11.0\shad0\1c&HFFFFFF&\3c&HFFFFFF&\frz0\pos(960,-14)\blur0}「能让人幸福的药」
+Dialogue: 0,0:00:07.44,0:00:09.44,Default,1-s6,0,0,0,,{\an8\fnSource Han Serif SC Heavy\fs238\b0\fscx82.17\fscy100\fsp0\bord7.22\shad1.87\1c&HFFFFFF&\3c&H000000&\frz0\pos(960,-14)}「能让人幸福的药」
+Dialogue: 0,0:00:09.44,0:00:10.31,Default,1-s7,0,0,0,,{\an2\fnResource Han Rounded CN Heavy\fs128\b0\fscx100.00\fscy100\fsp0\bord5.84\shad0.7\1c&HFFFFFF&\3c&H000000&\frz0\pos(960,938)}还真有这么个东西
+Dialogue: 0,0:00:10.31,0:00:11.97,Default,1-s8,0,0,0,,{\an2\fnResource Han Rounded CN Heavy\fs128\b0\fscx100.00\fscy100\fsp0\bord5.84\shad0.7\1c&HFFFFFF&\3c&H000000&\frz0\pos(960,938)}最近有个朋友发现了
+Dialogue: 0,0:00:11.97,0:00:13.81,Default,a002,0,0,0,,{\an2\fnResource Han Rounded CN Heavy\fs128\b0\fscx100.00\fscy100\fsp0\bord5.84\shad0.7\1c&HFFFFFF&\3c&H000000&\frz0\pos(960,938)}就偷偷告诉了我
+Dialogue: -1,0:00:13.81,0:00:16.01,Default,1-s9,0,0,0,,{\an8\fnSource Han Serif SC Heavy\fs176\b0\fscx100.00\fscy100\fsp0\bord8.0\shad0\1c&HFFFFFF&\3c&HFFFFFF&\frz0\pos(960,-6)\blur0}据说效果好得不得了
+Dialogue: 0,0:00:13.81,0:00:16.01,Default,1-s9,0,0,0,,{\an8\fnSource Han Serif SC Heavy\fs176\b0\fscx100.00\fscy100\fsp0\bord5.07\shad1.47\1c&HFFFFFF&\3c&H000000&\frz0\pos(960,-6)}据说效果好得不得了
+Dialogue: 0,0:00:16.01,0:00:18.71,Default,1-s10,0,0,0,,{\an8\fnResource Han Rounded CN Heavy\fs128\b0\fscx100.00\fscy100\fsp0\bord5.84\shad0.7\1c&HFFFFFF&\3c&H000000&\frz0\pos(960,0)}本来以为工作汇报搞砸了
+Dialogue: 0,0:00:16.01,0:00:18.71,Default,1-s10,0,0,0,,{\an8\fnResource Han Rounded CN Heavy\fs128\b0\fscx100.00\fscy100\fsp0\bord5.84\shad0.7\1c&HFFFFFF&\3c&H000000&\frz0\pos(960,108)}还在为这事郁闷
+Dialogue: 0,0:00:18.71,0:00:21.65,Default,1-s11,0,0,0,,{\an2\fnResource Han Rounded CN Heavy\fs126\b0\fscx99.77\fscy100\fsp0\bord5.74\shad0.7\1c&HFFFFFF&\3c&H000000&\frz0\pos(960,938)}结果又被夸「缓和了现场气氛」
+Dialogue: 0,0:00:21.65,0:00:22.95,Default,a003,0,0,0,,{\an2\fnResource Han Rounded CN Heavy\fs128\b0\fscx100.00\fscy100\fsp0\bord5.84\shad0.7\1c&HFFFFFF&\3c&H000000&\frz0\pos(960,938)}听说一转眼连
+Dialogue: -1,0:00:22.95,0:00:24.15,Default,1-s12,0,0,0,,{\an8\fnSource Han Serif SC Heavy\fs246\b0\fscx100.00\fscy100\fsp0\bord10.0\shad0\1c&HFFFFFF&\3c&HFFFFFF&\frz0\pos(960,-16)\blur0}项目负责人
+Dialogue: 0,0:00:22.95,0:00:24.15,Default,1-s12,0,0,0,,{\an8\fnSource Han Serif SC Heavy\fs246\b0\fscx100.00\fscy100\fsp0\bord6.94\shad1.96\1c&HFFFFFF&\3c&H000000&\frz0\pos(960,-16)}项目负责人
+Dialogue: 0,0:00:24.15,0:00:25.39,Default,a004,0,0,0,,{\an2\fnResource Han Rounded CN Heavy\fs128\b0\fscx100.00\fscy100\fsp0\bord5.84\shad0.7\1c&HFFFFFF&\3c&H000000&\frz0\pos(960,938)}都当上了
+Dialogue: 0,0:00:25.39,0:00:26.56,Default,1-s13,0,0,0,,{\an2\fnResource Han Rounded CN Heavy\fs128\b0\fscx100.00\fscy100\fsp0\bord5.84\shad0.7\1c&HFFFFFF&\3c&H000000&\frz0\pos(960,938)}业绩也是一路飙升
+Dialogue: -1,0:00:26.56,0:00:28.26,Default,a005,0,0,0,,{\an8\fnSource Han Serif SC Heavy\fs186\b0\fscx100.00\fscy100\fsp0\bord8.5\shad0\1c&HFFFFFF&\3c&HFFFFFF&\frz0\pos(960,-8)\blur0}听说这次还要发奖金
+Dialogue: 0,0:00:26.56,0:00:28.26,Default,a005,0,0,0,,{\an8\fnSource Han Serif SC Heavy\fs186\b0\fscx100.00\fscy100\fsp0\bord5.45\shad1.59\1c&HFFFFFF&\3c&H000000&\frz0\pos(960,-8)}听说这次还要发奖金
+Dialogue: -1,0:00:28.26,0:00:30.63,Default,1-s14,0,0,0,,{\an8\fnMa Shan Zheng\fs200\b0\fscx88.00\fscy100\fsp5\bord5.5\shad0\1c&HFFFFFF&\3c&H000000&\frz0\pos(960,5)\blur0}真期待能蹭她一顿呢～
+Dialogue: 0,0:00:28.26,0:00:30.63,Default,1-s14,0,0,0,,{\an8\fnMa Shan Zheng\fs200\b0\fscx88.00\fscy100\fsp5\bord0.6\shad1.5\1c&HFFFFFF&\3c&HFFFFFF&\frz0\pos(960,5)}真期待能蹭她一顿呢～
+Dialogue: 0,0:00:30.63,0:00:31.73,Default,1-s15,0,0,0,,{\an2\fnResource Han Rounded CN Heavy\fs128\b0\fscx100.00\fscy100\fsp0\bord5.84\shad0.7\1c&HFFFFFF&\3c&H000000&\frz0\pos(960,938)}既然都让我知道了
+Dialogue: -1,0:00:31.73,0:00:33.33,Default,a006,0,0,0,,{\an8\fnMa Shan Zheng\fs240\b0\fscx91.67\fscy100\fsp5\bord5.5\shad0\1c&HFFFFFF&\3c&H000000&\frz0\pos(960,3)\blur0}那可得请我吃顿饭
+Dialogue: 0,0:00:31.73,0:00:33.33,Default,a006,0,0,0,,{\an8\fnMa Shan Zheng\fs240\b0\fscx91.67\fscy100\fsp5\bord0.6\shad1.5\1c&HFFFFFF&\3c&HFFFFFF&\frz0\pos(960,3)}那可得请我吃顿饭
+Dialogue: 0,0:00:33.33,0:00:34.63,Default,1-s16,0,0,0,,{\an2\fnResource Han Rounded CN Heavy\fs128\b0\fscx100.00\fscy100\fsp0\bord5.84\shad0.7\1c&HFFFFFF&\3c&H000000&\frz0\pos(960,938)}还有私生活！
+Dialogue: 0,0:00:34.63,0:00:38.07,Default,1-s17,0,0,0,,{\an2\fnResource Han Rounded CN Heavy\fs112\b0\fscx98.21\fscy100\fsp0\bord5.19\shad0.55\1c&HFFFFFF&\3c&H000000&\frz0\pos(960,938)}半年前遇到心仪的人 现在已经同居
+Dialogue: -1,0:00:38.07,0:00:40.30,Default,1-s18,0,0,0,,{\an8\fnSource Han Serif SC Heavy\fs220\b0\fscx100.00\fscy100\fsp0\bord10.0\shad0\1c&HFFFFFF&\3c&HFFFFFF&\frz0\pos(960,-12)\blur0}据说都快结婚了
+Dialogue: 0,0:00:38.07,0:00:40.30,Default,1-s18,0,0,0,,{\an8\fnSource Han Serif SC Heavy\fs220\b0\fscx100.00\fscy100\fsp0\bord6.44\shad2.01\1c&HFFFFFF&\3c&H000000&\frz0\pos(960,-12)}据说都快结婚了
+Dialogue: 0,0:00:40.30,0:00:43.27,Default,1-s19,0,0,0,,{\an8\fnResource Han Rounded CN Heavy\fs128\b0\fscx100.00\fscy100\fsp0\bord5.84\shad0.7\1c&HFFFFFF&\3c&H000000&\frz0\pos(960,0)}公司宾果大会上抽中了
+Dialogue: 0,0:00:40.30,0:00:43.27,Default,1-s19,0,0,0,,{\an8\fnResource Han Rounded CN Heavy\fs128\b0\fscx100.00\fscy100\fsp0\bord5.84\shad0.7\1c&HFFFFFF&\3c&H000000&\frz0\pos(960,108)}一趟海外旅行
+Dialogue: 0,0:00:43.27,0:00:44.87,Default,1-s20,0,0,0,,{\an2\fnResource Han Rounded CN Heavy\fs128\b0\fscx100.00\fscy100\fsp0\bord5.84\shad0.7\1c&HFFFFFF&\3c&H000000&\frz0\pos(960,938)}说是过阵子就去
+Dialogue: 0,0:00:44.87,0:00:46.74,Default,1-s21,0,0,0,,{\an2\fnResource Han Rounded CN Heavy\fs168\b0\fscx100.00\fscy100\fsp0\bord7.57\shad0.96\1c&HFFFFFF&\3c&H000000&\frz0\pos(960,928)}另外怕冷的毛病也好了
+Dialogue: 0,0:00:46.74,0:00:53.15,Default,1-s22,0,0,0,,{\an7\fnSource Han Serif SC Heavy\fs400\b0\fscx100.00\fscy100\fsp0\bord7.3\shad1.6\1c&HFFFFFF&\3c&H000000&\frz0\move(480,-48,-12599,-48,0,6406)\clip(0,0,1920,355)}还有视力也变好了个子也长高了腰痛也消失了每天早上运势占卜排行榜上谁排第一血型和生日就会跟着变成那个人的
+Dialogue: 0,0:00:53.15,0:00:54.38,Default,a007,0,0,0,,{\an2\fnResource Han Rounded CN Heavy\fs128\b0\fscx100.00\fscy100\fsp0\bord5.84\shad0.7\1c&HFFFFFF&\3c&H000000&\frz0\pos(960,938)}据说是这样
+Dialogue: 1,0:00:53.15,0:00:54.38,Default,aside-human,0,0,0,,{\an8\fnSource Han Serif SC Heavy\fs350\b0\fscx100.00\fscy100\fsp0\bord9.21\shad5.53\1c&HFFFFFF&\3c&H000000&\frz0\pos(960,-20)}不做人了？
+Dialogue: 0,0:00:54.38,0:00:56.22,Default,1-s24,0,0,0,,{\an2\fnSource Han Serif SC Heavy\fs192\b0\fscx100.00\fscy100\fsp0\bord5.2\shad2.67\1c&HFFFFFF&\3c&H000000&\frz0\pos(960,924)}输血怕是会很麻烦
+Dialogue: 0,0:00:56.22,0:00:58.49,Default,1-s25,0,0,0,,{\an2\fnResource Han Rounded CN Heavy\fs138\b0\fscx100.00\fscy100\fsp0\bord6.21\shad0.83\1c&HFFFFFF&\3c&H000000&\frz0\pos(960,938)}幸运女孩可不会遇上意外！
+Dialogue: 0,0:00:58.49,0:00:59.25,Default,a008,0,0,0,,{\an2\fnResource Han Rounded CN Heavy\fs128\b0\fscx100.00\fscy100\fsp0\bord5.84\shad0.7\1c&HFFFFFF&\3c&H000000&\frz0\pos(960,938)}据说是这样
+Dialogue: 0,0:00:59.25,0:01:00.76,Default,1-s26,0,0,0,,{\an2\fnResource Han Rounded CN Heavy\fs128\b0\fscx100.00\fscy100\fsp0\bord5.84\shad0.7\1c&HFFFFFF&\3c&H000000&\frz0\pos(960,938)}不是 再怎么说
+Dialogue: -1,0:01:00.76,0:01:01.99,Default,a009,0,0,0,,{\an2\fnMa Shan Zheng\fs218\b0\fscx80.73\fscy100\fsp5\bord5.5\shad0\1c&HFFFFFF&\3c&H000000&\frz0\pos(960,908)\blur0}也不至于什么都管用吧
+Dialogue: 0,0:01:00.76,0:01:01.99,Default,a009,0,0,0,,{\an2\fnMa Shan Zheng\fs218\b0\fscx80.73\fscy100\fsp5\bord0.6\shad1.5\1c&HFFFFFF&\3c&HFFFFFF&\frz0\pos(960,908)}也不至于什么都管用吧
+Dialogue: 0,0:01:01.99,0:01:03.13,Default,1-s27,0,0,0,,{\an2\fnResource Han Rounded CN Heavy\fs128\b0\fscx100.00\fscy100\fsp0\bord5.84\shad0.7\1c&HFFFFFF&\3c&H000000&\frz0\pos(960,938)}可都说成这样了
+Dialogue: 0,0:01:03.13,0:01:05.16,Default,a010,0,0,0,,{\an2\fnResource Han Rounded CN Heavy\fs128\b0\fscx100.00\fscy100\fsp0\bord5.84\shad0.7\1c&HFFFFFF&\3c&H000000&\frz0\pos(960,938)}多少还是有点心动吧
+Dialogue: 0,0:01:05.16,0:01:06.50,Default,1-s28,0,0,0,,{\an2\fnResource Han Rounded CN Heavy\fs128\b0\fscx100.00\fscy100\fsp0\bord5.84\shad0.7\1c&HFFFFFF&\3c&H000000&\frz0\pos(960,938)}细问之下才知道
+Dialogue: 0,0:01:06.50,0:01:09.67,Default,1-s29,0,0,0,,{\an8\fnSource Han Serif SC Heavy\fs176\b0\fscx100.00\fscy100\fsp0\bord5.07\shad2.67\1c&HFFFFFF&\3c&H000000&\frz0\pos(960,-8)}这东西在普通药局
+Dialogue: 0,0:01:06.50,0:01:09.67,Default,1-s29,0,0,0,,{\an8\fnSource Han Serif SC Heavy\fs176\b0\fscx100.00\fscy100\fsp0\bord5.07\shad2.67\1c&HFFFFFF&\3c&H000000&\frz0\pos(960,152)}是买不到的
+Dialogue: 0,0:01:13.87,0:01:14.67,Default,1-s30,0,0,0,,{\an2\fnResource Han Rounded CN Heavy\fs128\b0\fscx100.00\fscy100\fsp0\bord5.84\shad0.7\1c&HFFFFFF&\3c&H000000&\frz0\pos(960,938)}于是
+Dialogue: 0,0:01:14.67,0:01:16.94,Default,1-s31,0,0,0,,{\an2\fnResource Han Rounded CN Heavy\fs174\b0\fscx100.00\fscy100\fsp0\bord7.88\shad0.95\1c&HFFFFFF&\3c&H000000&\frz0\pos(960,923)}朋友就分了我一盒
+Dialogue: 0,0:01:16.94,0:01:17.61,Default,1-s32,0,0,0,,{\an2\fnResource Han Rounded CN Heavy\fs128\b0\fscx100.00\fscy100\fsp0\bord5.84\shad0.7\1c&HFFFFFF&\3c&H000000&\frz0\pos(960,844)}正好她
+Dialogue: 0,0:01:16.94,0:01:17.61,Default,1-s32,0,0,0,,{\an2\fnResource Han Rounded CN Heavy\fs128\b0\fscx100.00\fscy100\fsp0\bord5.84\shad0.7\1c&HFFFFFF&\3c&H000000&\frz0\pos(960,944)}也想着
+Dialogue: 1,0:01:16.94,0:01:20.88,Default,line-a-01,0,0,0,,{\an7\fnMiSans\fs44\b0\fscx100.00\fscy100\fsp0\bord0\shad0\1c&H101010&\3c&HFFFFFF&\frz0\pos(190,27)}送你一盒～
+Dialogue: 1,0:01:16.94,0:01:20.88,Default,line-a-02,0,0,0,,{\an7\fnMiSans\fs48\b0\fscx100.00\fscy100\fsp0\bord0\shad0\1c&H101010&\3c&H5CF19C&\frz0\pos(1505,248)}可以吗？
+Dialogue: 1,0:01:16.94,0:01:20.88,Default,line-a-03,0,0,0,,{\an7\fnMiSans\fs56\b0\fscx100.00\fscy100\fsp0\bord0\shad0\1c&H101010&\3c&HFFFFFF&\frz0\pos(190,330)}差不多也该
+Dialogue: 1,0:01:16.94,0:01:20.88,Default,line-a-03,0,0,0,,{\an7\fnMiSans\fs56\b0\fscx100.00\fscy100\fsp0\bord0\shad0\1c&H101010&\3c&HFFFFFF&\frz0\pos(190,388)}再买些了
+Dialogue: 1,0:01:16.94,0:01:20.88,Default,line-a-04,0,0,0,,{\an7\fnMiSans\fs44\b0\fscx100.00\fscy100\fsp0\bord0\shad0\1c&H101010&\3c&HFFFFFF&\frz0\pos(190,778)}一起变幸福吧
+Dialogue: 1,0:01:16.94,0:01:20.88,Default,line-a-05,0,0,0,,{\an7\fnMiSans\fs48\b0\fscx100.00\fscy100\fsp0\bord0\shad0\1c&H101010&\3c&H5CF19C&\frz0\pos(1570,886)}告白？
+Dialogue: 0,0:01:17.61,0:01:19.51,Default,a011,0,0,0,,{\an2\fnResource Han Rounded CN Heavy\fs128\b0\fscx100.00\fscy100\fsp0\bord5.84\shad0.7\1c&HFFFFFF&\3c&H000000&\frz0\pos(960,844)}差不多该
+Dialogue: 0,0:01:17.61,0:01:19.51,Default,a011,0,0,0,,{\an2\fnResource Han Rounded CN Heavy\fs128\b0\fscx100.00\fscy100\fsp0\bord5.84\shad0.7\1c&HFFFFFF&\3c&H000000&\frz0\pos(960,944)}再去买了
+Dialogue: 0,0:01:19.51,0:01:20.88,Default,1-s33,0,0,0,,{\an2\fnSource Han Serif SC Heavy\fs150\b0\fscx100.00\fscy100\fsp0\bord4.5\shad1.3\1c&HFFFFFF&\3c&H000000&\frz0\pos(960,858)}真走运
+Dialogue: 0,0:01:20.88,0:01:22.01,Default,1-s34,0,0,0,,{\an2\fnResource Han Rounded CN Heavy\fs138\b0\fscx100.00\fscy100\fsp0\bord6.21\shad0.69\1c&HFFFFFF&\3c&H000000&\frz0\pos(960,938)}锵锵
+Dialogue: 1,0:01:20.88,0:01:28.42,Default,box-front-formula,0,0,0,,{\an8\fnMiSans\fs24\b0\fscx100.00\fscy100\fsp0\bord0.4\shad0\1c&H3F2417&\3c&HF9FBF8&\frz0\pos(130,390)}幸福感调节制剂
+Dialogue: 1,0:01:20.88,0:01:28.42,Default,box-front-formula,0,0,0,,{\an8\fnMiSans\fs24\b0\fscx100.00\fscy100\fsp0\bord0.4\shad0\1c&H3F2417&\3c&HF9FBF8&\frz0\pos(130,420)}情绪平衡配方
+Dialogue: 1,0:01:20.88,0:01:28.42,Default,box-front-indications,0,0,0,,{\an8\fnMiSans\fs24\b0\fscx100.00\fscy100\fsp0\bord0.4\shad0\1c&H3F2417&\3c&HF9FBF8&\frz0\pos(130,480)}满足感下降
+Dialogue: 1,0:01:20.88,0:01:28.42,Default,box-front-indications,0,0,0,,{\an8\fnMiSans\fs24\b0\fscx100.00\fscy100\fsp0\bord0.4\shad0\1c&H3F2417&\3c&HF9FBF8&\frz0\pos(130,510)}期待感减退
+Dialogue: 1,0:01:20.88,0:01:28.42,Default,box-front-indications,0,0,0,,{\an8\fnMiSans\fs24\b0\fscx100.00\fscy100\fsp0\bord0.4\shad0\1c&H3F2417&\3c&HF9FBF8&\frz0\pos(130,540)}对未来感到不安
+Dialogue: 1,0:01:20.88,0:01:28.42,Default,box-front-precautions,0,0,0,,{\an8\fnMiSans\fs23\b0\fscx100.00\fscy100\fsp0\bord0.4\shad0\1c&H2C2117&\3c&HF9FBF8&\frz0\pos(960,4)}使用注意事项：即使好事接连发生，也不保证会持续。服用后发生的变化，无法确定其原因。
+Dialogue: 1,0:01:20.88,0:01:28.42,Default,box-front-precautions,0,0,0,,{\an8\fnMiSans\fs23\b0\fscx100.00\fscy100\fsp0\bord0.4\shad0\1c&H2C2117&\3c&HF9FBF8&\frz0\pos(960,32)}不保证今后能够再次获得幸福感。
+Dialogue: 1,0:01:20.88,0:01:28.42,Default,box-front-precautions,0,0,0,,{\an8\fnMiSans\fs23\b0\fscx100.00\fscy100\fsp0\bord0.4\shad0\1c&H2C2117&\3c&HF9FBF8&\frz0\pos(960,60)}停用本品后，服药期间预支的幸福可能产生反作用，带来与之相当的不利后果。
+Dialogue: 1,0:01:20.88,0:01:28.42,Default,box-front-precautions,0,0,0,,{\an8\fnMiSans\fs23\b0\fscx100.00\fscy100\fsp0\bord0.4\shad0\1c&H2C2117&\3c&HF9FBF8&\frz0\pos(960,88)}不利后果发生的时间、频率、持续时间及程度因人而异，可能表现为人际关系恶化、
+Dialogue: 1,0:01:20.88,0:01:28.42,Default,box-front-precautions,0,0,0,,{\an8\fnMiSans\fs23\b0\fscx100.00\fscy100\fsp0\bord0.4\shad0\1c&H2C2117&\3c&HF9FBF8&\frz0\pos(960,116)}经济损失、意外事故，以及生活中的其他不如意。
+Dialogue: 1,0:01:20.88,0:01:28.42,Default,box-front-precautions,0,0,0,,{\an8\fnMiSans\fs23\b0\fscx100.00\fscy100\fsp0\bord0.4\shad0\1c&H2C2117&\3c&HF9FBF8&\frz0\pos(960,144)}本品只是提前支取人生中本应到来的幸福，并不会增加幸福的总量。
+Dialogue: 1,0:01:20.88,0:01:28.42,Default,box-front-title,0,0,0,,{\an8\fnMiSans\fs30\b1\fscx100.00\fscy100\fsp0\bord0.6\shad0\1c&H3F2417&\3c&HF9FBF8&\frz0\pos(130,255)}プラエスモ片
+Dialogue: 1,0:01:20.88,0:01:28.42,Default,box-front-title,0,0,0,,{\an8\fnMiSans\fs30\b1\fscx100.00\fscy100\fsp0\bord0.6\shad0\1c&H3F2417&\3c&HF9FBF8&\frz0\pos(130,291)}用于日常
+Dialogue: 1,0:01:20.88,0:01:28.42,Default,box-front-title,0,0,0,,{\an8\fnMiSans\fs30\b1\fscx100.00\fscy100\fsp0\bord0.6\shad0\1c&H3F2417&\3c&HF9FBF8&\frz0\pos(130,327)}幸福感不足
+Dialogue: 0,0:01:22.01,0:01:22.78,Default,1-s35,0,0,0,,{\an2\fnResource Han Rounded CN Heavy\fs132\b0\fscx100.00\fscy100\fsp0\bord5.91\shad0.69\1c&HFFFFFF&\3c&H000000&\frz0\pos(960,938)}就是这个
+Dialogue: 0,0:01:22.78,0:01:23.95,Default,a012,0,0,0,,{\an2\fnMiSans\fs180\b1\fscx72.00\fscy100\fsp0\bord5\shad0\1c&HFFFFFF&\3c&H000000&\frz0\pos(960,1040)\alpha&HFF&}praesumo
+Dialogue: -1,0:01:23.95,0:01:26.78,Default,1-s36,0,0,0,,{\an2\fnShiawaseFractureSC\fs136\b0\fscx100.00\fscy100\fsp0\bord10\shad0\1c&H000000&\3c&H000000&\frz0\pos(960,907)\blur7\alpha&H55&}该不会是把「placebo（安慰剂）」念错了吧
+Dialogue: 0,0:01:23.95,0:01:26.78,Default,1-s36,0,0,0,,{\an2\fnShiawaseFractureSC\fs136\b0\fscx100.00\fscy100\fsp0\bord4.2\shad0\1c&HFFFFFF&\3c&H000000&\frz0\pos(960,904)\blur0}该不会是把「placebo（安慰剂）」念错了吧
+Dialogue: 0,0:01:26.78,0:01:28.42,Default,1-s37,0,0,0,,{\an2\fnResource Han Rounded CN Heavy\fs132\b0\fscx100.00\fscy100\fsp0\bord5.91\shad0.69\1c&HFFFFFF&\3c&H000000&\frz0\pos(960,938)}我还真有点这么怀疑
+Dialogue: 0,0:01:28.42,0:01:31.62,Default,1-s38,0,0,0,,{\an8\fnResource Han Rounded CN Heavy\fs126\b0\fscx100.00\fscy100\fsp0\bord5\shad0\1c&HFFFFFF&\3c&H000000&\frz0\pos(960,16)}她好像是偶然进了家药局
+Dialogue: 0,0:01:28.42,0:01:31.62,Default,1-s38,0,0,0,,{\an8\fnResource Han Rounded CN Heavy\fs126\b0\fscx100.00\fscy100\fsp0\bord5\shad0\1c&HFFFFFF&\3c&H000000&\frz0\pos(960,118)}拿到了一份试用品
+Dialogue: 1,0:01:28.42,0:01:31.62,Default,sup-box-back-warning-b,0,0,0,,{\an7\fnMiSans\fs22\b0\fscx100.00\fscy100\fsp0\bord0.7\shad0\1c&H3B2620&\3c&HF3F6F6&\frz0\pos(1554,340)}使用注意事项
+Dialogue: 1,0:01:28.42,0:01:31.62,Default,sup-box-back-warning-b,0,0,0,,{\an7\fnMiSans\fs22\b0\fscx100.00\fscy100\fsp0\bord0.7\shad0\1c&H3B2620&\3c&HF3F6F6&\frz0\pos(1554,365)}服用本品获得的幸福感，
+Dialogue: 1,0:01:28.42,0:01:31.62,Default,sup-box-back-warning-b,0,0,0,,{\an7\fnMiSans\fs22\b0\fscx100.00\fscy100\fsp0\bord0.7\shad0\1c&H3B2620&\3c&HF3F6F6&\frz0\pos(1554,390)}可能导致今后生活中
+Dialogue: 1,0:01:28.42,0:01:31.62,Default,sup-box-back-warning-b,0,0,0,,{\an7\fnMiSans\fs22\b0\fscx100.00\fscy100\fsp0\bord0.7\shad0\1c&H3B2620&\3c&HF3F6F6&\frz0\pos(1554,415)}同类体验减少。
+Dialogue: 0,0:01:31.62,0:01:33.39,Default,1-s39,0,0,0,,{\an2\fnResource Han Rounded CN Heavy\fs124\b0\fscx100.00\fscy100\fsp0\bord5\shad0\1c&HFFFFFF&\3c&H000000&\frz0\pos(960,914)}用了觉得还不错
+Dialogue: 0,0:01:33.39,0:01:36.29,Default,1-s40,0,0,0,,{\an2\fnResource Han Rounded CN Heavy\fs122\b0\fscx100.00\fscy100\fsp0\bord5\shad0\1c&HFFFFFF&\3c&H000000&\frz0\pos(960,914)}之后就开始几盒几盒地买了
+Dialogue: 0,0:01:36.29,0:01:37.93,Default,1-s41,0,0,0,,{\an2\fnResource Han Rounded CN Heavy\fs124\b0\fscx100.00\fscy100\fsp0\bord5\shad0\1c&HFFFFFF&\3c&H000000&\frz0\pos(960,914)}买得太狠 前阵子终于
+Dialogue: -1,0:01:37.93,0:01:39.46,Default,a013,0,0,0,,{\an8\fnSource Han Serif SC Heavy\fs270\b0\fscx95.00\fscy100\fsp0\bord2\shad0\1c&H000000&\3c&H000000&\frz0\pos(962,21)\blur4\alpha&H38&}「啊这是最后一盒了」
+Dialogue: 0,0:01:37.93,0:01:39.46,Default,a013,0,0,0,,{\an8\fnSource Han Serif SC Heavy\fs270\b0\fscx95.00\fscy100\fsp0\bord1.5\shad0\1c&HFFFFFF&\3c&H000000&\frz0\pos(960,18)\blur0}「啊这是最后一盒了」
+Dialogue: 0,0:01:39.60,0:01:41.44,Default,1-s42,0,0,0,,{\an8\fnResource Han Rounded CN Heavy\fs118\b0\fscx100.00\fscy100\fsp0\bord4.5\shad0\1c&HFFFFFF&\3c&H000000&\frz0\pos(960,20)}据说人家都这么跟她说了
+Dialogue: 0,0:01:39.93,0:01:41.53,Default,sup-aside-of-course-b,0,0,0,,{\an2\fnGenkaimincho\fs300\b0\fscx100.00\fscy100\fsp0\bord7\shad0\1c&H000000&\3c&H000000&\frz0\pos(962,796)\fad(300,0)\blur10\alpha&H18&}那可不嘛
+Dialogue: 1,0:01:39.93,0:01:41.53,Default,sup-aside-of-course-b,0,0,0,,{\an2\fnGenkaimincho\fs300\b0\fscx100.00\fscy100\fsp0\bord0\shad0\1c&HFFFFFF&\3c&H000000&\frz0\pos(960,790)\fad(300,0)\blur0}那可不嘛
+Dialogue: 0,0:01:41.53,0:01:44.73,Default,1-s43,0,0,0,,{\an8\fnResource Han Rounded CN Heavy\fs114\b0\fscx100.00\fscy100\fsp0\bord5\shad0\1c&HFFFFFF&\3c&H000000&\frz0\pos(960,16)}看起来倒像是
+Dialogue: 0,0:01:41.53,0:01:44.73,Default,1-s43,0,0,0,,{\an8\fnResource Han Rounded CN Heavy\fs114\b0\fscx100.00\fscy100\fsp0\bord5\shad0\1c&HFFFFFF&\3c&H000000&\frz0\pos(960,112)}市面上能买到的药
+Dialogue: 0,0:01:44.73,0:01:48.10,Default,1-s44,0,0,0,,{\an2\fnResource Han Rounded CN Heavy\fs124\b0\fscx100.00\fscy100\fsp0\bord5\shad0\1c&HFFFFFF&\3c&H000000&\frz0\pos(960,914)}那就赶紧打开看看吧
+Dialogue: 0,0:01:48.10,0:01:50.57,Default,1-s45,0,0,0,,{\an2\fnResource Han Rounded CN Heavy\fs120\b0\fscx100.00\fscy100\fsp0\bord5\shad0\1c&HFFFFFF&\3c&H000000&\frz0\pos(960,914)}里面有说明书呢
+Dialogue: 0,0:01:50.57,0:01:51.64,Default,1-s47,0,0,0,,{\an2\fnResource Han Rounded CN Heavy\fs154\b0\fscx100.00\fscy100\fsp0\bord5\shad0\1c&HFFFFFF&\3c&H000000&\frz0\pos(960,900)}我看看
+Dialogue: 0,0:01:51.64,0:01:53.48,Default,1-s49,0,0,0,,{\an2\fnResource Han Rounded CN Heavy\fs108\b0\fscx100.00\fscy100\fsp0\bord4.5\shad0\1c&HFFFFFF&\3c&H000000&\frz0\pos(960,914)}嗯嗯嗯
+Dialogue: 0,0:01:53.48,0:01:54.74,Default,a014,0,0,0,,{\an2\fnResource Han Rounded CN Heavy\fs110\b0\fscx100.00\fscy100\fsp0\bord5\shad0\1c&HFFFFFF&\3c&H000000&\frz0\pos(960,914)}嗯——
+Dialogue: -1,0:01:54.74,0:01:56.28,Default,1-s54,0,0,0,,{\an8\fnSource Han Serif SC Heavy\fs340\b0\fscx100.00\fscy100\fsp0\bord11\shad0\1c&H000000&\3c&H000000&\frz0\pos(962,18)\blur13\alpha&H18&}对不上焦
+Dialogue: 0,0:01:54.74,0:01:56.28,Default,1-s54,0,0,0,,{\an8\fnSource Han Serif SC Heavy\fs340\b0\fscx100.00\fscy100\fsp0\bord3\shad0\1c&HFFFFFF&\3c&H000000&\frz0\pos(960,12)\blur0}对不上焦
+Dialogue: 0,0:01:56.28,0:01:57.05,Default,1-s55,0,0,0,,{\an2\fnResource Han Rounded CN Heavy\fs120\b0\fscx100.00\fscy100\fsp0\bord5\shad0\1c&HFFFFFF&\3c&H000000&\frz0\pos(960,914)}而且说起来
+Dialogue: 0,0:01:57.05,0:01:59.08,Default,a015,0,0,0,,{\an2\fnResource Han Rounded CN Heavy\fs120\b0\fscx100.00\fscy100\fsp0\bord5\shad0\1c&HFFFFFF&\3c&H000000&\frz0\pos(960,914)}我平时也不怎么吃药
+Dialogue: -1,0:01:59.08,0:02:01.15,Default,1-s56,0,0,0,,{\an8\fnSource Han Serif SC Heavy\fs320\b0\fscx100.00\fscy100\fsp0\bord12\shad0\1c&H000000&\3c&H000000&\frz0\pos(962,18)\blur14\alpha&H18&}看不懂说明书
+Dialogue: 0,0:01:59.08,0:02:01.15,Default,1-s56,0,0,0,,{\an8\fnSource Han Serif SC Heavy\fs320\b0\fscx100.00\fscy100\fsp0\bord3\shad0\1c&HFFFFFF&\3c&H000000&\frz0\pos(960,12)\blur0}看不懂说明书
+Dialogue: 0,0:02:01.15,0:02:02.55,Default,1-s57,0,0,0,,{\an2\fnResource Han Rounded CN Heavy\fs112\b0\fscx100.00\fscy100\fsp0\bord5\shad0\1c&HFFFFFF&\3c&H000000&\frz0\pos(960,914)}背面呢
+Dialogue: 0,0:02:02.55,0:02:03.72,Default,1-s58,0,0,0,,{\an2\fnResource Han Rounded CN Heavy\fs122\b0\fscx100.00\fscy100\fsp0\bord5\shad0\1c&HFFFFFF&\3c&H000000&\frz0\pos(960,914)}嗯——
+Dialogue: 0,0:02:03.72,0:02:05.39,Default,1-s60,0,0,0,,{\an2\fnResource Han Rounded CN Heavy\fs120\b0\fscx100.00\fscy100\fsp0\bord5\shad0\1c&HFFFFFF&\3c&H000000&\frz0\pos(960,914)}写的都是外语
+Dialogue: -1,0:02:05.39,0:02:07.39,Default,a016,0,0,0,,{\an8\fnSource Han Serif SC Heavy\fs420\b0\fscx100.00\fscy100\fsp0\bord14\shad0\1c&H000000&\3c&H000000&\frz0\pos(962,19)\blur17\alpha&H18&}完全看不懂
+Dialogue: 0,0:02:05.39,0:02:07.39,Default,a016,0,0,0,,{\an8\fnSource Han Serif SC Heavy\fs420\b0\fscx100.00\fscy100\fsp0\bord3\shad0\1c&HFFFFFF&\3c&H000000&\frz0\pos(960,12)\blur0}完全看不懂
+Dialogue: -1,0:02:07.39,0:02:07.99,Default,1-s61,0,0,0,,{\an2\fnZCOOL KuaiLe\fs100\b0\fscx100.00\fscy100\fsp0\bord5.6\shad0\1c&HFFFFFF&\3c&H000000&\frz0\pos(960,914)\blur0}哎呀
+Dialogue: 0,0:02:07.39,0:02:07.99,Default,1-s61,0,0,0,,{\an2\fnZCOOL KuaiLe\fs100\b0\fscx100.00\fscy100\fsp0\bord1.6\shad0\1c&HFFFFFF&\3c&HFFFFFF&\frz0\pos(960,914)}哎呀
+Dialogue: 0,0:02:08.86,0:02:09.59,Default,1-s63,0,0,0,,{\an2\fnZCOOL KuaiLe\fs110\b0\fscx100.00\fscy100\fsp0\bord4\shad0\1c&HFFFFFF&\3c&H000000&\frz0\pos(960,914)}不好意思
+Dialogue: 0,0:02:09.59,0:02:10.56,Default,a017,0,0,0,,{\an2\fnResource Han Rounded CN Heavy\fs120\b0\fscx100.00\fscy100\fsp0\bord5\shad0\1c&HFFFFFF&\3c&H000000&\frz0\pos(960,914)}来消息了
+Dialogue: 0,0:02:10.56,0:02:11.69,Default,1-s64,0,0,0,,{\an2\fnResource Han Rounded CN Heavy\fs122\b0\fscx100.00\fscy100\fsp0\bord5\shad0\1c&HFFFFFF&\3c&H000000&\frz0\pos(960,914)}啊好像是
+Dialogue: 0,0:02:11.69,0:02:15.16,Default,1-s65,0,0,0,,{\an2\fnResource Han Rounded CN Heavy\fs118\b0\fscx100.00\fscy100\fsp0\bord5\shad0\1c&HFFFFFF&\3c&H000000&\frz0\pos(960,914)}给我分药的那个朋友发来的
+Dialogue: 0,0:02:15.16,0:02:17.97,Default,1-s68,0,0,0,,{\an8\fnResource Han Rounded CN Heavy\fs110\b0\fscx100.00\fscy100\fsp0\bord5\shad0\1c&HFFFFFF&\3c&H000000&\frz0\pos(960,12)}好像是找不到那家药局了
+Dialogue: 1,0:02:15.16,0:02:19.40,Default,sup-line-b-01,0,0,0,,{\an7\fnMiSans\fs58\b0\fscx100.00\fscy100\fsp0\bord0.7\shad0\1c&H2A2017&\3c&HFFFFFF&\frz0\pos(115,148)}之前买那种药的药局啊
+Dialogue: 1,0:02:15.16,0:02:19.40,Default,sup-line-b-02,0,0,0,,{\an7\fnMiSans\fs58\b0\fscx100.00\fscy100\fsp0\bord0.7\shad0\1c&H2A2017&\3c&HFFFFFF&\frz0\pos(115,392)}好像整家店都消失了
+Dialogue: 1,0:02:15.16,0:02:19.40,Default,sup-line-b-03,0,0,0,,{\an7\fnMiSans\fs58\b0\fscx100.00\fscy100\fsp0\bord0.7\shad0\1c&H2A2017&\3c&HFFFFFF&\frz0\pos(115,735)}什么情况？
+Dialogue: 0,0:02:17.97,0:02:19.40,Default,1-s69,0,0,0,,{\an8\fnResource Han Rounded CN Heavy\fs110\b0\fscx100.00\fscy100\fsp0\bord5\shad0\1c&HFFFFFF&\3c&H000000&\frz0\pos(960,12)}明明前不久还在
+Dialogue: 0,0:02:19.40,0:02:21.24,Default,b001,0,0,0,,{\an2\fnResource Han Rounded CN Heavy\fs136\b0\fscx100.00\fscy100\fsp0\bord3\shad0\1c&HFFFFFF&\3c&H000000&\frz0\pos(960,910)}却突然连店都消失了
+Dialogue: 0,0:02:21.24,0:02:22.67,Default,1-s70,0,0,0,,{\an2\fnResource Han Rounded CN Heavy\fs142\b0\fscx100.00\fscy100\fsp0\bord3.5\shad0\1c&HFFFFFF&\3c&H000000&\frz0\pos(960,914)}听说是这么回事
+Dialogue: 0,0:02:21.24,0:02:22.67,Default,sup-aside-sagiya-b,0,0,0,,{\an8\fnSource Han Serif SC Heavy\fs280\b0\fscx100.00\fscy100\fsp0\bord16\shad0\1c&H000000&\3c&H000000&\frz0\pos(960,129)\blur12\alpha&H28&}骗子开的店？
+Dialogue: 1,0:02:21.24,0:02:22.67,Default,sup-aside-sagiya-b,0,0,0,,{\an8\fnSource Han Serif SC Heavy\fs280\b0\fscx100.00\fscy100\fsp0\bord8\shad0\1c&HFFFFFF&\3c&H000000&\frz0\pos(960,125)\blur0}骗子开的店？
+Dialogue: 0,0:02:22.67,0:02:25.14,Default,1-s71,0,0,0,,{\an2\fnResource Han Rounded CN Heavy\fs122\b0\fscx100.00\fscy100\fsp0\bord5\shad0\1c&HFFFFFF&\3c&H000000&\frz0\pos(960,914)}就这么凭空消失了？
+Dialogue: 0,0:02:25.14,0:02:28.51,Default,1-s72,0,0,0,,{\an2\fnSource Han Serif SC Heavy\fs150\b0\fscx100.00\fscy100\fsp0\bord6\shad0\1c&HFFFFFF&\3c&H000000&\frz0\pos(960,910)\fad(0,900)}又不是智齿！
+Dialogue: 0,0:02:28.58,0:02:33.45,Default,1-s73,0,0,0,,{\an2\fnSource Han Serif SC Heavy\fs160\b0\fscx100.00\fscy100\fsp0\bord1.8\shad0\1c&HFFFFFF&\3c&H000000&\frz0\pos(960,910)\fad(0,1500)}又不是《三只小猪》里的老大！
+Dialogue: 0,0:02:33.85,0:02:35.32,Default,1-s75,0,0,0,,{\an1\fnSource Han Serif SC Heavy\fs230\b0\fscx88.00\fscy112\fsp0\bord2.5\shad0.5\1c&HFFFFFF&\3c&H000000&\frz0\pos(-22,806)\clip(43,593,55,780)\t(0,1468,\clip(43,593,899,780))}《飞屋环游记》
+Dialogue: 0,0:02:40.06,0:02:42.56,Default,1-s76,0,0,0,,{\an2\fnResource Han Rounded CN Heavy\fs124\b0\fscx100.00\fscy100\fsp0\bord5\shad0\1c&HFFFFFF&\3c&H000000&\frz0\pos(960,914)}于是我去找了一趟
+Dialogue: 0,0:02:42.56,0:02:44.33,Default,1-s77,0,0,0,,{\an2\fnResource Han Rounded CN Heavy\fs124\b0\fscx100.00\fscy100\fsp0\bord5\shad0\1c&HFFFFFF&\3c&H000000&\frz0\pos(960,914)}听说原来就在这附近
+Dialogue: 0,0:02:44.33,0:02:46.50,Default,1-s78,0,0,0,,{\an2\fnResource Han Rounded CN Heavy\fs124\b0\fscx100.00\fscy100\fsp0\bord5\shad0\1c&HFFFFFF&\3c&H000000&\frz0\pos(960,914)}但完全没找到呢
+Dialogue: 0,0:02:46.50,0:02:49.90,Default,b002,0,0,0,,{\an2\fnMiSans\fs64\b0\fscx100.00\fscy100\fsp0\bord1.5\shad0.8\1c&HFFFFFF&\3c&H000000&\frz0\pos(960,954)}啊 这个我不清楚
+Dialogue: 0,0:02:49.90,0:02:51.47,Default,b003,0,0,0,,{\an2\fnMiSans\fs64\b0\fscx100.00\fscy100\fsp0\bord1.5\shad0.8\1c&HFFFFFF&\3c&H000000&\frz0\pos(960,954)}什么 新开的店？
+Dialogue: 0,0:02:51.47,0:02:52.73,Default,b004,0,0,0,,{\an2\fnMiSans\fs64\b0\fscx100.00\fscy100\fsp0\bord1.5\shad0.8\1c&HFFFFFF&\3c&H000000&\frz0\pos(960,954)}没听说过呢
+Dialogue: 0,0:02:52.73,0:02:54.10,Default,b005,0,0,0,,{\an2\fnMiSans\fs64\b0\fscx100.00\fscy100\fsp0\bord1.5\shad0.8\1c&HFFFFFF&\3c&H000000&\frz0\pos(960,954)}你说这一带？
+Dialogue: 0,0:02:54.10,0:02:55.60,Default,b006,0,0,0,,{\an2\fnMiSans Light\fs64\b0\fscx100.00\fscy100\fsp0\bord0.8\shad0.6\1c&HD5D5D5&\3c&H000000&\frz0\pos(960,954)}是这个药…
+Dialogue: 0,0:02:55.60,0:02:59.78,Default,b007,0,0,0,,{\an2\fnMiSans\fs64\b0\fscx100.00\fscy100\fsp0\bord1.5\shad0.8\1c&HFFFFFF&\3c&H000000&\frz0\pos(960,954)}好像…没见过
+Dialogue: 0,0:02:59.78,0:03:01.31,Default,1-s79,0,0,0,,{\an2\fnResource Han Rounded CN Heavy\fs124\b0\fscx100.00\fscy100\fsp0\bord5\shad0\1c&HFFFFFF&\3c&H000000&\frz0\pos(960,914)}结果还是没找到
+Dialogue: 0,0:03:01.31,0:03:03.25,Default,1-s80,0,0,0,,{\an2\fnResource Han Rounded CN Heavy\fs124\b0\fscx100.00\fscy100\fsp0\bord5\shad0\1c&HFFFFFF&\3c&H000000&\frz0\pos(960,914)}一无所获呢
+Dialogue: 0,0:03:03.25,0:03:04.05,Default,1-s81,0,0,0,,{\an2\fnResource Han Rounded CN Heavy\fs124\b0\fscx100.00\fscy100\fsp0\bord5\shad0\1c&HFFFFFF&\3c&H000000&\frz0\pos(960,914)}不过呢
+Dialogue: 0,0:03:04.05,0:03:05.71,Default,1-s82,0,0,0,,{\an2\fnResource Han Rounded CN Heavy\fs120\b0\fscx100.00\fscy100\fsp0\bord5\shad0\1c&HFFFFFF&\3c&H000000&\frz0\pos(960,914)}回来的路上倒是找到家不错的店
+Dialogue: 0,0:03:05.71,0:03:07.68,Default,b008,0,0,0,,{\an2\fnResource Han Rounded CN Heavy\fs124\b0\fscx100.00\fscy100\fsp0\bord5\shad0\1c&HFFFFFF&\3c&H000000&\frz0\pos(960,914)}也算没白跑 回家咯
+Dialogue: 0,0:03:07.68,0:03:08.62,Default,1-s83,0,0,0,,{\an2\fnResource Han Rounded CN Heavy\fs124\b0\fscx100.00\fscy100\fsp0\bord5\shad0\1c&HFFFFFF&\3c&H000000&\frz0\pos(960,923)}我回来了（好快）
+Dialogue: 0,0:03:08.62,0:03:09.42,Default,1-s84,0,0,0,,{\an2\fnResource Han Rounded CN Heavy\fs124\b0\fscx100.00\fscy100\fsp0\bord5\shad0\1c&HFFFFFF&\3c&H000000&\frz0\pos(960,923)}那个
+Dialogue: 0,0:03:09.42,0:03:11.79,Default,1-s85,0,0,0,,{\an2\fnResource Han Rounded CN Heavy\fs124\b0\fscx100.00\fscy100\fsp0\bord5\shad0\1c&HFFFFFF&\3c&H000000&\frz0\pos(960,924)}店最后还是没找到
+Dialogue: 1,0:03:09.42,0:03:11.39,Default,c-line-c02,0,0,0,,{\an7\fnMiSans\fs48\b0\fscx100.00\fscy100\fsp0\bord0\shad0\1c&H111111&\3c&HFFFFFF&\frz0\move(1280,184,1280,-107,0,1968)\clip(100,20,1820,940)}地方找对了吗？
+Dialogue: 1,0:03:09.42,0:03:12.59,Default,c-line-c03,0,0,0,,{\an7\fnMiSans\fs44\b0\fscx100.00\fscy100\fsp0\bord0\shad0\1c&H111111&\3c&HFFFFFF&\frz0\move(395,365,395,-104,0,3169)\clip(100,20,1820,940)}找对了
+Dialogue: 1,0:03:09.42,0:03:13.86,Default,c-line-c04,0,0,0,,{\an7\fnMiSans\fs44\b0\fscx100.00\fscy100\fsp0\bord0\shad0\1c&H111111&\3c&HFFFFFF&\frz0\move(395,554,395,-103,0,4437)\clip(100,20,1820,940)}果然没有啊
+Dialogue: 1,0:03:09.42,0:03:14.82,Default,c-line-c05,0,0,0,,{\an7\fnMiSans\fs40\b0\fscx100.00\fscy100\fsp0\bord0\shad0\1c&H111111&\3c&HFFFFFF&\frz0\move(395,732,395,-68,0,5405)\clip(100,20,1820,940)\t(5338,5339,\alpha&HBB&)}哎 这下麻烦了
+Dialogue: 1,0:03:09.42,0:03:16.22,Default,c-line-c06,0,0,0,,{\an7\fnMiSans\fs40\b0\fscx100.00\fscy100\fsp0\bord0\shad0\1c&H111111&\3c&HFFFFFF&\frz0\move(390,908,390,-99,0,6806)\clip(100,20,1820,940)\alpha&HFF&\t(277,278,\alpha&H00&)\t(5338,5339,\alpha&HBB&)\t(6673,6674,\alpha&H00&)}那也没办法
+Dialogue: -1,0:03:11.79,0:03:13.82,Default,1-s86,0,0,0,,{\an2\fnSource Han Serif SC Heavy\fs165\b0\fscx100.00\fscy100\fsp0\bord4\shad0\1c&H000000&\3c&H000000&\frz0\pos(960,898)\blur7\alpha&H70&}药也差不多不管用了
+Dialogue: 0,0:03:11.79,0:03:13.82,Default,1-s86,0,0,0,,{\an2\fnSource Han Serif SC Heavy\fs165\b0\fscx100.00\fscy100\fsp0\bord4\shad0\1c&HFFFFFF&\3c&H000000&\frz0\pos(960,895)\blur0}药也差不多不管用了
+Dialogue: 1,0:03:12.99,0:03:17.06,Default,c-line-c08,0,0,0,,{\an7\fnMiSans\fs40\b0\fscx100.00\fscy100\fsp0\bord0\shad0\1c&H111111&\3c&HFFFFFF&\frz0\move(395,812,395,209,0,4071)\clip(100,20,1820,940)\t(1768,1769,\alpha&HBB&)\t(3103,3104,\alpha&H00&)}好！
+Dialogue: -1,0:03:13.82,0:03:14.76,Default,b009,0,0,0,,{\an2\fnSource Han Serif SC Heavy\fs155\b0\fscx100.00\fscy100\fsp0\bord3\shad0\1c&H000000&\3c&H000000&\frz0\pos(960,917)\blur6\alpha&H70&}那就算了～
+Dialogue: 0,0:03:13.82,0:03:14.76,Default,b009,0,0,0,,{\an2\fnSource Han Serif SC Heavy\fs155\b0\fscx100.00\fscy100\fsp0\bord4\shad0\1c&HFFFFFF&\3c&H000000&\frz0\pos(960,914)\blur0}那就算了～
+Dialogue: 0,0:03:14.76,0:03:16.09,Default,b010,0,0,0,,{\an2\fnResource Han Rounded CN Heavy\fs124\b0\fscx100.00\fscy100\fsp0\bord5\shad0\1c&HFFFFFF&\3c&H000000&\frz0\pos(960,923)}好像是这么想的
+Dialogue: 0,0:03:16.09,0:03:17.09,Default,1-s87,0,0,0,,{\an2\fnResource Han Rounded CN Heavy\fs124\b0\fscx100.00\fscy100\fsp0\bord5\shad0\1c&HFFFFFF&\3c&H000000&\frz0\pos(960,923)}可怎么突然
+Dialogue: 1,0:03:16.09,0:03:17.06,Default,c-line-c07,0,0,0,,{\an7\fnMiSans\fs40\b0\fscx100.00\fscy100\fsp0\bord0\shad0\1c&H111111&\3c&HFFFFFF&\frz0\move(745,99,745,-44,0,968)\clip(100,20,1820,940)}你给的药还没用，下次还你吧
+Dialogue: 1,0:03:16.09,0:03:17.06,Default,c-line-c11,0,0,0,,{\an7\fnMiSans\fs40\b0\fscx100.00\fscy100\fsp0\bord0\shad0\1c&H111111&\3c&HFFFFFF&\frz0\move(1610,981,1610,838,0,968)\clip(1430,20,1750,920)}好
+Dialogue: 1,0:03:17.06,0:03:18.23,Default,c-line-d01,0,0,0,,{\an7\fnMiSans\fs48\b0\fscx100.00\fscy100\fsp0\bord0\shad0\1c&H111111&\3c&HFFFFFF&\frz0\move(165,80,155,65,0,2335)\t(0,2335,\fscy96)}药局和药妆店有什么区别？
+Dialogue: 1,0:03:17.06,0:03:18.23,Default,c-line-d02,0,0,0,,{\an7\fnMiSans\fs44\b0\fscx100.00\fscy100\fsp0\bord0\shad0\1c&H111111&\3c&HFFFFFF&\frz0\move(745,257,750,250,0,1167)\t(0,1167,\fscy98)}没找到那种药，倒是冒出一家神秘店铺
+Dialogue: 1,0:03:17.06,0:03:18.23,Default,c-line-d03,0,0,0,,{\an7\fnMiSans\fs40\b0\fscx100.00\fscy100\fsp0\bord0\shad0\1c&H111111&\3c&HFFFFFF&\frz0\move(745,499,750,492,0,1167)\t(0,1167,\fscy98)}有种药一半是温柔，那全是温柔的就是汽水糖？
+Dialogue: 1,0:03:17.06,0:03:18.23,Default,c-line-d04,0,0,0,,{\an7\fnMiSans\fs44\b0\fscx100.00\fscy100\fsp0\bord0\shad0\1c&H111111&\3c&HFFFFFF&\frz0\move(1380,744,1385,730,0,2335)\t(0,2335,\fscy96)}喂——（笑）
+Dialogue: 0,0:03:17.09,0:03:19.39,Default,1-s88,0,0,0,,{\an2\fnResource Han Rounded CN Heavy\fs124\b0\fscx100.00\fscy100\fsp0\bord5\shad0\1c&HFFFFFF&\3c&H000000&\frz0\pos(960,923)}连消息都不回了
+Dialogue: 0,0:03:18.23,0:03:19.39,Default,c-aside-senryoku,0,0,0,,{\an2\fnSource Han Serif SC Heavy\fs330\b0\fscx100.00\fscy100\fsp0\bord5\shad0\1c&H000000&\3c&H000000&\frz0\pos(1000,369)\blur12\alpha&H50&}被踢出局
+Dialogue: 1,0:03:18.23,0:03:19.39,Default,c-aside-senryoku,0,0,0,,{\an2\fnSource Han Serif SC Heavy\fs330\b0\fscx100.00\fscy100\fsp0\bord5\shad0\1c&HFFFFFF&\3c&H000000&\frz0\pos(1000,365)\blur0}被踢出局
+Dialogue: 0,0:03:19.39,0:03:21.56,Default,1-s89,0,0,0,,{\an2\fnSource Han Serif SC Heavy\fs155\b0\fscx87.34\fscy100\fsp0\bord8\shad0\1c&HFFFFFF&\3c&H000000&\frz0\pos(960,892)}幸福感爆棚 日子过得太充实
+Dialogue: 0,0:03:21.56,0:03:23.53,Default,1-s91,0,0,0,,{\an2\fnResource Han Rounded CN Heavy\fs124\b0\fscx100.00\fscy100\fsp0\bord5\shad0\1c&HFFFFFF&\3c&H000000&\frz0\pos(960,923)}就联系不上人了
+Dialogue: 0,0:03:23.53,0:03:24.93,Default,b011,0,0,0,,{\an2\fnResource Han Rounded CN Heavy\fs156\b0\fscx100.00\fscy100\fsp0\bord5\shad0\1c&HFFFFFF&\3c&H000000&\frz0\pos(960,902)}也有这种情况吧～
+Dialogue: 0,0:03:24.93,0:03:27.64,Default,1-s92,0,0,0,,{\an8\fnResource Han Rounded CN Heavy\fs124\b0\fscx100.00\fscy100\fsp0\bord5\shad0\1c&HFFFFFF&\3c&H000000&\frz0\pos(960,-4)}啊 不过出国旅行
+Dialogue: 0,0:03:24.93,0:03:27.64,Default,1-s92,0,0,0,,{\an8\fnResource Han Rounded CN Heavy\fs124\b0\fscx100.00\fscy100\fsp0\bord5\shad0\1c&HFFFFFF&\3c&H000000&\frz0\pos(960,100)}好像是去不成了
+Dialogue: 0,0:03:27.64,0:03:30.14,Default,1-s93,0,0,0,,{\an2\fnResource Han Rounded CN Heavy\fs124\b0\fscx100.00\fscy100\fsp0\bord5\shad0\1c&HFFFFFF&\3c&H000000&\frz0\pos(960,924)}好像是飞机没能起飞
+Dialogue: 0,0:03:30.14,0:03:32.37,Default,1-s94,0,0,0,,{\an8\fnLXGW WenKai\fs170\b0\fscx100.00\fscy100\fsp0\bord2\shad0\1c&HFFFFFF&\3c&H000000&\frz0\pos(960,-6)}也会有这种事嘛
+Dialogue: 0,0:03:37.05,0:03:38.11,Default,1-s95,0,0,0,,{\an2\fnResource Han Rounded CN Heavy\fs124\b0\fscx100.00\fscy100\fsp0\bord5\shad0\1c&HFFFFFF&\3c&H000000&\frz0\pos(960,923)}说说最新进展
+Dialogue: 0,0:03:38.11,0:03:41.22,Default,1-s96,0,0,0,,{\an8\fnResource Han Rounded CN Heavy\fs124\b0\fscx100.00\fscy100\fsp0\bord5\shad0\1c&HFFFFFF&\3c&H000000&\frz0\pos(960,-4)}那之后好几个星期
+Dialogue: 0,0:03:38.11,0:03:41.22,Default,1-s96,0,0,0,,{\an8\fnResource Han Rounded CN Heavy\fs124\b0\fscx100.00\fscy100\fsp0\bord5\shad0\1c&HFFFFFF&\3c&H000000&\frz0\pos(960,100)}一直都联系不上人
+Dialogue: 0,0:03:41.22,0:03:43.75,Default,1-s97,0,0,0,,{\an2\fnResource Han Rounded CN Heavy\fs124\b0\fscx100.00\fscy100\fsp0\bord5\shad0\1c&HFFFFFF&\3c&H000000&\frz0\pos(960,924)}总算慢慢弄清情况了
+Dialogue: 0,0:03:43.75,0:03:47.62,Default,1-s99,0,0,0,,{\an8\fnResource Han Rounded CN Heavy\fs124\b0\fscx100.00\fscy100\fsp0\bord5\shad0\1c&HFFFFFF&\3c&H000000&\frz0\pos(960,-4)}好像是工作上出了大岔子
+Dialogue: 0,0:03:43.75,0:03:47.62,Default,1-s99,0,0,0,,{\an8\fnResource Han Rounded CN Heavy\fs124\b0\fscx100.00\fscy100\fsp0\bord5\shad0\1c&HFFFFFF&\3c&H000000&\frz0\pos(960,100)}连项目都得叫停了
+Dialogue: 0,0:03:47.62,0:03:49.49,Default,1-s100,0,0,0,,{\an2\fnResource Han Rounded CN Heavy\fs126\b0\fscx100.00\fscy100\fsp0\bord5\shad0\1c&HFFFFFF&\3c&H000000&\frz0\pos(960,923)}还辞了工作
+Dialogue: 0,0:03:49.49,0:03:50.46,Default,b012,0,0,0,,{\an8\fnResource Han Rounded CN Heavy\fs124\b0\fscx100.00\fscy100\fsp0\bord5\shad0\1c&HFFFFFF&\3c&H000000&\frz0\pos(960,-4)}飞机也出了问题
+Dialogue: 0,0:03:49.49,0:03:50.46,Default,b012,0,0,0,,{\an8\fnResource Han Rounded CN Heavy\fs124\b0\fscx100.00\fscy100\fsp0\bord5\shad0\1c&HFFFFFF&\3c&H000000&\frz0\pos(960,100)}还和恋人分手了
+Dialogue: 0,0:03:50.46,0:03:53.36,Default,1-s101,0,0,0,,{\an2\fnResource Han Rounded CN Heavy\fs124\b0\fscx100.00\fscy100\fsp0\bord5\shad0\1c&HFFFFFF&\3c&H000000&\frz0\pos(960,924)}现在暂时回老家住了
+Dialogue: -1,0:03:53.36,0:03:55.33,Default,1-s102,0,0,0,,{\an2\fnSource Han Serif SC Heavy\fs160\b0\fscx100.00\fscy100\fsp0\bord3\shad0\1c&H000000&\3c&H000000&\frz0\pos(960,898)\blur7\alpha&H70&}还从楼梯上摔下来骨折了
+Dialogue: 0,0:03:53.36,0:03:55.33,Default,1-s102,0,0,0,,{\an2\fnSource Han Serif SC Heavy\fs160\b0\fscx100.00\fscy100\fsp0\bord4\shad0\1c&HFFFFFF&\3c&H000000&\frz0\pos(960,895)\blur0}还从楼梯上摔下来骨折了
+Dialogue: -1,0:03:55.33,0:03:57.13,Default,1-s103,0,0,0,,{\an2\fnSource Han Serif SC Heavy\fs170\b0\fscx100.00\fscy100\fsp0\bord3\shad0\1c&H000000&\3c&H000000&\frz0\pos(960,898)\blur7\alpha&H70&}还差点被诬陷了
+Dialogue: 0,0:03:55.33,0:03:57.13,Default,1-s103,0,0,0,,{\an2\fnSource Han Serif SC Heavy\fs170\b0\fscx100.00\fscy100\fsp0\bord4\shad0\1c&HFFFFFF&\3c&H000000&\frz0\pos(960,895)\blur0}还差点被诬陷了
+Dialogue: 0,0:03:57.13,0:03:59.50,Default,b013,0,0,0,,{\an2\fnResource Han Rounded CN Heavy\fs130\b0\fscx100.00\fscy100\fsp0\bord5\shad0\1c&HFFFFFF&\3c&H000000&\frz0\pos(960,920)}看来遇上了不少糟心事
+Dialogue: 0,0:03:59.50,0:04:00.07,Default,1-s104,0,0,0,,{\an2\fnResource Han Rounded CN Heavy\fs124\b0\fscx100.00\fscy100\fsp0\bord5\shad0\1c&HFFFFFF&\3c&H000000&\frz0\pos(960,924)}哎呀
+Dialogue: -2,0:04:00.07,0:04:01.60,Default,1-s105,0,0,0,,{\an8\fnMa Shan Zheng\fs300\b0\fscx130.00\fscy100\fsp8\bord12\shad0\1c&H000000&\3c&H000000&\frz0\pos(960,-7)\blur10\alpha&H60&}大起大落
+Dialogue: -1,0:04:00.07,0:04:01.60,Default,1-s105,0,0,0,,{\an8\fnMa Shan Zheng\fs300\b0\fscx130.00\fscy100\fsp8\bord7\shad0\1c&HFFFFFF&\3c&H000000&\frz0\pos(960,-10)\blur0}大起大落
+Dialogue: 0,0:04:00.07,0:04:01.60,Default,1-s105,0,0,0,,{\an8\fnMa Shan Zheng\fs300\b0\fscx130.00\fscy100\fsp8\bord0.8\shad0\1c&HFFFFFF&\3c&HFFFFFF&\frz0\pos(960,-10)\blur0}大起大落
+Dialogue: 0,0:04:01.60,0:04:03.21,Default,1-s108,0,0,0,,{\an2\fnResource Han Rounded CN Heavy\fs126\b0\fscx100.00\fscy100\fsp0\bord5\shad0\1c&HFFFFFF&\3c&H000000&\frz0\pos(960,923)}明明之前还一帆风顺
+Dialogue: -1,0:04:03.21,0:04:06.04,Default,1-s109,0,0,0,,{\an8\fnSongti SC\fs130\b0\fscx85.00\fscy120\fsp0\bord10\shad0\1c&H000000&\3c&H000000&\frz0\pos(960,28)\blur8\alpha&H30&}人生还真是说不准啊
+Dialogue: 0,0:04:03.21,0:04:06.04,Default,1-s109,0,0,0,,{\an8\fnSongti SC\fs130\b0\fscx85.00\fscy120\fsp0\bord6\shad0\1c&HFFFFFF&\3c&H000000&\frz0\pos(960,25)\blur0}人生还真是说不准啊
+Dialogue: 0,0:04:06.04,0:04:07.64,Default,1-s110,0,0,0,,{\an2\fnResource Han Rounded CN Heavy\fs124\b0\fscx100.00\fscy100\fsp0\bord5\shad0\1c&HFFFFFF&\3c&H000000&\frz0\pos(960,923)}啊 说件不相干的事
+Dialogue: 0,0:04:07.64,0:04:10.05,Default,1-s111,0,0,0,,{\an2\fnResource Han Rounded CN Heavy\fs124\b0\fscx100.00\fscy100\fsp0\bord5\shad0\1c&HFFFFFF&\3c&H000000&\frz0\pos(960,923)}说起来 我最近也净遇上好事
+Dialogue: 0,0:04:10.05,0:04:11.75,Default,1-s112,0,0,0,,{\an2\fnSource Han Serif SC Heavy\fs170\b0\fscx100.00\fscy100\fsp0\bord4\shad0\1c&HFFFFFF&\3c&H000000&\frz0\pos(960,890)}状态可好了
+Dialogue: 0,0:04:11.75,0:04:12.88,Default,1-s113,0,0,0,,{\an2\fnResource Han Rounded CN Heavy\fs124\b0\fscx100.00\fscy100\fsp0\bord5\shad0\1c&HFFFFFF&\3c&H000000&\frz0\pos(960,923)}哎呀 果然还是
+Dialogue: 0,0:04:12.88,0:04:15.32,Default,b014,0,0,0,,{\an2\fnSource Han Serif SC Heavy\fs180\b0\fscx100.00\fscy100\fsp0\bord3\shad0\1c&HFFFFFF&\3c&H000000&\frz0\pos(960,890)}多亏平时做了好事
+Dialogue: 0,0:04:15.32,0:04:17.32,Default,b015,0,0,0,,{\an2\fnResource Han Rounded CN Heavy\fs126\b0\fscx100.00\fscy100\fsp0\bord5\shad0\1c&HFFFFFF&\3c&H000000&\frz0\pos(960,923)}毕竟都是日积月累的
+Dialogue: 0,0:04:17.32,0:04:18.15,Default,1-s114,0,0,0,,{\an2\fnResource Han Rounded CN Heavy\fs124\b0\fscx100.00\fscy100\fsp0\bord5\shad0\1c&HFFFFFF&\3c&H000000&\frz0\pos(960,923)}好了～
+Dialogue: 0,0:04:18.15,0:04:20.36,Default,1-s115,0,0,0,,{\an2\fnResource Han Rounded CN Heavy\fs124\b0\fscx100.00\fscy100\fsp0\bord5\shad0\1c&HFFFFFF&\3c&H000000&\frz0\pos(960,923)}啊 今天吃完就没了
+Dialogue: 0,0:04:20.92,0:04:21.72,Default,1-s117,0,0,0,,{\an2\fnResource Han Rounded CN Heavy\fs104\b0\fscx100.00\fscy100\fsp0\bord0\shad0\1c&HFFFFFF&\3c&H000000&\frz0\pos(960,1000)}得去买了
+Dialogue: 1,0:04:22.72,0:04:25.79,Default,c-fiction-disclaimer,0,0,0,,{\an7\fnMiSans\fs40\b0\fscx100.00\fscy100\fsp0\bord0\shad0\1c&H565656&\3c&H000000&\frz0\pos(20,915)\fad(500,467)}※本作品纯属虚构。
+Dialogue: 1,0:04:22.72,0:04:25.79,Default,c-fiction-disclaimer,0,0,0,,{\an7\fnMiSans\fs40\b0\fscx100.00\fscy100\fsp0\bord0\shad0\1c&H565656&\3c&H000000&\frz0\pos(20,959)\fad(500,467)}作品中出现的人物、团体、商品、药物等均为虚构，与现实中的人、事、物概无关联。

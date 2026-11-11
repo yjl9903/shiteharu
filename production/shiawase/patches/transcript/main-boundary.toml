@@ -1,0 +1,7 @@
+created_by = "main"
+summary = "跨批137.971秒源画直接切换；不新增留白。"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s69"
+skip_checks = [{code="subtitle_gap_too_short",reason="137.938仍为上一源句，137.971切为本句；两批合并保留原画连续切换。"}]

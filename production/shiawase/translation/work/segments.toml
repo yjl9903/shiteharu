@@ -1,0 +1,1617 @@
+version = 1
+
+[source]
+kind = "translation"
+generated_at = "2026-11-10T16:33:00.307Z"
+
+[[segments]]
+id = "1-s1"
+start = 0
+end = 1.235
+speaker = "speaker_0"
+ja = "ばんわんこ～"
+zh = "汪上好～"
+
+[[segments]]
+id = "1-s2"
+start = 1.235
+end = 3.937
+speaker = "speaker_0"
+ja = "しあわせになりた～～～い！"
+zh = "好想变幸福啊～～～！"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "原画1.201/1.235秒で連続切替を確認。人工的な空白を挿入しない。"
+
+[[segments]]
+id = "1-s4"
+start = 3.937
+end = 5.472
+speaker = "speaker_0"
+ja = "ですよね、みなさん"
+zh = "大家也是吧"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "原画3.904/3.937秒で連続切替を確認。"
+
+[[segments.skip_checks]]
+code = "ja_common_punctuation"
+reason = "原画の「ですよね、みなさん」を保持。"
+
+[[segments]]
+id = "a001"
+start = 5.472
+end = 6.44
+speaker = "speaker_0"
+ja = "知ってますか"
+zh = "你们知道吗"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "原画5.439/5.472秒の連続切替。"
+
+[[segments]]
+id = "1-s5"
+start = 6.44
+end = 7.441
+speaker = "speaker_0"
+ja = "どうやら巷には"
+zh = "听说这世上"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "原画6.406/6.440秒の連続切替。"
+
+[[segments]]
+id = "1-s6"
+start = 7.441
+end = 9.443
+speaker = "speaker_0"
+ja = "「幸せになれる薬」"
+zh = "「能让人幸福的药」"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "原画7.407/7.441秒の連続切替。"
+
+[[segments]]
+id = "1-s7"
+start = 9.443
+end = 10.311
+speaker = "speaker_0"
+ja = "あるらしいんですよ"
+zh = "还真有呢"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "原画9.409/9.443秒の連続切替。"
+
+[[segments]]
+id = "1-s8"
+start = 10.311
+end = 11.979
+speaker = "speaker_0"
+ja = "最近友人が見つけたらしくて"
+zh = "最近有个朋友发现了"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "原画10.277/10.311秒の連続切替。"
+
+[[segments]]
+id = "a002"
+start = 11.979
+end = 13.814
+speaker = "speaker_0"
+ja = "こっそり教えてくれたんですけど"
+zh = "就偷偷告诉了我"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "原画11.945/11.979秒の連続切替。"
+
+[[segments]]
+id = "1-s9"
+start = 13.814
+end = 16.016
+speaker = "speaker_0"
+ja = "これがめちゃくちゃいいらしい"
+zh = "据说效果好得不得了"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "原画13.780/13.814秒の連続切替。"
+
+[[segments]]
+id = "1-s10"
+start = 16.016
+end = 18.719
+speaker = "speaker_0"
+ja = "仕事で「失敗した」って\n落ち込んでたプレゼンが"
+zh = "本来以为工作汇报搞砸了\n还在为这事郁闷"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "原画15.983/16.016秒の連続切替。"
+
+[[segments.skip_checks]]
+code = "ja_line_break_can_merge_soft"
+reason = "原画はこの位置で二行表示。原画の分行を保持。"
+
+[[segments]]
+id = "1-s11"
+start = 18.719
+end = 21.655
+speaker = "speaker_0"
+ja = "「場の空気を和ませた」とかって再評価されて"
+zh = "结果又被夸「缓和了现场气氛」"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "原画18.685/18.719秒の連続切替。"
+
+[[segments]]
+id = "a003"
+start = 21.655
+end = 22.956
+speaker = "speaker_0"
+ja = "あれよあれよで今なんか"
+zh = "一转眼居然连"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "原画21.622/21.655秒の連続切替。"
+
+[[segments]]
+id = "1-s12"
+start = 22.956
+end = 24.157
+speaker = "speaker_0"
+ja = "プロジェクトリーダー"
+zh = "项目负责人"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "原画22.923/22.956秒の連続切替。"
+
+[[segments]]
+id = "a004"
+start = 24.157
+end = 25.392
+speaker = "speaker_0"
+ja = "とかしてるみたいです"
+zh = "都当上了"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "原画24.124/24.157秒の連続切替。"
+
+[[segments]]
+id = "1-s13"
+start = 25.392
+end = 26.56
+speaker = "speaker_0"
+ja = "業績もブチ上げで"
+zh = "业绩也是一路飙升"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "原画25.359/25.392秒の連続切替。"
+
+[[segments]]
+id = "a005"
+start = 26.56
+end = 28.262
+speaker = "speaker_0"
+ja = "今度ボーナスが入るらしいので"
+zh = "听说这次还要发奖金"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "原画26.527/26.560秒の連続切替。"
+
+[[segments]]
+id = "1-s14"
+start = 28.262
+end = 30.631
+speaker = "speaker_0"
+ja = "たかるのが楽しみですね～"
+zh = "真期待能蹭她一顿呢～"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "原画28.228/28.262秒の連続切替。"
+
+[[segments]]
+id = "1-s15"
+start = 30.631
+end = 31.732
+speaker = "speaker_0"
+ja = "知ってしまったからには"
+zh = "既然都让我知道了"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "原画30.597/30.631秒の連続切替。"
+
+[[segments]]
+id = "a006"
+start = 31.732
+end = 33.333
+speaker = "speaker_0"
+ja = "奢ってもらわないと"
+zh = "那可得请我吃顿饭"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "原画31.698/31.732秒の連続切替。"
+
+[[segments]]
+id = "1-s16"
+start = 33.333
+end = 34.635
+speaker = "speaker_0"
+ja = "さらに私生活！"
+zh = "生活上也是！"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "原画33.300/33.333秒の連続切替。"
+
+[[segments]]
+id = "1-s17"
+start = 34.635
+end = 38.071
+speaker = "speaker_0"
+ja = "半年くらい前にいい人が現れてから今同棲中で"
+zh = "半年前遇到个不错的人 现在都同居了"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "原画34.601/34.635秒の連続切替。"
+
+[[segments]]
+id = "1-s18"
+start = 38.071
+end = 40.307
+speaker = "speaker_0"
+ja = "もう結婚目前なんだとか"
+zh = "据说都快结婚了"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "原画38.038/38.071秒の連続切替。"
+
+[[segments]]
+id = "1-s19"
+start = 40.307
+end = 43.277
+speaker = "speaker_0"
+ja = "で今度社内のビンゴ大会で\n当たった海外旅行"
+zh = "公司宾果游戏抽中的\n那趟出国旅行"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "原画40.274/40.307秒の連続切替。"
+
+[[segments.skip_checks]]
+code = "ja_line_break_can_merge_soft"
+reason = "原画はこの位置で二行表示。原画の分行を保持。"
+
+[[segments.skip_checks]]
+code = "zh_line_break_can_merge_soft"
+reason = "已对照原画两行；中文对应公司宾果大会与海外旅行的原画分行，不合并。"
+
+[[segments]]
+id = "1-s20"
+start = 43.277
+end = 44.878
+speaker = "speaker_0"
+ja = "行くらしいですよ"
+zh = "说是过阵子就去"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "原画43.243/43.277秒の連続切替。"
+
+[[segments]]
+id = "1-s21"
+start = 44.878
+end = 46.747
+speaker = "speaker_0"
+ja = "あとは冷え性が治ったりとか"
+zh = "另外怕冷的毛病也好了"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "原画44.845/44.878秒の連続切替。"
+
+[[segments]]
+id = "1-s22"
+start = 46.747
+end = 53.153
+speaker = "speaker_0"
+ja = "あと視力も上がって背も伸びて腰痛が消えて毎日朝の運勢占いランキング一位に合わせて血液型と誕生日が変わる"
+zh = "还有视力也变好了个子也长高了腰痛也消失了每天早上运势占卜排行榜上谁排第一血型和生日就会跟着变成那个人的"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "原画46.713/46.747秒で横スクロール開始。"
+
+[[segments.skip_checks]]
+code = "ja_line_hard_limit"
+reason = "原画の一続きの巨大横スクロール全文。静的字幕の字数制限で分割しない。"
+
+[[segments.skip_checks]]
+code = "zh_line_hard_limit"
+reason = "原画为一口气堆叠的巨大单行横滚，中文保留整句及横滚长度，不按静态行长拆散。"
+
+[[segments]]
+id = "a007"
+start = 53.153
+end = 54.388
+speaker = "speaker_0"
+ja = "らしいです"
+zh = "据说是这样"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "原画53.120/53.153秒で横スクロールから通常字幕へ切替。"
+
+[[segments]]
+id = "1-s24"
+start = 54.388
+end = 56.223
+speaker = "speaker_0"
+ja = "輸血とか大変そうですが"
+zh = "输血怕是会很麻烦"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "原画54.354/54.388秒の連続切替。"
+
+[[segments]]
+id = "1-s25"
+start = 56.223
+end = 58.492
+speaker = "speaker_0"
+ja = "ラッキーガールに事故など起こらない！"
+zh = "幸运女孩可不会遇上意外！"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "原画56.189/56.223秒の連続切替。"
+
+[[segments]]
+id = "a008"
+start = 58.492
+end = 59.259
+speaker = "speaker_0"
+ja = "みたいです"
+zh = "据说是这样"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "原画58.458/58.492秒の連続切替。"
+
+[[segments]]
+id = "1-s26"
+start = 59.259
+end = 60.761
+speaker = "speaker_0"
+ja = "いやまあさすがに"
+zh = "不是 再怎么说"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "原画59.226/59.259秒の連続切替。"
+
+[[segments]]
+id = "a009"
+start = 60.761
+end = 61.995
+speaker = "speaker_0"
+ja = "なんでもかんでもすぎる"
+zh = "也不至于什么都管用吧"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "原画60.727/60.761秒の連続切替。"
+
+[[segments]]
+id = "1-s27"
+start = 61.995
+end = 63.13
+speaker = "speaker_0"
+ja = "でもここまで言われると"
+zh = "可都说成这样了"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "原画61.962/61.995秒の連続切替。"
+
+[[segments]]
+id = "a010"
+start = 63.13
+end = 65.165
+speaker = "speaker_0"
+ja = "ちょっと気になっちゃいますよね"
+zh = "多少还是有点好奇吧"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "原画63.096/63.130秒の連続切替。"
+
+[[segments]]
+id = "1-s28"
+start = 65.165
+end = 66.5
+speaker = "speaker_0"
+ja = "詳細を聞いたらどうやら"
+zh = "细问之下才知道"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "原画65.132/65.165秒の連続切替。"
+
+[[segments]]
+id = "1-s29"
+start = 66.5
+end = 69.67
+speaker = "speaker_0"
+ja = "普通の薬局では\n手に入らない代物なんだとか"
+zh = "这东西在普通药店\n是买不到的"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "原画66.466/66.500秒の連続切替。"
+
+[[segments.skip_checks]]
+code = "ja_line_break_can_merge_soft"
+reason = "原画はこの位置で二行表示。原画の分行を保持。"
+
+[[segments.skip_checks]]
+code = "zh_line_break_can_merge_soft"
+reason = "已对照原画两行；中文分别对应普通药店与无法买到的源画分行。"
+
+[[segments]]
+id = "1-s30"
+start = 73.874
+end = 74.675
+speaker = "speaker_0"
+ja = "ということで"
+zh = "于是"
+
+[[segments]]
+id = "1-s31"
+start = 74.675
+end = 76.944
+speaker = "speaker_0"
+ja = "友人に一箱分けてもらいました"
+zh = "朋友就分了我一盒"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "原画74.641/74.675秒の連続切替。"
+
+[[segments]]
+id = "1-s32"
+start = 76.944
+end = 77.611
+speaker = "speaker_0"
+ja = "ちょうどそろそろ"
+zh = "正好她也想着"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "原画76.910/76.944秒の連続切替。"
+
+[[segments]]
+id = "a011"
+start = 77.611
+end = 79.513
+speaker = "speaker_0"
+ja = "買いに行こうと思っていたらしくて"
+zh = "差不多该再去买了"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "原画77.578/77.611秒の連続切替。"
+
+[[segments]]
+id = "1-s33"
+start = 79.513
+end = 80.881
+speaker = "speaker_0"
+ja = "ラッキー"
+zh = "真走运"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "原画79.479/79.513秒の連続切替。"
+
+[[segments]]
+id = "1-s34"
+start = 80.881
+end = 82.015
+speaker = "speaker_0"
+ja = "タラーン"
+zh = "锵锵"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "原画80.847/80.881秒の連続切替。"
+
+[[segments]]
+id = "1-s35"
+start = 82.015
+end = 82.783
+speaker = "speaker_0"
+ja = "こちら"
+zh = "就是这个"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "原画81.982/82.015秒の連続切替。"
+
+[[segments]]
+id = "a012"
+start = 82.783
+end = 83.951
+speaker = "speaker_0"
+ja = "praesumo"
+zh = "praesumo"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "原画82.749/82.783秒の連続切替。小文字の商品名字幕を保持。"
+
+[[segments]]
+id = "1-s36"
+start = 83.951
+end = 86.787
+speaker = "speaker_0"
+ja = "『placebo』の読み間違いなんじゃないのぉ"
+zh = "该不会是把「placebo（安慰剂）」念错了吧"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "原画83.917/83.951秒の連続切替。"
+
+[[segments]]
+id = "1-s37"
+start = 86.787
+end = 88.422
+speaker = "speaker_0"
+ja = "とかちょっと思っちゃいますね"
+zh = "我还真有点这么怀疑"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "原画86.753/86.787秒の連続切替。"
+
+[[segments]]
+id = "1-s38"
+start = 88.422
+end = 91.625
+speaker = "speaker_0"
+ja = "たまたま入った薬局で\nお試しで貰ったみたいなんですけど"
+zh = "她好像是碰巧进了家药店\n人家送了点试用装"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "原画88.388/88.422秒の連続切替。"
+
+[[segments]]
+id = "1-s39"
+start = 91.625
+end = 93.393
+speaker = "speaker_0"
+ja = "使ってみたら良かったらしくて"
+zh = "吃了觉得还不错"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "原画91.592/91.625秒の連続切替。"
+
+[[segments]]
+id = "1-s40"
+start = 93.393
+end = 96.296
+speaker = "speaker_0"
+ja = "それから箱をまとめ買いしてるみたいです"
+zh = "之后就开始几盒几盒地买了"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "原画93.360/93.393秒の連続切替。"
+
+[[segments]]
+id = "1-s41"
+start = 96.296
+end = 97.931
+speaker = "speaker_0"
+ja = "買い占めすぎてこの間ついに"
+zh = "买得太狠 前阵子终于"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "原画96.263/96.296秒の連続切替。"
+
+[[segments]]
+id = "a013"
+start = 97.931
+end = 99.466
+speaker = "speaker_0"
+ja = "「あこれで最後ですよ」"
+zh = "「啊这是最后一盒了」"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "原画97.898/97.931秒の連続切替。"
+
+[[segments]]
+id = "1-s42"
+start = 99.6
+end = 101.44
+speaker = "speaker_0"
+ja = "とかって言われたらしいです"
+zh = "据说人家都这么跟她说了"
+
+[[segments]]
+id = "1-s43"
+start = 101.535
+end = 104.738
+speaker = "speaker_0"
+ja = "見た目は普通に\n市販されてそうな感じがしますが"
+zh = "看起来倒像是\n市面上能买到的药"
+
+[[segments.skip_checks]]
+code = "zh_line_break_can_merge_soft"
+reason = "已对照原画两行；中文对应外观与市售药品的原画分行，不合并。"
+
+[[segments]]
+id = "1-s44"
+start = 104.738
+end = 108.108
+speaker = "speaker_0"
+ja = "さっそく中見てみますか"
+zh = "那就赶紧打开看看吧"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "原画104.705/104.738秒の連続切替。"
+
+[[segments]]
+id = "1-s45"
+start = 108.108
+end = 110.577
+speaker = "speaker_0"
+ja = "説明書入ってますね"
+zh = "里面有说明书呢"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "原画108.075/108.108秒の連続切替。"
+
+[[segments]]
+id = "1-s47"
+start = 110.577
+end = 111.645
+speaker = "speaker_0"
+ja = "えーと"
+zh = "我看看"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "原画110.544/110.577秒の連続切替。"
+
+[[segments]]
+id = "1-s49"
+start = 111.645
+end = 113.48
+speaker = "speaker_0"
+ja = "うんうんうん"
+zh = "嗯嗯嗯"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "原画111.612/111.645秒の連続切替。"
+
+[[segments]]
+id = "a014"
+start = 113.48
+end = 114.748
+speaker = "speaker_0"
+ja = "うーん"
+zh = "嗯——"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "原画113.447/113.480秒の連続切替。"
+
+[[segments]]
+id = "1-s54"
+start = 114.748
+end = 116.283
+speaker = "speaker_0"
+ja = "ピントが合わない"
+zh = "对不上焦"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "原画114.715/114.748秒の連続切替。"
+
+[[segments]]
+id = "1-s55"
+start = 116.283
+end = 117.05
+speaker = "speaker_0"
+ja = "ていうかそもそも"
+zh = "再说了"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "原画116.249/116.283秒の連続切替。"
+
+[[segments]]
+id = "a015"
+start = 117.05
+end = 119.086
+speaker = "speaker_0"
+ja = "普段お薬とかあんまり飲まないせいで"
+zh = "我平时就不怎么吃药"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "原画117.017/117.050秒の連続切替。"
+
+[[segments]]
+id = "1-s56"
+start = 119.086
+end = 121.154
+speaker = "speaker_0"
+ja = "説明書が読めない"
+zh = "看不懂说明书"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "原画119.052/119.086秒の連続切替。"
+
+[[segments]]
+id = "1-s57"
+start = 121.154
+end = 122.556
+speaker = "speaker_0"
+ja = "裏は"
+zh = "背面呢"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "原画121.121/121.154秒の連続切替。"
+
+[[segments]]
+id = "1-s58"
+start = 122.556
+end = 123.724
+speaker = "speaker_0"
+ja = "うーん"
+zh = "嗯——"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "原画122.522/122.556秒の連続切替。"
+
+[[segments]]
+id = "1-s60"
+start = 123.724
+end = 125.392
+speaker = "speaker_0"
+ja = "外国語で書いてあって"
+zh = "写的都是外语"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "原画123.690/123.724秒の連続切替。"
+
+[[segments]]
+id = "a016"
+start = 125.392
+end = 127.394
+speaker = "speaker_0"
+ja = "読める気がしない"
+zh = "完全看不懂"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "原画125.359/125.392秒の連続切替。"
+
+[[segments]]
+id = "1-s61"
+start = 127.394
+end = 127.995
+speaker = "speaker_0"
+ja = "アチャ"
+zh = "哎呀"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "原画127.361/127.394秒の連続切替。"
+
+[[segments]]
+id = "1-s62"
+start = 127.995
+end = 128.862
+speaker = "speaker_0"
+ja = "LINE"
+zh = "LINE"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "原画127.961/127.995秒の連続切替。"
+
+[[segments]]
+id = "1-s63"
+start = 128.862
+end = 129.596
+speaker = "speaker_0"
+ja = "スミマセン"
+zh = "不好意思"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "原画128.829/128.862秒の連続切替。"
+
+[[segments]]
+id = "a017"
+start = 129.596
+end = 130.564
+speaker = "speaker_0"
+ja = "通知が"
+zh = "来消息了"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "原画129.563/129.596秒の連続切替。"
+
+[[segments]]
+id = "1-s64"
+start = 130.564
+end = 131.698
+speaker = "speaker_0"
+ja = "あーなんか"
+zh = "啊 好像是"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "原画130.530/130.564秒の連続切替。"
+
+[[segments]]
+id = "1-s65"
+start = 131.698
+end = 135.168
+speaker = "speaker_0"
+ja = "あのお薬分けてくれた友人からなんですけど"
+zh = "给我药的那个朋友发来的"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "原画131.665/131.698秒の連続切替。"
+
+[[segments]]
+id = "1-s68"
+start = 135.168
+end = 137.971
+speaker = "speaker_0"
+ja = "どうやらあの薬局が見つからないみたいで"
+zh = "她好像找不到那家药店了"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "原画135.135/135.168秒の連続切替。"
+
+[[segments]]
+id = "1-s69"
+start = 137.971
+end = 139.406
+speaker = "speaker_0"
+ja = "つい最近まであったのに"
+zh = "明明前不久还在"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "137.938仍为上一源句，137.971切为本句；两批合并保留原画连续切换。"
+
+[[segments]]
+id = "b001"
+start = 139.406
+end = 141.241
+speaker = "speaker_0"
+ja = "店舗ごと急になくなっちゃった"
+zh = "却突然连店都消失了"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "139.373旧句、139.406新句；原画连续切换。"
+
+[[segments]]
+id = "1-s70"
+start = 141.241
+end = 142.676
+speaker = "speaker_0"
+ja = "らしいんですよね"
+zh = "听说是这么回事"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "141.208旧句、141.241新句；原画连续切换。"
+
+[[segments]]
+id = "1-s71"
+start = 142.676
+end = 145.145
+speaker = "speaker_0"
+ja = "そんな存在ごと消滅なんて"
+zh = "就这么凭空消失了？"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "142.643旧句、142.676新句；原画连续切换。"
+
+[[segments]]
+id = "1-s72"
+start = 145.145
+end = 148.515
+speaker = "speaker_0"
+ja = "親知らずじゃないんだから！"
+zh = "又不是智齿 拔了就没了！"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "145.112旧句、145.145新句；原画连续切换。"
+
+[[segments]]
+id = "1-s73"
+start = 148.582
+end = 153.453
+speaker = "speaker_0"
+ja = "三匹の子豚の長男じゃないんだから！"
+zh = "又不是猪老大的草房 一吹就没了！"
+
+[[segments]]
+id = "1-s75"
+start = 153.854
+end = 155.322
+speaker = "speaker_0"
+ja = "カールじいさんの空飛ぶ家"
+zh = "飞屋环游记"
+
+[[segments]]
+id = "1-s76"
+start = 160.06
+end = 162.562
+speaker = "speaker_0"
+ja = "ということで探しに行ってきました"
+zh = "于是我去找了一趟"
+
+[[segments]]
+id = "1-s77"
+start = 162.562
+end = 164.331
+speaker = "speaker_0"
+ja = "この辺にあったらしいんですが"
+zh = "听说原来就在这附近"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "162.529旧句、162.562新句；原画连续切换。"
+
+[[segments]]
+id = "1-s78"
+start = 164.331
+end = 166.5
+speaker = "speaker_0"
+ja = "全然見当たらなかったですね"
+zh = "可怎么都没找着"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "164.297旧句、164.331新句；原画连续切换。"
+
+[[segments]]
+id = "b002"
+start = 166.5
+end = 169.903
+speaker = "street_1"
+ja = "あーわかんないですね"
+zh = "啊 这个我不清楚"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "166.466口播、166.500街采；源画直接切换。"
+
+[[segments]]
+id = "b003"
+start = 169.903
+end = 171.471
+speaker = "street_2"
+ja = "何新しいお店？"
+zh = "什么 新开的店？"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "169.870旧句、169.903新句；街采字幕连续切换。"
+
+[[segments]]
+id = "b004"
+start = 171.471
+end = 172.739
+speaker = "street_2"
+ja = "聞いたことないね"
+zh = "没听说过呢"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "171.438旧句、171.471新句；街采字幕连续切换。"
+
+[[segments]]
+id = "b005"
+start = 172.739
+end = 174.107
+speaker = "street_2"
+ja = "この辺の話？"
+zh = "你说这一带？"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "172.706旧句、172.739新句；街采字幕连续切换。"
+
+[[segments]]
+id = "b006"
+start = 174.107
+end = 175.609
+speaker = "speaker_0"
+ja = "この薬なんですけど…"
+zh = "就是这种药…"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "174.074旧句、174.107新句；街采字幕连续切换。"
+
+[[segments.skip_checks]]
+code = "ja_terminal_punctuation"
+reason = "174.107–175.575源画确有末尾省略号，保留问话迟疑。"
+
+[[segments.skip_checks]]
+code = "zh_terminal_punctuation"
+reason = "原画问话以省略号迟疑收尾，中文保留同一停顿，不删字幕或改时序。"
+
+[[segments]]
+id = "b007"
+start = 175.609
+end = 179.78
+speaker = "street_3"
+ja = "見たこと…ないですね"
+zh = "好像…没见过"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "175.575旧句、175.609新句；街采字幕连续切换。"
+
+[[segments]]
+id = "1-s79"
+start = 179.78
+end = 181.314
+speaker = "speaker_0"
+ja = "結局分からず仕舞いで"
+zh = "结果也没问出什么"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "179.746街采、179.780口播；原画直接切换。"
+
+[[segments]]
+id = "1-s80"
+start = 181.314
+end = 183.25
+speaker = "speaker_0"
+ja = "収穫なしでしたね"
+zh = "一无所获啊"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "181.281旧句、181.314新句；原画连续切换。"
+
+[[segments]]
+id = "1-s81"
+start = 183.25
+end = 184.051
+speaker = "speaker_0"
+ja = "まあでも"
+zh = "不过呢"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "183.216旧句、183.250新句；原画连续切换。"
+
+[[segments]]
+id = "1-s82"
+start = 184.051
+end = 185.719
+speaker = "speaker_0"
+ja = "帰りにちょっといいお店見つけたんで"
+zh = "回来的路上倒是发现家不错的店"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "184.017旧句、184.051新句；原画连续切换。"
+
+[[segments]]
+id = "b008"
+start = 185.719
+end = 187.688
+speaker = "speaker_0"
+ja = "よしとして帰ります"
+zh = "也算没白跑 回家咯"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "185.686旧句、185.719新句；原画连续切换。"
+
+[[segments]]
+id = "1-s83"
+start = 187.688
+end = 188.622
+speaker = "speaker_0"
+ja = "ただいま（速）"
+zh = "我回来了（好快）"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "187.654外景、187.688回家；源画直接切换。"
+
+[[segments]]
+id = "1-s84"
+start = 188.622
+end = 189.423
+speaker = "speaker_0"
+ja = "えっと"
+zh = "那个"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "188.588旧句、188.622新句；原画连续切换。"
+
+[[segments]]
+id = "1-s85"
+start = 189.423
+end = 191.792
+speaker = "speaker_0"
+ja = "結局お店は見つけられなかったですが"
+zh = "还是没找到那家店"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "189.389旧句、189.423新句；原画连续切换。"
+
+[[segments]]
+id = "1-s86"
+start = 191.792
+end = 193.827
+speaker = "speaker_0"
+ja = "そろそろ薬も効かなくなってきたし"
+zh = "药也差不多不管用了"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "191.758旧句、191.792新句；原画连续切换。"
+
+[[segments]]
+id = "b009"
+start = 193.827
+end = 194.761
+speaker = "speaker_0"
+ja = "まあいいか〜"
+zh = "那就算了～"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "193.794旧句、193.827新句；原画连续切换。"
+
+[[segments]]
+id = "b010"
+start = 194.761
+end = 196.096
+speaker = "speaker_0"
+ja = "て感じみたいです"
+zh = "她好像是这么想的"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "194.728旧句、194.761新句；原画连续切换。"
+
+[[segments]]
+id = "1-s87"
+start = 196.096
+end = 197.097
+speaker = "speaker_0"
+ja = "にしては急に"
+zh = "可怎么突然"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "196.063旧句、196.096新句；原画连续切换。"
+
+[[segments]]
+id = "1-s88"
+start = 197.097
+end = 199.399
+speaker = "speaker_0"
+ja = "連絡返してくれなくなっちゃいましたが"
+zh = "连消息都不回了"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "197.064旧句、197.097新句；原画连续切换。"
+
+[[segments]]
+id = "1-s89"
+start = 199.399
+end = 201.568
+speaker = "speaker_0"
+ja = "幸せの絶頂って生活充実しすぎて"
+zh = "幸福感爆棚 日子过得太充实"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "199.366旧句、199.399新句；原画连续切换。"
+
+[[segments]]
+id = "1-s91"
+start = 201.568
+end = 203.537
+speaker = "speaker_0"
+ja = "連絡つかないパターン"
+zh = "就联系不上人了"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "201.535旧句、201.568新句；原画连续切换。"
+
+[[segments]]
+id = "b011"
+start = 203.537
+end = 204.938
+speaker = "speaker_0"
+ja = "ありますよね〜"
+zh = "也有这种情况吧～"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "203.503旧句、203.537新句；原画连续切换。"
+
+[[segments]]
+id = "1-s92"
+start = 204.938
+end = 207.641
+speaker = "speaker_0"
+ja = "アでも海外旅行は\nなくなっちゃったみたいです"
+zh = "不过那趟出国旅行\n好像去不成了"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "204.905旧句、204.938新句；原画连续切换。"
+
+[[segments.skip_checks]]
+code = "zh_line_break_can_merge_soft"
+reason = "原画为两行上短下长，中文对应同一分行和转折节奏。"
+
+[[segments]]
+id = "1-s93"
+start = 207.641
+end = 210.143
+speaker = "speaker_0"
+ja = "なんか飛行機が飛ばなかったらしい"
+zh = "好像是飞机没能起飞"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "207.607旧句、207.641新句；原画连续切换。"
+
+[[segments]]
+id = "1-s94"
+start = 210.143
+end = 212.379
+speaker = "speaker_0"
+ja = "まあそういうこともありますよね"
+zh = "也会有这种事嘛"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "210.110旧句、210.143新句；原画连续切换。"
+
+[[segments]]
+id = "1-s95"
+start = 217.05
+end = 218.118
+speaker = "speaker_0"
+ja = "進捗です"
+zh = "汇报一下进展"
+
+[[segments]]
+id = "1-s96"
+start = 218.118
+end = 221.221
+speaker = "speaker_0"
+ja = "あれから数週間\n連絡取れないままだったんですが"
+zh = "那之后过了几周\n一直没能联系上她"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "218.085旧句、218.118新句；原画连续切换。"
+
+[[segments.skip_checks]]
+code = "zh_line_break_can_merge_soft"
+reason = "原画上行交代数周，下行交代失联；中文按两行对应，不合为一行。"
+
+[[segments]]
+id = "1-s97"
+start = 221.221
+end = 223.757
+speaker = "speaker_0"
+ja = "ちょっとずつ状況が掴めてきました"
+zh = "不过也慢慢知道些情况了"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "221.188旧句、221.221新句；原画连续切换。"
+
+[[segments]]
+id = "1-s99"
+start = 223.757
+end = 227.627
+speaker = "speaker_0"
+ja = "なんだか仕事で大きなミスして\nプロジェクトも畳むことになって"
+zh = "好像是工作上出了大岔子\n连项目都得叫停了"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "223.724旧句、223.757新句；原画连续切换。"
+
+[[segments]]
+id = "1-s100"
+start = 227.627
+end = 229.496
+speaker = "speaker_0"
+ja = "お仕事やめちゃったんだとか"
+zh = "还辞职了"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "227.594旧句、227.627新句；原画连续切换。"
+
+[[segments]]
+id = "b012"
+start = 229.496
+end = 230.464
+speaker = "speaker_0"
+ja = "飛行機もトラブルが\nあったりして恋人とも別れて"
+zh = "航班出岔子\n还分了手"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "229.463旧句、229.496新句；原画连续切换。"
+
+[[segments.skip_checks]]
+code = "ja_reading_speed_limit"
+reason = "源画229.496–230.464仅0.968秒显示两行22字；按源画保留，不延长至下一句。"
+
+[[segments.skip_checks]]
+code = "zh_line_break_can_merge_soft"
+reason = "源画两行同时呈现飞机故障和恋人分手；中文保留两项信息及两行，不合句或延长时序。"
+
+[[segments]]
+id = "1-s101"
+start = 230.464
+end = 233.366
+speaker = "speaker_0"
+ja = "今は一旦実家に戻っているみたいです"
+zh = "现在暂时回老家住了"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "230.430旧句、230.464新句；原画连续切换。"
+
+[[segments]]
+id = "1-s102"
+start = 233.366
+end = 235.335
+speaker = "speaker_0"
+ja = "他にも階段から落ちて骨折したり"
+zh = "还从楼梯上摔下来骨折了"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "233.333旧句、233.366新句；原画连续切换。"
+
+[[segments]]
+id = "1-s103"
+start = 235.335
+end = 237.137
+speaker = "speaker_0"
+ja = "冤罪かけられそうになったり"
+zh = "还差点被诬陷了"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "235.302旧句、235.335新句；原画连续切换。"
+
+[[segments]]
+id = "b013"
+start = 237.137
+end = 239.506
+speaker = "speaker_0"
+ja = "色々大変だったみたいですね"
+zh = "看来遇上了不少糟心事"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "237.104旧句、237.137新句；原画连续切换。"
+
+[[segments]]
+id = "1-s104"
+start = 239.506
+end = 240.073
+speaker = "speaker_0"
+ja = "やー"
+zh = "哎呀"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "239.473旧句、239.506新句；原画连续切换。"
+
+[[segments]]
+id = "1-s105"
+start = 240.073
+end = 241.608
+speaker = "speaker_0"
+ja = "急上昇急降下"
+zh = "大起大落"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "240.040旧句、240.073新句；原画连续切换。"
+
+[[segments]]
+id = "1-s108"
+start = 241.608
+end = 243.21
+speaker = "speaker_0"
+ja = "あんなに順風満帆だったのに"
+zh = "明明之前还一帆风顺"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "241.575旧句、241.608新句；原画连续切换。"
+
+[[segments]]
+id = "1-s109"
+start = 243.21
+end = 246.046
+speaker = "speaker_0"
+ja = "人生何があるか分からないものですね"
+zh = "人生还真是说不准啊"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "243.176旧句、243.210新句；原画连续切换。"
+
+[[segments]]
+id = "1-s110"
+start = 246.046
+end = 247.647
+speaker = "speaker_0"
+ja = "ア全然関係ないんですが"
+zh = "啊 说个题外话"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "246.012旧句、246.046新句；原画连续切换。"
+
+[[segments]]
+id = "1-s111"
+start = 247.647
+end = 250.05
+speaker = "speaker_0"
+ja = "そういえば私も最近良いことばっかりで"
+zh = "说起来 我最近也净遇上好事"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "247.614旧句、247.647新句；原画连续切换。"
+
+[[segments]]
+id = "1-s112"
+start = 250.05
+end = 251.752
+speaker = "speaker_0"
+ja = "調子いいんですよね"
+zh = "过得可顺了"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "250.016旧句、250.050新句；原画连续切换。"
+
+[[segments]]
+id = "1-s113"
+start = 251.752
+end = 252.886
+speaker = "speaker_0"
+ja = "いや〜やっぱり"
+zh = "哎呀 果然还是"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "251.718旧句、251.752新句；原画连续切换。"
+
+[[segments]]
+id = "b014"
+start = 252.886
+end = 255.322
+speaker = "speaker_0"
+ja = "日頃の行いのおかげ"
+zh = "多亏平时积德行善"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "252.853旧句、252.886新句；原画连续切换。"
+
+[[segments]]
+id = "b015"
+start = 255.322
+end = 257.324
+speaker = "speaker_0"
+ja = "日々は積み重ねですから"
+zh = "毕竟都是日积月累的"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "255.288旧句、255.322新句；原画连续切换。"
+
+[[segments]]
+id = "1-s114"
+start = 257.324
+end = 258.158
+speaker = "speaker_0"
+ja = "さて〜"
+zh = "好了～"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "257.290旧句、257.324新句；原画连续切换。"
+
+[[segments]]
+id = "1-s115"
+start = 258.158
+end = 260.36
+speaker = "speaker_0"
+ja = "あっ、今日の分で最後だ"
+zh = "啊 今天吃完就没了"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "258.125旧句、258.158新句；原画连续切换。"
+
+[[segments.skip_checks]]
+code = "ja_common_punctuation"
+reason = "源画「あっ、今日の分で最後だ」确有逗号，保留原字。"
+
+[[segments]]
+id = "1-s117"
+start = 260.92
+end = 261.72
+speaker = "speaker_0"
+ja = "買いに行かなきゃ"
+zh = "得去买了"

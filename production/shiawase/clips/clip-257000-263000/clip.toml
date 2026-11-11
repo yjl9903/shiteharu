@@ -1,0 +1,24 @@
+id = "clip-257000-263000"
+label = "ending-offscreen"
+source_media = "../../downloads/『幸せになれる薬』があるらしい [Mz2iziPWG1U].mkv"
+source_media_sha256 = "1528660abc7ecc092db77e4077d1d10b0874e49bcee06c5018cd561c851f2fcc"
+source_audio = "source.m4a"
+segments = "segments.toml"
+created_at = "2026-11-10T15:33:57.800Z"
+updated_at = "2026-11-10T15:34:01.645Z"
+provider = "elevenlabs"
+model = "scribe_v2"
+segmenter = "integrated"
+strategy = "single_file"
+start = 257
+end = 263
+
+[[chunks]]
+audio = "source.m4a"
+checkpoint = "checkpoints/input-000.toml"
+start = 0
+end = 6
+absolute_start = 257
+absolute_end = 263
+size = 54093
+sha256 = "20b61d17585edce58f1a1c2c171669db5a39262a47f6331b3013ab0ab6e82c73"

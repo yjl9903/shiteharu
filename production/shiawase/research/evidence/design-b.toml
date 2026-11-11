@@ -1,0 +1,97 @@
+scope_start = 88.422
+scope_end = 187.688
+path_base = "production/shiawase/"
+design = "design/events-b.toml"
+source_stills = "frames/design/b/stills/index.json"
+source_midpoint_note = "48条主轨均看全帧中点图；中点seek仅样式导航。起止另看a-boundaries 011–017、transcript-b-boundaries 000–004、transcript-b-additional 000–003、design-b-exact 000–008和design-b-short-boundary 000中相关连续相邻帧。"
+motion_note = "实际查看99.46–101.54、147.1–148.55、151.5–153.5、153.8–155.34过程；design-b-motion每3解码帧为动态采样，非全部帧认证。淡入首笔另看design-b-aside-onset全部5帧。"
+fonts = "资源圆体匹配圆粗口播，思源宋重字匹配明朝吐槽，源界明朝原始轮廓用于破损旁注；MiSans Regular匹配街采黑体与聊天常规字，MiSans Light匹配路面提问细无衬线，文楷只近似小型手写片假名类别。均不是原字体鉴定。"
+font_metric_note = "实际试排后逐项提高ASS字号以匹配墨迹高度：普通圆体110–142，小嗯108、拖音110/122、较大犹豫154、Latin LINE170；巨宋320–420。数值不可与源字像素高度直接等同。"
+retained_source = "原日文全部留在视频中；普通中文下中置于源字上方。两行药盒口播、巨字和LINE主口播用顶中，避免新增文字遮挡源字或关键药盒。"
+trial = "frames/design/b/trial/trial.ass"
+trial_note = "历史独立B段试排，当前演出以design/events-b.toml为准。动态擦出用透明墨迹测得全字框(357,81,1563,332)，裁切从350起以使首帧即露细笔，非逐字显现。"
+
+[[decisions]]
+candidate_id = "box-back-effects"
+handling = "保留源图，不铺正式全段译字。其品名、请读此面说明、功效与作用及长句已经完整保存于supplemental-source.toml。原盒背左上栏字高约12–18px，3.203秒内是小型印刷信息，不应改成整屏普通口播。正式主轨s38顶中保留此栏可见。"
+evidence = ["frames/design/b/stills/1-s38.jpg", "frames/source/supplemental/000089.500.jpg", "frames/source/supplemental/000091.000.jpg"]
+
+[[decisions]]
+candidate_id = "box-back-dosage"
+handling = "保留源图与完整研究译稿，不另排成人剂量、次数和增减说明。源为左中栏微字，正常字幕大小会错误提升信息层级并挤满药盒；不提炼成用药提示或旁白。"
+evidence = ["frames/design/b/stills/1-s38.jpg", "frames/source/supplemental/000089.500.jpg"]
+
+[[decisions]]
+candidate_id = "box-back-ingredients"
+handling = "成分、辅料、48片和批号完整源译稿仍在研究；正式保持源包装可见，不重复在空白处堆数字或另造药品名。此栏无运动，无须额外动态。"
+evidence = ["frames/design/b/stills/1-s38.jpg", "frames/source/supplemental/000091.000.jpg"]
+
+[[decisions]]
+candidate_id = "box-back-warning"
+adopted_event = "sup-box-back-warning-b"
+handling = "只选原栏标题及末项直接涉及故事的原句，保留全译研究。三行22px黑/深蓝常规微字放盒下空白，保持微型层级，不与主轨混成讲解；其余警告条款保留源图，不扩大成整屏字幕。"
+source_boxes = [[1100,365,1455,555]]
+evidence = ["frames/design/b/stills/1-s38.jpg", "frames/design/b/exact/sheet-000.jpg", "frames/design/b/exact/sheet-001.jpg"]
+limitations = "中文译注没有跟踪盒面透视；本段盒背是固定镜头，起止与盒背切入/切出一致。"
+
+[[decisions]]
+candidate_id = "box-back-storage-makers"
+handling = "储存、公司、虚构地址和条码的完整输入保留研究，不另作正式字幕。源字很小且偏底，强行全译会让道具说明盖过开箱口播；原图不遮盖、不纠正虚构地址。"
+evidence = ["frames/design/b/stills/1-s38.jpg", "frames/source/supplemental/000089.500.jpg"]
+
+[[decisions]]
+candidate_id = "aside-of-course"
+adopted_event = "sup-aside-of-course-b"
+handling = "独立巨大破损宋字「那可不嘛」，不能用同期音频s42代替。源界原字四字均有轮廓，使用fracture角色；无隐式字体回退。源图99.466切入，99.933尚无可辨字、99.967首现，100.167附近全白，101.535切镜。"
+evidence = ["frames/design/b/aside-onset/sheet-000.jpg", "frames/design/b/motion/sheet-000.jpg", "frames/design/b/exact/sheet-003.jpg"]
+limitations = "300ms线性淡入从99.933透明态计时，首次可见帧近似源的低透明度，100.267附近实白；裂纹布局与日文假名字形不同，黑软影近似，不用摇晃/错条代替破损。"
+
+[[decisions]]
+candidate_id = "leaflet-japanese"
+handling = "失焦本身就是原片笑点。只保留源图及研究中可读品名，不把〔其余正文模糊〕直接渲染，不从药盒背面复制正文。主口播s54/s56巨大宋字译其看不清/看不懂反应。"
+evidence = ["frames/design/b/stills/a014.jpg", "frames/design/b/stills/1-s54.jpg", "frames/design/b/stills/1-s56.jpg"]
+
+[[decisions]]
+candidate_id = "leaflet-foreign"
+handling = "外语说明书继续保留失焦源图，不鉴定语言或补全段落；PRAESUMO品名仍由源图呈现，不另加悬浮词条。a016用大宋体复制吐槽，而非翻译失焦内容。"
+evidence = ["frames/design/b/stills/1-s60.jpg", "frames/design/b/stills/a016.jpg", "frames/design/b/stills/1-s62.jpg"]
+
+[[decisions]]
+candidate_id = "line-b-01"
+adopted_event = "sup-line-b-01"
+handling = "完整可读第一白气泡，译文常规黑体放源字上方的同泡留白。原时间戳保留图像；整段135.168–139.406静态硬切，无消息弹出动画。"
+evidence = ["frames/design/b/exact/sheet-005.jpg", "frames/design/b/exact/sheet-006.jpg", "frames/design/b/trial/1-s68.jpg"]
+limitations = "保留源日文使中文只能作58px辅行，源日文字号较大；不是为所有字幕统一缩小。"
+
+[[decisions]]
+candidate_id = "line-b-02"
+adopted_event = "sup-line-b-02"
+handling = "只译可明确的整家店消失语义，不补角色挡住的中段。正式text_ja保留可读片段、text_zh不含〔遮挡〕；译文放第二白泡顶部留白，与原两行日文分开。"
+evidence = ["frames/design/b/stills/1-s68.jpg", "frames/design/b/stills/1-s69.jpg", "frames/design/b/trial/1-s68.jpg"]
+limitations = "不能声称完整复原第二气泡；源遮挡继续保留。"
+
+[[decisions]]
+candidate_id = "line-b-03"
+adopted_event = "sup-line-b-03"
+handling = "第三白气泡独立问句「什么情况？」，58px常规黑字放同泡上辅行，避免底部源口播，不重复时间戳。"
+evidence = ["frames/design/b/exact/sheet-005.jpg", "frames/design/b/exact/sheet-006.jpg", "frames/design/b/trial/1-s68.jpg"]
+
+[[decisions]]
+candidate_id = "aside-sagiya"
+adopted_event = "sup-aside-sagiya-b"
+handling = "采用现有候选译文「骗子开的店？」而不强化成诈骗团伙。原日文巨字压眼睛，中文巨宋同量级上移到额头留源字可见，明确allow_face_overlap；141.241和142.676两端都已看全帧相邻源帧，硬切无动画。"
+evidence = ["frames/design/b/exact/sheet-007.jpg", "frames/design/b/exact/sheet-008.jpg", "frames/design/b/trial/1-s70.jpg"]
+
+[[decisions]]
+candidate_id = "fades-145-153"
+adopted_events = ["1-s72", "1-s73"]
+handling = "两条直接出现，智齿末900ms、小猪末1500ms渐隐，保持原延长尾巴而不按口播截断。静止字面不加摇晃、缩放或入场淡化。"
+evidence = ["frames/design/b/motion/sheet-002.jpg", "frames/design/b/motion/sheet-003.jpg", "frames/source/transcript-b/additional/sheet-000.jpg", "frames/source/transcript-b/additional/sheet-001.jpg"]
+limitations = "淡隐曲线为目视线性近似；低对比尾端受显示亮度影响，不宣称透明度逐帧拟合。"
+
+[[decisions]]
+candidate_id = "movie-wipe"
+adopted_event = "1-s75"
+handling = "源能看见半字露出，因此使用连续clip扩展而非typewriter。中文宋体置日文上方的左下区域，字面左缘与日文首字对齐；按透明试排测得的墨迹边界设置reveal_box，保留首笔可见、连续擦出至切镜结束，不延长电影名。"
+evidence = ["frames/design/b/motion/sheet-004.jpg", "frames/review/revisions/s75-lower/selected-style.json", "frames/source/transcript-b/additional/sheet-002.jpg"]
+limitations = "原片名与本地化中文名无法逐字同相，只匹配整体擦出比例；中文缩小以避开眼口与原字，左下跨人物和黑底处保留细黑边。具体字号、坐标与裁切参数以设计事件为准。"

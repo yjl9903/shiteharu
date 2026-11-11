@@ -1,0 +1,671 @@
+created_by = "b62f40"
+start = 138.0
+end = 274.761
+summary = "按内嵌日文字幕重组138秒至片尾；保留原画分句及连续切换，新增街采与漏转句。"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s69"
+start = 137.971
+end = 139.406
+ja = "つい最近まであったのに"
+
+[[operations]]
+op = "insert"
+segment_id = "b001"
+start = 139.406
+end = 141.241
+speaker = "speaker_0"
+ja = "店舗ごと急になくなっちゃった"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s70"
+start = 141.241
+end = 142.676
+ja = "らしいんですよね"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s71"
+start = 142.676
+end = 145.145
+ja = "そんな存在ごと消滅なんて"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s72"
+start = 145.145
+end = 148.515
+ja = "親知らずじゃないんだから！"
+
+[[operations]]
+op = "merge"
+source_ids = ["1-s73", "1-s74"]
+merged_id = "1-s73"
+speaker = "speaker_0"
+ja = "三匹の子豚の長男じゃないんだから！"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s73"
+start = 148.582
+end = 153.453
+
+[[operations]]
+op = "edit"
+segment_id = "1-s75"
+start = 153.854
+end = 155.322
+ja = "カールじいさんの空飛ぶ家"
+reason = "153.854起连续擦入，155.288末帧可辨家字，155.322切画。非补完未说出的后续吐槽。"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s76"
+start = 160.06
+end = 162.562
+ja = "ということで探しに行ってきました"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s77"
+start = 162.562
+end = 164.331
+ja = "この辺にあったらしいんですが"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s78"
+start = 164.331
+end = 166.5
+ja = "全然見当たらなかったですね"
+
+[[operations]]
+op = "insert"
+segment_id = "b002"
+start = 166.5
+end = 169.903
+speaker = "street_1"
+ja = "あーわかんないですね"
+
+[[operations]]
+op = "insert"
+segment_id = "b003"
+start = 169.903
+end = 171.471
+speaker = "street_2"
+ja = "何新しいお店？"
+
+[[operations]]
+op = "insert"
+segment_id = "b004"
+start = 171.471
+end = 172.739
+speaker = "street_2"
+ja = "聞いたことないね"
+
+[[operations]]
+op = "insert"
+segment_id = "b005"
+start = 172.739
+end = 174.107
+speaker = "street_2"
+ja = "この辺の話？"
+
+[[operations]]
+op = "insert"
+segment_id = "b006"
+start = 174.107
+end = 175.609
+speaker = "speaker_0"
+ja = "この薬なんですけど…"
+
+[[operations]]
+op = "insert"
+segment_id = "b007"
+start = 175.609
+end = 179.78
+speaker = "street_3"
+ja = "見たこと…ないですね"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s79"
+start = 179.78
+end = 181.314
+ja = "結局分からず仕舞いで"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s80"
+start = 181.314
+end = 183.25
+ja = "収穫なしでしたね"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s81"
+start = 183.25
+end = 184.051
+ja = "まあでも"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s82"
+start = 184.051
+end = 185.719
+ja = "帰りにちょっといいお店見つけたんで"
+
+[[operations]]
+op = "insert"
+segment_id = "b008"
+start = 185.719
+end = 187.688
+speaker = "speaker_0"
+ja = "よしとして帰ります"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s83"
+start = 187.688
+end = 188.622
+ja = "ただいま（速）"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s84"
+start = 188.622
+end = 189.423
+ja = "えっと"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s85"
+start = 189.423
+end = 191.792
+ja = "結局お店は見つけられなかったですが"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s86"
+start = 191.792
+end = 193.827
+ja = "そろそろ薬も効かなくなってきたし"
+
+[[operations]]
+op = "insert"
+segment_id = "b009"
+start = 193.827
+end = 194.761
+speaker = "speaker_0"
+ja = "まあいいか〜"
+
+[[operations]]
+op = "insert"
+segment_id = "b010"
+start = 194.761
+end = 196.096
+speaker = "speaker_0"
+ja = "て感じみたいです"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s87"
+start = 196.096
+end = 197.097
+ja = "にしては急に"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s88"
+start = 197.097
+end = 199.399
+ja = "連絡返してくれなくなっちゃいましたが"
+
+[[operations]]
+op = "merge"
+source_ids = ["1-s89", "1-s90"]
+merged_id = "1-s89"
+speaker = "speaker_0"
+ja = "幸せの絶頂って生活充実しすぎて"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s89"
+start = 199.399
+end = 201.568
+
+[[operations]]
+op = "edit"
+segment_id = "1-s91"
+start = 201.568
+end = 203.537
+ja = "連絡つかないパターン"
+
+[[operations]]
+op = "insert"
+segment_id = "b011"
+start = 203.537
+end = 204.938
+speaker = "speaker_0"
+ja = "ありますよね〜"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s92"
+start = 204.938
+end = 207.641
+ja = "アでも海外旅行は\nなくなっちゃったみたいです"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s93"
+start = 207.641
+end = 210.143
+ja = "なんか飛行機が飛ばなかったらしい"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s94"
+start = 210.143
+end = 212.379
+ja = "まあそういうこともありますよね"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s95"
+start = 217.05
+end = 218.118
+ja = "進捗です"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s96"
+start = 218.118
+end = 221.221
+ja = "あれから数週間\n連絡取れないままだったんですが"
+
+[[operations]]
+op = "merge"
+source_ids = ["1-s97", "1-s98"]
+merged_id = "1-s97"
+speaker = "speaker_0"
+ja = "ちょっとずつ状況が掴めてきました"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s97"
+start = 221.221
+end = 223.757
+
+[[operations]]
+op = "edit"
+segment_id = "1-s99"
+start = 223.757
+end = 227.627
+ja = "なんだか仕事で大きなミスして\nプロジェクトも畳むことになって"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s100"
+start = 227.627
+end = 229.496
+ja = "お仕事やめちゃったんだとか"
+
+[[operations]]
+op = "insert"
+segment_id = "b012"
+start = 229.496
+end = 230.464
+speaker = "speaker_0"
+ja = "飛行機もトラブルが\nあったりして恋人とも別れて"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s101"
+start = 230.464
+end = 233.366
+ja = "今は一旦実家に戻っているみたいです"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s102"
+start = 233.366
+end = 235.335
+ja = "他にも階段から落ちて骨折したり"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s103"
+start = 235.335
+end = 237.137
+ja = "冤罪かけられそうになったり"
+
+[[operations]]
+op = "insert"
+segment_id = "b013"
+start = 237.137
+end = 239.506
+speaker = "speaker_0"
+ja = "色々大変だったみたいですね"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s104"
+start = 239.506
+end = 240.073
+ja = "やー"
+
+[[operations]]
+op = "merge"
+source_ids = ["1-s105", "1-s106", "1-s107"]
+merged_id = "1-s105"
+speaker = "speaker_0"
+ja = "急上昇急降下"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s105"
+start = 240.073
+end = 241.608
+
+[[operations]]
+op = "edit"
+segment_id = "1-s108"
+start = 241.608
+end = 243.21
+ja = "あんなに順風満帆だったのに"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s109"
+start = 243.21
+end = 246.046
+ja = "人生何があるか分からないものですね"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s110"
+start = 246.046
+end = 247.647
+ja = "ア全然関係ないんですが"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s111"
+start = 247.647
+end = 250.05
+ja = "そういえば私も最近良いことばっかりで"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s112"
+start = 250.05
+end = 251.752
+ja = "調子いいんですよね"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s113"
+start = 251.752
+end = 252.886
+ja = "いや〜やっぱり"
+
+[[operations]]
+op = "insert"
+segment_id = "b014"
+start = 252.886
+end = 255.322
+speaker = "speaker_0"
+ja = "日頃の行いのおかげ"
+
+[[operations]]
+op = "insert"
+segment_id = "b015"
+start = 255.322
+end = 257.324
+speaker = "speaker_0"
+ja = "日々は積み重ねですから"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s114"
+start = 257.324
+end = 258.158
+ja = "さて〜"
+
+[[operations]]
+op = "merge"
+source_ids = ["1-s115", "1-s116"]
+merged_id = "1-s115"
+speaker = "speaker_0"
+ja = "あっ、今日の分で最後だ"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s115"
+start = 258.158
+end = 260.36
+
+[[operations]]
+op = "edit"
+segment_id = "1-s117"
+ja = "買いに行かなきゃ"
+reason = "保留原ASR的audio-only尾句；画面260.360后黑屏无内嵌字，未独立听审。"
+
+# 下列逐条例外均对应已查看的相邻解码帧；原画直接切换不人为加入空隙。
+[[operations]]
+op = "edit"
+segment_id = "b001"
+skip_checks = [{code="subtitle_gap_too_short",reason="139.373旧句、139.406新句；原画连续切换。"}]
+[[operations]]
+op = "edit"
+segment_id = "1-s70"
+skip_checks = [{code="subtitle_gap_too_short",reason="141.208旧句、141.241新句；原画连续切换。"}]
+[[operations]]
+op = "edit"
+segment_id = "1-s71"
+skip_checks = [{code="subtitle_gap_too_short",reason="142.643旧句、142.676新句；原画连续切换。"}]
+[[operations]]
+op = "edit"
+segment_id = "1-s72"
+skip_checks = [{code="subtitle_gap_too_short",reason="145.112旧句、145.145新句；原画连续切换。"}]
+[[operations]]
+op = "edit"
+segment_id = "1-s77"
+skip_checks = [{code="subtitle_gap_too_short",reason="162.529旧句、162.562新句；原画连续切换。"}]
+[[operations]]
+op = "edit"
+segment_id = "1-s78"
+skip_checks = [{code="subtitle_gap_too_short",reason="164.297旧句、164.331新句；原画连续切换。"}]
+[[operations]]
+op = "edit"
+segment_id = "b002"
+skip_checks = [{code="subtitle_gap_too_short",reason="166.466口播、166.500街采；源画直接切换。"}]
+[[operations]]
+op = "edit"
+segment_id = "b003"
+skip_checks = [{code="subtitle_gap_too_short",reason="169.870旧句、169.903新句；街采字幕连续切换。"}]
+[[operations]]
+op = "edit"
+segment_id = "b004"
+skip_checks = [{code="subtitle_gap_too_short",reason="171.438旧句、171.471新句；街采字幕连续切换。"}]
+[[operations]]
+op = "edit"
+segment_id = "b005"
+skip_checks = [{code="subtitle_gap_too_short",reason="172.706旧句、172.739新句；街采字幕连续切换。"}]
+[[operations]]
+op = "edit"
+segment_id = "b006"
+skip_checks = [{code="subtitle_gap_too_short",reason="174.074旧句、174.107新句；街采字幕连续切换。"},{code="ja_terminal_punctuation",reason="174.107–175.575源画确有末尾省略号，保留问话迟疑。"}]
+[[operations]]
+op = "edit"
+segment_id = "b007"
+skip_checks = [{code="subtitle_gap_too_short",reason="175.575旧句、175.609新句；街采字幕连续切换。"}]
+[[operations]]
+op = "edit"
+segment_id = "1-s79"
+skip_checks = [{code="subtitle_gap_too_short",reason="179.746街采、179.780口播；原画直接切换。"}]
+[[operations]]
+op = "edit"
+segment_id = "1-s80"
+skip_checks = [{code="subtitle_gap_too_short",reason="181.281旧句、181.314新句；原画连续切换。"}]
+[[operations]]
+op = "edit"
+segment_id = "1-s81"
+skip_checks = [{code="subtitle_gap_too_short",reason="183.216旧句、183.250新句；原画连续切换。"}]
+[[operations]]
+op = "edit"
+segment_id = "1-s82"
+skip_checks = [{code="subtitle_gap_too_short",reason="184.017旧句、184.051新句；原画连续切换。"}]
+[[operations]]
+op = "edit"
+segment_id = "b008"
+skip_checks = [{code="subtitle_gap_too_short",reason="185.686旧句、185.719新句；原画连续切换。"}]
+[[operations]]
+op = "edit"
+segment_id = "1-s83"
+skip_checks = [{code="subtitle_gap_too_short",reason="187.654外景、187.688回家；源画直接切换。"}]
+[[operations]]
+op = "edit"
+segment_id = "1-s84"
+skip_checks = [{code="subtitle_gap_too_short",reason="188.588旧句、188.622新句；原画连续切换。"}]
+[[operations]]
+op = "edit"
+segment_id = "1-s85"
+skip_checks = [{code="subtitle_gap_too_short",reason="189.389旧句、189.423新句；原画连续切换。"}]
+[[operations]]
+op = "edit"
+segment_id = "1-s86"
+skip_checks = [{code="subtitle_gap_too_short",reason="191.758旧句、191.792新句；原画连续切换。"}]
+[[operations]]
+op = "edit"
+segment_id = "b009"
+skip_checks = [{code="subtitle_gap_too_short",reason="193.794旧句、193.827新句；原画连续切换。"}]
+[[operations]]
+op = "edit"
+segment_id = "b010"
+skip_checks = [{code="subtitle_gap_too_short",reason="194.728旧句、194.761新句；原画连续切换。"}]
+[[operations]]
+op = "edit"
+segment_id = "1-s87"
+skip_checks = [{code="subtitle_gap_too_short",reason="196.063旧句、196.096新句；原画连续切换。"}]
+[[operations]]
+op = "edit"
+segment_id = "1-s88"
+skip_checks = [{code="subtitle_gap_too_short",reason="197.064旧句、197.097新句；原画连续切换。"}]
+[[operations]]
+op = "edit"
+segment_id = "1-s89"
+skip_checks = [{code="subtitle_gap_too_short",reason="199.366旧句、199.399新句；原画连续切换。"}]
+[[operations]]
+op = "edit"
+segment_id = "1-s91"
+skip_checks = [{code="subtitle_gap_too_short",reason="201.535旧句、201.568新句；原画连续切换。"}]
+[[operations]]
+op = "edit"
+segment_id = "b011"
+skip_checks = [{code="subtitle_gap_too_short",reason="203.503旧句、203.537新句；原画连续切换。"}]
+[[operations]]
+op = "edit"
+segment_id = "1-s92"
+skip_checks = [{code="subtitle_gap_too_short",reason="204.905旧句、204.938新句；原画连续切换。"}]
+[[operations]]
+op = "edit"
+segment_id = "1-s93"
+skip_checks = [{code="subtitle_gap_too_short",reason="207.607旧句、207.641新句；原画连续切换。"}]
+[[operations]]
+op = "edit"
+segment_id = "1-s94"
+skip_checks = [{code="subtitle_gap_too_short",reason="210.110旧句、210.143新句；原画连续切换。"}]
+[[operations]]
+op = "edit"
+segment_id = "1-s96"
+skip_checks = [{code="subtitle_gap_too_short",reason="218.085旧句、218.118新句；原画连续切换。"}]
+[[operations]]
+op = "edit"
+segment_id = "1-s97"
+skip_checks = [{code="subtitle_gap_too_short",reason="221.188旧句、221.221新句；原画连续切换。"}]
+[[operations]]
+op = "edit"
+segment_id = "1-s99"
+skip_checks = [{code="subtitle_gap_too_short",reason="223.724旧句、223.757新句；原画连续切换。"}]
+[[operations]]
+op = "edit"
+segment_id = "1-s100"
+skip_checks = [{code="subtitle_gap_too_short",reason="227.594旧句、227.627新句；原画连续切换。"}]
+[[operations]]
+op = "edit"
+segment_id = "b012"
+skip_checks = [{code="subtitle_gap_too_short",reason="229.463旧句、229.496新句；原画连续切换。"},{code="ja_reading_speed_limit",reason="源画229.496–230.464仅0.968秒显示两行22字；按源画保留，不延长至下一句。"}]
+[[operations]]
+op = "edit"
+segment_id = "1-s101"
+skip_checks = [{code="subtitle_gap_too_short",reason="230.430旧句、230.464新句；原画连续切换。"}]
+[[operations]]
+op = "edit"
+segment_id = "1-s102"
+skip_checks = [{code="subtitle_gap_too_short",reason="233.333旧句、233.366新句；原画连续切换。"}]
+[[operations]]
+op = "edit"
+segment_id = "1-s103"
+skip_checks = [{code="subtitle_gap_too_short",reason="235.302旧句、235.335新句；原画连续切换。"}]
+[[operations]]
+op = "edit"
+segment_id = "b013"
+skip_checks = [{code="subtitle_gap_too_short",reason="237.104旧句、237.137新句；原画连续切换。"}]
+[[operations]]
+op = "edit"
+segment_id = "1-s104"
+skip_checks = [{code="subtitle_gap_too_short",reason="239.473旧句、239.506新句；原画连续切换。"}]
+[[operations]]
+op = "edit"
+segment_id = "1-s105"
+skip_checks = [{code="subtitle_gap_too_short",reason="240.040旧句、240.073新句；原画连续切换。"}]
+[[operations]]
+op = "edit"
+segment_id = "1-s108"
+skip_checks = [{code="subtitle_gap_too_short",reason="241.575旧句、241.608新句；原画连续切换。"}]
+[[operations]]
+op = "edit"
+segment_id = "1-s109"
+skip_checks = [{code="subtitle_gap_too_short",reason="243.176旧句、243.210新句；原画连续切换。"}]
+[[operations]]
+op = "edit"
+segment_id = "1-s110"
+skip_checks = [{code="subtitle_gap_too_short",reason="246.012旧句、246.046新句；原画连续切换。"}]
+[[operations]]
+op = "edit"
+segment_id = "1-s111"
+skip_checks = [{code="subtitle_gap_too_short",reason="247.614旧句、247.647新句；原画连续切换。"}]
+[[operations]]
+op = "edit"
+segment_id = "1-s112"
+skip_checks = [{code="subtitle_gap_too_short",reason="250.016旧句、250.050新句；原画连续切换。"}]
+[[operations]]
+op = "edit"
+segment_id = "1-s113"
+skip_checks = [{code="subtitle_gap_too_short",reason="251.718旧句、251.752新句；原画连续切换。"}]
+[[operations]]
+op = "edit"
+segment_id = "b014"
+skip_checks = [{code="subtitle_gap_too_short",reason="252.853旧句、252.886新句；原画连续切换。"}]
+[[operations]]
+op = "edit"
+segment_id = "b015"
+skip_checks = [{code="subtitle_gap_too_short",reason="255.288旧句、255.322新句；原画连续切换。"}]
+[[operations]]
+op = "edit"
+segment_id = "1-s114"
+skip_checks = [{code="subtitle_gap_too_short",reason="257.290旧句、257.324新句；原画连续切换。"}]
+[[operations]]
+op = "edit"
+segment_id = "1-s115"
+skip_checks = [{code="subtitle_gap_too_short",reason="258.125旧句、258.158新句；原画连续切换。"},{code="ja_common_punctuation",reason="源画「あっ、今日の分で最後だ」确有逗号，保留原字。"}]
+
+[[operations]]
+op = "edit"
+segment_id = "1-s117"
+end = 261.72
+reason = "与局部复转写clip-257000-263000结束时点一致；无内嵌字，未独立听审。"

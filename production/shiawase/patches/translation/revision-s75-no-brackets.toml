@@ -1,0 +1,8 @@
+created_by = "main"
+summary = "按源画与用户要求，片名演出字幕去掉书名号。"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s75"
+zh = "飞屋环游记"
+reason = "源画不带书名号，中文同样去掉两侧书名号，避免擦出过程中露出半个括号。"

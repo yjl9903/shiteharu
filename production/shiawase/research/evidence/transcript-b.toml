@@ -1,0 +1,94 @@
+created_by = "b62f40"
+path_base = "production/shiawase/"
+scope = "138–274.761秒主字幕的源画依据及并发文字候选；并发文字不写入同步主轨。"
+evidence_kind = "navigation为每15解码帧采样；boundaries为连续解码窗口中的像素变化候选四邻帧，已实际查看sheet-000至010；additional为连续解码窗口全部帧，已实际查看sheet-000至007。不是全片每帧认证。"
+source_priority = "主轨按原画分句；口播与字面可能有差异。138–274.761秒未独立听审。"
+source_recipes = ["research/evidence/plans/transcript-b-navigation.toml", "research/evidence/plans/transcript-b-boundaries.toml", "research/evidence/plans/transcript-b-additional.toml"]
+
+[[items]]
+id = "aside-sagiya"
+scene_start = 141.241
+scene_end = 142.676
+ja = "詐欺屋さん？"
+evidence = ["frames/source/overview/000142.000.jpg", "frames/source/transcript-b/aside/000142.000.jpg"]
+status = "source-read; scene range follows co-occurring lower subtitle, aside appearance/disappearance not frame-confirmed"
+handling = "角色脸上的巨大独立吐槽，不能替代主轨「らしいんですよね」；需独立层。实际旁注边界仍须后续取帧。"
+
+[[items]]
+id = "street-dialogue"
+start = 166.5
+end = 179.78
+ja = "あーわかんないですね／何新しいお店？／聞いたことないね／この辺の話？／この薬なんですけど…／見たこと…ないですね"
+evidence = ["frames/source/transcript-b/navigation/sheet-001.jpg", "frames/source/transcript-b/boundaries/sheet-002.jpg", "frames/source/transcript-b/boundaries/sheet-003.jpg"]
+status = "source-text and adjacent frame transitions read"
+handling = "原ASR遗漏的街采，已作为b002–b007候选补进patch。street_1/2/3只对应不同镜头组，不是经听审确认的人物身份。"
+
+[[items]]
+id = "carl-title"
+start = 153.854
+end = 155.322
+ja = "カールじいさんの空飛ぶ家"
+evidence = ["frames/source/transcript-b/additional/sheet-002.jpg", "frames/source/transcript-b/boundaries/sheet-001.jpg", "frames/source/transcript-b/title/000155.250.jpg"]
+status = "wipe first visible stroke at153.854; last frame155.288 then scene cut155.322"
+handling = "原ASR只到空飛，画面继续擦入至家字；不补后面的じゃないんだから。字形擦入演出需后续设计。"
+
+[[items]]
+id = "fade-oyashirazu"
+start = 145.145
+end = 148.515
+ja = "親知らずじゃないんだから！"
+evidence = ["frames/source/transcript-b/boundaries/sheet-000.jpg", "frames/source/transcript-b/additional/sheet-000.jpg"]
+status = "onset transition read; fade remains at148.482 and is absent148.515"
+handling = "保留渐隐时长，不能按口播147.30结束。"
+
+[[items]]
+id = "fade-three-pigs"
+start = 148.582
+end = 153.453
+ja = "三匹の子豚の長男じゃないんだから！"
+evidence = ["frames/source/transcript-b/boundaries/sheet-001.jpg", "frames/source/transcript-b/additional/sheet-001.jpg"]
+status = "onset148.582 adjacent frames read; tail faintly visible153.420, absent153.453"
+handling = "渐隐末尾对比极低，153.453为本次目视采用的消失点；不同显示亮度可能影响最后微弱笔画判断。"
+
+[[items]]
+id = "missing-flight-clause"
+start = 229.496
+end = 230.464
+ja = "飛行機もトラブルが\nあったりして恋人とも別れて"
+evidence = ["frames/source/transcript-b/boundaries/sheet-007.jpg", "frames/source/transcript-b/navigation/sheet-004.jpg"]
+status = "both adjacent transitions and two source lines read"
+handling = "原ASR遗漏前半；按源画0.968秒保留两行，不为速度延长，不用后段実家句替换。"
+
+[[items]]
+id = "kyujosho"
+start = 240.073
+end = 241.608
+ja = "急上昇急降下"
+evidence = ["frames/source/transcript-b/boundaries/sheet-008.jpg"]
+status = "both adjacent transitions read"
+handling = "2秒overview恰好漏掉的完整源条；s105–s107合并，不应删除。"
+
+[[items]]
+id = "audio-only-tail"
+start = 260.92
+end = 261.72
+ja = "買いに行かなきゃ"
+evidence = ["frames/source/transcript-b/boundaries/sheet-010.jpg", "frames/source/transcript-b/navigation/sheet-006.jpg", "clips/clip-257000-263000/segments.toml"]
+status = "no burned-in source subtitle; retained original ASR and local re-transcription reference; not independently listened to"
+handling = "保留s117原转写语义，画面260.360已黑；作为音频补充层设计。"
+
+[[items]]
+id = "fiction-disclaimer"
+scene_start = 262.8
+scene_end = 266.566
+ja = "※本作はフィクションです。\n作中に登場する人物・団体・商品・薬物等はすべて架空のものであり、実在するものとは一切関係ありません。"
+evidence = ["frames/source/transcript-b/disclaimer/000264.000.jpg", "frames/source/transcript-b/additional/sheet-006.jpg", "frames/source/transcript-b/additional/sheet-007.jpg", "frames/source/transcript-b/navigation/sheet-006.jpg"]
+status = "full text read at1920px; fade onset precedes262.829 and fade disappearance precedes266.500; river first visible266.566"
+handling = "与既有supplemental-source.toml同一项，勿重复；起止仍需更早及更晚连续帧核定，不能把262.8–266.566当已确认字幕边界。"
+
+[[items]]
+id = "other-asides"
+references = ["research/evidence/supplemental-source.toml"]
+evidence = ["frames/source/overview/sheet-005.jpg", "frames/source/overview/sheet-008.jpg", "frames/source/overview/sheet-009.jpg", "frames/source/overview/sheet-011.jpg"]
+status = "navigation only; supplemental-source has independently reviewed full-resolution text"
+handling = "LINE气泡与模糊长文不靠口播补全；ポジティブ中央遮挡仍保留不确定性。河边片尾268、270、272、274秒采样没有新增可见文字，未声称全片尾逐帧认证。"

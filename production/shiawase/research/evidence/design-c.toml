@@ -1,0 +1,116 @@
+scope = "187.688–274.761字幕演出；正式参数在design/events-c.toml。"
+coordinates = "1920×1080；source_boxes为原字近似墨迹范围，不是人物遮罩。"
+source_recipes = ["research/evidence/plans/design-c-motion.toml", "research/evidence/plans/design-c-fine.toml", "research/evidence/plans/design-c-dense.toml", "research/evidence/plans/design-c-disclaimer.toml", "research/evidence/plans/design-c-disclaimer-tail.toml"]
+coverage = "逐项主轨中点全帧、既有边界相邻帧；新增187秒以后约0.2秒步进全帧导航，重点运动连续帧。不是全片每帧人工认证。"
+font_reuse = "round粗圆、mincho传统粗宋、hand细手写、brush毛笔；243.210人生句使用serif_regular/Songti SC Regular。"
+static_rule = "源为静态整条换字的主轨不新增入场、出场、缩放或旋转；背景推近与人物动作不等于字动画。"
+layout_limits = "普通单行保持源日文上方、居中下置；较大两行在该位置会压住眼口，四条两行均靠顶，实际墨迹上边距约20px。手写近景、人生细窄宋体、幸福大明朝和毛笔标题亦靠顶避脸。字体名和ASS字号不能代替实际字高。聊天优先以小辅行置原文上方左对齐，顶部无空间的d01保留蓝区旁注；碰撞和边距优先，局部滚动与缩放近似，非原角色遮罩。"
+
+[[items]]
+id = "line-c-01"
+handling = "与同屏主轨1-s85的没找到店同义，仅保留主轨一次中文；源绿气泡原貌保留。"
+[[items]]
+id = "line-c-02"
+handling = "采用c-line-c02，常规无衬线小辅行置源文上方左对齐，随背景上滚；顶部保留可用边距。"
+end = 191.391
+evidence = ["frames/design/c/exit-c02/sheet-000.jpg"]
+[[items]]
+id = "line-c-03"
+handling = "采用c-line-c03，中文在白气泡原文上方左对齐，随背景上滚，不重绘气泡。"
+end = 192.592
+evidence = ["frames/design/c/exit-c03/sheet-000.jpg"]
+[[items]]
+id = "line-c-04"
+handling = "采用c-line-c04；192.810全帧可见完整やっぱないかー，不把此前遮挡当永久缺字。"
+end = 193.860
+evidence = ["frames/design/c/exit-c04/sheet-000.jpg"]
+[[items]]
+id = "line-c-05"
+handling = "采用c-line-c05；上滚与194.761背景变暗同步近似。"
+end = 194.828
+evidence = ["frames/design/c/exit-c05/sheet-000.jpg", "frames/design/c/exits-pairs.jpg"]
+[[items]]
+id = "line-c-06"
+handling = "采用c-line-c06；上滚、裁切及亮暗阶段分别设置。"
+end = 196.229
+evidence = ["frames/design/c/exit-c06/sheet-000.jpg"]
+[[items]]
+id = "line-c-07"
+handling = "采用c-line-c07；只在196.096恢复亮度至197.064切图期间呈现完整可读的未用药/还药消息，不在先前被角色遮挡时提前揭字。"
+[[items]]
+id = "line-c-08"
+handling = "采用c-line-c08，仅确认部分了解！译好！；后面的ありが…保留原图，不补谢谢全文。"
+start = 192.993
+evidence = ["frames/design/c/entry-c08/sheet-001.jpg", "frames/design/c/c08-visible/after-192.993.jpg", "frames/design/c/c08-visible/after-193.16.jpg", "frames/design/c/c08-visible/after-193.293.jpg"]
+placement = "小号中文放原文上方左对齐，约148px/s跟随背景上滚；原可读时段不变，具体位置和裁切以设计事件为准。"
+[[items]]
+id = "line-c-09"
+handling = "不采用中文叠层：工作消息中段及句尾持续被角色挡住，无法确认完整语义，保留源图。"
+[[items]]
+id = "line-c-10"
+handling = "不采用中文叠层：とりあえずも…てみるわ中段不可读，不猜饮药行为，保留原图。"
+[[items]]
+id = "line-c-11"
+handling = "采用c-line-c11，末段右下短气泡随背景上移，从底部可见区域裁入。"
+[[items]]
+id = "line-d-01"
+handling = "采用c-line-d01；源「薬局の」字面不改，中文自然译药店和药妆店。中文移入第一绿色气泡，32px单行放原文上方，左缘与原字对齐，保留顶部及原字间距；第二张图197.064出现，早于主轨s88。前景标题于198.231盖上时停止本条中文，不继续翻译底层残留区域。"
+[[items]]
+id = "line-d-02"
+handling = "采用c-line-d02，神秘店铺消息以单行小辅文放原文上方左对齐，随背景微移；198.231巨字遮住源第二行后停止全文中文，不补遮挡。"
+[[items]]
+id = "line-d-03"
+handling = "采用c-line-d03，温柔/汽水糖笑话以单行小辅文放原文上方；198.231巨字覆盖原消息后停止整句中文，保留原图可见碎片。"
+[[items]]
+id = "line-d-04"
+handling = "采用c-line-d04，喂——（笑）以小辅文放原文上方左对齐，保留催促口吻并避开主字幕。 前景标题于198.231盖上时停止本条中文，不继续翻译底层残留区域。"
+[[items]]
+id = "line-d-05"
+handling = "不采用中文叠层。新帧197.064比197.5露出更多，见…茶……つって（笑），最前关键字仍被主字幕挡住；不据熟悉笑话补猜。证据frames/source/supplemental/000197.064.jpg。"
+[[items]]
+id = "line-e-blurred"
+handling = "不采用长文译层：原画223.757–239.506持续失焦并上滚，模糊段不是可确认的全文源字。口播正常翻译，背景保持模糊。"
+[[items]]
+id = "aside-speed"
+handling = "不重复独立层；（速）已经在主轨1-s83并入我回来了（好快）。源快速切回家是整幅剪切，不添加字幕滑入。"
+[[items]]
+id = "aside-positive"
+handling = "不采用完整乐观叠层：210.143–212.379的全帧及0.2秒运动序列始终只有ポジ…ブ两侧可见，中央被角色挡住，未确认完整源词；主轨安慰语气不代替源字确定性。"
+evidence = ["frames/design/c/source/000210.150.jpg", "frames/design/c/source/000211.200.jpg", "frames/design/c/source/000212.340.jpg", "frames/design/c/motion/view-04.jpg"]
+[[items]]
+id = "aside-senryoku"
+ja = "戦力外通告"
+text_zh = "战力外通告"
+start = 198.231
+end = 199.399
+handling = "仅保留原画戦力外通告，不采用中文叠层。198.198无字、198.231巨字出现；199.366仍在、199.399切镜消失。前景标题出现时，全部底层聊天译文仍在198.231退出；研究中的中文词义仅作理解参考。"
+evidence = ["frames/design/c/fine/view-01.jpg", "frames/design/c/fine/view-02.jpg", "frames/source/transcript-b/boundaries/sheet-005.jpg"]
+[[items]]
+id = "fiction-disclaimer"
+handling = "采用c-fiction-disclaimer。262.696像素全黑，262.729最初极弱字形；265.766余字、265.799全黑，和266.566河景出现分开。淡入约500ms，尾淡出约467ms。低对比阈值敏感，不标无条件frame-confirmed。"
+evidence = ["frames/design/c/disclaimer/sheet-000.jpg", "frames/design/c/disclaimer-tail/sheet-000.jpg"]
+[[items]]
+id = "river-outro"
+handling = "266.566起河景片尾密导航未见新增可译文字；不延长声明、不给静景添加字幕。保留原音和画面。"
+evidence = ["frames/design/c/dense/sheet-005-view-00.jpg", "frames/design/c/dense/sheet-005-view-01.jpg", "frames/design/c/dense/sheet-005-view-02.jpg", "frames/design/c/dense/sheet-005-view-03.jpg"]
+
+[[clips]]
+id = "chat-c-d"
+start = 189.423
+end = 199.399
+purpose = "核对聊天上滚、亮暗变化、还药伏笔、第二屏微缩和战力外突发标题。"
+[[clips]]
+id = "positive"
+start = 210.143
+end = 212.379
+purpose = "核对细手写口播与后层遮挡文字的取舍。"
+[[clips]]
+id = "brush-and-narrow-mincho"
+start = 239.506
+end = 246.046
+purpose = "核对大起大落毛笔和人生句细窄宋体对比。"
+[[clips]]
+id = "last-dose-and-disclaimer"
+start = 257.324
+end = 267.1
+purpose = "核对直接切黑、原音补充、灰色声明淡入淡出与河景切换。"

@@ -1,0 +1,63 @@
+rajio_version = "0.2.1"
+session_id = "20261110T141711-5684c576"
+created_at = "2026-11-10T14:17:11.891Z"
+updated_at = "2026-11-11T06:34:13.541Z"
+current_stage = "done"
+
+[input]
+description = "description.md"
+media = "../../downloads/『幸せになれる薬』があるらしい [Mz2iziPWG1U].mkv"
+media_sha256 = "1528660abc7ecc092db77e4077d1d10b0874e49bcee06c5018cd561c851f2fcc"
+
+[stages.audio]
+status = "done"
+started_at = "2026-11-10T14:17:11.894Z"
+metadata = "audio/metadata.json"
+audio = "audio/extracted.m4a"
+audio_size = 2433149
+audio_sha256 = "c20dedb7c36794844870d71c4104ad0bddcb3cd6de59182c69c3af20739ecd17"
+duration = 274.761
+media_sha256 = "1528660abc7ecc092db77e4077d1d10b0874e49bcee06c5018cd561c851f2fcc"
+strategy = "single_file"
+completed_at = "2026-11-10T14:17:13.118Z"
+
+[stages.transcript_raw]
+status = "done"
+started_at = "2026-11-10T14:17:13.118Z"
+input_audio = "audio/extracted.m4a"
+checkpoints_dir = "transcript/raw/checkpoints"
+input_count = 1
+segments = "transcript/raw/segments.toml"
+segments_sha256 = "9e464db44789f1c818287e3d0a4a4b16fa81aec33d8f1d9882f2ab4a917a90f4"
+completed_at = "2026-11-10T14:18:50.339Z"
+
+[stages.transcript_work]
+status = "committed"
+source_segments = "transcript/raw/segments.toml"
+segments = "transcript/work/segments.toml"
+started_at = "2026-11-10T14:18:50.358Z"
+segments_sha256 = "5f977533f0d239efa289fac9f0d5f8035411a189979c7d790219c01442c25d5a"
+committed_at = "2026-11-10T16:33:00.306Z"
+completed_at = "2026-11-10T16:33:00.306Z"
+
+[stages.translation_work]
+status = "committed"
+source_segments = "transcript/work/segments.toml"
+segments = "translation/work/segments.toml"
+started_at = "2026-11-10T16:33:00.308Z"
+segments_sha256 = "682d8d96335590a9cc03664e0eb0c7aaf66d7648127183718810d3b8228819dd"
+committed_at = "2026-11-11T06:34:13.540Z"
+completed_at = "2026-11-11T06:34:13.540Z"
+
+[stages.export]
+status = "done"
+started_at = "2026-11-11T03:40:27.249Z"
+ja_srt = "output/『幸せになれる薬』があるらしい.ja.srt"
+zh_srt = "output/『幸せになれる薬』があるらしい.zh.srt"
+bilingual_ass = "output/『幸せになれる薬』があるらしい.ja-zh.ass"
+completed_at = "2026-11-11T03:40:27.252Z"
+
+[transcription]
+provider = "elevenlabs"
+model = "scribe_v2"
+segmenter = "integrated"

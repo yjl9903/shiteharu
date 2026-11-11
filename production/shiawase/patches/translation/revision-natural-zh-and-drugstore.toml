@@ -1,0 +1,63 @@
+created_by = "main"
+summary = "统一药店用语，通读后修正日式措辞、语序与重复表达。"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s16"
+zh = "生活上也是！"
+reason = "与前面的工作话题形成对照，避免把日文私生活直接搬进中文。"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s19"
+zh = "公司宾果游戏里抽中了\n一趟出国旅行"
+reason = "宾果大会改为更自然的宾果游戏，并统一前后出国旅行的说法。"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s29"
+zh = "这东西在普通药店\n是买不到的"
+reason = "按用户要求，薬局在本片统一译为药店。"
+skip_checks = [{code="subtitle_gap_too_short",reason="原画66.466/66.500秒の連続切替。"},{code="ja_line_break_can_merge_soft",reason="原画はこの位置で二行表示。原画の分行を保持。"},{code="zh_line_break_can_merge_soft",reason="已对照原画两行；中文分别对应普通药店与无法买到的源画分行。"}]
+
+[[operations]]
+op = "edit"
+segment_id = "1-s38"
+zh = "她好像是碰巧进了家药店\n拿到了一份试用品"
+reason = "统一药店，并将偶然进了改为口语中更自然的碰巧进了。"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s39"
+zh = "吃了觉得还不错"
+reason = "对象是口服药片，吃了比泛指物品的用了更符合中文口语。"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s68"
+zh = "她好像找不到那家药店了"
+reason = "统一药店，明确承接发消息的朋友，去掉好像是的生硬衔接。"
+
+[[operations]]
+op = "edit"
+segment_id = "b006"
+zh = "就是这种药…"
+reason = "展示药品时用就是这种药更符合中文口语，保留迟疑的省略号。"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s85"
+zh = "还是没找到那家店"
+reason = "调整中文语序，保留搜索无果的回指。"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s92"
+zh = "不过那趟出国旅行\n好像去不成了"
+reason = "明确承接先前抽中的旅行，并去掉冗余的是。"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s100"
+zh = "还辞职了"
+reason = "用中文常见的辞职替代辞了工作。"

@@ -1,0 +1,375 @@
+scope = "主口播之外的画面文字候选；不修改工作稿，不是演出参数。"
+path_base = "production/shiawase/"
+time_basis = "scene_start/scene_end 只作场景导航，尚未逐帧确认出现与消失边界；证据文件名为请求seek时间。"
+reading = "〔遮挡〕和〔模糊〕为研究标记，不是原画文字。未用平台字幕；据1920×1080原画手读。药盒与说明书均按本片虚构道具理解。"
+translation_note = "text_zh为补充文字初稿，含研究标记的内容不可直接当正式字幕；完全不可读的两项留空，按handling保留源图。包装文字只翻译道具字面，不代表现实药效或用药指导。"
+
+[[items]]
+id = "line-a-01"
+scene_start = 76.0
+scene_end = 81.0
+ja = "一箱あげるよ〜"
+text_zh = "送你一盒～"
+evidence = ["frames/source/supplemental/000077.000.jpg"]
+handling = "并发独立：聊天气泡，白方；与口播分开。"
+
+[[items]]
+id = "line-a-02"
+scene_start = 76.0
+scene_end = 81.0
+ja = "いいの？"
+text_zh = "可以吗？"
+evidence = ["frames/source/supplemental/000078.000.jpg"]
+handling = "并发独立：绿方回复。"
+
+[[items]]
+id = "line-a-03"
+scene_start = 76.0
+scene_end = 81.0
+ja = "そろそろ買い足〔遮挡〕\nたから"
+text_zh = "差不多也该\n再买些了"
+evidence = ["frames/source/supplemental/000077.000.jpg", "frames/source/supplemental/000078.000.jpg", "frames/source/supplemental/000079.500.jpg"]
+handling = "正式补译可辨主干；原句中段仍遮挡，日文不恢复未知措辞。译文上置蓝区左对齐，避开人物与原字。"
+
+[[items]]
+id = "line-a-04"
+scene_start = 76.0
+scene_end = 81.0
+ja = "一緒に幸せになろ〔遮挡〕"
+text_zh = "一起变幸福吧"
+evidence = ["frames/source/supplemental/000078.000.jpg"]
+handling = "正式补译可辨的共同愿望；日文完整尾词仍未知，译文不代表原文逐字恢复。"
+
+[[items]]
+id = "line-a-05"
+scene_start = 76.0
+scene_end = 81.0
+ja = "告白？"
+text_zh = "告白？"
+evidence = ["frames/source/supplemental/000078.000.jpg", "frames/source/supplemental/000077.000.jpg"]
+handling = "并发独立：右下绿气泡，文字被画面下沿裁掉下半，但上下帧可辨‘告白？’。不要向下扩展到画外。"
+
+[[items]]
+id = "box-front"
+scene_start = 81.0
+scene_end = 89.0
+ja = "PRAESUMO SERIES / P-01\nPRAESUMO®\nプラエスモ錠\n日々の幸福感の不足に。\n幸福感調整製剤 / Emotional Balance Formula\n充足感の低下\n期待感の減退\n将来に対する不安感\n経口錠剤\nフィルムコーティング錠\n48錠\n第2類医薬品"
+text_zh = "PRAESUMO系列 / P-01\nPRAESUMO®\nプラエスモ片\n用于日常幸福感不足。\n幸福感调节制剂 / 情绪平衡配方\n满足感下降\n期待感减退\n对未来感到不安\n口服片剂\n薄膜包衣片\n48片\n第2类医药品"
+evidence = ["frames/source/supplemental/000081.000.jpg", "frames/source/supplemental/000082.000.jpg"]
+handling = "并发独立：品名、宣传语与三项说明可译，英文品名与数字保留源图。药品类别是虚构道具所写，不作为现实分类鉴定。不能压成主口播‘こちら’的译文。"
+
+[[items]]
+id = "box-front-precautions"
+scene_start = 81.0
+scene_end = 89.0
+ja = "使用上の注意 / PRECAUTIONS\n好ましい出来事が連続しても、その持続性は保証されません。\n服用後に生じた変化について、原因の特定はできません。\n将来における幸福感の再取得は保証されません。\n本製品の服用中止後、服用期間中に前倒しされた幸福に対する反動として、これに相当する不利益が生じる場合があります。不利益の発現時期、頻度、継続期間および程度には個人差があり、対人関係の悪化、経済的損失、予期しない事故、その他生活上の好ましくない事象として現れる可能性があります。\n・本商品は、訪れるはずの人生の幸福を先取りするものであり、幸福の総量そのものが増えることはありません。"
+text_zh = "注意事项\n即使好事接连发生，也不保证会持续。\n服用后发生的变化，无法确定其原因。\n不保证今后能够再次获得幸福感。\n停用本品后，服药期间预支的幸福可能产生反作用，带来与之相当的不利后果。不利后果发生的时间、频率、持续时间及程度因人而异，可能表现为人际关系恶化、经济损失、意外事故，以及生活中的其他不如意。\n・本品只是提前支取人生中本应到来的幸福，并不会增加幸福的总量。"
+evidence = ["frames/source/supplemental/000081.000.jpg", "frames/source/supplemental/000082.000.jpg"]
+handling = "并发独立：重要叙事伏笔，保留全文可编辑翻译。成片只能在原有盒面可见时段、按空间和信息层次处理，不能把长段落放满整个药盒场景，也不提前解说其含义。"
+
+[[items]]
+id = "box-back-effects"
+scene_start = 89.0
+scene_end = 91.5
+ja = "プラエスモ錠　PRAESUMO TABLETS\nご使用に際しては、この面の説明をよくお読みください。\n効能・効果\n日常生活における幸福感の不足、充足感の低下、関係性の停滞、将来に対する不安感に伴う一時的な心理的不均衡の調整。"
+text_zh = "プラエスモ片　PRAESUMO片剂\n使用前请仔细阅读本面的说明。\n功效与作用\n调节日常幸福感不足、满足感下降、人际关系停滞，以及对未来感到不安所伴随的暂时性心理失衡。"
+evidence = ["frames/source/supplemental/000089.500.jpg", "frames/source/supplemental/000091.000.jpg"]
+handling = "并发独立候选：道具包装说明。保留其虚构性质，不改写成真实药效宣称。"
+
+[[items]]
+id = "box-back-dosage"
+scene_start = 89.0
+scene_end = 91.5
+ja = "用法・用量\n成人（15歳以上）1回1錠、1日2回を目安に、水またはぬるま湯で服用してください。\nなお、年齢・症状により適宜増減してください。"
+text_zh = "用法与用量\n成人（15岁及以上）一般每次1片，每日2次，用水或温水送服。\n可根据年龄及症状酌情增减。"
+evidence = ["frames/source/supplemental/000089.500.jpg", "frames/source/supplemental/000091.000.jpg"]
+handling = "保留源图为主；如制作道具文字译稿，必须与其余说明同列为虚构包装内容，不能提炼成观众服药提示。"
+
+[[items]]
+id = "box-back-ingredients"
+scene_start = 89.0
+scene_end = 91.5
+ja = "成分・分量（1錠中）\nプラエスモール塩酸塩 …… 25mg\n添加物：乳糖水和物、結晶セルロース、ヒプロメロース、ステアリン酸マグネシウムほか\n内容量　48錠\n製造番号　41086"
+text_zh = "成分与含量（每片）\nプラエスモール盐酸盐 …… 25mg\n辅料：乳糖水合物、微晶纤维素、羟丙甲纤维素、硬脂酸镁等\n规格　48片\n生产批号　41086"
+evidence = ["frames/source/supplemental/000089.500.jpg", "frames/source/supplemental/000091.000.jpg"]
+handling = "保留源图；‘プラエスモール’为画面虚构名，禁止映射成现实药物。研究转写用于完整保留依据。"
+
+[[items]]
+id = "box-back-warning"
+scene_start = 89.0
+scene_end = 91.5
+ja = "使用上の注意\n次の人は服用前に医師、薬剤師又は登録販売者に相談してください。\n・現在、治療中の病気がある人。\n・他の医薬品を服用している人。\n服用後、気分の高揚・判断力の低下、過度の意欲低下などの症状があらわれることがあります。\n作用の発現時間には個人差があります。\n服用を中止した後、一時的に気分の落ち込み、倦怠感、意欲減退があらわれることがあります。\n本剤の服用により得られた幸福感が、将来の生活における同様の体験の減少につながる可能性があります。"
+text_zh = "注意事项\n以下人群服用前请咨询医生、药师或药品注册销售人员。\n・正在接受疾病治疗的人。\n・正在服用其他药品的人。\n服用后可能出现情绪高涨、判断力下降、动力过度减退等症状。\n起效时间因人而异。\n停药后可能暂时出现情绪低落、倦怠、动力减退。\n服用本品获得的幸福感，可能使今后生活中类似的幸福体验减少。"
+evidence = ["frames/source/supplemental/000089.500.jpg", "frames/source/supplemental/000091.000.jpg"]
+handling = "并发独立候选：末项延续预支幸福伏笔，其余为道具说明。合并同义内容时仍保留这份完整源字，不增加超出原画的解释。"
+
+[[items]]
+id = "box-back-storage-makers"
+scene_start = 89.0
+scene_end = 91.5
+ja = "保管上の注意\n直射日光、高温多湿を避けて保管してください。\n乳幼児の手の届かないところに保管してください。\n開封後は、なるべく早く服用してください。\n販売元\nプラエスモ製薬株式会社\n東京都千代田区霞ヶ丘町8-9-4\n製造販売元\n志手春製薬株式会社\n埼玉県川口市青空台7-1-3\n4 582793 921076"
+text_zh = "储存注意事项\n避免阳光直射、高温及潮湿。\n置于婴幼儿接触不到的地方。\n开封后请尽早服用。\n经销商\nプラエスモ制药株式会社\n东京都千代田区霞之丘町8-9-4\n生产销售商\n志手春制药株式会社\n埼玉县川口市青空台7-1-3\n4 582793 921076"
+evidence = ["frames/source/supplemental/000089.500.jpg", "frames/source/supplemental/000091.000.jpg"]
+handling = "保留源图：公司、地址与条码属于虚构道具，不查找并纠正成现实地址；‘志手春’与创作者名呼应，但不借此改写公司名。"
+
+[[items]]
+id = "aside-of-course"
+scene_start = 99.466
+scene_end = 101.535
+ja = "そりゃそう"
+text_zh = "那可不嘛"
+evidence = ["frames/source/transcript-a/boundaries/sheet-012.jpg", "frames/source/supplemental/000101.000.jpg"]
+handling = "并发独立：买到最后一盒后的药盒堆图吐槽，与同期口播‘とかって言われたらしいです’语义不同。区间来自前批连续边界帧记录，正式演出仍须核对淡入和退场。"
+
+[[items]]
+id = "leaflet-japanese"
+scene_start = 110.0
+scene_end = 123.0
+ja = "プラエスモ錠〔其余正文模糊〕"
+text_zh = "プラエスモ片〔其余正文模糊〕"
+evidence = ["frames/source/supplemental/000115.000.jpg", "frames/source/supplemental/000118.000.jpg", "frames/source/supplemental/000120.000.jpg"]
+handling = "保留源图：失焦是原片内容笑点，不能拿药盒背面字填入说明书或输出猜读长文。"
+
+[[items]]
+id = "leaflet-foreign"
+scene_start = 123.0
+scene_end = 131.0
+ja = "PRAESUMO〔外语说明书标题及其余正文模糊〕"
+text_zh = "PRAESUMO〔外语说明书标题及其余正文模糊〕"
+evidence = ["frames/source/supplemental/000126.000.jpg", "frames/source/supplemental/000128.000.jpg"]
+handling = "保留源图：主体为外语而非日文，像拉丁语排版；不鉴定语言、不复原失焦正文。清楚的英文品名保留。"
+
+[[items]]
+id = "line-b-01"
+scene_start = 135.0
+scene_end = 139.0
+ja = "あの薬買ってた薬局さ"
+text_zh = "之前买药的那家店"
+evidence = ["frames/source/supplemental/000135.500.jpg", "frames/source/supplemental/000138.500.jpg"]
+handling = "并发独立：白方聊天。与‘薬局が見つからない’口播相关但非同一内容。"
+
+[[items]]
+id = "line-b-02"
+scene_start = 135.0
+scene_end = 139.0
+ja = "なんか店ごと消えてるん〔遮挡〕\nけど"
+text_zh = "好像整家店都消失了〔遮挡〕"
+evidence = ["frames/source/supplemental/000135.500.jpg", "frames/source/supplemental/000138.500.jpg"]
+handling = "并发独立或同义合并：角色挡住中间一字以上，不补写‘だけど’为完整源字；中文可保守表达已明确的‘整家店都消失了’。"
+
+[[items]]
+id = "line-b-03"
+scene_start = 135.0
+scene_end = 139.0
+ja = "なにごと？"
+text_zh = "什么情况？"
+evidence = ["frames/source/supplemental/000135.500.jpg"]
+handling = "并发独立：白方第三气泡。"
+
+[[items]]
+id = "aside-sagiya"
+scene_start = 141.241
+scene_end = 142.676
+ja = "詐欺屋さん？"
+text_zh = "骗子开的店？"
+evidence = ["frames/source/overview/000142.000.jpg", "frames/source/transcript-b/aside/000142.000.jpg"]
+source_record = "research/evidence/transcript-b.toml#aside-sagiya"
+handling = "并发独立：店铺突然消失后的玩笑疑问，和主口播‘らしいんですよね’分开。译文保留店铺语境与疑问口吻，不强化成有组织的‘诈骗窝点’。scene区间沿用并发主字幕范围，旁注本身起止未逐帧确认；连续帧资料见source_record，不作为精确边界定稿。"
+
+[[items]]
+id = "line-c-01"
+scene_start = 189.0
+scene_end = 197.5
+ja = "さっき探してきたけど無かった"
+text_zh = "刚去找过了，没找到"
+evidence = ["frames/source/supplemental/000190.000.jpg"]
+handling = "并发独立或同义合并：190秒最上沿绿气泡，部分上沿裁切但字形可辨；与当前主口播‘結局お店は見つけられなかった’同义时只呈现一次中文。"
+
+[[items]]
+id = "line-c-02"
+scene_start = 189.0
+scene_end = 197.5
+ja = "場所合ってる？"
+text_zh = "地方找对了吗？"
+evidence = ["frames/source/supplemental/000190.000.jpg"]
+handling = "并发独立：绿方。"
+
+[[items]]
+id = "line-c-03"
+scene_start = 189.0
+scene_end = 197.5
+ja = "合ってる"
+text_zh = "找对了"
+evidence = ["frames/source/supplemental/000190.000.jpg", "frames/source/supplemental/000192.000.jpg"]
+handling = "并发独立：白方。"
+
+[[items]]
+id = "line-c-04"
+scene_start = 189.0
+scene_end = 197.5
+ja = "やっぱないか〔遮挡〕"
+text_zh = "果然没有啊〔遮挡〕"
+evidence = ["frames/source/supplemental/000192.000.jpg"]
+handling = "并发独立候选：可读部分完整表达‘果然没有啊’，右端是否另有字仍不确定。"
+
+[[items]]
+id = "line-c-05"
+scene_start = 189.0
+scene_end = 197.5
+ja = "えー困ったな"
+text_zh = "哎，这下麻烦了"
+evidence = ["frames/source/supplemental/000194.000.jpg"]
+handling = "并发独立：白方。"
+
+[[items]]
+id = "line-c-06"
+scene_start = 189.0
+scene_end = 197.5
+ja = "しゃあないか"
+text_zh = "那也没办法"
+evidence = ["frames/source/supplemental/000192.000.jpg", "frames/source/supplemental/000196.000.jpg"]
+handling = "并发独立：两个时点互补，白方。"
+
+[[items]]
+id = "line-c-07"
+scene_start = 189.0
+scene_end = 197.5
+ja = "もらった薬使ってないから今度返す\nね"
+text_zh = "你给我的药还没吃，下次还你吧"
+evidence = ["frames/source/supplemental/000197.000.jpg"]
+handling = "并发独立：197秒滚动后绿气泡完整可读；此前192–196秒被角色遮住的部分以此帧为依据，不靠剧情补字。"
+
+[[items]]
+id = "line-c-08"
+scene_start = 189.0
+scene_end = 197.5
+ja = "了解！ありが〔遮挡〕"
+text_zh = "好！〔遮挡〕"
+evidence = ["frames/source/supplemental/000197.000.jpg", "frames/source/supplemental/000194.000.jpg"]
+handling = "保留源图或保守译可读‘了解’，不补完整‘ありがとう’。"
+
+[[items]]
+id = "line-c-09"
+scene_start = 189.0
+scene_end = 197.5
+ja = "仕事もいい感〔遮挡〕\nめ時だったの〔遮挡〕"
+text_zh = "工作也〔遮挡〕\n〔遮挡〕时候〔遮挡〕"
+evidence = ["frames/source/supplemental/000196.000.jpg", "frames/source/supplemental/000197.000.jpg"]
+handling = "保留源图：句中大片遮挡，不用后文工作受挫的叙事填补此处。"
+
+[[items]]
+id = "line-c-10"
+scene_start = 189.0
+scene_end = 197.5
+ja = "とりあえずも〔遮挡〕\nてみるわ"
+text_zh = "总之先〔遮挡〕试试看"
+evidence = ["frames/source/supplemental/000197.000.jpg"]
+handling = "保留源图：中段不可读，不能猜写‘飲んで’。"
+
+[[items]]
+id = "line-c-11"
+scene_start = 189.0
+scene_end = 197.5
+ja = "はい"
+text_zh = "好"
+evidence = ["frames/source/supplemental/000197.000.jpg"]
+handling = "并发独立：右下绿气泡。"
+
+[[items]]
+id = "line-d-01"
+scene_start = 197.0
+scene_end = 200.0
+ja = "薬局のドラッグストアの違い\nって何？"
+text_zh = "药店和药妆店有什么区别？"
+evidence = ["frames/source/supplemental/000197.500.jpg"]
+handling = "并发独立：原画确实是‘薬局のドラッグストア’，日文保留字面，不静默纠正为‘薬局と’；中文按语义‘药店和药妆店有什么区别？’。"
+
+[[items]]
+id = "line-d-02"
+scene_start = 197.0
+scene_end = 200.0
+ja = "あの薬は無かったけど謎のお店出現\nしてた"
+text_zh = "药没找到，倒冒出家神秘小店"
+evidence = ["frames/source/supplemental/000197.500.jpg"]
+handling = "并发独立：绿方，与主口播不同的新信息。"
+
+[[items]]
+id = "line-d-03"
+scene_start = 197.0
+scene_end = 200.0
+ja = "半分優しさでできてる薬を全部優し\nさにしたのがラムネ？"
+text_zh = "一半是温柔的药，全换成温柔就成汽水糖了？"
+evidence = ["frames/source/supplemental/000197.500.jpg"]
+handling = "并发独立：绿方笑话，ラムネ为糖片；不套写真实药品品牌。"
+
+[[items]]
+id = "line-d-04"
+scene_start = 197.0
+scene_end = 200.0
+ja = "おーい（笑）"
+text_zh = "喂——（笑）"
+evidence = ["frames/source/supplemental/000197.500.jpg"]
+handling = "并发独立：绿方催促。"
+
+[[items]]
+id = "line-d-05"
+scene_start = 197.0
+scene_end = 200.0
+ja = "〔主字幕遮挡〕"
+text_zh = ""
+evidence = ["frames/source/supplemental/000197.500.jpg", "frames/source/supplemental/000198.500.jpg"]
+handling = "保留源图：最底部另有一绿气泡，主要文字被主字幕覆盖，仅见字形碎片，不能凭截图猜全句。"
+
+[[items]]
+id = "line-e-blurred"
+scene_start = 223.0
+scene_end = 239.0
+ja = "〔长篇聊天正文失焦、角色遮挡〕"
+text_zh = ""
+evidence = ["frames/source/supplemental/000226.000.jpg", "frames/source/supplemental/000230.000.jpg", "frames/source/supplemental/000234.000.jpg", "frames/source/supplemental/000238.000.jpg"]
+handling = "保留源图：原画长文强模糊。虽能辨认‘実家に戻って…’等碎片，不足以确认整段；主口播已明确叙述的内容正常翻译，不把推测聊天全文叠上。"
+
+[[items]]
+id = "aside-human"
+scene_start = 53.0
+scene_end = 55.5
+ja = "人間辞めた？"
+text_zh = "不做人了？"
+evidence = ["frames/source/supplemental/000054.000.jpg"]
+handling = "并发独立：主口播‘らしいです’之外的巨大吐槽。检查主轨若已含此条勿重复。"
+
+[[items]]
+id = "aside-speed"
+scene_start = 187.0
+scene_end = 189.0
+ja = "（速）"
+text_zh = "（好快）"
+evidence = ["frames/source/supplemental/000188.000.jpg"]
+handling = "同义合并：并入主字幕‘ただいま（速）’中的括注；不是额外说出的词。"
+
+[[items]]
+id = "aside-positive"
+scene_start = 211.0
+scene_end = 213.0
+ja = "ポジティブ〔中央被角色遮挡〕"
+text_zh = "乐观〔暂读，中央被角色遮挡〕"
+evidence = ["frames/source/supplemental/000212.000.jpg"]
+handling = "并发独立候选：可见左‘ポジ’和右‘ブ’，中间被角色挡住；‘ポジティブ’为暂读词形，不能宣称全字无遮挡可读。"
+
+[[items]]
+id = "fiction-disclaimer"
+scene_start = 263.0
+scene_end = 266.0
+ja = "※本作はフィクションです。\n作中に登場する人物・団体・商品・薬物等はすべて架空のものであり、実在するものとは一切関係ありません。"
+text_zh = "※本作品纯属虚构。\n作品中出现的人物、团体、商品、药物等均为虚构，与现实中的人、事、物概无关联。"
+evidence = ["frames/source/supplemental/000263.000.jpg", "frames/source/supplemental/000264.000.jpg", "frames/source/supplemental/000265.000.jpg"]
+handling = "并发独立：黑底左下两行，低对比是原画设置；应加中文辅助，保留原文，不把字幕延长到河边片尾画面。实际帧边界待设计阶段核对。"
+
+[[items]]
+id = "aside-senryoku"
+scene_start = 198.231
+scene_end = 199.399
+ja = "戦力外通告"
+text_zh = "战力外通告"
+evidence = ["frames/design/c/fine/view-01.jpg", "frames/design/c/fine/view-02.jpg", "frames/source/transcript-b/boundaries/sheet-005.jpg"]
+handling = "仅保留原画戦力外通告，不采用中文叠层。198.198无字、198.231巨字出现；199.366仍在、199.399切镜消失。前景标题出现时，全部底层聊天译文仍在198.231退出；研究中的中文词义仅作理解参考。"

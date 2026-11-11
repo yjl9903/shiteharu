@@ -1,0 +1,15 @@
+width = 640
+stride = 1
+columns = 4
+groups_per_sheet = 4
+windows = [
+{start=1.20,end=1.44},{start=3.86,end=3.98},
+{start=7.40,end=7.64},{start=9.36,end=9.49},
+{start=22.92,end=23.20},{start=26.52,end=26.80},
+{start=28.22,end=28.50},{start=31.69,end=31.97},
+{start=38.03,end=38.30},{start=46.71,end=46.99},
+{start=53.08,end=53.42},{start=54.31,end=54.56},
+{start=76.88,end=77.16},{start=80.78,end=81.08},
+{start=82.73,end=83.02},{start=83.90,end=84.18},
+{start=86.71,end=86.95},{start=88.35,end=88.50}
+]

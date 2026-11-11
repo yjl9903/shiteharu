@@ -1,0 +1,17 @@
+crop = [0, 760, 1920, 320]
+width = 960
+columns = 4
+groups_per_sheet = 3
+windows = [
+{start=15.7,end=16.05},
+{start=46.7,end=47.4},
+{start=48.3,end=48.7},
+{start=49.0,end=49.4},
+{start=50.3,end=50.7},
+{start=51.0,end=51.4},
+{start=51.7,end=52.1},
+{start=53.1,end=53.5},
+{start=81.65,end=82.0},
+{start=113.0,end=113.9},
+{start=127.35,end=128.4}
+]
