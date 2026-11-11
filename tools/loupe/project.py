@@ -65,6 +65,12 @@ class Project:
             raise ValueError("预览配置 version 必须为 1")
         if not isinstance(self.config.get("content", {}), dict):
             raise ValueError("页面展示内容请直接写在 preview.toml 的 [content] 表中")
+        if 'stills' in self.config:
+            spec = self.config['stills']
+            if not isinstance(spec, dict) or set(spec) != {'forge'}:
+                raise ValueError('[stills] 仅接受 forge 配置路径')
+            if self.resolve(spec['forge']).parent != self.root:
+                raise ValueError('Forge 配置必须位于同一工程根目录')
         if "output" in self.config:
             self.output = self.resolve(self.config["output"])
             if self.output == self.root or not self.output.is_relative_to(self.root):
@@ -150,6 +156,23 @@ class Project:
                 raise ValueError(f"{side} 视频正在写入，请稍后重试")
             stamps[name] = (after.st_size, after.st_mtime_ns)
             videos.append(path)
+        forge = self.config.get('stills', {}).get('forge')
+        if forge:
+            config = self.read_config(self.resolve(forge))
+            if 'media_session' in config:
+                self.read_config(self.resolve(config['media_session']))
+            for key in ('timeline', 'defaults', 'fonts'):
+                self.read(self.resolve(config[key]))
+            for pattern in config['overlays']:
+                self.resolve(pattern)
+                for path in sorted(self.root.glob(pattern)):
+                    self.read_config(path)
+            forge_fonts = self.read_config(self.resolve(config['fonts']))
+            for font in forge_fonts.values():
+                stat = self.resolve(font['file']).stat()
+                stamps[font['file']] = (stat.st_size, stat.st_mtime_ns)
+            receipt = videos[1].with_name(videos[1].name + '.render.json')
+            stamps['render_receipt'] = digest(receipt.read_bytes()) if receipt.is_file() else None
         tolerance = float(self.config.get("duration_tolerance", .25))
         if tolerance < 0 or not math.isfinite(tolerance):
             raise ValueError("duration_tolerance 必须是非负有限数")
@@ -175,6 +198,8 @@ class Project:
         tool_files = (sorted(Path(__file__).parent.glob("*.py"))
                       + sorted((Path(__file__).parent / "assets").glob("*"))
                       + sorted((REPOSITORY / 'tools/captions').glob('*.py')))
+        if forge:
+            tool_files += sorted((REPOSITORY / 'tools/forge').rglob('*.py'))
         tool_hash = digest(b"".join(p.read_bytes() for p in tool_files if p.is_file()))
         revision = digest(json.dumps([self.snapshots, stamps, tool_hash], sort_keys=True).encode())[:20]
         return dict(revision=revision, timeline=events, videos=videos, media=metadata,

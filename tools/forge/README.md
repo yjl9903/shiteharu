@@ -43,11 +43,12 @@ uv run --locked python tools/forge/forge.py --config production/shingouki/forge.
 | `check-inputs [--no-media]` | 只读检查时间轴、设计、正式/本机字体、派生源资产、原片 SHA-256 以及 FFmpeg 的 ass/libx264/AAC 能力；本机字体身份来自 `fonts/local-fonts.toml`。`--no-media` 跳过原片与工具检查，不检查历史证据及其他候选。准备方法见 [迁移与恢复指南](../../docs/migration.md)。 |
 | `build [--output DIR]` | 生成主轨、审阅轨 ASS 与两份 SRT。输出目录可覆盖，用于回归比较。 |
 | `fonts-prepare` | 校验并复制配置字体到缓存，移除缓存中不再配置的字体。 |
-| `render [preview\|full\|soft]` | 构建字幕、准备字体、渲染所选视频；成功并通过时长校验后才替换目标。 |
+| `render [preview\|full\|soft]` | 构建字幕、准备字体、渲染所选视频；成功并通过时长校验后才替换目标。烧录视频同时生成 `.render.json` 字幕签名，供 Loupe 判断完整视频是否 dirty。 |
 | `compare-clips [FILTER]`、`compare-stills` | 按工程选定片段生成原片／译文对照视频和截图。 |
 | `source-frames --start S [--end E --step N --label NAME]` | 采样原片并生成联系表；标签是请求时间，不是字幕边界认证。 |
 | `source-boundary TIME [--radius R --crop x,y,w,h --label NAME]` | 提取时间附近的全部解码帧，标注真实 PTS，保存捕获参数。 |
 | `review-stills [--start S --end E --label NAME --at TIME]` | 按每条事件中点或指定时间生成原片／译文对照；使用当前构建的 ASS。 |
+| `preview-plan` | 为 Loupe 输出当前 ASS、逐事件签名和字体签名；只准备缓存，不导出完整视频。 |
 | `audit [--output PATH]` | 检查所有事件字形、逐帧状态、设计描述、证据引用及机器路径，保存字体哈希。 |
 | `audit-layout [--start S --end E --label NAME]` | 渲染透明背景墨迹，标记与源字框重叠、触边的候选；仍须人工查看。 |
 | `calibrate-top` | **修改设计位置**，通过实际 libass 渲染测量顶部字形。结果仍需人工检查。 |
@@ -66,11 +67,15 @@ uv run --locked python tools/forge/forge.py --config production/shingouki/forge.
 
 混合字体使用 `text_runs = [{length = 3, font_role = "brush"}, ...]`，只指定连续字符数量和字体角色，不复制正文。数量之和必须等于译文长度，不能同时使用逐行布局、竖排或逐字动画。`typewriter` 可用 `reveal_ms` 为每个非换行字符提供递增的出现时刻；未指定时继续使用 `char_ms`。这些参数必须有原片依据。
 
+双轮廓使用 `outer_outline = {width = 9, color = "FFFFFF"}`，总宽度须大于 `outline`；内外描边共享字面、时间、裁切与运动。可同时使用 `soft_shadow`，叠放顺序为柔影、外描边、内描边与字面。
+
+原画文字无需重复叠加时，事件设置 `source_only = true`：中文 ASS/SRT 不输出该条，日文审阅轨与工作时间轴保留。
+
 审计字段 `source_boxes` 使用画布坐标的 `[left, top, right, bottom]` 矩形；`evidence` 为工程相对截图路径，`timing_status = "frame-confirmed"` 只适用于确实查看过相邻源帧的事件。技术审计不会自动做出这个判断，且联系表采样不能冒充完整动态观看。
 
 ## 实现与验证
 
-`forge.py` 解析参数；`pipeline/paths.py` 载入显式工程上下文；`subtitles/`、`fonts/`、`delivery/`、`research/` 分别负责对应流程。文字分段与字体角色解析和 Loupe 共用 `tools/captions/`，复制工具时须一并保留。内部模块由 CLI 在配置完成后运行，不作为独立脚本或多工程常驻服务接口。
+`forge.py` 解析参数；`pipeline/paths.py` 载入显式工程上下文；`subtitles/`、`fonts/`、`delivery/`、`research/` 分别负责对应流程。完整渲染和快速预览共用 `subtitles/render_plan.py`，把 ASS 与字体固定到工程缓存，避免编辑或预览刷新改变正在渲染的输入；失败编码清理临时文件，保留已有视频和签名。文字分段与字体角色解析和 Loupe 共用 `tools/captions/`，复制工具时须一并保留。内部模块由 CLI 在配置完成后运行，不作为独立脚本或多工程常驻服务接口。
 
 ```sh
 uv run --locked python -m unittest discover -s tools/forge/tests -v

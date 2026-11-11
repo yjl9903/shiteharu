@@ -70,6 +70,8 @@ def tags(e,fonts):
     return s
 
 def render_event(e,fonts):
+    if e.get('source_only'):
+        return ''
     if 'text_runs' in e and ('line_breaks' in e or 'line_advance' in e or e.get('text_layout')=='vertical'):
         raise ValueError(f'text_runs cannot combine with per-row layout in {e["id"]}')
     if 'line_breaks' in e:
@@ -180,6 +182,7 @@ def load():
     if len({e['id'] for e in events})!=len(events):raise ValueError('Duplicate event IDs')
     for e in events:
         if not 0<=e['start']<e['end']<=CONFIG['duration']:raise ValueError(f'Bad timing {e["id"]}')
+        if not isinstance(e.get('source_only',False),bool):raise ValueError(f'Invalid source_only in {e["id"]}')
         if e['font_role'] not in fonts:raise ValueError(f'Unknown font role {e["font_role"]}')
         font_runs(e['zh'],e,fonts,e['id'])
         if not e.get('ja') or not e.get('zh'):raise ValueError(f'Missing bilingual text {e["id"]}')
@@ -206,7 +209,8 @@ def main(output=None):
         ja.append(line(e,esc(e['ja']),fr'\an8\pos({review['x']},{y})\fs{fs}\fscx{sx:.2f}\bord{review['outline']}\shad{review['shadow']}'))
     (out/CONFIG['review_ass']).write_text(header(fonts[CONFIG['review']['font']]['family'])+''.join(ja))
     for lang,filename in [('ja',CONFIG['source_srt']),('zh',CONFIG['text_srt'])]:
-        (out/filename).write_text('\n'.join(f'{i}\n{srt_time(e["start"])} --> {srt_time(e["end"])}\n{e[lang]}\n' for i,e in enumerate(events,1)))
+        selected=[e for e in events if lang=='ja' or not e.get('source_only')]
+        (out/filename).write_text('\n'.join(f'{i}\n{srt_time(e["start"])} --> {srt_time(e["end"])}\n{e[lang]}\n' for i,e in enumerate(selected,1)))
     print(f'Built {len(events)} events; {sum(bool(e.get("supplemental")) for e in events)} supplemental; '+str(out))
 if __name__=='__main__':
     parser=argparse.ArgumentParser(description=__doc__)

@@ -12,7 +12,6 @@ import math
 import os
 from pathlib import Path
 import re
-import shutil
 import subprocess
 import tempfile
 import threading
@@ -20,6 +19,7 @@ from urllib.parse import unquote, urlsplit
 
 from project import Project, probe
 from fonts import export_fonts
+from live_stills import cached_media, prepare_plan, render_frames, video_state
 
 ASSETS = Path(__file__).resolve().parent / "assets"
 
@@ -65,9 +65,9 @@ def atomic(path, value):
         temp.unlink(missing_ok=True)
 
 
-def ffmpeg(args):
+def ffmpeg(args, *, cwd=None):
     result = subprocess.run(["ffmpeg", "-hide_banner", "-loglevel", "error", "-y", *map(str, args)],
-                            capture_output=True, text=True)
+                            capture_output=True, text=True, cwd=cwd)
     if result.returncode:
         # ffmpeg stderr may contain machine-specific paths. Do not persist it.
         raise ValueError("ffmpeg 处理失败，请检查媒体格式及磁盘空间")
@@ -101,13 +101,18 @@ def extract_frames(inputs, folder, width):
     frames = sorted({r["frame"] for r in rows})
     if not frames:
         return []
-    expression = "+".join(f"eq(n,{n})" for n in frames)
+    # Balance additions so long timelines do not exceed FFmpeg's expression depth.
+    terms = [f"eq(n,{n})" for n in frames]
+    while len(terms) > 1:
+        terms = [f"({terms[i]}+{terms[i + 1]})" if i + 1 < len(terms) else terms[i]
+                 for i in range(0, len(terms), 2)]
+    expression = terms[0]
     for side, source in zip(("original", "rendered"), inputs["videos"]):
         height = max(2, round(width / inputs["media"][side]["display_ratio"] / 2) * 2)
         # A filter script avoids shell quoting and command-line length limits on long timelines.
         filter_path = folder / "frames.filter"
         filter_path.write_text(f"fps={rate},select='{expression}',scale={width}:{height},setsar=1", encoding="utf-8")
-        ffmpeg(["-i", source, "-filter_script:v", filter_path, "-fps_mode", "vfr", "-q:v", "3",
+        ffmpeg(["-i", source, "-/filter:v", filter_path, "-fps_mode", "vfr", "-q:v", "3",
                 "-threads", "2", folder / f"{side}-%06d.jpg"])
         filter_path.unlink()
         outputs = sorted(folder.glob(f"{side}-*.jpg"))
@@ -147,50 +152,55 @@ class Preview:
         inputs = project.inputs()
         revision = inputs["revision"]
         manifest = self.output / "snapshot.json"
+        previous = None
         if manifest.exists():
             previous = json.loads(manifest.read_text())
             urls = [m["url"] for m in previous["media"].values()]
             urls += [r[s] for r in previous["frames"] for s in ("original", "rendered")]
             urls += [f["url"] for f in previous["fonts"]]
             if previous["revision"] == revision and all((self.output / p).is_file() for p in urls):
-                self.status("ready", revision=revision)
+                self.status("ready", revision=revision, video_dirty=previous.get('video_state', {}).get('dirty', False))
                 return previous
         self.status("building", revision=revision)
         versions = self.output / "snapshots"
         versions.mkdir(exist_ok=True)
-        # Immutable version folders: a single manifest switch publishes both videos and all frames.
-        with tempfile.TemporaryDirectory(prefix="pending-", dir=versions) as tmp:
-            stage = Path(tmp)
-            media = {}
-            for side, source in zip(("original", "rendered"), inputs["videos"]):
-                name, metadata = snapshot_video(source, inputs["media"][side], stage, side)
-                media[side] = {**inputs["media"][side], **metadata, "url": name}
-            width = project.config.get("thumbnail_width", 960)
-            if not isinstance(width, int) or width < 2 or width > 4096:
-                raise ValueError("thumbnail_width 必须在 2 到 4096 之间")
-            frames = extract_frames(inputs, stage, width)
-            fonts = export_fonts(project, inputs["fonts"], inputs["timeline"], stage / "fonts")
-            # Re-read every input, including overlay inventory and both video sources, before publishing.
-            if Project(self.config).inputs()["revision"] != revision:
-                raise ValueError("生成期间输入发生变化，保留上一份快照并等待重试")
-            # A nonce also permits rebuilding a damaged version without overwriting files in use.
-            version = revision + "-" + stage.name.removeprefix("pending-")
-            destination = versions / version
-            os.rename(stage, destination)
-        prefix = "snapshots/" + version + "/"
-        for m in media.values():
-            m["url"] = prefix + m["url"]
-        for row in frames:
-            for side in ("original", "rendered"):
-                row[side] = prefix + row[side]
+        width = project.config.get("thumbnail_width", 960)
+        if not isinstance(width, int) or width < 2 or width > 4096:
+            raise ValueError("thumbnail_width 必须在 2 到 4096 之间")
+        media = {side: cached_media(self.output, source, inputs['media'][side], side, previous, snapshot_video)
+                 for side, source in zip(('original', 'rendered'), inputs['videos'])}
+        state, stills = None, None
+        if project.config.get('stills'):
+            plan = prepare_plan(project)
+            frames, changed = render_frames(project, inputs, self.output, plan, previous, width, ffmpeg)
+            state = video_state(inputs['videos'][1], plan)
+            stills = dict(live=True, changed_images=changed)
+        else:
+            with tempfile.TemporaryDirectory(prefix="pending-", dir=versions) as tmp:
+                stage = Path(tmp)
+                frames = extract_frames(inputs, stage, width)
+                version = revision + '-' + stage.name.removeprefix('pending-')
+                os.rename(stage, versions / version)
+            for row in frames:
+                for side in ('original', 'rendered'):
+                    row[side] = 'snapshots/' + version + '/' + row[side]
+        font_folder = versions / 'assets/fonts'
+        font_folder.mkdir(parents=True, exist_ok=True)
+        fonts = export_fonts(project, inputs['fonts'], inputs['timeline'], font_folder)
         for font in fonts:
-            font["url"] = prefix + font["url"]
+            font['url'] = 'snapshots/assets/' + font['url']
+        # Shared assets are immutable; publish only after rechecking every source input.
+        if Project(self.config).inputs()['revision'] != revision:
+            raise ValueError('生成期间输入发生变化，保留上一份快照并等待重试')
         payload = dict(revision=revision, generated_at=datetime.now(timezone.utc).isoformat(),
                        title=project.config.get("title", project.root.name),
                        labels=project.config.get("labels", {}), media=media, timeline=inputs["timeline"],
                        content=inputs["content"], frames=frames, fonts=fonts)
+        if state is not None:
+            payload['video_state'] = state
+            payload['stills'] = stills
         atomic(manifest, payload)
-        self.status("ready", revision=revision)
+        self.status("ready", revision=revision, video_dirty=bool(state and state['dirty']))
         print(f"Preview ready: {len(frames)} events, {revision}", flush=True)
         return payload
 
@@ -316,7 +326,7 @@ def main(argv=None):
     parser.add_argument("--watch", action="store_true")
     parser.add_argument("--validate", action="store_true", help="Read and validate inputs without generating output")
     parser.add_argument("--port", type=int, default=8973)
-    parser.add_argument("--interval", type=float, default=5)
+    parser.add_argument("--interval", type=float, default=1)
     args = parser.parse_args(argv)
     if args.interval <= 0:
         parser.error("--interval must be positive")

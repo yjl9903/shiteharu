@@ -128,12 +128,13 @@ function preciseTime(seconds){const ms=Math.max(0,Math.round(seconds*1000));retu
 function openImage(url,description){const img=$('imageDialog').querySelector('img');img.src=url;img.alt=description;$('imageDialog').showModal();}
 function proofFigure(event,frame,side){
   const l=labels(),source=side==='original',figure=node('figure',undefined,'proof-side');
-  const heading=node('div',l[side],'proof-side-heading');
+  const heading=node('div',!source&&snapshot.stills?.live?'当前字幕预览':l[side],'proof-side-heading');
   if(frame?.[side]){
     const zoom=node('button',undefined,'proof-image'),img=node('img');
     zoom.type='button';zoom.setAttribute('aria-label',`放大${l[side]}画面 · ${event.id}`);
     img.src=frame[side];img.alt=`${l[side]} · ${event.id} · 取帧 ${preciseTime(frame.time)}`;img.loading='lazy';
-    img.width=480;img.height=Math.round(480/snapshot.media[side].display_ratio);img.style.aspectRatio=snapshot.media[side].display_ratio;
+    const ratio=snapshot.stills?.live?snapshot.media.original.display_ratio:snapshot.media[side].display_ratio;
+    img.width=480;img.height=Math.round(480/ratio);img.style.aspectRatio=ratio;
     zoom.onclick=()=>openImage(img.src,img.alt);zoom.append(img);figure.append(heading,zoom);
   }else figure.append(heading,node('p','暂无对照画面','proof-unavailable'));
   const caption=node('figcaption',undefined,'proof-caption');
@@ -184,14 +185,19 @@ function loadVideo(video,url){return new Promise((resolve,reject)=>{
   video.addEventListener('loadedmetadata',ok);video.addEventListener('error',bad);video.src=url;video.load();
 });}
 async function apply(next){
-  const t=original.currentTime,playing=!original.paused;pause();loading=true;playerAvailable(false);playerStatus('正在载入视频…',true);
+  const reload=!snapshot||!mediaReady||['original','rendered'].some(side=>snapshot.media[side].url!==next.media[side].url);
+  const t=original.currentTime,playing=!original.paused;
+  if(reload){pause();loading=true;playerAvailable(false);playerStatus('正在载入视频…',true);}
   try{
     // Reserve each display ratio before assigning sources or waiting for metadata.
     for(const [side,video] of [['original',original],['rendered',rendered]])video.style.setProperty('--video-aspect',next.media[side].display_ratio);
     $('compare').style.setProperty('--aspect',next.media.original.display_ratio);
     const l={...labels(),...next.labels};document.title=next.title;$('title').textContent=next.title;
     drawVideoMetadata(next);
-    $('originalLabel').textContent=l.original;$('renderedLabel').textContent=l.rendered;
+    $('originalLabel').textContent=l.original;$('renderedLabel').textContent=next.stills?.live?'完整视频 · 上次导出':l.rendered;
+    $('videoState').hidden=!next.video_state;
+    $('videoState').classList.toggle('dirty',!!next.video_state?.dirty);
+    $('videoState').textContent=next.video_state?.dirty?'有未导出修改（dirty）· 完整视频仍为上次导出，下方预览反映当前字幕。':'完整视频与当前字幕一致';
     $('mediaInfo').textContent=`${next.media.rendered.source} · ${next.media.rendered.width} × ${next.media.rendered.height}`;
     $('mediaInfo').title=`快照 ${new Date(next.generated_at).toLocaleString()} · ${next.timeline.length} 条字幕 · ${next.media.rendered.frame_rate} fps`;
     snapshot=next;window.PREVIEW_SNAPSHOT=next; // Read-only diagnostic state for browser checks.
@@ -199,9 +205,12 @@ async function apply(next){
     const role=$('role').value;$('role').replaceChildren(new Option('全部',''),...[...new Set(next.timeline.flatMap(e=>e.font_roles))].map(r=>new Option(next.content.role_labels?.[r]||r,r)));if([...$('role').options].some(o=>o.value===role))$('role').value=role;
     if(!next.timeline.some(e=>e.id===selected))selected=next.timeline[0]?.id||'';
     detail();draw(true);
-    await Promise.all([loadVideo(original,next.media.original.url),loadVideo(rendered,next.media.rendered.url)]);
-    playerAvailable(true);drawNavigation();seek(t,false);original.playbackRate=rendered.playbackRate=+$('rate').value;
-    loading=false;playerStatus();if(playing)await play();
+    if(reload){
+      await Promise.all([loadVideo(original,next.media.original.url),loadVideo(rendered,next.media.rendered.url)]);
+      playerAvailable(true);seek(t,false);original.playbackRate=rendered.playbackRate=+$('rate').value;
+      loading=false;playerStatus();if(playing)await play();
+    }
+    drawNavigation();
   }catch(error){playerStatus('视频载入失败：'+error.message);throw error;}finally{loading=false;}
 }
 function syncState(state,message=''){
@@ -211,7 +220,7 @@ function syncState(state,message=''){
   button.setAttribute('aria-busy',String(pending));
   const indicator=button.querySelector('[data-icon]'),symbol=pending?'spinner':state==='ready'?'check':'restart';
   if(indicator.dataset.icon!==symbol){icon(indicator,symbol);indicator.dataset.icon=symbol;}
-  $('syncStatus').textContent=checking?'检查中':pending?'同步中':state==='ready'?'已同步':'重试同步';
+  $('syncStatus').textContent=checking?'检查中':pending?'同步中':state==='ready'?(snapshot?.stills?.live?'预览已更新':'已同步'):'重试同步';
   controlHint('refresh',checking?'正在检查输入':pending?'正在同步':state==='ready'?'已同步，重新检查输入':'同步失败，点击重试');
   $('syncMessage').hidden=pending||!message;$('syncMessage').textContent=message;
 }
@@ -260,7 +269,7 @@ for(const id of ['search','role','focus'])$(id).addEventListener('input',()=>{if
 $('closeImage').onclick=()=>$('imageDialog').close();$('imageDialog').onclick=e=>{if(e.target===$('imageDialog'))$('imageDialog').close();};
 $('refresh').onclick=async()=>{
   if(refreshPending)return;
-  pause();refreshPending=true;syncState('building');
+  refreshPending=true;syncState('building');
   try{
     const r=await fetch('/api/rebuild',{method:'POST',headers:{'X-Preview-Rebuild':'1'}}),data=await r.json();
     if(!r.ok)throw Error(data.message);
@@ -283,4 +292,4 @@ async function initialize(){
   }
   await sync();
 }
-initialize();setInterval(sync,5000);requestAnimationFrame(tick);document.addEventListener('visibilitychange',()=>{if(!document.hidden)sync();});
+initialize();setInterval(sync,1000);requestAnimationFrame(tick);document.addEventListener('visibilitychange',()=>{if(!document.hidden)sync();});

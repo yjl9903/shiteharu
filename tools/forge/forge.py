@@ -18,6 +18,7 @@ COMMANDS = {
     'source-boundary': ('review.source_boundary', '提取边界附近全部解码帧与真实 PTS'),
     'source-atlas': ('review.source_atlas', '按 TOML 窗口采样或排序像素变化候选，供人工审阅'),
     'review-stills': ('review.stills', '逐事件生成原片与中文字幕对照截图'),
+    'preview-plan': ('review.preview_plan', '为 Loupe 准备当前 ASS 和逐事件签名，不导出视频'),
     'audit': ('review.audit', '检查字形、设计、证据与路径；不代替人工审阅'),
     'audit-layout': ('review.layout', '测量中文实际墨迹并标记原字重叠与越界候选'),
     'research-discover': ('research.discover_fonts', '查询候选字体发布记录，写入 research/fonts'),

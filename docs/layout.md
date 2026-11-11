@@ -65,6 +65,7 @@
 | 标准字幕导出 | 中日工作稿 | rajio 写入 `output/` | 文字检查与标准字幕使用者 |
 | 演出字幕构建 | 工作稿、设计、字体配置 | Forge `build` 写入 `deliverables/` 的 ASS/SRT | 视频渲染与局部对照 |
 | 视频渲染 | 原片、工作稿、设计、字体 | Forge `render` 构建字幕并渲染至 `deliverables/` | Loupe、审阅者与投稿工具 |
+| 快速修订预览 | 原片、当前工作稿与设计、上次导出的视频 | Forge `preview-plan` 准备 ASS 和事件签名；Loupe 增量合成单帧，写入自身缓存并标识完整视频 dirty | 审阅者；修订期间不重新烧录整片 |
 | 局部对照 | 原片、已构建 ASS、字体缓存、选段配置 | Forge `compare-clips` 写入 `review/comparisons/*.mp4`；`compare-stills` 从 MP4 中点取 JPG | 审阅者 |
 | 取证与检查 | 原片、字幕、设计、字体 | Forge 取帧到 `frames/`，结构化机器报告到 `review/`，临时墨迹到 `.cache/` | 制作者判断；自动候选不等于验收 |
 | 审阅与发布 | 工程配置显式指定的文件 | Loupe 消费原片、成片和工作稿，运行缓存写入仓库 `.cache/loupe/`；投稿工具读取成片及封面 | 审阅者与发布平台 |

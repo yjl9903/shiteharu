@@ -14,7 +14,7 @@ def export_fonts(project, config, events, folder):
         from fontTools.ttLib import TTFont, TTCollection
     except ImportError as exc:
         raise ValueError("字体检查需要 fonttools；请在仓库根目录运行 uv sync --locked，并通过 uv run --locked python 启动") from exc
-    folder.mkdir(exist_ok=True)
+    folder.mkdir(parents=True, exist_ok=True)
     spans = {event['id']: font_runs(event['text'], event['style'], config, event['id'])
              for event in events}
     faces = []
@@ -58,7 +58,12 @@ def export_fonts(project, config, events, folder):
             dest = folder / (key + ".woff")
             font.flavor = "woff"
             if not dest.exists():
-                font.save(dest)
+                temporary = dest.with_suffix('.tmp.woff')
+                try:
+                    font.save(temporary)
+                    temporary.replace(dest)
+                finally:
+                    temporary.unlink(missing_ok=True)
             faces.append(dict(role=role, family=spec.get("family") or font["name"].getDebugName(1),
                               weight=font["OS/2"].usWeightClass, italic=bool(font["head"].macStyle & 2),
                               source=spec["file"], face_index=index, url="fonts/" + dest.name,

@@ -7,10 +7,11 @@
 | 字体 | 本地文件 | 来源 | 许可 |
 | --- | --- | --- | --- |
 | 马善政楷书（Ma Shan Zheng Regular） | [MaShanZheng-Regular.ttf](mashanzheng/MaShanZheng-Regular.ttf) | [Google Fonts](https://github.com/google/fonts/tree/main/ofl/mashanzheng) · [上游项目](https://github.com/googlefonts/mashanzheng) | [SIL OFL 1.1](mashanzheng/OFL.txt) |
-| 资源圆体（Resource Han Rounded CN Heavy） | [ResourceHanRoundedCN-Heavy.ttf](round/ResourceHanRoundedCN-Heavy.ttf) | [CyanoHao/Resource-Han-Rounded](https://github.com/CyanoHao/Resource-Han-Rounded) | [SIL OFL 1.1](round/OFL-License.txt) |
+| 资源圆体（Resource Han Rounded CN，Heavy／Bold） | [ResourceHanRoundedCN-Heavy.ttf](round/ResourceHanRoundedCN-Heavy.ttf)／[ResourceHanRoundedCN-Bold.ttf](round/ResourceHanRoundedCN-Bold.ttf) | [CyanoHao/Resource-Han-Rounded，0.990 发布版](https://github.com/CyanoHao/Resource-Han-Rounded/releases/tag/v0.990) | [SIL OFL 1.1](round/OFL-License.txt) |
 | 思源宋体（Source Han Serif SC Heavy） | [SourceHanSerifSC-Heavy.otf](mincho/SourceHanSerifSC-Heavy.otf) | [adobe-fonts/source-han-serif](https://github.com/adobe-fonts/source-han-serif) | [SIL OFL 1.1](mincho/LICENSE.txt) |
 | 龙珠体（LongZhuTi Regular） | [LongZhuTi-Regular.ttf](marker/LongZhuTi-Regular.ttf) | [maoken-fonts/LongZhuTi](https://github.com/maoken-fonts/LongZhuTi) | [SIL OFL 1.1](marker/OFL.txt) |
 | 悠哉体（Yozai Regular） | [Yozai-Regular.ttf](casual/Yozai-Regular.ttf) | [lxgw/yozai-font](https://github.com/lxgw/yozai-font) | [SIL OFL 1.1](casual/OFL.txt) |
+| 站酷快乐体（ZCOOL KuaiLe Regular） | [ZCOOLKuaiLe-Regular.ttf](zcool-kuaile/ZCOOLKuaiLe-Regular.ttf) | [Google Fonts](https://github.com/google/fonts/tree/main/ofl/zcoolkuaile) · [上游项目](https://github.com/googlefonts/zcool-kuaile) | [SIL OFL 1.1](zcool-kuaile/OFL.txt) |
 | 庞门正道粗书体 | [PangMen.ttf](brush_title/PangMen.ttf) | [作者发布页](https://mp.weixin.qq.com/s/1ccpLCOrIn81JhV9ulwPIQ) · [来源记录](brush_title/provenance.json) | 作者授权全文尚未归档，许可待核实 |
 
 ## 衍生字体
@@ -22,6 +23,7 @@
 | ShingoukiFractureSC | [ShingoukiFractureSC.ttf](fracture/ShingoukiFractureSC.ttf) | [源界明朝](https://booth.pm/ja/items/1028548)字形，使用思源宋体补充简体字并添加裂纹效果 | [逐字来源与覆盖范围](fracture/ShingoukiFractureSC.json) · [源界明朝 OFL](fracture/OFL-Genkai.txt) · [思源宋体 OFL](fracture/OFL-SourceHanSerif.txt) |
 | ShingoukiMeltSC | [ShingoukiMeltSC.ttf](melt/ShingoukiMeltSC.ttf) | 基于思源宋体的变形字形，仅含「烫」及空格 | [逐字来源与覆盖范围](melt/ShingoukiMeltSC.json) · [思源宋体 OFL](melt/OFL-SourceHanSerif.txt) |
 | ShingoukiDiamondSC | [ShingoukiDiamondSC.ttf](diamond/ShingoukiDiamondSC.ttf) | 基于[风雅宋](https://github.com/maoken-fonts/fengyasong)的菱形装饰字形；视觉参考赤のアリス，未使用其字体轮廓 | [字形记录与覆盖范围](diamond/ShingoukiDiamondSC.json) · [风雅宋 OFL](diamond/OFL-FengYaSong.txt) |
+| ShiawaseFractureSC | [ShiawaseFractureSC.ttf](shiawase-fracture/ShiawaseFractureSC.ttf) | 源界明朝原轮廓；缺失的「该、剂、错、吧」使用思源宋体重字加固定裂纹，收紧全角标点留白 | [逐字来源](shiawase-fracture/ShiawaseFractureSC.json) · [配方](../production/shiawase/research/fonts/recipe.toml) · [源界 OFL](shiawase-fracture/OFL-Genkai.txt) · [思源 OFL](shiawase-fracture/OFL-SourceHanSerif.txt) |
 
 银泽使用仓库内的[源界明朝](genkai/Genkaimincho.ttf)（[来源](genkai/provenance.json)、[OFL](genkai/OFL.txt)）；[GinzawaFractureSC](ginzawa-fracture/GinzawaFractureSC.ttf) 使用同一共享派生工具生成，[逐字来源](ginzawa-fracture/GinzawaFractureSC.json)与[配方](../production/ginzawa/research/fonts/recipe.toml)保留在仓库。简体缺字使用思源宋体重字加固定裂痕近似，并非确认原视频字体。
 

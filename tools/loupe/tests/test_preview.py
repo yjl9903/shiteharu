@@ -132,8 +132,9 @@ class PreviewIntegration(unittest.TestCase):
         second = self.preview.sync()
         self.assertNotEqual(first["revision"], second["revision"])
         for side in ("original", "rendered"):
-            self.assertNotEqual(first["media"][side]["url"], second["media"][side]["url"])
             self.assertTrue((self.preview.output / first["media"][side]["url"]).exists())
+        self.assertNotEqual(first['media']['original']['url'], second['media']['original']['url'])
+        self.assertEqual(first['media']['rendered']['url'], second['media']['rendered']['url'])
 
     def test_inline_content_is_published_and_changes_invalidate_snapshot(self):
         cfg = self.root / "preview.toml"
@@ -156,6 +157,17 @@ class PreviewIntegration(unittest.TestCase):
         cfg.write_text(tomlkit.dumps(document))
         with self.assertRaisesRegex(ValueError, r"\[content\]"):
             Project(cfg)
+
+    def test_long_timeline_extracts_every_selected_frame(self):
+        self.video("rendered", "blue", "320x240", 100)
+        timeline = [{"id": f"caption-{i}", "start": i / 100, "end": (i + .8) / 100,
+                     "source_text": "Hello", "text": "你好", "style": {}}
+                    for i in range(160)]
+        (self.root / "timeline.json").write_text(json.dumps(timeline))
+        snapshot = self.preview.sync()
+        self.assertEqual(len(snapshot["frames"]), 160)
+        for side in ("original", "rendered"):
+            self.assertEqual(len({row[side] for row in snapshot["frames"]}), 160)
 
     def test_failure_preserves_snapshot_and_never_falls_back(self):
         self.preview.sync()
@@ -296,6 +308,117 @@ supplemental_source_text = "extra_original"''')
         result = self.preview.sync()
         self.assertEqual(result["fonts"][0]["missing"], [{"id":"letters","characters":"B"}])
         self.assertTrue((self.preview.output / result["fonts"][0]["url"]).is_file())
+
+    def enable_live_stills(self):
+        from fontTools.fontBuilder import FontBuilder
+        from fontTools.pens.ttGlyphPen import TTGlyphPen
+        builder = FontBuilder(1000, isTTF=True)
+        names = ['.notdef', 'A', 'B']
+        builder.setupGlyphOrder(names)
+        builder.setupCharacterMap({65: 'A', 66: 'B'})
+        glyphs = {}
+        for name in names:
+            pen = TTGlyphPen(None)
+            pen.moveTo((50, 0)); pen.lineTo((500, 0)); pen.lineTo((250, 700)); pen.closePath()
+            glyphs[name] = pen.glyph()
+        builder.setupGlyf(glyphs)
+        builder.setupHorizontalMetrics({name: (600, 0) for name in names})
+        builder.setupHorizontalHeader(ascent=800, descent=-200)
+        builder.setupNameTable(dict(familyName='Fixture', styleName='Regular', uniqueFontIdentifier='live',
+                                    fullName='Fixture', psName='Fixture'))
+        builder.setupOS2(); builder.setupPost(); builder.save(self.root / 'fixture.ttf')
+        (self.root / 'fonts.toml').write_text(tomlkit.dumps({'base': {'file': 'fixture.ttf', 'family': 'Fixture'}}))
+        defaults = dict(font_role='base', fontsize=32, x=90, y=200, align=2, outline=1,
+                        shadow=0, color='FFFFFF', outline_color='000000', effect='none', max_width=160)
+        (self.root / 'defaults.toml').write_text(tomlkit.dumps({'default': defaults}))
+        rows = [dict(id='a', start=0, end=1, source_text='A', text='A'),
+                dict(id='b', start=0, end=1.9, source_text='B', text='B', y=130),
+                dict(id='c', start=1, end=1.9, source_text='A', text='A')]
+        (self.root / 'timeline.json').write_text(json.dumps(rows))
+        config = dict(version=1, title='Live fixture', canvas=[180, 320], duration=2,
+                      media='media/original.mp4', timeline='timeline.json', source_text='source_text', text='text',
+                      fonts='fonts.toml', defaults='defaults.toml', overlays=[], default_font='base',
+                      max_width=160, output='media', performance_ass='zh.ass', review_ass='ja.ass',
+                      source_srt='ja.srt', text_srt='zh.srt', font_cache='.cache/render-fonts',
+                      review=dict(font='base', fontsize=20, x=90, y=10, max_width=160, outline=1,
+                                  shadow=0, line_height=1.3, gap=4),
+                      ass_style=dict(fontsize=32, bold=0, outline=1, shadow=0, align=2,
+                                     margin_left=0, margin_right=0, margin_vertical=0),
+                      render={'full': dict(file='rendered.mp4', crf=25, audio_bitrate='96k')})
+        (self.root / 'forge.toml').write_text(tomlkit.dumps(config))
+        cfg = self.root / 'preview.toml'
+        doc = tomlkit.parse(cfg.read_text())
+        doc['fonts'] = 'fonts.toml'
+        doc['stills'] = {'forge': 'forge.toml'}
+        doc['timeline']['defaults'] = 'defaults.toml'
+        doc['timeline']['defaults_key'] = 'default'
+        cfg.write_text(tomlkit.dumps(doc))
+
+    def test_live_stills_update_overlaps_without_encoding_video_or_fonts(self):
+        self.enable_live_stills()
+        first = self.preview.sync()
+        self.assertTrue(first['video_state']['dirty'])
+        initial = {row['id']: row for row in first['frames']}
+        font_file = self.preview.output / first['fonts'][0]['url']
+        font_mtime = font_file.stat().st_mtime_ns
+        source = self.root / 'media/rendered.mp4'
+        video_mtime = source.stat().st_mtime_ns
+        rows = json.loads((self.root / 'timeline.json').read_text())
+        rows[0]['x'] = 110
+        (self.root / 'timeline.json').write_text(json.dumps(rows))
+        with patch('loupe.snapshot_video', side_effect=AssertionError('must reuse full videos')):
+            second = self.preview.sync()
+        updated = {row['id']: row for row in second['frames']}
+        for name in ['a', 'b']:
+            self.assertNotEqual(initial[name]['rendered'], updated[name]['rendered'])
+        self.assertEqual(initial['c']['rendered'], updated['c']['rendered'])
+        self.assertEqual(second['stills']['changed_images'], 2)
+        self.assertEqual(font_file.stat().st_mtime_ns, font_mtime)
+        self.assertEqual(source.stat().st_mtime_ns, video_mtime)
+        self.assertEqual(first['media'], second['media'])
+        for name in initial:
+            self.assertEqual(initial[name]['original'], updated[name]['original'])
+        # An explicitly requested full render writes the matching receipt and clears dirty.
+        result = subprocess.run([sys.executable, str(TOOL.parent / 'forge/forge.py'),
+                                 '--config', str(self.root / 'forge.toml'), 'render', 'full'],
+                                capture_output=True, text=True)
+        self.assertEqual(result.returncode, 0, result.stderr)
+        self.assertFalse(self.preview.sync()['video_state']['dirty'])
+        # Editing after export marks the unchanged full video dirty again.
+        rows[2]['text'] = 'B'
+        (self.root / 'timeline.json').write_text(json.dumps(rows))
+        self.assertTrue(self.preview.sync()['video_state']['dirty'])
+        # Invalid current libass design cannot replace a valid published preview.
+        published = (self.preview.output / 'snapshot.json').read_bytes()
+        rows[0]['line_breaks'] = [99]
+        (self.root / 'timeline.json').write_text(json.dumps(rows))
+        with self.assertRaisesRegex(ValueError, 'Forge 快速预览准备失败'):
+            self.preview.sync()
+        self.assertEqual((self.preview.output / 'snapshot.json').read_bytes(), published)
+
+    def test_live_stills_watches_forge_media_session(self):
+        self.enable_live_stills()
+        config = self.root / 'forge.toml'
+        doc = tomlkit.parse(config.read_text())
+        doc.pop('media')
+        doc['media_session'] = 'session.toml'
+        config.write_text(tomlkit.dumps(doc))
+        session = self.root / 'session.toml'
+        session.write_text(tomlkit.dumps({'input': {'media': 'media/original.mp4'}}))
+        self.preview.sync()
+        published = (self.preview.output / 'snapshot.json').read_bytes()
+        session.write_text(tomlkit.dumps({'input': {'media': 'media/rendered.mp4'}}))
+        with self.assertRaisesRegex(ValueError, '原片不一致'):
+            self.preview.sync()
+        self.assertEqual((self.preview.output / 'snapshot.json').read_bytes(), published)
+
+    def test_live_stills_rejects_another_forge_project_root(self):
+        cfg = self.root / 'preview.toml'
+        doc = tomlkit.parse(cfg.read_text())
+        doc['stills'] = {'forge': 'nested/forge.toml'}
+        cfg.write_text(tomlkit.dumps(doc))
+        with self.assertRaisesRegex(ValueError, '同一工程根目录'):
+            Project(cfg)
 
 
 if __name__ == "__main__":

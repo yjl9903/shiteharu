@@ -41,8 +41,8 @@ def make(name,text,melt=False):
    for i,(x,y) in enumerate(glyph.coordinates):
     glyph.coordinates[i]=(round(x+24*math.sin(y/67)+11*math.sin(y/24)),round(y+17*math.sin(x/83)))
   advance,bearing=round(gs[gn].width*scale),0
-  if not melt and ch in '「」':
-   # Full-width quote advances left a large empty cell after the opening mark.
+  if not melt and ch in '「」（）':
+   # Full-width punctuation advances leave large gaps around Latin annotations.
    # Keep the original outline, with symmetric 20 em-unit side bearings.
    xmin=min(x for x,y in glyph.coordinates);xmax=max(x for x,y in glyph.coordinates)
    for i,(x,y) in enumerate(glyph.coordinates):glyph.coordinates[i]=(x-xmin+20,y)

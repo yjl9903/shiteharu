@@ -97,6 +97,25 @@ class ForgeTests(unittest.TestCase):
         self.command('research-propose',success=False)
         self.assertFalse((self.project/'research').exists())
 
+    def test_source_only_omits_translated_tracks_and_preserves_source(self):
+        timeline=(self.project/'timeline.json').read_bytes()
+        events=tomllib.loads((self.project/'events.toml').read_text())
+        events['events'].append({'id':'first','source_only':True})
+        write_data(self.project/'events.toml',events)
+        self.command('build')
+        out=self.project/'output'
+        self.assertNotIn(',first,',(out/'translated.ass').read_text())
+        self.assertIn(',second,',(out/'translated.ass').read_text())
+        self.assertIn(',first,',(out/'source.ass').read_text())
+        self.assertIn('00:00:00,000 --> 00:00:01,000',(out/'source.srt').read_text())
+        translated=(out/'translated.srt').read_text()
+        self.assertNotIn('00:00:00,000 --> 00:00:01,000',translated)
+        self.assertTrue(translated.startswith('1\n00:00:01,000'))
+        self.assertEqual(timeline,(self.project/'timeline.json').read_bytes())
+        events['events'][-1]['source_only']='true'
+        write_data(self.project/'events.toml',events)
+        self.command('build',success=False)
+
     def test_migration_preflight_rejects_missing_changed_and_external_inputs(self):
         import hashlib
         checkout = self.root / 'checkout'
@@ -251,6 +270,33 @@ class ForgeTests(unittest.TestCase):
         self.assertEqual(before,{name:(self.project/name).read_bytes() for name in before})
 
     @unittest.skipUnless(shutil.which('ffmpeg'), 'FFmpeg required')
+    def test_outer_outline_keeps_both_contours_during_reveal(self):
+        from PIL import Image
+        create_font(self.project/'fonts/fixture.ttf')
+        write_data(self.project/'events.toml', {'events':[{
+            'id':'first', 'effect':'wipe', 'fontsize':100, 'align':7,
+            'x':60, 'y':30, 'color':'FF0000', 'outline_color':'00FF00',
+            'outline':4, 'outer_outline':{'width':10,'color':'0000FF'},
+            'soft_shadow':{'x':3,'y':3,'spread':12,'blur':3,'alpha':'40'},
+            'reveal_box':[0,0,320,240], 'in_ms':700,
+        }]})
+        self.command('build'); self.command('fonts-prepare')
+        bounds=[]
+        for number,time in enumerate([.3,.8]):
+            target=self.project/f'contour-{number}.png'
+            subprocess.run(['ffmpeg','-v','error','-y','-f','lavfi','-i',
+                'color=c=black@0:s=320x240,format=rgba','-vf',
+                f'setpts=PTS+{time}/TB,ass=output/translated.ass:fontsdir=.cache/fonts:alpha=1',
+                '-frames:v','1',str(target)],cwd=self.project,check=True)
+            with Image.open(target) as im:
+                pixels=list(im.convert('RGBA').get_flattened_data())
+                for channel in range(3):
+                    self.assertTrue(any(p[3]>220 and p[channel]>180 and
+                        all(p[c]<80 for c in range(3) if c!=channel) for p in pixels))
+                bounds.append(im.getchannel('A').getbbox())
+        self.assertEqual(bounds[0][0],bounds[1][0])
+
+    @unittest.skipUnless(shutil.which('ffmpeg'), 'FFmpeg required')
     def test_wipe_reveals_partial_ink_without_moving_anchor(self):
         from PIL import Image
         create_font(self.project/'fonts/fixture.ttf')
@@ -273,6 +319,63 @@ class ForgeTests(unittest.TestCase):
         self.assertEqual(len({box[0] for box in boxes}),1)
         self.assertLess(boxes[0][2],boxes[1][2])
         self.assertLess(boxes[1][2],boxes[2][2])
+
+    @unittest.skipUnless(shutil.which('ffmpeg') and shutil.which('ffprobe'), 'FFmpeg required')
+    def test_render_uses_frozen_inputs_and_keeps_delivery_on_failure(self):
+        create_font(self.project/'fonts/fixture.ttf')
+        subprocess.run(['ffmpeg','-v','error','-f','lavfi','-i',
+            'color=c=blue:s=320x240:r=12:d=2','-c:v','libx264',
+            '-pix_fmt','yuv420p',str(self.project/'input.mp4')],check=True)
+        self.command('render','full')
+        target=self.project/'output/full.mp4'
+        def frame():
+            return subprocess.check_output(['ffmpeg','-v','error','-ss','0.5',
+                '-i',str(target),'-frames:v','1','-f','rawvideo','-pix_fmt','rgb24','-'])
+        expected=frame()
+        # Simulate an editor/rebuilder changing mutable exports and font inputs
+        # after the render has prepared its inputs, immediately before FFmpeg opens them.
+        script='''
+import pathlib, shutil, subprocess, sys
+sys.path.insert(0, sys.argv[1])
+import forge
+real_run = subprocess.run
+def changed_exports(args, **kwargs):
+    if args[0] == 'ffmpeg':
+        root = pathlib.Path(kwargs['cwd'])
+        (root / 'output/translated.ass').write_text('invalid subtitle')
+        (root / 'fonts/fixture.ttf').write_bytes(b'font changed during encode')
+        shutil.rmtree(root / '.cache/fonts', ignore_errors=True)
+    return real_run(args, **kwargs)
+subprocess.run = changed_exports
+forge.main(['--config', sys.argv[2], 'render', 'full'])
+'''
+        result=subprocess.run([sys.executable,'-c',script,str(TOOL),str(self.config)],
+                              text=True,capture_output=True)
+        self.assertEqual(result.returncode,0,result.stderr)
+        self.assertEqual(frame(),expected)
+        video=target.read_bytes()
+        receipt=target.with_name(target.name+'.render.json')
+        receipt_bytes=receipt.read_bytes()
+        create_font(self.project/'fonts/fixture.ttf')
+        script='''
+import pathlib, subprocess, sys
+sys.path.insert(0, sys.argv[1])
+import forge
+real_run = subprocess.run
+def failed_encode(args, **kwargs):
+    if args[0] == 'ffmpeg':
+        pathlib.Path(args[-1]).write_bytes(b'incomplete encode')
+        raise subprocess.CalledProcessError(1, args)
+    return real_run(args, **kwargs)
+subprocess.run = failed_encode
+forge.main(['--config', sys.argv[2], 'render', 'full'])
+'''
+        result=subprocess.run([sys.executable,'-c',script,str(TOOL),str(self.config)],
+                              text=True,capture_output=True)
+        self.assertNotEqual(result.returncode,0)
+        self.assertEqual(target.read_bytes(),video)
+        self.assertEqual(receipt.read_bytes(),receipt_bytes)
+        self.assertEqual(list(target.parent.glob('.render-*')),[])
 
     @unittest.skipUnless(shutil.which('ffmpeg') and shutil.which('ffprobe'), 'FFmpeg required')
     def test_video_pipeline(self):
