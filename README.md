@@ -26,7 +26,8 @@
 
 | 标题 | 视频 | 制作 | Bilibili |
 | --- | --- | --- | --- |
-| [『幸せになれる薬』があるらしい](https://www.youtube.com/watch?v=Mz2iziPWG1U) | ✅ | [✅](production/shiawase/README.md) | 已投稿 |
+| [突然失踪した配信者について【削除覚悟】](https://www.youtube.com/watch?v=o5EOiarXUoE) | ✅ | [✅](production/shissou/README.md) | [关于那位突然失踪的主播](https://www.bilibili.com/video/BV1s1kiziEYN/) |
+| [『幸せになれる薬』があるらしい](https://www.youtube.com/watch?v=Mz2iziPWG1U) | ✅ | [✅](production/shiawase/README.md) | [听说有『能让人幸福的药』](https://www.bilibili.com/video/BV1VzW162EJN/) |
 | [『信号機の墓場』へ行こう](https://www.youtube.com/watch?v=l_jfyIEddfw) | ✅ | [✅](production/shingouki/README.md) | [去『信号灯墓场』吧](https://www.bilibili.com/video/BV1eUJm6CEco/) |
 | [石川県の存在しない街『銀沢』へ行こう](https://www.youtube.com/watch?v=hNc8Em2PKeQ) | ✅ | [✅](production/ginzawa/README.md) | [去石川县并不存在的城市『银泽』吧](https://www.bilibili.com/video/BV1GMnM6aEhH) |
 | [人様の音楽ライブを盛り下げに行くお仕事](https://www.youtube.com/watch?v=spLvdAZwGsE) | ⬜ | ⬜ | — |

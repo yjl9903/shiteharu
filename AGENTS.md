@@ -14,14 +14,22 @@
 
 ## 资料索引
 
-按当前任务查阅相关资料，无需通读全部文档。
+### 单片制作与审阅
 
 | 要做的事 | 参考资料 |
 | --- | --- |
 | 查视频、状态、单片编辑入口与命令 | [仓库 README](README.md) → 对应工程 README |
+| 从开工到审片、定稿和投稿准备 | [视频翻译制作流程](docs/workflow.md) |
+| 查共用译法、字幕摆位与演出要求 | [中文字幕制作指南](docs/subtitles.md) |
+| 查本片术语、内容取舍与镜头要求 | 工程内的 `description.md`、`design/SCHEMA.md` |
+| 选用字体、核对来源与许可 | [字体来源](fonts/SOURCES.md) |
+| 构建字幕、渲染视频与生成对照 | [Forge](tools/forge/README.md) |
+| 打开预览、对照画面或修改审阅工具 | [Loupe](tools/loupe/README.md) |
+
+### 仓库维护与恢复
+
+| 要做的事 | 参考资料 |
+| --- | --- |
 | 新增文件、调整目录或模块边界 | [目录与模块职责](docs/layout.md) |
 | 制作中新增资源、修改路径或依赖、准备交付 | [可复现性要求](docs/reproducibility.md) |
 | 换机器、备份资源、恢复环境与重建结果 | [迁移与恢复指南](docs/migration.md) |
-| 修改单片内容、字幕设计或脚本 | 工程内的 `description.md`、`design/SCHEMA.md` 及公共 [Forge](tools/forge/README.md) |
-| 使用或修改公共审阅工具 | [Loupe](tools/loupe/README.md) |
-| 准备字体、核对来源与许可 | [字体来源](fonts/SOURCES.md) |

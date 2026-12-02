@@ -13,6 +13,8 @@
 | 路径 | 职责 |
 | --- | --- |
 | `docs/` | 跨工程约定与操作说明；单片细节仍留在对应工程。 |
+| [docs/workflow.md](workflow.md) | 单片制作的先后顺序、批注处理与导出时机。 |
+| [docs/subtitles.md](subtitles.md) | 各片共用的翻译、定时、排版与演出要求。 |
 | `docs/reproducibility.md` | 制作过程中的资源、路径、依赖维护、验证与交付要求。 |
 | `docs/migration.md` | 具体迁移恢复步骤、资源清单、环境准备、原片恢复与检查方法。 |
 | `README.md` | shiteharu 资料、视频索引、整体制作状态和工程入口。单片操作细节放到工程 README。 |
@@ -66,7 +68,7 @@
 | 演出字幕构建 | 工作稿、设计、字体配置 | Forge `build` 写入 `deliverables/` 的 ASS/SRT | 视频渲染与局部对照 |
 | 视频渲染 | 原片、工作稿、设计、字体 | Forge `render` 构建字幕并渲染至 `deliverables/` | Loupe、审阅者与投稿工具 |
 | 快速修订预览 | 原片、当前工作稿与设计、上次导出的视频 | Forge `preview-plan` 准备 ASS 和事件签名；Loupe 增量合成单帧，写入自身缓存并标识完整视频 dirty | 审阅者；修订期间不重新烧录整片 |
-| 局部对照 | 原片、已构建 ASS、字体缓存、选段配置 | Forge `compare-clips` 写入 `review/comparisons/*.mp4`；`compare-stills` 从 MP4 中点取 JPG | 审阅者 |
+| 局部对照 | 原片、已构建 ASS、字体缓存、选段配置 | Forge `compare-clips` 写入 `review/comparisons/*.mp4`；`compare-stills` 从 MP4 的选定时点取 JPG | 审阅者 |
 | 取证与检查 | 原片、字幕、设计、字体 | Forge 取帧到 `frames/`，结构化机器报告到 `review/`，临时墨迹到 `.cache/` | 制作者判断；自动候选不等于验收 |
 | 审阅与发布 | 工程配置显式指定的文件 | Loupe 消费原片、成片和工作稿，运行缓存写入仓库 `.cache/loupe/`；投稿工具读取成片及封面 | 审阅者与发布平台 |
 

@@ -74,7 +74,7 @@ git config core.hooksPath .githooks
 | Forge `build` | 锁定的 Python 环境、时间轴、设计、字体配置 | 原片、字体文件本体、FFmpeg、ASR 服务 |
 | `fonts-prepare`、字体/排版检查 | 配置中的字体文件；TTC 必须保留完整字面集合 | 系统安装字体、历史字体缓存 |
 | `render`、对照、原片取帧 | 同一原片、字幕输入、字体、FFmpeg/ffprobe | ASR 服务、候选字体目录 |
-| Loupe | `preview.toml` 指定的原片和成片、时间轴、字体、FFmpeg/ffprobe | 字体研究提案、旧 Loupe 缓存 |
+| Loupe | `preview.toml` 指定的媒体、时间轴、字体、FFmpeg/ffprobe；首次导出前的 Forge 单帧审阅只需原片 | 字体研究提案、旧 Loupe 缓存 |
 | `research-fracture` / `research-diamond` | 配方、字集/时间轴、仓库完整源字库及许可、锁定的 Python 环境 | 网络下载和候选目录；不自动替换正式字库 |
 | 其他字体研究 | `research/fonts/README.md` 与配方声明的候选、发布记录和下载工具 | 不属于日常成片复现；上游资源可能变更或下架 |
 
