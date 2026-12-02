@@ -1,0 +1,62 @@
+# Run from repository root with .venv/bin/python tools/forge/forge.py --config production/hatsuhaishin/forge.toml source-boundary TIME --radius R --label LABEL [--crop X,Y,W,H]
+# These reproduce the source-boundary captures for the C-segment source captions.
+[[captures]]
+label = "proof-c-jajan"
+time = 705.35
+radius = 0.35
+[[captures]]
+label = "proof-c-tomorrow-end"
+time = 671.56
+radius = 0.1
+[[captures]]
+label = "proof-c-tomorrow"
+time = 670.05
+radius = 0.2
+crop = [0,300,1920,500]
+[[captures]]
+label = "proof-c-aside-end"
+time = 562.3
+radius = 0.3
+crop = [0,300,1920,500]
+[[captures]]
+label = "proof-c-coda"
+time = 775.93
+radius = 0.1
+crop = [0,800,1920,280]
+[[captures]]
+label = "proof-c-thanks-detail"
+time = 791.0
+radius = 0.04
+crop = [750,400,420,280]
+
+# source-frames --start START [--end END --step STEP] --width WIDTH --label LABEL
+[[samples]]
+label = "proof-c"
+start = 539.0
+end = 796.0
+step = 1.0
+width = 640
+[[samples]]
+label = "proof-c-thanks"
+start = 791.0
+width = 640
+[[samples]]
+label = "supplemental-c-statistics-detail"
+start = 704.5
+width = 1920
+[[samples]]
+label = "supplemental-c-description-detail"
+start = 765.0
+width = 1920
+[[samples]]
+label = "supplemental-c-statistics-footnote"
+start = 705.3
+width = 1920
+[[samples]]
+label = "supplemental-c-statistics-top"
+start = 717.933
+width = 1920
+[[samples]]
+label = "supplemental-c-description-first"
+start = 764.333
+width = 1920

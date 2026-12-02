@@ -1,0 +1,8 @@
+# Full-resolution source stills to read small slide/annotation text.
+centers = [322.5,354.5,357.5,362.0,374.0,380.0,383.0,386.0,388.0,392.0,406.0,410.0,414.0,420.0,424.0,426.0,428.0,434.0,438.0,440.0,442.0,444.0,446.0,448.0,452.0,456.0,466.0,470.0,486.0,532.0]
+offset = 0.0
+duration = 0.03
+width = 1920
+stride = 1
+columns = 1
+groups_per_sheet = 1

@@ -1,0 +1,624 @@
+created_by = "q8d3b"
+start = 280
+end = 540
+summary = "画面字幕单位重建与直播语音碎片校对；源文疑点见 description.md，逐项证据见本补丁"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s140"
+ja = "でしょうか？"
+[[operations]]
+op = "edit"
+segment_id = "1-s141"
+ja = "聞こえておりますね"
+[[operations]]
+op = "delete"
+segment_id = "1-s142"
+reason = "无画面字幕的独立含混感叹；两次ASR位置不一致且缺少语义，不臆造"
+[[operations]]
+op = "edit"
+segment_id = "1-s143"
+ja = "なんちゃって"
+reason = "片段二次转写与假开场语境支持，仍待听核；见description.md"
+confidence = "medium"
+[[operations]]
+op = "edit"
+segment_id = "1-s144"
+ja = "なんちゃって"
+confidence = "medium"
+[[operations]]
+op = "edit"
+segment_id = "1-s145"
+ja = "いやー びっくりしました"
+[[operations]]
+op = "edit"
+segment_id = "1-s146"
+ja = "化石パソコン 耐えられなかったなと思いました"
+
+[[operations]]
+op = "delete"
+segment_id = "1-s147"
+[[operations]]
+op = "delete"
+segment_id = "1-s148"
+[[operations]]
+op = "delete"
+segment_id = "1-s149"
+[[operations]]
+op = "delete"
+segment_id = "1-s150"
+[[operations]]
+op = "delete"
+segment_id = "1-s151"
+[[operations]]
+op = "delete"
+segment_id = "1-s152"
+[[operations]]
+op = "delete"
+segment_id = "1-s153"
+[[operations]]
+op = "insert"
+segment_id = "b001"
+start = 313.100
+end = 314.100
+speaker = "speaker_0"
+ja = "このように！"
+reason = "相邻源帧确认，frames/proof-b-boundaries/sheet-000.jpg"
+[[operations]]
+op = "insert"
+segment_id = "b002"
+start = 314.100
+end = 316.667
+speaker = "speaker_0"
+ja = "私はスマートに生配信をこなす前提で"
+[[operations]]
+op = "insert"
+segment_id = "b003"
+start = 316.667
+end = 317.767
+speaker = "speaker_0"
+ja = "「ひっかけOP」"
+[[operations]]
+op = "insert"
+segment_id = "b004"
+start = 317.767
+end = 320.200
+speaker = "speaker_0"
+ja = "作ってしまっていたわけなんですね"
+[[operations]]
+op = "insert"
+segment_id = "b005"
+start = 320.200
+end = 321.900
+speaker = "speaker_0"
+ja = "恥ずかしいですね"
+[[operations]]
+op = "insert"
+segment_id = "b006"
+start = 321.900
+end = 323.700
+speaker = "speaker_0"
+ja = "フフン 全てを見透かしていますよ"
+[[operations]]
+op = "insert"
+segment_id = "b007"
+start = 323.700
+end = 326.133
+speaker = "speaker_0"
+ja = "というふうに\n構成してしまっているこの配信"
+[[operations]]
+op = "insert"
+segment_id = "b008"
+start = 326.133
+end = 328.933
+speaker = "speaker_0"
+ja = "やりづらさが半端ではなかったですね"
+[[operations]]
+op = "insert"
+segment_id = "b009"
+start = 328.933
+end = 330.767
+speaker = "speaker_0"
+ja = "では続きを見ていきましょう"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s154"
+end = 334.46
+ja = "ちょっとラグ大丈夫ですか？"
+[[operations]]
+op = "edit"
+segment_id = "1-s155"
+start = 334.62
+ja = "今 挨拶されてるんですけど"
+[[operations]]
+op = "edit"
+segment_id = "1-s156"
+ja = "こんなことになるとは思っておりませんでした"
+[[operations]]
+op = "edit"
+segment_id = "1-s157"
+ja = "もうちょっとね"
+[[operations]]
+op = "edit"
+segment_id = "1-s158"
+ja = "ちゃんとスマートにやるつもりだったんですよ"
+[[operations]]
+op = "merge"
+source_ids = ["1-s159", "1-s160"]
+merged_id = "1-s159"
+ja = "ちょっと皆様 何に対して驚いているのか\n全然わかりません"
+
+[[operations]]
+op = "delete"
+segment_id = "1-s161"
+[[operations]]
+op = "delete"
+segment_id = "1-s162"
+[[operations]]
+op = "delete"
+segment_id = "1-s163"
+[[operations]]
+op = "delete"
+segment_id = "1-s164"
+[[operations]]
+op = "delete"
+segment_id = "1-s165"
+[[operations]]
+op = "delete"
+segment_id = "1-s166"
+[[operations]]
+op = "delete"
+segment_id = "1-s167"
+[[operations]]
+op = "delete"
+segment_id = "1-s168"
+[[operations]]
+op = "delete"
+segment_id = "1-s169"
+[[operations]]
+op = "insert"
+segment_id = "b010"
+start = 347.700
+end = 348.467
+speaker = "speaker_0"
+ja = "はい"
+[[operations]]
+op = "insert"
+segment_id = "b011"
+start = 348.467
+end = 349.133
+speaker = "speaker_0"
+ja = "コメント！"
+[[operations]]
+op = "insert"
+segment_id = "b012"
+start = 349.233
+end = 352.167
+speaker = "speaker_0"
+ja = "ちゃんと拾えるように\n別端末で自分の配信をつけて"
+[[operations]]
+op = "insert"
+segment_id = "b013"
+start = 352.167
+end = 353.533
+speaker = "speaker_0"
+ja = "準備をしていました！"
+[[operations]]
+op = "insert"
+segment_id = "b014"
+start = 353.533
+end = 355.767
+speaker = "speaker_0"
+ja = "当日のデスクの様子がこちら"
+[[operations]]
+op = "insert"
+segment_id = "b015"
+start = 355.767
+end = 358.600
+speaker = "speaker_0"
+ja = "そして配信中の様子がこちら"
+[[operations]]
+op = "insert"
+segment_id = "b016"
+start = 358.600
+end = 359.500
+speaker = "speaker_0"
+ja = "えー"
+[[operations]]
+op = "insert"
+segment_id = "b017"
+start = 359.500
+end = 362.933
+speaker = "speaker_0"
+ja = "どれを見たらいいか分からなくなってしまいました"
+reason = "源画逐渐擦出整句，保留一个字幕单位；动画需演出阶段另核"
+[[operations]]
+op = "insert"
+segment_id = "b018"
+start = 362.933
+end = 363.933
+speaker = "speaker_0"
+ja = "ということで"
+[[operations]]
+op = "insert"
+segment_id = "b019"
+start = 363.933
+end = 366.300
+speaker = "speaker_0"
+ja = "ここからはコメントとのやり取りをほぼせず"
+[[operations]]
+op = "insert"
+segment_id = "b020"
+start = 366.300
+end = 367.800
+speaker = "speaker_0"
+ja = "一人で喋っています"
+[[operations]]
+op = "insert"
+segment_id = "b021"
+start = 367.800
+end = 370.367
+speaker = "speaker_0"
+ja = "配信長くて見られねーわという方のために"
+[[operations]]
+op = "insert"
+segment_id = "b022"
+start = 370.367
+end = 373.000
+speaker = "speaker_0"
+ja = "かいつまんで配信の切り抜きをお送りします"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s170"
+ja = "スライドを作ってまいりました"
+[[operations]]
+op = "edit"
+segment_id = "1-s171"
+ja = "お前は一体何奴なのかと"
+[[operations]]
+op = "edit"
+segment_id = "1-s172"
+ja = "バックに誰かいるのではないかと"
+[[operations]]
+op = "edit"
+segment_id = "1-s173"
+ja = "企業がついているのではないかと"
+[[operations]]
+op = "edit"
+segment_id = "1-s174"
+ja = "転生なのではないかと"
+reason = "386秒画面明确为転生"
+[[operations]]
+op = "edit"
+segment_id = "1-s175"
+ja = "改めて自己紹介をさせていただきます"
+[[operations]]
+op = "edit"
+segment_id = "1-s176"
+ja = "キャラデザ イラスト Live2D 企画"
+[[operations]]
+op = "merge"
+source_ids = ["1-s177", "1-s178", "1-s179"]
+merged_id = "1-s177"
+ja = "撮影 編集 サムネ 告知 SNS運用などなど"
+[[operations]]
+op = "edit"
+segment_id = "1-s180"
+ja = "全て個人で運営をしております"
+[[operations]]
+op = "edit"
+segment_id = "1-s181"
+ja = "こうなってくるとどうなると思いますか？ 皆さん"
+[[operations]]
+op = "edit"
+segment_id = "1-s182"
+ja = "そうです"
+[[operations]]
+op = "delete"
+segment_id = "1-s183"
+[[operations]]
+op = "delete"
+segment_id = "1-s184"
+[[operations]]
+op = "delete"
+segment_id = "1-s185"
+[[operations]]
+op = "insert"
+segment_id = "b023"
+start = 405.628
+end = 408.14
+speaker = "speaker_0"
+ja = "完全孤立してしまうわけなんですね"
+[[operations]]
+op = "insert"
+segment_id = "b024"
+start = 408.16
+end = 411.388
+speaker = "speaker_0"
+ja = "完全孤独になってしまっているわけなんですね"
+reason = "二次转写逐字时戳：前句ね截至408.14，第二句完始于408.16；不人为制造间隔"
+[[operations]]
+op = "edit"
+segment_id = "1-s186"
+ja = "では なぜしてはるはVTuberになったのか？"
+[[operations]]
+op = "edit"
+segment_id = "1-s187"
+ja = "なぜだと思いますか？ 皆さん"
+[[operations]]
+op = "edit"
+segment_id = "1-s188"
+ja = "ヒントは「し」です 「し」から始まる言葉ですね"
+reason = "ヒント幻灯片为假名し，非字母C"
+[[operations]]
+op = "edit"
+segment_id = "1-s189"
+ja = "何だと思いますか？"
+[[operations]]
+op = "edit"
+segment_id = "1-s190"
+ja = "「してみたかったから」「仕事がないなった」"
+reason = "原画评论引语保留网络语ないなった"
+[[operations]]
+op = "merge"
+source_ids = ["1-s191", "1-s192"]
+merged_id = "1-s191"
+ja = "承認欲求モンスター"
+[[operations]]
+op = "merge"
+source_ids = ["1-s193", "1-s194", "1-s195"]
+merged_id = "1-s193"
+ja = "皆様 正解が出ていませんね"
+[[operations]]
+op = "edit"
+segment_id = "1-s196"
+ja = "正解はこちらです"
+[[operations]]
+op = "edit"
+segment_id = "1-s197"
+ja = "そう 死ですね"
+[[operations]]
+op = "edit"
+segment_id = "1-s198"
+ja = "英語でいうところのデッドですね"
+reason = "初稿と二次・短片ASRがデッドで一致；独立幻灯片DEATHとは区別し、話者の英語を勝手に訂正しない"
+[[operations]]
+op = "edit"
+segment_id = "1-s199"
+ja = "人間は死ぬのに何を取り繕う必要があるのか"
+[[operations]]
+op = "edit"
+segment_id = "1-s200"
+ja = "誰に気を遣って生きているのかと思って"
+[[operations]]
+op = "merge"
+source_ids = ["1-s201", "1-s202", "1-s203"]
+merged_id = "1-s201"
+ja = "してはるが誕生したというわけなんですね"
+[[operations]]
+op = "edit"
+segment_id = "1-s204"
+ja = "ちょっと真面目な話をしてしまったので"
+[[operations]]
+op = "edit"
+segment_id = "1-s205"
+ja = "ここでみんなと遊ぶミニ企画コーナー"
+[[operations]]
+op = "edit"
+segment_id = "1-s206"
+end = 459.56
+ja = "をやろうと思ったんですが"
+[[operations]]
+op = "edit"
+segment_id = "1-s207"
+start = 459.76
+ja = "ちょっとできるかな"
+[[operations]]
+op = "edit"
+segment_id = "1-s208"
+ja = "強行突破していきます"
+[[operations]]
+op = "edit"
+segment_id = "1-s209"
+ja = "今回は2013年PCの限界を知ろうということで"
+[[operations]]
+op = "edit"
+segment_id = "1-s210"
+ja = "してはるのPCに負荷をかけていきます"
+[[operations]]
+op = "edit"
+segment_id = "1-s211"
+ja = "サイトをいっぱい開くとか\n画面いっぱい動かすとか"
+[[operations]]
+op = "merge"
+source_ids = ["1-s212", "1-s213"]
+merged_id = "1-s212"
+ja = "分身するとかをしていきますので"
+[[operations]]
+op = "edit"
+segment_id = "1-s214"
+ja = "視聴者の皆様におかれましては"
+[[operations]]
+op = "edit"
+segment_id = "1-s215"
+ja = "よければコメントでご協力ください"
+[[operations]]
+op = "delete"
+segment_id = "1-s216"
+reason = "无画面字幕的独立过渡はい，不构成必要信息"
+[[operations]]
+op = "edit"
+segment_id = "1-s217"
+ja = "今北産業用に\nちゃんと三行で収めておきました"
+reason = "今北産業网络用语；屏幕标题与两条说明正好三行"
+[[operations]]
+op = "delete"
+segment_id = "1-s218"
+reason = "无画面字幕的独立思考填充えーと"
+[[operations]]
+op = "edit"
+segment_id = "1-s219"
+ja = "こちら してはるカカポも用意しました"
+[[operations]]
+op = "edit"
+segment_id = "1-s220"
+ja = "そして してはるも してはるも"
+[[operations]]
+op = "edit"
+segment_id = "1-s221"
+ja = "分身していこうと思います"
+[[operations]]
+op = "merge"
+source_ids = ["1-s222", "1-s223"]
+merged_id = "1-s222"
+ja = "サイト開きます"
+[[operations]]
+op = "merge"
+source_ids = ["1-s224", "1-s225", "1-s226", "1-s227", "1-s228"]
+merged_id = "1-s224"
+ja = "1 2 3 4 5 6 7 8"
+[[operations]]
+op = "edit"
+segment_id = "1-s229"
+ja = "9 10 11 12 13 14 15 16"
+[[operations]]
+op = "edit"
+segment_id = "1-s230"
+ja = "17 18 19 20 30 40"
+[[operations]]
+op = "edit"
+segment_id = "1-s231"
+end = 516.60
+ja = "50"
+[[operations]]
+op = "edit"
+segment_id = "1-s232"
+end = 518.45
+ja = "90"
+[[operations]]
+op = "edit"
+segment_id = "1-s233"
+ja = "100開きました"
+reason = "二次ASR与数数上下文一致，非原稿早く"
+[[operations]]
+op = "merge"
+source_ids = ["1-s234", "1-s235"]
+merged_id = "1-s234"
+ja = "あれ？ あれ？"
+[[operations]]
+op = "edit"
+segment_id = "1-s236"
+ja = "まずそう"
+confidence = "medium"
+reason = "二次ASR困りそう与原稿冲突，保留原稿并标记待听核"
+[[operations]]
+op = "merge"
+source_ids = ["1-s237", "1-s238"]
+merged_id = "1-s237"
+ja = "ちょっとやめておきましょうか"
+[[operations]]
+op = "edit"
+segment_id = "1-s239"
+ja = "それ今動いてますか？ これ今大丈夫ですか？"
+[[operations]]
+op = "edit"
+segment_id = "1-s240"
+ja = "今193ページ開いております"
+[[operations]]
+op = "merge"
+source_ids = ["1-s241", "1-s242"]
+merged_id = "1-s241"
+ja = "ちょっと画面変えましょうか"
+[[operations]]
+op = "delete"
+segment_id = "1-s243"
+reason = "跨批次句前あの为含混填充，后句由C负责"
+
+# 以下仅豁免经相邻原片帧核实的直接切换，绝不插入人为间隔。
+[[operations]]
+op = "edit"
+segment_id = "b002"
+skip_checks = [{code="subtitle_gap_too_short", reason="314.100原画从このように直接切至本句；frames/proof-b-boundaries/sheet-000.jpg"}]
+[[operations]]
+op = "edit"
+segment_id = "b003"
+skip_checks = [{code="subtitle_gap_too_short", reason="316.667原画直接切至ひっかけOP；frames/proof-b-boundaries/sheet-000.jpg"}]
+[[operations]]
+op = "edit"
+segment_id = "b004"
+skip_checks = [{code="subtitle_gap_too_short", reason="317.767原画直接切换；frames/proof-b-boundaries/sheet-001.jpg"}]
+[[operations]]
+op = "edit"
+segment_id = "b005"
+skip_checks = [{code="subtitle_gap_too_short", reason="320.200原画直接切换；frames/proof-b-boundaries/sheet-001.jpg"}]
+[[operations]]
+op = "edit"
+segment_id = "b006"
+skip_checks = [{code="subtitle_gap_too_short", reason="321.900原画直接切换；frames/proof-b-boundaries/sheet-001.jpg"}]
+[[operations]]
+op = "edit"
+segment_id = "b007"
+skip_checks = [{code="subtitle_gap_too_short", reason="323.700原画直接切换；frames/proof-b-boundaries/sheet-002.jpg"}, {code="ja_line_break_can_merge_soft", reason="原画两行即如此，第一行というふうに；frames/proof-b-scan/sheet-002.jpg"}]
+[[operations]]
+op = "edit"
+segment_id = "b008"
+skip_checks = [{code="subtitle_gap_too_short", reason="326.133原画直接切换；frames/proof-b-boundaries/sheet-002.jpg"}]
+[[operations]]
+op = "edit"
+segment_id = "b009"
+skip_checks = [{code="subtitle_gap_too_short", reason="328.933原画直接切换；frames/proof-b-boundaries/sheet-002.jpg"}]
+[[operations]]
+op = "edit"
+segment_id = "b010"
+skip_checks = [{code="subtitle_gap_too_short", reason="原片旁白はい字幕347.700已出现，与直播末句只隔20ms；frames/proof-b-boundaries/sheet-003.jpg"}]
+[[operations]]
+op = "edit"
+segment_id = "b011"
+skip_checks = [{code="subtitle_gap_too_short", reason="348.467原画从はい直接切换为コメント；frames/proof-b-boundaries/sheet-003.jpg"}]
+[[operations]]
+op = "edit"
+segment_id = "b013"
+skip_checks = [{code="subtitle_gap_too_short", reason="352.167原画直接切换；frames/proof-b-boundaries/sheet-004.jpg"}]
+[[operations]]
+op = "edit"
+segment_id = "b014"
+skip_checks = [{code="subtitle_gap_too_short", reason="353.533切至桌面图并更换文字；frames/proof-b-boundaries/sheet-004.jpg"}]
+[[operations]]
+op = "edit"
+segment_id = "b015"
+skip_checks = [{code="subtitle_gap_too_short", reason="355.767原画更换桌面状态与文字；frames/proof-b-boundaries/sheet-005.jpg"}]
+[[operations]]
+op = "edit"
+segment_id = "b016"
+skip_checks = [{code="subtitle_gap_too_short", reason="358.600原画直接变暗并显示えー；frames/proof-b-boundaries/sheet-005.jpg"}]
+[[operations]]
+op = "edit"
+segment_id = "b017"
+skip_checks = [{code="subtitle_gap_too_short", reason="359.500えー消失并开始擦出本句；frames/proof-b-boundaries/sheet-005.jpg"}]
+[[operations]]
+op = "edit"
+segment_id = "b018"
+skip_checks = [{code="subtitle_gap_too_short", reason="362.933从桌面图切回人物并直接更换字幕；frames/proof-b-boundaries/sheet-006.jpg"}]
+[[operations]]
+op = "edit"
+segment_id = "b019"
+skip_checks = [{code="subtitle_gap_too_short", reason="363.933原画直接切换；frames/proof-b-boundaries/sheet-006.jpg"}]
+[[operations]]
+op = "edit"
+segment_id = "b020"
+skip_checks = [{code="subtitle_gap_too_short", reason="366.300原画直接切换；frames/proof-b-boundaries/sheet-006.jpg"}]
+[[operations]]
+op = "edit"
+segment_id = "b021"
+skip_checks = [{code="subtitle_gap_too_short", reason="367.800原画直接切换；frames/proof-b-boundaries/sheet-007.jpg"}]
+[[operations]]
+op = "edit"
+segment_id = "b022"
+skip_checks = [{code="subtitle_gap_too_short", reason="370.367原画直接切换；frames/proof-b-boundaries/sheet-007.jpg"}]
+
+[[operations]]
+op = "edit"
+segment_id = "b024"
+skip_checks = [{code="subtitle_gap_too_short", reason="连续语音句界：逐字ASR前句结束408.14、次句开始408.16；clips/clip-374000-540000/checkpoints/input-000.toml，不为制造间隔删减读音"}]

@@ -1,0 +1,266 @@
+version = 1
+status = "done"
+input_index = 0
+audio = "source.m4a"
+start = 242
+end = 249
+provider = "elevenlabs"
+model = "scribe_v2"
+segmenter = "integrated"
+started_at = "2026-10-18T16:16:24.093Z"
+completed_at = "2026-10-18T16:16:26.361Z"
+
+[response]
+languageCode = "jpn"
+languageProbability = 1
+text = "なんとこの配信ですね、年損のパソコンからお送りしておりまして。"
+transcriptionId = "j2Cj2f6M7konNAMT65TJ"
+audioDurationSecs = 7
+
+[[response.words]]
+text = "な"
+start = 1.32
+end = 1.38
+type = "word"
+speakerId = "speaker_0"
+logprob = -0.00003266281055402942
+
+[[response.words]]
+text = "ん"
+start = 1.38
+end = 1.48
+type = "word"
+speakerId = "speaker_0"
+logprob = -0.00003266281055402942
+
+[[response.words]]
+text = "と"
+start = 1.48
+end = 1.62
+type = "word"
+speakerId = "speaker_0"
+logprob = -0.00003266281055402942
+
+[[response.words]]
+text = "こ"
+start = 1.64
+end = 1.82
+type = "word"
+speakerId = "speaker_0"
+logprob = -0.000014662635294371285
+
+[[response.words]]
+text = "の"
+start = 1.82
+end = 2
+type = "word"
+speakerId = "speaker_0"
+logprob = -0.000014662635294371285
+
+[[response.words]]
+text = "配"
+start = 2.12
+end = 2.34
+type = "word"
+speakerId = "speaker_0"
+logprob = -0.000012397689715726301
+
+[[response.words]]
+text = "信"
+start = 2.34
+end = 2.62
+type = "word"
+speakerId = "speaker_0"
+logprob = -0.000012397689715726301
+
+[[response.words]]
+text = "で"
+start = 2.62
+end = 2.76
+type = "word"
+speakerId = "speaker_0"
+logprob = -0.000004768360213347478
+
+[[response.words]]
+text = "す"
+start = 2.76
+end = 2.94
+type = "word"
+speakerId = "speaker_0"
+logprob = -0.000004768360213347478
+
+[[response.words]]
+text = "ね"
+start = 2.94
+end = 3.32
+type = "word"
+speakerId = "speaker_0"
+logprob = -0.000004768360213347478
+
+[[response.words]]
+text = "、"
+start = 3.32
+end = 3.32
+type = "word"
+speakerId = "speaker_0"
+logprob = -0.010028689168393612
+
+[[response.words]]
+text = "年"
+start = 3.9
+end = 3.92
+type = "word"
+speakerId = "speaker_0"
+logprob = -1.219665765762329
+
+[[response.words]]
+text = "損"
+start = 3.92
+end = 4.12
+type = "word"
+speakerId = "speaker_0"
+logprob = -3.2415926456451416
+
+[[response.words]]
+text = "の"
+start = 4.32
+end = 4.44
+type = "word"
+speakerId = "speaker_0"
+logprob = -0.5373795032501221
+
+[[response.words]]
+text = "パ"
+start = 4.44
+end = 4.56
+type = "word"
+speakerId = "speaker_0"
+logprob = -0.0005281960475258529
+
+[[response.words]]
+text = "ソ"
+start = 4.58
+end = 4.7
+type = "word"
+speakerId = "speaker_0"
+logprob = -0.0005281960475258529
+
+[[response.words]]
+text = "コ"
+start = 4.7
+end = 4.78
+type = "word"
+speakerId = "speaker_0"
+logprob = -0.0005281960475258529
+
+[[response.words]]
+text = "ン"
+start = 4.78
+end = 4.92
+type = "word"
+speakerId = "speaker_0"
+logprob = -0.0005281960475258529
+
+[[response.words]]
+text = "か"
+start = 4.92
+end = 5.1
+type = "word"
+speakerId = "speaker_0"
+logprob = -0.000011205610462639015
+
+[[response.words]]
+text = "ら"
+start = 5.1
+end = 5.28
+type = "word"
+speakerId = "speaker_0"
+logprob = -0.000011205610462639015
+
+[[response.words]]
+text = "お"
+start = 5.28
+end = 5.42
+type = "word"
+speakerId = "speaker_0"
+logprob = -0.0002383901592111215
+
+[[response.words]]
+text = "送"
+start = 5.42
+end = 5.54
+type = "word"
+speakerId = "speaker_0"
+logprob = -0.0009321396937593818
+
+[[response.words]]
+text = "り"
+start = 5.54
+end = 5.7
+type = "word"
+speakerId = "speaker_0"
+logprob = -0.0009321396937593818
+
+[[response.words]]
+text = "し"
+start = 5.7
+end = 5.78
+type = "word"
+speakerId = "speaker_0"
+logprob = -0.0010929093696177006
+
+[[response.words]]
+text = "て"
+start = 5.78
+end = 5.86
+type = "word"
+speakerId = "speaker_0"
+logprob = -0.0010929093696177006
+
+[[response.words]]
+text = "お"
+start = 5.86
+end = 5.92
+type = "word"
+speakerId = "speaker_0"
+logprob = -0.0010929093696177006
+
+[[response.words]]
+text = "り"
+start = 5.92
+end = 6.04
+type = "word"
+speakerId = "speaker_0"
+logprob = -0.0010929093696177006
+
+[[response.words]]
+text = "ま"
+start = 6.04
+end = 6.18
+type = "word"
+speakerId = "speaker_0"
+logprob = -0.000006198863957251888
+
+[[response.words]]
+text = "し"
+start = 6.18
+end = 6.38
+type = "word"
+speakerId = "speaker_0"
+logprob = -0.000006198863957251888
+
+[[response.words]]
+text = "て"
+start = 6.38
+end = 6.46
+type = "word"
+speakerId = "speaker_0"
+logprob = -0.000006198863957251888
+
+[[response.words]]
+text = "。"
+start = 6.46
+end = 6.46
+type = "word"
+speakerId = "speaker_0"
+logprob = -0.005262688733637333

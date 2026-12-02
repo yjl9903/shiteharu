@@ -1,0 +1,106 @@
+version = 1
+status = "done"
+input_index = 0
+audio = "source.m4a"
+start = 523
+end = 527
+provider = "elevenlabs"
+model = "scribe_v2"
+segmenter = "integrated"
+started_at = "2026-10-18T16:18:55.758Z"
+completed_at = "2026-10-18T16:18:57.938Z"
+
+[response]
+languageCode = "jpn"
+languageProbability = 1
+text = "あれ？あれ？困りそう。"
+transcriptionId = "1KHDHpszXL1pCs1hP22B"
+audioDurationSecs = 4
+
+[[response.words]]
+text = "あ"
+start = 0.66
+end = 0.74
+type = "word"
+speakerId = "speaker_0"
+logprob = -0.00020621081057470292
+
+[[response.words]]
+text = "れ"
+start = 0.76
+end = 0.84
+type = "word"
+speakerId = "speaker_0"
+logprob = -0.00020621081057470292
+
+[[response.words]]
+text = "？"
+start = 1.32
+end = 1.34
+type = "word"
+speakerId = "speaker_0"
+logprob = -0.6380188465118408
+
+[[response.words]]
+text = "あ"
+start = 1.34
+end = 1.42
+type = "word"
+speakerId = "speaker_0"
+logprob = -0.000039934315282152966
+
+[[response.words]]
+text = "れ"
+start = 1.42
+end = 1.56
+type = "word"
+speakerId = "speaker_0"
+logprob = -0.000039934315282152966
+
+[[response.words]]
+text = "？"
+start = 1.88
+end = 1.92
+type = "word"
+speakerId = "speaker_0"
+logprob = -0.013531157746911049
+
+[[response.words]]
+text = "困"
+start = 1.92
+end = 2
+type = "word"
+speakerId = "speaker_0"
+logprob = -0.6774485111236572
+
+[[response.words]]
+text = "り"
+start = 2.12
+end = 2.3
+type = "word"
+speakerId = "speaker_0"
+logprob = -0.02326291799545288
+
+[[response.words]]
+text = "そ"
+start = 2.32
+end = 2.4
+type = "word"
+speakerId = "speaker_0"
+logprob = -0.00019405389321036637
+
+[[response.words]]
+text = "う"
+start = 2.4
+end = 2.58
+type = "word"
+speakerId = "speaker_0"
+logprob = -0.00019405389321036637
+
+[[response.words]]
+text = "。"
+start = 2.58
+end = 2.58
+type = "word"
+speakerId = "speaker_0"
+logprob = -0.058902937918901443

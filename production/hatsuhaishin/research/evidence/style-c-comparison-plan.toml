@@ -1,0 +1,5 @@
+# Rebuild ASS and prepare fonts before running these read-only comparison samples.
+# From repo root: .venv/bin/python tools/forge/forge.py --config production/hatsuhaishin/forge.toml review-stills --at TIME --label style-c-final-NNN
+# NNN is the zero-based index of each time below. Sheet files are cached derivatives.
+times = [697.333,697.817,698.300,718.000,719.067,720.133,736.233,737.217,738.200,741.567,742.000,742.433,761.067,761.967,762.867,768.800,769.333,769.867,689.267,691.267,692.533,692.633,693.367,695.233,781.467,782.317,783.200,562.300,562.433]
+purpose = "First 18: revised c019/c030/c039/c042/c051/c055 start-middle-end. Next 6: title typing and handoff. Next 3: c059 continuous wipe. Last 2: c-s003 exit fade. Full current C event midpoint comparison is review-stills --start 540 --end 797 --label style-c-review."

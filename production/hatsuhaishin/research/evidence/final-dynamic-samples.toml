@@ -1,0 +1,16 @@
+# Decoded frames from the encoded comparison clips; times are local clip seconds.
+# These samples do not certify continuous playback or listening.
+[[clips]]
+name = "17-typing-title"
+source_start = 689.0
+times = [0.2, 0.6, 1.1, 1.8, 2.3, 3.6, 4.3, 4.9, 5.5, 6.2, 6.9, 7.2]
+
+[[clips]]
+name = "20-final-wipe-credits"
+source_start = 775.5
+times = [5.95, 6.2, 6.5, 6.8, 7.1, 7.5, 7.7, 7.8, 9.3, 12.3, 15.5, 21.2]
+
+[[clips]]
+name = "08-desk-wipe"
+source_start = 353.2
+times = [0.3, 2.0, 3.5, 5.5, 6.37, 6.7, 7.2, 7.7, 8.2, 8.35, 8.5, 9.3]

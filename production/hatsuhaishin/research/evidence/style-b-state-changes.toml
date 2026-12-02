@@ -1,0 +1,8 @@
+# Visibility-state research. Samples bracket compositional changes, not exact cut certification.
+centers = [489.5,490.0,490.5,491.0,491.5,492.0,493.0,494.0,494.5,495.0]
+offset = 0.0
+duration = 0.03
+width = 960
+stride = 1
+columns = 1
+groups_per_sheet = 3

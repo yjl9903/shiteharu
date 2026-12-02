@@ -1,0 +1,450 @@
+# Source midpoint inventory from reviewed JA timeline. Sampling does not confirm boundaries.
+width = 960
+stride = 1
+columns = 1
+groups_per_sheet = 3
+
+[[windows]]
+# 1-s244
+start = 540.966667
+end = 540.996667
+
+[[windows]]
+# 1-s245
+start = 542.666667
+end = 542.696667
+
+[[windows]]
+# 1-s246
+start = 545.833333
+end = 545.863333
+
+[[windows]]
+# 1-s248
+start = 549.100000
+end = 549.130000
+
+[[windows]]
+# 1-s250
+start = 551.366667
+end = 551.396667
+
+[[windows]]
+# 1-s251
+start = 553.466667
+end = 553.496667
+
+[[windows]]
+# 1-s254
+start = 557.966667
+end = 557.996667
+
+[[windows]]
+# 1-s256
+start = 563.900000
+end = 563.930000
+
+[[windows]]
+# 1-s258
+start = 568.400000
+end = 568.430000
+
+[[windows]]
+# 1-s260
+start = 571.066667
+end = 571.096667
+
+[[windows]]
+# 1-s262
+start = 575.000000
+end = 575.030000
+
+[[windows]]
+# 1-s263
+start = 578.766667
+end = 578.796667
+
+[[windows]]
+# 1-s265
+start = 581.566667
+end = 581.596667
+
+[[windows]]
+# 1-s266
+start = 583.966667
+end = 583.996667
+
+[[windows]]
+# c001
+start = 587.766667
+end = 587.796667
+
+[[windows]]
+# c002
+start = 589.633333
+end = 589.663333
+
+[[windows]]
+# 1-s270
+start = 592.266667
+end = 592.296667
+
+[[windows]]
+# 1-s272
+start = 594.766667
+end = 594.796667
+
+[[windows]]
+# 1-s273
+start = 597.566667
+end = 597.596667
+
+[[windows]]
+# 1-s274
+start = 600.200000
+end = 600.230000
+
+[[windows]]
+# c003
+start = 602.600000
+end = 602.630000
+
+[[windows]]
+# c004
+start = 604.966667
+end = 604.996667
+
+[[windows]]
+# 1-s277
+start = 607.366667
+end = 607.396667
+
+[[windows]]
+# 1-s278
+start = 621.400000
+end = 621.430000
+
+[[windows]]
+# 1-s280
+start = 624.133333
+end = 624.163333
+
+[[windows]]
+# 1-s281
+start = 626.166667
+end = 626.196667
+
+[[windows]]
+# 1-s283
+start = 629.300000
+end = 629.330000
+
+[[windows]]
+# 1-s284
+start = 634.866667
+end = 634.896667
+
+[[windows]]
+# 1-s287
+start = 638.666667
+end = 638.696667
+
+[[windows]]
+# 1-s288
+start = 640.800000
+end = 640.830000
+
+[[windows]]
+# 1-s289
+start = 643.766667
+end = 643.796667
+
+[[windows]]
+# 1-s291
+start = 648.066667
+end = 648.096667
+
+[[windows]]
+# 1-s292
+start = 653.166667
+end = 653.196667
+
+[[windows]]
+# 1-s294
+start = 656.400000
+end = 656.430000
+
+[[windows]]
+# c005
+start = 659.533333
+end = 659.563333
+
+[[windows]]
+# c006
+start = 661.133333
+end = 661.163333
+
+[[windows]]
+# c007
+start = 663.733333
+end = 663.763333
+
+[[windows]]
+# c008
+start = 666.766667
+end = 666.796667
+
+[[windows]]
+# c009
+start = 669.900000
+end = 669.930000
+
+[[windows]]
+# c010
+start = 674.300000
+end = 674.330000
+
+[[windows]]
+# c011
+start = 678.800000
+end = 678.830000
+
+[[windows]]
+# c012
+start = 681.033333
+end = 681.063333
+
+[[windows]]
+# c013
+start = 682.333333
+end = 682.363333
+
+[[windows]]
+# c014
+start = 683.733333
+end = 683.763333
+
+[[windows]]
+# c015
+start = 685.166667
+end = 685.196667
+
+[[windows]]
+# c016
+start = 692.366667
+end = 692.396667
+
+[[windows]]
+# c017
+start = 694.266667
+end = 694.296667
+
+[[windows]]
+# c018
+start = 696.600000
+end = 696.630000
+
+[[windows]]
+# c019
+start = 697.800000
+end = 697.830000
+
+[[windows]]
+# c020
+start = 699.300000
+end = 699.330000
+
+[[windows]]
+# c021
+start = 701.300000
+end = 701.330000
+
+[[windows]]
+# c022
+start = 703.433333
+end = 703.463333
+
+[[windows]]
+# c023
+start = 704.833333
+end = 704.863333
+
+[[windows]]
+# c024
+start = 706.900000
+end = 706.930000
+
+[[windows]]
+# c025
+start = 708.833333
+end = 708.863333
+
+[[windows]]
+# c026
+start = 710.833333
+end = 710.863333
+
+[[windows]]
+# c027
+start = 713.100000
+end = 713.130000
+
+[[windows]]
+# c028
+start = 714.833333
+end = 714.863333
+
+[[windows]]
+# c029
+start = 716.733333
+end = 716.763333
+
+[[windows]]
+# c030
+start = 719.033333
+end = 719.063333
+
+[[windows]]
+# c031
+start = 721.133333
+end = 721.163333
+
+[[windows]]
+# c032
+start = 723.133333
+end = 723.163333
+
+[[windows]]
+# c033
+start = 725.066667
+end = 725.096667
+
+[[windows]]
+# c034
+start = 727.300000
+end = 727.330000
+
+[[windows]]
+# c035
+start = 729.066667
+end = 729.096667
+
+[[windows]]
+# c036
+start = 731.200000
+end = 731.230000
+
+[[windows]]
+# c037
+start = 733.366667
+end = 733.396667
+
+[[windows]]
+# c038
+start = 734.966667
+end = 734.996667
+
+[[windows]]
+# c039
+start = 737.200000
+end = 737.230000
+
+[[windows]]
+# c040
+start = 738.866667
+end = 738.896667
+
+[[windows]]
+# c041
+start = 740.500000
+end = 740.530000
+
+[[windows]]
+# c042
+start = 742.000000
+end = 742.030000
+
+[[windows]]
+# c043
+start = 743.533333
+end = 743.563333
+
+[[windows]]
+# c044
+start = 746.166667
+end = 746.196667
+
+[[windows]]
+# c045
+start = 749.600000
+end = 749.630000
+
+[[windows]]
+# c046
+start = 752.200000
+end = 752.230000
+
+[[windows]]
+# c047
+start = 753.800000
+end = 753.830000
+
+[[windows]]
+# c048
+start = 755.833333
+end = 755.863333
+
+[[windows]]
+# c049
+start = 757.866667
+end = 757.896667
+
+[[windows]]
+# c050
+start = 759.866667
+end = 759.896667
+
+[[windows]]
+# c051
+start = 761.933333
+end = 761.963333
+
+[[windows]]
+# c052
+start = 763.600000
+end = 763.630000
+
+[[windows]]
+# c053
+start = 765.300000
+end = 765.330000
+
+[[windows]]
+# c054
+start = 767.500000
+end = 767.530000
+
+[[windows]]
+# c055
+start = 769.300000
+end = 769.330000
+
+[[windows]]
+# c056
+start = 776.933333
+end = 776.963333
+
+[[windows]]
+# c057
+start = 778.800000
+end = 778.830000
+
+[[windows]]
+# c058
+start = 780.533333
+end = 780.563333
+
+[[windows]]
+# c059
+start = 782.300000
+end = 782.330000

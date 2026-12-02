@@ -1,0 +1,23 @@
+directory = "research/fonts"
+
+[fracture]
+original = "../../fonts/genkai/Genkaimincho.ttf"
+fallback = "../../fonts/mincho/SourceHanSerifSC-Heavy.otf"
+original_label = "Genkai Mincho original outline"
+fallback_label = "SC Heavy + static fracture approximation"
+license = "../../fonts/mincho/LICENSE.txt"
+fallback_license_name = "OFL-SourceHanSerif.txt"
+original_license_name = "OFL-Genkai.txt"
+original_license_note = "Derivative design: FLOP DESIGN / Genkai Mincho (https://booth.pm/ja/items/1028548)."
+
+[[fracture.jobs]]
+family = "HatsuhaishinFractureSC"
+# Observed fracture captions: a020, a032, a062, a075, b003, c039, c051, c055.
+# No newline glyph required.
+text = "也是刚结束了意外连连的首次直播的VTuber我自己啊一秒就结束的首次直播罪魁祸首！这个「钓鱼开场」回收再利用 真划算呢封印起来吧那么再见！"
+melt = false
+
+[fracture.provenance]
+original_source = "https://booth.pm/ja/items/1028548"
+sc_source = "https://github.com/adobe-fonts/source-han-serif"
+limitation = "Limited caption font. Missing simplified Chinese glyphs use deterministic fractured Source Han Serif outlines; an approximation of the observed fractured serif category, not proof of exact source-font identification."

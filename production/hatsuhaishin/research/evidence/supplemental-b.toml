@@ -1,0 +1,479 @@
+created_by = "q8d3b"
+start = 280.0
+end = 540.0
+scope = "Supplemental source text only. Main transcript and formal design are unchanged. Times are source-video seconds; end is exclusive. Japanese/source English are transcribed literally. Overlap with spoken content is intentional and awaits layout decisions."
+method = "Native 1920x1080 stills were read for text. Adjacent decoded frames were viewed for hard cuts. White-mask candidates were manually checked, not automatically accepted. Fade endpoints are explicitly qualified."
+preserved_source_elements = ["してはる / SHITEHARU logos", "#初配信してはる", "OBS and YouTube UI", "background chat and incidental small UI"]
+carry_in = "The note ※冒頭ノーカット（お使いの端末は正常です）continues from range A into 280-312.800. Worker A confirmed it present at 312.767 and absent at 312.800 in frames/supplemental-a-final/sheet-000.jpg; 313.100 is the later narrator cut, not this note's exit. Its original start belongs to A; it is not duplicated here."
+recipes = ["research/evidence/supplemental-b-text.toml", "research/evidence/supplemental-b-cuts.toml", "research/evidence/supplemental-b-overlays.toml", "research/evidence/supplemental-b-final-boundaries.toml", "research/evidence/supplemental-b-fade.toml", "research/evidence/supplemental-b-occlusion.toml", "research/evidence/supplemental-b-livestream-aside.toml", "research/evidence/supplemental-b-livestream-aside-exact.toml"]
+reproduce = "From repository root: uv run --locked tools/forge/forge.py --config production/hatsuhaishin/forge.toml source-atlas --plan research/evidence/<recipe-name>.toml --label <recipe-name>. Recipe names above are also their output labels. Media is resolved through forge.toml/session.toml. Frames are rebuildable evidence, not the only source of the findings."
+
+[[captions]]
+id = "b-s001"
+start = 353.533
+end = 355.767
+ja = "配信確認用\nipad"
+zh = "查看直播用\nipad"
+evidence = ["frames/supplemental-b-text/001/0001.jpg", "frames/supplemental-b-final-boundaries/sheet-000.jpg", "frames/supplemental-b-overlays/sheet-000.jpg"]
+timing_status = "frame-confirmed"
+notes = "Left tablet label. Original lowercase ipad retained."
+
+[[captions]]
+id = "b-s002"
+start = 353.533
+end = 355.767
+ja = "モニター"
+zh = "显示器"
+evidence = ["frames/supplemental-b-text/001/0001.jpg", "frames/supplemental-b-final-boundaries/sheet-000.jpg", "frames/supplemental-b-overlays/sheet-000.jpg"]
+timing_status = "frame-confirmed"
+notes = "Upper-right arrow points to monitor."
+
+[[captions]]
+id = "b-s003"
+start = 353.533
+end = 355.767
+ja = "カンペ カンニング＆\nコメント確認予備\nスマホ"
+zh = "偷看提词稿＆\n查看评论备用\n手机"
+evidence = ["frames/supplemental-b-text/001/0001.jpg", "frames/supplemental-b-final-boundaries/sheet-000.jpg", "frames/supplemental-b-overlays/sheet-000.jpg"]
+timing_status = "frame-confirmed"
+notes = "Right phone label. Handwriting read at native resolution; spacing separates the two adjacent words, not a new label."
+
+[[captions]]
+id = "b-s004"
+start = 356.933
+end = 362.833
+ja = "わんコメ\nコメント"
+zh = "わんコメ\n评论"
+evidence = ["frames/supplemental-b-text/002/0001.jpg", "frames/supplemental-b-overlays/sheet-001.jpg", "frames/supplemental-b-fade/000/0013.jpg", "frames/supplemental-b-fade/000/0017.jpg"]
+timing_status = "start-frame-confirmed-end-fade-bracketed"
+notes = "Upper-left monitor label. Entire desk shrinks and darkens. End is a provisional fade-complete bound: faint background remains at 362.700, effectively black by 362.833; this is not a hard-cut frame claim. Scene cuts at 362.933."
+
+[[captions]]
+id = "b-s005"
+start = 356.933
+end = 362.833
+ja = "OBSコメント"
+zh = "OBS评论"
+evidence = ["frames/supplemental-b-text/002/0001.jpg", "frames/supplemental-b-overlays/sheet-001.jpg", "frames/supplemental-b-fade/000/0013.jpg", "frames/supplemental-b-fade/000/0017.jpg"]
+timing_status = "start-frame-confirmed-end-fade-bracketed"
+notes = "Top monitor label. Same whole-desk fade bracket as b-s004."
+
+[[captions]]
+id = "b-s006"
+start = 356.933
+end = 362.833
+ja = "Youtube ポップアウト\nコメント"
+zh = "YouTube弹出窗口\n评论"
+evidence = ["frames/supplemental-b-text/002/0001.jpg", "frames/supplemental-b-overlays/sheet-001.jpg", "frames/supplemental-b-fade/000/0013.jpg", "frames/supplemental-b-fade/000/0017.jpg"]
+timing_status = "start-frame-confirmed-end-fade-bracketed"
+notes = "Upper-right monitor label. Source handwriting reads Youtube here; brand remains source text. Same fade bracket as b-s004."
+
+[[captions]]
+id = "b-s007"
+start = 356.933
+end = 362.833
+ja = "YouTube\nコメント"
+zh = "YouTube\n评论"
+evidence = ["frames/supplemental-b-text/002/0001.jpg", "frames/supplemental-b-overlays/sheet-001.jpg", "frames/supplemental-b-fade/000/0013.jpg", "frames/supplemental-b-fade/000/0017.jpg"]
+timing_status = "start-frame-confirmed-end-fade-bracketed"
+notes = "Left tablet arrow; separate from identical phone label. Same fade bracket as b-s004."
+
+[[captions]]
+id = "b-s008"
+start = 356.933
+end = 362.833
+ja = "YouTube\nコメント"
+zh = "YouTube\n评论"
+evidence = ["frames/supplemental-b-text/002/0001.jpg", "frames/supplemental-b-overlays/sheet-001.jpg", "frames/supplemental-b-fade/000/0013.jpg", "frames/supplemental-b-fade/000/0017.jpg"]
+timing_status = "start-frame-confirmed-end-fade-bracketed"
+notes = "Right phone arrow; separate from identical tablet label. Same fade bracket as b-s004."
+
+[[captions]]
+id = "b-s009"
+start = 361.600
+end = 362.933
+ja = "愚か"
+zh = "愚蠢"
+evidence = ["frames/supplemental-b-text/003/0001.jpg", "frames/supplemental-b-overlays/sheet-002.jpg", "frames/supplemental-b-final-boundaries/sheet-001.jpg"]
+timing_status = "frame-confirmed"
+notes = "Large foreground judgment over darkening desk; independent from main spoken subtitle."
+
+[[captions]]
+id = "b-s047"
+start = 366.967
+end = 367.800
+ja = "生配信とは"
+zh = "这还叫直播吗"
+evidence = ["frames/supplemental-b-livestream-aside-exact/sheet-000.jpg", "frames/supplemental-b-livestream-aside-exact/sheet-001.jpg", "frames/supplemental-b-livestream-aside-exact/000/0003.jpg", "frames/supplemental-b-livestream-aside-exact/001/0003.jpg", "frames/supplemental-b-livestream-aside-exact/001/0004.jpg"]
+timing_status = "frame-confirmed"
+notes = "Separate large rhetorical aside above the concurrent main subtitle 一人で喋っています. Absent at 366.933, present at 366.967; still present at 367.767, absent at 367.800. Native 1920x1080 text and adjacent frames read. Added after parent midpoint audit found the omission; main spoken track is retained."
+
+[[captions]]
+id = "b-s010"
+start = 373.000
+end = 379.333
+ja = "何奴？"
+zh = "何方神圣？"
+evidence = ["frames/supplemental-b-text/004/0001.jpg", "frames/supplemental-b-cuts/sheet-000.jpg"]
+timing_status = "frame-confirmed"
+notes = "First slide enters with dimmed image then brightens; start records first new-scene frame."
+
+[[captions]]
+id = "b-s011"
+start = 379.333
+end = 381.767
+ja = "バックに誰か\nいるのでは？"
+zh = "背后是不是\n有人相助？"
+evidence = ["frames/supplemental-b-text/005/0001.jpg", "frames/supplemental-b-cuts/sheet-000.jpg"]
+timing_status = "frame-confirmed"
+notes = "Slide title; spoken wording differs."
+
+[[captions]]
+id = "b-s012"
+start = 381.767
+end = 384.567
+ja = "企業がついて\nいるのでは？"
+zh = "是不是有\n公司撑腰？"
+evidence = ["frames/supplemental-b-text/006/0001.jpg", "frames/supplemental-b-cuts/sheet-000.jpg"]
+timing_status = "frame-confirmed"
+notes = "Slide title."
+
+[[captions]]
+id = "b-s013"
+start = 384.567
+end = 386.733
+ja = "転生なのでは？"
+zh = "是不是转生来的？"
+evidence = ["frames/supplemental-b-text/007/0001.jpg", "frames/supplemental-b-cuts/sheet-000.jpg", "frames/supplemental-b-cuts/sheet-001.jpg"]
+timing_status = "frame-confirmed"
+notes = "Source is 転生, not 訂正."
+
+[[captions]]
+id = "b-s014"
+start = 386.733
+end = 390.033
+ja = "何奴"
+zh = "何方神圣"
+evidence = ["frames/supplemental-b-text/008/0001.jpg", "frames/supplemental-b-cuts/sheet-001.jpg"]
+timing_status = "frame-confirmed"
+notes = "Larger reprise, without question mark."
+
+[[captions]]
+id = "b-s015"
+start = 390.033
+end = 411.733
+ja = "キャラデザイラストLive2D企画撮影編集サムネ告知SNS運用"
+zh = "角色设计 插画 Live2D 企划 拍摄 剪辑 封面 宣传 社交账号运营"
+evidence = ["frames/supplemental-b-text/009/0001.jpg", "frames/supplemental-b-text/010/0001.jpg", "frames/supplemental-b-text/011/0001.jpg", "frames/supplemental-b-cuts/sheet-001.jpg", "frames/supplemental-b-cuts/sheet-002.jpg"]
+timing_status = "frame-confirmed"
+notes = "Continuous small header across three large-title states. White background changes to black at 405.167. No punctuation or separators in source."
+
+[[captions]]
+id = "b-s016"
+start = 390.033
+end = 405.167
+ja = "完全個人"
+zh = "纯个人势"
+evidence = ["frames/supplemental-b-text/009/0001.jpg", "frames/supplemental-b-cuts/sheet-001.jpg"]
+timing_status = "frame-confirmed"
+notes = "Large title on white."
+
+[[captions]]
+id = "b-s017"
+start = 405.167
+end = 408.067
+ja = "完全孤立"
+zh = "彻底孤立"
+evidence = ["frames/supplemental-b-text/010/0001.jpg", "frames/supplemental-b-cuts/sheet-001.jpg"]
+timing_status = "frame-confirmed"
+notes = "Large title on black; changes final word."
+
+[[captions]]
+id = "b-s018"
+start = 408.067
+end = 411.733
+ja = "完全孤独"
+zh = "彻底孤独"
+evidence = ["frames/supplemental-b-text/011/0001.jpg", "frames/supplemental-b-cuts/sheet-001.jpg", "frames/supplemental-b-cuts/sheet-002.jpg"]
+timing_status = "frame-confirmed"
+notes = "Large title on black; another word change."
+
+[[captions]]
+id = "b-s019"
+start = 411.733
+end = 417.733
+ja = "してはるは何故Vtuberに？"
+zh = "してはる为什么会当VTuber？"
+evidence = ["frames/supplemental-b-text/012/0001.jpg", "frames/supplemental-b-cuts/sheet-002.jpg"]
+timing_status = "frame-confirmed"
+notes = "Japanese title. Original Vtuber casing retained."
+
+[[captions]]
+id = "b-s020"
+start = 411.733
+end = 417.733
+ja = 'Why did "Shiteharu" become a Vtuber?'
+zh = "してはる为什么会成为VTuber？"
+evidence = ["frames/supplemental-b-text/012/0001.jpg", "frames/supplemental-b-cuts/sheet-002.jpg"]
+timing_status = "frame-confirmed"
+notes = "Original English subtitle below Japanese title; preserve source English."
+
+[[captions]]
+id = "b-s021"
+start = 417.733
+end = 433.633
+ja = "ヒント"
+zh = "提示"
+evidence = ["frames/supplemental-b-text/013/0001.jpg", "frames/supplemental-b-cuts/sheet-002.jpg", "frames/supplemental-b-overlays/sheet-003.jpg", "frames/supplemental-b-overlays/sheet-006.jpg"]
+timing_status = "frame-confirmed"
+notes = "Lightbulb icon precedes text. Background persists behind temporary comment cards."
+
+[[captions]]
+id = "b-s022"
+start = 417.733
+end = 433.633
+ja = "し"
+zh = "shi"
+evidence = ["frames/supplemental-b-text/013/0001.jpg", "frames/supplemental-b-cuts/sheet-002.jpg", "frames/supplemental-b-overlays/sheet-003.jpg", "frames/supplemental-b-overlays/sheet-006.jpg"]
+timing_status = "frame-confirmed"
+notes = "Pink kana on hint card. Not Latin C. Comment cards temporarily occlude it, then reveal it again at 429.133."
+
+[[captions]]
+id = "b-s023"
+start = 423.433
+end = 427.167
+ja = "してみたかったから"
+zh = "因为想试试看"
+evidence = ["frames/supplemental-b-text/014/0001.jpg", "frames/supplemental-b-overlays/sheet-003.jpg", "frames/supplemental-b-overlays/sheet-005.jpg"]
+timing_status = "frame-confirmed"
+notes = "First featured comment card, blue generic-user icon."
+
+[[captions]]
+id = "b-s024"
+start = 424.933
+end = 427.167
+ja = "仕事がないなった"
+zh = "工作没啦"
+evidence = ["frames/supplemental-b-text/015/0001.jpg", "frames/supplemental-b-overlays/sheet-004.jpg", "frames/supplemental-b-overlays/sheet-005.jpg"]
+timing_status = "frame-confirmed"
+notes = "Second card added below first. Preserve original colloquial ないなった."
+
+[[captions]]
+id = "b-s025"
+start = 427.167
+end = 429.133
+ja = "承認欲求モンスター"
+zh = "求认同的怪物"
+evidence = ["frames/supplemental-b-text/016/0001.jpg", "frames/supplemental-b-overlays/sheet-005.jpg", "frames/supplemental-b-overlays/sheet-006.jpg"]
+timing_status = "frame-confirmed"
+notes = "Large third card replaces both earlier cards. Later obscured by はい."
+
+[[captions]]
+id = "b-s026"
+start = 428.333
+end = 429.133
+ja = "はい"
+zh = "对"
+evidence = ["frames/supplemental-b-final-boundaries/sheet-002.jpg", "frames/supplemental-b-overlays/sheet-006.jpg"]
+timing_status = "frame-confirmed"
+notes = "Large foreground response fades in: absent 428.300, first visible gray at 428.333, fully black by 428.667. Independent layer above third comment card."
+
+[[captions]]
+id = "b-s027"
+start = 433.633
+end = 439.067
+ja = "死"
+zh = "死"
+evidence = ["frames/supplemental-b-text/017/0001.jpg", "frames/supplemental-b-cuts/sheet-002.jpg"]
+timing_status = "frame-confirmed"
+notes = "Large white character on black; persists behind both English states."
+
+[[captions]]
+id = "b-s028"
+start = 437.567
+end = 438.000
+ja = "DEAD"
+zh = "DEAD（死的）"
+evidence = ["frames/supplemental-b-final-boundaries/sheet-003.jpg", "frames/supplemental-b-fade/001/0003.jpg", "frames/supplemental-b-fade/001/0004.jpg"]
+timing_status = "frame-confirmed"
+notes = "Red foreground English, native-resolution last DEAD frame at 437.967. Preserve this English state and its subsequent correction; spoken track remains デッド."
+
+[[captions]]
+id = "b-s029"
+start = 438.000
+end = 439.067
+ja = "DEATH"
+zh = "DEATH（死亡）"
+evidence = ["frames/supplemental-b-fade/001/0003.jpg", "frames/supplemental-b-fade/001/0004.jpg", "frames/supplemental-b-cuts/sheet-002.jpg"]
+timing_status = "frame-confirmed"
+notes = "Red foreground changes from DEAD to DEATH at 438.000. Keep the English correction visible as a distinct state."
+
+[[captions]]
+id = "b-s030"
+start = 439.067
+end = 440.433
+ja = "人間は死ぬのに"
+zh = "人终有一死"
+evidence = ["frames/supplemental-b-text/019/0001.jpg", "frames/supplemental-b-cuts/sheet-002.jpg", "frames/supplemental-b-cuts/sheet-003.jpg"]
+timing_status = "frame-confirmed"
+notes = "Slide title."
+
+[[captions]]
+id = "b-s031"
+start = 440.433
+end = 442.767
+ja = "なにを取り繕う\n必要があるのか"
+zh = "还有什么\n好装的"
+evidence = ["frames/supplemental-b-text/020/0001.jpg", "frames/supplemental-b-cuts/sheet-003.jpg"]
+timing_status = "frame-confirmed"
+notes = "Slide title."
+
+[[captions]]
+id = "b-s032"
+start = 442.767
+end = 445.900
+ja = "誰に気を遣って\n生きているのか"
+zh = "活着干嘛\n总顾忌别人"
+evidence = ["frames/supplemental-b-text/021/0001.jpg", "frames/supplemental-b-cuts/sheet-003.jpg", "frames/supplemental-b-fade/002/0001.jpg", "frames/supplemental-b-fade/002/0002.jpg"]
+timing_status = "frame-confirmed"
+notes = "Slide title ends at trash-can insert, not at narration boundary."
+
+[[captions]]
+id = "b-s033"
+start = 445.900
+end = 446.233
+ja = "恥"
+zh = "羞耻"
+evidence = ["frames/supplemental-b-text/022/0001.jpg", "frames/supplemental-b-fade/002/0001.jpg", "frames/supplemental-b-fade/002/0002.jpg", "frames/supplemental-b-final-boundaries/sheet-004.jpg"]
+timing_status = "frame-confirmed"
+notes = "Provisional character reading: tilted black glyph inside wire trash can resembles 恥; mesh occludes several strokes. Retain as review candidate, do not certify all strokes as legible. Only the insert lifetime is frame-confirmed. Chinese is equally provisional and must not be treated as resolved source text."
+
+[[captions]]
+id = "b-s034"
+start = 446.233
+end = 450.033
+ja = "誕 生"
+zh = "诞 生"
+evidence = ["frames/supplemental-b-text/023/0001.jpg", "frames/supplemental-b-cuts/sheet-003.jpg", "frames/supplemental-b-cuts/sheet-004.jpg"]
+timing_status = "frame-confirmed"
+notes = "Two characters flank a full-body sketch. Space represents spatial separation, not a subtitle line break."
+
+[[captions]]
+id = "b-s035"
+start = 450.033
+end = 454.033
+ja = "やらない理由の方が少ない"
+zh = "反倒找不出几个不做的理由"
+evidence = ["frames/supplemental-b-text/024/0001.jpg", "frames/supplemental-b-cuts/sheet-004.jpg"]
+timing_status = "frame-confirmed"
+notes = "Slide statement not spoken verbatim; retain as supplemental candidate."
+
+[[captions]]
+id = "b-s036"
+start = 454.033
+end = 464.267
+ja = "みんなとあそぼう！"
+zh = "和大家一起玩！"
+evidence = ["frames/supplemental-b-text/025/0001.jpg", "frames/supplemental-b-cuts/sheet-004.jpg"]
+timing_status = "frame-confirmed"
+notes = "Small heading above orange section title."
+
+[[captions]]
+id = "b-s037"
+start = 454.033
+end = 464.267
+ja = "ミニ企画コーナー"
+zh = "互动小环节"
+evidence = ["frames/supplemental-b-text/025/0001.jpg", "frames/supplemental-b-cuts/sheet-004.jpg"]
+timing_status = "frame-confirmed"
+notes = "Large orange-section title."
+
+[[captions]]
+id = "b-s038"
+start = 464.267
+end = 468.967
+ja = "2013年PCの\n限界を知ろう"
+zh = "挑战2013年电脑的\n极限"
+evidence = ["frames/supplemental-b-text/026/0001.jpg", "frames/supplemental-b-cuts/sheet-004.jpg"]
+timing_status = "frame-confirmed"
+notes = "Two-line title."
+
+[[captions]]
+id = "b-s039"
+start = 468.967
+end = 484.133
+ja = "してはるのPCに負荷をかけよう"
+zh = "给してはる的电脑上点强度"
+evidence = ["frames/supplemental-b-text/027/0001.jpg", "frames/supplemental-b-cuts/sheet-004.jpg", "frames/supplemental-b-cuts/sheet-005.jpg"]
+timing_status = "frame-confirmed"
+notes = "Title above two columns."
+
+[[captions]]
+id = "b-s040"
+start = 468.967
+end = 484.133
+ja = "してはる\n・サイトいっぱい開く\n・画面いっぱい動かす\n・分身する"
+zh = "してはる\n・开一堆网页\n・让画面动个不停\n・分身"
+evidence = ["frames/supplemental-b-text/027/0001.jpg", "frames/supplemental-b-cuts/sheet-004.jpg", "frames/supplemental-b-cuts/sheet-005.jpg"]
+timing_status = "frame-confirmed"
+notes = "Left column, grouped by source box; preserve proper name in heading."
+
+[[captions]]
+id = "b-s041"
+start = 468.967
+end = 484.133
+ja = "視聴者\n連投注意！\n・絵文字コメ\n・特殊文字コメ\n・長文コメ"
+zh = "观众\n注意连发频率！\n・表情评论\n・特殊字符评论\n・长评论"
+evidence = ["frames/supplemental-b-text/027/0001.jpg", "frames/supplemental-b-cuts/sheet-004.jpg", "frames/supplemental-b-cuts/sheet-005.jpg"]
+timing_status = "frame-confirmed"
+notes = "Right column. Warning-triangle icon before 連投注意！ is graphical, not transcribed as a literal triangle character. Avatar sometimes overlaps lower-right edge. Main draft review: 連投注意 is a caution about repeated posting alongside a request for comments, so Chinese warns about frequency rather than adding an absolute prohibition."
+
+[[captions]]
+id = "b-s042"
+start = 484.133
+end = 539.267
+ja = "※ストレスフル配信中"
+zh = "※压力拉满直播中"
+evidence = ["frames/supplemental-b-text/028/0001.jpg", "frames/supplemental-b-text/029/0001.jpg", "frames/supplemental-b-cuts/sheet-005.jpg"]
+timing_status = "frame-confirmed"
+notes = "Rainbow title persists behind moving/cloned avatars; dimmed at 530.433 under stop overlay, not removed then."
+
+[[captions]]
+id = "b-s043"
+start = 484.133
+end = 539.267
+ja = "・してはるの化石PCがどこまでの負荷に耐えられるか検証しています。"
+zh = "・正在测试してはる的古董电脑能扛住多大压力"
+evidence = ["frames/supplemental-b-text/028/0001.jpg", "frames/supplemental-b-occlusion/002/0001.jpg", "frames/supplemental-b-cuts/sheet-005.jpg"]
+timing_status = "frame-confirmed"
+notes = "First explanation bullet. Left through 検証し read at 486.000; right-hand 検証しています。 exposed at 538.000, confirming full text across occlusions. Background persists under stop overlay."
+
+[[captions]]
+id = "b-s044"
+start = 484.133
+end = 539.267
+ja = "・限界を察知したらコメントで教えてください。"
+zh = "・察觉快到极限时 请发评论提醒我"
+evidence = ["frames/supplemental-b-text/028/0001.jpg", "frames/supplemental-b-occlusion/003/0001.jpg", "frames/supplemental-b-cuts/sheet-005.jpg"]
+timing_status = "frame-confirmed"
+notes = "Second explanation bullet; remains below foreground overlays and avatars."
+
+[[captions]]
+id = "b-s045"
+start = 484.133
+end = 539.267
+ja = "ミニ企画コーナー"
+zh = "互动小环节"
+evidence = ["frames/supplemental-b-text/028/0001.jpg", "frames/supplemental-b-text/029/0001.jpg", "frames/supplemental-b-cuts/sheet-005.jpg"]
+timing_status = "frame-confirmed"
+notes = "Small gold label in top-right of stress-test card. New placement, independent from b-s037."
+
+[[captions]]
+id = "b-s046"
+start = 530.433
+end = 539.267
+ja = "ストップ！\n落ち着いてね"
+zh = "停！\n冷静一下"
+evidence = ["frames/supplemental-b-text/029/0001.jpg", "frames/supplemental-b-occlusion/000/0001.jpg", "frames/supplemental-b-occlusion/001/0001.jpg", "frames/supplemental-b-cuts/sheet-005.jpg"]
+timing_status = "frame-confirmed"
+notes = "White foreground two-line stop prompt. Moving avatar occludes different parts; union of native stills confirms text. The stress-test card remains behind it until both disappear at 539.267."

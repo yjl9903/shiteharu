@@ -26,6 +26,7 @@
 
 | 标题 | 视频 | 制作 | Bilibili |
 | --- | --- | --- | --- |
+| [同接1万を置き去りにした初配信、その裏側とは…](https://www.youtube.com/watch?v=-JWRBhLtfaA) | ✅ | [审阅中](production/hatsuhaishin/README.md) | 未投稿 |
 | [『幸せになれる薬』があるらしい](https://www.youtube.com/watch?v=Mz2iziPWG1U) | ✅ | [✅](production/shiawase/README.md) | 已投稿 |
 | [『信号機の墓場』へ行こう](https://www.youtube.com/watch?v=l_jfyIEddfw) | ✅ | [✅](production/shingouki/README.md) | [去『信号灯墓场』吧](https://www.bilibili.com/video/BV1eUJm6CEco/) |
 | [石川県の存在しない街『銀沢』へ行こう](https://www.youtube.com/watch?v=hNc8Em2PKeQ) | ✅ | [✅](production/ginzawa/README.md) | [去石川县并不存在的城市『银泽』吧](https://www.bilibili.com/video/BV1GMnM6aEhH) |
@@ -56,6 +57,7 @@
 
 | 标题 | 视频 | 制作 | Bilibili |
 | --- | --- | --- | --- |
+| [同接1万を置き去りにした初配信、その裏側とは…](https://www.youtube.com/watch?v=-JWRBhLtfaA) | ✅ | [审阅中](production/hatsuhaishin/README.md) | 未投稿 |
 | [深夜3時の新宿バッティングセンター](https://www.youtube.com/watch?v=L1qoHZzxhWw) | ⬜ | ⬜ | — |
 | [新人Vtuberの初配信【11万人記念】](https://www.youtube.com/watch?v=_uTax2OTchM) | ⬜ | ⬜ | — |
 | [トモコレで宇宙へ行く方法](https://www.youtube.com/watch?v=M-ADjlOSQ2E) | ⬜ | ⬜ | — |
@@ -83,6 +85,7 @@
 
 | 标题 | 视频 | 制作 | Bilibili |
 | --- | --- | --- | --- |
+| [同接1万を置き去りにした初配信、その裏側とは…](https://www.youtube.com/watch?v=-JWRBhLtfaA) | ✅ | [审阅中](production/hatsuhaishin/README.md) | 未投稿 |
 | [誕生日なのに](https://www.youtube.com/watch?v=SQUFG0HjcgM) | ⬜ | ⬜ | — |
 | [初お誕生日配信です【お知らせもあるよ】](https://www.youtube.com/watch?v=mRy-lBqgxxc) | ⬜ | ⬜ | — |
 | [してはる初配信2](https://www.youtube.com/watch?v=31na5EOFzXA) | ⬜ | ⬜ | — |

@@ -1,0 +1,390 @@
+[Script Info]
+Title: 首次直播幕后 · 中文演出
+ScriptType: v4.00+
+PlayResX: 1920
+PlayResY: 1080
+WrapStyle: 2
+ScaledBorderAndShadow: yes
+YCbCr Matrix: TV.709
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,MiSans,58,&H00FFFFFF,&H00FFFFFF,&H00000000,&H90000000,-1,0,0,0,100,100,0,0,1,3.5,1,2,60,60,265,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.00,0:00:00.80,Default,a001,0,0,0,,{\an2\fnMiSans\fs58\b1\fscx100.00\fscy100\fsp0\bord3.5\shad0\1c&HFFFFFF&\3c&H000000&\frz0\pos(960,1050)}首次直播
+Dialogue: 0,0:00:00.80,0:00:01.90,Default,a002,0,0,0,,{\an2\fnMiSans\fs58\b1\fscx100.00\fscy100\fsp0\bord3.5\shad0\1c&HFFFFFF&\3c&H000000&\frz0\pos(960,1050)}登上日本热搜
+Dialogue: 0,0:00:01.90,0:00:03.03,Default,a003,0,0,0,,{\an2\fnMiSans\fs58\b1\fscx100.00\fscy100\fsp0\bord3.5\shad0\1c&HFFFFFF&\3c&H000000&\frz0\pos(960,1050)}一秒就结束
+Dialogue: 0,0:00:03.03,0:00:04.40,Default,a004,0,0,0,,{\an2\fnMiSans\fs58\b1\fscx100.00\fscy100\fsp0\bord3.5\shad0\1c&HFFFFFF&\3c&H000000&\frz0\pos(960,1050)}游戏环节嗨翻全场
+Dialogue: 0,0:00:04.40,0:00:06.16,Default,a005,0,0,0,,{\an2\fnMiSans\fs58\b1\fscx100.00\fscy100\fsp0\bord3.5\shad0\1c&HFFFFFF&\3c&H000000&\frz0\pos(960,1050)}最高同时在线1.5万人
+Dialogue: 0,0:00:06.16,0:00:07.63,Default,a006,0,0,0,,{\an2\fnMiSans\fs58\b1\fscx100.00\fscy100\fsp0\bord3.5\shad0\1c&HFFFFFF&\3c&H000000&\frz0\pos(960,1050)}雅虎新闻摘要
+Dialogue: 0,0:00:07.63,0:00:09.90,Default,a007,0,0,0,,{\an2\fnMiSans\fs58\b1\fscx100.00\fscy100\fsp0\bord3.5\shad0\1c&HFFFFFF&\3c&H000000&\frz0\pos(960,1050)}上万观众围观的混乱问答
+Dialogue: 0,0:00:10.12,0:00:12.42,Default,a008,0,0,0,,{\an2\fnMiSans\fs58\b1\fscx100.00\fscy100\fsp0\bord3.5\shad0\1c&HFFFFFF&\3c&H000000&\frz0\pos(960,1050)}上万观众围观的混乱问答？
+Dialogue: 0,0:00:13.00,0:00:17.06,Default,a009,0,0,0,,{\an2\fnMiSans\fs58\b1\fscx100.00\fscy100\fsp0\bord3.5\shad0\1c&HFFFFFF&\3c&H000000&\frz0\pos(960,986)}邀请观众在X上带话题
+Dialogue: 0,0:00:13.00,0:00:17.06,Default,a009,0,0,0,,{\an2\fnMiSans\fs58\b1\fscx100.00\fscy100\fsp0\bord3.5\shad0\1c&HFFFFFF&\3c&H000000&\frz0\pos(960,1050)}#初配信してはる 回答问题
+Dialogue: 0,0:00:17.06,0:00:18.82,Default,a010,0,0,0,,{\an2\fnMiSans\fs58\b1\fscx100.00\fscy100\fsp0\bord3.5\shad0\1c&HFFFFFF&\3c&H000000&\frz0\pos(960,1050)}「在干嘛哈噜？」问答大受好评
+Dialogue: 0,0:00:18.90,0:00:21.80,Default,a011,0,0,0,,{\an2\fnMiSans\fs58\b1\fscx100.00\fscy100\fsp0\bord3.5\shad0\1c&HFFFFFF&\3c&H000000&\frz0\pos(960,1050)}同时在线观众最高超过一万人
+Dialogue: 0,0:00:22.58,0:00:24.26,Default,a012,0,0,0,,{\an2\fnMiSans\fs58\b1\fscx100.00\fscy100\fsp0\bord3.5\shad0\1c&HFFFFFF&\3c&H000000&\frz0\pos(960,1050)}这问答游戏我怎么不知道
+Dialogue: 0,0:00:27.06,0:00:28.43,Default,a013,0,0,0,,{\an2\fnResource Han Rounded CN Heavy\fs72\b0\fscx100.00\fscy100\fsp0\bord5\shad0\1c&HFFFFFF&\3c&H000000&\frz0\pos(960,935)}汪上好～
+Dialogue: 0,0:00:28.43,0:00:29.00,Default,a014,0,0,0,,{\an2\fnResource Han Rounded CN Heavy\fs112\b0\fscx100.00\fscy100\fsp0\bord6\shad0\1c&HFFFFFF&\3c&H000000&\frz0\pos(960,860)}前几天
+Dialogue: 0,0:00:29.00,0:00:29.50,Default,a015,0,0,0,,{\an2\fnResource Han Rounded CN Heavy\fs112\b0\fscx100.00\fscy100\fsp0\bord6\shad0\1c&HFFFFFF&\3c&H000000&\frz0\pos(960,855)}首次直播时
+Dialogue: 0,0:00:29.50,0:00:30.40,Default,a016,0,0,0,,{\an2\fnResource Han Rounded CN Heavy\fs112\b0\fscx100.00\fscy100\fsp0\bord6\shad0\1c&HFFFFFF&\3c&H000000&\frz0\pos(960,830)}来捧场的
+Dialogue: 1,0:00:30.40,0:00:32.26,Default,a-s017,0,0,0,,{\an7\fnMiSans\fs48\b0\fscx100.00\fscy100\fsp0\bord2\shad0\1c&H111111&\3c&HFFFFFF&\frz0\pos(40,110)}同时在线人数（直播期间）
+Dialogue: 1,0:00:30.40,0:00:32.26,Default,a-s018,0,0,0,,{\an8\fnMiSans\fs48\b0\fscx100.00\fscy100\fsp0\bord2\shad0\1c&H111111&\3c&HFFFFFF&\frz0\pos(1530,300)}最高
+Dialogue: 0,0:00:30.40,0:00:32.26,Default,a017,0,0,0,,{\an2\fnResource Han Rounded CN Heavy\fs76\b0\fscx100.00\fscy100\fsp0\bord5\shad0\1c&HFFFFFF&\3c&H000000&\frz0\pos(960,940)}大家——！
+Dialogue: 0,0:00:32.26,0:00:33.90,Default,a018,0,0,0,,{\an2\fnResource Han Rounded CN Heavy\fs96\b0\fscx100.00\fscy100\fsp0\bord5\shad0\1c&HFFFFFF&\3c&H000000&\frz0\pos(960,950)}都在干嘛哈噜～
+Dialogue: 0,0:00:33.90,0:00:35.23,Default,a019,0,0,0,,{\an2\fnResource Han Rounded CN Heavy\fs96\b0\fscx100.00\fscy100\fsp0\bord5\shad0\1c&HFFFFFF&\3c&H000000&\frz0\pos(960,950)}我是新人视频创作者
+Dialogue: 0,0:00:35.23,0:00:38.10,Default,a020,0,0,0,,{\an8\fnHatsuhaishinFractureSC\fs86\b0\fscx100.00\fscy100\fsp0\bord4\shad0\1c&HFFFFFF&\3c&H000000&\frz0\pos(960,28)}也是刚结束了意外连连的
+Dialogue: 0,0:00:35.23,0:00:38.10,Default,a020,0,0,0,,{\an8\fnHatsuhaishinFractureSC\fs86\b0\fscx100.00\fscy100\fsp0\bord4\shad0\1c&HFFFFFF&\3c&H000000&\frz0\pos(960,123)}首次直播的VTuber
+Dialogue: 0,0:00:38.10,0:00:40.20,Default,a021,0,0,0,,{\an2\fnSource Han Serif SC Heavy\fs80\b0\fscx100.00\fscy100\fsp0\bord4\shad0\1c&HFFFFFF&\3c&H000000&\frz0\pos(960,920)}してはる～
+Dialogue: 0,0:00:40.20,0:00:41.10,Default,a022,0,0,0,,{\an2\fnResource Han Rounded CN Heavy\fs96\b0\fscx100.00\fscy100\fsp0\bord5\shad0\1c&HFFFFFF&\3c&H000000&\frz0\pos(960,950)}那个～
+Dialogue: 0,0:00:41.10,0:00:42.13,Default,a023,0,0,0,,{\an2\fnSource Han Serif SC Heavy\fs76\b0\fscx100.00\fscy100\fsp0\bord4\shad0\1c&HFFFFFF&\3c&H000000&\frz0\pos(960,900)}让我狡辩一下！
+Dialogue: 0,0:00:42.13,0:00:43.93,Default,a024,0,0,0,,{\an2\fnResource Han Rounded CN Heavy\fs96\b0\fscx100.00\fscy100\fsp0\bord5\shad0\1c&HFFFFFF&\3c&H000000&\frz0\pos(960,935)}可以给我这个机会吗
+Dialogue: 0,0:00:43.93,0:00:44.80,Default,a025,0,0,0,,{\an8\fnSource Han Serif SC Heavy\fs122\b0\fscx100.00\fscy100\fsp0\bord4\shad0\1c&HFFFFFF&\3c&H000000&\frz0\pos(960,30)}让我狡辩一下！
+Dialogue: 0,0:00:44.80,0:00:46.76,Default,a026,0,0,0,,{\an2\fnResource Han Rounded CN Heavy\fs96\b0\fscx100.00\fscy100\fsp0\bord5\shad0\1c&HFFFFFF&\3c&H000000&\frz0\pos(960,935)}都说打铁要趁热
+Dialogue: 1,0:00:46.76,0:00:48.36,Default,a-s020,0,0,0,,{\an2\fnMiSans\fs58\b0\fscx100.00\fscy100\fsp0\bord0\shad0\1c&H111111&\3c&H000000&\frz0\pos(960,420)}18万次观看 · 9天前直播 · 这是怎么了哈噜～？
+Dialogue: 0,0:00:46.76,0:00:49.40,Default,a027,0,0,0,,{\an2\fnSource Han Serif SC Heavy\fs96\b0\fscx100.00\fscy100\fsp0\bord4\shad0\1c&HFFFFFF&\3c&H000000&\frz0\pos(960,935)}那这期视频为什么拖到现在才发！
+Dialogue: 1,0:00:48.36,0:00:49.40,Default,a-s021,0,0,0,,{\an8\fnSource Han Serif SC Heavy\fs96\b0\fscx100.00\fscy100\fsp0\bord3\shad0\1c&HFFFFFF&\3c&H000000&\frz0\pos(960,35)}这都多久以前的事了？
+Dialogue: 0,0:00:49.40,0:00:51.13,Default,a028,0,0,0,,{\an2\fnResource Han Rounded CN Heavy\fs96\b0\fscx100.00\fscy100\fsp0\bord5\shad0\1c&HFFFFFF&\3c&H000000&\frz0\pos(960,935)}大家猜猜为什么？
+Dialogue: 0,0:00:51.13,0:00:51.56,Default,a029,0,0,0,,{\an2\fnResource Han Rounded CN Heavy\fs106\b0\fscx100.00\fscy100\fsp0\bord6\shad0\1c&HFFFFFF&\3c&H000000&\frz0\pos(960,880)}对！
+Dialogue: 0,0:00:51.56,0:00:52.70,Default,a030,0,0,0,,{\an2\fnResource Han Rounded CN Heavy\fs108\b0\fscx100.00\fscy100\fsp0\bord6\shad0\1c&HFFFFFF&\3c&H000000&\frz0\pos(960,865)}就是这样！
+Dialogue: 0,0:00:52.70,0:00:54.36,Default,a031,0,0,0,,{\an2\fnSource Han Serif SC Heavy\fs96\b0\fscx100.00\fscy100\fsp0\bord4\shad0\1c&HFFFFFF&\3c&H000000&\frz0\pos(960,895)}因为回放根本看不下去啊
+Dialogue: 0,0:00:54.36,0:00:55.33,Default,a032,0,0,0,,{\an8\fnHatsuhaishinFractureSC\fs112\b0\fscx100.00\fscy100\fsp0\bord5\shad0\1c&HFFFFFF&\3c&H000000&\frz0\pos(960,30)}我自己啊
+Dialogue: 0,0:00:55.33,0:00:58.06,Default,a033,0,0,0,,{\an2\fnResource Han Rounded CN Heavy\fs96\b0\fscx100.00\fscy100\fsp0\bord5\shad0\1c&HFFFFFF&\3c&H000000&\frz0\pos(960,935)}本来不该变成这样的～
+Dialogue: 0,0:00:58.06,0:00:59.23,Default,a034,0,0,0,,{\an2\fnLongZhuTi\fs104\b0\fscx100.00\fscy100\fsp0\bord5\shad0\1c&HFFFFFF&\3c&H000000&\frz0\pos(960,870)}替人尴尬
+Dialogue: 0,0:00:59.23,0:00:59.96,Default,a035,0,0,0,,{\an2\fnResource Han Rounded CN Heavy\fs96\b0\fscx100.00\fscy100\fsp0\bord5\shad0\1c&HFFFFFF&\3c&H000000&\frz0\pos(960,935)}不对 应该说
+Dialogue: 0,0:00:59.96,0:01:01.33,Default,a036,0,0,0,,{\an8\fnSource Han Serif SC Heavy\fs120\b0\fscx100.00\fscy100\fsp0\bord4\shad0\1c&HFFFFFF&\3c&H000000&\frz0\pos(960,30)}当事人的自觉
+Dialogue: 0,0:01:01.33,0:01:02.43,Default,a037,0,0,0,,{\an2\fnResource Han Rounded CN Heavy\fs96\b0\fscx100.00\fscy100\fsp0\bord5\shad0\1c&HFFFFFF&\3c&H000000&\frz0\pos(960,935)}涌上来了！
+Dialogue: 0,0:01:02.43,0:01:05.40,Default,a038,0,0,0,,{\an2\fnResource Han Rounded CN Heavy\fs84\b0\fscx100.00\fscy100\fsp0\bord5\shad0\1c&HFFFFFF&\3c&H000000&\frz0\pos(960,815)}其实我准备了好久 还练了好多遍
+Dialogue: 0,0:01:05.40,0:01:06.16,Default,a039,0,0,0,,{\an2\fnResource Han Rounded CN Heavy\fs96\b0\fscx100.00\fscy100\fsp0\bord5\shad0\1c&HFFFFFF&\3c&H000000&\frz0\pos(960,935)}说出来有点丢人
+Dialogue: 0,0:01:06.16,0:01:08.86,Default,a040,0,0,0,,{\an2\fnResource Han Rounded CN Heavy\fs96\b0\fscx100.00\fscy100\fsp0\bord5\shad0\1c&HFFFFFF&\3c&H000000&\frz0\pos(960,935)}你看 我开了好多次测试直播
+Dialogue: 1,0:01:08.86,0:01:40.73,Default,a-s023,0,0,0,,{\an7\fnMiSans\fs54\b1\fscx100.00\fscy100\fsp0\bord0\shad0\1c&HFFFFFF&\3c&H000000&\frz0\pos(1090,982)}※练习画面
+Dialogue: 0,0:01:09.56,0:01:11.64,Default,a041,0,0,0,,{\an8\fnResource Han Rounded CN Heavy\fs64\b0\fscx100.00\fscy100\fsp0\bord4\shad0\1c&HFFFFFF&\3c&H000000&\frz0\pos(960,42)}（听不清）
+Dialogue: 0,0:01:13.66,0:01:14.90,Default,a042,0,0,0,,{\an8\fnResource Han Rounded CN Heavy\fs64\b0\fscx100.00\fscy100\fsp0\bord4\shad0\1c&HFFFFFF&\3c&H000000&\frz0\pos(960,42)}把这个放上去试试
+Dialogue: 0,0:01:20.70,0:01:25.90,Default,a043,0,0,0,,{\an8\fnResource Han Rounded CN Heavy\fs64\b0\fscx100.00\fscy100\fsp0\bord4\shad0\1c&HFFFFFF&\3c&H000000&\frz0\pos(960,42)}（听不清）
+Dialogue: 0,0:01:29.64,0:01:30.40,Default,a044,0,0,0,,{\an8\fnResource Han Rounded CN Heavy\fs64\b0\fscx100.00\fscy100\fsp0\bord4\shad0\1c&HFFFFFF&\3c&H000000&\frz0\pos(960,42)}这下没辙了
+Dialogue: 0,0:01:30.82,0:01:33.10,Default,a045,0,0,0,,{\an8\fnResource Han Rounded CN Heavy\fs64\b0\fscx100.00\fscy100\fsp0\bord4\shad0\1c&HFFFFFF&\3c&H000000&\frz0\pos(960,42)}从世界的尽头
+Dialogue: 0,0:01:33.10,0:01:34.60,Default,a046,0,0,0,,{\an8\fnResource Han Rounded CN Heavy\fs64\b0\fscx100.00\fscy100\fsp0\bord4\shad0\1c&HFFFFFF&\3c&H000000&\frz0\pos(960,42)}我需要你（疑似歌词）
+Dialogue: 0,0:01:36.34,0:01:39.40,Default,a047,0,0,0,,{\an8\fnResource Han Rounded CN Heavy\fs64\b0\fscx100.00\fscy100\fsp0\bord4\shad0\1c&HFFFFFF&\3c&H000000&\frz0\pos(960,42)}（歌词听不清）
+Dialogue: 0,0:01:39.42,0:01:42.06,Default,a048,0,0,0,,{\an8\fnResource Han Rounded CN Heavy\fs66\b0\fscx100.00\fscy100\fsp0\bord4\shad0\1c&HFFFFFF&\3c&H000000&\frz0\pos(960,42)}虽然也稍微玩了一下
+Dialogue: 1,0:01:40.73,0:01:42.06,Default,a-s024,0,0,0,,{\an2\fnSource Han Serif SC Heavy\fs112\b0\fscx100.00\fscy100\fsp0\bord3\shad0\1c&HFFFFFF&\3c&H000000&\frz0\pos(960,790)}还真是悠哉啊
+Dialogue: 0,0:01:42.06,0:01:45.40,Default,a049,0,0,0,,{\an2\fnResource Han Rounded CN Heavy\fs56\b0\fscx100.00\fscy100\fsp0\bord3.5\shad0\1c&HFFFFFF&\3c&H000000&\frz0\pos(960,795)}电脑意外地还能撑住
+Dialogue: 0,0:01:42.06,0:01:45.40,Default,a049,0,0,0,,{\an2\fnResource Han Rounded CN Heavy\fs56\b0\fscx100.00\fscy100\fsp0\bord3.5\shad0\1c&HFFFFFF&\3c&H000000&\frz0\pos(960,855)}要不要改改流程呢
+Dialogue: 0,0:01:45.40,0:01:46.76,Default,a050,0,0,0,,{\an2\fnResource Han Rounded CN Heavy\fs96\b0\fscx100.00\fscy100\fsp0\bord5\shad0\1c&HFFFFFF&\3c&H000000&\frz0\pos(960,935)}这个好像也能搞！
+Dialogue: 0,0:01:46.76,0:01:49.30,Default,a051,0,0,0,,{\an2\fnResource Han Rounded CN Heavy\fs96\b0\fscx100.00\fscy100\fsp0\bord5\shad0\1c&HFFFFFF&\3c&H000000&\frz0\pos(960,935)}延迟 时长 流程也都确认过了！
+Dialogue: 0,0:01:49.30,0:01:50.13,Default,a052,0,0,0,,{\an2\fnMa Shan Zheng\fs106\b0\fscx100.00\fscy100\fsp0\bord5\shad0\1c&HFFFFFF&\3c&H000000&\frz0\pos(960,865)}不动声色地
+Dialogue: 0,0:01:50.13,0:01:50.83,Default,a053,0,0,0,,{\an2\fnMiSans\fs100\b0\fscx100.00\fscy100\fsp0\bord3\shad0\1c&HFFFFFF&\3c&H000000&\frz0\pos(960,865)}潇洒地！
+Dialogue: 0,0:01:50.83,0:01:52.03,Default,a054,0,0,0,,{\an8\fnSource Han Serif SC Heavy\fs112\b0\fscx100.00\fscy100\fsp0\bord4\shad0\1c&HFFFFFF&\3c&H000000&\frz0\pos(960,30)}像个天才一样！
+Dialogue: 0,0:01:52.03,0:01:52.96,Default,a055,0,0,0,,{\an2\fnSource Han Serif SC Heavy\fs132\b0\fscx100.00\fscy100\fsp0\bord5\shad0\1c&HFFFFFF&\3c&H000000&\frz0\pos(960,800)}完美地！
+Dialogue: 0,0:01:52.96,0:01:55.26,Default,a056,0,0,0,,{\an2\fnResource Han Rounded CN Heavy\fs96\b0\fscx100.00\fscy100\fsp0\bord5\shad0\1c&HFFFFFF&\3c&H000000&\frz0\pos(960,935)}本来是打算这么搞定的～
+Dialogue: 0,0:01:55.26,0:01:57.16,Default,a057,0,0,0,,{\an2\fnSource Han Serif SC Heavy\fs96\b0\fscx100.00\fscy100\fsp0\bord4\shad0\1c&HFFFFFF&\3c&H000000&\frz0\pos(960,935)}甚至想着「果然是转生吧」
+Dialogue: 0,0:01:57.16,0:01:58.70,Default,a058,0,0,0,,{\an2\fnSource Han Serif SC Heavy\fs96\b0\fscx100.00\fscy100\fsp0\bord4\shad0\1c&HFFFFFF&\3c&H000000&\frz0\pos(960,860)}能让大家这么说就好了！
+Dialogue: 1,0:01:58.70,0:02:00.76,Default,a-s025,0,0,0,,{\an8\fnSource Han Serif SC Heavy\fs150\b0\fscx100.00\fscy100\fsp0\bord3\shad0\1c&HFFFFFF&\3c&H000000&\frz0\pos(960,20)}丢脸
+Dialogue: 0,0:01:58.70,0:02:00.76,Default,a059,0,0,0,,{\an2\fnResource Han Rounded CN Heavy\fs96\b0\fscx100.00\fscy100\fsp0\bord5\shad0\1c&HFFFFFF&\3c&H000000&\frz0\pos(960,935)}当时我真是这么想的～
+Dialogue: 0,0:02:00.76,0:02:01.46,Default,a060,0,0,0,,{\an2\fnResource Han Rounded CN Heavy\fs96\b0\fscx100.00\fscy100\fsp0\bord5\shad0\1c&HFFFFFF&\3c&H000000&\frz0\pos(960,905)}然而！
+Dialogue: 0,0:02:01.46,0:02:03.13,Default,a061,0,0,0,,{\an2\fnResource Han Rounded CN Heavy\fs96\b0\fscx100.00\fscy100\fsp0\bord5\shad0\1c&HFFFFFF&\3c&H000000&\frz0\pos(960,935)}一切都是从这家伙开始的
+Dialogue: 0,0:02:03.13,0:02:05.33,Default,a062,0,0,0,,{\an8\fnHatsuhaishinFractureSC\fs94\b0\fscx100.00\fscy100\fsp0\bord3\shad0\1c&HFFFFFF&\3c&H000000&\frz0\pos(960,45)}一秒就结束的首次直播
+Dialogue: 0,0:02:05.33,0:02:07.90,Default,a063,0,0,0,,{\an2\fnResource Han Rounded CN Heavy\fs96\b0\fscx100.00\fscy100\fsp0\bord5\shad0\1c&HFFFFFF&\3c&H000000&\frz0\pos(960,935)}练习的时候和正式直播不一样
+Dialogue: 0,0:02:07.90,0:02:11.70,Default,a064,0,0,0,,{\an8\fnResource Han Rounded CN Heavy\fs64\b0\fscx100.00\fscy100\fsp0\bord5\shad0\1c&HFFFFFF&\3c&H000000&\frz0\pos(960,35)}我没提前建直播间
+Dialogue: 0,0:02:07.90,0:02:11.70,Default,a064,0,0,0,,{\an8\fnResource Han Rounded CN Heavy\fs64\b0\fscx100.00\fscy100\fsp0\bord5\shad0\1c&HFFFFFF&\3c&H000000&\frz0\pos(960,107)}直接开仅凭链接观看的直播
+Dialogue: 0,0:02:11.70,0:02:13.83,Default,a065,0,0,0,,{\an2\fnSource Han Serif SC Heavy\fs96\b0\fscx100.00\fscy100\fsp0\bord4\shad0\1c&HFFFFFF&\3c&H000000&\frz0\pos(960,885)}但这点区别算什么嘛！
+Dialogue: 1,0:02:13.83,0:02:15.83,Default,a-s027,0,0,0,,{\an8\fnResource Han Rounded CN Heavy\fs64\b0\fscx100.00\fscy100\fsp0\bord4\shad0\1c&HFFFFFF&\3c&H000000&\frz0\pos(960,35)}细节掉链子是出了名的
+Dialogue: 0,0:02:13.83,0:02:15.83,Default,a066,0,0,0,,{\an2\fnSource Han Serif SC Heavy\fs88\b0\fscx100.00\fscy100\fsp0\bord4\shad0\1c&HFFFFFF&\3c&H000000&\frz0\pos(960,845)}当时我是这么想的
+Dialogue: 0,0:02:15.83,0:02:17.00,Default,a067,0,0,0,,{\an2\fnMiSans\fs110\b0\fscx100.00\fscy100\fsp0\bord4\shad0\1c&HFFFFFF&\3c&H000000&\frz0\pos(960,830)}{\fnMiSans\b0}然后 {\fnMiSans\b1}直播时间{\fnMiSans\b0}！
+Dialogue: 0,0:02:17.00,0:02:17.80,Default,a068,0,0,0,,{\an8\fnResource Han Rounded CN Heavy\fs108\b0\fscx100.00\fscy100\fsp0\bord6\shad0\1c&HFFFFFF&\3c&H000000&\frz0\pos(960,35)}到了！
+Dialogue: 0,0:02:17.80,0:02:21.20,Default,a069,0,0,0,,{\an8\fnResource Han Rounded CN Heavy\fs68\b0\fscx100.00\fscy100\fsp0\bord5\shad0\1c&HFFFFFF&\3c&H000000&\frz0\pos(960,35)}上吧上吧上吧 开干开干开干～
+Dialogue: 0,0:02:21.20,0:02:22.36,Default,a070,0,0,0,,{\an8\fnResource Han Rounded CN Heavy\fs72\b0\fscx100.00\fscy100\fsp0\bord5\shad0\1c&HFFFFFF&\3c&H000000&\frz0\pos(960,35)}点——
+Dialogue: 0,0:02:23.36,0:02:23.73,Default,a071,0,0,0,,{\an8\fnResource Han Rounded CN Heavy\fs74\b0\fscx100.00\fscy100\fsp0\bord5\shad0\1c&HFFFFFF&\3c&H000000&\frz0\pos(960,35)}咦？
+Dialogue: 0,0:02:24.50,0:02:26.10,Default,a072,0,0,0,,{\an8\fnResource Han Rounded CN Heavy\fs72\b0\fscx100.00\fscy100\fsp0\bord5\shad0\1c&HFFFFFF&\3c&H000000&\frz0\pos(960,35)}怎么没开始
+Dialogue: 0,0:02:26.10,0:02:26.80,Default,a073,0,0,0,,{\an8\fnResource Han Rounded CN Heavy\fs76\b0\fscx100.00\fscy100\fsp0\bord5\shad0\1c&HFFFFFF&\3c&H000000&\frz0\pos(960,35)}点
+Dialogue: 0,0:02:26.80,0:02:27.43,Default,a074,0,0,0,,{\an8\fnSource Han Serif SC Heavy\fs112\b0\fscx100.00\fscy100\fsp0\bord4\shad0\1c&HFFFFFF&\3c&H000000&\frz0\pos(960,35)}就是它！
+Dialogue: 0,0:02:27.43,0:02:28.30,Default,a075,0,0,0,,{\an8\fnHatsuhaishinFractureSC\fs132\b0\fscx100.00\fscy100\fsp0\bord4\shad0\1c&HFFFFFF&\3c&H000000&\frz0\pos(960,30)}罪魁祸首！
+Dialogue: 0,0:02:28.30,0:02:29.76,Default,a076,0,0,0,,{\an8\fnSource Han Serif SC Heavy\fs86\b0\fscx100.00\fscy100\fsp0\bord4\shad0\1c&HFFFFFF&\3c&H000000&\frz0\pos(960,35)}就是这根食指！
+Dialogue: 0,0:02:29.76,0:02:31.63,Default,a077,0,0,0,,{\an8\fnResource Han Rounded CN Heavy\fs68\b0\fscx100.00\fscy100\fsp0\bord5\shad0\1c&HFFFFFF&\3c&H000000&\frz0\pos(880,35)}连点两下的这一秒里
+Dialogue: 0,0:02:31.63,0:02:35.03,Default,a078,0,0,0,,{\an8\fnResource Han Rounded CN Heavy\fs70\b0\fscx100.00\fscy100\fsp0\bord5\shad0\1c&HFFFFFF&\3c&H000000&\frz0\pos(880,35)}开播→下播 一套流程全走完了
+Dialogue: 0,0:02:35.03,0:02:37.16,Default,a079,0,0,0,,{\an2\fnResource Han Rounded CN Heavy\fs96\b0\fscx100.00\fscy100\fsp0\bord5\shad0\1c&HFFFFFF&\3c&H000000&\frz0\pos(960,935)}虽然这完全在意料之外
+Dialogue: 0,0:02:37.16,0:02:38.66,Default,a080,0,0,0,,{\an2\fnResource Han Rounded CN Heavy\fs96\b0\fscx100.00\fscy100\fsp0\bord5\shad0\1c&HFFFFFF&\3c&H000000&\frz0\pos(960,935)}但人一旦慌过了头
+Dialogue: 0,0:02:38.66,0:02:40.46,Default,a081,0,0,0,,{\an8\fnSource Han Serif SC Heavy\fs86\b0\fscx100.00\fscy100\fsp0\bord4\shad0\1c&HFFFFFF&\3c&H000000&\frz0\pos(960,35)}原来是真的会笑出来啊
+Dialogue: 0,0:02:40.46,0:02:42.80,Default,a082,0,0,0,,{\an8\fnSource Han Serif SC Heavy\fs80\b0\fscx100.00\fscy100\fsp0\bord4\shad0\1c&HFFFFFF&\3c&H000000&\frz0\pos(960,35)}那一刻我算是长见识了
+Dialogue: 0,0:02:42.80,0:02:45.56,Default,a083,0,0,0,,{\an2\fnMiSans\fs96\b1\fscx100.00\fscy100\fsp0\bord5\shad0\1c&HFFFFFF&\3c&H000000&\frz0\pos(960,935)}关掉的直播间还能重新开吗
+Dialogue: 0,0:02:45.56,0:02:48.06,Default,a084,0,0,0,,{\an2\fnMiSans\fs96\b0\fscx100.00\fscy100\fsp0\bord3\shad0\1c&HFFFFFF&\3c&H000000&\frz0\pos(960,935)}还是只能另建一个直播间
+Dialogue: 0,0:02:48.06,0:02:49.83,Default,a085,0,0,0,,{\an2\fnMiSans\fs96\b0\fscx100.00\fscy100\fsp0\bord3\shad0\1c&HFFFFFF&\3c&H000000&\frz0\pos(960,935)}可没查清问题就直接开播
+Dialogue: 0,0:02:49.83,0:02:52.56,Default,a086,0,0,0,,{\an2\fnMiSans\fs96\b0\fscx100.00\fscy100\fsp0\bord3\shad0\1c&HFFFFFF&\3c&H000000&\frz0\pos(960,935)}万一又一秒下播 可就糟透了
+Dialogue: 0,0:02:52.56,0:02:55.40,Default,a087,0,0,0,,{\an2\fnMiSans\fs96\b0\fscx100.00\fscy100\fsp0\bord3\shad0\1c&HFFFFFF&\3c&H000000&\frz0\pos(960,935)}是不是该先跟大家说明情况
+Dialogue: 0,0:02:55.40,0:02:57.53,Default,a088,0,0,0,,{\an2\fnMiSans\fs96\b0\fscx100.00\fscy100\fsp0\bord3\shad0\1c&HFFFFFF&\3c&H000000&\frz0\pos(960,935)}怎么感觉人比想的还多
+Dialogue: 0,0:02:57.53,0:03:01.23,Default,a089,0,0,0,,{\an8\fnResource Han Rounded CN Heavy\fs64\b0\fscx100.00\fscy100\fsp0\bord5\shad0\1c&HFFFFFF&\3c&H000000&\frz0\pos(960,35)}没时间查 也没空跟ChatGPT解释了
+Dialogue: 0,0:03:01.23,0:03:02.30,Default,a090,0,0,0,,{\an8\fnResource Han Rounded CN Heavy\fs72\b0\fscx100.00\fscy100\fsp0\bord5\shad0\1c&HFFFFFF&\3c&H000000&\frz0\pos(960,35)}哎呀 不管了！
+Dialogue: 0,0:03:02.30,0:03:06.50,Default,a091,0,0,0,,{\an8\fnResource Han Rounded CN Heavy\fs64\b0\fscx100.00\fscy100\fsp0\bord5\shad0\1c&HFFFFFF&\3c&H000000&\frz0\pos(960,35)}随便起个标题 就重新开播了
+Dialogue: 1,0:03:04.00,0:03:06.50,Default,a-s029,0,0,0,,{\an2\fnMiSans\fs72\b1\fscx100.00\fscy100\fsp0\bord0\shad0\1c&H111111&\3c&H000000&\frz0\pos(960,330)}してはる首次直播2
+Dialogue: 1,0:03:04.03,0:03:06.50,Default,a-s030,0,0,0,,{\an2\fnMa Shan Zheng\fs72\b0\fscx100.00\fscy100\fsp0\bord4\shad0\1c&HFFFFFF&\3c&H000000&\frz0\pos(960,1080)\fad(267,0)}话说回来
+Dialogue: 0,0:03:06.50,0:03:07.83,Default,a092,0,0,0,,{\an2\fnResource Han Rounded CN Heavy\fs96\b0\fscx100.00\fscy100\fsp0\bord5\shad0\1c&HFFFFFF&\3c&H000000&\frz0\pos(960,935)}点一下～
+Dialogue: 0,0:03:07.83,0:03:10.13,Default,a093,0,0,0,,{\an2\fnResource Han Rounded CN Heavy\fs96\b0\fscx100.00\fscy100\fsp0\bord5\shad0\1c&HFFFFFF&\3c&H000000&\frz0\pos(960,935)}这就是那场直播的开头
+Dialogue: 0,0:03:10.13,0:03:11.63,Default,a094,0,0,0,,{\an2\fnSource Han Serif SC Heavy\fs96\b0\fscx100.00\fscy100\fsp0\bord3\shad0\1c&HFFFFFF&\3c&H000000&\frz0\pos(960,895)}让我们一起流着血泪
+Dialogue: 0,0:03:11.63,0:03:14.10,Default,a095,0,0,0,,{\an2\fnSource Han Serif SC Heavy\fs96\b0\fscx100.00\fscy100\fsp0\bord3\shad0\1c&HFFFFFF&\3c&H000000&\frz0\pos(960,895)}回顾一下这场直播吧
+Dialogue: 1,0:03:12.83,0:03:14.10,Default,a-s031,0,0,0,,{\an8\fnResource Han Rounded CN Heavy\fs60\b0\fscx100.00\fscy100\fsp0\bord4\shad0\1c&HFFFFFF&\3c&H000000&\frz0\pos(960,35)}流血泪的只有我吧…
+Dialogue: 1,0:03:14.10,0:03:16.36,Default,a-s032,0,0,0,,{\an2\fnResource Han Rounded CN Heavy\fs80\b0\fscx100.00\fscy100\fsp0\bord3\shad0\1c&H555555&\3c&HFFFFFF&\frz0\pos(960,335)\fad(0,434)}要开始啦
+Dialogue: 1,0:03:14.10,0:05:12.80,Default,a-s034,0,0,0,,{\an8\fnMiSans\fs34\b0\fscx100.00\fscy100\fsp0\bord1\shad0\1c&HFFFFFF&\3c&H000000&\frz0\pos(960,2)}※开场全程无剪辑（您的设备没有问题）
+Dialogue: 0,0:03:16.96,0:03:19.30,Default,a096,0,0,0,,{\an2\fnResource Han Rounded CN Heavy\fs64\b0\fscx100.00\fscy100\fsp0\bord4\shad0\1c&HFFFFFF&\3c&H000000&\frz0\pos(960,780)}啊…啊——
+Dialogue: 0,0:03:22.84,0:03:23.90,Default,a097,0,0,0,,{\an2\fnResource Han Rounded CN Heavy\fs64\b0\fscx100.00\fscy100\fsp0\bord4\shad0\1c&HFFFFFF&\3c&H000000&\frz0\pos(960,780)}听得见吗？
+Dialogue: 0,0:03:24.60,0:03:25.54,Default,a098,0,0,0,,{\an2\fnResource Han Rounded CN Heavy\fs64\b0\fscx100.00\fscy100\fsp0\bord4\shad0\1c&HFFFFFF&\3c&H000000&\frz0\pos(960,780)}听得见吗？
+Dialogue: 0,0:03:26.42,0:03:26.95,Default,a099,0,0,0,,{\an2\fnResource Han Rounded CN Heavy\fs64\b0\fscx100.00\fscy100\fsp0\bord4\shad0\1c&HFFFFFF&\3c&H000000&\frz0\pos(960,780)}大家
+Dialogue: 0,0:03:27.72,0:03:28.52,Default,a100,0,0,0,,{\an2\fnResource Han Rounded CN Heavy\fs64\b0\fscx100.00\fscy100\fsp0\bord4\shad0\1c&HFFFFFF&\3c&H000000&\frz0\pos(960,780)}汪上好～
+Dialogue: 0,0:03:29.56,0:03:32.18,Default,a101,0,0,0,,{\an2\fnResource Han Rounded CN Heavy\fs64\b0\fscx100.00\fscy100\fsp0\bord4\shad0\1c&HFFFFFF&\3c&H000000&\frz0\pos(960,780)}一直在等开播的各位
+Dialogue: 0,0:03:34.44,0:03:37.06,Default,a102,0,0,0,,{\an2\fnResource Han Rounded CN Heavy\fs64\b0\fscx100.00\fscy100\fsp0\bord4\shad0\1c&HFFFFFF&\3c&H000000&\frz0\pos(960,780)}来给我首次直播捧场的各位
+Dialogue: 0,0:03:38.34,0:03:39.72,Default,a103,0,0,0,,{\an2\fnResource Han Rounded CN Heavy\fs64\b0\fscx100.00\fscy100\fsp0\bord4\shad0\1c&HFFFFFF&\3c&H000000&\frz0\pos(960,780)}都在干嘛哈噜～
+Dialogue: 0,0:03:41.16,0:03:42.38,Default,a104,0,0,0,,{\an2\fnResource Han Rounded CN Heavy\fs64\b0\fscx100.00\fscy100\fsp0\bord4\shad0\1c&HFFFFFF&\3c&H000000&\frz0\pos(960,780)}大家好
+Dialogue: 0,0:03:43.18,0:03:46.78,Default,a105,0,0,0,,{\an2\fnResource Han Rounded CN Heavy\fs64\b0\fscx100.00\fscy100\fsp0\bord4\shad0\1c&HFFFFFF&\3c&H000000&\frz0\pos(960,780)}我是新锐视频创作者してはる
+Dialogue: 0,0:03:48.50,0:03:51.04,Default,a106,0,0,0,,{\an2\fnResource Han Rounded CN Heavy\fs64\b0\fscx100.00\fscy100\fsp0\bord4\shad0\1c&HFFFFFF&\3c&H000000&\frz0\pos(960,780)}怎么样 能看见画面吗
+Dialogue: 0,0:03:53.58,0:03:55.16,Default,a107,0,0,0,,{\an2\fnResource Han Rounded CN Heavy\fs64\b0\fscx100.00\fscy100\fsp0\bord4\shad0\1c&HFFFFFF&\3c&H000000&\frz0\pos(960,780)}音量 音质
+Dialogue: 0,0:03:55.50,0:03:58.54,Default,a108,0,0,0,,{\an2\fnResource Han Rounded CN Heavy\fs64\b0\fscx100.00\fscy100\fsp0\bord4\shad0\1c&HFFFFFF&\3c&H000000&\frz0\pos(960,780)}音质不好我已经知道了
+Dialogue: 0,0:03:59.52,0:04:01.54,Default,a109,0,0,0,,{\an2\fnResource Han Rounded CN Heavy\fs64\b0\fscx100.00\fscy100\fsp0\bord4\shad0\1c&HFFFFFF&\3c&H000000&\frz0\pos(960,780)}其他方面都没问题吧
+Dialogue: 0,0:04:03.30,0:04:05.32,Default,a110,0,0,0,,{\an2\fnResource Han Rounded CN Heavy\fs64\b0\fscx100.00\fscy100\fsp0\bord4\shad0\1c&HFFFFFF&\3c&H000000&\frz0\pos(960,780)}这场直播啊
+Dialogue: 0,0:04:05.90,0:04:08.46,Default,a111,0,0,0,,{\an2\fnResource Han Rounded CN Heavy\fs64\b0\fscx100.00\fscy100\fsp0\bord4\shad0\1c&HFFFFFF&\3c&H000000&\frz0\pos(960,780)}是用（年份听不清）的电脑播的
+Dialogue: 0,0:04:10.68,0:04:12.88,Default,a112,0,0,0,,{\an2\fnResource Han Rounded CN Heavy\fs64\b0\fscx100.00\fscy100\fsp0\bord4\shad0\1c&HFFFFFF&\3c&H000000&\frz0\pos(960,780)}麦克风我用的倒是好东西
+Dialogue: 0,0:04:13.26,0:04:17.77,Default,a113,0,0,0,,{\an2\fnResource Han Rounded CN Heavy\fs64\b0\fscx100.00\fscy100\fsp0\bord4\shad0\1c&HFFFFFF&\3c&H000000&\frz0\pos(960,780)}可这台2013年的电脑
+Dialogue: 0,0:04:18.34,0:04:21.76,Default,a114,0,0,0,,{\an2\fnResource Han Rounded CN Heavy\fs64\b0\fscx100.00\fscy100\fsp0\bord4\shad0\1c&HFFFFFF&\3c&H000000&\frz0\pos(960,780)}实在把音质拖累得够呛
+Dialogue: 0,0:04:21.96,0:04:25.40,Default,a115,0,0,0,,{\an2\fnResource Han Rounded CN Heavy\fs64\b0\fscx100.00\fscy100\fsp0\bord4\shad0\1c&HFFFFFF&\3c&H000000&\frz0\pos(960,780)}还请大家多包涵
+Dialogue: 0,0:04:26.10,0:04:28.48,Default,a116,0,0,0,,{\an2\fnResource Han Rounded CN Heavy\fs64\b0\fscx100.00\fscy100\fsp0\bord4\shad0\1c&HFFFFFF&\3c&H000000&\frz0\pos(960,780)}所以音量这边呢
+Dialogue: 0,0:04:28.66,0:04:30.44,Default,a117,0,0,0,,{\an2\fnResource Han Rounded CN Heavy\fs64\b0\fscx100.00\fscy100\fsp0\bord4\shad0\1c&HFFFFFF&\3c&H000000&\frz0\pos(960,780)}得请大家帮个忙
+Dialogue: 0,0:04:32.92,0:04:33.58,Default,a118,0,0,0,,{\an2\fnResource Han Rounded CN Heavy\fs64\b0\fscx100.00\fscy100\fsp0\bord4\shad0\1c&HFFFFFF&\3c&H000000&\frz0\pos(960,780)}难道（听辨存疑）
+Dialogue: 0,0:04:36.18,0:04:38.52,Default,a119,0,0,0,,{\an2\fnResource Han Rounded CN Heavy\fs64\b0\fscx100.00\fscy100\fsp0\bord4\shad0\1c&HFFFFFF&\3c&H000000&\frz0\pos(960,780)}（听不清）
+Dialogue: 0,0:04:46.78,0:04:47.30,Default,1-s140,0,0,0,,{\an2\fnMiSans\fs58\b1\fscx100.00\fscy100\fsp0\bord3\shad0\1c&HFFFFFF&\3c&H000000&\frz0\pos(960,780)}可以吗？
+Dialogue: 0,0:04:47.62,0:04:48.58,Default,1-s141,0,0,0,,{\an2\fnMiSans\fs58\b1\fscx100.00\fscy100\fsp0\bord3\shad0\1c&HFFFFFF&\3c&H000000&\frz0\pos(960,780)}能听见了吧
+Dialogue: 0,0:05:02.04,0:05:03.38,Default,1-s143,0,0,0,,{\an8\fnMiSans\fs58\b1\fscx100.00\fscy100\fsp0\bord3\shad0\1c&HFFFFFF&\3c&H000000&\frz0\pos(960,42)}开玩笑的
+Dialogue: 0,0:05:03.54,0:05:04.28,Default,1-s144,0,0,0,,{\an8\fnMiSans\fs58\b1\fscx100.00\fscy100\fsp0\bord3\shad0\1c&HFFFFFF&\3c&H000000&\frz0\pos(960,42)}开玩笑的
+Dialogue: 0,0:05:05.46,0:05:07.36,Default,1-s145,0,0,0,,{\an8\fnMiSans\fs58\b1\fscx100.00\fscy100\fsp0\bord3\shad0\1c&HFFFFFF&\3c&H000000&\frz0\pos(960,42)}真是吓我一跳
+Dialogue: 0,0:05:08.48,0:05:12.04,Default,1-s146,0,0,0,,{\an8\fnMiSans\fs58\b1\fscx100.00\fscy100\fsp0\bord3\shad0\1c&HFFFFFF&\3c&H000000&\frz0\pos(960,42)}还以为这台古董电脑撑不住了
+Dialogue: 0,0:05:13.10,0:05:14.10,Default,b001,0,0,0,,{\an2\fnSource Han Serif SC Heavy\fs94\b0\fscx100.00\fscy100\fsp0\bord5\shad0\1c&HFFFFFF&\3c&H000000&\frz0\pos(960,846)}就是这样！
+Dialogue: 0,0:05:14.10,0:05:16.66,Default,b002,0,0,0,,{\an2\fnResource Han Rounded CN Heavy\fs96\b0\fscx100.00\fscy100\fsp0\bord4\shad0\1c&HFFFFFF&\3c&H000000&\frz0\pos(960,944)}本来想着直播时能表现得从容些
+Dialogue: 0,0:05:16.66,0:05:17.76,Default,b003,0,0,0,,{\an2\fnHatsuhaishinFractureSC\fs100\b0\fscx100.00\fscy100\fsp0\bord5\shad0\1c&HFFFFFF&\3c&H000000&\frz0\pos(960,826)}这个「钓鱼开场」
+Dialogue: 0,0:05:17.76,0:05:20.20,Default,b004,0,0,0,,{\an2\fnResource Han Rounded CN Heavy\fs96\b0\fscx100.00\fscy100\fsp0\bord4\shad0\1c&HFFFFFF&\3c&H000000&\frz0\pos(960,944)}我就提前做好了
+Dialogue: 0,0:05:20.20,0:05:21.90,Default,b005,0,0,0,,{\an2\fnSource Han Serif SC Heavy\fs92\b0\fscx100.00\fscy100\fsp0\bord4\shad0\1c&HFFFFFF&\3c&H000000&\frz0\pos(960,850)}真丢人啊
+Dialogue: 0,0:05:21.90,0:05:23.70,Default,b006,0,0,0,,{\an2\fnResource Han Rounded CN Heavy\fs96\b0\fscx100.00\fscy100\fsp0\bord5\shad0\1c&HFFFFFF&\3c&H000000&\frz0\pos(960,920)}哼哼 我早就看穿一切了
+Dialogue: 0,0:05:23.70,0:05:26.13,Default,b007,0,0,0,,{\an2\fnResource Han Rounded CN Heavy\fs84\b0\fscx100.00\fscy100\fsp0\bord4\shad0\1c&HFFFFFF&\3c&H000000&\frz0\pos(960,854)}把整场直播设计成这副架势
+Dialogue: 0,0:05:26.13,0:05:28.93,Default,b008,0,0,0,,{\an2\fnSource Han Serif SC Heavy\fs96\b0\fscx100.00\fscy100\fsp0\bord4\shad0\1c&HFFFFFF&\3c&H000000&\frz0\pos(960,920)}播起来简直别扭得不行
+Dialogue: 0,0:05:28.93,0:05:30.76,Default,b009,0,0,0,,{\an2\fnResource Han Rounded CN Heavy\fs96\b0\fscx100.00\fscy100\fsp0\bord4\shad0\1c&HFFFFFF&\3c&H000000&\frz0\pos(960,944)}接着往下看吧
+Dialogue: 0,0:05:31.78,0:05:34.46,Default,1-s154,0,0,0,,{\an2\fnMiSans\fs58\b1\fscx100.00\fscy100\fsp0\bord3\shad0\1c&HFFFFFF&\3c&H000000&\frz0\pos(960,1060)}延迟没问题吧？
+Dialogue: 0,0:05:34.62,0:05:36.56,Default,1-s155,0,0,0,,{\an2\fnMiSans\fs58\b1\fscx100.00\fscy100\fsp0\bord3\shad0\1c&HFFFFFF&\3c&H000000&\frz0\pos(960,1060)}现在才收到大家的招呼
+Dialogue: 0,0:05:37.12,0:05:39.94,Default,1-s156,0,0,0,,{\an2\fnMiSans\fs58\b1\fscx100.00\fscy100\fsp0\bord3\shad0\1c&HFFFFFF&\3c&H000000&\frz0\pos(960,1060)}我真没想到会搞成这样
+Dialogue: 0,0:05:40.34,0:05:41.06,Default,1-s157,0,0,0,,{\an2\fnMiSans\fs58\b1\fscx100.00\fscy100\fsp0\bord3\shad0\1c&HFFFFFF&\3c&H000000&\frz0\pos(960,1060)}本来还想着
+Dialogue: 0,0:05:41.36,0:05:43.86,Default,1-s158,0,0,0,,{\an2\fnMiSans\fs58\b1\fscx100.00\fscy100\fsp0\bord3\shad0\1c&HFFFFFF&\3c&H000000&\frz0\pos(960,1060)}能更从容些 顺顺利利地播完呢
+Dialogue: 0,0:05:44.18,0:05:47.68,Default,1-s159,0,0,0,,{\an2\fnMiSans\fs58\b1\fscx100.00\fscy100\fsp0\bord3\shad0\1c&HFFFFFF&\3c&H000000&\frz0\pos(960,1060)}完全不知道大家都在惊讶些什么
+Dialogue: 0,0:05:47.70,0:05:48.46,Default,b010,0,0,0,,{\an2\fnResource Han Rounded CN Heavy\fs66\b0\fscx100.00\fscy100\fsp0\bord4\shad0\1c&HFFFFFF&\3c&H000000&\frz0\pos(960,944)}好
+Dialogue: 0,0:05:48.46,0:05:49.13,Default,b011,0,0,0,,{\an2\fnSource Han Serif SC Heavy\fs94\b0\fscx100.00\fscy100\fsp0\bord5\shad0\1c&HFFFFFF&\3c&H000000&\frz0\pos(960,850)}评论！
+Dialogue: 0,0:05:49.23,0:05:52.16,Default,b012,0,0,0,,{\an2\fnResource Han Rounded CN Heavy\fs84\b0\fscx100.00\fscy100\fsp0\bord4\shad0\1c&HFFFFFF&\3c&H000000&\frz0\pos(960,856)}为方便看评论 用别的设备打开直播
+Dialogue: 0,0:05:52.16,0:05:53.53,Default,b013,0,0,0,,{\an2\fnSource Han Serif SC Heavy\fs96\b0\fscx100.00\fscy100\fsp0\bord4\shad0\1c&HFFFFFF&\3c&H000000&\frz0\pos(960,850)}提前做好了准备！
+Dialogue: 1,0:05:53.53,0:05:55.76,Default,b-s001,0,0,0,,{\an2\fnLXGW WenKai\fs48\b1\fscx100.00\fscy100\fsp0\bord0.6\shad0\1c&H000000&\3c&H000000&\frz10\pos(330,260)}查看直播用\Nipad
+Dialogue: 1,0:05:53.53,0:05:55.76,Default,b-s002,0,0,0,,{\an2\fnLXGW WenKai\fs48\b1\fscx100.00\fscy100\fsp0\bord0.6\shad0\1c&H000000&\3c&H000000&\frz8\pos(1510,150)}显示器
+Dialogue: 1,0:05:53.53,0:05:55.76,Default,b-s003,0,0,0,,{\an2\fnLXGW WenKai\fs42\b1\fscx100.00\fscy100\fsp0\bord0.6\shad0\1c&H000000&\3c&H000000&\frz-6\pos(1650,540)}偷看提词稿＆\N查看评论备用\N手机
+Dialogue: 0,0:05:53.53,0:05:55.76,Default,b014,0,0,0,,{\an8\fnResource Han Rounded CN Heavy\fs64\b0\fscx100.00\fscy100\fsp0\bord4\shad0\1c&HFFFFFF&\3c&H000000&\frz0\pos(960,12)}这是当天桌上的配置
+Dialogue: 0,0:05:55.76,0:05:58.60,Default,b015,0,0,0,,{\an8\fnResource Han Rounded CN Heavy\fs64\b0\fscx100.00\fscy100\fsp0\bord4\shad0\1c&HFFFFFF&\3c&H000000&\frz0\pos(960,12)}这是开播后的样子
+Dialogue: 1,0:05:56.93,0:05:58.60,Default,b-s004,0,0,0,,{\an2\fnLXGW WenKai\fs44\b1\fscx100.00\fscy100\fsp0\bord0.6\shad0\1c&H000000&\3c&H000000&\frz0\pos(445,165)}わんコメ\N评论
+Dialogue: 1,0:05:56.93,0:05:58.60,Default,b-s005,0,0,0,,{\an2\fnLXGW WenKai\fs42\b1\fscx100.00\fscy100\fsp0\bord0.6\shad0\1c&H000000&\3c&H000000&\frz0\pos(650,155)}OBS评论
+Dialogue: 1,0:05:56.93,0:05:58.60,Default,b-s006,0,0,0,,{\an2\fnLXGW WenKai\fs40\b1\fscx100.00\fscy100\fsp0\bord0.6\shad0\1c&H000000&\3c&H000000&\frz0\pos(1500,160)}YouTube弹出窗口\N评论
+Dialogue: 1,0:05:56.93,0:05:58.60,Default,b-s007,0,0,0,,{\an2\fnLXGW WenKai\fs44\b1\fscx100.00\fscy100\fsp0\bord0.6\shad0\1c&H000000&\3c&H000000&\frz0\pos(175,630)}YouTube\N评论
+Dialogue: 1,0:05:56.93,0:05:58.60,Default,b-s008,0,0,0,,{\an2\fnLXGW WenKai\fs44\b1\fscx100.00\fscy100\fsp0\bord0.6\shad0\1c&H000000&\3c&H000000&\frz0\pos(1610,620)}YouTube\N评论
+Dialogue: 1,0:05:58.60,0:06:01.60,Default,b-s004-shrink,0,0,0,,{\an2\fnLXGW WenKai\fs34\b1\fscx100.00\fscy100\fsp0\bord0.6\shad0\1c&H000000&\3c&H000000&\frz0\move(527,200,589,245,0,3000)\fscx116\fscy116\t(0,3000,\fscx100\fscy100)\fad(0,400)}わんコメ\N评论
+Dialogue: 1,0:05:58.60,0:06:01.60,Default,b-s005-shrink,0,0,0,,{\an2\fnLXGW WenKai\fs33\b1\fscx100.00\fscy100\fsp0\bord0.6\shad0\1c&H000000&\3c&H000000&\frz0\move(700,217,737,263,0,3000)\fscx116\fscy116\t(0,3000,\fscx100\fscy100)\fad(0,400)}OBS评论
+Dialogue: 1,0:05:58.60,0:06:01.60,Default,b-s006-shrink,0,0,0,,{\an2\fnLXGW WenKai\fs32\b1\fscx100.00\fscy100\fsp0\bord0.6\shad0\1c&H000000&\3c&H000000&\frz0\move(1414,195,1349,240,0,3000)\fscx116\fscy116\t(0,3000,\fscx100\fscy100)\fad(0,400)}YouTube弹出窗口\N评论
+Dialogue: 1,0:05:58.60,0:06:01.60,Default,b-s007-shrink,0,0,0,,{\an2\fnLXGW WenKai\fs34\b1\fscx100.00\fscy100\fsp0\bord0.6\shad0\1c&H000000&\3c&H000000&\frz0\move(301,610,395,590,0,3000)\fscx116\fscy116\t(0,3000,\fscx100\fscy100)\fad(0,400)}YouTube\N评论
+Dialogue: 1,0:05:58.60,0:06:01.60,Default,b-s008-shrink,0,0,0,,{\an2\fnLXGW WenKai\fs34\b1\fscx100.00\fscy100\fsp0\bord0.6\shad0\1c&H000000&\3c&H000000&\frz0\move(1506,600,1428,585,0,3000)\fscx116\fscy116\t(0,3000,\fscx100\fscy100)\fad(0,400)}YouTube\N评论
+Dialogue: 0,0:05:58.60,0:05:59.50,Default,b016,0,0,0,,{\an2\fnSource Han Serif SC Heavy\fs94\b0\fscx100.00\fscy100\fsp0\bord4\shad0\1c&HFFFFFF&\3c&H000000&\frz0\pos(960,855)}呃——
+Dialogue: 0,0:05:59.50,0:06:02.93,Default,b017,0,0,0,,{\an2\fnSource Han Serif SC Heavy\fs76\b0\fscx100.00\fscy100\fsp0\bord4\shad0\1c&HFFFFFF&\3c&H000000&\frz0\pos(960,890)\clip(635,820,635,889)\t(0,2100,\clip(635,820,1282,889))}结果反倒不知道该看哪个了
+Dialogue: 1,0:06:01.60,0:06:02.93,Default,b-s009,0,0,0,,{\an2\fnSource Han Serif SC Heavy\fs130\b0\fscx100.00\fscy100\fsp0\bord2\shad0\1c&HFFFFFF&\3c&H000000&\frz0\pos(960,300)}愚蠢
+Dialogue: 0,0:06:02.93,0:06:03.93,Default,b018,0,0,0,,{\an8\fnResource Han Rounded CN Heavy\fs96\b0\fscx100.00\fscy100\fsp0\bord4\shad0\1c&HFFFFFF&\3c&H000000&\frz0\pos(960,35)}于是
+Dialogue: 0,0:06:03.93,0:06:06.30,Default,b019,0,0,0,,{\an2\fnResource Han Rounded CN Heavy\fs96\b0\fscx100.00\fscy100\fsp0\bord4\shad0\1c&HFFFFFF&\3c&H000000&\frz0\pos(960,944)}接下来基本没再跟评论互动
+Dialogue: 0,0:06:06.30,0:06:07.80,Default,b020,0,0,0,,{\an2\fnMiSans\fs96\b1\fscx100.00\fscy100\fsp0\bord4\shad0\1c&HFFFFFF&\3c&H000000&\frz0\pos(960,890)}全程一个人说
+Dialogue: 1,0:06:06.96,0:06:07.80,Default,b-s047,0,0,0,,{\an2\fnSource Han Serif SC Heavy\fs100\b0\fscx100.00\fscy100\fsp0\bord3\shad0\1c&HFFFFFF&\3c&H000000&\frz0\pos(960,365)}这还叫直播吗
+Dialogue: 0,0:06:07.80,0:06:10.36,Default,b021,0,0,0,,{\an2\fnResource Han Rounded CN Heavy\fs96\b0\fscx100.00\fscy100\fsp0\bord4\shad0\1c&HFFFFFF&\3c&H000000&\frz0\pos(960,944)}考虑到有人嫌直播太长看不完
+Dialogue: 0,0:06:10.36,0:06:13.00,Default,b022,0,0,0,,{\an2\fnResource Han Rounded CN Heavy\fs96\b0\fscx100.00\fscy100\fsp0\bord4\shad0\1c&HFFFFFF&\3c&H000000&\frz0\pos(960,944)}下面就挑些片段给大家看看
+Dialogue: 1,0:06:13.00,0:06:16.88,Default,b-s010,0,0,0,,{\an2\fnSource Han Serif SC Heavy\fs76\b0\fscx100.00\fscy100\fsp0\bord1\shad0\1c&H000000&\3c&HFFFFFF&\frz0\pos(800,650)}何方神圣？
+Dialogue: 0,0:06:14.16,0:06:16.02,Default,1-s170,0,0,0,,{\an2\fnMiSans\fs58\b1\fscx100.00\fscy100\fsp0\bord3\shad0\1c&HFFFFFF&\3c&H000000&\frz0\pos(800,850)}我准备了幻灯片
+Dialogue: 0,0:06:16.88,0:06:19.18,Default,1-s171,0,0,0,,{\an2\fnSource Han Serif SC Heavy\fs60\b0\fscx100.00\fscy100\fsp0\bord2\shad0\1c&H101010&\3c&HFFFFFF&\frz0\pos(800,650)}你到底是何方神圣？
+Dialogue: 0,0:06:19.48,0:06:21.96,Default,1-s172,0,0,0,,{\an2\fnSource Han Serif SC Heavy\fs60\b0\fscx100.00\fscy100\fsp0\bord2\shad0\1c&H101010&\3c&HFFFFFF&\frz0\pos(800,670)}背后是不是有人相助？
+Dialogue: 0,0:06:22.34,0:06:24.50,Default,1-s173,0,0,0,,{\an2\fnSource Han Serif SC Heavy\fs60\b0\fscx100.00\fscy100\fsp0\bord2\shad0\1c&H101010&\3c&HFFFFFF&\frz0\pos(800,670)}是不是有公司撑腰？
+Dialogue: 0,0:06:24.92,0:06:26.62,Default,1-s174,0,0,0,,{\an2\fnSource Han Serif SC Heavy\fs74\b0\fscx100.00\fscy100\fsp0\bord2\shad0\1c&H101010&\3c&HFFFFFF&\frz0\pos(800,665)}是不是转生来的？
+Dialogue: 1,0:06:26.73,0:06:30.03,Default,b-s014,0,0,0,,{\an2\fnSource Han Serif SC Heavy\fs88\b0\fscx100.00\fscy100\fsp0\bord1\shad0\1c&H000000&\3c&HFFFFFF&\frz0\pos(800,740)}何方神圣
+Dialogue: 0,0:06:26.94,0:06:29.66,Default,1-s175,0,0,0,,{\an2\fnMiSans\fs58\b1\fscx100.00\fscy100\fsp0\bord3\shad0\1c&HFFFFFF&\3c&H000000&\frz0\pos(800,970)}那我就重新自我介绍一下
+Dialogue: 0,0:06:30.20,0:06:32.96,Default,1-s176,0,0,0,,{\an2\fnMiSans\fs58\b1\fscx100.00\fscy100\fsp0\bord3\shad0\1c&HFFFFFF&\3c&H000000&\frz0\pos(800,850)}角色设计 插画 Live2D 企划
+Dialogue: 0,0:06:33.20,0:06:37.18,Default,1-s177,0,0,0,,{\an2\fnMiSans\fs58\b1\fscx93.10\fscy100\fsp0\bord3\shad0\1c&HFFFFFF&\3c&H000000&\frz0\pos(800,850)}拍摄 剪辑 封面 宣传 社交账号运营等等
+Dialogue: 0,0:06:37.38,0:06:40.28,Default,1-s180,0,0,0,,{\an2\fnMiSans\fs66\b1\fscx100.00\fscy100\fsp0\bord2\shad0\1c&H111111&\3c&HFFFFFF&\frz0\pos(800,820)}这些全都是我一个人在做
+Dialogue: 0,0:06:40.80,0:06:43.44,Default,1-s181,0,0,0,,{\an2\fnMiSans\fs58\b1\fscx100.00\fscy100\fsp0\bord3\shad0\1c&HFFFFFF&\3c&H000000&\frz0\pos(800,850)}大家觉得这样下去会怎么样？
+Dialogue: 0,0:06:44.42,0:06:44.94,Default,1-s182,0,0,0,,{\an2\fnMiSans\fs58\b1\fscx100.00\fscy100\fsp0\bord3\shad0\1c&HFFFFFF&\3c&H000000&\frz0\pos(800,850)}没错
+Dialogue: 0,0:06:45.62,0:06:48.14,Default,b023,0,0,0,,{\an2\fnMiSans\fs72\b1\fscx100.00\fscy100\fsp0\bord2\shad0\1c&HD4D4D4&\3c&H000000&\frz0\pos(800,820)}结果变得彻底孤立
+Dialogue: 0,0:06:48.16,0:06:51.38,Default,b024,0,0,0,,{\an2\fnMiSans\fs72\b1\fscx100.00\fscy100\fsp0\bord2\shad0\1c&HD4D4D4&\3c&H000000&\frz0\pos(800,820)}彻底成了孤家寡人
+Dialogue: 0,0:06:51.92,0:06:55.12,Default,1-s186,0,0,0,,{\an2\fnMiSans\fs64\b1\fscx100.00\fscy100\fsp0\bord2\shad0\1c&H111111&\3c&HFFFFFF&\frz0\pos(800,720)}那我为什么会成为VTuber呢？
+Dialogue: 0,0:06:55.98,0:06:57.50,Default,1-s187,0,0,0,,{\an2\fnMiSans\fs58\b1\fscx100.00\fscy100\fsp0\bord3\shad0\1c&HFFFFFF&\3c&H000000&\frz0\pos(800,850)}大家觉得是为什么呢？
+Dialogue: 1,0:06:57.73,0:07:03.43,Default,b-s021,0,0,0,,{\an2\fnResource Han Rounded CN Heavy\fs38\b0\fscx100.00\fscy100\fsp0\bord1\shad0\1c&H777777&\3c&HFFFFFF&\frz0\pos(800,330)}提示
+Dialogue: 0,0:06:57.96,0:07:01.36,Default,1-s188,0,0,0,,{\an2\fnMiSans\fs58\b1\fscx100.00\fscy100\fsp0\bord3\shad0\1c&HFFFFFF&\3c&H000000&\frz0\pos(800,850)}提示是「shi」开头的日语词
+Dialogue: 1,0:07:01.36,0:07:03.43,Default,b-s022,0,0,0,,{\an2\fnYozai\fs60\b0\fscx100.00\fscy100\fsp0\bord1\shad0\1c&H834FB8&\3c&HFFFFFF&\frz0\pos(800,830)}shi
+Dialogue: 0,0:07:02.02,0:07:03.12,Default,1-s189,0,0,0,,{\an2\fnMiSans\fs58\b1\fscx100.00\fscy100\fsp0\bord3\shad0\1c&HFFFFFF&\3c&H000000&\frz0\pos(800,850)}猜猜是什么？
+Dialogue: 0,0:07:03.32,0:07:06.50,Default,1-s190,0,0,0,,{\an2\fnMiSans\fs60\b1\fscx100.00\fscy100\fsp0\bord3\shad0\1c&HFFFFFF&\3c&H000000&\frz0\pos(800,850)}「想试试看」「工作没啦」
+Dialogue: 0,0:07:07.34,0:07:08.78,Default,1-s191,0,0,0,,{\an2\fnSource Han Serif SC Heavy\fs74\b0\fscx100.00\fscy100\fsp0\bord3\shad0\1c&HFFFFFF&\3c&H000000&\frz0\pos(800,850)}求认同的怪物
+Dialogue: 1,0:07:08.33,0:07:09.13,Default,b-s026,0,0,0,,{\an2\fnSource Han Serif SC Heavy\fs120\b0\fscx100.00\fscy100\fsp0\bord2\shad0\1c&H000000&\3c&HFFFFFF&\frz0\pos(960,350)\fad(334,0)}对
+Dialogue: 1,0:07:09.13,0:07:13.63,Default,b-s021-return,0,0,0,,{\an2\fnResource Han Rounded CN Heavy\fs38\b0\fscx100.00\fscy100\fsp0\bord1\shad0\1c&H777777&\3c&HFFFFFF&\frz0\pos(800,330)}提示
+Dialogue: 1,0:07:09.13,0:07:13.63,Default,b-s022-return,0,0,0,,{\an2\fnYozai\fs60\b0\fscx100.00\fscy100\fsp0\bord1\shad0\1c&H834FB8&\3c&HFFFFFF&\frz0\pos(800,830)}shi
+Dialogue: 0,0:07:09.38,0:07:11.34,Default,1-s193,0,0,0,,{\an2\fnMiSans\fs58\b1\fscx100.00\fscy100\fsp0\bord3\shad0\1c&HFFFFFF&\3c&H000000&\frz0\pos(800,970)}还没人答对呢
+Dialogue: 0,0:07:12.48,0:07:13.72,Default,1-s196,0,0,0,,{\an2\fnMiSans\fs58\b1\fscx100.00\fscy100\fsp0\bord3\shad0\1c&HFFFFFF&\3c&H000000&\frz0\pos(800,970)}正确答案是这个
+Dialogue: 0,0:07:14.06,0:07:15.10,Default,1-s197,0,0,0,,{\an2\fnMiSans\fs58\b1\fscx100.00\fscy100\fsp0\bord3\shad0\1c&HFFFFFF&\3c&H000000&\frz0\pos(800,970)}没错 就是死
+Dialogue: 0,0:07:16.28,0:07:18.64,Default,1-s198,0,0,0,,{\an2\fnMiSans\fs58\b1\fscx100.00\fscy100\fsp0\bord3\shad0\1c&HFFFFFF&\3c&H000000&\frz0\pos(800,240)}用英语说就是dead
+Dialogue: 0,0:07:19.28,0:07:22.76,Default,1-s199,0,0,0,,{\an2\fnMiSans\fs58\b1\fscx100.00\fscy100\fsp0\bord3\shad0\1c&HFFFFFF&\3c&H000000&\frz0\pos(800,850)}反正人终有一死 还装什么呢
+Dialogue: 0,0:07:23.08,0:07:26.10,Default,1-s200,0,0,0,,{\an2\fnMiSans\fs58\b1\fscx100.00\fscy100\fsp0\bord3\shad0\1c&HFFFFFF&\3c&H000000&\frz0\pos(800,850)}活着干嘛总要顾忌别人呢
+Dialogue: 0,0:07:26.36,0:07:29.42,Default,1-s201,0,0,0,,{\an2\fnMiSans\fs58\b1\fscx100.00\fscy100\fsp0\bord3\shad0\1c&HFFFFFF&\3c&H000000&\frz0\pos(800,850)}于是 してはる就诞生了
+Dialogue: 1,0:07:30.03,0:07:34.03,Default,b-s035,0,0,0,,{\an2\fnMiSans\fs58\b1\fscx100.00\fscy100\fsp0\bord1\shad0\1c&H000000&\3c&HFFFFFF&\frz0\pos(800,650)}反倒找不出几个不做的理由
+Dialogue: 0,0:07:30.16,0:07:33.06,Default,1-s204,0,0,0,,{\an2\fnMiSans\fs58\b1\fscx100.00\fscy100\fsp0\bord3\shad0\1c&HFFFFFF&\3c&H000000&\frz0\pos(800,850)}刚才聊得有点认真了
+Dialogue: 0,0:07:33.34,0:07:36.62,Default,1-s205,0,0,0,,{\an2\fnResource Han Rounded CN Heavy\fs60\b0\fscx100.00\fscy100\fsp0\bord3\shad0\1c&HFFFFFF&\3c&H000000&\frz0\pos(800,970)}接下来是和大家玩的互动小环节
+Dialogue: 1,0:07:36.62,0:07:44.26,Default,b-s036,0,0,0,,{\an2\fnResource Han Rounded CN Heavy\fs44\b0\fscx100.00\fscy100\fsp0\bord2\shad0\1c&HFFFFFF&\3c&H135D9B&\frz0\pos(800,290)}和大家一起玩！
+Dialogue: 1,0:07:36.62,0:07:44.26,Default,b-s037,0,0,0,,{\an2\fnResource Han Rounded CN Heavy\fs50\b0\fscx100.00\fscy100\fsp0\bord3\shad0\1c&HFFFFFF&\3c&H135D9B&\frz0\pos(800,585)}互动小环节
+Dialogue: 0,0:07:37.26,0:07:39.56,Default,1-s206,0,0,0,,{\an2\fnMiSans\fs58\b1\fscx100.00\fscy100\fsp0\bord3\shad0\1c&HFFFFFF&\3c&H000000&\frz0\pos(800,970)}本来是这么安排的
+Dialogue: 0,0:07:39.76,0:07:41.38,Default,1-s207,0,0,0,,{\an2\fnMiSans\fs58\b1\fscx100.00\fscy100\fsp0\bord3\shad0\1c&HFFFFFF&\3c&H000000&\frz0\pos(800,970)}现在还玩得起来吗
+Dialogue: 0,0:07:41.92,0:07:43.20,Default,1-s208,0,0,0,,{\an2\fnMiSans\fs58\b1\fscx100.00\fscy100\fsp0\bord3\shad0\1c&HFFFFFF&\3c&H000000&\frz0\pos(800,970)}不管了 硬着头皮上吧
+Dialogue: 0,0:07:43.74,0:07:49.10,Default,1-s209,0,0,0,,{\an2\fnSource Han Serif SC Heavy\fs62\b0\fscx100.00\fscy100\fsp0\bord3\shad0\1c&HFFFFFF&\3c&H000000&\frz0\pos(800,850)}这次来挑战2013年电脑的极限
+Dialogue: 1,0:07:48.96,0:08:04.13,Default,b-s041-heading,0,0,0,,{\an8\fnMiSans\fs42\b1\fscx100.00\fscy100\fsp0\bord3\shad0\1c&HFFFFFF&\3c&H000000&\frz0\pos(960,12)}观众：注意连发频率！
+Dialogue: 1,0:07:48.96,0:08:04.13,Default,b-s041-types,0,0,0,,{\an2\fnMiSans\fs40\b0\fscx97.73\fscy100\fsp0\bord1\shad0\1c&H000000&\3c&HFFFFFF&\frz0\pos(1100,835)}表情评论／特殊字符评论\N长评论
+Dialogue: 0,0:07:49.38,0:07:52.00,Default,1-s210,0,0,0,,{\an2\fnSource Han Serif SC Heavy\fs62\b0\fscx100.00\fscy100\fsp0\bord2\shad0\1c&H111111&\3c&HFFFFFF&\frz0\pos(800,270)}给してはる的电脑上点强度
+Dialogue: 0,0:07:52.40,0:07:55.86,Default,1-s211,0,0,0,,{\an2\fnMiSans\fs58\b1\fscx100.00\fscy100\fsp0\bord3\shad0\1c&HFFFFFF&\3c&H000000&\frz0\pos(800,970)}多开些网页 让画面动个不停
+Dialogue: 0,0:07:55.96,0:07:57.92,Default,1-s212,0,0,0,,{\an2\fnMiSans\fs58\b1\fscx100.00\fscy100\fsp0\bord3\shad0\1c&HFFFFFF&\3c&H000000&\frz0\pos(800,970)}再来个分身什么的
+Dialogue: 0,0:07:58.46,0:08:00.94,Default,1-s214,0,0,0,,{\an2\fnMiSans\fs58\b1\fscx100.00\fscy100\fsp0\bord3\shad0\1c&HFFFFFF&\3c&H000000&\frz0\pos(800,970)}屏幕前的各位
+Dialogue: 0,0:08:01.40,0:08:03.94,Default,1-s215,0,0,0,,{\an2\fnMiSans\fs58\b1\fscx100.00\fscy100\fsp0\bord3\shad0\1c&HFFFFFF&\3c&H000000&\frz0\pos(800,970)}也请发评论帮帮忙
+Dialogue: 1,0:08:04.13,0:08:09.10,Default,b-s042,0,0,0,,{\an2\fnMiSans\fs64\b1\fscx100.00\fscy100\fsp0\bord2\shad0\1c&H007AD7&\3c&HFFFFFF&\frz0\pos(960,330)}※压力拉满直播中
+Dialogue: 1,0:08:04.13,0:08:09.10,Default,b-s043,0,0,0,,{\an2\fnMiSans\fs42\b0\fscx100.00\fscy100\fsp0\bord1\shad0\1c&H000000&\3c&HFFFFFF&\frz0\pos(800,605)}•正在测试してはる的古董电脑能扛住多大压力
+Dialogue: 1,0:08:04.13,0:08:09.10,Default,b-s044,0,0,0,,{\an2\fnMiSans\fs42\b0\fscx100.00\fscy100\fsp0\bord1\shad0\1c&H000000&\3c&HFFFFFF&\frz0\pos(790,710)}•察觉快到极限时 请发评论提醒我
+Dialogue: 1,0:08:04.13,0:08:09.10,Default,b-s045,0,0,0,,{\an2\fnResource Han Rounded CN Heavy\fs30\b0\fscx100.00\fscy100\fsp0\bord1\shad0\1c&H168AB6&\3c&HFFFFFF&\frz0\pos(1640,190)}互动小环节
+Dialogue: 0,0:08:06.42,0:08:09.12,Default,1-s217,0,0,0,,{\an2\fnMiSans\fs58\b1\fscx100.00\fscy100\fsp0\bord3\shad0\1c&HFFFFFF&\3c&H000000&\frz0\pos(800,850)}给刚来的看 特意只写了三行
+Dialogue: 0,0:08:11.22,0:08:14.20,Default,1-s219,0,0,0,,{\an2\fnMiSans\fs58\b1\fscx100.00\fscy100\fsp0\bord3\shad0\1c&HFFFFFF&\3c&H000000&\frz0\pos(960,970)}还准备了这只してはる鸮鹦鹉
+Dialogue: 0,0:08:15.00,0:08:17.46,Default,1-s220,0,0,0,,{\an2\fnMiSans\fs58\b1\fscx100.00\fscy100\fsp0\bord3\shad0\1c&HFFFFFF&\3c&H000000&\frz0\pos(960,970)}还有してはる 还有してはる
+Dialogue: 0,0:08:18.04,0:08:19.60,Default,1-s221,0,0,0,,{\an2\fnMiSans\fs58\b1\fscx100.00\fscy100\fsp0\bord3\shad0\1c&HFFFFFF&\3c&H000000&\frz0\pos(960,970)}我也来分几个身
+Dialogue: 0,0:08:21.92,0:08:23.18,Default,1-s222,0,0,0,,{\an2\fnMiSans\fs58\b1\fscx100.00\fscy100\fsp0\bord3\shad0\1c&HFFFFFF&\3c&H000000&\frz0\pos(960,970)}开始开网页
+Dialogue: 0,0:08:25.14,0:08:28.40,Default,1-s224,0,0,0,,{\an2\fnMiSans\fs58\b0\fscx100.00\fscy100\fsp0\bord3\shad0\1c&HFFFFFF&\3c&H000000&\frz0\pos(960,970)}1 2 3 4 5 6 7 8
+Dialogue: 0,0:08:28.64,0:08:30.40,Default,1-s229,0,0,0,,{\an2\fnMiSans\fs58\b0\fscx84.64\fscy100\fsp0\bord3\shad0\1c&HFFFFFF&\3c&H000000&\frz0\pos(960,970)}9 10 11 12 13 14 15 16
+Dialogue: 0,0:08:30.58,0:08:34.20,Default,1-s230,0,0,0,,{\an2\fnMiSans\fs58\b0\fscx100.00\fscy100\fsp0\bord3\shad0\1c&HFFFFFF&\3c&H000000&\frz0\pos(960,970)}17 18 19 20 30 40
+Dialogue: 0,0:08:36.04,0:08:36.60,Default,1-s231,0,0,0,,{\an2\fnMiSans\fs58\b0\fscx100.00\fscy100\fsp0\bord3\shad0\1c&HFFFFFF&\3c&H000000&\frz0\pos(960,970)}50
+Dialogue: 0,0:08:37.90,0:08:38.45,Default,1-s232,0,0,0,,{\an2\fnMiSans\fs58\b0\fscx100.00\fscy100\fsp0\bord3\shad0\1c&HFFFFFF&\3c&H000000&\frz0\pos(960,970)}90
+Dialogue: 0,0:08:40.44,0:08:41.54,Default,1-s233,0,0,0,,{\an2\fnMiSans\fs58\b1\fscx100.00\fscy100\fsp0\bord3\shad0\1c&HFFFFFF&\3c&H000000&\frz0\pos(960,970)}开了100个
+Dialogue: 0,0:08:43.66,0:08:44.62,Default,1-s234,0,0,0,,{\an2\fnMiSans\fs58\b1\fscx100.00\fscy100\fsp0\bord3\shad0\1c&HFFFFFF&\3c&H000000&\frz0\pos(960,970)}咦？ 咦？
+Dialogue: 0,0:08:45.06,0:08:45.64,Default,1-s236,0,0,0,,{\an2\fnMiSans\fs58\b1\fscx100.00\fscy100\fsp0\bord3\shad0\1c&HFFFFFF&\3c&H000000&\frz0\pos(960,970)}不妙
+Dialogue: 0,0:08:48.48,0:08:49.82,Default,1-s237,0,0,0,,{\an2\fnMiSans\fs58\b1\fscx100.00\fscy100\fsp0\bord3\shad0\1c&HFFFFFF&\3c&H000000&\frz0\pos(960,970)}还是先停下吧
+Dialogue: 1,0:08:50.43,0:08:59.26,Default,b-s046,0,0,0,,{\an2\fnMiSans\fs100\b1\fscx100.00\fscy100\fsp0\bord3\shad0\1c&HFFFFFF&\3c&H000000&\frz0\pos(960,280)}停！冷静一下
+Dialogue: 0,0:08:50.62,0:08:53.58,Default,1-s239,0,0,0,,{\an8\fnMiSans\fs58\b1\fscx100.00\fscy100\fsp0\bord3\shad0\1c&HFFFFFF&\3c&H000000&\frz0\pos(960,115)}现在还在动吗？ 这样没问题吧？
+Dialogue: 0,0:08:54.08,0:08:56.84,Default,1-s240,0,0,0,,{\an8\fnMiSans\fs58\b1\fscx100.00\fscy100\fsp0\bord3\shad0\1c&HFFFFFF&\3c&H000000&\frz0\pos(960,115)}现在开着193个网页
+Dialogue: 0,0:08:57.36,0:08:58.82,Default,1-s241,0,0,0,,{\an8\fnMiSans\fs58\b1\fscx100.00\fscy100\fsp0\bord3\shad0\1c&HFFFFFF&\3c&H000000&\frz0\pos(960,115)}换个画面吧
+Dialogue: 0,0:09:00.30,0:09:01.64,Default,1-s244,0,0,0,,{\an8\fnMiSans\fs58\b1\fscx100.00\fscy100\fsp0\bord3\shad0\1c&HFFFFFF&\3c&H000000&\frz0\pos(960,135)}全都在转圈圈了
+Dialogue: 0,0:09:02.34,0:09:03.02,Default,1-s245,0,0,0,,{\an8\fnMiSans\fs58\b1\fscx100.00\fscy100\fsp0\bord3\shad0\1c&HFFFFFF&\3c&H000000&\frz0\pos(960,135)}关不掉了
+Dialogue: 0,0:09:04.26,0:09:07.44,Default,1-s246,0,0,0,,{\an8\fnMiSans\fs58\b1\fscx100.00\fscy100\fsp0\bord3\shad0\1c&HFFFFFF&\3c&H000000&\frz0\pos(960,135)}趁着画面卡顿 先说几句
+Dialogue: 0,0:09:07.72,0:09:10.52,Default,1-s248,0,0,0,,{\an8\fnMiSans\fs58\b1\fscx100.00\fscy100\fsp0\bord3\shad0\1c&HFFFFFF&\3c&H000000&\frz0\pos(960,135)}你们注意到这里的数字了吗
+Dialogue: 0,0:09:10.72,0:09:12.02,Default,1-s250,0,0,0,,{\an8\fnMiSans\fs58\b1\fscx100.00\fscy100\fsp0\bord3\shad0\1c&HFFFFFF&\3c&H000000&\frz0\pos(960,135)}就是这个
+Dialogue: 0,0:09:12.38,0:09:14.54,Default,1-s251,0,0,0,,{\an8\fnMiSans\fs58\b1\fscx100.00\fscy100\fsp0\bord3\shad0\1c&HFFFFFF&\3c&H000000&\frz0\pos(960,135)}这个是心率
+Dialogue: 0,0:09:12.46,0:09:16.23,Default,c-s001,0,0,0,,{\an2\fnResource Han Rounded CN Heavy\fs68\b0\fscx100.00\fscy100\fsp0\bord5\shad0\1c&H000000&\3c&H000000&\frz0\pos(960,420)\blur6\alpha&H70&}本来打算围绕这个\N回顾首次直播的
+Dialogue: 1,0:09:12.46,0:09:16.23,Default,c-s001,0,0,0,,{\an2\fnResource Han Rounded CN Heavy\fs68\b0\fscx100.00\fscy100\fsp0\bord4\shad0\1c&HFFFFFF&\3c&H000000&\frz0\pos(960,420)\blur0}本来打算围绕这个\N回顾首次直播的
+Dialogue: 0,0:09:15.60,0:09:20.36,Default,1-s254,0,0,0,,{\an8\fnMiSans\fs58\b1\fscx100.00\fscy100\fsp0\bord3\shad0\1c&HFFFFFF&\3c&H000000&\frz0\pos(960,135)}想用心率记录下してはる的首次直播
+Dialogue: 0,0:09:16.23,0:09:19.53,Default,c-s002,0,0,0,,{\an2\fnResource Han Rounded CN Heavy\fs84\b0\fscx100.00\fscy100\fsp0\bord6\shad0\1c&H000000&\3c&H000000&\frz0\pos(960,355)\blur7\alpha&H70&}结果根本顾不上这个
+Dialogue: 1,0:09:16.23,0:09:19.53,Default,c-s002,0,0,0,,{\an2\fnResource Han Rounded CN Heavy\fs84\b0\fscx100.00\fscy100\fsp0\bord4\shad0\1c&HFFFFFF&\3c&H000000&\frz0\pos(960,355)\blur0}结果根本顾不上这个
+Dialogue: 0,0:09:19.53,0:09:22.46,Default,c-s003,0,0,0,,{\an2\fnSource Han Serif SC Heavy\fs96\b0\fscx100.00\fscy100\fsp0\bord5\shad0\1c&H000000&\3c&H000000&\frz0\pos(960,420)\fad(0,200)\blur7\alpha&H70&}就提前揭晓了
+Dialogue: 1,0:09:19.53,0:09:22.46,Default,c-s003,0,0,0,,{\an2\fnSource Han Serif SC Heavy\fs96\b0\fscx100.00\fscy100\fsp0\bord3\shad0\1c&HFFFFFF&\3c&H000000&\frz0\pos(960,420)\fad(0,200)\blur0}就提前揭晓了
+Dialogue: 0,0:09:20.82,0:09:27.00,Default,1-s256,0,0,0,,{\an8\fnMiSans\fs58\b1\fscx100.00\fscy100\fsp0\bord3\shad0\1c&HFFFFFF&\3c&H000000&\frz0\pos(960,135)}我平时心跳很慢 降到50也是常事
+Dialogue: 0,0:09:27.38,0:09:29.44,Default,1-s258,0,0,0,,{\an8\fnMiSans\fs58\b1\fscx100.00\fscy100\fsp0\bord3\shad0\1c&HFFFFFF&\3c&H000000&\frz0\pos(960,135)}现在心脏都快炸了
+Dialogue: 0,0:09:29.92,0:09:32.26,Default,1-s260,0,0,0,,{\an8\fnMiSans\fs58\b1\fscx100.00\fscy100\fsp0\bord3\shad0\1c&HFFFFFF&\3c&H000000&\frz0\pos(960,135)}这可是成长型节目
+Dialogue: 0,0:09:32.98,0:09:37.06,Default,1-s262,0,0,0,,{\an8\fnMiSans\fs58\b1\fscx100.00\fscy100\fsp0\bord3\shad0\1c&HFFFFFF&\3c&H000000&\frz0\pos(960,135)}三年后会变成什么样 你们不好奇吗
+Dialogue: 0,0:09:37.24,0:09:40.32,Default,1-s263,0,0,0,,{\an8\fnMiSans\fs58\b1\fscx100.00\fscy100\fsp0\bord3\shad0\1c&HFFFFFF&\3c&H000000&\frz0\pos(960,135)}我想保持50的心率撑完直播
+Dialogue: 0,0:09:40.96,0:09:42.22,Default,1-s265,0,0,0,,{\an8\fnMiSans\fs58\b1\fscx100.00\fscy100\fsp0\bord3\shad0\1c&HFFFFFF&\3c&H000000&\frz0\pos(960,135)}最后呢
+Dialogue: 0,0:09:42.74,0:09:45.18,Default,1-s266,0,0,0,,{\an2\fnMiSans\fs72\b1\fscx100.00\fscy100\fsp0\bord0\shad0\1c&H151515&\3c&H000000&\frz0\pos(800,410)}有个消息要宣布
+Dialogue: 0,0:09:47.18,0:09:48.40,Default,c001,0,0,0,,{\an2\fnMiSans\fs58\b1\fscx100.00\fscy100\fsp0\bord3\shad0\1c&HFFFFFF&\3c&H000000&\frz0\pos(800,970)}我想试试
+Dialogue: 0,0:09:48.45,0:09:50.82,Default,c002,0,0,0,,{\an2\fnMiSans\fs58\b1\fscx100.00\fscy100\fsp0\bord3\shad0\1c&HFFFFFF&\3c&H000000&\frz0\pos(800,970)}抱歉 跟要宣布的事完全无关
+Dialogue: 0,0:09:51.34,0:09:53.22,Default,1-s270,0,0,0,,{\an2\fnMiSans\fs58\b1\fscx100.00\fscy100\fsp0\bord3\shad0\1c&HFFFFFF&\3c&H000000&\frz0\pos(800,970)}有件事想试试看
+Dialogue: 0,0:09:54.00,0:09:55.52,Default,1-s272,0,0,0,,{\an2\fnMiSans\fs58\b1\fscx100.00\fscy100\fsp0\bord3\shad0\1c&HFFFFFF&\3c&H000000&\frz0\pos(800,970)}就是这个心率
+Dialogue: 0,0:09:56.50,0:09:58.62,Default,1-s273,0,0,0,,{\an2\fnMiSans\fs58\b1\fscx100.00\fscy100\fsp0\bord3\shad0\1c&HFFFFFF&\3c&H000000&\frz0\pos(800,970)}不是愤怒管理
+Dialogue: 0,0:09:59.38,0:10:01.06,Default,1-s274,0,0,0,,{\an2\fnMiSans\fs58\b1\fscx100.00\fscy100\fsp0\bord3\shad0\1c&HFFFFFF&\3c&H000000&\frz0\pos(800,970)}我想做个紧张管理
+Dialogue: 0,0:10:01.48,0:10:03.75,Default,c003,0,0,0,,{\an2\fnMiSans\fs58\b1\fscx100.00\fscy100\fsp0\bord3\shad0\1c&HFFFFFF&\3c&H000000&\frz0\pos(800,970)}可以先试着平静一下吗
+Dialogue: 0,0:10:03.80,0:10:06.18,Default,c004,0,0,0,,{\an2\fnMiSans\fs58\b1\fscx100.00\fscy100\fsp0\bord3\shad0\1c&HFFFFFF&\3c&H000000&\frz0\pos(800,970)}想试试心率能降到多少
+Dialogue: 0,0:10:06.86,0:10:07.86,Default,1-s277,0,0,0,,{\an2\fnMiSans\fs58\b1\fscx100.00\fscy100\fsp0\bord3\shad0\1c&HFFFFFF&\3c&H000000&\frz0\pos(800,970)}深呼吸一下
+Dialogue: 0,0:10:20.04,0:10:22.80,Default,1-s278,0,0,0,,{\an2\fnMiSans\fs58\b1\fscx100.00\fscy100\fsp0\bord3\shad0\1c&HFFFFFF&\3c&H000000&\frz0\pos(800,970)}对我来说就是小菜一碟
+Dialogue: 0,0:10:23.38,0:10:24.92,Default,1-s280,0,0,0,,{\an2\fnMiSans\fs58\b1\fscx100.00\fscy100\fsp0\bord3\shad0\1c&HFFFFFF&\3c&H000000&\frz0\pos(800,970)}那么来宣布消息
+Dialogue: 0,0:10:25.18,0:10:27.14,Default,1-s281,0,0,0,,{\an2\fnMiSans\fs58\b1\fscx100.00\fscy100\fsp0\bord3\shad0\1c&HFFFFFF&\3c&H000000&\frz0\pos(800,970)}这次竟然——
+Dialogue: 0,0:10:27.42,0:10:31.18,Default,1-s283,0,0,0,,{\an2\fnMiSans\fs58\b1\fscx100.00\fscy100\fsp0\bord3\shad0\1c&HFFFFFF&\3c&H000000&\frz0\pos(800,970)}してはる的LINE贴图要发售啦
+Dialogue: 0,0:10:32.72,0:10:37.02,Default,1-s284,0,0,0,,{\an2\fnMiSans\fs58\b1\fscx100.00\fscy100\fsp0\bord3\shad0\1c&HFFFFFF&\3c&H000000&\frz0\pos(800,970)}全套32款 售价250日元
+Dialogue: 0,0:10:37.70,0:10:39.64,Default,1-s287,0,0,0,,{\an2\fnMiSans\fs58\b1\fscx100.00\fscy100\fsp0\bord3\shad0\1c&HFFFFFF&\3c&H000000&\frz0\pos(800,970)}全都是新画的
+Dialogue: 0,0:10:40.14,0:10:41.48,Default,1-s288,0,0,0,,{\an2\fnMiSans\fs58\b1\fscx100.00\fscy100\fsp0\bord3\shad0\1c&HFFFFFF&\3c&H000000&\frz0\pos(800,970)}画了好多张
+Dialogue: 0,0:10:41.98,0:10:45.56,Default,1-s289,0,0,0,,{\an2\fnMiSans\fs58\b1\fscx100.00\fscy100\fsp0\bord3\shad0\1c&HFFFFFF&\3c&H000000&\frz0\pos(800,970)}希望大家多多使用
+Dialogue: 0,0:10:46.04,0:10:50.08,Default,1-s291,0,0,0,,{\an2\fnMiSans\fs58\b1\fscx100.00\fscy100\fsp0\bord3\shad0\1c&HFFFFFF&\3c&H000000&\frz0\pos(800,970)}LINE贴图居然从7月起要涨价了
+Dialogue: 0,0:10:51.00,0:10:55.34,Default,1-s292,0,0,0,,{\an2\fnMiSans\fs58\b1\fscx100.00\fscy100\fsp0\bord3\shad0\1c&HFFFFFF&\3c&H000000&\frz0\pos(800,970)}所以趁6月买更划算哦
+Dialogue: 0,0:10:55.58,0:10:57.22,Default,1-s294,0,0,0,,{\an2\fnMiSans\fs58\b1\fscx100.00\fscy100\fsp0\bord3\shad0\1c&HFFFFFF&\3c&H000000&\frz0\pos(800,970)}在这里提醒一下大家
+Dialogue: 0,0:10:59.03,0:11:00.10,Default,c005,0,0,0,,{\an2\fnResource Han Rounded CN Heavy\fs96\b0\fscx100.00\fscy100\fsp0\bord4\shad0\1c&HFFFFFF&\3c&H000000&\frz0\pos(960,940)}那么各位
+Dialogue: 0,0:11:00.10,0:11:02.23,Default,c006,0,0,0,,{\an2\fnResource Han Rounded CN Heavy\fs96\b0\fscx100.00\fscy100\fsp0\bord5\shad0\1c&HFFFFFF&\3c&H000000&\frz0\pos(960,900)}LINE贴图要发售啦！
+Dialogue: 0,0:11:02.23,0:11:05.30,Default,c007,0,0,0,,{\an8\fnResource Han Rounded CN Heavy\fs84\b0\fscx100.00\fscy100\fsp0\bord4\shad0\1c&HFFFFFF&\3c&H000000&\frz0\pos(960,25)}LINE贴图从7月起就要涨价了
+Dialogue: 0,0:11:05.30,0:11:08.26,Default,c008,0,0,0,,{\an8\fnResource Han Rounded CN Heavy\fs84\b0\fscx100.00\fscy100\fsp0\bord4\shad0\1c&HFFFFFF&\3c&H000000&\frz0\pos(960,25)}要是有看中却还没下手的贴图
+Dialogue: 0,0:11:08.26,0:11:11.56,Default,c009,0,0,0,,{\an8\fnResource Han Rounded CN Heavy\fs84\b0\fscx100.00\fscy100\fsp0\bord4\shad0\1c&HFFFFFF&\3c&H000000&\frz0\pos(960,25)}建议大家赶在7月之前买哦
+Dialogue: 0,0:11:10.00,0:11:11.56,Default,c-s010,0,0,0,,{\an2\fnSource Han Serif SC Heavy\fs144\b0\fscx100.00\fscy100\fsp0\bord4\shad0\1c&H000000&\3c&H000000&\frz0\pos(960,470)\blur5\alpha&H80&}虽然明天就是了
+Dialogue: 1,0:11:10.00,0:11:11.56,Default,c-s010,0,0,0,,{\an2\fnSource Han Serif SC Heavy\fs144\b0\fscx100.00\fscy100\fsp0\bord2\shad0\1c&HFFFFFF&\3c&H000000&\frz0\pos(960,470)\blur0}虽然明天就是了
+Dialogue: 0,0:11:12.12,0:11:16.48,Default,c010,0,0,0,,{\an8\fnMiSans\fs58\b1\fscx100.00\fscy100\fsp0\bord3\shad0\1c&HFFFFFF&\3c&H000000&\frz0\pos(960,135)}那么我们下次再见 谢谢大家
+Dialogue: 0,0:11:18.08,0:11:19.54,Default,c011,0,0,0,,{\an8\fnMiSans\fs58\b1\fscx100.00\fscy100\fsp0\bord3\shad0\1c&HFFFFFF&\3c&H000000&\frz0\pos(960,135)}好想喝水
+Dialogue: 0,0:11:20.58,0:11:21.53,Default,c012,0,0,0,,{\an8\fnMiSans\fs58\b1\fscx100.00\fscy100\fsp0\bord3\shad0\1c&HFFFFFF&\3c&H000000&\frz0\pos(960,135)}拜拜
+Dialogue: 0,0:11:21.53,0:11:23.16,Default,c013,0,0,0,,{\an2\fnResource Han Rounded CN Heavy\fs84\b0\fscx100.00\fscy100\fsp0\bord4\shad0\1c&HFFFFFF&\3c&H000000&\frz0\pos(960,940)}然后直播结束了
+Dialogue: 0,0:11:23.16,0:11:24.30,Default,c014,0,0,0,,{\an2\fnSource Han Serif SC Heavy\fs96\b0\fscx100.00\fscy100\fsp0\bord0\shad0\1c&HFFFFFF&\3c&H000000&\frz0\pos(960,910)}结束就意味着
+Dialogue: 0,0:11:24.30,0:11:26.06,Default,c015,0,0,0,,{\an2\fnSource Han Serif SC Heavy\fs96\b0\fscx100.00\fscy100\fsp0\bord0\shad0\1c&HFFFFFF&\3c&H000000&\frz0\pos(960,910)}有新的东西要开始了
+Dialogue: 1,0:11:29.16,0:11:32.56,Default,c-s011,0,0,0,,{\an1\fnResource Han Rounded CN Heavy\fs96\b0\fscx100.00\fscy100\fsp0\bord0\shad0\1c&HFFFFFF&\3c&H000000&\frz0\pos(580,420)}{\alpha&HFF&\t(0,1,\alpha&H00&)}多{\alpha&HFF&\t(400,401,\alpha&H00&)}巴{\alpha&HFF&\t(800,801,\alpha&H00&)}胺{\alpha&HFF&\t(1400,1401,\alpha&H00&)}戒{\alpha&HFF&\t(2100,2101,\alpha&H00&)}断
+Dialogue: 0,0:11:32.16,0:11:32.56,Default,c016,0,0,0,,{\an2\fnResource Han Rounded CN Heavy\fs96\b0\fscx100.00\fscy100\fsp0\bord4\shad0\1c&HFFFFFF&\3c&H000000&\frz0\pos(960,940)}没错
+Dialogue: 0,0:11:32.56,0:11:35.96,Default,c017,0,0,0,,{\an1\fnResource Han Rounded CN Heavy\fs96\b0\fscx100.00\fscy100\fsp0\bord0\shad0\1c&HFFFFFF&\3c&H000000&\frz0\pos(580,420)}{\alpha&HFF&\t(0,1,\alpha&H00&)}多{\alpha&HFF&\t(0,1,\alpha&H00&)}巴{\alpha&HFF&\t(0,1,\alpha&H00&)}胺{\alpha&HFF&\t(0,1,\alpha&H00&)}戒{\alpha&HFF&\t(0,1,\alpha&H00&)}断{\alpha&HFF&\t(0,1,\alpha&H00&)} {\alpha&HFF&\t(700,701,\alpha&H00&)}首{\alpha&HFF&\t(1100,1101,\alpha&H00&)}次{\alpha&HFF&\t(1500,1501,\alpha&H00&)}直{\alpha&HFF&\t(2000,2001,\alpha&H00&)}播{\alpha&HFF&\t(2600,2601,\alpha&H00&)}篇
+Dialogue: 0,0:11:35.96,0:11:37.26,Default,c018,0,0,0,,{\an2\fnResource Han Rounded CN Heavy\fs96\b0\fscx100.00\fscy100\fsp0\bord4\shad0\1c&HFFFFFF&\3c&H000000&\frz0\pos(960,940)}这次就这么一个画面
+Dialogue: 0,0:11:37.26,0:11:38.36,Default,c019,0,0,0,,{\an8\fnSource Han Serif SC Heavy\fs120\b0\fscx100.00\fscy100\fsp0\bord2\shad0\1c&HFFFFFF&\3c&H000000&\frz0\pos(960,20)}一小时
+Dialogue: 0,0:11:38.36,0:11:40.23,Default,c020,0,0,0,,{\an2\fnResource Han Rounded CN Heavy\fs96\b0\fscx100.00\fscy100\fsp0\bord4\shad0\1c&HFFFFFF&\3c&H000000&\frz0\pos(960,940)}让各位坚持了这么久
+Dialogue: 0,0:11:40.23,0:11:42.43,Default,c021,0,0,0,,{\an2\fnResource Han Rounded CN Heavy\fs96\b0\fscx100.00\fscy100\fsp0\bord4\shad0\1c&HFFFFFF&\3c&H000000&\frz0\pos(960,940)}只给看了这条视频的各位
+Dialogue: 0,0:11:42.43,0:11:44.50,Default,c022,0,0,0,,{\an2\fnSource Han Serif SC Heavy\fs96\b0\fscx100.00\fscy100\fsp0\bord2\shad0\1c&HFFFFFF&\3c&H000000&\frz0\pos(960,915)}看看有多少人坚持下来了
+Dialogue: 1,0:11:44.50,0:11:48.10,Default,c-s014-a,0,0,0,,{\an1\fnMiSans\fs28\b0\fscx100.00\fscy100\fsp0\bord0\shad0\1c&H202020&\3c&H000000&\frz0\pos(300,170)}平均观看百分比
+Dialogue: 1,0:11:44.50,0:11:48.10,Default,c-s015-a,0,0,0,,{\an1\fnMiSans\fs28\b0\fscx100.00\fscy100\fsp0\bord0\shad0\1c&HA69524&\3c&H000000&\frz0\pos(160,385)}本视频
+Dialogue: 1,0:11:44.50,0:11:48.10,Default,c-s016-a,0,0,0,,{\an1\fnMiSans\fs28\b0\fscx100.00\fscy100\fsp0\bord0\shad0\1c&H777777&\3c&H000000&\frz0\pos(370,385)}暂无通常留存率数据
+Dialogue: 1,0:11:44.50,0:11:48.10,Default,c-s017-a,0,0,0,,{\an1\fnMiSans\fs28\b0\fscx100.00\fscy100\fsp0\bord0\shad0\1c&H303030&\3c&H000000&\frz0\pos(1060,385)}查看图表指南
+Dialogue: 0,0:11:44.50,0:11:45.23,Default,c023,0,0,0,,{\an8\fnResource Han Rounded CN Heavy\fs96\b0\fscx100.00\fscy100\fsp0\bord4\shad0\1c&HFFFFFF&\3c&H000000&\frz0\pos(960,20)}锵锵！
+Dialogue: 0,0:11:45.63,0:11:48.16,Default,c024,0,0,0,,{\an8\fnResource Han Rounded CN Heavy\fs84\b0\fscx100.00\fscy100\fsp0\bord4\shad0\1c&HFFFFFF&\3c&H000000&\frz0\pos(960,25)}熬过这段无尽等待的观众
+Dialogue: 0,0:11:48.16,0:11:49.53,Default,c025,0,0,0,,{\an8\fnSource Han Serif SC Heavy\fs140\b0\fscx100.00\fscy100\fsp0\bord3\shad0\1c&HFFFFFF&\3c&H000000&\frz0\pos(960,20)}竟然有3%
+Dialogue: 0,0:11:49.53,0:11:52.16,Default,c026,0,0,0,,{\an8\fnResource Han Rounded CN Heavy\fs84\b0\fscx100.00\fscy100\fsp0\bord4\shad0\1c&HFFFFFF&\3c&H000000&\frz0\pos(960,25)}而为了偷看结局 拖着进度条飞来的
+Dialogue: 1,0:11:49.63,0:11:54.06,Default,c-s014-b,0,0,0,,{\an1\fnMiSans\fs28\b0\fscx100.00\fscy100\fsp0\bord0\shad0\1c&H202020&\3c&H000000&\frz0\pos(300,170)}平均观看百分比
+Dialogue: 1,0:11:49.63,0:11:54.06,Default,c-s015-b,0,0,0,,{\an1\fnMiSans\fs28\b0\fscx100.00\fscy100\fsp0\bord0\shad0\1c&HA69524&\3c&H000000&\frz0\pos(160,385)}本视频
+Dialogue: 1,0:11:49.63,0:11:54.06,Default,c-s016-b,0,0,0,,{\an1\fnMiSans\fs28\b0\fscx100.00\fscy100\fsp0\bord0\shad0\1c&H777777&\3c&H000000&\frz0\pos(370,385)}暂无通常留存率数据
+Dialogue: 1,0:11:49.63,0:11:54.06,Default,c-s017-b,0,0,0,,{\an1\fnMiSans\fs28\b0\fscx100.00\fscy100\fsp0\bord0\shad0\1c&H303030&\3c&H000000&\frz0\pos(1060,385)}查看图表指南
+Dialogue: 0,0:11:52.16,0:11:54.06,Default,c027,0,0,0,,{\an8\fnResource Han Rounded CN Heavy\fs110\b0\fscx100.00\fscy100\fsp0\bord5\shad0\1c&HFFFFFF&\3c&H000000&\frz0\pos(960,20)}现役多巴胺成瘾者
+Dialogue: 0,0:11:54.06,0:11:55.60,Default,c028,0,0,0,,{\an8\fnSource Han Serif SC Heavy\fs100\b0\fscx100.00\fscy100\fsp0\bord2\shad0\1c&HFFFFFF&\3c&H000000&\frz0\pos(960,20)\alpha&HFF&}6%！
+Dialogue: 1,0:11:55.60,0:11:57.93,Default,c-s014-c,0,0,0,,{\an1\fnMiSans\fs28\b0\fscx100.00\fscy100\fsp0\bord0\shad0\1c&H202020&\3c&H000000&\frz0\pos(300,170)}平均观看百分比
+Dialogue: 1,0:11:55.60,0:11:57.93,Default,c-s015-c,0,0,0,,{\an1\fnMiSans\fs28\b0\fscx100.00\fscy100\fsp0\bord0\shad0\1c&HA69524&\3c&H000000&\frz0\pos(160,385)}本视频
+Dialogue: 0,0:11:55.60,0:11:57.93,Default,c029,0,0,0,,{\an8\fnResource Han Rounded CN Heavy\fs110\b0\fscx100.00\fscy100\fsp0\bord5\shad0\1c&HFFFFFF&\3c&H000000&\frz0\pos(960,25)}这6%的各位——！
+Dialogue: 1,0:11:57.93,0:12:00.20,Default,c-s014-d,0,0,0,,{\an1\fnMiSans\fs28\b0\fscx100.00\fscy100\fsp0\bord0\shad0\1c&H777777&\3c&H000000&\frz0\pos(320,220)}平均观看百分比
+Dialogue: 1,0:11:57.93,0:12:00.20,Default,c-s015-d,0,0,0,,{\an1\fnMiSans\fs28\b0\fscx100.00\fscy100\fsp0\bord0\shad0\1c&H7A7456&\3c&H000000&\frz0\pos(170,490)}本视频
+Dialogue: -1,0:11:57.93,0:12:00.20,Default,c030,0,0,0,,{\an8\fnSource Han Serif SC Heavy\fs140\b0\fscx100.00\fscy100\fsp0\bord5\shad0\1c&H000000&\3c&H000000&\frz0\pos(960,20)\blur6\alpha&H80&}被我发现了哦——！
+Dialogue: 0,0:11:57.93,0:12:00.20,Default,c030,0,0,0,,{\an8\fnSource Han Serif SC Heavy\fs140\b0\fscx100.00\fscy100\fsp0\bord2\shad0\1c&HFFFFFF&\3c&H000000&\frz0\pos(960,20)\blur0}被我发现了哦——！
+Dialogue: 0,0:12:00.20,0:12:02.06,Default,c031,0,0,0,,{\an2\fnResource Han Rounded CN Heavy\fs96\b0\fscx100.00\fscy100\fsp0\bord5\shad0\1c&HFFFFFF&\3c&H000000&\frz0\pos(960,890)}然后直播彻底结束了
+Dialogue: 0,0:12:02.06,0:12:04.23,Default,c032,0,0,0,,{\an2\fnResource Han Rounded CN Heavy\fs96\b0\fscx100.00\fscy100\fsp0\bord4\shad0\1c&HFFFFFF&\3c&H000000&\frz0\pos(960,940)}至于我变成了什么样
+Dialogue: 0,0:12:04.23,0:12:05.93,Default,c033,0,0,0,,{\an2\fnSource Han Serif SC Heavy\fs96\b0\fscx100.00\fscy100\fsp0\bord0\shad0\1c&HFFFFFF&\3c&H000000&\frz0\pos(960,925)}就是这样啦
+Dialogue: 1,0:12:05.93,0:12:09.46,Default,c-s020-a,0,0,0,,{\an2\fnMiSans\fs56\b1\fscx100.00\fscy100\fsp0\bord2\shad0\1c&HFFFFFF&\3c&H000000&\frz0\pos(960,55)}庆祝突破10万人
+Dialogue: 1,0:12:05.93,0:12:09.46,Default,c-s020-b,0,0,0,,{\an2\fnMiSans\fs56\b1\fscx100.00\fscy100\fsp0\bord2\shad0\1c&H3830E8&\3c&H000000&\frz0\pos(960,115)}重大公告
+Dialogue: 0,0:12:05.93,0:12:08.66,Default,c034,0,0,0,,{\an2\fnResource Han Rounded CN Heavy\fs72\b0\fscx100.00\fscy100\fsp0\bord3\shad0\1c&HFFFFFF&\3c&H000000&\frz0\pos(960,945)}「错过突破10万那一刻的してはる」
+Dialogue: 0,0:12:08.66,0:12:09.46,Default,c035,0,0,0,,{\an2\fnResource Han Rounded CN Heavy\fs72\b0\fscx100.00\fscy100\fsp0\bord3\shad0\1c&HFFFFFF&\3c&H000000&\frz0\pos(960,945)}就是这张图
+Dialogue: 0,0:12:09.46,0:12:12.96,Default,c036,0,0,0,,{\an2\fnSource Han Serif SC Heavy\fs80\b0\fscx100.00\fscy100\fsp0\bord3\shad0\1c&HFFFFFF&\3c&H000000&\frz0\pos(960,820)}没想到这张图居然还有再用上的一天
+Dialogue: 0,0:12:12.96,0:12:13.76,Default,c037,0,0,0,,{\an2\fnResource Han Rounded CN Heavy\fs96\b0\fscx100.00\fscy100\fsp0\bord4\shad0\1c&HFFFFFF&\3c&H000000&\frz0\pos(960,940)}哎呀呀
+Dialogue: 0,0:12:13.76,0:12:16.16,Default,c038,0,0,0,,{\an2\fnResource Han Rounded CN Heavy\fs96\b0\fscx100.00\fscy100\fsp0\bord4\shad0\1c&HFFFFFF&\3c&H000000&\frz0\pos(960,940)}用得越多次 平均成本就越低
+Dialogue: -1,0:12:16.16,0:12:18.26,Default,c039,0,0,0,,{\an8\fnHatsuhaishinFractureSC\fs140\b0\fscx100.00\fscy100\fsp0\bord5\shad0\1c&H000000&\3c&H000000&\frz0\pos(960,20)\blur6\alpha&H70&}回收再利用 真划算呢
+Dialogue: 0,0:12:16.16,0:12:18.26,Default,c039,0,0,0,,{\an8\fnHatsuhaishinFractureSC\fs140\b0\fscx100.00\fscy100\fsp0\bord3\shad0\1c&HFFFFFF&\3c&H000000&\frz0\pos(960,20)\blur0}回收再利用 真划算呢
+Dialogue: 0,0:12:18.26,0:12:19.50,Default,c040,0,0,0,,{\an2\fnResource Han Rounded CN Heavy\fs96\b0\fscx100.00\fscy100\fsp0\bord4\shad0\1c&HFFFFFF&\3c&H000000&\frz0\pos(960,940)}各位感觉如何
+Dialogue: 0,0:12:19.50,0:12:21.50,Default,c041,0,0,0,,{\an2\fnResource Han Rounded CN Heavy\fs96\b0\fscx100.00\fscy100\fsp0\bord4\shad0\1c&HFFFFFF&\3c&H000000&\frz0\pos(960,940)}视频和直播里的してはる
+Dialogue: 0,0:12:21.50,0:12:22.50,Default,c042,0,0,0,,{\an8\fnSource Han Serif SC Heavy\fs144\b0\fscx100.00\fscy100\fsp0\bord2\shad0\1c&HFFFFFF&\3c&H000000&\frz0\pos(960,20)}剪辑有多伟大
+Dialogue: 0,0:12:22.50,0:12:24.63,Default,c043,0,0,0,,{\an2\fnSource Han Serif SC Heavy\fs96\b0\fscx100.00\fscy100\fsp0\bord2\shad0\1c&HFFFFFF&\3c&H000000&\frz0\pos(960,880)}大家应该体会到了吧
+Dialogue: 0,0:12:24.63,0:12:27.73,Default,c044,0,0,0,,{\an2\fnResource Han Rounded CN Heavy\fs80\b0\fscx100.00\fscy100\fsp0\bord4\shad0\1c&HFFFFFF&\3c&H000000&\frz0\pos(960,850)}我打算过阵子再试着播一次
+Dialogue: 0,0:12:27.73,0:12:31.53,Default,c045,0,0,0,,{\an2\fnResource Han Rounded CN Heavy\fs80\b0\fscx100.00\fscy100\fsp0\bord4\shad0\1c&HFFFFFF&\3c&H000000&\frz0\pos(960,850)}不过我应该还是会以做视频为主
+Dialogue: 0,0:12:31.53,0:12:32.93,Default,c046,0,0,0,,{\an2\fnResource Han Rounded CN Heavy\fs96\b0\fscx100.00\fscy100\fsp0\bord4\shad0\1c&HFFFFFF&\3c&H000000&\frz0\pos(960,920)}请大家放心
+Dialogue: 0,0:12:32.93,0:12:34.70,Default,c047,0,0,0,,{\an2\fnResource Han Rounded CN Heavy\fs96\b0\fscx100.00\fscy100\fsp0\bord4\shad0\1c&HFFFFFF&\3c&H000000&\frz0\pos(960,900)}今后我也会随自己的心意
+Dialogue: 0,0:12:34.70,0:12:36.96,Default,c048,0,0,0,,{\an2\fnResource Han Rounded CN Heavy\fs96\b0\fscx100.00\fscy100\fsp0\bord4\shad0\1c&HFFFFFF&\3c&H000000&\frz0\pos(960,920)}开开心心地做想做的视频
+Dialogue: 0,0:12:36.96,0:12:38.76,Default,c049,0,0,0,,{\an2\fnResource Han Rounded CN Heavy\fs96\b0\fscx100.00\fscy100\fsp0\bord4\shad0\1c&HFFFFFF&\3c&H000000&\frz0\pos(960,940)}下次再做回顾直播之前
+Dialogue: 0,0:12:38.76,0:12:41.00,Default,c050,0,0,0,,{\an2\fnSource Han Serif SC Heavy\fs96\b0\fscx100.00\fscy100\fsp0\bord2\shad0\1c&HFFFFFF&\3c&H000000&\frz0\pos(960,880)}就把这次直播藏到最最深处
+Dialogue: -1,0:12:41.00,0:12:42.93,Default,c051,0,0,0,,{\an8\fnHatsuhaishinFractureSC\fs144\b0\fscx100.00\fscy100\fsp0\bord5\shad0\1c&H000000&\3c&H000000&\frz0\pos(960,20)\blur6\alpha&H70&}封印起来吧
+Dialogue: 0,0:12:41.00,0:12:42.93,Default,c051,0,0,0,,{\an8\fnHatsuhaishinFractureSC\fs144\b0\fscx100.00\fscy100\fsp0\bord3\shad0\1c&HFFFFFF&\3c&H000000&\frz0\pos(960,20)\blur0}封印起来吧
+Dialogue: 0,0:12:42.93,0:12:44.33,Default,c052,0,0,0,,{\an2\fnResource Han Rounded CN Heavy\fs96\b0\fscx100.00\fscy100\fsp0\bord4\shad0\1c&HFFFFFF&\3c&H000000&\frz0\pos(960,940)}回放倒是留着
+Dialogue: 1,0:12:44.33,0:12:48.73,Default,c-s021,0,0,0,,{\an1\fnMiSans\fs34\b0\fscx100.00\fscy100\fsp0\bord0\shad0\1c&H303030&\3c&H000000&\frz0\pos(120,565)}这是怎么了哈噜～？
+Dialogue: 1,0:12:44.33,0:12:48.73,Default,c-s022,0,0,0,,{\an1\fnMiSans\fs32\b0\fscx100.00\fscy100\fsp0\bord0\shad0\1c&H303030&\3c&H000000&\frz0\pos(120,855)}补充：\NしてはるLINE贴图…
+Dialogue: 1,0:12:44.33,0:12:48.73,Default,c-s023,0,0,0,,{\an1\fnMiSans\fs30\b0\fscx100.00\fscy100\fsp0\bord0\shad0\1c&H606060&\3c&H000000&\frz0\pos(240,360)}订阅人数
+Dialogue: 0,0:12:44.33,0:12:46.26,Default,c053,0,0,0,,{\an2\fnResource Han Rounded CN Heavy\fs96\b0\fscx100.00\fscy100\fsp0\bord4\shad0\1c&HFFFFFF&\3c&H000000&\frz0\pos(960,940)}啪地贴到简介栏里
+Dialogue: 0,0:12:46.26,0:12:48.73,Default,c054,0,0,0,,{\an2\fnResource Han Rounded CN Heavy\fs96\b0\fscx100.00\fscy100\fsp0\bord4\shad0\1c&HFFFFFF&\3c&H000000&\frz0\pos(960,940)}好奇完整版的可以去瞅瞅
+Dialogue: 0,0:12:48.73,0:12:49.93,Default,c055,0,0,0,,{\an8\fnHatsuhaishinFractureSC\fs150\b0\fscx100.00\fscy100\fsp12\bord2\shad0\1c&HFFFFFF&\3c&H000000&\frz0\pos(960,20)}那么再见！
+Dialogue: 0,0:12:55.90,0:12:57.96,Default,c056,0,0,0,,{\an8\fnResource Han Rounded CN Heavy\fs96\b0\fscx100.00\fscy100\fsp0\bord4\shad0\1c&HFFFFFF&\3c&H000000&\frz0\pos(960,25)}骗你们的啦！
+Dialogue: 0,0:12:57.96,0:12:59.66,Default,c057,0,0,0,,{\an8\fnResource Han Rounded CN Heavy\fs96\b0\fscx100.00\fscy100\fsp0\bord4\shad0\1c&HFFFFFF&\3c&H000000&\frz0\pos(960,25)}到这里全是安排好的
+Dialogue: 0,0:12:59.66,0:13:01.40,Default,c058,0,0,0,,{\an8\fnSource Han Serif SC Heavy\fs112\b0\fscx100.00\fscy100\fsp0\bord2\shad0\1c&HFFFFFF&\3c&H000000&\frz0\pos(960,25)}一切都在计划之中
+Dialogue: 0,0:13:01.40,0:13:03.23,Default,c059,0,0,0,,{\an8\fnSource Han Serif SC Heavy\fs112\b0\fscx100.00\fscy100\fsp0\bord2\shad0\1c&HFFFFFF&\3c&H000000&\frz0\pos(960,25)\clip(497,42,497,128)\t(0,1800,\clip(497,42,1422,128))}而且到这里全都是套路——
+Dialogue: 1,0:13:10.86,0:13:16.80,Default,c-s013,0,0,0,,{\an2\fnLXGW WenKai\fs42\b0\fscx100.00\fscy100\fsp0\bord0\shad0\1c&HCCCCCC&\3c&H000000&\frz0\pos(960,435)}感谢大家的Super Chat！

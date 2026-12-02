@@ -1,0 +1,234 @@
+# Hand-reviewed candidates, not formal design events. Times are source seconds.
+# Evidence paths and recipe paths are relative to the project root.
+# ja/zh empty on c-s012 intentionally: retain viewer-name artwork without retyping names.
+created_by = "r9e4c / t7c5"
+
+[[captions]]
+id = "c-s001"
+start = 552.467
+end = 556.233
+ja = "本来、これを中心に\n振り返る予定でした"
+zh = "本来打算围绕这个\n回顾首次直播的"
+evidence = ["frames/proof-c-supplemental/sheet-000.jpg", "research/evidence/proof-c-supplemental.toml"]
+timing_status = "frame-confirmed"
+notes = "并发编辑旁注；主轨仍为心率介绍。"
+
+[[captions]]
+id = "c-s002"
+start = 556.233
+end = 559.533
+ja = "それどころでは\nなくなったため"
+zh = "结果根本顾不上这个"
+evidence = ["frames/proof-c-supplemental/sheet-000.jpg", "research/evidence/proof-c-supplemental.toml"]
+timing_status = "frame-confirmed"
+notes = "承接前条：原本用心率作回顾线索，结果直播意外太多。"
+
+[[captions]]
+id = "c-s003"
+start = 559.533
+end = 562.467
+ja = "バラしちゃった"
+zh = "就提前揭晓了"
+evidence = ["frames/proof-c-supplemental/sheet-000.jpg", "frames/proof-c-aside-end", "research/evidence/proof-c-boundary-commands.toml"]
+timing_status = "frame-confirmed"
+notes = "562.233仍完整；562.267开始淡出；562.433近乎消失；562.467完全无字。"
+
+[[captions]]
+id = "c-s004"
+start = 582.300
+end = 627.167
+ja = "お知らせ！"
+zh = "有消息要宣布！"
+evidence = ["frames/supplemental-c-fades/sheet-000.jpg", "frames/supplemental-c-fades/sheet-001.jpg", "research/evidence/supplemental-c-fades-plan.toml"]
+timing_status = "frame-confirmed"
+notes = "582.267无标题；582.300首帧淡入，约582.600完全显示；627.133仍在，627.167变为空幻灯片。同期主轨讲深呼吸，不替换。"
+
+[[captions]]
+id = "c-s005"
+start = 627.267
+end = 632.433
+ja = "してはるスタンプ\n発売！！"
+zh = "してはる贴图\n发售！"
+evidence = ["frames/supplemental-c-slides/sheet-000.jpg", "frames/supplemental-c-fades/sheet-001.jpg", "research/evidence/supplemental-c-slides-plan.toml"]
+timing_status = "frame-confirmed"
+notes = "627.233仍只有小头像；627.267完整标题与插图切入；632.400仍为发售页，632.433切至贴图清单。"
+
+[[captions]]
+id = "c-s006"
+start = 632.433
+end = 645.767
+ja = "してはるスタンプ\n全32種 描き下ろし\n250円"
+zh = "してはる贴图\n全32款 全新绘制\n250日元"
+evidence = ["frames/supplemental-c-slides/sheet-000.jpg", "frames/proof-c/sheet-008.jpg", "research/evidence/supplemental-c-slides-plan.toml"]
+timing_status = "frame-confirmed"
+notes = "幻灯片版面多区文字，不是三行口播字幕；小贴图内部文字留原画。660.100–662.233作为产品图背景再现并被人物遮挡，证据supplemental-c-occlusion sheet002/003；重现时主轨已明确发售，无需重复新字幕。"
+
+[[captions]]
+id = "c-s007"
+start = 645.767
+end = 650.600
+ja = "LINEスタンプ\n7月から値上げ！"
+zh = "LINE贴图\n7月起涨价！"
+evidence = ["frames/supplemental-c-slides/sheet-000.jpg", "frames/supplemental-c-slides/sheet-001.jpg", "research/evidence/supplemental-c-slides-plan.toml"]
+timing_status = "frame-confirmed"
+notes = "645.733仍为清单；645.767切入涨价页；650.567仍在，650.600切换。页下方贴图小字为「大変申し訳ございません」（十分抱歉），作为贴图图案保留，演出阶段可判断是否辅助翻译。"
+
+[[captions]]
+id = "c-s008"
+start = 650.600
+end = 657.633
+ja = "買うなら6月中がお得♪♪"
+zh = "要买就趁6月更划算♪"
+evidence = ["frames/supplemental-c-slides/sheet-001.jpg", "frames/proof-c-supplemental/sheet-001.jpg", "frames/supplemental-c-occlusion/sheet-002.jpg", "frames/supplemental-c-occlusion/sheet-003.jpg", "frames/supplemental-c-occlusion/sheet-004.jpg", "research/evidence/supplemental-c-slides-plan.toml", "research/evidence/supplemental-c-occlusion-plan.toml"]
+timing_status = "frame-confirmed"
+notes = "此区间标题完整可读；657.633特写使标题移出画面，QR码保留部分。659.033–660.100、662.233–671.567原幻灯片以暗背景重现，标题仅左端残片可见、其余被人物遮挡；671.567背景切换而消失。重现不另加重复字幕。653秒商品插画的「任せた」作为商品图案保留，不单独翻译。"
+
+[[captions]]
+id = "c-s009"
+start = 657.633
+end = 659.033
+ja = "死？"
+zh = "死？"
+evidence = ["frames/proof-c-supplemental/sheet-001.jpg", "frames/proof-c-boundaries/sheet-000.jpg", "research/evidence/proof-c-supplemental.toml", "research/evidence/proof-c-boundaries.toml"]
+timing_status = "frame-confirmed"
+notes = "汉字「死？」而非DEATH；黑色大字叠脸，独立视觉笑点。"
+
+[[captions]]
+id = "c-s010"
+start = 670.000
+end = 671.567
+ja = "明日ですけど"
+zh = "虽然明天就是了"
+evidence = ["frames/proof-c-tomorrow", "frames/proof-c-tomorrow-end", "research/evidence/proof-c-boundary-commands.toml"]
+timing_status = "frame-confirmed"
+notes = "669.967无字，670.000出现；671.533仍在，671.567消失；与主轨『建议7月前购买』并发。"
+
+[[captions]]
+id = "c-s011"
+start = 689.167
+end = 695.967
+ja = "ドパミンデトックス\n初配信編"
+zh = "多巴胺戒断\n首次直播篇"
+evidence = ["frames/supplemental-c-typing", "frames/supplemental-c-last/sheet-000.jpg", "frames/supplemental-c-last/sheet-001.jpg", "frames/supplemental-c-last/sheet-002.jpg", "frames/supplemental-c-last/sheet-003.jpg", "frames/supplemental-c-last/sheet-004.jpg", "frames/supplemental-c-occlusion/sheet-000.jpg", "research/evidence/supplemental-c-typing-plan.toml", "research/evidence/supplemental-c-last-plan.toml", "research/evidence/supplemental-c-occlusion-plan.toml"]
+timing_status = "frame-confirmed onset and full-title occlusion; intermediate input sampled"
+notes = "689.133只有光标；689.167首个d；691.233仍为ドパミンデトックs，691.267上行完整；692.733换行；693.267下行首个h；695.167下行首次完整。中间0.1秒采样：689.3ど、689.6ドパ、689.8ドパミ、690.0ドパミン、690.3で、690.6でと、690.9デトッk、691.1デトック；691.6–691.7出现IME候选，691.8消失；693.3は、693.7初、694.0初は、694.3初はいし、694.6初配信、695.0初配信へ。695.5–695.9还有候选初配信変；695.933候选关闭；695.967人物遮住主体标题，此end指完整可读标题结束。其后左端ド偶尔从人物后露出（696–702秒采样），702.433人物放大后全遮，704.500场景切换。输入过程不是独立口播；中文动画后续按节奏处理，不翻译临时候选。"
+
+[[captions]]
+id = "c-s012"
+start = 784.700
+end = 790.867
+ja = ""
+zh = ""
+evidence = ["frames/supplemental-c-last/sheet-006.jpg", "frames/supplemental-c-last/sheet-007.jpg", "frames/supplemental-c-fades/sheet-002.jpg", "frames/supplemental-c-fades/sheet-003.jpg", "research/evidence/supplemental-c-last-plan.toml", "research/evidence/supplemental-c-fades-plan.toml"]
+timing_status = "frame-confirmed visible fade onset and page/end cuts"
+notes = "纯观众姓名名单，ja/zh特意为空，不造总标题，不逐个音译。784.667全黑，784.700可见很暗文字，随后淡入；787.667仍第一组，787.700切第二组；790.833仍第二组，790.867切致谢。姓名保留原画；未声称逐名字符校验。"
+
+[[captions]]
+id = "c-s013"
+start = 790.867
+end = 796.808
+ja = "Super Chat Thank You!"
+zh = "感谢大家的Super Chat！"
+evidence = ["frames/supplemental-c-fades/sheet-003.jpg", "frames/supplemental-c-fades/sheet-004.jpg", "frames/proof-c-thanks-detail", "research/evidence/supplemental-c-fades-plan.toml", "research/evidence/proof-c-boundary-commands.toml"]
+timing_status = "frame-confirmed onset; held to media EOF"
+notes = "790.833仍名单，790.867出现英文致谢与小人插图。最后可解码图帧796.733仍保留图案，未见淡出；end采用媒体总时长796.808。辅助中文，不替换英文原画。"
+
+[[captions]]
+id = "c-s014"
+start = 704.500
+end = 720.200
+ja = "平均視聴率"
+zh = "平均观看百分比"
+evidence = ["frames/supplemental-c-statistics-detail/000704.500.jpg", "frames/supplemental-c-statistics/sheet-000.jpg", "frames/supplemental-c-statistics/sheet-003.jpg", "frames/supplemental-c-statistics/sheet-004.jpg", "frames/supplemental-c-statistics/sheet-005.jpg", "frames/supplemental-c-statistics/sheet-006.jpg", "frames/supplemental-c-statistics-zoom", "research/evidence/supplemental-c-statistics-plan.toml", "research/evidence/supplemental-c-statistics-zoom-plan.toml", "research/evidence/proof-c-boundary-commands.toml"]
+timing_status = "frame-confirmed scene and zoom boundaries"
+notes = "对应原数值9.4%，数字保留。此范围是整个统计场景；应显示的区间为704.500–708.100、709.633–714.067、715.600–720.200，中间两次缩放使标签出框；717.933整体压暗，720.200场景切走。不是把9.4%修正成台词3%或6%。"
+
+[[captions]]
+id = "c-s015"
+start = 704.500
+end = 720.200
+ja = "この動画"
+zh = "本视频"
+evidence = ["frames/supplemental-c-statistics-detail/000704.500.jpg", "frames/supplemental-c-statistics", "frames/supplemental-c-statistics-zoom", "research/evidence/supplemental-c-statistics-plan.toml", "research/evidence/supplemental-c-statistics-zoom-plan.toml"]
+timing_status = "frame-confirmed scene and zoom boundaries"
+notes = "青色曲线图例；显示区间同c-s014，717.933以后压暗但左侧标签仍可见。"
+
+[[captions]]
+id = "c-s016"
+start = 704.500
+end = 715.600
+ja = "通常の維持率を利用できません"
+zh = "暂无通常留存率数据"
+evidence = ["frames/supplemental-c-statistics-detail/000704.500.jpg", "frames/supplemental-c-statistics/sheet-003.jpg", "frames/supplemental-c-statistics/sheet-004.jpg", "frames/supplemental-c-statistics-zoom", "research/evidence/supplemental-c-statistics-plan.toml", "research/evidence/supplemental-c-statistics-zoom-plan.toml"]
+timing_status = "frame-confirmed scene, zoom and foreground-occlusion boundaries"
+notes = "灰色图例；完整可读区间704.500–708.100、709.633–714.067。714.067–715.600缩放出框；715.600再现但中后部被人物遮住，只余片段至720.200。end记录转入持续遮挡，不要求把被遮部分补在人物上。"
+
+[[captions]]
+id = "c-s017"
+start = 704.500
+end = 715.600
+ja = "グラフガイドをご覧ください"
+zh = "查看图表指南"
+evidence = ["frames/supplemental-c-statistics-detail/000704.500.jpg", "frames/supplemental-c-statistics/sheet-003.jpg", "frames/supplemental-c-statistics/sheet-004.jpg", "frames/supplemental-c-statistics-zoom", "research/evidence/supplemental-c-statistics-plan.toml", "research/evidence/supplemental-c-statistics-zoom-plan.toml"]
+timing_status = "frame-confirmed scene, zoom and foreground-occlusion boundaries"
+notes = "完整可读区间同c-s016；715.600以后人物挡住大部，仅右端残片可见，720.200场景结束。辅助UI标签，优先级低于统计与台词。"
+
+[[captions]]
+id = "c-s018"
+start = 704.500
+end = 717.933
+ja = "81%の視聴者が0:30のマーク付近まで視聴を続けました。これは通常を上回っています。詳しくは、他の動画との比較をご覧ください。"
+zh = "81%的观众看到了0:30左右 高于通常水平\n详情请查看与其他视频的对比"
+evidence = ["frames/supplemental-c-statistics-footnote/000705.300.jpg", "frames/supplemental-c-statistics/sheet-000.jpg", "frames/supplemental-c-statistics/sheet-005.jpg", "frames/supplemental-c-statistics-zoom", "research/evidence/supplemental-c-statistics-plan.toml", "research/evidence/supplemental-c-statistics-zoom-plan.toml", "research/evidence/proof-c-boundary-commands.toml"]
+timing_status = "frame-confirmed scene boundaries; source dialogue intermittently covers text"
+notes = "705.300全句无遮挡可读。704.500出现时及其后大部分时段与底部日文口播重叠；708.100–709.633、714.067–715.600镜头放大时只露残片；715.600起人物挡中间；717.933进一步放大使底注出框。不在受遮挡时强行铺整段中文，不重复翻译动态图表百分比。"
+
+[[captions]]
+id = "c-s019"
+start = 717.933
+end = 720.200
+ja = "平均視聴時間"
+zh = "平均观看时长"
+evidence = ["frames/supplemental-c-statistics-top/000717.933.jpg", "frames/supplemental-c-statistics/sheet-005.jpg", "frames/supplemental-c-statistics/sheet-006.jpg", "research/evidence/supplemental-c-statistics-plan.toml", "research/evidence/proof-c-boundary-commands.toml"]
+timing_status = "frame-confirmed partial-label reveal and scene end"
+notes = "7:51的标签在704.500初始画面完全位于上沿外；717.933镜头变化后可辨平均視聴時間，但字形上部仍被画面裁掉。属于部分露出标签，设计可保留原画不强制补满中文；7:51始终保留原数值。"
+
+[[captions]]
+id = "c-s020"
+start = 725.933
+end = 729.467
+ja = "祝10万人\n重大告知"
+zh = "庆祝突破10万人\n重大公告"
+evidence = ["frames/supplemental-c-statistics/sheet-007.jpg", "frames/supplemental-c-statistics/sheet-008.jpg", "research/evidence/supplemental-c-statistics-plan.toml"]
+timing_status = "frame-confirmed"
+notes = "视频缩略图两个文字区，4:11为时长原数值；725.900无缩略图，725.933出现；729.433仍在，729.467消失。"
+
+[[captions]]
+id = "c-s021"
+start = 764.333
+end = 768.733
+ja = "どうなってはるー？"
+zh = "这是怎么了哈噜～？"
+evidence = ["frames/supplemental-c-description-first/000764.333.jpg", "frames/supplemental-c-description-detail/000765.000.jpg", "frames/supplemental-c-statistics/sheet-009.jpg", "frames/supplemental-c-statistics/sheet-010.jpg", "research/evidence/supplemental-c-statistics-plan.toml", "research/evidence/proof-c-boundary-commands.toml"]
+timing_status = "frame-confirmed"
+notes = "简介文字，保留してはる名字谐音语气；764.300无简介截图，764.333出现；768.700仍在，768.733消失。"
+
+[[captions]]
+id = "c-s022"
+start = 764.333
+end = 768.733
+ja = "追記：\nしてはるLINEスタンプこちらか…"
+zh = "补充：\nしてはるLINE贴图…"
+evidence = ["frames/supplemental-c-description-first/000764.333.jpg", "frames/supplemental-c-description-detail/000765.000.jpg", "frames/supplemental-c-statistics/sheet-009.jpg", "frames/supplemental-c-statistics/sheet-010.jpg", "research/evidence/supplemental-c-statistics-plan.toml", "research/evidence/proof-c-boundary-commands.toml"]
+timing_status = "frame-confirmed screenshot boundaries; sentence tail occluded"
+notes = "省略号是取证截断标记，不是原文；实际看清至こちらか，后方被人物挡住，不补最后假名或完整链接。中文只辅助可读的贴图入口信息，URL原貌保留。"
+
+[[captions]]
+id = "c-s023"
+start = 764.333
+end = 768.733
+ja = "チャンネル登録者数 12万人"
+zh = "订阅人数 12万人"
+evidence = ["frames/supplemental-c-description-first/000764.333.jpg", "frames/supplemental-c-statistics/sheet-009.jpg", "frames/supplemental-c-statistics/sheet-010.jpg", "research/evidence/supplemental-c-statistics-plan.toml", "research/evidence/proof-c-boundary-commands.toml"]
+timing_status = "frame-confirmed screenshot boundaries; foreground occlusion varies"
+notes = "764.333可读至12万人；随后人物会遮住万/人，按原画遮挡，不补不可见尾部。与前面10万人缩略图是不同时间的数据，不统一数值。旁边189,149回視聴为播放数，未另列辅助字幕；日期及链接尾部遮挡不补猜。"

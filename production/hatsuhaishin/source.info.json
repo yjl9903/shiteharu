@@ -1,0 +1,93 @@
+{
+  "id": "-JWRBhLtfaA",
+  "title": "同接1万を置き去りにした初配信、その裏側とは…",
+  "channel": "してはる ",
+  "channel_url": "https://www.youtube.com/channel/UCm9fknC7ObBFKCtEXN-6Hgg",
+  "webpage_url": "https://www.youtube.com/watch?v=-JWRBhLtfaA",
+  "upload_date": "20260630",
+  "duration": 797,
+  "description": "お久しぶりです、先日見つけていただいたVtuberです。\n皆様が盛り上げてくださったおかげで、大変良い経験となりました。\n\n最後のお名前は目視で観測しているので、誤字脱字、重複、抜け等ありましたら申し訳ありません。\nあったらありません、申し訳が。\n\n\n初配信本編はこちら↓\nhttps://www.youtube.com/watch?v=31na5EOFzXA&t=220s\n\nLINEスタンプはこちら↓\nhttps://store.line.me/stickershop/product/34528067/ja\n\nツイッターはこちら↓\nhttps://x.com/popico_pi\n\n公式まとめサイトはこちら↓\nhttps://shiteharu-matome.blog\nhttps://youtu.be/eJ1sZ5ryDtw\n\n\n------------------------------------------\n一部素材を使用させていただいております\nSE:OtoLogic 様\n\n#新人Vtuber #初配信",
+  "thumbnail": "https://i.ytimg.com/vi_webp/-JWRBhLtfaA/maxresdefault.webp",
+  "download": {
+    "date": "2026-10-18",
+    "yt_dlp_version": "2026.08.19",
+    "ffmpeg_version": "7.1.1",
+    "node_version": "24.15.0",
+    "selector": "bestvideo+bestaudio",
+    "format_id": "399+251",
+    "max_available_height": 1080,
+    "selected_formats": [
+      {
+        "format_id": "251",
+        "ext": "webm",
+        "width": null,
+        "height": null,
+        "fps": null,
+        "vcodec": "none",
+        "acodec": "opus",
+        "tbr": 141.194,
+        "filesize": 14062974,
+        "format_note": "medium",
+        "protocol": "https"
+      },
+      {
+        "format_id": "399",
+        "ext": "mp4",
+        "width": 1920,
+        "height": 1080,
+        "fps": 30,
+        "vcodec": "av01.0.08M.08",
+        "acodec": "none",
+        "tbr": 532.341,
+        "filesize": 53018928,
+        "format_note": "1080p",
+        "protocol": "https"
+      }
+    ],
+    "media": "../../downloads/同接1万を置き去りにした初配信、その裏側とは… [-JWRBhLtfaA].mkv",
+    "media_sha256": "f151e579db096acf34d715ad3f3e489d1771b2b6f58c4898aa3c315d8293b85d",
+    "media_bytes": 66985873,
+    "probe": {
+      "programs": [],
+      "stream_groups": [],
+      "streams": [
+        {
+          "index": 0,
+          "codec_name": "av1",
+          "codec_type": "video",
+          "width": 1920,
+          "height": 1080,
+          "avg_frame_rate": "30/1",
+          "time_base": "1/1000"
+        },
+        {
+          "index": 1,
+          "codec_name": "opus",
+          "codec_type": "audio",
+          "sample_rate": "48000",
+          "channels": 2,
+          "avg_frame_rate": "0/0",
+          "time_base": "1/1000"
+        }
+      ],
+      "format": {
+        "duration": "796.808000",
+        "size": "66985873"
+      }
+    },
+    "verification": {
+      "full_av_decode": "passed",
+      "date": "2026-10-18",
+      "video_time_base": "source",
+      "fps_mode": "passthrough"
+    },
+    "thumbnail_file": {
+      "path": "../../downloads/同接1万を置き去りにした初配信、その裏側とは… [-JWRBhLtfaA].webp",
+      "sha256": "51203aae39de22293e0ca32f553a7943e9759c09b746b03b95c11560f4c4ddfc"
+    },
+    "description_file": {
+      "path": "../../downloads/同接1万を置き去りにした初配信、その裏側とは… [-JWRBhLtfaA].description",
+      "sha256": "6113c9d45e719d2673c23008c62897fe3efde1aed8b4975f7f5bb2c0051b901f"
+    }
+  }
+}

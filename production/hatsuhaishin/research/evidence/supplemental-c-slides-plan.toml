@@ -1,0 +1,6 @@
+width = 720
+columns = 2
+groups_per_sheet = 4
+white_threshold = 220
+candidate_neighbors = 1
+windows = [{start=582.0,end=583.0},{start=627.0,end=628.0},{start=632.0,end=633.0},{start=645.0,end=646.0},{start=650.0,end=651.0},{start=784.0,end=785.0},{start=787.0,end=788.0},{start=790.0,end=791.0},{start=796.4,end=796.808}]

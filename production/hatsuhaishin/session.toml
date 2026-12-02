@@ -1,0 +1,63 @@
+rajio_version = "0.2.1"
+session_id = "20261018T161014-f27f2466"
+created_at = "2026-10-18T16:10:14.638Z"
+updated_at = "2026-10-18T17:30:56.150Z"
+current_stage = "done"
+
+[input]
+description = "description.md"
+media = "../../downloads/同接1万を置き去りにした初配信、その裏側とは… [-JWRBhLtfaA].mkv"
+media_sha256 = "f151e579db096acf34d715ad3f3e489d1771b2b6f58c4898aa3c315d8293b85d"
+
+[stages.audio]
+status = "done"
+started_at = "2026-10-18T16:10:14.644Z"
+metadata = "audio/metadata.json"
+audio = "audio/extracted.m4a"
+audio_size = 6958671
+audio_sha256 = "c44c27268afeaece398adf45cd53dcff4f7dedcf1fcb299c52a5ce2f7315ac31"
+duration = 796.808
+media_sha256 = "f151e579db096acf34d715ad3f3e489d1771b2b6f58c4898aa3c315d8293b85d"
+strategy = "single_file"
+completed_at = "2026-10-18T16:10:18.116Z"
+
+[stages.transcript_raw]
+status = "done"
+started_at = "2026-10-18T16:10:18.118Z"
+input_audio = "audio/extracted.m4a"
+checkpoints_dir = "transcript/raw/checkpoints"
+input_count = 1
+segments = "transcript/raw/segments.toml"
+segments_sha256 = "85eeab5254bb0f0a1034977ec13e3771cd972f6809fe0416dc92a283df388c70"
+completed_at = "2026-10-18T16:10:50.195Z"
+
+[stages.transcript_work]
+status = "committed"
+source_segments = "transcript/raw/segments.toml"
+segments = "transcript/work/segments.toml"
+started_at = "2026-10-18T16:10:50.235Z"
+segments_sha256 = "65ad8ea8389c6116963ee852899663fb00fe2f5304263a45df9dde09798262d1"
+committed_at = "2026-10-18T16:55:23.381Z"
+completed_at = "2026-10-18T16:55:23.381Z"
+
+[stages.translation_work]
+status = "committed"
+source_segments = "transcript/work/segments.toml"
+segments = "translation/work/segments.toml"
+started_at = "2026-10-18T16:55:23.386Z"
+segments_sha256 = "2260d4c4a4474c526c27f9d56609545c1f94a584707bba531edd44412ac22221"
+committed_at = "2026-10-18T17:30:56.105Z"
+completed_at = "2026-10-18T17:30:56.105Z"
+
+[stages.export]
+status = "done"
+started_at = "2026-10-18T17:30:56.141Z"
+ja_srt = "output/同接1万を置き去りにした初配信、その裏側とは….ja.srt"
+zh_srt = "output/同接1万を置き去りにした初配信、その裏側とは….zh.srt"
+bilingual_ass = "output/同接1万を置き去りにした初配信、その裏側とは….ja-zh.ass"
+completed_at = "2026-10-18T17:30:56.150Z"
+
+[transcription]
+provider = "elevenlabs"
+model = "scribe_v2"
+segmenter = "integrated"

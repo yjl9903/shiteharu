@@ -1,0 +1,374 @@
+version = 1
+
+[source]
+kind = "transcript"
+generated_at = "2026-10-18T16:16:33.140Z"
+
+[[segments]]
+id = "1-s1"
+start = 266.1
+end = 267.92
+speaker = "speaker_0"
+ja = "ので、ちょっと音量の方だけ"
+
+[[segments.words]]
+text = "の"
+start = 266.1
+end = 266.24
+speaker = "speaker_0"
+confidence = 0.9391674519602998
+type = "word"
+
+[[segments.words]]
+text = "で"
+start = 266.3
+end = 266.42
+speaker = "speaker_0"
+confidence = 0.9391674519602998
+type = "word"
+
+[[segments.words]]
+text = "、"
+start = 266.42
+end = 266.42
+speaker = "speaker_0"
+confidence = 0.9953899509881972
+type = "word"
+
+[[segments.words]]
+text = "ち"
+start = 266.56
+end = 266.58
+speaker = "speaker_0"
+confidence = 0.9999939203633587
+type = "word"
+
+[[segments.words]]
+text = "ょ"
+start = 266.58
+end = 266.64
+speaker = "speaker_0"
+confidence = 0.9999939203633587
+type = "word"
+
+[[segments.words]]
+text = "っ"
+start = 266.66
+end = 266.68
+speaker = "speaker_0"
+confidence = 0.9999939203633587
+type = "word"
+
+[[segments.words]]
+text = "と"
+start = 266.68
+end = 266.8
+speaker = "speaker_0"
+confidence = 0.9999939203633587
+type = "word"
+
+[[segments.words]]
+text = "音"
+start = 266.8
+end = 267.1
+speaker = "speaker_0"
+confidence = 0.9998019134130395
+type = "word"
+
+[[segments.words]]
+text = "量"
+start = 267.1
+end = 267.36
+speaker = "speaker_0"
+confidence = 0.9983731791344465
+type = "word"
+
+[[segments.words]]
+text = "の"
+start = 267.44
+end = 267.5
+speaker = "speaker_0"
+confidence = 0.9999991655356624
+type = "word"
+
+[[segments.words]]
+text = "方"
+start = 267.58
+end = 267.68
+speaker = "speaker_0"
+confidence = 0.9999991655356624
+type = "word"
+
+[[segments.words]]
+text = "だ"
+start = 267.68
+end = 267.9
+speaker = "speaker_0"
+confidence = 0.9812952114084226
+type = "word"
+
+[[segments.words]]
+text = "け"
+start = 267.9
+end = 267.92
+speaker = "speaker_0"
+confidence = 0.9812952114084226
+type = "word"
+
+[[segments]]
+id = "1-s2"
+start = 268.24
+end = 268.24
+speaker = "speaker_0"
+ja = "ね、"
+
+[[segments.words]]
+text = "ね"
+start = 268.24
+end = 268.24
+speaker = "speaker_0"
+confidence = 0.8522324916848262
+type = "word"
+
+[[segments.words]]
+text = "、"
+start = 268.24
+end = 268.24
+speaker = "speaker_0"
+confidence = 0.9996392836304936
+type = "word"
+
+[[segments]]
+id = "1-s3"
+start = 268.7
+end = 269.02
+speaker = "speaker_0"
+ja = "皆様に"
+
+[[segments.words]]
+text = "皆"
+start = 268.7
+end = 268.7
+speaker = "speaker_0"
+confidence = 0.9995796064340502
+type = "word"
+
+[[segments.words]]
+text = "様"
+start = 268.84
+end = 269
+speaker = "speaker_0"
+confidence = 0.9995796064340502
+type = "word"
+
+[[segments.words]]
+text = "に"
+start = 269
+end = 269.02
+speaker = "speaker_0"
+confidence = 0.9996097419410437
+type = "word"
+
+[[segments]]
+id = "1-s4"
+start = 269.68
+end = 270.44
+speaker = "speaker_0"
+ja = "ご協力いただく。"
+
+[[segments.words]]
+text = "ご"
+start = 269.68
+end = 269.84
+speaker = "speaker_0"
+confidence = 0.9996097419410437
+type = "word"
+
+[[segments.words]]
+text = "協"
+start = 269.84
+end = 270.04
+speaker = "speaker_0"
+confidence = 0.999958755287689
+type = "word"
+
+[[segments.words]]
+text = "力"
+start = 270.04
+end = 270.26
+speaker = "speaker_0"
+confidence = 0.999958755287689
+type = "word"
+
+[[segments.words]]
+text = "い"
+start = 270.26
+end = 270.36
+speaker = "speaker_0"
+confidence = 0.7339703443362291
+type = "word"
+
+[[segments.words]]
+text = "た"
+start = 270.38
+end = 270.42
+speaker = "speaker_0"
+confidence = 0.7339703443362291
+type = "word"
+
+[[segments.words]]
+text = "だ"
+start = 270.42
+end = 270.42
+speaker = "speaker_0"
+confidence = 0.7339703443362291
+type = "word"
+
+[[segments.words]]
+text = "く"
+start = 270.44
+end = 270.44
+speaker = "speaker_0"
+confidence = 0.7339703443362291
+type = "word"
+
+[[segments.words]]
+text = "。"
+start = 270.44
+end = 270.44
+speaker = "speaker_0"
+confidence = 0.7787962107006406
+type = "word"
+
+[[segments]]
+id = "1-s5"
+start = 272.92
+end = 273.52
+speaker = "speaker_0"
+ja = "まさか。"
+
+[[segments.words]]
+text = "ま"
+start = 272.92
+end = 273.06
+speaker = "speaker_0"
+confidence = 0.6875936388870003
+type = "word"
+
+[[segments.words]]
+text = "さ"
+start = 273.1
+end = 273.18
+speaker = "speaker_0"
+confidence = 0.6875936388870003
+type = "word"
+
+[[segments.words]]
+text = "か"
+start = 273.18
+end = 273.52
+speaker = "speaker_0"
+confidence = 0.9843974680463229
+type = "word"
+
+[[segments.words]]
+text = "。"
+start = 273.52
+end = 273.52
+speaker = "speaker_0"
+confidence = 0.9166912834837138
+type = "word"
+
+[[segments]]
+id = "1-s6"
+start = 276.22
+end = 276.56
+speaker = "speaker_0"
+ja = "どうか"
+
+[[segments.words]]
+text = "ど"
+start = 276.22
+end = 276.3
+speaker = "speaker_0"
+confidence = 0.5231930945133192
+type = "word"
+
+[[segments.words]]
+text = "う"
+start = 276.3
+end = 276.42
+speaker = "speaker_0"
+confidence = 0.5231930945133192
+type = "word"
+
+[[segments.words]]
+text = "か"
+start = 276.42
+end = 276.56
+speaker = "speaker_0"
+confidence = 0.5231930945133192
+type = "word"
+
+[[segments]]
+id = "1-s7"
+start = 277.26
+end = 278.38
+speaker = "speaker_0"
+ja = "音量設置の方。"
+
+[[segments.words]]
+text = "音"
+start = 277.26
+end = 277.52
+speaker = "speaker_0"
+confidence = 0.9157448092531849
+type = "word"
+
+[[segments.words]]
+text = "量"
+start = 277.52
+end = 277.66
+speaker = "speaker_0"
+confidence = 0.9973503410601209
+type = "word"
+
+[[segments.words]]
+text = "設"
+start = 277.66
+end = 277.84
+speaker = "speaker_0"
+confidence = 0.2836725938056074
+type = "word"
+
+[[segments.words]]
+text = "置"
+start = 277.98
+end = 278.08
+speaker = "speaker_0"
+confidence = 0.2836725938056074
+type = "word"
+
+[[segments.words]]
+text = "の"
+start = 278.08
+end = 278.16
+speaker = "speaker_0"
+confidence = 0.9999727018181879
+type = "word"
+
+[[segments.words]]
+text = "方"
+start = 278.16
+end = 278.38
+speaker = "speaker_0"
+confidence = 0.9999727018181879
+type = "word"
+
+[[segments.words]]
+text = "。"
+start = 278.38
+end = 278.38
+speaker = "speaker_0"
+confidence = 0.9960583268971305
+type = "word"

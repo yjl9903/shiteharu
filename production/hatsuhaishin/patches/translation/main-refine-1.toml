@@ -1,0 +1,40 @@
+created_by = "main"
+start = 0.0
+end = 796.808
+summary = "首稿导出后第一轮全片复读：澄清首播名词，去掉翻译腔，连贯发售段条件句"
+
+[[operations]]
+op = "edit"
+segment_id = "a062"
+zh = "一秒就结束的首次直播"
+reason = "首次直播间组合生硬；本句强调一秒结束的首播，后文仍准确讨论建直播间"
+
+[[operations]]
+op = "edit"
+segment_id = "a108"
+zh = "音质不好我已经知道了"
+reason = "压缩无信息的这件事，不改变已知音质问题"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s200"
+zh = "活着干嘛总要顾忌别人呢"
+reason = "修复干嘛活得总要的生硬语序，与前句还装什么呢连读"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s281"
+zh = "这次竟然——"
+reason = "保留惊喜揭晓前的停顿，消除居然居然的直译重复"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s292"
+zh = "所以趁6月买更划算哦"
+reason = "保持日期与优惠含义，改为口语表达"
+
+[[operations]]
+op = "edit"
+segment_id = "c008"
+zh = "要是有看中却还没下手的贴图"
+reason = "明确条件句，与后条建议7月前购买连读"

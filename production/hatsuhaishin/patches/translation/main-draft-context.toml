@@ -1,0 +1,22 @@
+created_by = "main"
+start = 280.0
+end = 796.808
+summary = "初稿上下文复核：不添加高人称谓，统一互动环节名称，避免把留存图中段比例说成终点比例"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s172"
+zh = "背后是不是有人相助？"
+reason = "原文誰か未指定高人身份，与幻灯片补充用语一致"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s205"
+zh = "接下来是和大家玩的互动小环节"
+reason = "与ミニ企画コーナー标题及术语表统一"
+
+[[operations]]
+op = "edit"
+segment_id = "c022"
+zh = "看看有多少人坚持下来了"
+reason = "耐久率并非明确到直播终点；之后3%取自中段曲线，不能擅加坚持到最后"

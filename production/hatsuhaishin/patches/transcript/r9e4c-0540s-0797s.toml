@@ -1,0 +1,913 @@
+created_by = "r9e4c"
+start = 540.0
+end = 796.808
+summary = "直播段按完整语义修复 ASR 碎片；旁白段依原画重建字幕单位；并发旁注另见 research/evidence/supplemental-c.toml"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s244"
+ja = "全部がぐるぐるになっています"
+[[operations]]
+op = "edit"
+segment_id = "1-s245"
+ja = "消えないです"
+[[operations]]
+op = "merge"
+source_ids = ["1-s246", "1-s247"]
+merged_id = "1-s246"
+ja = "ちょっとカクカク待ちに話すんですけど"
+reason = "無字幕の直播音声を clip-539000-581000 と照合し完整句化"
+[[operations]]
+op = "merge"
+source_ids = ["1-s248", "1-s249"]
+merged_id = "1-s248"
+ja = "ここの数字 気がつきました？"
+[[operations]]
+op = "edit"
+segment_id = "1-s250"
+ja = "これですね"
+[[operations]]
+op = "merge"
+source_ids = ["1-s251", "1-s252", "1-s253"]
+merged_id = "1-s251"
+ja = "心拍数となっております"
+[[operations]]
+op = "merge"
+source_ids = ["1-s254", "1-s255"]
+merged_id = "1-s254"
+ja = "してはる初配信を心拍数で\n表しておこうかなと思って"
+[[operations]]
+op = "merge"
+source_ids = ["1-s256", "1-s257"]
+merged_id = "1-s256"
+ja = "いつも心拍数が遅いので\n50とかになる時も全然あるんですけど"
+reason = "長い言い淀みを圧縮し心拍数の具体値を保持"
+[[operations]]
+op = "merge"
+source_ids = ["1-s258", "1-s259"]
+merged_id = "1-s258"
+ja = "ちょっと破裂してしまいます"
+[[operations]]
+op = "merge"
+source_ids = ["1-s260", "1-s261"]
+merged_id = "1-s260"
+ja = "これは成長型コンテンツなので"
+[[operations]]
+op = "edit"
+segment_id = "1-s262"
+ja = "これが3年後どうなるか\n見ものだと思いませんか？"
+[[operations]]
+op = "merge"
+source_ids = ["1-s263", "1-s264"]
+merged_id = "1-s263"
+ja = "私は50のまま配信に耐えたいですよ"
+[[operations]]
+op = "edit"
+segment_id = "1-s265"
+ja = "最後になるんですけど"
+[[operations]]
+op = "edit"
+segment_id = "1-s266"
+ja = "お知らせがございます"
+[[operations]]
+op = "delete"
+segment_id = "1-s267"
+[[operations]]
+op = "delete"
+segment_id = "1-s268"
+[[operations]]
+op = "delete"
+segment_id = "1-s269"
+[[operations]]
+op = "insert"
+segment_id = "c001"
+start = 587.188
+end = 588.4
+speaker = "speaker_0"
+ja = "やってみたいんですけど"
+[[operations]]
+op = "insert"
+segment_id = "c002"
+start = 588.45
+end = 590.828
+speaker = "speaker_0"
+ja = "ごめんなさい\nお知らせとは全く関係ないんですが"
+[[operations]]
+op = "merge"
+source_ids = ["1-s270", "1-s271"]
+merged_id = "1-s270"
+ja = "やってみたいことがあるんですが"
+[[operations]]
+op = "edit"
+segment_id = "1-s272"
+ja = "この心拍数ね"
+[[operations]]
+op = "edit"
+segment_id = "1-s274"
+ja = "緊張マネジメントをしたくて"
+[[operations]]
+op = "delete"
+segment_id = "1-s275"
+[[operations]]
+op = "delete"
+segment_id = "1-s276"
+[[operations]]
+op = "insert"
+segment_id = "c003"
+start = 601.488
+end = 603.75
+speaker = "speaker_0"
+ja = "一旦落ち着いてみていいですか？"
+[[operations]]
+op = "insert"
+segment_id = "c004"
+start = 603.8
+end = 606.188
+speaker = "speaker_0"
+ja = "どこまで下げられるか\nちょっとやってみたくて"
+[[operations]]
+op = "edit"
+segment_id = "1-s277"
+ja = "深呼吸をします"
+[[operations]]
+op = "merge"
+source_ids = ["1-s278", "1-s279"]
+merged_id = "1-s278"
+ja = "私にかかればこんなもんですよ"
+[[operations]]
+op = "edit"
+segment_id = "1-s280"
+ja = "ということでお知らせです"
+[[operations]]
+op = "merge"
+source_ids = ["1-s281", "1-s282"]
+merged_id = "1-s281"
+ja = "この度 なんとなんと"
+[[operations]]
+op = "edit"
+segment_id = "1-s283"
+ja = "してはるのLINEスタンプを発売いたします"
+[[operations]]
+op = "merge"
+source_ids = ["1-s284", "1-s285", "1-s286"]
+merged_id = "1-s284"
+ja = "全32種 250円となっております"
+[[operations]]
+op = "edit"
+segment_id = "1-s287"
+ja = "全部描き下ろしましたのでね"
+[[operations]]
+op = "edit"
+segment_id = "1-s288"
+ja = "いっぱい描いたので"
+[[operations]]
+op = "merge"
+source_ids = ["1-s289", "1-s290"]
+merged_id = "1-s289"
+ja = "ぜひいっぱい使ってくださると嬉しいです"
+[[operations]]
+op = "edit"
+segment_id = "1-s291"
+ja = "なんとLINEスタンプ 7月から値上げをします"
+[[operations]]
+op = "merge"
+source_ids = ["1-s292", "1-s293"]
+merged_id = "1-s292"
+ja = "6月中にご購入いただいた方がお得ですよ"
+[[operations]]
+op = "edit"
+segment_id = "1-s294"
+ja = "ということをここで言わせていただきます"
+
+[[operations]]
+op = "delete"
+segment_id = "1-s295"
+[[operations]]
+op = "delete"
+segment_id = "1-s296"
+[[operations]]
+op = "delete"
+segment_id = "1-s297"
+[[operations]]
+op = "delete"
+segment_id = "1-s298"
+[[operations]]
+op = "delete"
+segment_id = "1-s299"
+[[operations]]
+op = "delete"
+segment_id = "1-s300"
+[[operations]]
+op = "delete"
+segment_id = "1-s301"
+[[operations]]
+op = "delete"
+segment_id = "1-s302"
+[[operations]]
+op = "delete"
+segment_id = "1-s303"
+[[operations]]
+op = "delete"
+segment_id = "1-s304"
+[[operations]]
+op = "delete"
+segment_id = "1-s305"
+[[operations]]
+op = "delete"
+segment_id = "1-s306"
+[[operations]]
+op = "delete"
+segment_id = "1-s307"
+[[operations]]
+op = "delete"
+segment_id = "1-s308"
+[[operations]]
+op = "delete"
+segment_id = "1-s309"
+[[operations]]
+op = "delete"
+segment_id = "1-s310"
+[[operations]]
+op = "delete"
+segment_id = "1-s311"
+[[operations]]
+op = "delete"
+segment_id = "1-s312"
+[[operations]]
+op = "delete"
+segment_id = "1-s313"
+[[operations]]
+op = "delete"
+segment_id = "1-s314"
+[[operations]]
+op = "delete"
+segment_id = "1-s315"
+[[operations]]
+op = "delete"
+segment_id = "1-s316"
+[[operations]]
+op = "delete"
+segment_id = "1-s317"
+[[operations]]
+op = "delete"
+segment_id = "1-s318"
+[[operations]]
+op = "delete"
+segment_id = "1-s319"
+[[operations]]
+op = "delete"
+segment_id = "1-s320"
+[[operations]]
+op = "delete"
+segment_id = "1-s321"
+[[operations]]
+op = "delete"
+segment_id = "1-s322"
+[[operations]]
+op = "delete"
+segment_id = "1-s323"
+[[operations]]
+op = "delete"
+segment_id = "1-s324"
+[[operations]]
+op = "delete"
+segment_id = "1-s325"
+[[operations]]
+op = "delete"
+segment_id = "1-s326"
+[[operations]]
+op = "delete"
+segment_id = "1-s327"
+[[operations]]
+op = "delete"
+segment_id = "1-s328"
+[[operations]]
+op = "delete"
+segment_id = "1-s329"
+[[operations]]
+op = "delete"
+segment_id = "1-s330"
+[[operations]]
+op = "delete"
+segment_id = "1-s331"
+[[operations]]
+op = "delete"
+segment_id = "1-s332"
+[[operations]]
+op = "delete"
+segment_id = "1-s333"
+[[operations]]
+op = "delete"
+segment_id = "1-s334"
+[[operations]]
+op = "delete"
+segment_id = "1-s335"
+[[operations]]
+op = "delete"
+segment_id = "1-s336"
+[[operations]]
+op = "delete"
+segment_id = "1-s337"
+[[operations]]
+op = "delete"
+segment_id = "1-s338"
+[[operations]]
+op = "delete"
+segment_id = "1-s339"
+[[operations]]
+op = "delete"
+segment_id = "1-s340"
+[[operations]]
+op = "delete"
+segment_id = "1-s341"
+[[operations]]
+op = "delete"
+segment_id = "1-s342"
+[[operations]]
+op = "delete"
+segment_id = "1-s343"
+[[operations]]
+op = "delete"
+segment_id = "1-s344"
+[[operations]]
+op = "delete"
+segment_id = "1-s345"
+
+[[operations]]
+op = "insert"
+segment_id = "c005"
+start = 659.033
+end = 660.1
+speaker = "speaker_0"
+ja = "ということでみなさま"
+[[operations]]
+op = "insert"
+segment_id = "c006"
+start = 660.1
+end = 662.233
+speaker = "speaker_0"
+ja = "LINEスタンプを発売いたします！"
+[[operations]]
+op = "edit"
+segment_id = "c006"
+skip_checks = [{code="subtitle_gap_too_short", reason="原画は660.100で前の字幕から直接切替 相隣フレーム確認"}]
+[[operations]]
+op = "insert"
+segment_id = "c007"
+start = 662.233
+end = 665.3
+speaker = "speaker_0"
+ja = "なんとこのLINEスタンプ\n7月から値上げとなりますので"
+[[operations]]
+op = "edit"
+segment_id = "c007"
+skip_checks = [{code="subtitle_gap_too_short", reason="原画662.233の直接切替を保持"}]
+[[operations]]
+op = "insert"
+segment_id = "c008"
+start = 665.3
+end = 668.267
+speaker = "speaker_0"
+ja = "買おうかなーと思っていた\n気になるスタンプがある方は"
+[[operations]]
+op = "edit"
+segment_id = "c008"
+skip_checks = [{code="subtitle_gap_too_short", reason="原画665.300の直接切替を保持"}]
+[[operations]]
+op = "insert"
+segment_id = "c009"
+start = 668.267
+end = 671.567
+speaker = "speaker_0"
+ja = "7月になる前に買っておくことを\nおすすめいたします"
+[[operations]]
+op = "edit"
+segment_id = "c009"
+skip_checks = [{code="subtitle_gap_too_short", reason="原画668.267の直接切替を保持"}]
+[[operations]]
+op = "insert"
+segment_id = "c010"
+start = 672.128
+end = 676.488
+speaker = "speaker_0"
+ja = "じゃあ皆様 またお会いしましょう\nありがとうございました"
+reason = "直播に戻り無字幕 語義単位を復元"
+[[operations]]
+op = "insert"
+segment_id = "c011"
+start = 678.088
+end = 679.548
+speaker = "speaker_0"
+ja = "お水が飲みたいです"
+[[operations]]
+op = "insert"
+segment_id = "c012"
+start = 680.588
+end = 681.533
+speaker = "speaker_0"
+ja = "バイバイ"
+[[operations]]
+op = "insert"
+segment_id = "c013"
+start = 681.533
+end = 683.167
+speaker = "speaker_0"
+ja = "そして配信が終わります"
+[[operations]]
+op = "edit"
+segment_id = "c013"
+skip_checks = [{code="subtitle_gap_too_short", reason="681.533で画面旁白字幕が出現 前の直播別れと連続"}]
+[[operations]]
+op = "insert"
+segment_id = "c014"
+start = 683.167
+end = 684.3
+speaker = "speaker_0"
+ja = "終わるということは"
+[[operations]]
+op = "edit"
+segment_id = "c014"
+skip_checks = [{code="subtitle_gap_too_short", reason="原画683.167の直接切替を保持"}]
+[[operations]]
+op = "insert"
+segment_id = "c015"
+start = 684.3
+end = 686.067
+speaker = "speaker_0"
+ja = "何かが始まるということです"
+[[operations]]
+op = "edit"
+segment_id = "c015"
+skip_checks = [{code="subtitle_gap_too_short", reason="原画684.300の直接切替を保持"}]
+[[operations]]
+op = "insert"
+segment_id = "c016"
+start = 692.167
+end = 692.567
+speaker = "speaker_0"
+ja = "そう"
+[[operations]]
+op = "insert"
+segment_id = "c017"
+start = 692.567
+end = 695.967
+speaker = "speaker_0"
+ja = "ドパミンデトックス初配信編ですね"
+[[operations]]
+op = "edit"
+segment_id = "c017"
+skip_checks = [{code="subtitle_gap_too_short", reason="原画692.567の直接切替を保持"}]
+[[operations]]
+op = "insert"
+segment_id = "c018"
+start = 695.967
+end = 697.267
+speaker = "speaker_0"
+ja = "今回はこの画面のまま"
+[[operations]]
+op = "edit"
+segment_id = "c018"
+skip_checks = [{code="subtitle_gap_too_short", reason="原画の字幕直接切替"}]
+[[operations]]
+op = "insert"
+segment_id = "c019"
+start = 697.267
+end = 698.367
+speaker = "speaker_0"
+ja = "1時間"
+[[operations]]
+op = "edit"
+segment_id = "c019"
+skip_checks = [{code="subtitle_gap_too_short", reason="原画697.267で大字1時間に切替"}]
+[[operations]]
+op = "insert"
+segment_id = "c020"
+start = 698.367
+end = 700.233
+speaker = "speaker_0"
+ja = "みなさまには耐久していただきました"
+[[operations]]
+op = "edit"
+segment_id = "c020"
+skip_checks = [{code="subtitle_gap_too_short", reason="原画698.367の直接切替を保持"}]
+[[operations]]
+op = "insert"
+segment_id = "c021"
+start = 700.233
+end = 702.433
+speaker = "speaker_0"
+ja = "この動画を見てくださった皆様だけに"
+[[operations]]
+op = "edit"
+segment_id = "c021"
+skip_checks = [{code="subtitle_gap_too_short", reason="原画700.233の直接切替を保持"}]
+[[operations]]
+op = "insert"
+segment_id = "c022"
+start = 702.433
+end = 704.5
+speaker = "speaker_0"
+ja = "耐久率をお見せいたしましょう"
+[[operations]]
+op = "edit"
+segment_id = "c022"
+skip_checks = [{code="subtitle_gap_too_short", reason="原画702.433の直接切替を保持"}]
+[[operations]]
+op = "insert"
+segment_id = "c023"
+start = 704.5
+end = 705.233
+speaker = "speaker_0"
+ja = "ジャジャン！"
+[[operations]]
+op = "edit"
+segment_id = "c023"
+skip_checks = [{code="subtitle_gap_too_short", reason="原画704.500の図表切替と同期"}]
+[[operations]]
+op = "insert"
+segment_id = "c024"
+start = 705.633
+end = 708.167
+speaker = "speaker_0"
+ja = "終わりの見えない時間を耐え抜いた視聴者"
+[[operations]]
+op = "insert"
+segment_id = "c025"
+start = 708.167
+end = 709.533
+speaker = "speaker_0"
+ja = "なんと3%"
+[[operations]]
+op = "edit"
+segment_id = "c025"
+skip_checks = [{code="subtitle_gap_too_short", reason="原画708.167で3%を大字強調"}]
+[[operations]]
+op = "insert"
+segment_id = "c026"
+start = 709.533
+end = 712.167
+speaker = "speaker_0"
+ja = "そしてネタバレを求めて\nシークバーに乗って飛んできた"
+[[operations]]
+op = "edit"
+segment_id = "c026"
+skip_checks = [{code="subtitle_gap_too_short", reason="原画709.533の直接切替を保持"}]
+[[operations]]
+op = "insert"
+segment_id = "c027"
+start = 712.167
+end = 714.067
+speaker = "speaker_0"
+ja = "現役ドパミン中毒者"
+[[operations]]
+op = "edit"
+segment_id = "c027"
+skip_checks = [{code="subtitle_gap_too_short", reason="原画712.167の直接切替を保持"}]
+[[operations]]
+op = "insert"
+segment_id = "c028"
+start = 714.067
+end = 715.6
+speaker = "speaker_0"
+ja = "6%！"
+[[operations]]
+op = "edit"
+segment_id = "c028"
+skip_checks = [{code="subtitle_gap_too_short", reason="原画714.067で大字6%"}]
+[[operations]]
+op = "insert"
+segment_id = "c029"
+start = 715.6
+end = 717.933
+speaker = "speaker_0"
+ja = "6%の皆さ〜ん！"
+[[operations]]
+op = "edit"
+segment_id = "c029"
+skip_checks = [{code="subtitle_gap_too_short", reason="原画715.600の直接切替を保持"}]
+[[operations]]
+op = "insert"
+segment_id = "c030"
+start = 717.933
+end = 720.2
+speaker = "speaker_0"
+ja = "ば〜れてますよ〜！"
+[[operations]]
+op = "edit"
+segment_id = "c030"
+skip_checks = [{code="subtitle_gap_too_short", reason="原画717.933の暗転字幕切替"}]
+[[operations]]
+op = "insert"
+segment_id = "c031"
+start = 720.2
+end = 722.067
+speaker = "speaker_0"
+ja = "そして完全配信終了"
+[[operations]]
+op = "edit"
+segment_id = "c031"
+skip_checks = [{code="subtitle_gap_too_short", reason="原画720.200の直接切替を保持"}]
+[[operations]]
+op = "insert"
+segment_id = "c032"
+start = 722.067
+end = 724.233
+speaker = "speaker_0"
+ja = "私がどうなったかと申しますと"
+[[operations]]
+op = "edit"
+segment_id = "c032"
+skip_checks = [{code="subtitle_gap_too_short", reason="原画722.067の直接切替を保持"}]
+[[operations]]
+op = "insert"
+segment_id = "c033"
+start = 724.233
+end = 725.933
+speaker = "speaker_0"
+ja = "これですね〜"
+[[operations]]
+op = "edit"
+segment_id = "c033"
+skip_checks = [{code="subtitle_gap_too_short", reason="原画724.233の倒れたイラストへの切替"}]
+[[operations]]
+op = "insert"
+segment_id = "c034"
+start = 725.933
+end = 728.667
+speaker = "speaker_0"
+ja = "「10万人の瞬間を見逃した時のしてはる」"
+[[operations]]
+op = "edit"
+segment_id = "c034"
+skip_checks = [{code="subtitle_gap_too_short", reason="原画725.933の過去動画サムネイルと字幕の切替"}]
+[[operations]]
+op = "insert"
+segment_id = "c035"
+start = 728.667
+end = 729.467
+speaker = "speaker_0"
+ja = "なんですけども"
+[[operations]]
+op = "edit"
+segment_id = "c035"
+skip_checks = [{code="subtitle_gap_too_short", reason="原画728.667の直接切替を保持"}]
+[[operations]]
+op = "insert"
+segment_id = "c036"
+start = 729.467
+end = 732.967
+speaker = "speaker_0"
+ja = "まさかこの絵を\n使い回すことになるとは思いませんでした"
+[[operations]]
+op = "edit"
+segment_id = "c036"
+skip_checks = [{code="subtitle_gap_too_short", reason="原画729.467の直接切替を保持"}]
+[[operations]]
+op = "insert"
+segment_id = "c037"
+start = 732.967
+end = 733.767
+speaker = "speaker_0"
+ja = "いやはや"
+[[operations]]
+op = "edit"
+segment_id = "c037"
+skip_checks = [{code="subtitle_gap_too_short", reason="原画732.967の直接切替を保持"}]
+[[operations]]
+op = "insert"
+segment_id = "c038"
+start = 733.767
+end = 736.167
+speaker = "speaker_0"
+ja = "使用回数が増えたことで単価が下がって"
+[[operations]]
+op = "edit"
+segment_id = "c038"
+skip_checks = [{code="subtitle_gap_too_short", reason="原画733.767の直接切替を保持"}]
+[[operations]]
+op = "insert"
+segment_id = "c039"
+start = 736.167
+end = 738.267
+speaker = "speaker_0"
+ja = "ラッキーリサイクルですねぇ"
+[[operations]]
+op = "edit"
+segment_id = "c039"
+skip_checks = [{code="subtitle_gap_too_short", reason="原画736.167の虹色演出への切替"}]
+[[operations]]
+op = "insert"
+segment_id = "c040"
+start = 738.267
+end = 739.5
+speaker = "speaker_0"
+ja = "いかがでしたかみなさん"
+[[operations]]
+op = "edit"
+segment_id = "c040"
+skip_checks = [{code="subtitle_gap_too_short", reason="原画738.267の直接切替を保持"}]
+[[operations]]
+op = "insert"
+segment_id = "c041"
+start = 739.5
+end = 741.5
+speaker = "speaker_0"
+ja = "動画のしてはると配信のしてはる"
+[[operations]]
+op = "edit"
+segment_id = "c041"
+skip_checks = [{code="subtitle_gap_too_short", reason="原画739.500の直接切替を保持"}]
+[[operations]]
+op = "insert"
+segment_id = "c042"
+start = 741.5
+end = 742.5
+speaker = "speaker_0"
+ja = "編集の偉大さを"
+[[operations]]
+op = "edit"
+segment_id = "c042"
+skip_checks = [{code="subtitle_gap_too_short", reason="原画741.500で大字強調"}]
+[[operations]]
+op = "insert"
+segment_id = "c043"
+start = 742.5
+end = 744.633
+speaker = "speaker_0"
+ja = "感じていただけたのではないでしょうか"
+[[operations]]
+op = "edit"
+segment_id = "c043"
+skip_checks = [{code="subtitle_gap_too_short", reason="原画742.500の直接切替を保持"}]
+[[operations]]
+op = "insert"
+segment_id = "c044"
+start = 744.633
+end = 747.733
+speaker = "speaker_0"
+ja = "また遠くないうちに\n配信を試みようと思っています"
+[[operations]]
+op = "edit"
+segment_id = "c044"
+skip_checks = [{code="subtitle_gap_too_short", reason="原画744.633の直接切替を保持"}]
+[[operations]]
+op = "insert"
+segment_id = "c045"
+start = 747.733
+end = 751.533
+speaker = "speaker_0"
+ja = "ただ動画を中心に活動する方針には\nおそらく変わりないので"
+[[operations]]
+op = "edit"
+segment_id = "c045"
+skip_checks = [{code="subtitle_gap_too_short", reason="原画747.733の直接切替を保持"}]
+[[operations]]
+op = "insert"
+segment_id = "c046"
+start = 751.533
+end = 752.933
+speaker = "speaker_0"
+ja = "ご安心くださいね"
+[[operations]]
+op = "edit"
+segment_id = "c046"
+skip_checks = [{code="subtitle_gap_too_short", reason="原画751.533の直接切替を保持"}]
+[[operations]]
+op = "insert"
+segment_id = "c047"
+start = 752.933
+end = 754.7
+speaker = "speaker_0"
+ja = "これからも私はやりたいように"
+[[operations]]
+op = "edit"
+segment_id = "c047"
+skip_checks = [{code="subtitle_gap_too_short", reason="原画752.933の直接切替を保持"}]
+[[operations]]
+op = "insert"
+segment_id = "c048"
+start = 754.7
+end = 756.967
+speaker = "speaker_0"
+ja = "作りたい動画を楽しく作っていきます"
+[[operations]]
+op = "edit"
+segment_id = "c048"
+skip_checks = [{code="subtitle_gap_too_short", reason="原画754.700の直接切替を保持"}]
+[[operations]]
+op = "insert"
+segment_id = "c049"
+start = 756.967
+end = 758.767
+speaker = "speaker_0"
+ja = "またいつかの振り返り配信まで"
+[[operations]]
+op = "edit"
+segment_id = "c049"
+skip_checks = [{code="subtitle_gap_too_short", reason="原画756.967の直接切替を保持"}]
+[[operations]]
+op = "insert"
+segment_id = "c050"
+start = 758.767
+end = 761.0
+speaker = "speaker_0"
+ja = "この配信は奥の奥の奥底に"
+[[operations]]
+op = "edit"
+segment_id = "c050"
+skip_checks = [{code="subtitle_gap_too_short", reason="原画758.767の暗背景への切替"}]
+[[operations]]
+op = "insert"
+segment_id = "c051"
+start = 761.0
+end = 762.933
+speaker = "speaker_0"
+ja = "封印しておきましょうね"
+[[operations]]
+op = "edit"
+segment_id = "c051"
+skip_checks = [{code="subtitle_gap_too_short", reason="原画761.000の直接切替を保持"}]
+[[operations]]
+op = "insert"
+segment_id = "c052"
+start = 762.933
+end = 764.333
+speaker = "speaker_0"
+ja = "アーカイブは残してあるので"
+[[operations]]
+op = "edit"
+segment_id = "c052"
+skip_checks = [{code="subtitle_gap_too_short", reason="原画762.933の直接切替を保持"}]
+[[operations]]
+op = "insert"
+segment_id = "c053"
+start = 764.333
+end = 766.267
+speaker = "speaker_0"
+ja = "概要欄にペチッと貼っておきます"
+[[operations]]
+op = "edit"
+segment_id = "c053"
+skip_checks = [{code="subtitle_gap_too_short", reason="原画764.333の直接切替を保持"}]
+[[operations]]
+op = "insert"
+segment_id = "c054"
+start = 766.267
+end = 768.733
+speaker = "speaker_0"
+ja = "本編気になる方は覗いてみてください"
+[[operations]]
+op = "edit"
+segment_id = "c054"
+skip_checks = [{code="subtitle_gap_too_short", reason="原画766.267の直接切替を保持"}]
+[[operations]]
+op = "insert"
+segment_id = "c055"
+start = 768.733
+end = 769.933
+speaker = "speaker_0"
+ja = "それでは！"
+[[operations]]
+op = "edit"
+segment_id = "c055"
+skip_checks = [{code="subtitle_gap_too_short", reason="原画768.733の別れの大字字幕"}]
+[[operations]]
+op = "insert"
+segment_id = "c056"
+start = 775.9
+end = 777.967
+speaker = "speaker_0"
+ja = "な〜んちゃって！"
+[[operations]]
+op = "insert"
+segment_id = "c057"
+start = 777.967
+end = 779.667
+speaker = "speaker_0"
+ja = "ここまで全部仕込みですよ"
+[[operations]]
+op = "edit"
+segment_id = "c057"
+skip_checks = [{code="subtitle_gap_too_short", reason="原画777.967の直接切替を保持"}]
+[[operations]]
+op = "insert"
+segment_id = "c058"
+start = 779.667
+end = 781.4
+speaker = "speaker_0"
+ja = "ここまで全てが想定内"
+[[operations]]
+op = "edit"
+segment_id = "c058"
+skip_checks = [{code="subtitle_gap_too_short", reason="原画779.667の直接切替を保持"}]
+[[operations]]
+op = "insert"
+segment_id = "c059"
+start = 781.4
+end = 783.233
+speaker = "speaker_0"
+ja = "かつここまで全てがテンプレで"
+[[operations]]
+op = "edit"
+segment_id = "c059"
+skip_checks = [{code="subtitle_gap_too_short", reason="原画781.400から逐字露出し783.233で黒に切れる未完句を保持"}]

@@ -1,0 +1,2997 @@
+version = 1
+
+[source]
+kind = "translation"
+generated_at = "2026-10-18T16:55:23.384Z"
+
+[[segments]]
+id = "a001"
+start = 0
+end = 0.8
+speaker = "speaker_0"
+ja = "初配信"
+zh = "首次直播"
+
+[[segments]]
+id = "a002"
+start = 0.8
+end = 1.9
+speaker = "speaker_0"
+ja = "日本のトレンド"
+zh = "登上日本热搜"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "opening-edges sheet000：0.800硬切至趋势卡，保留镜头同步"
+
+[[segments]]
+id = "a003"
+start = 1.9
+end = 3.033
+speaker = "speaker_0"
+ja = "1秒で終了"
+zh = "一秒就结束"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "opening-edges sheet000：1.900新卡即完整出现，语音摘要随卡切换"
+
+[[segments]]
+id = "a004"
+start = 3.033
+end = 4.4
+speaker = "speaker_0"
+ja = "ゲームで大盛り上がり"
+zh = "游戏环节嗨翻全场"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "opening-edges sheet000：3.033视频卡硬切出现"
+
+[[segments]]
+id = "a005"
+start = 4.4
+end = 6.167
+speaker = "speaker_0"
+ja = "最大同接1.5万人"
+zh = "最高同时在线1.5万人"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "opening-edges sheet001：4.400切入排行榜，保持源卡片节奏"
+
+[[segments.skip_checks]]
+code = "ja_common_punctuation"
+reason = "1.5的小数点不可删；与原画1.1万纠正分别保留"
+
+[[segments.skip_checks]]
+code = "zh_common_punctuation"
+reason = "1.5为语音数值的小数点，不是句号；不能误成15万人"
+
+[[segments]]
+id = "a006"
+start = 6.167
+end = 7.633
+speaker = "speaker_0"
+ja = "Yahooニュースまとめ"
+zh = "雅虎新闻摘要"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "opening-edges sheet001：6.167新闻截图替换排行榜"
+
+[[segments]]
+id = "a007"
+start = 7.633
+end = 9.9
+speaker = "speaker_0"
+ja = "同接1万人超えのカオスクイズ"
+zh = "上万观众围观的混乱问答"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "opening-edges sheet002：7.633摘要卡出现，语音读标题重点"
+
+[[segments]]
+id = "a008"
+start = 10.12
+end = 12.42
+speaker = "speaker_0"
+ja = "同接1万人超えのカオスクイズ？"
+zh = "上万观众围观的混乱问答？"
+
+[[segments]]
+id = "a009"
+start = 13
+end = 17.06
+speaker = "speaker_0"
+ja = "視聴者にXで「#初配信してはる」を\nつけて回答を促す"
+zh = "邀请观众在X上带话题\n#初配信してはる 回答问题"
+
+[[segments]]
+id = "a010"
+start = 17.06
+end = 18.82
+speaker = "speaker_0"
+ja = "「何してはる？」クイズが大ウケし"
+zh = "「在干嘛哈噜？」问答大受好评"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "原文同一句连续朗读，保留引文语义切点，画面无空隙"
+
+[[segments]]
+id = "a011"
+start = 18.9
+end = 21.8
+speaker = "speaker_0"
+ja = "同時視聴者数はピークで1万人を超えました"
+zh = "同时在线观众最高超过一万人"
+
+[[segments]]
+id = "a012"
+start = 22.58
+end = 24.26
+speaker = "speaker_0"
+ja = "知らないクイズの話してる"
+zh = "这问答游戏我怎么不知道"
+
+[[segments]]
+id = "a013"
+start = 27.067
+end = 28.433
+speaker = "speaker_0"
+ja = "ばんわんこ～"
+zh = "汪上好～"
+
+[[segments]]
+id = "a014"
+start = 28.433
+end = 29
+speaker = "speaker_0"
+ja = "先日"
+zh = "前几天"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "boundaries sheet002：28.433原画切字，保持独立强调"
+
+[[segments]]
+id = "a015"
+start = 29
+end = 29.5
+speaker = "speaker_0"
+ja = "初配信に"
+zh = "首次直播时"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "boundaries sheet002：29.000原画切字"
+
+[[segments]]
+id = "a016"
+start = 29.5
+end = 30.4
+speaker = "speaker_0"
+ja = "来てくださった"
+zh = "来捧场的"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "boundaries sheet002：29.500原画切字"
+
+[[segments]]
+id = "a017"
+start = 30.4
+end = 32.267
+speaker = "speaker_0"
+ja = "みなさーーん！"
+zh = "大家——！"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "boundaries sheet002：30.400随观众统计图切入"
+
+[[segments]]
+id = "a018"
+start = 32.267
+end = 33.9
+speaker = "speaker_0"
+ja = "なにしてはる～"
+zh = "都在干嘛哈噜～"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "boundaries sheet002：32.267切回并更换问候"
+
+[[segments]]
+id = "a019"
+start = 33.9
+end = 35.233
+speaker = "speaker_0"
+ja = "どうも新人動画投稿者"
+zh = "我是新人视频创作者"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "boundaries sheet003：33.900原画切字"
+
+[[segments]]
+id = "a020"
+start = 35.233
+end = 38.1
+speaker = "speaker_0"
+ja = "そしてこんなはずじゃなかった\n初配信を終えたVTuber"
+zh = "也是刚结束了意外连连的\n首次直播的VTuber"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "boundaries sheet003：35.233黑底双行整句出现"
+
+[[segments]]
+id = "a021"
+start = 38.1
+end = 40.2
+speaker = "speaker_0"
+ja = "してはると申しまーす"
+zh = "してはる～"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "boundaries sheet003：38.100恢复白底，自报姓名"
+
+[[segments]]
+id = "a022"
+start = 40.2
+end = 41.1
+speaker = "speaker_0"
+ja = "あの～"
+zh = "那个～"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "boundaries sheet003：40.200原画另列停顿"
+
+[[segments]]
+id = "a023"
+start = 41.1
+end = 42.133
+speaker = "speaker_0"
+ja = "言い訳を！"
+zh = "让我狡辩一下！"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "boundaries sheet003：41.100强调字切换"
+
+[[segments]]
+id = "a024"
+start = 42.133
+end = 43.933
+speaker = "speaker_0"
+ja = "させてもらってもいいでしょうか"
+zh = "可以给我这个机会吗"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "boundaries sheet003：42.133原画连续切字"
+
+[[segments]]
+id = "a025"
+start = 43.933
+end = 44.8
+speaker = "speaker_0"
+ja = "言い訳を！"
+zh = "让我狡辩一下！"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "boundaries sheet004：43.933重复强调，不能与前次合并"
+
+[[segments]]
+id = "a026"
+start = 44.8
+end = 46.767
+speaker = "speaker_0"
+ja = "まず鉄は熱いうちに打てというのに"
+zh = "都说打铁要趁热"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "boundaries sheet004：44.800原画连续切字"
+
+[[segments]]
+id = "a027"
+start = 46.767
+end = 49.4
+speaker = "speaker_0"
+ja = "今回なぜこの動画を出すのが遅れたのか！"
+zh = "那这期视频为什么拖到现在才发！"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "boundaries sheet004：46.767截图与叙述字幕同时出现"
+
+[[segments]]
+id = "a028"
+start = 49.4
+end = 51.133
+speaker = "speaker_0"
+ja = "なぜだと思いますか？"
+zh = "大家猜猜为什么？"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "boundaries sheet004与detail sheet000：原画连续切字"
+
+[[segments]]
+id = "a029"
+start = 51.133
+end = 51.567
+speaker = "speaker_0"
+ja = "そう！"
+zh = "对！"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "detail sheet000：51.133至51.533连续可见，为独立短促回应"
+
+[[segments]]
+id = "a030"
+start = 51.567
+end = 52.7
+speaker = "speaker_0"
+ja = "その通りです！"
+zh = "就是这样！"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "detail sheet000与boundaries sheet005：原画连续切字"
+
+[[segments]]
+id = "a031"
+start = 52.7
+end = 54.367
+speaker = "speaker_0"
+ja = "見られないからですねー"
+zh = "因为回放根本看不下去啊"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "boundaries sheet005：52.700切黑底"
+
+[[segments]]
+id = "a032"
+start = 54.367
+end = 55.333
+speaker = "speaker_0"
+ja = "私が"
+zh = "我自己啊"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "boundaries sheet005：54.367大字强调主体"
+
+[[segments]]
+id = "a033"
+start = 55.333
+end = 58.067
+speaker = "speaker_0"
+ja = "こんなはずではなかったからですね～"
+zh = "本来不该变成这样的～"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "boundaries sheet005：55.333原画连续切字"
+
+[[segments]]
+id = "a034"
+start = 58.067
+end = 59.233
+speaker = "speaker_0"
+ja = "共感性羞恥"
+zh = "替人尴尬"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "boundaries sheet005：58.067原画独立强调术语"
+
+[[segments]]
+id = "a035"
+start = 59.233
+end = 59.967
+speaker = "speaker_0"
+ja = "というかあの"
+zh = "不对 应该说"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "boundaries sheet005：59.233原画另列转折"
+
+[[segments]]
+id = "a036"
+start = 59.967
+end = 61.333
+speaker = "speaker_0"
+ja = "当事者意識が"
+zh = "当事人的自觉"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "boundaries sheet005：59.967切黑底大字"
+
+[[segments]]
+id = "a037"
+start = 61.333
+end = 62.433
+speaker = "speaker_0"
+ja = "働いて！"
+zh = "涌上来了！"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "boundaries sheet006：61.333切回白底"
+
+[[segments]]
+id = "a038"
+start = 62.433
+end = 65.4
+speaker = "speaker_0"
+ja = "実はこれ\nめちゃくちゃ準備と練習してたんですよ"
+zh = "其实我准备了好久 还练了好多遍"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "boundaries sheet006：62.433原画双行整句出现"
+
+[[segments]]
+id = "a039"
+start = 65.4
+end = 66.167
+speaker = "speaker_0"
+ja = "かっこ悪いですけど"
+zh = "说出来有点丢人"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "boundaries sheet006：65.400原画切字"
+
+[[segments]]
+id = "a040"
+start = 66.167
+end = 68.867
+speaker = "speaker_0"
+ja = "ほら何回もテスト配信をして"
+zh = "你看 我开了好多次测试直播"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "boundaries sheet006与detail sheet001：原字持续越过68.700切镜至68.833"
+
+[[segments]]
+id = "a041"
+start = 69.56
+end = 71.64
+speaker = "speaker_0"
+ja = "（聞き取り不明）"
+zh = "（听不清）"
+
+[[segments]]
+id = "a042"
+start = 73.66
+end = 74.9
+speaker = "speaker_0"
+ja = "これを乗せてみると"
+zh = "把这个放上去试试"
+
+[[segments]]
+id = "a043"
+start = 80.7
+end = 85.9
+speaker = "speaker_0"
+ja = "（聞き取り不明）"
+zh = "（听不清）"
+
+[[segments]]
+id = "a044"
+start = 89.64
+end = 90.4
+speaker = "speaker_0"
+ja = "ダメだこりゃ"
+zh = "这下没辙了"
+
+[[segments]]
+id = "a045"
+start = 90.82
+end = 93.1
+speaker = "speaker_0"
+ja = "世界の果てから"
+zh = "从世界的尽头"
+
+[[segments]]
+id = "a046"
+start = 93.1
+end = 94.6
+speaker = "speaker_0"
+ja = "I need you"
+zh = "我需要你（疑似歌词）"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "同一歌唱短句连续发音，按两个语义单位保留，不插入人为停顿"
+
+[[segments]]
+id = "a047"
+start = 96.34
+end = 99.4
+speaker = "speaker_0"
+ja = "（歌詞聞き取り不明）"
+zh = "（歌词听不清）"
+
+[[segments]]
+id = "a048"
+start = 99.42
+end = 102.067
+speaker = "speaker_0"
+ja = "まあちょっと遊んでますけど"
+zh = "虽然也稍微玩了一下"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "叙述直接叠入练习歌声尾部；不为启发式加入失真的间隔"
+
+[[segments]]
+id = "a049"
+start = 102.067
+end = 105.4
+speaker = "speaker_0"
+ja = "意外とPC動いてくれそうだし\n構成変えようかなーとか"
+zh = "电脑意外地还能撑住\n要不要改改流程呢"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "boundaries sheet007：102.067原画双行叙述出现"
+
+[[segments]]
+id = "a050"
+start = 105.4
+end = 106.767
+speaker = "speaker_0"
+ja = "これもやれそうだなーとか！"
+zh = "这个好像也能搞！"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "boundaries sheet007：105.400原画连续切字"
+
+[[segments]]
+id = "a051"
+start = 106.767
+end = 109.3
+speaker = "speaker_0"
+ja = "ラグとか時間とか段取りも確認して！"
+zh = "延迟 时长 流程也都确认过了！"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "boundaries sheet007与detail sheet002：原字持续至109.267，下一帧才切换"
+
+[[segments]]
+id = "a052"
+start = 109.3
+end = 110.133
+speaker = "speaker_0"
+ja = "さらっとしれっと"
+zh = "不动声色地"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "detail sheet002：109.300开始；不能用109.267背景变化代替"
+
+[[segments]]
+id = "a053"
+start = 110.133
+end = 110.833
+speaker = "speaker_0"
+ja = "スマートに！"
+zh = "潇洒地！"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "boundaries sheet007：110.133原画逐项强调切字"
+
+[[segments]]
+id = "a054"
+start = 110.833
+end = 112.033
+speaker = "speaker_0"
+ja = "ジーニアスに！"
+zh = "像个天才一样！"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "boundaries sheet007：110.833原画逐项强调切字"
+
+[[segments]]
+id = "a055"
+start = 112.033
+end = 112.967
+speaker = "speaker_0"
+ja = "完璧に！"
+zh = "完美地！"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "boundaries sheet008与detail sheet003：112.033出现，112.833切镜后持续至112.933"
+
+[[segments]]
+id = "a056"
+start = 112.967
+end = 115.267
+speaker = "speaker_0"
+ja = "こなすつもりだったんですよね～"
+zh = "本来是打算这么搞定的～"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "detail sheet003：112.967才实际更换文本"
+
+[[segments]]
+id = "a057"
+start = 115.267
+end = 117.167
+speaker = "speaker_0"
+ja = "なんなら「やっぱり転生だろ」とか"
+zh = "甚至想着「果然是转生吧」"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "boundaries sheet008：115.267原画连续切字"
+
+[[segments]]
+id = "a058"
+start = 117.167
+end = 118.7
+speaker = "speaker_0"
+ja = "言われちゃおっかなとか！"
+zh = "能让大家这么说就好了！"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "boundaries sheet008：117.167切粉色背景与强调句"
+
+[[segments]]
+id = "a059"
+start = 118.7
+end = 120.767
+speaker = "speaker_0"
+ja = "思っていたわけなんですね～"
+zh = "当时我真是这么想的～"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "boundaries sheet008：118.700切黑底，恥旁注单独记录"
+
+[[segments]]
+id = "a060"
+start = 120.767
+end = 121.467
+speaker = "speaker_0"
+ja = "しかし！"
+zh = "然而！"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "boundaries sheet008：120.767原画独立转折"
+
+[[segments]]
+id = "a061"
+start = 121.467
+end = 123.133
+speaker = "speaker_0"
+ja = "ことの始まりはこやつ"
+zh = "一切都是从这家伙开始的"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "boundaries sheet009：121.467原画连续切字"
+
+[[segments]]
+id = "a062"
+start = 123.133
+end = 125.333
+speaker = "speaker_0"
+ja = "開始1秒で終わる初配信枠"
+zh = "一秒就结束的首次直播"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "boundaries sheet009：123.133视频缩略图与字幕同步出现"
+
+[[segments]]
+id = "a063"
+start = 125.333
+end = 127.9
+speaker = "speaker_0"
+ja = "配信前に練習してたのって本番と違って"
+zh = "练习的时候和正式直播不一样"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "boundaries sheet009：125.333原画连续切字"
+
+[[segments]]
+id = "a064"
+start = 127.9
+end = 131.7
+speaker = "speaker_0"
+ja = "「枠を立てずにそのまま限定公開で配信」\nしてたんですよ"
+zh = "我没提前建直播间\n直接开仅凭链接观看的直播"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "boundaries sheet009：127.900原画双行整句"
+
+[[segments]]
+id = "a065"
+start = 131.7
+end = 133.833
+speaker = "speaker_0"
+ja = "でもまあそんなものは誤差だろうと！"
+zh = "但这点区别算什么嘛！"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "boundaries sheet009：131.700原画连续切字"
+
+[[segments]]
+id = "a066"
+start = 133.833
+end = 135.833
+speaker = "speaker_0"
+ja = "思っていたわけなんですね"
+zh = "当时我是这么想的"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "boundaries sheet009：133.833切黑底；詰めの甘さに定評旁注另存"
+
+[[segments]]
+id = "a067"
+start = 135.833
+end = 137
+speaker = "speaker_0"
+ja = "そして配信時間！"
+zh = "然后 直播时间！"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "boundaries sheet010：135.833大字强调"
+
+[[segments]]
+id = "a068"
+start = 137
+end = 137.8
+speaker = "speaker_0"
+ja = "きました！"
+zh = "到了！"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "boundaries sheet010：137.000原画独立切字"
+
+[[segments]]
+id = "a069"
+start = 137.8
+end = 141.2
+speaker = "speaker_0"
+ja = "いくぞいくぞいくぞやるぞやるぞやるぞ～"
+zh = "上吧上吧上吧 开干开干开干～"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "boundaries sheet010：137.800切OBS演示，整串原画作为一个单位"
+
+[[segments]]
+id = "a070"
+start = 141.2
+end = 142.367
+speaker = "speaker_0"
+ja = "ぽちーーー"
+zh = "点——"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "boundaries sheet010：141.200第一下点击提示"
+
+[[segments]]
+id = "a071"
+start = 143.367
+end = 143.733
+speaker = "speaker_0"
+ja = "おや？"
+zh = "咦？"
+
+[[segments]]
+id = "a072"
+start = 144.5
+end = 146.1
+speaker = "speaker_0"
+ja = "はじまらない"
+zh = "怎么没开始"
+
+[[segments]]
+id = "a073"
+start = 146.1
+end = 146.8
+speaker = "speaker_0"
+ja = "ぽち"
+zh = "点"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "boundaries sheet011：146.100第二次点击"
+
+[[segments]]
+id = "a074"
+start = 146.8
+end = 147.433
+speaker = "speaker_0"
+ja = "これです！"
+zh = "就是它！"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "boundaries sheet011：146.800原画连续切字"
+
+[[segments]]
+id = "a075"
+start = 147.433
+end = 148.3
+speaker = "speaker_0"
+ja = "大元凶！"
+zh = "罪魁祸首！"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "boundaries sheet011：147.433原画大字强调"
+
+[[segments]]
+id = "a076"
+start = 148.3
+end = 149.767
+speaker = "speaker_0"
+ja = "この人差し指です！"
+zh = "就是这根食指！"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "boundaries sheet011：148.300手指特写与字幕同步"
+
+[[segments]]
+id = "a077"
+start = 149.767
+end = 151.633
+speaker = "speaker_0"
+ja = "二回クリックしたこの1秒間で"
+zh = "连点两下的这一秒里"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "boundaries sheet011：149.767切回OBS演示"
+
+[[segments]]
+id = "a078"
+start = 151.633
+end = 155.033
+speaker = "speaker_0"
+ja = "開始→終了までが行われてしまったんですね"
+zh = "开播→下播 一套流程全走完了"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "boundaries sheet012：151.633原字含箭头整句出现"
+
+[[segments]]
+id = "a079"
+start = 155.033
+end = 157.167
+speaker = "speaker_0"
+ja = "完全に想定していなかった事態ですが"
+zh = "虽然这完全在意料之外"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "boundaries sheet012：155.033切回人物"
+
+[[segments]]
+id = "a080"
+start = 157.167
+end = 158.667
+speaker = "speaker_0"
+ja = "人間は焦りを越すと"
+zh = "但人一旦慌过了头"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "boundaries sheet012：157.167切黑底"
+
+[[segments]]
+id = "a081"
+start = 158.667
+end = 160.467
+speaker = "speaker_0"
+ja = "「笑い」が出てしまうモノなのだな"
+zh = "原来是真的会笑出来啊"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "boundaries sheet012：158.667原画连续切字"
+
+[[segments]]
+id = "a082"
+start = 160.467
+end = 162.8
+speaker = "speaker_0"
+ja = "という知見を得た瞬間でしたね"
+zh = "那一刻我算是长见识了"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "boundaries sheet012：160.467原画连续切字"
+
+[[segments]]
+id = "a083"
+start = 162.8
+end = 165.567
+speaker = "speaker_0"
+ja = "閉じてしまった枠はもう一回再開できるのか"
+zh = "关掉的直播间还能重新开吗"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "boundaries sheet012：162.800切回白底"
+
+[[segments]]
+id = "a084"
+start = 165.567
+end = 168.067
+speaker = "speaker_0"
+ja = "それとももう一回枠を立てるしかないのか"
+zh = "还是只能另建一个直播间"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "boundaries sheet013：165.567原画连续切字"
+
+[[segments]]
+id = "a085"
+start = 168.067
+end = 169.833
+speaker = "speaker_0"
+ja = "でもちゃんと対策しないまま開始して"
+zh = "可没查清问题就直接开播"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "boundaries sheet013：168.067原画连续切字"
+
+[[segments]]
+id = "a086"
+start = 169.833
+end = 172.567
+speaker = "speaker_0"
+ja = "また1秒で終わったらマズすぎるのではないか"
+zh = "万一又一秒下播 可就糟透了"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "boundaries sheet013：169.833原画连续切字"
+
+[[segments]]
+id = "a087"
+start = 172.567
+end = 175.4
+speaker = "speaker_0"
+ja = "それより先に現状報告しないといけなくないか"
+zh = "是不是该先跟大家说明情况"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "boundaries sheet013：172.567原画连续切字"
+
+[[segments]]
+id = "a088"
+start = 175.4
+end = 177.533
+speaker = "speaker_0"
+ja = "なんか思ったより人多くないか"
+zh = "怎么感觉人比想的还多"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "boundaries sheet013：175.400原画连续切字"
+
+[[segments]]
+id = "a089"
+start = 177.533
+end = 181.233
+speaker = "speaker_0"
+ja = "調べる時間もchatGPTに\n説明してる時間もなかったので"
+zh = "没时间查 也没空跟ChatGPT解释了"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "boundaries sheet013：177.533原画双行整句出现"
+
+[[segments]]
+id = "a090"
+start = 181.233
+end = 182.3
+speaker = "speaker_0"
+ja = "ええい、ままよ！と"
+zh = "哎呀 不管了！"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "boundaries sheet014：181.233原画切字"
+
+[[segments.skip_checks]]
+code = "ja_common_punctuation"
+reason = "原画明确有逗号，保留字面与停顿；boundaries sheet014"
+
+[[segments]]
+id = "a091"
+start = 182.3
+end = 186.5
+speaker = "speaker_0"
+ja = "適当なタイトルで新たに配信を\n開始してみたわけなんですね"
+zh = "随便起个标题 就重新开播了"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "boundaries sheet014：182.300原画双行出现；にしても旁注另存"
+
+[[segments]]
+id = "a092"
+start = 186.5
+end = 187.833
+speaker = "speaker_0"
+ja = "ぽち～と"
+zh = "点一下～"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "boundaries sheet014：186.500点击演示"
+
+[[segments]]
+id = "a093"
+start = 187.833
+end = 190.133
+speaker = "speaker_0"
+ja = "その配信、冒頭がこちらです"
+zh = "这就是那场直播的开头"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "boundaries sheet014：187.833原画切字"
+
+[[segments.skip_checks]]
+code = "ja_common_punctuation"
+reason = "原画明确有逗号，保留可见文字；boundaries sheet014"
+
+[[segments]]
+id = "a094"
+start = 190.133
+end = 191.633
+speaker = "speaker_0"
+ja = "一緒に血涙を流しながら"
+zh = "让我们一起流着血泪"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "boundaries sheet014：190.133切黑底"
+
+[[segments]]
+id = "a095"
+start = 191.633
+end = 194.1
+speaker = "speaker_0"
+ja = "配信を振り返ってまいりましょう"
+zh = "回顾一下这场直播吧"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "boundaries sheet014/015：191.633原画切字，194.100切直播画面"
+
+[[segments]]
+id = "a096"
+start = 196.96
+end = 199.3
+speaker = "speaker_0"
+ja = "あ…あー"
+zh = "啊…啊——"
+
+[[segments]]
+id = "a097"
+start = 202.84
+end = 203.9
+speaker = "speaker_0"
+ja = "聞こえてますか？"
+zh = "听得见吗？"
+
+[[segments]]
+id = "a098"
+start = 204.6
+end = 205.54
+speaker = "speaker_0"
+ja = "聞こえてますか？"
+zh = "听得见吗？"
+
+[[segments]]
+id = "a099"
+start = 206.42
+end = 206.95
+speaker = "speaker_0"
+ja = "皆さん"
+zh = "大家"
+
+[[segments]]
+id = "a100"
+start = 207.72
+end = 208.52
+speaker = "speaker_0"
+ja = "ばんわんこ～"
+zh = "汪上好～"
+
+[[segments]]
+id = "a101"
+start = 209.56
+end = 212.18
+speaker = "speaker_0"
+ja = "待機してくださっていた皆さん"
+zh = "一直在等开播的各位"
+
+[[segments]]
+id = "a102"
+start = 214.44
+end = 217.06
+speaker = "speaker_0"
+ja = "初配信来てくださった皆さん"
+zh = "来给我首次直播捧场的各位"
+
+[[segments]]
+id = "a103"
+start = 218.34
+end = 219.72
+speaker = "speaker_0"
+ja = "なにしてはる～"
+zh = "都在干嘛哈噜～"
+
+[[segments]]
+id = "a104"
+start = 221.16
+end = 222.38
+speaker = "speaker_0"
+ja = "どうも皆様"
+zh = "大家好"
+
+[[segments]]
+id = "a105"
+start = 223.18
+end = 226.78
+speaker = "speaker_0"
+ja = "新進気鋭の動画投稿者 してはると申します"
+zh = "我是新锐视频创作者してはる"
+
+[[segments]]
+id = "a106"
+start = 228.5
+end = 231.04
+speaker = "speaker_0"
+ja = "どうでしょうか 見えておりますでしょうか"
+zh = "怎么样 能看见画面吗"
+
+[[segments]]
+id = "a107"
+start = 233.58
+end = 235.16
+speaker = "speaker_0"
+ja = "音量 音質"
+zh = "音量 音质"
+
+[[segments]]
+id = "a108"
+start = 235.5
+end = 238.54
+speaker = "speaker_0"
+ja = "音質が悪いのはちょっと\n確認済みなんですけど"
+zh = "音质不好我已经知道了"
+
+[[segments]]
+id = "a109"
+start = 239.52
+end = 241.54
+speaker = "speaker_0"
+ja = "などなど大丈夫でしょうか"
+zh = "其他方面都没问题吧"
+
+[[segments]]
+id = "a110"
+start = 243.3
+end = 245.32
+speaker = "speaker_0"
+ja = "なんとこの配信ですね"
+zh = "这场直播啊"
+
+[[segments]]
+id = "a111"
+start = 245.9
+end = 248.46
+speaker = "speaker_0"
+ja = "（年数聞き取り不明）のパソコンから\nお送りしておりまして"
+zh = "是用（年份听不清）的电脑播的"
+
+[[segments]]
+id = "a112"
+start = 250.68
+end = 252.88
+speaker = "speaker_0"
+ja = "マイクはいいやつ使ってるんですけど"
+zh = "麦克风我用的倒是好东西"
+
+[[segments]]
+id = "a113"
+start = 253.26
+end = 257.779
+speaker = "speaker_0"
+ja = "このどうも2013年のパソコンのせいで"
+zh = "可这台2013年的电脑"
+
+[[segments]]
+id = "a114"
+start = 258.34
+end = 261.76
+speaker = "speaker_0"
+ja = "音質はね かなり悪い"
+zh = "实在把音质拖累得够呛"
+
+[[segments]]
+id = "a115"
+start = 261.96
+end = 265.4
+speaker = "speaker_0"
+ja = "というところは\nご了承いただけますと幸いです"
+zh = "还请大家多包涵"
+
+[[segments]]
+id = "a116"
+start = 266.1
+end = 268.48
+speaker = "speaker_0"
+ja = "ので ちょっと音量の方だけね"
+zh = "所以音量这边呢"
+
+[[segments]]
+id = "a117"
+start = 268.66
+end = 270.44
+speaker = "speaker_0"
+ja = "皆様にご協力いただく"
+zh = "得请大家帮个忙"
+
+[[segments]]
+id = "a118"
+start = 272.92
+end = 273.58
+speaker = "speaker_0"
+ja = "まさか"
+zh = "难道（听辨存疑）"
+
+[[segments]]
+id = "a119"
+start = 276.18
+end = 278.52
+speaker = "speaker_0"
+ja = "（聞き取り不明）"
+zh = "（听不清）"
+
+[[segments]]
+id = "1-s140"
+start = 286.78
+end = 287.3
+speaker = "speaker_0"
+ja = "でしょうか？"
+zh = "可以吗？"
+
+[[segments]]
+id = "1-s141"
+start = 287.62
+end = 288.58
+speaker = "speaker_0"
+ja = "聞こえておりますね"
+zh = "能听见了吧"
+
+[[segments]]
+id = "1-s143"
+start = 302.04
+end = 303.38
+speaker = "speaker_0"
+ja = "なんちゃって"
+zh = "开玩笑的"
+
+[[segments]]
+id = "1-s144"
+start = 303.54
+end = 304.28
+speaker = "speaker_0"
+ja = "なんちゃって"
+zh = "开玩笑的"
+
+[[segments]]
+id = "1-s145"
+start = 305.46
+end = 307.36
+speaker = "speaker_0"
+ja = "いやー びっくりしました"
+zh = "真是吓我一跳"
+
+[[segments]]
+id = "1-s146"
+start = 308.48
+end = 312.04
+speaker = "speaker_0"
+ja = "化石パソコン 耐えられなかったなと思いました"
+zh = "还以为这台古董电脑撑不住了"
+
+[[segments]]
+id = "b001"
+start = 313.1
+end = 314.1
+speaker = "speaker_0"
+ja = "このように！"
+zh = "就是这样！"
+
+[[segments]]
+id = "b002"
+start = 314.1
+end = 316.667
+speaker = "speaker_0"
+ja = "私はスマートに生配信をこなす前提で"
+zh = "本来想着直播时能表现得从容些"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "314.100原画从このように直接切至本句；frames/proof-b-boundaries/sheet-000.jpg"
+
+[[segments]]
+id = "b003"
+start = 316.667
+end = 317.767
+speaker = "speaker_0"
+ja = "「ひっかけOP」"
+zh = "这个「钓鱼开场」"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "316.667原画直接切至ひっかけOP；frames/proof-b-boundaries/sheet-000.jpg"
+
+[[segments]]
+id = "b004"
+start = 317.767
+end = 320.2
+speaker = "speaker_0"
+ja = "作ってしまっていたわけなんですね"
+zh = "我就提前做好了"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "317.767原画直接切换；frames/proof-b-boundaries/sheet-001.jpg"
+
+[[segments]]
+id = "b005"
+start = 320.2
+end = 321.9
+speaker = "speaker_0"
+ja = "恥ずかしいですね"
+zh = "真丢人啊"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "320.200原画直接切换；frames/proof-b-boundaries/sheet-001.jpg"
+
+[[segments]]
+id = "b006"
+start = 321.9
+end = 323.7
+speaker = "speaker_0"
+ja = "フフン、全てを見透かしていますよ"
+zh = "哼哼 我早就看穿一切了"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "321.900原画直接转换，无人为间隔；proof-b-boundaries相邻帧"
+
+[[segments.skip_checks]]
+code = "ja_common_punctuation"
+reason = "322.500原分辨率确认原画读点；frames/supplemental-b-text/000/0001.jpg"
+
+[[segments]]
+id = "b007"
+start = 323.7
+end = 326.133
+speaker = "speaker_0"
+ja = "というふうに\n構成してしまっているこの配信"
+zh = "把整场直播设计成这副架势"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "323.700原画直接切换；frames/proof-b-boundaries/sheet-002.jpg"
+
+[[segments.skip_checks]]
+code = "ja_line_break_can_merge_soft"
+reason = "原画两行即如此，第一行というふうに；frames/proof-b-scan/sheet-002.jpg"
+
+[[segments]]
+id = "b008"
+start = 326.133
+end = 328.933
+speaker = "speaker_0"
+ja = "やりづらさが半端ではなかったですね"
+zh = "播起来简直别扭得不行"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "326.133原画直接切换；frames/proof-b-boundaries/sheet-002.jpg"
+
+[[segments]]
+id = "b009"
+start = 328.933
+end = 330.767
+speaker = "speaker_0"
+ja = "では続きを見ていきましょう"
+zh = "接着往下看吧"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "328.933原画直接切换；frames/proof-b-boundaries/sheet-002.jpg"
+
+[[segments]]
+id = "1-s154"
+start = 331.78
+end = 334.46
+speaker = "speaker_0"
+ja = "ちょっとラグ大丈夫ですか？"
+zh = "延迟没问题吧？"
+
+[[segments]]
+id = "1-s155"
+start = 334.62
+end = 336.56
+speaker = "speaker_0"
+ja = "今 挨拶されてるんですけど"
+zh = "现在才收到大家的招呼"
+
+[[segments]]
+id = "1-s156"
+start = 337.12
+end = 339.94
+speaker = "speaker_0"
+ja = "こんなことになるとは思っておりませんでした"
+zh = "我真没想到会搞成这样"
+
+[[segments]]
+id = "1-s157"
+start = 340.34
+end = 341.06
+speaker = "speaker_0"
+ja = "もうちょっとね"
+zh = "本来还想着"
+
+[[segments]]
+id = "1-s158"
+start = 341.36
+end = 343.86
+speaker = "speaker_0"
+ja = "ちゃんとスマートにやるつもりだったんですよ"
+zh = "能更从容些 顺顺利利地播完呢"
+
+[[segments]]
+id = "1-s159"
+start = 344.18
+end = 347.68
+speaker = "speaker_0"
+ja = "ちょっと皆様 何に対して驚いているのか\n全然わかりません"
+zh = "完全不知道大家都在惊讶些什么"
+
+[[segments]]
+id = "b010"
+start = 347.7
+end = 348.467
+speaker = "speaker_0"
+ja = "はい"
+zh = "好"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "原片旁白はい字幕347.700已出现，与直播末句只隔20ms；frames/proof-b-boundaries/sheet-003.jpg"
+
+[[segments]]
+id = "b011"
+start = 348.467
+end = 349.133
+speaker = "speaker_0"
+ja = "コメント！"
+zh = "评论！"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "348.467原画从はい直接切换为コメント；frames/proof-b-boundaries/sheet-003.jpg"
+
+[[segments]]
+id = "b012"
+start = 349.233
+end = 352.167
+speaker = "speaker_0"
+ja = "ちゃんと拾えるように\n別端末で自分の配信をつけて"
+zh = "为方便看评论 用别的设备打开直播"
+
+[[segments]]
+id = "b013"
+start = 352.167
+end = 353.533
+speaker = "speaker_0"
+ja = "準備をしていました！"
+zh = "提前做好了准备！"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "352.167原画直接切换；frames/proof-b-boundaries/sheet-004.jpg"
+
+[[segments]]
+id = "b014"
+start = 353.533
+end = 355.767
+speaker = "speaker_0"
+ja = "当日のデスクの様子がこちら"
+zh = "这是当天桌上的配置"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "353.533切至桌面图并更换文字；frames/proof-b-boundaries/sheet-004.jpg"
+
+[[segments]]
+id = "b015"
+start = 355.767
+end = 358.6
+speaker = "speaker_0"
+ja = "そして配信中の様子がこちら"
+zh = "这是开播后的样子"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "355.767原画更换桌面状态与文字；frames/proof-b-boundaries/sheet-005.jpg"
+
+[[segments]]
+id = "b016"
+start = 358.6
+end = 359.5
+speaker = "speaker_0"
+ja = "えー"
+zh = "呃——"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "358.600原画直接变暗并显示えー；frames/proof-b-boundaries/sheet-005.jpg"
+
+[[segments]]
+id = "b017"
+start = 359.5
+end = 362.933
+speaker = "speaker_0"
+ja = "どれを見たらいいか分からなくなってしまいました"
+zh = "结果反倒不知道该看哪个了"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "359.500えー消失并开始擦出本句；frames/proof-b-boundaries/sheet-005.jpg"
+
+[[segments]]
+id = "b018"
+start = 362.933
+end = 363.933
+speaker = "speaker_0"
+ja = "ということで"
+zh = "于是"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "362.933从桌面图切回人物并直接更换字幕；frames/proof-b-boundaries/sheet-006.jpg"
+
+[[segments]]
+id = "b019"
+start = 363.933
+end = 366.3
+speaker = "speaker_0"
+ja = "ここからはコメントとのやり取りをほぼせず"
+zh = "接下来基本没再跟评论互动"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "363.933原画直接切换；frames/proof-b-boundaries/sheet-006.jpg"
+
+[[segments]]
+id = "b020"
+start = 366.3
+end = 367.8
+speaker = "speaker_0"
+ja = "一人で喋っています"
+zh = "全程一个人说"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "366.300原画直接切换；frames/proof-b-boundaries/sheet-006.jpg"
+
+[[segments]]
+id = "b021"
+start = 367.8
+end = 370.367
+speaker = "speaker_0"
+ja = "配信長くて見られねーわという方のために"
+zh = "考虑到有人嫌直播太长看不完"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "367.800原画直接切换；frames/proof-b-boundaries/sheet-007.jpg"
+
+[[segments]]
+id = "b022"
+start = 370.367
+end = 373
+speaker = "speaker_0"
+ja = "かいつまんで配信の切り抜きをお送りします"
+zh = "下面就挑些片段给大家看看"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "370.367原画直接切换；frames/proof-b-boundaries/sheet-007.jpg"
+
+[[segments]]
+id = "1-s170"
+start = 374.168
+end = 376.028
+speaker = "speaker_0"
+ja = "スライドを作ってまいりました"
+zh = "我准备了幻灯片"
+
+[[segments]]
+id = "1-s171"
+start = 376.888
+end = 379.188
+speaker = "speaker_0"
+ja = "お前は一体何奴なのかと"
+zh = "你到底是何方神圣？"
+
+[[segments]]
+id = "1-s172"
+start = 379.488
+end = 381.968
+speaker = "speaker_0"
+ja = "バックに誰かいるのではないかと"
+zh = "背后是不是有人相助？"
+
+[[segments]]
+id = "1-s173"
+start = 382.348
+end = 384.508
+speaker = "speaker_0"
+ja = "企業がついているのではないかと"
+zh = "是不是有公司撑腰？"
+
+[[segments]]
+id = "1-s174"
+start = 384.928
+end = 386.628
+speaker = "speaker_0"
+ja = "転生なのではないかと"
+zh = "是不是转生来的？"
+
+[[segments]]
+id = "1-s175"
+start = 386.948
+end = 389.668
+speaker = "speaker_0"
+ja = "改めて自己紹介をさせていただきます"
+zh = "那我就重新自我介绍一下"
+
+[[segments]]
+id = "1-s176"
+start = 390.208
+end = 392.968
+speaker = "speaker_0"
+ja = "キャラデザ イラスト Live2D 企画"
+zh = "角色设计 插画 Live2D 企划"
+
+[[segments]]
+id = "1-s177"
+start = 393.208
+end = 397.188
+speaker = "speaker_0"
+ja = "撮影 編集 サムネ 告知 SNS運用などなど"
+zh = "拍摄 剪辑 封面 宣传 社交账号运营等等"
+
+[[segments]]
+id = "1-s180"
+start = 397.388
+end = 400.288
+speaker = "speaker_0"
+ja = "全て個人で運営をしております"
+zh = "这些全都是我一个人在做"
+
+[[segments]]
+id = "1-s181"
+start = 400.808
+end = 403.448
+speaker = "speaker_0"
+ja = "こうなってくるとどうなると思いますか？ 皆さん"
+zh = "大家觉得这样下去会怎么样？"
+
+[[segments]]
+id = "1-s182"
+start = 404.428
+end = 404.948
+speaker = "speaker_0"
+ja = "そうです"
+zh = "没错"
+
+[[segments]]
+id = "b023"
+start = 405.628
+end = 408.14
+speaker = "speaker_0"
+ja = "完全孤立してしまうわけなんですね"
+zh = "结果变得彻底孤立"
+
+[[segments]]
+id = "b024"
+start = 408.16
+end = 411.388
+speaker = "speaker_0"
+ja = "完全孤独になってしまっているわけなんですね"
+zh = "彻底成了孤家寡人"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "连续语音句界：逐字ASR前句结束408.14、次句开始408.16；clips/clip-374000-540000/checkpoints/input-000.toml，不为制造间隔删减读音"
+
+[[segments]]
+id = "1-s186"
+start = 411.928
+end = 415.128
+speaker = "speaker_0"
+ja = "では なぜしてはるはVTuberになったのか？"
+zh = "那我为什么会成为VTuber呢？"
+
+[[segments]]
+id = "1-s187"
+start = 415.988
+end = 417.508
+speaker = "speaker_0"
+ja = "なぜだと思いますか？ 皆さん"
+zh = "大家觉得是为什么呢？"
+
+[[segments]]
+id = "1-s188"
+start = 417.968
+end = 421.368
+speaker = "speaker_0"
+ja = "ヒントは「し」です 「し」から始まる言葉ですね"
+zh = "提示是「shi」开头的日语词"
+
+[[segments]]
+id = "1-s189"
+start = 422.028
+end = 423.128
+speaker = "speaker_0"
+ja = "何だと思いますか？"
+zh = "猜猜是什么？"
+
+[[segments]]
+id = "1-s190"
+start = 423.328
+end = 426.508
+speaker = "speaker_0"
+ja = "「してみたかったから」「仕事がないなった」"
+zh = "「想试试看」「工作没啦」"
+
+[[segments]]
+id = "1-s191"
+start = 427.348
+end = 428.788
+speaker = "speaker_0"
+ja = "承認欲求モンスター"
+zh = "求认同的怪物"
+
+[[segments]]
+id = "1-s193"
+start = 429.388
+end = 431.348
+speaker = "speaker_0"
+ja = "皆様 正解が出ていませんね"
+zh = "还没人答对呢"
+
+[[segments]]
+id = "1-s196"
+start = 432.488
+end = 433.728
+speaker = "speaker_0"
+ja = "正解はこちらです"
+zh = "正确答案是这个"
+
+[[segments]]
+id = "1-s197"
+start = 434.068
+end = 435.108
+speaker = "speaker_0"
+ja = "そう 死ですね"
+zh = "没错 就是死"
+
+[[segments]]
+id = "1-s198"
+start = 436.288
+end = 438.648
+speaker = "speaker_0"
+ja = "英語でいうところのデッドですね"
+zh = "用英语说就是dead"
+
+[[segments]]
+id = "1-s199"
+start = 439.288
+end = 442.768
+speaker = "speaker_0"
+ja = "人間は死ぬのに何を取り繕う必要があるのか"
+zh = "反正人终有一死 还装什么呢"
+
+[[segments]]
+id = "1-s200"
+start = 443.088
+end = 446.108
+speaker = "speaker_0"
+ja = "誰に気を遣って生きているのかと思って"
+zh = "活着干嘛总要顾忌别人呢"
+
+[[segments]]
+id = "1-s201"
+start = 446.368
+end = 449.428
+speaker = "speaker_0"
+ja = "してはるが誕生したというわけなんですね"
+zh = "于是 してはる就诞生了"
+
+[[segments]]
+id = "1-s204"
+start = 450.168
+end = 453.068
+speaker = "speaker_0"
+ja = "ちょっと真面目な話をしてしまったので"
+zh = "刚才聊得有点认真了"
+
+[[segments]]
+id = "1-s205"
+start = 453.348
+end = 456.628
+speaker = "speaker_0"
+ja = "ここでみんなと遊ぶミニ企画コーナー"
+zh = "接下来是和大家玩的互动小环节"
+
+[[segments]]
+id = "1-s206"
+start = 457.268
+end = 459.56
+speaker = "speaker_0"
+ja = "をやろうと思ったんですが"
+zh = "本来是这么安排的"
+
+[[segments]]
+id = "1-s207"
+start = 459.76
+end = 461.388
+speaker = "speaker_0"
+ja = "ちょっとできるかな"
+zh = "现在还玩得起来吗"
+
+[[segments]]
+id = "1-s208"
+start = 461.928
+end = 463.208
+speaker = "speaker_0"
+ja = "強行突破していきます"
+zh = "不管了 硬着头皮上吧"
+
+[[segments]]
+id = "1-s209"
+start = 463.748
+end = 469.108
+speaker = "speaker_0"
+ja = "今回は2013年PCの限界を知ろうということで"
+zh = "这次来挑战2013年电脑的极限"
+
+[[segments]]
+id = "1-s210"
+start = 469.388
+end = 472.008
+speaker = "speaker_0"
+ja = "してはるのPCに負荷をかけていきます"
+zh = "给してはる的电脑上点强度"
+
+[[segments]]
+id = "1-s211"
+start = 472.408
+end = 475.868
+speaker = "speaker_0"
+ja = "サイトをいっぱい開くとか\n画面いっぱい動かすとか"
+zh = "多开些网页 让画面动个不停"
+
+[[segments]]
+id = "1-s212"
+start = 475.968
+end = 477.928
+speaker = "speaker_0"
+ja = "分身するとかをしていきますので"
+zh = "再来个分身什么的"
+
+[[segments]]
+id = "1-s214"
+start = 478.468
+end = 480.948
+speaker = "speaker_0"
+ja = "視聴者の皆様におかれましては"
+zh = "屏幕前的各位"
+
+[[segments]]
+id = "1-s215"
+start = 481.408
+end = 483.948
+speaker = "speaker_0"
+ja = "よければコメントでご協力ください"
+zh = "也请发评论帮帮忙"
+
+[[segments]]
+id = "1-s217"
+start = 486.428
+end = 489.128
+speaker = "speaker_0"
+ja = "今北産業用に\nちゃんと三行で収めておきました"
+zh = "给刚来的看 特意只写了三行"
+
+[[segments]]
+id = "1-s219"
+start = 491.228
+end = 494.208
+speaker = "speaker_0"
+ja = "こちら してはるカカポも用意しました"
+zh = "还准备了这只してはる鸮鹦鹉"
+
+[[segments]]
+id = "1-s220"
+start = 495.008
+end = 497.468
+speaker = "speaker_0"
+ja = "そして してはるも してはるも"
+zh = "还有してはる 还有してはる"
+
+[[segments]]
+id = "1-s221"
+start = 498.048
+end = 499.608
+speaker = "speaker_0"
+ja = "分身していこうと思います"
+zh = "我也来分几个身"
+
+[[segments]]
+id = "1-s222"
+start = 501.928
+end = 503.188
+speaker = "speaker_0"
+ja = "サイト開きます"
+zh = "开始开网页"
+
+[[segments]]
+id = "1-s224"
+start = 505.148
+end = 508.408
+speaker = "speaker_0"
+ja = "1 2 3 4 5 6 7 8"
+zh = "1 2 3 4 5 6 7 8"
+
+[[segments]]
+id = "1-s229"
+start = 508.648
+end = 510.408
+speaker = "speaker_0"
+ja = "9 10 11 12 13 14 15 16"
+zh = "9 10 11 12 13 14 15 16"
+
+[[segments]]
+id = "1-s230"
+start = 510.588
+end = 514.208
+speaker = "speaker_0"
+ja = "17 18 19 20 30 40"
+zh = "17 18 19 20 30 40"
+
+[[segments]]
+id = "1-s231"
+start = 516.048
+end = 516.6
+speaker = "speaker_0"
+ja = "50"
+zh = "50"
+
+[[segments]]
+id = "1-s232"
+start = 517.908
+end = 518.45
+speaker = "speaker_0"
+ja = "90"
+zh = "90"
+
+[[segments]]
+id = "1-s233"
+start = 520.448
+end = 521.548
+speaker = "speaker_0"
+ja = "100開きました"
+zh = "开了100个"
+
+[[segments]]
+id = "1-s234"
+start = 523.668
+end = 524.628
+speaker = "speaker_0"
+ja = "あれ？ あれ？"
+zh = "咦？ 咦？"
+
+[[segments]]
+id = "1-s236"
+start = 525.068
+end = 525.648
+speaker = "speaker_0"
+ja = "まずそう"
+zh = "不妙"
+
+[[segments]]
+id = "1-s237"
+start = 528.488
+end = 529.828
+speaker = "speaker_0"
+ja = "ちょっとやめておきましょうか"
+zh = "还是先停下吧"
+
+[[segments]]
+id = "1-s239"
+start = 530.628
+end = 533.588
+speaker = "speaker_0"
+ja = "それ今動いてますか？ これ今大丈夫ですか？"
+zh = "现在还在动吗？ 这样没问题吧？"
+
+[[segments]]
+id = "1-s240"
+start = 534.088
+end = 536.848
+speaker = "speaker_0"
+ja = "今193ページ開いております"
+zh = "现在开着193个网页"
+
+[[segments]]
+id = "1-s241"
+start = 537.368
+end = 538.828
+speaker = "speaker_0"
+ja = "ちょっと画面変えましょうか"
+zh = "换个画面吧"
+
+[[segments]]
+id = "1-s244"
+start = 540.308
+end = 541.648
+speaker = "speaker_0"
+ja = "全部がぐるぐるになっています"
+zh = "全都在转圈圈了"
+
+[[segments]]
+id = "1-s245"
+start = 542.348
+end = 543.028
+speaker = "speaker_0"
+ja = "消えないです"
+zh = "关不掉了"
+
+[[segments]]
+id = "1-s246"
+start = 544.268
+end = 547.448
+speaker = "speaker_0"
+ja = "ちょっとカクカク待ちに話すんですけど"
+zh = "趁着画面卡顿 先说几句"
+
+[[segments]]
+id = "1-s248"
+start = 547.728
+end = 550.528
+speaker = "speaker_0"
+ja = "ここの数字 気がつきました？"
+zh = "你们注意到这里的数字了吗"
+
+[[segments]]
+id = "1-s250"
+start = 550.728
+end = 552.028
+speaker = "speaker_0"
+ja = "これですね"
+zh = "就是这个"
+
+[[segments]]
+id = "1-s251"
+start = 552.388
+end = 554.548
+speaker = "speaker_0"
+ja = "心拍数となっております"
+zh = "这个是心率"
+
+[[segments]]
+id = "1-s254"
+start = 555.608
+end = 560.368
+speaker = "speaker_0"
+ja = "してはる初配信を心拍数で\n表しておこうかなと思って"
+zh = "想用心率记录下してはる的首次直播"
+
+[[segments]]
+id = "1-s256"
+start = 560.828
+end = 567.008
+speaker = "speaker_0"
+ja = "いつも心拍数が遅いので\n50とかになる時も全然あるんですけど"
+zh = "我平时心跳很慢 降到50也是常事"
+
+[[segments]]
+id = "1-s258"
+start = 567.388
+end = 569.448
+speaker = "speaker_0"
+ja = "ちょっと破裂してしまいます"
+zh = "现在心脏都快炸了"
+
+[[segments]]
+id = "1-s260"
+start = 569.928
+end = 572.268
+speaker = "speaker_0"
+ja = "これは成長型コンテンツなので"
+zh = "这可是成长型节目"
+
+[[segments]]
+id = "1-s262"
+start = 572.988
+end = 577.068
+speaker = "speaker_0"
+ja = "これが3年後どうなるか\n見ものだと思いませんか？"
+zh = "三年后会变成什么样 你们不好奇吗"
+
+[[segments]]
+id = "1-s263"
+start = 577.248
+end = 580.328
+speaker = "speaker_0"
+ja = "私は50のまま配信に耐えたいですよ"
+zh = "我想保持50的心率撑完直播"
+
+[[segments]]
+id = "1-s265"
+start = 580.968
+end = 582.228
+speaker = "speaker_0"
+ja = "最後になるんですけど"
+zh = "最后呢"
+
+[[segments]]
+id = "1-s266"
+start = 582.748
+end = 585.188
+speaker = "speaker_0"
+ja = "お知らせがございます"
+zh = "有个消息要宣布"
+
+[[segments]]
+id = "c001"
+start = 587.188
+end = 588.4
+speaker = "speaker_0"
+ja = "やってみたいんですけど"
+zh = "我想试试"
+
+[[segments]]
+id = "c002"
+start = 588.45
+end = 590.828
+speaker = "speaker_0"
+ja = "ごめんなさい\nお知らせとは全く関係ないんですが"
+zh = "抱歉 跟要宣布的事完全无关"
+
+[[segments]]
+id = "1-s270"
+start = 591.348
+end = 593.228
+speaker = "speaker_0"
+ja = "やってみたいことがあるんですが"
+zh = "有件事想试试看"
+
+[[segments]]
+id = "1-s272"
+start = 594.008
+end = 595.528
+speaker = "speaker_0"
+ja = "この心拍数ね"
+zh = "就是这个心率"
+
+[[segments]]
+id = "1-s273"
+start = 596.508
+end = 598.628
+speaker = "speaker_0"
+ja = "アンガーマネジメントならぬ"
+zh = "不是愤怒管理"
+
+[[segments]]
+id = "1-s274"
+start = 599.388
+end = 601.068
+speaker = "speaker_0"
+ja = "緊張マネジメントをしたくて"
+zh = "我想做个紧张管理"
+
+[[segments]]
+id = "c003"
+start = 601.488
+end = 603.75
+speaker = "speaker_0"
+ja = "一旦落ち着いてみていいですか？"
+zh = "可以先试着平静一下吗"
+
+[[segments]]
+id = "c004"
+start = 603.8
+end = 606.188
+speaker = "speaker_0"
+ja = "どこまで下げられるか\nちょっとやってみたくて"
+zh = "想试试心率能降到多少"
+
+[[segments]]
+id = "1-s277"
+start = 606.868
+end = 607.868
+speaker = "speaker_0"
+ja = "深呼吸をします"
+zh = "深呼吸一下"
+
+[[segments]]
+id = "1-s278"
+start = 620.048
+end = 622.808
+speaker = "speaker_0"
+ja = "私にかかればこんなもんですよ"
+zh = "对我来说就是小菜一碟"
+
+[[segments]]
+id = "1-s280"
+start = 623.387
+end = 624.928
+speaker = "speaker_0"
+ja = "ということでお知らせです"
+zh = "那么来宣布消息"
+
+[[segments]]
+id = "1-s281"
+start = 625.188
+end = 627.148
+speaker = "speaker_0"
+ja = "この度 なんとなんと"
+zh = "这次竟然——"
+
+[[segments]]
+id = "1-s283"
+start = 627.428
+end = 631.188
+speaker = "speaker_0"
+ja = "してはるのLINEスタンプを発売いたします"
+zh = "してはる的LINE贴图要发售啦"
+
+[[segments]]
+id = "1-s284"
+start = 632.728
+end = 637.028
+speaker = "speaker_0"
+ja = "全32種 250円となっております"
+zh = "全套32款 售价250日元"
+
+[[segments]]
+id = "1-s287"
+start = 637.708
+end = 639.648
+speaker = "speaker_0"
+ja = "全部描き下ろしましたのでね"
+zh = "全都是新画的"
+
+[[segments]]
+id = "1-s288"
+start = 640.148
+end = 641.488
+speaker = "speaker_0"
+ja = "いっぱい描いたので"
+zh = "画了好多张"
+
+[[segments]]
+id = "1-s289"
+start = 641.988
+end = 645.568
+speaker = "speaker_0"
+ja = "ぜひいっぱい使ってくださると嬉しいです"
+zh = "希望大家多多使用"
+
+[[segments]]
+id = "1-s291"
+start = 646.048
+end = 650.088
+speaker = "speaker_0"
+ja = "なんとLINEスタンプ 7月から値上げをします"
+zh = "LINE贴图居然从7月起要涨价了"
+
+[[segments]]
+id = "1-s292"
+start = 651.008
+end = 655.348
+speaker = "speaker_0"
+ja = "6月中にご購入いただいた方がお得ですよ"
+zh = "所以趁6月买更划算哦"
+
+[[segments]]
+id = "1-s294"
+start = 655.588
+end = 657.228
+speaker = "speaker_0"
+ja = "ということをここで言わせていただきます"
+zh = "在这里提醒一下大家"
+
+[[segments]]
+id = "c005"
+start = 659.033
+end = 660.1
+speaker = "speaker_0"
+ja = "ということでみなさま"
+zh = "那么各位"
+
+[[segments]]
+id = "c006"
+start = 660.1
+end = 662.233
+speaker = "speaker_0"
+ja = "LINEスタンプを発売いたします！"
+zh = "LINE贴图要发售啦！"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "原画は660.100で前の字幕から直接切替 相隣フレーム確認"
+
+[[segments]]
+id = "c007"
+start = 662.233
+end = 665.3
+speaker = "speaker_0"
+ja = "なんとこのLINEスタンプ\n7月から値上げとなりますので"
+zh = "LINE贴图从7月起就要涨价了"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "原画662.233の直接切替を保持"
+
+[[segments]]
+id = "c008"
+start = 665.3
+end = 668.267
+speaker = "speaker_0"
+ja = "買おうかなーと思っていた\n気になるスタンプがある方は"
+zh = "要是有看中却还没下手的贴图"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "原画665.300の直接切替を保持"
+
+[[segments]]
+id = "c009"
+start = 668.267
+end = 671.567
+speaker = "speaker_0"
+ja = "7月になる前に買っておくことを\nおすすめいたします"
+zh = "建议大家赶在7月之前买哦"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "原画668.267の直接切替を保持"
+
+[[segments]]
+id = "c010"
+start = 672.128
+end = 676.488
+speaker = "speaker_0"
+ja = "じゃあ皆様 またお会いしましょう\nありがとうございました"
+zh = "那么我们下次再见 谢谢大家"
+
+[[segments]]
+id = "c011"
+start = 678.088
+end = 679.548
+speaker = "speaker_0"
+ja = "お水が飲みたいです"
+zh = "好想喝水"
+
+[[segments]]
+id = "c012"
+start = 680.588
+end = 681.533
+speaker = "speaker_0"
+ja = "バイバイ"
+zh = "拜拜"
+
+[[segments]]
+id = "c013"
+start = 681.533
+end = 683.167
+speaker = "speaker_0"
+ja = "そして配信が終わります"
+zh = "然后直播结束了"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "681.533で画面旁白字幕が出現 前の直播別れと連続"
+
+[[segments]]
+id = "c014"
+start = 683.167
+end = 684.3
+speaker = "speaker_0"
+ja = "終わるということは"
+zh = "结束就意味着"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "原画683.167の直接切替を保持"
+
+[[segments]]
+id = "c015"
+start = 684.3
+end = 686.067
+speaker = "speaker_0"
+ja = "何かが始まるということです"
+zh = "有新的东西要开始了"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "原画684.300の直接切替を保持"
+
+[[segments]]
+id = "c016"
+start = 692.167
+end = 692.567
+speaker = "speaker_0"
+ja = "そう"
+zh = "没错"
+
+[[segments]]
+id = "c017"
+start = 692.567
+end = 695.967
+speaker = "speaker_0"
+ja = "ドパミンデトックス初配信編ですね"
+zh = "多巴胺戒断 首次直播篇"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "原画692.567の直接切替を保持"
+
+[[segments]]
+id = "c018"
+start = 695.967
+end = 697.267
+speaker = "speaker_0"
+ja = "今回はこの画面のまま"
+zh = "这次就这么一个画面"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "原画の字幕直接切替"
+
+[[segments]]
+id = "c019"
+start = 697.267
+end = 698.367
+speaker = "speaker_0"
+ja = "1時間"
+zh = "一小时"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "原画697.267で大字1時間に切替"
+
+[[segments]]
+id = "c020"
+start = 698.367
+end = 700.233
+speaker = "speaker_0"
+ja = "みなさまには耐久していただきました"
+zh = "让各位坚持了这么久"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "原画698.367の直接切替を保持"
+
+[[segments]]
+id = "c021"
+start = 700.233
+end = 702.433
+speaker = "speaker_0"
+ja = "この動画を見てくださった皆様だけに"
+zh = "只给看了这条视频的各位"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "原画700.233の直接切替を保持"
+
+[[segments]]
+id = "c022"
+start = 702.433
+end = 704.5
+speaker = "speaker_0"
+ja = "耐久率をお見せいたしましょう"
+zh = "看看有多少人坚持下来了"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "原画702.433の直接切替を保持"
+
+[[segments]]
+id = "c023"
+start = 704.5
+end = 705.233
+speaker = "speaker_0"
+ja = "ジャジャン！"
+zh = "锵锵！"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "原画704.500の図表切替と同期"
+
+[[segments]]
+id = "c024"
+start = 705.633
+end = 708.167
+speaker = "speaker_0"
+ja = "終わりの見えない時間を耐え抜いた視聴者"
+zh = "熬过这段无尽等待的观众"
+
+[[segments]]
+id = "c025"
+start = 708.167
+end = 709.533
+speaker = "speaker_0"
+ja = "なんと3%"
+zh = "竟然有3%"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "原画708.167で3%を大字強調"
+
+[[segments]]
+id = "c026"
+start = 709.533
+end = 712.167
+speaker = "speaker_0"
+ja = "そしてネタバレを求めて\nシークバーに乗って飛んできた"
+zh = "而为了偷看结局 拖着进度条飞来的"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "原画709.533の直接切替を保持"
+
+[[segments]]
+id = "c027"
+start = 712.167
+end = 714.067
+speaker = "speaker_0"
+ja = "現役ドパミン中毒者"
+zh = "现役多巴胺成瘾者"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "原画712.167の直接切替を保持"
+
+[[segments]]
+id = "c028"
+start = 714.067
+end = 715.6
+speaker = "speaker_0"
+ja = "6%！"
+zh = "6%！"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "原画714.067で大字6%"
+
+[[segments]]
+id = "c029"
+start = 715.6
+end = 717.933
+speaker = "speaker_0"
+ja = "6%の皆さ〜ん！"
+zh = "这6%的各位——！"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "原画715.600の直接切替を保持"
+
+[[segments]]
+id = "c030"
+start = 717.933
+end = 720.2
+speaker = "speaker_0"
+ja = "ば〜れてますよ〜！"
+zh = "被我发现了哦——！"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "原画717.933の暗転字幕切替"
+
+[[segments]]
+id = "c031"
+start = 720.2
+end = 722.067
+speaker = "speaker_0"
+ja = "そして完全配信終了"
+zh = "然后直播彻底结束了"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "原画720.200の直接切替を保持"
+
+[[segments]]
+id = "c032"
+start = 722.067
+end = 724.233
+speaker = "speaker_0"
+ja = "私がどうなったかと申しますと"
+zh = "至于我变成了什么样"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "原画722.067の直接切替を保持"
+
+[[segments]]
+id = "c033"
+start = 724.233
+end = 725.933
+speaker = "speaker_0"
+ja = "これですね〜"
+zh = "就是这样啦"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "原画724.233の倒れたイラストへの切替"
+
+[[segments]]
+id = "c034"
+start = 725.933
+end = 728.667
+speaker = "speaker_0"
+ja = "「10万人の瞬間を見逃した時のしてはる」"
+zh = "「错过突破10万那一刻的してはる」"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "原画725.933の過去動画サムネイルと字幕の切替"
+
+[[segments]]
+id = "c035"
+start = 728.667
+end = 729.467
+speaker = "speaker_0"
+ja = "なんですけども"
+zh = "就是这张图"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "原画728.667の直接切替を保持"
+
+[[segments]]
+id = "c036"
+start = 729.467
+end = 732.967
+speaker = "speaker_0"
+ja = "まさかこの絵を\n使い回すことになるとは思いませんでした"
+zh = "没想到这张图居然还有再用上的一天"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "原画729.467の直接切替を保持"
+
+[[segments]]
+id = "c037"
+start = 732.967
+end = 733.767
+speaker = "speaker_0"
+ja = "いやはや"
+zh = "哎呀呀"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "原画732.967の直接切替を保持"
+
+[[segments]]
+id = "c038"
+start = 733.767
+end = 736.167
+speaker = "speaker_0"
+ja = "使用回数が増えたことで単価が下がって"
+zh = "用得越多次 平均成本就越低"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "原画733.767の直接切替を保持"
+
+[[segments]]
+id = "c039"
+start = 736.167
+end = 738.267
+speaker = "speaker_0"
+ja = "ラッキーリサイクルですねぇ"
+zh = "回收再利用 真划算呢"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "原画736.167の虹色演出への切替"
+
+[[segments]]
+id = "c040"
+start = 738.267
+end = 739.5
+speaker = "speaker_0"
+ja = "いかがでしたかみなさん"
+zh = "各位感觉如何"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "原画738.267の直接切替を保持"
+
+[[segments]]
+id = "c041"
+start = 739.5
+end = 741.5
+speaker = "speaker_0"
+ja = "動画のしてはると配信のしてはる"
+zh = "视频和直播里的してはる"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "原画739.500の直接切替を保持"
+
+[[segments]]
+id = "c042"
+start = 741.5
+end = 742.5
+speaker = "speaker_0"
+ja = "編集の偉大さを"
+zh = "剪辑有多伟大"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "原画741.500で大字強調"
+
+[[segments]]
+id = "c043"
+start = 742.5
+end = 744.633
+speaker = "speaker_0"
+ja = "感じていただけたのではないでしょうか"
+zh = "大家应该体会到了吧"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "原画742.500の直接切替を保持"
+
+[[segments]]
+id = "c044"
+start = 744.633
+end = 747.733
+speaker = "speaker_0"
+ja = "また遠くないうちに\n配信を試みようと思っています"
+zh = "我打算过阵子再试着播一次"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "原画744.633の直接切替を保持"
+
+[[segments]]
+id = "c045"
+start = 747.733
+end = 751.533
+speaker = "speaker_0"
+ja = "ただ動画を中心に活動する方針には\nおそらく変わりないので"
+zh = "不过我应该还是会以做视频为主"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "原画747.733の直接切替を保持"
+
+[[segments]]
+id = "c046"
+start = 751.533
+end = 752.933
+speaker = "speaker_0"
+ja = "ご安心くださいね"
+zh = "请大家放心"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "原画751.533の直接切替を保持"
+
+[[segments]]
+id = "c047"
+start = 752.933
+end = 754.7
+speaker = "speaker_0"
+ja = "これからも私はやりたいように"
+zh = "今后我也会随自己的心意"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "原画752.933の直接切替を保持"
+
+[[segments]]
+id = "c048"
+start = 754.7
+end = 756.967
+speaker = "speaker_0"
+ja = "作りたい動画を楽しく作っていきます"
+zh = "开开心心地做想做的视频"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "原画754.700の直接切替を保持"
+
+[[segments]]
+id = "c049"
+start = 756.967
+end = 758.767
+speaker = "speaker_0"
+ja = "またいつかの振り返り配信まで"
+zh = "下次再做回顾直播之前"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "原画756.967の直接切替を保持"
+
+[[segments]]
+id = "c050"
+start = 758.767
+end = 761
+speaker = "speaker_0"
+ja = "この配信は奥の奥の奥底に"
+zh = "就把这次直播藏到最最深处"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "原画758.767の暗背景への切替"
+
+[[segments]]
+id = "c051"
+start = 761
+end = 762.933
+speaker = "speaker_0"
+ja = "封印しておきましょうね"
+zh = "封印起来吧"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "原画761.000の直接切替を保持"
+
+[[segments]]
+id = "c052"
+start = 762.933
+end = 764.333
+speaker = "speaker_0"
+ja = "アーカイブは残してあるので"
+zh = "回放倒是留着"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "原画762.933の直接切替を保持"
+
+[[segments]]
+id = "c053"
+start = 764.333
+end = 766.267
+speaker = "speaker_0"
+ja = "概要欄にペチッと貼っておきます"
+zh = "啪地贴到简介栏里"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "原画764.333の直接切替を保持"
+
+[[segments]]
+id = "c054"
+start = 766.267
+end = 768.733
+speaker = "speaker_0"
+ja = "本編気になる方は覗いてみてください"
+zh = "好奇完整版的可以去瞅瞅"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "原画766.267の直接切替を保持"
+
+[[segments]]
+id = "c055"
+start = 768.733
+end = 769.933
+speaker = "speaker_0"
+ja = "それでは！"
+zh = "那么再见！"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "原画768.733の別れの大字字幕"
+
+[[segments]]
+id = "c056"
+start = 775.9
+end = 777.967
+speaker = "speaker_0"
+ja = "な〜んちゃって！"
+zh = "骗你们的啦！"
+
+[[segments]]
+id = "c057"
+start = 777.967
+end = 779.667
+speaker = "speaker_0"
+ja = "ここまで全部仕込みですよ"
+zh = "到这里全是安排好的"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "原画777.967の直接切替を保持"
+
+[[segments]]
+id = "c058"
+start = 779.667
+end = 781.4
+speaker = "speaker_0"
+ja = "ここまで全てが想定内"
+zh = "一切都在计划之中"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "原画779.667の直接切替を保持"
+
+[[segments]]
+id = "c059"
+start = 781.4
+end = 783.233
+speaker = "speaker_0"
+ja = "かつここまで全てがテンプレで"
+zh = "而且到这里全都是套路——"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "原画781.400から逐字露出し783.233で黒に切れる未完句を保持"

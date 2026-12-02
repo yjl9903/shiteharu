@@ -1,0 +1,114 @@
+version = 1
+
+[source]
+kind = "transcript"
+generated_at = "2026-10-18T16:18:57.940Z"
+
+[[segments]]
+id = "1-s1"
+start = 523.66
+end = 523.84
+speaker = "speaker_0"
+ja = "あれ"
+
+[[segments.words]]
+text = "あ"
+start = 523.66
+end = 523.74
+speaker = "speaker_0"
+confidence = 0.9997938104494132
+type = "word"
+
+[[segments.words]]
+text = "れ"
+start = 523.76
+end = 523.84
+speaker = "speaker_0"
+confidence = 0.9997938104494132
+type = "word"
+
+[[segments]]
+id = "1-s2"
+start = 524.32
+end = 524.56
+speaker = "speaker_0"
+ja = "？あれ"
+
+[[segments.words]]
+text = "？"
+start = 524.32
+end = 524.34
+speaker = "speaker_0"
+confidence = 0.528338106755175
+type = "word"
+
+[[segments.words]]
+text = "あ"
+start = 524.34
+end = 524.42
+speaker = "speaker_0"
+confidence = 0.999960066482082
+type = "word"
+
+[[segments.words]]
+text = "れ"
+start = 524.42
+end = 524.56
+speaker = "speaker_0"
+confidence = 0.999960066482082
+type = "word"
+
+[[segments]]
+id = "1-s3"
+start = 524.88
+end = 525.58
+speaker = "speaker_0"
+ja = "？困りそう。"
+
+[[segments.words]]
+text = "？"
+start = 524.88
+end = 524.92
+speaker = "speaker_0"
+confidence = 0.9865599768527775
+type = "word"
+
+[[segments.words]]
+text = "困"
+start = 524.92
+end = 525
+speaker = "speaker_0"
+confidence = 0.5079112704520908
+type = "word"
+
+[[segments.words]]
+text = "り"
+start = 525.12
+end = 525.3
+speaker = "speaker_0"
+confidence = 0.9770055776541129
+type = "word"
+
+[[segments.words]]
+text = "そ"
+start = 525.32
+end = 525.4
+speaker = "speaker_0"
+confidence = 0.9998059649340285
+type = "word"
+
+[[segments.words]]
+text = "う"
+start = 525.4
+end = 525.58
+speaker = "speaker_0"
+confidence = 0.9998059649340285
+type = "word"
+
+[[segments.words]]
+text = "。"
+start = 525.58
+end = 525.58
+speaker = "speaker_0"
+confidence = 0.9427982746787662
+type = "word"

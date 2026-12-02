@@ -1,0 +1,24 @@
+id = "clip-434000-439000"
+label = "proof-b-death"
+source_media = "../../downloads/同接1万を置き去りにした初配信、その裏側とは… [-JWRBhLtfaA].mkv"
+source_media_sha256 = "f151e579db096acf34d715ad3f3e489d1771b2b6f58c4898aa3c315d8293b85d"
+source_audio = "source.m4a"
+segments = "segments.toml"
+created_at = "2026-10-18T16:16:41.039Z"
+updated_at = "2026-10-18T16:16:43.072Z"
+provider = "elevenlabs"
+model = "scribe_v2"
+segmenter = "integrated"
+strategy = "single_file"
+start = 434
+end = 439
+
+[[chunks]]
+audio = "source.m4a"
+checkpoint = "checkpoints/input-000.toml"
+start = 0
+end = 5
+absolute_start = 434
+absolute_end = 439
+size = 45593
+sha256 = "50f8e8ac9e68b7603f3bac00947bc7fa05284c0c0388362f32109fc6833e0e33"

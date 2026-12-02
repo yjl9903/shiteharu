@@ -1,0 +1,3366 @@
+version = 1
+
+[source]
+kind = "transcript"
+generated_at = "2026-10-18T16:17:08.080Z"
+
+[[segments]]
+id = "1-s1"
+start = 577.44
+end = 578.44
+speaker = "speaker_0"
+ja = "私は五十のまま"
+
+[[segments.words]]
+text = "私"
+start = 577.44
+end = 577.54
+speaker = "speaker_0"
+confidence = 0.9999218048193594
+type = "word"
+
+[[segments.words]]
+text = "は"
+start = 577.64
+end = 577.66
+speaker = "speaker_0"
+confidence = 0.9999218048193594
+type = "word"
+
+[[segments.words]]
+text = "五"
+start = 577.68
+end = 577.86
+speaker = "speaker_0"
+confidence = 0.5510577448865656
+type = "word"
+
+[[segments.words]]
+text = "十"
+start = 577.86
+end = 578.06
+speaker = "speaker_0"
+confidence = 0.5510577448865656
+type = "word"
+
+[[segments.words]]
+text = "の"
+start = 578.06
+end = 578.22
+speaker = "speaker_0"
+confidence = 0.9999741322534375
+type = "word"
+
+[[segments.words]]
+text = "ま"
+start = 578.26
+end = 578.34
+speaker = "speaker_0"
+confidence = 0.9999806884689187
+type = "word"
+
+[[segments.words]]
+text = "ま"
+start = 578.34
+end = 578.44
+speaker = "speaker_0"
+confidence = 0.9999806884689187
+type = "word"
+
+[[segments]]
+id = "1-s2"
+start = 579.02
+end = 580.32
+speaker = "speaker_0"
+ja = "配信に耐えたいですよ。"
+
+[[segments.words]]
+text = "配"
+start = 579.02
+end = 579.1
+speaker = "speaker_0"
+confidence = 0.9999313401638235
+type = "word"
+
+[[segments.words]]
+text = "信"
+start = 579.1
+end = 579.28
+speaker = "speaker_0"
+confidence = 0.9999313401638235
+type = "word"
+
+[[segments.words]]
+text = "に"
+start = 579.28
+end = 579.46
+speaker = "speaker_0"
+confidence = 0.9853580161125522
+type = "word"
+
+[[segments.words]]
+text = "耐"
+start = 579.54
+end = 579.58
+speaker = "speaker_0"
+confidence = 0.9862254698190706
+type = "word"
+
+[[segments.words]]
+text = "え"
+start = 579.58
+end = 579.78
+speaker = "speaker_0"
+confidence = 0.9995802019682769
+type = "word"
+
+[[segments.words]]
+text = "た"
+start = 579.78
+end = 579.86
+speaker = "speaker_0"
+confidence = 0.9999501729989247
+type = "word"
+
+[[segments.words]]
+text = "い"
+start = 579.86
+end = 580.02
+speaker = "speaker_0"
+confidence = 0.9999501729989247
+type = "word"
+
+[[segments.words]]
+text = "で"
+start = 580.02
+end = 580.1
+speaker = "speaker_0"
+confidence = 0.9999666225125773
+type = "word"
+
+[[segments.words]]
+text = "す"
+start = 580.1
+end = 580.2
+speaker = "speaker_0"
+confidence = 0.9999666225125773
+type = "word"
+
+[[segments.words]]
+text = "よ"
+start = 580.2
+end = 580.32
+speaker = "speaker_0"
+confidence = 0.9999666225125773
+type = "word"
+
+[[segments.words]]
+text = "。"
+start = 580.32
+end = 580.32
+speaker = "speaker_0"
+confidence = 0.9999914170043662
+type = "word"
+
+[[segments]]
+id = "1-s3"
+start = 580.86
+end = 582.14
+speaker = "speaker_0"
+ja = "まあ最後になるんですけど、"
+
+[[segments.words]]
+text = "ま"
+start = 580.86
+end = 580.96
+speaker = "speaker_0"
+confidence = 0.5905000184462736
+type = "word"
+
+[[segments.words]]
+text = "あ"
+start = 580.96
+end = 580.98
+speaker = "speaker_0"
+confidence = 0.5905000184462736
+type = "word"
+
+[[segments.words]]
+text = "最"
+start = 581.1
+end = 581.24
+speaker = "speaker_0"
+confidence = 0.9982756359375446
+type = "word"
+
+[[segments.words]]
+text = "後"
+start = 581.24
+end = 581.36
+speaker = "speaker_0"
+confidence = 0.9982756359375446
+type = "word"
+
+[[segments.words]]
+text = "に"
+start = 581.36
+end = 581.48
+speaker = "speaker_0"
+confidence = 0.9999983310727032
+type = "word"
+
+[[segments.words]]
+text = "な"
+start = 581.48
+end = 581.56
+speaker = "speaker_0"
+confidence = 0.9999983310727032
+type = "word"
+
+[[segments.words]]
+text = "る"
+start = 581.56
+end = 581.68
+speaker = "speaker_0"
+confidence = 0.9999983310727032
+type = "word"
+
+[[segments.words]]
+text = "ん"
+start = 581.68
+end = 581.72
+speaker = "speaker_0"
+confidence = 0.9999899865198352
+type = "word"
+
+[[segments.words]]
+text = "で"
+start = 581.72
+end = 581.84
+speaker = "speaker_0"
+confidence = 0.9999899865198352
+type = "word"
+
+[[segments.words]]
+text = "す"
+start = 581.84
+end = 581.98
+speaker = "speaker_0"
+confidence = 0.9999899865198352
+type = "word"
+
+[[segments.words]]
+text = "け"
+start = 581.98
+end = 582.04
+speaker = "speaker_0"
+confidence = 0.9999899865198352
+type = "word"
+
+[[segments.words]]
+text = "ど"
+start = 582.04
+end = 582.14
+speaker = "speaker_0"
+confidence = 0.9999899865198352
+type = "word"
+
+[[segments.words]]
+text = "、"
+start = 582.14
+end = 582.14
+speaker = "speaker_0"
+confidence = 0.9998711513688372
+type = "word"
+
+[[segments]]
+id = "1-s4"
+start = 582.74
+end = 585.18
+speaker = "speaker_0"
+ja = "お知らせが、お知らせがございます。"
+
+[[segments.words]]
+text = "お"
+start = 582.74
+end = 582.88
+speaker = "speaker_0"
+confidence = 0.9994700380728284
+type = "word"
+
+[[segments.words]]
+text = "知"
+start = 582.88
+end = 583.08
+speaker = "speaker_0"
+confidence = 0.9994700380728284
+type = "word"
+
+[[segments.words]]
+text = "ら"
+start = 583.08
+end = 583.16
+speaker = "speaker_0"
+confidence = 0.9994700380728284
+type = "word"
+
+[[segments.words]]
+text = "せ"
+start = 583.16
+end = 583.36
+speaker = "speaker_0"
+confidence = 0.9994700380728284
+type = "word"
+
+[[segments.words]]
+text = "が"
+start = 583.36
+end = 583.78
+speaker = "speaker_0"
+confidence = 0.7515853508286497
+type = "word"
+
+[[segments.words]]
+text = "、"
+start = 583.78
+end = 583.78
+speaker = "speaker_0"
+confidence = 0.8958447683472821
+type = "word"
+
+[[segments.words]]
+text = "お"
+start = 583.86
+end = 584
+speaker = "speaker_0"
+confidence = 0.9997355445438014
+type = "word"
+
+[[segments.words]]
+text = "知"
+start = 584
+end = 584.1
+speaker = "speaker_0"
+confidence = 0.9997355445438014
+type = "word"
+
+[[segments.words]]
+text = "ら"
+start = 584.1
+end = 584.26
+speaker = "speaker_0"
+confidence = 0.9997355445438014
+type = "word"
+
+[[segments.words]]
+text = "せ"
+start = 584.26
+end = 584.44
+speaker = "speaker_0"
+confidence = 0.9997355445438014
+type = "word"
+
+[[segments.words]]
+text = "が"
+start = 584.44
+end = 584.6
+speaker = "speaker_0"
+confidence = 0.9996416661154023
+type = "word"
+
+[[segments.words]]
+text = "ご"
+start = 584.6
+end = 584.72
+speaker = "speaker_0"
+confidence = 0.9996416661154023
+type = "word"
+
+[[segments.words]]
+text = "ざ"
+start = 584.72
+end = 584.82
+speaker = "speaker_0"
+confidence = 0.9996416661154023
+type = "word"
+
+[[segments.words]]
+text = "い"
+start = 584.82
+end = 584.9
+speaker = "speaker_0"
+confidence = 0.9996416661154023
+type = "word"
+
+[[segments.words]]
+text = "ま"
+start = 584.9
+end = 585.08
+speaker = "speaker_0"
+confidence = 0.9996416661154023
+type = "word"
+
+[[segments.words]]
+text = "す"
+start = 585.08
+end = 585.18
+speaker = "speaker_0"
+confidence = 0.9996416661154023
+type = "word"
+
+[[segments.words]]
+text = "。"
+start = 585.18
+end = 585.18
+speaker = "speaker_0"
+confidence = 0.999998927117538
+type = "word"
+
+[[segments]]
+id = "1-s5"
+start = 586.2
+end = 586.58
+speaker = "speaker_0"
+ja = "ちょっとあの、"
+
+[[segments.words]]
+text = "ち"
+start = 586.2
+end = 586.22
+speaker = "speaker_0"
+confidence = 0.9998749650871561
+type = "word"
+
+[[segments.words]]
+text = "ょ"
+start = 586.22
+end = 586.26
+speaker = "speaker_0"
+confidence = 0.9998749650871561
+type = "word"
+
+[[segments.words]]
+text = "っ"
+start = 586.26
+end = 586.3
+speaker = "speaker_0"
+confidence = 0.9998749650871561
+type = "word"
+
+[[segments.words]]
+text = "と"
+start = 586.3
+end = 586.38
+speaker = "speaker_0"
+confidence = 0.9998749650871561
+type = "word"
+
+[[segments.words]]
+text = "あ"
+start = 586.38
+end = 586.44
+speaker = "speaker_0"
+confidence = 0.9999864103261001
+type = "word"
+
+[[segments.words]]
+text = "の"
+start = 586.44
+end = 586.58
+speaker = "speaker_0"
+confidence = 0.9999864103261001
+type = "word"
+
+[[segments.words]]
+text = "、"
+start = 586.58
+end = 586.58
+speaker = "speaker_0"
+confidence = 0.9999936819476216
+type = "word"
+
+[[segments]]
+id = "1-s6"
+start = 587.2
+end = 590.24
+speaker = "speaker_0"
+ja = "やってみたいんですけど、あ、ごめんなさい、お知らせとは全く関係"
+
+[[segments.words]]
+text = "や"
+start = 587.2
+end = 587.32
+speaker = "speaker_0"
+confidence = 0.9999967813595916
+type = "word"
+
+[[segments.words]]
+text = "っ"
+start = 587.32
+end = 587.38
+speaker = "speaker_0"
+confidence = 0.9999967813595916
+type = "word"
+
+[[segments.words]]
+text = "て"
+start = 587.38
+end = 587.46
+speaker = "speaker_0"
+confidence = 0.9999967813595916
+type = "word"
+
+[[segments.words]]
+text = "み"
+start = 587.46
+end = 587.62
+speaker = "speaker_0"
+confidence = 0.9999102434642076
+type = "word"
+
+[[segments.words]]
+text = "た"
+start = 587.62
+end = 587.7
+speaker = "speaker_0"
+confidence = 0.9999102434642076
+type = "word"
+
+[[segments.words]]
+text = "い"
+start = 587.7
+end = 587.8
+speaker = "speaker_0"
+confidence = 0.9999102434642076
+type = "word"
+
+[[segments.words]]
+text = "ん"
+start = 587.8
+end = 587.86
+speaker = "speaker_0"
+confidence = 0.9999926090786457
+type = "word"
+
+[[segments.words]]
+text = "で"
+start = 587.86
+end = 587.94
+speaker = "speaker_0"
+confidence = 0.9999926090786457
+type = "word"
+
+[[segments.words]]
+text = "す"
+start = 587.94
+end = 588.04
+speaker = "speaker_0"
+confidence = 0.9999926090786457
+type = "word"
+
+[[segments.words]]
+text = "け"
+start = 588.04
+end = 588.14
+speaker = "speaker_0"
+confidence = 0.9999926090786457
+type = "word"
+
+[[segments.words]]
+text = "ど"
+start = 588.14
+end = 588.34
+speaker = "speaker_0"
+confidence = 0.9999926090786457
+type = "word"
+
+[[segments.words]]
+text = "、"
+start = 588.34
+end = 588.34
+speaker = "speaker_0"
+confidence = 0.9997695023744665
+type = "word"
+
+[[segments.words]]
+text = "あ"
+start = 588.38
+end = 588.46
+speaker = "speaker_0"
+confidence = 0.749531286053931
+type = "word"
+
+[[segments.words]]
+text = "、"
+start = 588.46
+end = 588.46
+speaker = "speaker_0"
+confidence = 1
+type = "word"
+
+[[segments.words]]
+text = "ご"
+start = 588.48
+end = 588.56
+speaker = "speaker_0"
+confidence = 0.9999966621509202
+type = "word"
+
+[[segments.words]]
+text = "め"
+start = 588.56
+end = 588.6
+speaker = "speaker_0"
+confidence = 0.9858958241384141
+type = "word"
+
+[[segments.words]]
+text = "ん"
+start = 588.6
+end = 588.66
+speaker = "speaker_0"
+confidence = 0.9999945164027223
+type = "word"
+
+[[segments.words]]
+text = "な"
+start = 588.66
+end = 588.74
+speaker = "speaker_0"
+confidence = 0.9999945164027223
+type = "word"
+
+[[segments.words]]
+text = "さ"
+start = 588.74
+end = 588.82
+speaker = "speaker_0"
+confidence = 0.9999997615814777
+type = "word"
+
+[[segments.words]]
+text = "い"
+start = 588.82
+end = 588.88
+speaker = "speaker_0"
+confidence = 0.9999997615814777
+type = "word"
+
+[[segments.words]]
+text = "、"
+start = 588.88
+end = 588.88
+speaker = "speaker_0"
+confidence = 0.9968173790926764
+type = "word"
+
+[[segments.words]]
+text = "お"
+start = 588.92
+end = 589.02
+speaker = "speaker_0"
+confidence = 0.9998013176012303
+type = "word"
+
+[[segments.words]]
+text = "知"
+start = 589.02
+end = 589.1
+speaker = "speaker_0"
+confidence = 0.9998013176012303
+type = "word"
+
+[[segments.words]]
+text = "ら"
+start = 589.1
+end = 589.24
+speaker = "speaker_0"
+confidence = 0.9998013176012303
+type = "word"
+
+[[segments.words]]
+text = "せ"
+start = 589.24
+end = 589.34
+speaker = "speaker_0"
+confidence = 0.9998013176012303
+type = "word"
+
+[[segments.words]]
+text = "と"
+start = 589.34
+end = 589.42
+speaker = "speaker_0"
+confidence = 0.9999991655356624
+type = "word"
+
+[[segments.words]]
+text = "は"
+start = 589.42
+end = 589.58
+speaker = "speaker_0"
+confidence = 0.9999991655356624
+type = "word"
+
+[[segments.words]]
+text = "全"
+start = 589.58
+end = 589.82
+speaker = "speaker_0"
+confidence = 0.9986730563904109
+type = "word"
+
+[[segments.words]]
+text = "く"
+start = 589.82
+end = 589.96
+speaker = "speaker_0"
+confidence = 0.9986730563904109
+type = "word"
+
+[[segments.words]]
+text = "関"
+start = 589.96
+end = 590.12
+speaker = "speaker_0"
+confidence = 0.9999973774024795
+type = "word"
+
+[[segments.words]]
+text = "係"
+start = 590.12
+end = 590.24
+speaker = "speaker_0"
+confidence = 0.9999973774024795
+type = "word"
+
+[[segments]]
+id = "1-s7"
+start = 590.24
+end = 590.82
+speaker = "speaker_0"
+ja = "ないんですが、"
+
+[[segments.words]]
+text = "な"
+start = 590.24
+end = 590.3
+speaker = "speaker_0"
+confidence = 0.9999823573372132
+type = "word"
+
+[[segments.words]]
+text = "い"
+start = 590.3
+end = 590.36
+speaker = "speaker_0"
+confidence = 0.9999823573372132
+type = "word"
+
+[[segments.words]]
+text = "ん"
+start = 590.36
+end = 590.4
+speaker = "speaker_0"
+confidence = 0.9999106010236644
+type = "word"
+
+[[segments.words]]
+text = "で"
+start = 590.4
+end = 590.48
+speaker = "speaker_0"
+confidence = 0.9999106010236644
+type = "word"
+
+[[segments.words]]
+text = "す"
+start = 590.48
+end = 590.64
+speaker = "speaker_0"
+confidence = 0.9999106010236644
+type = "word"
+
+[[segments.words]]
+text = "が"
+start = 590.64
+end = 590.82
+speaker = "speaker_0"
+confidence = 0.9999106010236644
+type = "word"
+
+[[segments.words]]
+text = "、"
+start = 590.82
+end = 590.82
+speaker = "speaker_0"
+confidence = 0.9991952701671271
+type = "word"
+
+[[segments]]
+id = "1-s8"
+start = 591.22
+end = 592.26
+speaker = "speaker_0"
+ja = "ちょっとやってみたいこと"
+
+[[segments.words]]
+text = "ち"
+start = 591.22
+end = 591.26
+speaker = "speaker_0"
+confidence = 0.5608199821727539
+type = "word"
+
+[[segments.words]]
+text = "ょ"
+start = 591.36
+end = 591.42
+speaker = "speaker_0"
+confidence = 0.5608199821727539
+type = "word"
+
+[[segments.words]]
+text = "っ"
+start = 591.42
+end = 591.42
+speaker = "speaker_0"
+confidence = 0.5608199821727539
+type = "word"
+
+[[segments.words]]
+text = "と"
+start = 591.42
+end = 591.42
+speaker = "speaker_0"
+confidence = 0.5608199821727539
+type = "word"
+
+[[segments.words]]
+text = "や"
+start = 591.42
+end = 591.42
+speaker = "speaker_0"
+confidence = 0.9999706753740273
+type = "word"
+
+[[segments.words]]
+text = "っ"
+start = 591.48
+end = 591.54
+speaker = "speaker_0"
+confidence = 0.9999706753740273
+type = "word"
+
+[[segments.words]]
+text = "て"
+start = 591.54
+end = 591.62
+speaker = "speaker_0"
+confidence = 0.9999706753740273
+type = "word"
+
+[[segments.words]]
+text = "み"
+start = 591.62
+end = 591.76
+speaker = "speaker_0"
+confidence = 0.9999278835778529
+type = "word"
+
+[[segments.words]]
+text = "た"
+start = 591.76
+end = 591.82
+speaker = "speaker_0"
+confidence = 0.9999278835778529
+type = "word"
+
+[[segments.words]]
+text = "い"
+start = 591.84
+end = 591.92
+speaker = "speaker_0"
+confidence = 0.9999278835778529
+type = "word"
+
+[[segments.words]]
+text = "こ"
+start = 591.92
+end = 592.04
+speaker = "speaker_0"
+confidence = 0.9879591485345679
+type = "word"
+
+[[segments.words]]
+text = "と"
+start = 592.04
+end = 592.26
+speaker = "speaker_0"
+confidence = 0.9879591485345679
+type = "word"
+
+[[segments]]
+id = "1-s9"
+start = 592.56
+end = 593.239
+speaker = "speaker_0"
+ja = "があるんですが、"
+
+[[segments.words]]
+text = "が"
+start = 592.56
+end = 592.64
+speaker = "speaker_0"
+confidence = 0.9879591485345679
+type = "word"
+
+[[segments.words]]
+text = "あ"
+start = 592.64
+end = 592.7
+speaker = "speaker_0"
+confidence = 0.9879591485345679
+type = "word"
+
+[[segments.words]]
+text = "る"
+start = 592.7
+end = 592.8
+speaker = "speaker_0"
+confidence = 0.9879591485345679
+type = "word"
+
+[[segments.words]]
+text = "ん"
+start = 592.8
+end = 592.84
+speaker = "speaker_0"
+confidence = 0.999647860585283
+type = "word"
+
+[[segments.words]]
+text = "で"
+start = 592.84
+end = 592.92
+speaker = "speaker_0"
+confidence = 0.999647860585283
+type = "word"
+
+[[segments.words]]
+text = "す"
+start = 592.92
+end = 593.1
+speaker = "speaker_0"
+confidence = 0.999647860585283
+type = "word"
+
+[[segments.words]]
+text = "が"
+start = 593.1
+end = 593.239
+speaker = "speaker_0"
+confidence = 0.999647860585283
+type = "word"
+
+[[segments.words]]
+text = "、"
+start = 593.239
+end = 593.239
+speaker = "speaker_0"
+confidence = 0.9975271728542766
+type = "word"
+
+[[segments]]
+id = "1-s10"
+start = 593.84
+end = 594
+speaker = "speaker_0"
+ja = "あの、"
+
+[[segments.words]]
+text = "あ"
+start = 593.84
+end = 593.92
+speaker = "speaker_0"
+confidence = 0.7926688952723489
+type = "word"
+
+[[segments.words]]
+text = "の"
+start = 593.92
+end = 594
+speaker = "speaker_0"
+confidence = 0.7926688952723489
+type = "word"
+
+[[segments.words]]
+text = "、"
+start = 594
+end = 594
+speaker = "speaker_0"
+confidence = 0.5926628906665761
+type = "word"
+
+[[segments]]
+id = "1-s11"
+start = 594.3
+end = 595.54
+speaker = "speaker_0"
+ja = "この心拍数ね、"
+
+[[segments.words]]
+text = "こ"
+start = 594.3
+end = 594.3
+speaker = "speaker_0"
+confidence = 0.9999959469005546
+type = "word"
+
+[[segments.words]]
+text = "の"
+start = 594.3
+end = 594.78
+speaker = "speaker_0"
+confidence = 0.9999959469005546
+type = "word"
+
+[[segments.words]]
+text = "心"
+start = 594.78
+end = 594.88
+speaker = "speaker_0"
+confidence = 0.9396885346406151
+type = "word"
+
+[[segments.words]]
+text = "拍"
+start = 595
+end = 595.1
+speaker = "speaker_0"
+confidence = 0.9997847543583881
+type = "word"
+
+[[segments.words]]
+text = "数"
+start = 595.1
+end = 595.4
+speaker = "speaker_0"
+confidence = 0.9999876023871354
+type = "word"
+
+[[segments.words]]
+text = "ね"
+start = 595.4
+end = 595.54
+speaker = "speaker_0"
+confidence = 0.9999957084838798
+type = "word"
+
+[[segments.words]]
+text = "、"
+start = 595.54
+end = 595.54
+speaker = "speaker_0"
+confidence = 0.999663704522739
+type = "word"
+
+[[segments]]
+id = "1-s12"
+start = 596.5
+end = 598.74
+speaker = "speaker_0"
+ja = "アンガーマネジメントならぬ"
+
+[[segments.words]]
+text = "ア"
+start = 596.5
+end = 596.56
+speaker = "speaker_0"
+confidence = 0.9952295795255645
+type = "word"
+
+[[segments.words]]
+text = "ン"
+start = 596.64
+end = 596.78
+speaker = "speaker_0"
+confidence = 0.9952295795255645
+type = "word"
+
+[[segments.words]]
+text = "ガ"
+start = 596.78
+end = 596.84
+speaker = "speaker_0"
+confidence = 0.9996251081794341
+type = "word"
+
+[[segments.words]]
+text = "ー"
+start = 596.84
+end = 596.96
+speaker = "speaker_0"
+confidence = 0.9996251081794341
+type = "word"
+
+[[segments.words]]
+text = "マ"
+start = 596.96
+end = 597.16
+speaker = "speaker_0"
+confidence = 0.999984503032491
+type = "word"
+
+[[segments.words]]
+text = "ネ"
+start = 597.16
+end = 597.34
+speaker = "speaker_0"
+confidence = 0.999984503032491
+type = "word"
+
+[[segments.words]]
+text = "ジ"
+start = 597.34
+end = 597.46
+speaker = "speaker_0"
+confidence = 0.9878901547558335
+type = "word"
+
+[[segments.words]]
+text = "メ"
+start = 597.52
+end = 597.58
+speaker = "speaker_0"
+confidence = 0.9999805692637573
+type = "word"
+
+[[segments.words]]
+text = "ン"
+start = 597.58
+end = 597.72
+speaker = "speaker_0"
+confidence = 0.9999805692637573
+type = "word"
+
+[[segments.words]]
+text = "ト"
+start = 597.72
+end = 598.34
+speaker = "speaker_0"
+confidence = 0.9999805692637573
+type = "word"
+
+[[segments.words]]
+text = "な"
+start = 598.34
+end = 598.4
+speaker = "speaker_0"
+confidence = 0.999652863879262
+type = "word"
+
+[[segments.words]]
+text = "ら"
+start = 598.48
+end = 598.62
+speaker = "speaker_0"
+confidence = 0.999652863879262
+type = "word"
+
+[[segments.words]]
+text = "ぬ"
+start = 598.62
+end = 598.74
+speaker = "speaker_0"
+confidence = 0.9999933243243502
+type = "word"
+
+[[segments]]
+id = "1-s13"
+start = 599.38
+end = 601.06
+speaker = "speaker_0"
+ja = "緊張マネジメントをしたくて、"
+
+[[segments.words]]
+text = "緊"
+start = 599.38
+end = 599.62
+speaker = "speaker_0"
+confidence = 0.7772364423589782
+type = "word"
+
+[[segments.words]]
+text = "張"
+start = 599.68
+end = 599.82
+speaker = "speaker_0"
+confidence = 0.7772364423589782
+type = "word"
+
+[[segments.words]]
+text = "マ"
+start = 599.82
+end = 599.96
+speaker = "speaker_0"
+confidence = 0.9999988079084972
+type = "word"
+
+[[segments.words]]
+text = "ネ"
+start = 599.96
+end = 600.1
+speaker = "speaker_0"
+confidence = 0.9999988079084972
+type = "word"
+
+[[segments.words]]
+text = "ジ"
+start = 600.1
+end = 600.2
+speaker = "speaker_0"
+confidence = 0.7533779483673095
+type = "word"
+
+[[segments.words]]
+text = "メ"
+start = 600.2
+end = 600.32
+speaker = "speaker_0"
+confidence = 0.9999985694905718
+type = "word"
+
+[[segments.words]]
+text = "ン"
+start = 600.32
+end = 600.4
+speaker = "speaker_0"
+confidence = 0.9999985694905718
+type = "word"
+
+[[segments.words]]
+text = "ト"
+start = 600.4
+end = 600.5
+speaker = "speaker_0"
+confidence = 0.9999985694905718
+type = "word"
+
+[[segments.words]]
+text = "を"
+start = 600.5
+end = 600.62
+speaker = "speaker_0"
+confidence = 0.9985438362874639
+type = "word"
+
+[[segments.words]]
+text = "し"
+start = 600.62
+end = 600.72
+speaker = "speaker_0"
+confidence = 0.9985438362874639
+type = "word"
+
+[[segments.words]]
+text = "た"
+start = 600.72
+end = 600.8
+speaker = "speaker_0"
+confidence = 0.9985438362874639
+type = "word"
+
+[[segments.words]]
+text = "く"
+start = 600.8
+end = 600.98
+speaker = "speaker_0"
+confidence = 0.9999914170043662
+type = "word"
+
+[[segments.words]]
+text = "て"
+start = 600.98
+end = 601.06
+speaker = "speaker_0"
+confidence = 0.9999914170043662
+type = "word"
+
+[[segments.words]]
+text = "、"
+start = 601.06
+end = 601.06
+speaker = "speaker_0"
+confidence = 0.9999339624169533
+type = "word"
+
+[[segments]]
+id = "1-s14"
+start = 601.5
+end = 605.06
+speaker = "speaker_0"
+ja = "ちょっと一旦落ち着いてみていいですか？どこまで下げれるか。"
+
+[[segments.words]]
+text = "ち"
+start = 601.5
+end = 601.52
+speaker = "speaker_0"
+confidence = 0.9999949932351057
+type = "word"
+
+[[segments.words]]
+text = "ょ"
+start = 601.52
+end = 601.56
+speaker = "speaker_0"
+confidence = 0.9999949932351057
+type = "word"
+
+[[segments.words]]
+text = "っ"
+start = 601.56
+end = 601.64
+speaker = "speaker_0"
+confidence = 0.9999949932351057
+type = "word"
+
+[[segments.words]]
+text = "と"
+start = 601.64
+end = 602
+speaker = "speaker_0"
+confidence = 0.9999949932351057
+type = "word"
+
+[[segments.words]]
+text = "一"
+start = 602.08
+end = 602.2
+speaker = "speaker_0"
+confidence = 0.9971538955255429
+type = "word"
+
+[[segments.words]]
+text = "旦"
+start = 602.2
+end = 602.34
+speaker = "speaker_0"
+confidence = 0.9971538955255429
+type = "word"
+
+[[segments.words]]
+text = "落"
+start = 602.34
+end = 602.5
+speaker = "speaker_0"
+confidence = 0.999929313885331
+type = "word"
+
+[[segments.words]]
+text = "ち"
+start = 602.5
+end = 602.6
+speaker = "speaker_0"
+confidence = 0.999929313885331
+type = "word"
+
+[[segments.words]]
+text = "着"
+start = 602.68
+end = 602.74
+speaker = "speaker_0"
+confidence = 0.999929313885331
+type = "word"
+
+[[segments.words]]
+text = "い"
+start = 602.74
+end = 602.86
+speaker = "speaker_0"
+confidence = 0.9978517052299393
+type = "word"
+
+[[segments.words]]
+text = "て"
+start = 602.86
+end = 602.92
+speaker = "speaker_0"
+confidence = 0.9978517052299393
+type = "word"
+
+[[segments.words]]
+text = "み"
+start = 602.92
+end = 603.08
+speaker = "speaker_0"
+confidence = 0.9995996171718717
+type = "word"
+
+[[segments.words]]
+text = "て"
+start = 603.08
+end = 603.12
+speaker = "speaker_0"
+confidence = 0.9995996171718717
+type = "word"
+
+[[segments.words]]
+text = "い"
+start = 603.12
+end = 603.16
+speaker = "speaker_0"
+confidence = 0.9999983310727032
+type = "word"
+
+[[segments.words]]
+text = "い"
+start = 603.16
+end = 603.28
+speaker = "speaker_0"
+confidence = 0.9999983310727032
+type = "word"
+
+[[segments.words]]
+text = "で"
+start = 603.28
+end = 603.32
+speaker = "speaker_0"
+confidence = 0.9999929667012066
+type = "word"
+
+[[segments.words]]
+text = "す"
+start = 603.32
+end = 603.42
+speaker = "speaker_0"
+confidence = 0.9999929667012066
+type = "word"
+
+[[segments.words]]
+text = "か"
+start = 603.46
+end = 603.54
+speaker = "speaker_0"
+confidence = 0.9999929667012066
+type = "word"
+
+[[segments.words]]
+text = "？"
+start = 603.54
+end = 603.98
+speaker = "speaker_0"
+confidence = 0.9999409948851344
+type = "word"
+
+[[segments.words]]
+text = "ど"
+start = 603.98
+end = 604.12
+speaker = "speaker_0"
+confidence = 0.9999995231630692
+type = "word"
+
+[[segments.words]]
+text = "こ"
+start = 604.12
+end = 604.26
+speaker = "speaker_0"
+confidence = 0.9999995231630692
+type = "word"
+
+[[segments.words]]
+text = "ま"
+start = 604.26
+end = 604.42
+speaker = "speaker_0"
+confidence = 0.9999971389852362
+type = "word"
+
+[[segments.words]]
+text = "で"
+start = 604.42
+end = 604.56
+speaker = "speaker_0"
+confidence = 0.9999971389852362
+type = "word"
+
+[[segments.words]]
+text = "下"
+start = 604.56
+end = 604.64
+speaker = "speaker_0"
+confidence = 0.9999019003761905
+type = "word"
+
+[[segments.words]]
+text = "げ"
+start = 604.64
+end = 604.76
+speaker = "speaker_0"
+confidence = 0.9999019003761905
+type = "word"
+
+[[segments.words]]
+text = "れ"
+start = 604.76
+end = 604.84
+speaker = "speaker_0"
+confidence = 0.9324500701740933
+type = "word"
+
+[[segments.words]]
+text = "る"
+start = 604.9
+end = 605
+speaker = "speaker_0"
+confidence = 0.9324500701740933
+type = "word"
+
+[[segments.words]]
+text = "か"
+start = 605
+end = 605.06
+speaker = "speaker_0"
+confidence = 0.9999829533624089
+type = "word"
+
+[[segments.words]]
+text = "。"
+start = 605.06
+end = 605.06
+speaker = "speaker_0"
+confidence = 0.5570629067329455
+type = "word"
+
+[[segments]]
+id = "1-s15"
+start = 605.1
+end = 606.2
+speaker = "speaker_0"
+ja = "ちょっとやってみたくて。"
+
+[[segments.words]]
+text = "ち"
+start = 605.1
+end = 605.12
+speaker = "speaker_0"
+confidence = 0.9999911785905904
+type = "word"
+
+[[segments.words]]
+text = "ょ"
+start = 605.12
+end = 605.18
+speaker = "speaker_0"
+confidence = 0.9999911785905904
+type = "word"
+
+[[segments.words]]
+text = "っ"
+start = 605.18
+end = 605.2
+speaker = "speaker_0"
+confidence = 0.9999911785905904
+type = "word"
+
+[[segments.words]]
+text = "と"
+start = 605.2
+end = 605.32
+speaker = "speaker_0"
+confidence = 0.9999911785905904
+type = "word"
+
+[[segments.words]]
+text = "や"
+start = 605.4
+end = 605.48
+speaker = "speaker_0"
+confidence = 0.9999936819476216
+type = "word"
+
+[[segments.words]]
+text = "っ"
+start = 605.48
+end = 605.62
+speaker = "speaker_0"
+confidence = 0.9999936819476216
+type = "word"
+
+[[segments.words]]
+text = "て"
+start = 605.62
+end = 605.7
+speaker = "speaker_0"
+confidence = 0.9999936819476216
+type = "word"
+
+[[segments.words]]
+text = "み"
+start = 605.7
+end = 605.84
+speaker = "speaker_0"
+confidence = 0.9978609638738468
+type = "word"
+
+[[segments.words]]
+text = "た"
+start = 605.84
+end = 605.92
+speaker = "speaker_0"
+confidence = 0.9999942779868433
+type = "word"
+
+[[segments.words]]
+text = "く"
+start = 605.94
+end = 606.1
+speaker = "speaker_0"
+confidence = 0.9999942779868433
+type = "word"
+
+[[segments.words]]
+text = "て"
+start = 606.1
+end = 606.2
+speaker = "speaker_0"
+confidence = 0.999998927117538
+type = "word"
+
+[[segments.words]]
+text = "。"
+start = 606.2
+end = 606.2
+speaker = "speaker_0"
+confidence = 0.9039071346723868
+type = "word"
+
+[[segments]]
+id = "1-s16"
+start = 606.88
+end = 607.86
+speaker = "speaker_0"
+ja = "深呼吸をします。"
+
+[[segments.words]]
+text = "深"
+start = 606.88
+end = 607.04
+speaker = "speaker_0"
+confidence = 0.9999631656845929
+type = "word"
+
+[[segments.words]]
+text = "呼"
+start = 607.04
+end = 607.14
+speaker = "speaker_0"
+confidence = 0.9999312209700014
+type = "word"
+
+[[segments.words]]
+text = "吸"
+start = 607.24
+end = 607.34
+speaker = "speaker_0"
+confidence = 0.9999312209700014
+type = "word"
+
+[[segments.words]]
+text = "を"
+start = 607.34
+end = 607.46
+speaker = "speaker_0"
+confidence = 0.9999648344963598
+type = "word"
+
+[[segments.words]]
+text = "し"
+start = 607.46
+end = 607.58
+speaker = "speaker_0"
+confidence = 0.9999833109787883
+type = "word"
+
+[[segments.words]]
+text = "ま"
+start = 607.58
+end = 607.68
+speaker = "speaker_0"
+confidence = 0.9999833109787883
+type = "word"
+
+[[segments.words]]
+text = "す"
+start = 607.82
+end = 607.86
+speaker = "speaker_0"
+confidence = 0.9999833109787883
+type = "word"
+
+[[segments.words]]
+text = "。"
+start = 607.86
+end = 607.86
+speaker = "speaker_0"
+confidence = 0.9398488763750834
+type = "word"
+
+[[segments]]
+id = "1-s17"
+start = 620.04
+end = 620.36
+speaker = "speaker_0"
+ja = "まあね、"
+
+[[segments.words]]
+text = "ま"
+start = 620.04
+end = 620.12
+speaker = "speaker_0"
+confidence = 0.6254705660596147
+type = "word"
+
+[[segments.words]]
+text = "あ"
+start = 620.12
+end = 620.24
+speaker = "speaker_0"
+confidence = 0.6254705660596147
+type = "word"
+
+[[segments.words]]
+text = "ね"
+start = 620.24
+end = 620.36
+speaker = "speaker_0"
+confidence = 0.9999995231630692
+type = "word"
+
+[[segments.words]]
+text = "、"
+start = 620.36
+end = 620.36
+speaker = "speaker_0"
+confidence = 0.9999064294658246
+type = "word"
+
+[[segments]]
+id = "1-s18"
+start = 620.78
+end = 620.94
+speaker = "speaker_0"
+ja = "あの、"
+
+[[segments.words]]
+text = "あ"
+start = 620.78
+end = 620.88
+speaker = "speaker_0"
+confidence = 0.9859351058805985
+type = "word"
+
+[[segments.words]]
+text = "の"
+start = 620.88
+end = 620.94
+speaker = "speaker_0"
+confidence = 0.9859351058805985
+type = "word"
+
+[[segments.words]]
+text = "、"
+start = 620.94
+end = 620.94
+speaker = "speaker_0"
+confidence = 0.6513217053002281
+type = "word"
+
+[[segments]]
+id = "1-s19"
+start = 621.32
+end = 622.8
+speaker = "speaker_0"
+ja = "私にかかればこんなもんですよ。"
+
+[[segments.words]]
+text = "私"
+start = 621.32
+end = 621.44
+speaker = "speaker_0"
+confidence = 0.9999909401759619
+type = "word"
+
+[[segments.words]]
+text = "に"
+start = 621.48
+end = 621.56
+speaker = "speaker_0"
+confidence = 0.9998259847282137
+type = "word"
+
+[[segments.words]]
+text = "か"
+start = 621.56
+end = 621.64
+speaker = "speaker_0"
+confidence = 0.9998259847282137
+type = "word"
+
+[[segments.words]]
+text = "か"
+start = 621.64
+end = 621.74
+speaker = "speaker_0"
+confidence = 0.9998500572049204
+type = "word"
+
+[[segments.words]]
+text = "れ"
+start = 621.74
+end = 621.9
+speaker = "speaker_0"
+confidence = 0.9999947548186582
+type = "word"
+
+[[segments.words]]
+text = "ば"
+start = 621.9
+end = 622.02
+speaker = "speaker_0"
+confidence = 0.9999947548186582
+type = "word"
+
+[[segments.words]]
+text = "こ"
+start = 622.02
+end = 622.08
+speaker = "speaker_0"
+confidence = 0.9999523185560253
+type = "word"
+
+[[segments.words]]
+text = "ん"
+start = 622.08
+end = 622.22
+speaker = "speaker_0"
+confidence = 0.9999523185560253
+type = "word"
+
+[[segments.words]]
+text = "な"
+start = 622.22
+end = 622.3
+speaker = "speaker_0"
+confidence = 0.9999523185560253
+type = "word"
+
+[[segments.words]]
+text = "も"
+start = 622.3
+end = 622.4
+speaker = "speaker_0"
+confidence = 0.9959262352849513
+type = "word"
+
+[[segments.words]]
+text = "ん"
+start = 622.4
+end = 622.46
+speaker = "speaker_0"
+confidence = 0.9959262352849513
+type = "word"
+
+[[segments.words]]
+text = "で"
+start = 622.5
+end = 622.58
+speaker = "speaker_0"
+confidence = 0.9999992847447459
+type = "word"
+
+[[segments.words]]
+text = "す"
+start = 622.58
+end = 622.66
+speaker = "speaker_0"
+confidence = 0.9999992847447459
+type = "word"
+
+[[segments.words]]
+text = "よ"
+start = 622.66
+end = 622.8
+speaker = "speaker_0"
+confidence = 0.9999992847447459
+type = "word"
+
+[[segments.words]]
+text = "。"
+start = 622.8
+end = 622.8
+speaker = "speaker_0"
+confidence = 0.9999948740268748
+type = "word"
+
+[[segments]]
+id = "1-s20"
+start = 623.4
+end = 624.92
+speaker = "speaker_0"
+ja = "ということでお知らせです。"
+
+[[segments.words]]
+text = "と"
+start = 623.4
+end = 623.46
+speaker = "speaker_0"
+confidence = 0.9981958097077175
+type = "word"
+
+[[segments.words]]
+text = "い"
+start = 623.46
+end = 623.48
+speaker = "speaker_0"
+confidence = 0.9981958097077175
+type = "word"
+
+[[segments.words]]
+text = "う"
+start = 623.48
+end = 623.58
+speaker = "speaker_0"
+confidence = 0.9981958097077175
+type = "word"
+
+[[segments.words]]
+text = "こ"
+start = 623.58
+end = 623.64
+speaker = "speaker_0"
+confidence = 0.9981958097077175
+type = "word"
+
+[[segments.words]]
+text = "と"
+start = 623.64
+end = 623.8
+speaker = "speaker_0"
+confidence = 0.9981958097077175
+type = "word"
+
+[[segments.words]]
+text = "で"
+start = 623.8
+end = 623.9
+speaker = "speaker_0"
+confidence = 0.9981958097077175
+type = "word"
+
+[[segments.words]]
+text = "お"
+start = 623.9
+end = 624
+speaker = "speaker_0"
+confidence = 0.9147957067037783
+type = "word"
+
+[[segments.words]]
+text = "知"
+start = 624
+end = 624.16
+speaker = "speaker_0"
+confidence = 0.9147957067037783
+type = "word"
+
+[[segments.words]]
+text = "ら"
+start = 624.16
+end = 624.3
+speaker = "speaker_0"
+confidence = 0.9147957067037783
+type = "word"
+
+[[segments.words]]
+text = "せ"
+start = 624.3
+end = 624.36
+speaker = "speaker_0"
+confidence = 0.9147957067037783
+type = "word"
+
+[[segments.words]]
+text = "で"
+start = 624.36
+end = 624.52
+speaker = "speaker_0"
+confidence = 0.9999955892755635
+type = "word"
+
+[[segments.words]]
+text = "す"
+start = 624.54
+end = 624.92
+speaker = "speaker_0"
+confidence = 0.9999955892755635
+type = "word"
+
+[[segments.words]]
+text = "。"
+start = 624.92
+end = 624.92
+speaker = "speaker_0"
+confidence = 0.9999990463265931
+type = "word"
+
+[[segments]]
+id = "1-s21"
+start = 625.18
+end = 625.54
+speaker = "speaker_0"
+ja = "この度、"
+
+[[segments.words]]
+text = "こ"
+start = 625.18
+end = 625.34
+speaker = "speaker_0"
+confidence = 0.9999995231630692
+type = "word"
+
+[[segments.words]]
+text = "の"
+start = 625.34
+end = 625.5
+speaker = "speaker_0"
+confidence = 0.9999995231630692
+type = "word"
+
+[[segments.words]]
+text = "度"
+start = 625.5
+end = 625.54
+speaker = "speaker_0"
+confidence = 0.9566973028118128
+type = "word"
+
+[[segments.words]]
+text = "、"
+start = 625.54
+end = 625.54
+speaker = "speaker_0"
+confidence = 0.9994451503420663
+type = "word"
+
+[[segments]]
+id = "1-s22"
+start = 626.32
+end = 627.14
+speaker = "speaker_0"
+ja = "なんとなんと、"
+
+[[segments.words]]
+text = "な"
+start = 626.32
+end = 626.42
+speaker = "speaker_0"
+confidence = 0.9998930807024512
+type = "word"
+
+[[segments.words]]
+text = "ん"
+start = 626.42
+end = 626.5
+speaker = "speaker_0"
+confidence = 0.9998930807024512
+type = "word"
+
+[[segments.words]]
+text = "と"
+start = 626.54
+end = 626.7
+speaker = "speaker_0"
+confidence = 0.9985863908299798
+type = "word"
+
+[[segments.words]]
+text = "な"
+start = 626.7
+end = 626.76
+speaker = "speaker_0"
+confidence = 0.9985863908299798
+type = "word"
+
+[[segments.words]]
+text = "ん"
+start = 626.8
+end = 626.9
+speaker = "speaker_0"
+confidence = 0.9982454620915238
+type = "word"
+
+[[segments.words]]
+text = "と"
+start = 626.98
+end = 627.14
+speaker = "speaker_0"
+confidence = 0.9982454620915238
+type = "word"
+
+[[segments.words]]
+text = "、"
+start = 627.14
+end = 627.14
+speaker = "speaker_0"
+confidence = 0.9685681525410532
+type = "word"
+
+[[segments]]
+id = "1-s23"
+start = 627.42
+end = 629.28
+speaker = "speaker_0"
+ja = "してあれのLINEスタンプを"
+
+[[segments.words]]
+text = "し"
+start = 627.42
+end = 627.58
+speaker = "speaker_0"
+confidence = 0.7355614985326316
+type = "word"
+
+[[segments.words]]
+text = "て"
+start = 627.58
+end = 627.68
+speaker = "speaker_0"
+confidence = 0.7355614985326316
+type = "word"
+
+[[segments.words]]
+text = "あ"
+start = 627.68
+end = 627.82
+speaker = "speaker_0"
+confidence = 0.7120345061448454
+type = "word"
+
+[[segments.words]]
+text = "れ"
+start = 627.82
+end = 627.96
+speaker = "speaker_0"
+confidence = 0.7120345061448454
+type = "word"
+
+[[segments.words]]
+text = "の"
+start = 628.04
+end = 628.12
+speaker = "speaker_0"
+confidence = 0.5777006572051736
+type = "word"
+
+[[segments.words]]
+text = "LINE"
+start = 628.12
+end = 628.6
+speaker = "speaker_0"
+confidence = 0.8680756294198134
+type = "word"
+
+[[segments.words]]
+text = "ス"
+start = 628.6
+end = 628.76
+speaker = "speaker_0"
+confidence = 0.9998359949138526
+type = "word"
+
+[[segments.words]]
+text = "タ"
+start = 628.76
+end = 628.86
+speaker = "speaker_0"
+confidence = 0.9998359949138526
+type = "word"
+
+[[segments.words]]
+text = "ン"
+start = 628.9
+end = 629.02
+speaker = "speaker_0"
+confidence = 0.9999319361258716
+type = "word"
+
+[[segments.words]]
+text = "プ"
+start = 629.02
+end = 629.14
+speaker = "speaker_0"
+confidence = 0.9999319361258716
+type = "word"
+
+[[segments.words]]
+text = "を"
+start = 629.24
+end = 629.28
+speaker = "speaker_0"
+confidence = 0.9999958276922101
+type = "word"
+
+[[segments]]
+id = "1-s24"
+start = 630.08
+end = 631.18
+speaker = "speaker_0"
+ja = "発売いたします。"
+
+[[segments.words]]
+text = "発"
+start = 630.08
+end = 630.14
+speaker = "speaker_0"
+confidence = 0.9982801503030899
+type = "word"
+
+[[segments.words]]
+text = "売"
+start = 630.14
+end = 630.4
+speaker = "speaker_0"
+confidence = 0.9982801503030899
+type = "word"
+
+[[segments.words]]
+text = "い"
+start = 630.4
+end = 630.58
+speaker = "speaker_0"
+confidence = 0.9995594774054927
+type = "word"
+
+[[segments.words]]
+text = "た"
+start = 630.58
+end = 630.76
+speaker = "speaker_0"
+confidence = 0.9995594774054927
+type = "word"
+
+[[segments.words]]
+text = "し"
+start = 630.76
+end = 630.86
+speaker = "speaker_0"
+confidence = 0.9995594774054927
+type = "word"
+
+[[segments.words]]
+text = "ま"
+start = 630.86
+end = 631.04
+speaker = "speaker_0"
+confidence = 0.9995594774054927
+type = "word"
+
+[[segments.words]]
+text = "す"
+start = 631.06
+end = 631.18
+speaker = "speaker_0"
+confidence = 0.9995594774054927
+type = "word"
+
+[[segments.words]]
+text = "。"
+start = 631.18
+end = 631.18
+speaker = "speaker_0"
+confidence = 0.9999817613105537
+type = "word"
+
+[[segments]]
+id = "1-s25"
+start = 632.62
+end = 632.96
+speaker = "speaker_0"
+ja = "全種"
+
+[[segments.words]]
+text = "全"
+start = 632.62
+end = 632.96
+speaker = "speaker_0"
+confidence = 0.998663069401218
+type = "word"
+
+[[segments.words]]
+text = "種"
+start = 632.96
+end = 632.96
+speaker = "speaker_0"
+confidence = 0.847866496669784
+type = "word"
+
+[[segments]]
+id = "1-s26"
+start = 633.52
+end = 633.74
+speaker = "speaker_0"
+ja = "二"
+
+[[segments.words]]
+text = "二"
+start = 633.52
+end = 633.74
+speaker = "speaker_0"
+confidence = 0.9595299407364964
+type = "word"
+
+[[segments]]
+id = "1-s27"
+start = 634.94
+end = 635.62
+speaker = "speaker_0"
+ja = "五〇円と"
+
+[[segments.words]]
+text = "五"
+start = 634.94
+end = 634.96
+speaker = "speaker_0"
+confidence = 0.11080096044550618
+type = "word"
+
+[[segments.words]]
+text = "〇"
+start = 634.96
+end = 635.32
+speaker = "speaker_0"
+confidence = 0.9524149488060086
+type = "word"
+
+[[segments.words]]
+text = "円"
+start = 635.32
+end = 635.5
+speaker = "speaker_0"
+confidence = 0.99998354938796
+type = "word"
+
+[[segments.words]]
+text = "と"
+start = 635.5
+end = 635.62
+speaker = "speaker_0"
+confidence = 0.9997298255404862
+type = "word"
+
+[[segments]]
+id = "1-s28"
+start = 636.2
+end = 637.02
+speaker = "speaker_0"
+ja = "なっております。"
+
+[[segments.words]]
+text = "な"
+start = 636.2
+end = 636.3
+speaker = "speaker_0"
+confidence = 0.9997298255404862
+type = "word"
+
+[[segments.words]]
+text = "っ"
+start = 636.3
+end = 636.46
+speaker = "speaker_0"
+confidence = 0.9997298255404862
+type = "word"
+
+[[segments.words]]
+text = "て"
+start = 636.46
+end = 636.52
+speaker = "speaker_0"
+confidence = 0.9997298255404862
+type = "word"
+
+[[segments.words]]
+text = "お"
+start = 636.54
+end = 636.6
+speaker = "speaker_0"
+confidence = 0.9999938011552557
+type = "word"
+
+[[segments.words]]
+text = "り"
+start = 636.62
+end = 636.76
+speaker = "speaker_0"
+confidence = 0.9999938011552557
+type = "word"
+
+[[segments.words]]
+text = "ま"
+start = 636.76
+end = 636.92
+speaker = "speaker_0"
+confidence = 0.9999938011552557
+type = "word"
+
+[[segments.words]]
+text = "す"
+start = 636.92
+end = 637.02
+speaker = "speaker_0"
+confidence = 0.9999938011552557
+type = "word"
+
+[[segments.words]]
+text = "。"
+start = 637.02
+end = 637.02
+speaker = "speaker_0"
+confidence = 0.9999986886995842
+type = "word"
+
+[[segments]]
+id = "1-s29"
+start = 637.7
+end = 639.64
+speaker = "speaker_0"
+ja = "全部書き下ろししましたのでね。"
+
+[[segments.words]]
+text = "全"
+start = 637.7
+end = 637.84
+speaker = "speaker_0"
+confidence = 0.9993651369963803
+type = "word"
+
+[[segments.words]]
+text = "部"
+start = 637.84
+end = 637.94
+speaker = "speaker_0"
+confidence = 0.9993651369963803
+type = "word"
+
+[[segments.words]]
+text = "書"
+start = 638.02
+end = 638.18
+speaker = "speaker_0"
+confidence = 0.5620924699562766
+type = "word"
+
+[[segments.words]]
+text = "き"
+start = 638.18
+end = 638.26
+speaker = "speaker_0"
+confidence = 0.5620924699562766
+type = "word"
+
+[[segments.words]]
+text = "下"
+start = 638.26
+end = 638.4
+speaker = "speaker_0"
+confidence = 0.9999389685688888
+type = "word"
+
+[[segments.words]]
+text = "ろ"
+start = 638.4
+end = 638.54
+speaker = "speaker_0"
+confidence = 0.997215654353714
+type = "word"
+
+[[segments.words]]
+text = "し"
+start = 638.54
+end = 638.62
+speaker = "speaker_0"
+confidence = 0.997215654353714
+type = "word"
+
+[[segments.words]]
+text = "し"
+start = 638.62
+end = 638.76
+speaker = "speaker_0"
+confidence = 0.9999340816111022
+type = "word"
+
+[[segments.words]]
+text = "ま"
+start = 638.76
+end = 638.9
+speaker = "speaker_0"
+confidence = 0.9999340816111022
+type = "word"
+
+[[segments.words]]
+text = "し"
+start = 638.9
+end = 639.02
+speaker = "speaker_0"
+confidence = 0.9999340816111022
+type = "word"
+
+[[segments.words]]
+text = "た"
+start = 639.02
+end = 639.16
+speaker = "speaker_0"
+confidence = 0.9999340816111022
+type = "word"
+
+[[segments.words]]
+text = "の"
+start = 639.16
+end = 639.3
+speaker = "speaker_0"
+confidence = 0.9999890328655274
+type = "word"
+
+[[segments.words]]
+text = "で"
+start = 639.3
+end = 639.38
+speaker = "speaker_0"
+confidence = 0.9999890328655274
+type = "word"
+
+[[segments.words]]
+text = "ね"
+start = 639.5
+end = 639.64
+speaker = "speaker_0"
+confidence = 0.9999988079084972
+type = "word"
+
+[[segments.words]]
+text = "。"
+start = 639.64
+end = 639.64
+speaker = "speaker_0"
+confidence = 0.8807927944263967
+type = "word"
+
+[[segments]]
+id = "1-s30"
+start = 640.16
+end = 640.4
+speaker = "speaker_0"
+ja = "あの、い"
+
+[[segments.words]]
+text = "あ"
+start = 640.16
+end = 640.26
+speaker = "speaker_0"
+confidence = 0.9997672384463482
+type = "word"
+
+[[segments.words]]
+text = "の"
+start = 640.28
+end = 640.32
+speaker = "speaker_0"
+confidence = 0.9997672384463482
+type = "word"
+
+[[segments.words]]
+text = "、"
+start = 640.32
+end = 640.32
+speaker = "speaker_0"
+confidence = 0.9996818124699572
+type = "word"
+
+[[segments.words]]
+text = "い"
+start = 640.36
+end = 640.4
+speaker = "speaker_0"
+confidence = 0.9999142958679805
+type = "word"
+
+[[segments]]
+id = "1-s31"
+start = 640.56
+end = 641.48
+speaker = "speaker_0"
+ja = "っぱい書いたので、"
+
+[[segments.words]]
+text = "っ"
+start = 640.56
+end = 640.6
+speaker = "speaker_0"
+confidence = 0.9999142958679805
+type = "word"
+
+[[segments.words]]
+text = "ぱ"
+start = 640.6
+end = 640.72
+speaker = "speaker_0"
+confidence = 0.9999142958679805
+type = "word"
+
+[[segments.words]]
+text = "い"
+start = 640.72
+end = 640.88
+speaker = "speaker_0"
+confidence = 0.9999142958679805
+type = "word"
+
+[[segments.words]]
+text = "書"
+start = 640.88
+end = 640.96
+speaker = "speaker_0"
+confidence = 0.7309557281157265
+type = "word"
+
+[[segments.words]]
+text = "い"
+start = 640.96
+end = 641.099
+speaker = "speaker_0"
+confidence = 0.9999929667012066
+type = "word"
+
+[[segments.words]]
+text = "た"
+start = 641.099
+end = 641.239
+speaker = "speaker_0"
+confidence = 0.9999929667012066
+type = "word"
+
+[[segments.words]]
+text = "の"
+start = 641.239
+end = 641.379
+speaker = "speaker_0"
+confidence = 0.9999998807907247
+type = "word"
+
+[[segments.words]]
+text = "で"
+start = 641.379
+end = 641.48
+speaker = "speaker_0"
+confidence = 0.9999998807907247
+type = "word"
+
+[[segments.words]]
+text = "、"
+start = 641.48
+end = 641.48
+speaker = "speaker_0"
+confidence = 0.9998678143663282
+type = "word"
+
+[[segments]]
+id = "1-s32"
+start = 642
+end = 642.319
+speaker = "speaker_0"
+ja = "ぜひ"
+
+[[segments.words]]
+text = "ぜ"
+start = 642
+end = 642.22
+speaker = "speaker_0"
+confidence = 0.9046444667323521
+type = "word"
+
+[[segments.words]]
+text = "ひ"
+start = 642.22
+end = 642.319
+speaker = "speaker_0"
+confidence = 0.9046444667323521
+type = "word"
+
+[[segments]]
+id = "1-s33"
+start = 642.8199999999999
+end = 645.58
+speaker = "speaker_0"
+ja = "いっぱい使ってくださると嬉しいです。"
+
+[[segments.words]]
+text = "い"
+start = 642.8199999999999
+end = 642.9
+speaker = "speaker_0"
+confidence = 0.9981688475402755
+type = "word"
+
+[[segments.words]]
+text = "っ"
+start = 642.96
+end = 643.06
+speaker = "speaker_0"
+confidence = 0.9981688475402755
+type = "word"
+
+[[segments.words]]
+text = "ぱ"
+start = 643.06
+end = 643.26
+speaker = "speaker_0"
+confidence = 0.9981688475402755
+type = "word"
+
+[[segments.words]]
+text = "い"
+start = 643.26
+end = 643.64
+speaker = "speaker_0"
+confidence = 0.9981688475402755
+type = "word"
+
+[[segments.words]]
+text = "使"
+start = 643.64
+end = 643.8199999999999
+speaker = "speaker_0"
+confidence = 0.9999904633477849
+type = "word"
+
+[[segments.words]]
+text = "っ"
+start = 643.8199999999999
+end = 643.88
+speaker = "speaker_0"
+confidence = 0.9999313401638235
+type = "word"
+
+[[segments.words]]
+text = "て"
+start = 643.88
+end = 643.96
+speaker = "speaker_0"
+confidence = 0.9999313401638235
+type = "word"
+
+[[segments.words]]
+text = "く"
+start = 643.96
+end = 644.08
+speaker = "speaker_0"
+confidence = 0.9980706318101134
+type = "word"
+
+[[segments.words]]
+text = "だ"
+start = 644.08
+end = 644.2
+speaker = "speaker_0"
+confidence = 0.9980706318101134
+type = "word"
+
+[[segments.words]]
+text = "さ"
+start = 644.2
+end = 644.24
+speaker = "speaker_0"
+confidence = 0.9980706318101134
+type = "word"
+
+[[segments.words]]
+text = "る"
+start = 644.28
+end = 644.44
+speaker = "speaker_0"
+confidence = 0.9999775891557117
+type = "word"
+
+[[segments.words]]
+text = "と"
+start = 644.44
+end = 644.8199999999999
+speaker = "speaker_0"
+confidence = 0.9999775891557117
+type = "word"
+
+[[segments.words]]
+text = "嬉"
+start = 644.92
+end = 645.02
+speaker = "speaker_0"
+confidence = 0.9999982118638471
+type = "word"
+
+[[segments.words]]
+text = "し"
+start = 645.02
+end = 645.06
+speaker = "speaker_0"
+confidence = 0.9999982118638471
+type = "word"
+
+[[segments.words]]
+text = "い"
+start = 645.06
+end = 645.2
+speaker = "speaker_0"
+confidence = 0.9999982118638471
+type = "word"
+
+[[segments.words]]
+text = "で"
+start = 645.2
+end = 645.28
+speaker = "speaker_0"
+confidence = 0.9998127572732814
+type = "word"
+
+[[segments.words]]
+text = "す"
+start = 645.36
+end = 645.58
+speaker = "speaker_0"
+confidence = 0.9998127572732814
+type = "word"
+
+[[segments.words]]
+text = "。"
+start = 645.58
+end = 645.58
+speaker = "speaker_0"
+confidence = 0.999994397195003
+type = "word"
+
+[[segments]]
+id = "1-s34"
+start = 646.06
+end = 648.12
+speaker = "speaker_0"
+ja = "なんとLINEスタンプ七"
+
+[[segments.words]]
+text = "な"
+start = 646.06
+end = 646.14
+speaker = "speaker_0"
+confidence = 0.9998334923544098
+type = "word"
+
+[[segments.words]]
+text = "ん"
+start = 646.14
+end = 646.3199999999999
+speaker = "speaker_0"
+confidence = 0.9998334923544098
+type = "word"
+
+[[segments.words]]
+text = "と"
+start = 646.3199999999999
+end = 646.84
+speaker = "speaker_0"
+confidence = 0.9998334923544098
+type = "word"
+
+[[segments.words]]
+text = "LINE"
+start = 646.84
+end = 647.1800000000001
+speaker = "speaker_0"
+confidence = 0.9817042679593864
+type = "word"
+
+[[segments.words]]
+text = "ス"
+start = 647.1800000000001
+end = 647.3
+speaker = "speaker_0"
+confidence = 0.9999891520726072
+type = "word"
+
+[[segments.words]]
+text = "タ"
+start = 647.3
+end = 647.4
+speaker = "speaker_0"
+confidence = 0.9999891520726072
+type = "word"
+
+[[segments.words]]
+text = "ン"
+start = 647.4
+end = 647.56
+speaker = "speaker_0"
+confidence = 0.9922370293706418
+type = "word"
+
+[[segments.words]]
+text = "プ"
+start = 647.56
+end = 647.98
+speaker = "speaker_0"
+confidence = 0.9922370293706418
+type = "word"
+
+[[segments.words]]
+text = "七"
+start = 648.1
+end = 648.12
+speaker = "speaker_0"
+confidence = 0.9716218489307156
+type = "word"
+
+[[segments]]
+id = "1-s35"
+start = 648.36
+end = 649.64
+speaker = "speaker_0"
+ja = "月から値上げをします。"
+
+[[segments.words]]
+text = "月"
+start = 648.36
+end = 648.44
+speaker = "speaker_0"
+confidence = 0.9999169180254854
+type = "word"
+
+[[segments.words]]
+text = "か"
+start = 648.44
+end = 648.56
+speaker = "speaker_0"
+confidence = 0.9999169180254854
+type = "word"
+
+[[segments.words]]
+text = "ら"
+start = 648.56
+end = 648.72
+speaker = "speaker_0"
+confidence = 0.9999169180254854
+type = "word"
+
+[[segments.words]]
+text = "値"
+start = 648.72
+end = 648.78
+speaker = "speaker_0"
+confidence = 0.999935273546097
+type = "word"
+
+[[segments.words]]
+text = "上"
+start = 648.84
+end = 648.98
+speaker = "speaker_0"
+confidence = 0.9977962766725685
+type = "word"
+
+[[segments.words]]
+text = "げ"
+start = 648.98
+end = 649.02
+speaker = "speaker_0"
+confidence = 0.9977962766725685
+type = "word"
+
+[[segments.words]]
+text = "を"
+start = 649.02
+end = 649.22
+speaker = "speaker_0"
+confidence = 0.9999634040871428
+type = "word"
+
+[[segments.words]]
+text = "し"
+start = 649.22
+end = 649.4
+speaker = "speaker_0"
+confidence = 0.999948146649529
+type = "word"
+
+[[segments.words]]
+text = "ま"
+start = 649.4
+end = 649.52
+speaker = "speaker_0"
+confidence = 0.999948146649529
+type = "word"
+
+[[segments.words]]
+text = "す"
+start = 649.6
+end = 649.64
+speaker = "speaker_0"
+confidence = 0.999948146649529
+type = "word"
+
+[[segments.words]]
+text = "。"
+start = 649.64
+end = 649.64
+speaker = "speaker_0"
+confidence = 0.9999966621509202
+type = "word"
+
+[[segments]]
+id = "1-s36"
+start = 651.02
+end = 651.06
+speaker = "speaker_0"
+ja = "六"
+
+[[segments.words]]
+text = "六"
+start = 651.02
+end = 651.06
+speaker = "speaker_0"
+confidence = 0.9992250253945996
+type = "word"
+
+[[segments]]
+id = "1-s37"
+start = 651.28
+end = 654.12
+speaker = "speaker_0"
+ja = "月中にご購入いただいた方がお"
+
+[[segments.words]]
+text = "月"
+start = 651.28
+end = 651.54
+speaker = "speaker_0"
+confidence = 0.9910961406121853
+type = "word"
+
+[[segments.words]]
+text = "中"
+start = 651.54
+end = 651.6800000000001
+speaker = "speaker_0"
+confidence = 0.996224289013247
+type = "word"
+
+[[segments.words]]
+text = "に"
+start = 651.6800000000001
+end = 651.8
+speaker = "speaker_0"
+confidence = 0.996224289013247
+type = "word"
+
+[[segments.words]]
+text = "ご"
+start = 651.8
+end = 651.98
+speaker = "speaker_0"
+confidence = 0.9956138249577128
+type = "word"
+
+[[segments.words]]
+text = "購"
+start = 651.98
+end = 652.3199999999999
+speaker = "speaker_0"
+confidence = 0.9956138249577128
+type = "word"
+
+[[segments.words]]
+text = "入"
+start = 652.3199999999999
+end = 652.6
+speaker = "speaker_0"
+confidence = 0.9956138249577128
+type = "word"
+
+[[segments.words]]
+text = "い"
+start = 652.6
+end = 652.74
+speaker = "speaker_0"
+confidence = 0.9913892007945606
+type = "word"
+
+[[segments.words]]
+text = "た"
+start = 652.74
+end = 652.84
+speaker = "speaker_0"
+confidence = 0.9913892007945606
+type = "word"
+
+[[segments.words]]
+text = "だ"
+start = 652.84
+end = 652.92
+speaker = "speaker_0"
+confidence = 0.9913892007945606
+type = "word"
+
+[[segments.words]]
+text = "い"
+start = 652.92
+end = 653.06
+speaker = "speaker_0"
+confidence = 0.9913892007945606
+type = "word"
+
+[[segments.words]]
+text = "た"
+start = 653.06
+end = 653.3
+speaker = "speaker_0"
+confidence = 0.9913892007945606
+type = "word"
+
+[[segments.words]]
+text = "方"
+start = 653.3
+end = 653.46
+speaker = "speaker_0"
+confidence = 0.9968460451273866
+type = "word"
+
+[[segments.words]]
+text = "が"
+start = 653.46
+end = 653.98
+speaker = "speaker_0"
+confidence = 0.9968460451273866
+type = "word"
+
+[[segments.words]]
+text = "お"
+start = 653.98
+end = 654.12
+speaker = "speaker_0"
+confidence = 0.9999190634421159
+type = "word"
+
+[[segments]]
+id = "1-s38"
+start = 654.28
+end = 655.36
+speaker = "speaker_0"
+ja = "得ですよということ"
+
+[[segments.words]]
+text = "得"
+start = 654.28
+end = 654.4
+speaker = "speaker_0"
+confidence = 0.9999190634421159
+type = "word"
+
+[[segments.words]]
+text = "で"
+start = 654.4
+end = 654.5
+speaker = "speaker_0"
+confidence = 0.999997854237364
+type = "word"
+
+[[segments.words]]
+text = "す"
+start = 654.56
+end = 654.64
+speaker = "speaker_0"
+confidence = 0.999997854237364
+type = "word"
+
+[[segments.words]]
+text = "よ"
+start = 654.66
+end = 654.78
+speaker = "speaker_0"
+confidence = 0.999997854237364
+type = "word"
+
+[[segments.words]]
+text = "と"
+start = 654.78
+end = 654.94
+speaker = "speaker_0"
+confidence = 0.999178965030747
+type = "word"
+
+[[segments.words]]
+text = "い"
+start = 654.94
+end = 655.02
+speaker = "speaker_0"
+confidence = 0.999178965030747
+type = "word"
+
+[[segments.words]]
+text = "う"
+start = 655.02
+end = 655.16
+speaker = "speaker_0"
+confidence = 0.999178965030747
+type = "word"
+
+[[segments.words]]
+text = "こ"
+start = 655.16
+end = 655.24
+speaker = "speaker_0"
+confidence = 0.9999711521845835
+type = "word"
+
+[[segments.words]]
+text = "と"
+start = 655.3
+end = 655.36
+speaker = "speaker_0"
+confidence = 0.9999711521845835
+type = "word"
+
+[[segments]]
+id = "1-s39"
+start = 655.58
+end = 657.24
+speaker = "speaker_0"
+ja = "をここで言わせていただきます。"
+
+[[segments.words]]
+text = "を"
+start = 655.58
+end = 655.66
+speaker = "speaker_0"
+confidence = 0.9999711521845835
+type = "word"
+
+[[segments.words]]
+text = "こ"
+start = 655.66
+end = 655.8
+speaker = "speaker_0"
+confidence = 0.9999747282700929
+type = "word"
+
+[[segments.words]]
+text = "こ"
+start = 655.8
+end = 655.94
+speaker = "speaker_0"
+confidence = 0.9999747282700929
+type = "word"
+
+[[segments.words]]
+text = "で"
+start = 655.94
+end = 655.98
+speaker = "speaker_0"
+confidence = 0.9999747282700929
+type = "word"
+
+[[segments.words]]
+text = "言"
+start = 656
+end = 656.12
+speaker = "speaker_0"
+confidence = 0.999998927117538
+type = "word"
+
+[[segments.words]]
+text = "わ"
+start = 656.12
+end = 656.26
+speaker = "speaker_0"
+confidence = 0.9973457165345716
+type = "word"
+
+[[segments.words]]
+text = "せ"
+start = 656.26
+end = 656.38
+speaker = "speaker_0"
+confidence = 0.9973457165345716
+type = "word"
+
+[[segments.words]]
+text = "て"
+start = 656.38
+end = 656.44
+speaker = "speaker_0"
+confidence = 0.9973457165345716
+type = "word"
+
+[[segments.words]]
+text = "い"
+start = 656.44
+end = 656.54
+speaker = "speaker_0"
+confidence = 0.5298730818920048
+type = "word"
+
+[[segments.words]]
+text = "た"
+start = 656.54
+end = 656.66
+speaker = "speaker_0"
+confidence = 0.5298730818920048
+type = "word"
+
+[[segments.words]]
+text = "だ"
+start = 656.66
+end = 656.76
+speaker = "speaker_0"
+confidence = 0.5298730818920048
+type = "word"
+
+[[segments.words]]
+text = "き"
+start = 656.76
+end = 656.94
+speaker = "speaker_0"
+confidence = 0.5298730818920048
+type = "word"
+
+[[segments.words]]
+text = "ま"
+start = 656.94
+end = 657.1
+speaker = "speaker_0"
+confidence = 0.5298730818920048
+type = "word"
+
+[[segments.words]]
+text = "す"
+start = 657.1
+end = 657.24
+speaker = "speaker_0"
+confidence = 0.5298730818920048
+type = "word"
+
+[[segments.words]]
+text = "。"
+start = 657.24
+end = 657.24
+speaker = "speaker_0"
+confidence = 0.998241541951307
+type = "word"

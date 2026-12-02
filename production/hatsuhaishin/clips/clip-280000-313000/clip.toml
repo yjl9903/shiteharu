@@ -1,0 +1,24 @@
+id = "clip-280000-313000"
+label = "proof-b-intro"
+source_media = "../../downloads/同接1万を置き去りにした初配信、その裏側とは… [-JWRBhLtfaA].mkv"
+source_media_sha256 = "f151e579db096acf34d715ad3f3e489d1771b2b6f58c4898aa3c315d8293b85d"
+source_audio = "source.m4a"
+segments = "segments.toml"
+created_at = "2026-10-18T16:13:50.922Z"
+updated_at = "2026-10-18T16:13:53.371Z"
+provider = "elevenlabs"
+model = "scribe_v2"
+segmenter = "integrated"
+strategy = "single_file"
+start = 280
+end = 313
+
+[[chunks]]
+audio = "source.m4a"
+checkpoint = "checkpoints/input-000.toml"
+start = 0
+end = 33
+absolute_start = 280
+absolute_end = 313
+size = 294736
+sha256 = "39e0e1b505ee1dc45364a7725bac531764f3498035c135b83402991c968e11a5"

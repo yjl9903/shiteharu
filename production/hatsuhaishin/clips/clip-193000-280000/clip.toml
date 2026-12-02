@@ -1,0 +1,24 @@
+id = "clip-193000-280000"
+label = "p7c2a-live"
+source_media = "../../downloads/同接1万を置き去りにした初配信、その裏側とは… [-JWRBhLtfaA].mkv"
+source_media_sha256 = "f151e579db096acf34d715ad3f3e489d1771b2b6f58c4898aa3c315d8293b85d"
+source_audio = "source.m4a"
+segments = "segments.toml"
+created_at = "2026-10-18T16:13:13.694Z"
+updated_at = "2026-10-18T16:13:19.545Z"
+provider = "elevenlabs"
+model = "scribe_v2"
+segmenter = "integrated"
+strategy = "single_file"
+start = 193
+end = 280
+
+[[chunks]]
+audio = "source.m4a"
+checkpoint = "checkpoints/input-000.toml"
+start = 0
+end = 87
+absolute_start = 193
+absolute_end = 280
+size = 771314
+sha256 = "4e43399d41e62771cb42ebf09c571db7024e01909dfdcc54ad4786b9c019fead"
