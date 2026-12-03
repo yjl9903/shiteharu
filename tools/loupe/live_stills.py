@@ -42,7 +42,7 @@ def cached_media(output, source, metadata, side, previous, convert):
     return result
 
 
-def prepare_plan(project):
+def prepare_plan(project, timeline):
     config = project.config['stills']['forge']
     result = subprocess.run([sys.executable, str(REPOSITORY / 'tools/forge/forge.py'),
                              '--config', str(project.resolve(config)), 'preview-plan'],
@@ -53,7 +53,7 @@ def prepare_plan(project):
     plan = json.loads(result.stdout)
     if project.resolve(plan['source']) != project.resolve(project.config['media']['original']):
         raise ValueError('Forge 与 Loupe 的原片不一致')
-    expected = {e['id']: (e['start'], e['end'], e['text']) for e in project.timeline()}
+    expected = {e['id']: (e['start'], e['end'], e['text']) for e in timeline}
     actual = {e['id']: (e['start'], e['end'], e['text']) for e in plan['events']}
     if actual != expected:
         raise ValueError('Forge 与 Loupe 的字幕时间轴不一致')

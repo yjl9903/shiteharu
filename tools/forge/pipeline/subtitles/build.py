@@ -1,9 +1,8 @@
 #!/usr/bin/env python3
 """Deterministic ASS/SRT export from manually reviewed text + editable design TOML."""
 import argparse, html, json, math, re, subprocess, tomllib
-from ..paths import PROJECT, CONFIG, setting_path, design_files, read_config
+from ..paths import PROJECT, CONFIG, setting_path, design_files, read_config, path
 from pathlib import Path
-from ..subtitles.shadow_render import render_with_shadow
 from captions import font_runs
 ROOT = PROJECT
 
@@ -38,6 +37,14 @@ Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
 def line(e,text,tags,layer=0,start=None,end=None):
     return f"Dialogue: {layer},{ass_time(e['start'] if start is None else start)},{ass_time(e['end'] if end is None else end)},Default,{e['id']},0,0,0,,{{{tags}}}{text}\n"
 
+def slide_zoom_tags(event, sx=100, sy=100):
+    if '_slide_scale' not in event:
+        return ''
+    first, last = event['_slide_scale']
+    return (fr'\fscx{sx * first / 100:g}\fscy{sy * first / 100:g}'
+            fr'\t(0,{event["in_ms"]},\fscx{sx * last / 100:g}\fscy{sy * last / 100:g})')
+
+
 def tags(e,fonts):
     f=fonts[e['font_role']]; fs=e['fontsize']; x=e['x'];y=e['y'];sx=e.get('scale_x',100);sy=e.get('scale_y',100)
     longest=max(len(s) for s in e['zh'].splitlines())
@@ -67,7 +74,65 @@ def tags(e,fonts):
     if effect=='glow':s+=fr"\blur{e.get('glow',2)}"
     if 'blur' in e:s+=fr"\blur{e['blur']}"
     if 'extra_tags' in e:s+=e['extra_tags']
+    s+=slide_zoom_tags(e,sx,sy)
     return s
+
+def render_ink_track(e, fonts, text, layer):
+    track = read_config(path(e['ink_mask_track']))
+    frames = track['frames']
+    times = [frame['ms'] for frame in frames]
+    duration = round((e['end'] - e['start']) * 1000)
+    if (e.get('effect', 'none') != 'none' or not times or times[0] != 0
+            or times != sorted(set(times)) or times[-1] >= duration):
+        raise ValueError(f'Invalid ink mask timing for {e["id"]}')
+    rows = []
+    for frame, end_ms in zip(frames, [*times[1:], duration]):
+        begin = e['start'] + frame['ms'] / 1000
+        end = e['start'] + end_ms / 1000
+        dx, dy = frame.get('offset', (0, 0))
+        face = {**e, 'x': e['x'] + dx, 'y': e['y'] + dy}
+        patches = []
+        for shift_x, shift_y, cells in frame.get('patches', []):
+            # Each cell samples the same Chinese face at a measured offset.
+            # Join contiguous cells horizontally to keep ASS clips compact.
+            xs, ys = track['xs'], track['ys']
+            columns = len(xs) - 1
+            spans = []
+            for cell in cells:
+                row, col = divmod(cell, columns)
+                if not 0 <= row < len(ys) - 1:
+                    raise ValueError(f'Invalid displacement cell in {e["id"]}')
+                if spans and spans[-1][0] == row and spans[-1][2] == col:
+                    spans[-1][2] += 1
+                else:
+                    spans.append([row, col, col + 1])
+            polygons = []
+            for row, col, end_col in spans:
+                x1, x2 = round(xs[col] + dx), round(xs[end_col] + dx)
+                y1, y2 = round(ys[row] + dy), round(ys[row + 1] + dy)
+                polygons.append(f'm {x1} {y1} l {x2} {y1} {x2} {y2} {x1} {y2}')
+            patches.append((shift_x, shift_y, ' '.join(polygons)))
+        cutouts = ' '.join(filter(None, [frame.get('cutouts', ''), *(clip for _, _, clip in patches)]))
+        mask = fr'\iclip({cutouts})' if cutouts else ''
+        if 'fringe' in frame:
+            border = {**face, 'color': e['outline_color']}
+            rows.append(line(e, text, tags(border, fonts), layer, begin, end))
+            face['outline'] = 0
+            for (x, y), color in zip(frame['fringe'], ('FF2920', '00BFFF'), strict=True):
+                ghost = {**face, 'x': face['x'] + x, 'y': face['y'] + y, 'color': color}
+                rows.append(line(e, text, tags(ghost, fonts), layer, begin, end))
+        rows.append(line(e, text, tags(face, fonts) + mask, layer, begin, end))
+        for shift_x, shift_y, polygon in patches:
+            displaced = {**face, 'x': face['x'] + shift_x, 'y': face['y'] + shift_y}
+            rows.append(line(e, text, tags(displaced, fonts) + fr'\clip({polygon})', layer, begin, end))
+        for top, bottom, shift in frame.get('bands', []):
+            if not 0 <= top < bottom <= CONFIG['canvas'][1]:
+                raise ValueError(f'Invalid scanline in {e["id"]} at {frame["ms"]} ms')
+            echo = {**face, 'x': face['x'] + shift}
+            clip = fr'\clip(0,{top},{CONFIG["canvas"][0]},{bottom})'
+            rows.append(line(e, text, tags(echo, fonts) + clip, layer, begin, end))
+    return ''.join(rows)
+
 
 def render_event(e,fonts):
     if e.get('source_only'):
@@ -89,9 +154,13 @@ def render_event(e,fonts):
         sx=min(e.get('scale_x',100),100*e.get('max_width',CONFIG['max_width'])/max(1,max(map(len,rows))*e['fontsize']))
         for i,row in enumerate(rows):
             offset=(i-len(rows)+1)*advance if e['align']<=3 else (i-(len(rows)-1)/2)*advance if e['align']<=6 else i*advance
+            from_offset = offset
+            if '_slide_scale' in e:
+                first, last = e['_slide_scale']
+                from_offset, offset = offset * first / 100, offset * last / 100
             item={**e,'zh':row,'y':e['y']+offset,'scale_x':sx}
             item.pop('line_advance')
-            if 'from_y' in item:item['from_y']+=offset
+            if 'from_y' in item:item['from_y']+=from_offset
             result+=render_event(item,fonts)
         return result
     if e.get('text_layout')=='vertical':
@@ -122,9 +191,23 @@ def render_event(e,fonts):
     if 'text_runs' in e:
         # Typography spans reference character counts, never duplicate subtitle wording.
         text=''
+        current_color = e['color']
+        current_size = e['fontsize']
+        current_spacing = e.get('spacing', 0)
         for run in font_runs(e['zh'],e,fonts,e['id']):
-            text+=fr"{{\fn{fonts[run['font_role']]['family']}\b{int(run['bold'])}}}"
+            color = run.get('color', e['color'])
+            tint = fr'\1c{rgb(color)}' if color != current_color else ''
+            size = run.get('fontsize', e['fontsize'])
+            scale = fr'\fs{size}' if size != current_size else ''
+            spacing = run.get('spacing', e.get('spacing', 0))
+            tracking = fr'\fsp{spacing}' if spacing != current_spacing else ''
+            text+=fr"{{\fn{fonts[run['font_role']]['family']}\b{int(run['bold'])}{scale}{tint}{tracking}}}"
+            current_spacing = spacing
+            current_color = color
+            current_size = size
             text+=esc(run['text'])
+    if 'ink_mask_track' in e:
+        return render_ink_track(e, fonts, text, layer)
     if effect=='shake':
         result='';step=e.get('period_ms',65)/1000;amp=e.get('amplitude',5);t=e['start'];i=0
         while t<e['end']-.001:
@@ -145,11 +228,34 @@ def render_event(e,fonts):
     if effect=='distress':
         # Editable clipped horizontal displacements approximate fractured letterforms.
         result='';fs=e['fontsize'];lines=len(e['zh'].splitlines());height=fs*lines*1.3
+        windows = [(e['start'], e['end'])]
+        if 'glitch_windows_ms' in e:
+            windows = []
+            cursor = e['start']
+            for begin_ms, end_ms in e['glitch_windows_ms']:
+                begin = e['start'] + begin_ms / 1000
+                end = min(e['end'], e['start'] + end_ms / 1000)
+                if not cursor <= begin < end or end_ms > round((e['end'] - e['start']) * 1000):
+                    raise ValueError(f'Invalid glitch_windows_ms for {e["id"]}')
+                if cursor < begin:
+                    result += line(e, text, base, layer, cursor, begin)
+                windows.append((begin, end))
+                cursor = end
+            if cursor < e['end']:
+                result += line(e, text, base, layer, cursor, e['end'])
         top=e['y']-(height if e['align']<=3 else height/2 if e['align']<=6 else 0)-10
         for i in range(max(1,math.ceil((height+30)/8))):
             y1=top+i*8;y2=y1+8;dx=((i*7)%5-2)*e.get('amplitude',1.4)
             b=re.sub(r'\\pos\([^)]*\)',fr'\\pos({e["x"]+dx},{e["y"]})',base)
-            result+=line(e,text,b+fr'\clip(0,{int(y1)},{CONFIG['canvas'][0]},{int(y2)})',layer)
+            for begin, end in windows:
+                result+=line(e,text,b+fr'\clip(0,{int(y1)},{CONFIG['canvas'][0]},{int(y2)})',layer,begin,end)
+        for start_ms, end_ms, top, bottom, shift in e.get('interference_bands', []):
+            duration_ms = round((e['end'] - e['start']) * 1000)
+            if not (0 <= start_ms < end_ms <= duration_ms and 0 <= top < bottom <= CONFIG['canvas'][1]):
+                raise ValueError(f'Invalid interference band for {e["id"]}')
+            displaced = base.replace(fr'\pos({e["x"]},{e["y"]})', fr'\pos({e["x"] + shift},{e["y"]})')
+            clipped = displaced + fr'\clip(0,{top},{CONFIG["canvas"][0]},{bottom})'
+            result += line(e, text, clipped, layer, e['start'] + start_ms / 1000, e['start'] + end_ms / 1000)
         return result
     return line(e,text,base,layer)
 
@@ -191,6 +297,7 @@ def load():
     return events,fonts
 
 def main(output=None):
+    from .shadow_render import render_with_shadow
     events,fonts=load(); out=ROOT/(output or CONFIG['output']);out.mkdir(exist_ok=True,parents=True)
     (out/CONFIG['performance_ass']).write_text(header(fonts[CONFIG['default_font']]['family'])+''.join(render_with_shadow(e,fonts,render_event) for e in events))
     ja=[]; review_slots=[]; review=CONFIG['review']; fs=review['fontsize']

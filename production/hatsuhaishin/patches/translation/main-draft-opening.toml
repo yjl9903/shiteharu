@@ -1,0 +1,27 @@
+created_by = "main"
+start = 0.0
+end = 24.4
+summary = "开场摘要措辞校正：不额外断言新闻报道，保留超万人与固定问候谐音"
+
+[[operations]]
+op = "edit"
+segment_id = "a006"
+zh = "雅虎新闻摘要"
+reason = "ニュースまとめ是摘要，不额外断言也报道了"
+
+[[operations]]
+op = "edit"
+segment_id = "a007"
+zh = "上万观众围观的混乱问答"
+
+[[operations]]
+op = "edit"
+segment_id = "a008"
+zh = "上万观众围观的混乱问答？"
+reason = "与前句保持同一标题，保留超え信息"
+
+[[operations]]
+op = "edit"
+segment_id = "a010"
+zh = "「在干嘛哈噜？」问答大受好评"
+reason = "何してはる保留本人固定问候与名字谐音，不能泛化为普通在干什么"

@@ -1,7 +1,6 @@
 #!/usr/bin/env python3
 """Check delivery completeness and font coverage; does not certify visual quality."""
 import argparse
-import hashlib
 import json
 from pathlib import Path
 import re
@@ -77,8 +76,7 @@ def main():
         bad=re.compile('/'+'Users/|/'+'System/Library/|/'+'Library/Fonts/')
         if bad.search(path.read_text(errors='replace')):
             machine_paths.append(str(path.relative_to(PROJECT)))
-    manifest=[{'role':role,'family':f['family'],'file':f['file'],'face_index':faces[role][1],
-               'sha256':hashlib.sha256((PROJECT/f['file']).read_bytes()).hexdigest()}
+    manifest=[{'role':role,'family':f['family'],'file':f['file'],'face_index':faces[role][1]}
               for role,f in fonts.items()]
     data={'event_count':len(events),'supplemental_count':sum(bool(e.get('supplemental')) for e in events),
           'missing_glyphs':missing,'timing_not_frame_confirmed':unverified,

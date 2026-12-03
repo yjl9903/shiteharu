@@ -73,40 +73,63 @@ function playerAvailable(available){mediaReady=available;for(const id of ['play'
 playerAvailable(false);
 const labels=()=>({original:'原片',rendered:'当前版',source_text:'原文',text:'译文',...snapshot?.labels});
 const selectedEvent=()=>snapshot?.timeline.find(e=>e.id===selected);
-const duration=()=>Math.min(snapshot.media.original.duration,snapshot.media.rendered.duration);
+const duration=()=>Math.min(...Object.values(snapshot.media).map(media=>media.duration));
 async function json(url){const r=await fetch(url,{cache:'no-store'});if(!r.ok)throw Error(`读取失败 (${r.status})`);return r.json();}
 function playerStatus(message='',pending=false){$('playerStatus').textContent=message;$('playerStatus').hidden=!message;$('playerStatus').classList.toggle('loading-status',pending);}
 function pause(){sentencePlayback=false;original.pause();rendered.pause();playState();}
-function seek(t,follow=true){if(!snapshot)return;if(follow){followPlayback=true;sentencePlayback=false;loopState(false);}t=Math.max(0,Math.min(t,duration()));original.currentTime=t;rendered.currentTime=t;updateTime();}
+function seek(t,follow=true){if(!snapshot)return;if(follow){followPlayback=true;sentencePlayback=false;loopState(false);}t=Math.max(0,Math.min(t,duration()));original.currentTime=t;if(snapshot.media.rendered)rendered.currentTime=t;updateTime();}
 function updateTime(){if(!snapshot)return;const time=original.currentTime,total=duration();$('seek').value=time;$('seek').style.setProperty('--progress',`${total?time/total*100:0}%`);$('seek').setAttribute('aria-valuetext',`${formatTime(time)} / ${formatTime(total)}`);$('time').textContent=`${formatTime(time)} / ${formatTime(total)}`;$('time').title=`${time.toFixed(3)} / ${total.toFixed(3)} 秒`;updateCaption();}
-async function play(){if(!snapshot||loading||!mediaReady)return;if(!sentencePlayback)followPlayback=true;try{await Promise.all([original.play(),rendered.play()]);playState();playerStatus();}catch(error){pause();playerStatus('播放失败：'+error.message);}}
-function jump(id){
+async function play(){if(!snapshot||loading||!mediaReady)return;if(!sentencePlayback)followPlayback=true;try{await Promise.all((snapshot.media.rendered?[original,rendered]:[original]).map(video=>video.play()));playState();playerStatus();}catch(error){pause();playerStatus('播放失败：'+error.message);}}
+function jump(id,keepPlayback=false){
   const e=snapshot?.timeline.find(row=>row.id===id);if(!e||loading||!mediaReady)return;
-  selected=id;followPlayback=false;pause();seek(e.start,false);detail();drawNavigation();if(looping)replay();
+  const inset=Math.min(0.5/snapshot.media.original.fps,(e.end-e.start)/2);
+  if(!keepPlayback)pause();
+  selected=id;
+  followPlayback=!original.paused&&!looping&&!sentencePlayback;
+  seek(e.start+inset,false);detail();drawNavigation();
+  if(!keepPlayback&&looping)replay();
 }
 function replay(){const e=selectedEvent();if(!e||loading||!mediaReady)return;pause();followPlayback=false;seek(e.start,false);sentencePlayback=true;play();}
+function adjacentCaption(events,step){
+  const current=selectedEvent(),time=original.currentTime;
+  // An explicit selection walks the review order, including simultaneous cues.
+  // While following playback, an old overlay must not send us back to its start.
+  const lastStarted=events.findLast(e=>e.start<=time);
+  if(!current||(followPlayback&&!sentencePlayback&&!looping&&
+      (time<current.start||time>=current.end||(lastStarted&&lastStarted.start>current.start)))){
+    return step<0?lastStarted:events.find(e=>e.start>time);
+  }
+  const index=events.indexOf(current);
+  if(index>=0)return events[index+step];
+  const pivot=snapshot.timeline.indexOf(current);
+  const matches=new Set(events);
+  for(let i=pivot+step;i>=0&&i<snapshot.timeline.length;i+=step){
+    if(matches.has(snapshot.timeline[i]))return snapshot.timeline[i];
+  }
+}
 function drawNavigation(events=filtered()){
   const index=events.findIndex(e=>e.id===selected),options=events.map(e=>{const text=Array.from((e.text||e.source_text||'').replace(/\s+/g,' ').trim());return new Option(text.slice(0,18).join('')+(text.length>18?'…':''),e.id);});
   if(index<0){const current=selectedEvent(),placeholder=new Option(current?`当前 · ${current.text||current.source_text}`:events.length?'选择结果':'没有匹配字幕',current?.id||'');placeholder.disabled=true;options.unshift(placeholder);}
   $('event').replaceChildren(...options);$('event').value=selectedEvent()?selected:'';$('event').disabled=!events.length||!mediaReady;
-  $('previous').disabled=!mediaReady||index<=0;$('next').disabled=!mediaReady||!events.length||index===events.length-1;
+  $('previous').disabled=!mediaReady||!adjacentCaption(events,-1);$('next').disabled=!mediaReady||!adjacentCaption(events,1);
   $('replay').disabled=$('loop').disabled=!mediaReady||!selectedEvent();
 }
 function detail(){
   const e=selectedEvent(),l=labels();$('current').replaceChildren();
-  if(!e){$('current').append(node('p','没有匹配的字幕','muted'));return;}
+  if(!e){$('current').append(node('p','当前没有字幕','muted'));return;}
   const meta=node('div',undefined,'caption-meta'),badge=node('span',undefined,'caption-status');badge.id='captionStatus';badge.setAttribute('role','status');
   meta.append(node('span','当前字幕'),node('strong',e.id),node('span',`${e.start.toFixed(3)} — ${e.end.toFixed(3)} s`),badge);
   const text=node('div',undefined,'caption-text');
   for(const [label,value] of [[l.source_text,e.source_text],[l.text,e.text]]){const row=node('div',undefined,'caption-row');row.append(node('span',label,'caption-language'),node('p',value));text.append(row);}
   $('current').append(meta,text);captionStatus();
 }
-// Keep the current overlapping cue until it ends; in gaps preview the next cue.
 function captionAt(time){
-  const rows=snapshot.timeline,current=selectedEvent();
-  return (current&&current.start<=time&&time<current.end?current:undefined)
-    ||rows.find(e=>e.start<=time&&time<e.end)
-    ||rows.find(e=>e.start>time)||rows.at(-1);
+  let latest;
+  for(const e of snapshot.timeline){
+    if(e.start>time)break;
+    if(time<e.end&&(!latest||e.start>latest.start||e.id===selected))latest=e;
+  }
+  return latest;
 }
 function captionStatus(){
   const e=selectedEvent(),badge=$('captionStatus');if(!e||!badge)return;
@@ -119,11 +142,16 @@ function captionStatus(){
 function updateCaption(){
   if(followPlayback&&!looping&&!sentencePlayback){
     const e=captionAt(original.currentTime);
-    if(e&&e.id!==selected){selected=e.id;detail();drawNavigation();}
+    const id=e?.id||'';
+    if(id!==selected){selected=id;detail();drawNavigation();}
   }
   captionStatus();
 }
-function filtered(){const q=$('search').value.trim().toLowerCase(),role=$('role').value,focus=new Set(snapshot.content.focus_ids||[]);return snapshot.timeline.filter(e=>(!q||[e.id,e.text,e.source_text,...e.font_roles].join(' ').toLowerCase().includes(q))&&(!role||e.font_roles.includes(role))&&(!$('focus').checked||focus.has(e.id)));}
+function filtered(){
+  const query=$('search').value.trim().toLowerCase(),role=$('role').value;
+  return snapshot.timeline.filter(e=>(!role||e.font_roles.includes(role))&&
+    (!query||[e.id,e.text,e.source_text,...e.font_roles].join(' ').toLowerCase().includes(query)));
+}
 function preciseTime(seconds){const ms=Math.max(0,Math.round(seconds*1000));return `${formatTime(Math.floor(ms/1000))}.${String(ms%1000).padStart(3,'0')}`;}
 function openImage(url,description){const img=$('imageDialog').querySelector('img');img.src=url;img.alt=description;$('imageDialog').showModal();}
 function proofFigure(event,frame,side){
@@ -185,28 +213,39 @@ function loadVideo(video,url){return new Promise((resolve,reject)=>{
   video.addEventListener('loadedmetadata',ok);video.addEventListener('error',bad);video.src=url;video.load();
 });}
 async function apply(next){
-  const reload=!snapshot||!mediaReady||['original','rendered'].some(side=>snapshot.media[side].url!==next.media[side].url);
+  const reload=!snapshot||!mediaReady||['original','rendered'].some(side=>snapshot.media[side]?.url!==next.media[side]?.url);
   const t=original.currentTime,playing=!original.paused;
   if(reload){pause();loading=true;playerAvailable(false);playerStatus('正在载入视频…',true);}
   try{
     // Reserve each display ratio before assigning sources or waiting for metadata.
-    for(const [side,video] of [['original',original],['rendered',rendered]])video.style.setProperty('--video-aspect',next.media[side].display_ratio);
+    for(const [side,media] of Object.entries(next.media))$(side).style.setProperty('--video-aspect',media.display_ratio);
+    const exported=next.media.rendered;
+    rendered.parentElement.hidden=!exported;
+    $('layout').hidden=!exported;
+    if(!exported){
+      $('compare').className='compare single';
+      $('wipeControl').hidden=true;
+      $('playerShell').dataset.layout='single';
+      if(rendered.hasAttribute('src')){rendered.removeAttribute('src');rendered.load();}
+    }else if($('compare').classList.contains('single')){
+      $('layout').querySelector('[data-layout="pair"]').click();
+    }
     $('compare').style.setProperty('--aspect',next.media.original.display_ratio);
     const l={...labels(),...next.labels};document.title=next.title;$('title').textContent=next.title;
     drawVideoMetadata(next);
-    $('originalLabel').textContent=l.original;$('renderedLabel').textContent=next.stills?.live?'完整视频 · 上次导出':l.rendered;
-    $('videoState').hidden=!next.video_state;
-    $('videoState').classList.toggle('dirty',!!next.video_state?.dirty);
-    $('videoState').textContent=next.video_state?.dirty?'有未导出修改（dirty）· 完整视频仍为上次导出，下方预览反映当前字幕。':'完整视频与当前字幕一致';
-    $('mediaInfo').textContent=`${next.media.rendered.source} · ${next.media.rendered.width} × ${next.media.rendered.height}`;
-    $('mediaInfo').title=`快照 ${new Date(next.generated_at).toLocaleString()} · ${next.timeline.length} 条字幕 · ${next.media.rendered.frame_rate} fps`;
+    $('originalLabel').textContent=l.original;
+    $('renderedLabel').textContent=next.video_state?.dirty?'上次导出':l.rendered;
+    $('wipeRenderedLabel').textContent=$('renderedLabel').textContent;
+    $('mediaInfo').parentElement.hidden=!exported;
+    $('mediaInfo').textContent=exported?`${exported.source} · ${exported.width} × ${exported.height}`:'';
+    $('mediaInfo').title=`快照 ${new Date(next.generated_at).toLocaleString()} · ${next.timeline.length} 条字幕 · ${(exported||next.media.original).frame_rate} fps`;
     snapshot=next;window.PREVIEW_SNAPSHOT=next; // Read-only diagnostic state for browser checks.
     $('seek').max=duration();
     const role=$('role').value;$('role').replaceChildren(new Option('全部',''),...[...new Set(next.timeline.flatMap(e=>e.font_roles))].map(r=>new Option(next.content.role_labels?.[r]||r,r)));if([...$('role').options].some(o=>o.value===role))$('role').value=role;
     if(!next.timeline.some(e=>e.id===selected))selected=next.timeline[0]?.id||'';
     detail();draw(true);
     if(reload){
-      await Promise.all([loadVideo(original,next.media.original.url),loadVideo(rendered,next.media.rendered.url)]);
+      await Promise.all(Object.entries(next.media).map(([side,media])=>loadVideo($(side),media.url)));
       playerAvailable(true);seek(t,false);original.playbackRate=rendered.playbackRate=+$('rate').value;
       loading=false;playerStatus();if(playing)await play();
     }
@@ -237,8 +276,12 @@ function togglePlay(){original.paused?play():pause();}
 $('play').onclick=togglePlay;
 $('replay').onclick=replay;$('event').onchange=()=>jump($('event').value);
 $('loop').onclick=()=>{if(!selectedEvent()||loading)return;loopState(!looping);if(looping)replay();};
-for(const [id,step] of [['previous',-1],['next',1]])$(id).onclick=()=>{if(!snapshot)return;const rows=filtered(),i=rows.findIndex(e=>e.id===selected);if(rows.length)jump(rows[Math.max(0,Math.min(rows.length-1,i+step))].id);};
-for(const [id,step] of [['back',-1],['forward',1]])$(id).onclick=()=>{pause();if(snapshot)seek(original.currentTime+step/snapshot.media.rendered.fps);};
+for(const [id,step] of [['previous',-1],['next',1]])$(id).onclick=()=>{
+  if(!snapshot)return;
+  const target=adjacentCaption(filtered(),step);
+  if(target)jump(target.id,true);
+};
+for(const [id,step] of [['back',-1],['forward',1]])$(id).onclick=()=>{if(mediaReady)seek(original.currentTime+step/(snapshot.media.rendered||snapshot.media.original).fps);};
 function beginScrub(){if(!scrubbing){resumeAfterSeek=!original.paused;scrubbing=true;}}
 function endScrub(){if(!scrubbing)return;scrubbing=false;if(resumeAfterSeek)play();resumeAfterSeek=false;}
 $('seek').onpointerdown=beginScrub;
@@ -265,7 +308,7 @@ $('playerShell').addEventListener('keydown',e=>{
   if(key===' '||key==='k')togglePlay();else if(key==='f')fullscreen();
   else if(snapshot&&!loading){if(key===','||key==='.')$(key===','?'back':'forward').click();else {sentencePlayback=false;seek(original.currentTime+(key==='arrowleft'?-5:5));}}
 });
-for(const id of ['search','role','focus'])$(id).addEventListener('input',()=>{if(snapshot)draw();});
+for(const id of ['search','role'])$(id).addEventListener('input',()=>{if(snapshot)draw();});
 $('closeImage').onclick=()=>$('imageDialog').close();$('imageDialog').onclick=e=>{if(e.target===$('imageDialog'))$('imageDialog').close();};
 $('refresh').onclick=async()=>{
   if(refreshPending)return;
@@ -280,7 +323,7 @@ original.addEventListener('ended',pause);rendered.addEventListener('ended',pause
 for(const video of [original,rendered])video.addEventListener('error',()=>{playerStatus('视频加载失败，请检查服务和配置输入。');});
 function tick(){
   if(snapshot&&!loading){
-    if(!original.paused){const e=selectedEvent();if(looping&&e&&original.currentTime>=e.end)seek(e.start,false);else if(sentencePlayback&&e&&original.currentTime>=e.end){pause();seek(e.end,false);}else if(!rendered.seeking&&Math.abs(original.currentTime-rendered.currentTime)>.075)rendered.currentTime=original.currentTime;if(!original.paused&&rendered.paused&&!rendered.ended)rendered.play().catch(()=>{});}
+    if(!original.paused){const e=selectedEvent();if(looping&&e&&original.currentTime>=e.end)seek(e.start,false);else if(sentencePlayback&&e&&original.currentTime>=e.end){pause();seek(e.end,false);}else if(snapshot.media.rendered&&!rendered.seeking&&Math.abs(original.currentTime-rendered.currentTime)>.075)rendered.currentTime=original.currentTime;if(snapshot.media.rendered&&!original.paused&&rendered.paused&&!rendered.ended)rendered.play().catch(()=>{});}
     updateTime();
   }requestAnimationFrame(tick);
 }

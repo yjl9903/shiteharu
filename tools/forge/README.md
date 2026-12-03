@@ -40,16 +40,16 @@ uv run --locked python tools/forge/forge.py --config production/shingouki/forge.
 
 | 命令 | 作用及输出 |
 | --- | --- |
-| `check-inputs [--no-media]` | 只读检查时间轴、设计、正式/本机字体、派生源资产、原片 SHA-256 以及 FFmpeg 的 ass/libx264/AAC 能力；本机字体身份来自 `fonts/local-fonts.toml`。`--no-media` 跳过原片与工具检查，不检查历史证据及其他候选。准备方法见 [迁移与恢复指南](../../docs/migration.md)。 |
+| `check-inputs [--no-media]` | 只读检查时间轴、设计、正式/本机字体、派生源资产、原片 SHA-256 以及 FFmpeg 的 ass/libx264/AAC 能力；本机字体按版本和 PostScript 字面名核对，清单见 `fonts/local-fonts.toml`。`--no-media` 跳过原片与工具检查，不检查历史证据及其他候选。准备方法见 [迁移与恢复指南](../../docs/migration.md)。 |
 | `build [--output DIR]` | 生成主轨、审阅轨 ASS 与两份 SRT。输出目录可覆盖，用于回归比较。 |
 | `fonts-prepare` | 校验并复制配置字体到缓存，移除缓存中不再配置的字体。 |
 | `render [preview\|full\|soft]` | 构建字幕、准备字体、渲染所选视频；成功并通过时长校验后才替换目标。烧录视频同时生成 `.render.json` 字幕签名，供 Loupe 判断完整视频是否 dirty。 |
-| `compare-clips [FILTER]`、`compare-stills` | 按工程选定片段生成原片／译文对照视频和截图。 |
+| `compare-clips [FILTER]`、`compare-stills` | 按工程选定片段生成原片／译文对照视频和截图。截图默认取片段中点，片段可用 `still_at` 指定原片时间（秒）。 |
 | `source-frames --start S [--end E --step N --label NAME]` | 采样原片并生成联系表；标签是请求时间，不是字幕边界认证。 |
 | `source-boundary TIME [--radius R --crop x,y,w,h --label NAME]` | 提取时间附近的全部解码帧，标注真实 PTS，保存捕获参数。 |
 | `review-stills [--start S --end E --label NAME --at TIME]` | 按每条事件中点或指定时间生成原片／译文对照；使用当前构建的 ASS。 |
 | `preview-plan` | 为 Loupe 输出当前 ASS、逐事件签名和字体签名；只准备缓存，不导出完整视频。 |
-| `audit [--output PATH]` | 检查所有事件字形、逐帧状态、设计描述、证据引用及机器路径，保存字体哈希。 |
+| `audit [--output PATH]` | 检查所有事件字形、逐帧状态、设计描述、证据引用及机器路径，记录字体路径和使用的字面。 |
 | `audit-layout [--start S --end E --label NAME]` | 渲染透明背景墨迹，标记与源字框重叠、触边的候选；仍须人工查看。 |
 | `calibrate-top` | **修改设计位置**，通过实际 libass 渲染测量顶部字形。结果仍需人工检查。 |
 | `fonts-merge` | **修改设计与共享字体**，预检后合并已审阅的提案；不属于日常构建。 |

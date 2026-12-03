@@ -1,0 +1,22 @@
+created_by = "main"
+start = 0.0
+end = 796.808
+summary = "第二轮296条日中全文连读：修顺招呼、静止画面耐久与后续开播计划"
+
+[[operations]]
+op = "edit"
+segment_id = "a102"
+zh = "来给我首次直播捧场的各位"
+reason = "修顺捧场的搭配，承接前条待机观众称呼"
+
+[[operations]]
+op = "edit"
+segment_id = "c018"
+zh = "这次就这么一个画面"
+reason = "明确持续不变的是画面，避免对着画面的动作主语在后句转换"
+
+[[operations]]
+op = "edit"
+segment_id = "c044"
+zh = "我打算过阵子再试着播一次"
+reason = "保留近期再尝试直播的意思，改用自然口语"

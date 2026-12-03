@@ -1,0 +1,2053 @@
+# B: explicit per-event composition. Source boxes use 1920x1080 coordinates.
+# Evidence triplets are interior samples, never boundary certification.
+[[events]]
+id = "1-s140"
+font_role = "sans"
+fontsize = 58
+x = 960
+y = 780
+align = 2
+outline = 3
+effect = "none"
+source_style = "Live-stream speech without original dialogue lettering. Chinese sits inside the stream window, below the face and above the lower-right hashtag panel; the outer no-cut note remains separate."
+source_boxes = [[600,1010,1320,1060]]
+evidence = ["frames/style-b-triplets/sheet-000.jpg"]
+timing_status = "audio-only"
+limitations = "Predicate uncertain; no visual boundary assertion."
+max_width = 1400
+
+[[events]]
+id = "1-s141"
+font_role = "sans"
+fontsize = 58
+x = 960
+y = 780
+align = 2
+outline = 3
+effect = "none"
+source_style = "Live-stream speech without original dialogue lettering. Chinese sits inside the stream window, below the face and above the lower-right hashtag panel; the outer no-cut note remains separate."
+source_boxes = [[600,1010,1320,1060]]
+evidence = ["frames/style-b-triplets/sheet-001.jpg"]
+timing_status = "audio-only"
+max_width = 1400
+
+[[events]]
+id = "1-s143"
+font_role = "sans"
+fontsize = 58
+x = 960
+y = 42
+align = 8
+outline = 3
+effect = "none"
+source_style = "Audio-only aside while enlarged narrator moves in front of dim stream; top black strip remains clear."
+source_boxes = [[600,1010,1320,1060]]
+evidence = ["frames/style-b-triplets/sheet-002.jpg"]
+timing_status = "audio-only"
+limitations = "なんちゃって remains provisional audio reading."
+
+[[events]]
+id = "1-s144"
+font_role = "sans"
+fontsize = 58
+x = 960
+y = 42
+align = 8
+outline = 3
+effect = "none"
+source_style = "Repeated audio aside; retain separate timing and stable upper placement during moving face."
+source_boxes = [[600,1010,1320,1060]]
+evidence = ["frames/style-b-triplets/sheet-003.jpg"]
+timing_status = "audio-only"
+limitations = "なんちゃって remains provisional audio reading."
+
+[[events]]
+id = "1-s145"
+font_role = "sans"
+fontsize = 58
+x = 960
+y = 42
+align = 8
+outline = 3
+effect = "none"
+source_style = "Audio-only surprise over tilted foreground avatar; stable upper letterbox."
+source_boxes = [[600,1010,1320,1060]]
+evidence = ["frames/style-b-triplets/sheet-004.jpg"]
+timing_status = "audio-only"
+
+[[events]]
+id = "1-s146"
+font_role = "sans"
+fontsize = 58
+x = 960
+y = 42
+align = 8
+outline = 3
+effect = "none"
+source_style = "Audio-only computer remark; upper black strip preserves moving face and persistent bottom note."
+source_boxes = [[600,1010,1320,1060]]
+evidence = ["frames/style-b-triplets/sheet-005.jpg"]
+timing_status = "audio-only"
+
+[[events]]
+id = "b001"
+font_role = "mincho"
+fontsize = 94
+x = 960
+y = 846
+align = 2
+outline = 5
+effect = "none"
+source_style = "Large white Mincho with black stroke at bottom; hard appearance accompanying foreground close-up. Chinese just above original."
+source_boxes = [[440,850,1460,1050]]
+evidence = ["frames/style-b-triplets/sheet-006.jpg", "frames/proof-b-boundaries/sheet-000.jpg"]
+timing_status = "frame-confirmed"
+
+[[events]]
+id = "b002"
+font_role = "round"
+fontsize = 96
+x = 960
+y = 944
+align = 2
+outline = 4
+effect = "none"
+source_style = "Static heavy rounded white narration, single lower line; Chinese above its ink and below mouth."
+source_boxes = [[330,970,1590,1040]]
+evidence = ["frames/style-b-triplets/sheet-007.jpg", "frames/proof-b-boundaries/sheet-000.jpg"]
+timing_status = "frame-confirmed"
+
+[[events]]
+id = "b003"
+font_role = "fracture"
+fontsize = 100
+x = 960
+y = 826
+align = 2
+outline = 5
+effect = "none"
+source_style = "Distressed white Mincho title with large corner quotes; static word shape, not a shake animation."
+source_boxes = [[270,830,1640,1035]]
+evidence = ["frames/style-b-triplets/sheet-008.jpg", "frames/proof-b-boundaries/sheet-000.jpg", "frames/proof-b-boundaries/sheet-001.jpg"]
+timing_status = "frame-confirmed"
+limitations = "Project-specific finite fracture font approximates distressed category; not an exact source font identification."
+
+[[events]]
+id = "b004"
+font_role = "round"
+fontsize = 96
+x = 960
+y = 944
+align = 2
+outline = 4
+effect = "none"
+source_style = "Static rounded narration resumes after distressed title; lower white line above original."
+source_boxes = [[370,970,1550,1040]]
+evidence = ["frames/style-b-triplets/sheet-009.jpg", "frames/proof-b-boundaries/sheet-001.jpg"]
+timing_status = "frame-confirmed"
+
+[[events]]
+id = "b005"
+font_role = "mincho"
+fontsize = 92
+x = 960
+y = 850
+align = 2
+outline = 4
+effect = "none"
+source_style = "Large ordinary Mincho embarrassment; white with black outline. Chinese scales down to avoid face while keeping emphasis."
+source_boxes = [[230,860,1690,1040]]
+evidence = ["frames/style-b-triplets/sheet-010.jpg", "frames/proof-b-boundaries/sheet-001.jpg"]
+timing_status = "frame-confirmed"
+
+[[events]]
+id = "b006"
+font_role = "round"
+fontsize = 96
+x = 960
+y = 920
+align = 2
+outline = 5
+effect = "none"
+source_style = "White rounded sans lettering with soft stroke terminals and a thick black border. Chinese uses a heavy rounded face above the original to match the rounded character; static quotation without added animation."
+source_boxes = [[160,935,1760,1035]]
+evidence = ["frames/style-b-triplets/sheet-011.jpg", "frames/proof-b-boundaries/sheet-001.jpg", "frames/proof-b-boundaries/sheet-002.jpg"]
+timing_status = "frame-confirmed"
+
+[[events]]
+id = "b007"
+font_role = "round"
+fontsize = 84
+x = 960
+y = 854
+align = 2
+outline = 4
+effect = "none"
+source_style = "Two centered source rows of heavy rounded narration; Chinese single line above both, clear of the mouth."
+source_boxes = [[730,875,1190,946],[440,963,1480,1040]]
+evidence = ["frames/style-b-triplets/sheet-012.jpg", "frames/proof-b-boundaries/sheet-002.jpg"]
+timing_status = "frame-confirmed"
+
+[[events]]
+id = "b008"
+font_role = "mincho"
+fontsize = 96
+x = 960
+y = 920
+align = 2
+outline = 4
+effect = "none"
+source_style = "Long narrow Mincho aside at bottom, static; Chinese preserves serif category without squeezing to source width."
+source_boxes = [[130,935,1790,1035]]
+evidence = ["frames/style-b-triplets/sheet-013.jpg", "frames/proof-b-boundaries/sheet-002.jpg"]
+timing_status = "frame-confirmed"
+
+[[events]]
+id = "b009"
+font_role = "round"
+fontsize = 96
+x = 960
+y = 944
+align = 2
+outline = 4
+effect = "none"
+source_style = "Rounded white transition narration; ordinary static lower pair."
+source_boxes = [[470,970,1450,1040]]
+evidence = ["frames/style-b-triplets/sheet-014.jpg", "frames/proof-b-boundaries/sheet-002.jpg", "frames/proof-b-boundaries/sheet-003.jpg"]
+timing_status = "frame-confirmed"
+
+[[events]]
+id = "1-s154"
+font_role = "sans"
+fontsize = 58
+x = 960
+y = 1060
+align = 2
+outline = 3
+effect = "none"
+source_style = "Audio-only stream dialogue. Bottom black letterbox is clear beneath chat and avatar."
+source_boxes = []
+evidence = ["frames/style-b-triplets/sheet-015.jpg"]
+timing_status = "audio-only"
+
+[[events]]
+id = "1-s155"
+font_role = "sans"
+fontsize = 58
+x = 960
+y = 1060
+align = 2
+outline = 3
+effect = "none"
+source_style = "Audio-only delayed greeting comment; lower letterbox leaves chat readable."
+source_boxes = []
+evidence = ["frames/style-b-triplets/sheet-016.jpg"]
+timing_status = "audio-only"
+
+[[events]]
+id = "1-s156"
+font_role = "sans"
+fontsize = 58
+x = 960
+y = 1060
+align = 2
+outline = 3
+effect = "none"
+source_style = "Audio-only surprise about stream outcome; static lower black strip."
+source_boxes = []
+evidence = ["frames/style-b-triplets/sheet-017.jpg"]
+timing_status = "audio-only"
+
+[[events]]
+id = "1-s157"
+font_role = "sans"
+fontsize = 58
+x = 960
+y = 1060
+align = 2
+outline = 3
+effect = "none"
+source_style = "Short audio lead-in; stable lower strip while chat scrolls."
+source_boxes = []
+evidence = ["frames/style-b-triplets/sheet-018.jpg"]
+timing_status = "audio-only"
+
+[[events]]
+id = "1-s158"
+font_role = "sans"
+fontsize = 58
+x = 960
+y = 1060
+align = 2
+outline = 3
+effect = "none"
+source_style = "Audio-only explanation; lower strip avoids all chat and face ink."
+source_boxes = []
+evidence = ["frames/style-b-triplets/sheet-019.jpg"]
+timing_status = "audio-only"
+
+[[events]]
+id = "1-s159"
+font_role = "sans"
+fontsize = 58
+x = 960
+y = 1060
+align = 2
+outline = 3
+effect = "none"
+source_style = "Audio-only reaction to chat; one Chinese line in lower black strip."
+source_boxes = []
+evidence = ["frames/style-b-triplets/sheet-020.jpg"]
+timing_status = "audio-only"
+
+[[events]]
+id = "b010"
+font_role = "round"
+fontsize = 66
+x = 960
+y = 944
+align = 2
+outline = 4
+effect = "none"
+source_style = "Small rounded はい under pause icon; Chinese stays immediately above lower original, not at central pause symbol."
+source_boxes = [[880,970,1040,1040]]
+evidence = ["frames/style-b-triplets/sheet-021.jpg", "frames/proof-b-boundaries/sheet-003.jpg"]
+timing_status = "frame-confirmed"
+
+[[events]]
+id = "b011"
+font_role = "mincho"
+fontsize = 94
+x = 960
+y = 850
+align = 2
+outline = 5
+effect = "none"
+source_style = "Large Mincho exclamation as narrator re-enters; Chinese retains sharp emphasis above Japanese."
+source_boxes = [[600,865,1300,1040]]
+evidence = ["frames/style-b-triplets/sheet-022.jpg", "frames/proof-b-boundaries/sheet-003.jpg", "frames/proof-b-boundaries/sheet-004.jpg"]
+timing_status = "frame-confirmed"
+
+[[events]]
+id = "b012"
+font_role = "round"
+fontsize = 84
+x = 960
+y = 856
+align = 2
+outline = 4
+effect = "none"
+source_style = "Two source rows of rounded white narration. One shorter Chinese row above both avoids the enlarged avatar's mouth."
+source_boxes = [[590,875,1320,946],[460,963,1460,1040]]
+evidence = ["frames/style-b-triplets/sheet-023.jpg", "frames/proof-b-boundaries/sheet-004.jpg"]
+timing_status = "frame-confirmed"
+
+[[events]]
+id = "b013"
+font_role = "mincho"
+fontsize = 96
+x = 960
+y = 850
+align = 2
+outline = 4
+effect = "none"
+source_style = "Large white Mincho preparation boast. Chinese above lower source, with reduced width to retain both shoulders."
+source_boxes = [[220,865,1700,1045]]
+evidence = ["frames/style-b-triplets/sheet-024.jpg", "frames/proof-b-boundaries/sheet-004.jpg"]
+timing_status = "frame-confirmed"
+
+[[events]]
+id = "b014"
+font_role = "round"
+fontsize = 64
+x = 960
+y = 12
+align = 8
+outline = 4
+effect = "none"
+source_style = "Rounded lower caption over hand-drawn desk. Upper centered Chinese frees keyboard and nearby hand labels; source lower line preserved."
+source_boxes = [[470,970,1450,1040],[205,285,450,390],[1430,170,1590,230],[1510,565,1800,735]]
+evidence = ["frames/style-b-triplets/sheet-025.jpg", "frames/proof-b-boundaries/sheet-004.jpg", "frames/proof-b-boundaries/sheet-005.jpg"]
+timing_status = "frame-confirmed"
+
+[[events]]
+id = "b015"
+font_role = "round"
+fontsize = 64
+x = 960
+y = 12
+align = 8
+outline = 4
+effect = "none"
+source_style = "Rounded lower narration while desktop screens appear and labels are added. Chinese stays in clear top strip above desk label cluster."
+source_boxes = [[470,970,1450,1040],[390,180,500,280],[780,100,940,165],[1360,175,1660,290]]
+evidence = ["frames/style-b-triplets/sheet-026.jpg", "frames/proof-b-boundaries/sheet-005.jpg"]
+timing_status = "frame-confirmed"
+
+[[events]]
+id = "b016"
+font_role = "mincho"
+fontsize = 94
+x = 960
+y = 855
+align = 2
+outline = 4
+effect = "none"
+source_style = "Large hesitant Mincho えー under shrinking darkened desk. Retain exaggerated pause; Chinese above original and below keyboard."
+source_boxes = [[800,870,1120,1045]]
+evidence = ["frames/style-b-triplets/sheet-027.jpg", "frames/proof-b-boundaries/sheet-005.jpg"]
+timing_status = "frame-confirmed"
+
+[[events]]
+id = "b017"
+font_role = "mincho"
+fontsize = 76
+x = 960
+y = 890
+align = 2
+outline = 4
+effect = "wipe"
+in_ms = 2100
+reveal_box = [635,820,1282,889]
+source_style = "Long condensed Mincho continuously wipes left-to-right from 359.5 to about 361.6; desk shrinks and fades behind it. Chinese follows continuous reveal above original."
+source_boxes = [[0,920,1920,1050]]
+evidence = ["frames/style-b-triplets/sheet-028.jpg", "frames/proof-b-scan/sheet-004.jpg", "frames/proof-b-boundaries/sheet-005.jpg", "frames/proof-b-boundaries/sheet-006.jpg"]
+timing_status = "frame-confirmed"
+limitations = "Wipe duration approximated from 0.5 s sequence. Parent measured composed ink [639,825,1278,884]; crop tightened to that ink plus margin. It is not typewriter text."
+
+[[events]]
+id = "b018"
+font_role = "round"
+fontsize = 96
+x = 960
+y = 35
+align = 8
+outline = 4
+effect = "none"
+source_style = "Rounded brief transition after black desk gag. Chinese is centered at the top because lower central placement would obscure the close-up mouth; no lateral offset."
+source_boxes = [[730,970,1190,1040]]
+evidence = ["frames/style-b-triplets/sheet-029.jpg", "frames/proof-b-boundaries/sheet-006.jpg"]
+timing_status = "frame-confirmed"
+
+[[events]]
+id = "b019"
+font_role = "round"
+fontsize = 96
+x = 960
+y = 944
+align = 2
+outline = 4
+effect = "none"
+source_style = "Long single rounded source line, static; shorter Chinese above it."
+source_boxes = [[225,970,1690,1040]]
+evidence = ["frames/style-b-triplets/sheet-030.jpg", "frames/proof-b-boundaries/sheet-006.jpg"]
+timing_status = "frame-confirmed"
+
+[[events]]
+id = "b020"
+font_role = "sans"
+fontsize = 96
+x = 960
+y = 890
+align = 2
+outline = 4
+effect = "none"
+source_style = "Larger heavy gothic lower statement; separate giant rhetorical aside appears across face later. Chinese main stays above lower line, below aside."
+source_boxes = [[400,910,1520,1040],[330,390,1590,650]]
+evidence = ["frames/style-b-triplets/sheet-031.jpg", "frames/proof-b-boundaries/sheet-006.jpg", "frames/proof-b-boundaries/sheet-007.jpg"]
+timing_status = "frame-confirmed"
+
+[[events]]
+id = "b021"
+font_role = "round"
+fontsize = 96
+x = 960
+y = 944
+align = 2
+outline = 4
+effect = "none"
+source_style = "Normal rounded narration after aside disappears; single Chinese line above lower original."
+source_boxes = [[260,970,1660,1040]]
+evidence = ["frames/style-b-triplets/sheet-032.jpg", "frames/proof-b-boundaries/sheet-007.jpg"]
+timing_status = "frame-confirmed"
+
+[[events]]
+id = "b022"
+font_role = "round"
+fontsize = 96
+x = 960
+y = 944
+align = 2
+outline = 4
+effect = "none"
+source_style = "Rounded narration introducing montage; static lower placement until slide cut."
+source_boxes = [[225,970,1690,1040]]
+evidence = ["frames/style-b-triplets/sheet-033.jpg", "frames/proof-b-boundaries/sheet-007.jpg"]
+timing_status = "frame-confirmed"
+
+[[events]]
+id = "1-s170"
+font_role = "sans"
+fontsize = 58
+x = 800
+y = 850
+align = 2
+outline = 3
+effect = "none"
+source_style = "Live-stream speech placed within the slide area of the inset, centered below its main content. White outlined dialogue remains distinct from the translated slide labels."
+source_boxes = [[675,505,950,605]]
+evidence = ["frames/style-b-triplets/sheet-034.jpg"]
+timing_status = "audio-only"
+max_width = 1080
+
+[[events]]
+id = "1-s171"
+font_role = "mincho"
+fontsize = 60
+x = 800
+y = 650
+align = 2
+outline = 2
+color = "101010"
+outline_color = "FFFFFF"
+effect = "none"
+source_style = "Spoken paraphrase doubles as burst-slide translation b-s010; black Mincho below original center text, within burst white space. Chinese sits close beneath the Japanese inside the central white opening, clear of the radiating burst lines."
+source_boxes = [[675,505,950,605]]
+evidence = ["frames/style-b-triplets/sheet-035.jpg"]
+timing_status = "audio-only"
+
+[[events]]
+id = "1-s172"
+font_role = "mincho"
+fontsize = 60
+x = 800
+y = 670
+align = 2
+outline = 2
+color = "101010"
+outline_color = "FFFFFF"
+effect = "none"
+source_style = "Speech translates b-s011 once beneath two-row Mincho source. Last 0.20 s source has already changed to enterprise question. Chinese sits close beneath the Japanese inside the central white opening, clear of the radiating burst lines."
+source_boxes = [[570,460,1055,620]]
+evidence = ["frames/style-b-triplets/sheet-036.jpg"]
+timing_status = "audio-only"
+limitations = "Audio ends after slide change; preserve audible phrase without pretending slide timing equals speech."
+
+[[events]]
+id = "1-s173"
+font_role = "mincho"
+fontsize = 60
+x = 800
+y = 670
+align = 2
+outline = 2
+color = "101010"
+outline_color = "FFFFFF"
+effect = "none"
+source_style = "Enterprise burst question; speech supplies the Chinese for b-s012, below both original rows. Chinese sits close beneath the Japanese inside the central white opening, clear of the radiating burst lines."
+source_boxes = [[555,445,1065,620]]
+evidence = ["frames/style-b-triplets/sheet-037.jpg"]
+timing_status = "audio-only"
+
+[[events]]
+id = "1-s174"
+font_role = "mincho"
+fontsize = 74
+x = 800
+y = 665
+align = 2
+outline = 2
+color = "101010"
+outline_color = "FFFFFF"
+effect = "none"
+source_style = "Larger reincarnation question; source single row leaves clear white region beneath. Main translation also serves b-s013. Chinese sits close beneath the Japanese inside the central white opening, clear of the radiating burst lines."
+source_boxes = [[450,490,1190,610]]
+evidence = ["frames/style-b-triplets/sheet-038.jpg"]
+timing_status = "audio-only"
+
+[[events]]
+id = "1-s175"
+font_role = "sans"
+fontsize = 58
+x = 800
+y = 970
+align = 2
+outline = 3
+effect = "none"
+source_style = "Live-stream speech inside the lower edge of the video inset, below slide annotations or foreground faces. White outlined dialogue stays separate from screen text."
+source_boxes = [[550,435,1040,660]]
+evidence = ["frames/style-b-triplets/sheet-039.jpg"]
+timing_status = "audio-only"
+max_width = 1080
+
+[[events]]
+id = "1-s176"
+font_role = "sans"
+fontsize = 58
+x = 800
+y = 850
+align = 2
+outline = 3
+effect = "none"
+source_style = "Live-stream speech placed within the slide area of the inset, centered below its main content. White outlined dialogue remains distinct from the translated slide labels."
+source_boxes = [[435,370,1160,410],[320,460,1280,700]]
+evidence = ["frames/style-b-triplets/sheet-040.jpg"]
+timing_status = "audio-only"
+max_width = 1080
+
+[[events]]
+id = "1-s177"
+font_role = "sans"
+fontsize = 58
+x = 800
+y = 850
+align = 2
+outline = 3
+effect = "none"
+source_style = "Live-stream speech placed within the slide area of the inset, centered below its main content. White outlined dialogue remains distinct from the translated slide labels."
+source_boxes = [[435,370,1160,410],[320,460,1280,700]]
+evidence = ["frames/style-b-triplets/sheet-041.jpg"]
+timing_status = "audio-only"
+max_width = 1080
+
+[[events]]
+id = "1-s180"
+font_role = "sans"
+fontsize = 66
+x = 800
+y = 820
+align = 2
+outline = 2
+color = "111111"
+outline_color = "FFFFFF"
+effect = "none"
+source_style = "Audio paraphrase supplies Chinese reading of 完全個人 title b-s016; black heavy caption in blank space beneath huge source."
+source_boxes = [[435,370,1160,410],[320,460,1280,700]]
+evidence = ["frames/style-b-triplets/sheet-042.jpg"]
+timing_status = "audio-only"
+
+[[events]]
+id = "1-s181"
+font_role = "sans"
+fontsize = 58
+x = 800
+y = 850
+align = 2
+outline = 3
+effect = "none"
+source_style = "Live-stream speech placed within the slide area of the inset, centered below its main content. White outlined dialogue remains distinct from the translated slide labels."
+source_boxes = [[435,370,1160,410],[320,460,1280,700]]
+evidence = ["frames/style-b-triplets/sheet-043.jpg"]
+timing_status = "audio-only"
+max_width = 1080
+
+[[events]]
+id = "1-s182"
+font_role = "sans"
+fontsize = 58
+x = 800
+y = 850
+align = 2
+outline = 3
+effect = "none"
+source_style = "Live-stream speech placed within the slide area of the inset, centered below its main content. White outlined dialogue remains distinct from the translated slide labels."
+source_boxes = [[320,460,1280,700]]
+evidence = ["frames/style-b-triplets/sheet-044.jpg"]
+timing_status = "audio-only"
+max_width = 1080
+
+[[events]]
+id = "b023"
+font_role = "sans"
+fontsize = 72
+x = 800
+y = 820
+align = 2
+outline = 2
+color = "D4D4D4"
+effect = "none"
+source_style = "Gray heavy isolated title on black slide; spoken paraphrase also translates b-s017 once, below original."
+source_boxes = [[320,460,1280,700],[435,370,1160,410]]
+evidence = ["frames/style-b-triplets/sheet-045.jpg"]
+timing_status = "audio-only"
+limitations = "Speech extends 73 ms into 孤独 slide; no visual-boundary claim."
+
+[[events]]
+id = "b024"
+font_role = "sans"
+fontsize = 72
+x = 800
+y = 820
+align = 2
+outline = 2
+color = "D4D4D4"
+effect = "none"
+source_style = "Gray 完全孤独 replaces 孤立; Chinese spoken clause beneath original provides b-s018 translation."
+source_boxes = [[320,460,1280,700],[435,370,1160,410]]
+evidence = ["frames/style-b-triplets/sheet-046.jpg"]
+timing_status = "audio-only"
+
+[[events]]
+id = "1-s186"
+font_role = "sans"
+fontsize = 64
+x = 800
+y = 720
+align = 2
+outline = 2
+color = "111111"
+outline_color = "FFFFFF"
+effect = "none"
+source_style = "Spoken question translates paired Japanese/English slide b-s019/020 once below both source baselines."
+source_boxes = [[340,475,1290,555],[495,570,1140,610]]
+evidence = ["frames/style-b-triplets/sheet-047.jpg"]
+timing_status = "audio-only"
+
+[[events]]
+id = "1-s187"
+font_role = "sans"
+fontsize = 58
+x = 800
+y = 850
+align = 2
+outline = 3
+effect = "none"
+source_style = "Live-stream speech placed within the slide area of the inset, centered below its main content. White outlined dialogue remains distinct from the translated slide labels."
+source_boxes = [[340,475,1290,555],[495,570,1140,610]]
+evidence = ["frames/style-b-triplets/sheet-048.jpg"]
+timing_status = "audio-only"
+max_width = 1080
+
+[[events]]
+id = "1-s188"
+font_role = "sans"
+fontsize = 58
+x = 800
+y = 850
+align = 2
+outline = 3
+effect = "none"
+source_style = "Live-stream speech placed within the slide area of the inset, centered below its main content. White outlined dialogue remains distinct from the translated slide labels."
+source_boxes = [[710,355,885,400],[715,490,880,670]]
+evidence = ["frames/style-b-triplets/sheet-049.jpg"]
+timing_status = "audio-only"
+max_width = 1080
+
+[[events]]
+id = "1-s189"
+font_role = "sans"
+fontsize = 58
+x = 800
+y = 850
+align = 2
+outline = 3
+effect = "none"
+source_style = "Live-stream speech placed within the slide area of the inset, centered below its main content. White outlined dialogue remains distinct from the translated slide labels."
+source_boxes = [[710,355,885,400],[715,490,880,670]]
+evidence = ["frames/style-b-triplets/sheet-050.jpg"]
+timing_status = "audio-only"
+max_width = 1080
+
+[[events]]
+id = "1-s190"
+font_role = "sans"
+fontsize = 60
+x = 800
+y = 850
+align = 2
+outline = 3
+effect = "none"
+source_style = "Live-stream speech placed within the slide area of the inset, centered below its main content. White outlined dialogue remains distinct from the translated slide labels."
+source_boxes = [[470,430,950,495],[930,610,1390,675]]
+evidence = ["frames/style-b-triplets/sheet-051.jpg"]
+timing_status = "audio-only"
+limitations = "Retain both quoted answers in reviewed main line; do not add a second copy at card locations."
+max_width = 1080
+
+[[events]]
+id = "1-s191"
+font_role = "mincho"
+fontsize = 74
+x = 800
+y = 850
+align = 2
+outline = 3
+effect = "none"
+source_style = "Live-stream speech placed within the slide area of the inset, centered below its main content. White outlined dialogue remains distinct from the translated slide labels."
+source_boxes = [[720,510,1480,605]]
+evidence = ["frames/style-b-triplets/sheet-052.jpg"]
+timing_status = "audio-only"
+max_width = 1080
+
+[[events]]
+id = "1-s193"
+font_role = "sans"
+fontsize = 58
+x = 800
+y = 970
+align = 2
+outline = 3
+effect = "none"
+source_style = "Live-stream speech inside the lower edge of the video inset, below slide annotations or foreground faces. White outlined dialogue stays separate from screen text."
+source_boxes = [[710,355,885,400],[715,490,880,670]]
+evidence = ["frames/style-b-triplets/sheet-053.jpg"]
+timing_status = "audio-only"
+max_width = 1080
+
+[[events]]
+id = "1-s196"
+font_role = "sans"
+fontsize = 58
+x = 800
+y = 970
+align = 2
+outline = 3
+effect = "none"
+source_style = "Live-stream speech inside the lower edge of the video inset, below slide annotations or foreground faces. White outlined dialogue stays separate from screen text."
+source_boxes = [[710,355,885,400],[715,490,880,670],[490,300,1110,900]]
+evidence = ["frames/style-b-triplets/sheet-054.jpg"]
+timing_status = "audio-only"
+max_width = 1080
+
+[[events]]
+id = "1-s197"
+font_role = "sans"
+fontsize = 58
+x = 800
+y = 970
+align = 2
+outline = 3
+effect = "none"
+source_style = "Live-stream speech inside the lower edge of the video inset, below slide annotations or foreground faces. White outlined dialogue stays separate from screen text."
+source_boxes = [[490,300,1110,900]]
+evidence = ["frames/style-b-triplets/sheet-055.jpg"]
+timing_status = "audio-only"
+max_width = 1080
+
+[[events]]
+id = "1-s198"
+font_role = "sans"
+fontsize = 58
+x = 800
+y = 240
+align = 2
+outline = 3
+effect = "none"
+source_style = "Spoken English explanation centered inside the upper edge of the slide, above the giant death glyph and subsequent red DEAD/DEATH overlay."
+source_boxes = [[490,300,1110,900],[450,780,1500,1080]]
+evidence = ["frames/style-b-triplets/sheet-056.jpg", "frames/supplemental-b-fade/001/0003.jpg", "frames/supplemental-b-fade/001/0004.jpg"]
+timing_status = "audio-only"
+max_width = 1080
+
+[[events]]
+id = "1-s199"
+font_role = "sans"
+fontsize = 58
+x = 800
+y = 850
+align = 2
+outline = 3
+effect = "none"
+source_style = "Live-stream speech placed within the slide area of the inset, centered below its main content. White outlined dialogue remains distinct from the translated slide labels."
+source_boxes = [[260,460,1370,620],[260,370,1330,725]]
+evidence = ["frames/style-b-triplets/sheet-057.jpg"]
+timing_status = "audio-only"
+max_width = 1080
+
+[[events]]
+id = "1-s200"
+font_role = "sans"
+fontsize = 58
+x = 800
+y = 850
+align = 2
+outline = 3
+effect = "none"
+source_style = "Live-stream speech placed within the slide area of the inset, centered below its main content. White outlined dialogue remains distinct from the translated slide labels."
+source_boxes = [[225,330,1390,760]]
+evidence = ["frames/style-b-triplets/sheet-058.jpg"]
+timing_status = "audio-only"
+max_width = 1080
+
+[[events]]
+id = "1-s201"
+font_role = "sans"
+fontsize = 58
+x = 800
+y = 850
+align = 2
+outline = 3
+effect = "none"
+source_style = "Live-stream speech placed within the slide area of the inset, centered below its main content. White outlined dialogue remains distinct from the translated slide labels."
+source_boxes = [[410,485,550,625],[1050,485,1190,625]]
+evidence = ["frames/style-b-triplets/sheet-059.jpg"]
+timing_status = "audio-only"
+max_width = 1080
+
+[[events]]
+id = "1-s204"
+font_role = "sans"
+fontsize = 58
+x = 800
+y = 850
+align = 2
+outline = 3
+effect = "none"
+source_style = "Live-stream speech placed within the slide area of the inset, centered below its main content. White outlined dialogue remains distinct from the translated slide labels."
+source_boxes = [[285,475,1320,555]]
+evidence = ["frames/style-b-triplets/sheet-060.jpg"]
+timing_status = "audio-only"
+max_width = 1080
+
+[[events]]
+id = "1-s205"
+font_role = "round"
+fontsize = 60
+x = 800
+y = 970
+align = 2
+outline = 3
+effect = "none"
+source_style = "Live-stream speech inside the lower edge of the video inset, below slide annotations or foreground faces. White outlined dialogue stays separate from screen text."
+source_boxes = [[635,365,975,410],[280,445,1360,590]]
+evidence = ["frames/style-b-triplets/sheet-061.jpg"]
+timing_status = "audio-only"
+max_width = 1080
+
+[[events]]
+id = "1-s206"
+font_role = "sans"
+fontsize = 58
+x = 800
+y = 970
+align = 2
+outline = 3
+effect = "none"
+source_style = "Live-stream speech inside the lower edge of the video inset, below slide annotations or foreground faces. White outlined dialogue stays separate from screen text."
+source_boxes = [[635,365,975,410],[280,445,1360,590]]
+evidence = ["frames/style-b-triplets/sheet-062.jpg"]
+timing_status = "audio-only"
+max_width = 1080
+
+[[events]]
+id = "1-s207"
+font_role = "sans"
+fontsize = 58
+x = 800
+y = 970
+align = 2
+outline = 3
+effect = "none"
+source_style = "Live-stream speech inside the lower edge of the video inset, below slide annotations or foreground faces. White outlined dialogue stays separate from screen text."
+source_boxes = [[635,365,975,410],[280,445,1360,590]]
+evidence = ["frames/style-b-triplets/sheet-063.jpg"]
+timing_status = "audio-only"
+max_width = 1080
+
+[[events]]
+id = "1-s208"
+font_role = "sans"
+fontsize = 58
+x = 800
+y = 970
+align = 2
+outline = 3
+effect = "none"
+source_style = "Live-stream speech inside the lower edge of the video inset, below slide annotations or foreground faces. White outlined dialogue stays separate from screen text."
+source_boxes = [[635,365,975,410],[280,445,1360,590]]
+evidence = ["frames/style-b-triplets/sheet-064.jpg"]
+timing_status = "audio-only"
+max_width = 1080
+
+[[events]]
+id = "1-s209"
+font_role = "mincho"
+fontsize = 62
+x = 800
+y = 850
+align = 2
+outline = 3
+effect = "none"
+source_style = "Live-stream speech placed within the slide area of the inset, centered below its main content. White outlined dialogue remains distinct from the translated slide labels."
+source_boxes = [[240,350,1360,730]]
+evidence = ["frames/style-b-triplets/sheet-065.jpg"]
+timing_status = "audio-only"
+max_width = 1080
+
+[[events]]
+id = "1-s210"
+font_role = "mincho"
+fontsize = 62
+x = 800
+y = 270
+align = 2
+outline = 2
+color = "111111"
+outline_color = "FFFFFF"
+effect = "none"
+source_style = "Spoken heading translates b-s039 once, above its original top line inside white slide; columns remain below."
+source_boxes = [[300,285,1300,360],[335,475,735,735],[925,475,1270,735]]
+evidence = ["frames/style-b-triplets/sheet-066.jpg"]
+timing_status = "audio-only"
+
+[[events]]
+id = "1-s211"
+font_role = "sans"
+fontsize = 58
+x = 800
+y = 970
+align = 2
+outline = 3
+effect = "none"
+source_style = "Live-stream speech inside the lower edge of the video inset, below slide annotations or foreground faces. White outlined dialogue stays separate from screen text."
+source_boxes = [[335,535,735,765],[925,535,1270,765]]
+evidence = ["frames/style-b-triplets/sheet-067.jpg"]
+timing_status = "audio-only"
+max_width = 1080
+
+[[events]]
+id = "1-s212"
+font_role = "sans"
+fontsize = 58
+x = 800
+y = 970
+align = 2
+outline = 3
+effect = "none"
+source_style = "Live-stream speech inside the lower edge of the video inset, below slide annotations or foreground faces. White outlined dialogue stays separate from screen text."
+source_boxes = [[335,535,735,765],[925,535,1270,765]]
+evidence = ["frames/style-b-triplets/sheet-068.jpg"]
+timing_status = "audio-only"
+max_width = 1080
+
+[[events]]
+id = "1-s214"
+font_role = "sans"
+fontsize = 58
+x = 800
+y = 970
+align = 2
+outline = 3
+effect = "none"
+source_style = "Live-stream speech inside the lower edge of the video inset, below slide annotations or foreground faces. White outlined dialogue stays separate from screen text."
+source_boxes = [[335,535,735,765],[925,535,1270,765]]
+evidence = ["frames/style-b-triplets/sheet-069.jpg"]
+timing_status = "audio-only"
+max_width = 1080
+
+[[events]]
+id = "1-s215"
+font_role = "sans"
+fontsize = 58
+x = 800
+y = 970
+align = 2
+outline = 3
+effect = "none"
+source_style = "Live-stream speech inside the lower edge of the video inset, below slide annotations or foreground faces. White outlined dialogue stays separate from screen text."
+source_boxes = [[335,535,735,765],[925,535,1270,765]]
+evidence = ["frames/style-b-triplets/sheet-070.jpg"]
+timing_status = "audio-only"
+max_width = 1080
+
+[[events]]
+id = "1-s217"
+font_role = "sans"
+fontsize = 58
+x = 800
+y = 850
+align = 2
+outline = 3
+effect = "none"
+source_style = "Live-stream speech placed within the slide area of the inset, centered below its main content. White outlined dialogue remains distinct from the translated slide labels."
+source_boxes = [[245,400,1700,605],[290,650,1670,710],[290,750,1220,800]]
+evidence = ["frames/style-b-triplets/sheet-071.jpg"]
+timing_status = "audio-only"
+max_width = 1080
+
+[[events]]
+id = "1-s219"
+font_role = "sans"
+fontsize = 58
+x = 960
+y = 970
+align = 2
+outline = 3
+effect = "none"
+source_style = "Live-stream speech inside the lower edge of the video inset, below slide annotations or foreground faces. White outlined dialogue stays separate from screen text."
+source_boxes = [[245,400,1700,605],[290,650,1670,710],[290,750,1220,800]]
+evidence = ["frames/style-b-triplets/sheet-072.jpg"]
+timing_status = "audio-only"
+max_width = 1080
+
+[[events]]
+id = "1-s220"
+font_role = "sans"
+fontsize = 58
+x = 960
+y = 970
+align = 2
+outline = 3
+effect = "none"
+source_style = "Live-stream speech inside the lower edge of the video inset, below slide annotations or foreground faces. White outlined dialogue stays separate from screen text."
+source_boxes = [[245,400,1700,605],[290,650,1670,710],[290,750,1220,800]]
+evidence = ["frames/style-b-triplets/sheet-073.jpg"]
+timing_status = "audio-only"
+max_width = 1080
+
+[[events]]
+id = "1-s221"
+font_role = "sans"
+fontsize = 58
+x = 960
+y = 970
+align = 2
+outline = 3
+effect = "none"
+source_style = "Live-stream speech inside the lower edge of the video inset, below slide annotations or foreground faces. White outlined dialogue stays separate from screen text."
+source_boxes = [[245,400,1700,605],[290,650,1670,710],[290,750,1220,800]]
+evidence = ["frames/style-b-triplets/sheet-074.jpg"]
+timing_status = "audio-only"
+max_width = 1080
+
+[[events]]
+id = "1-s222"
+font_role = "sans"
+fontsize = 58
+x = 960
+y = 970
+align = 2
+outline = 3
+effect = "none"
+source_style = "Live-stream speech inside the lower edge of the video inset, below slide annotations or foreground faces. White outlined dialogue stays separate from screen text."
+source_boxes = [[245,400,1700,605],[290,650,1670,710],[290,750,1220,800]]
+evidence = ["frames/style-b-triplets/sheet-075.jpg"]
+timing_status = "audio-only"
+max_width = 1080
+
+[[events]]
+id = "1-s224"
+font_role = "sans_regular"
+fontsize = 58
+x = 960
+y = 970
+align = 2
+outline = 3
+effect = "none"
+source_style = "Live-stream speech inside the lower edge of the video inset, below slide annotations or foreground faces. White outlined dialogue stays separate from screen text."
+source_boxes = [[245,400,1700,605],[290,650,1670,710],[290,750,1220,800]]
+evidence = ["frames/style-b-triplets/sheet-076.jpg"]
+timing_status = "audio-only"
+max_width = 1080
+
+[[events]]
+id = "1-s229"
+font_role = "sans_regular"
+fontsize = 58
+x = 960
+y = 970
+align = 2
+outline = 3
+effect = "none"
+source_style = "Live-stream speech inside the lower edge of the video inset, below slide annotations or foreground faces. White outlined dialogue stays separate from screen text."
+source_boxes = [[245,400,1700,605],[290,650,1670,710],[290,750,1220,800]]
+evidence = ["frames/style-b-triplets/sheet-077.jpg"]
+timing_status = "audio-only"
+max_width = 1080
+
+[[events]]
+id = "1-s230"
+font_role = "sans_regular"
+fontsize = 58
+x = 960
+y = 970
+align = 2
+outline = 3
+effect = "none"
+source_style = "Live-stream speech inside the lower edge of the video inset, below slide annotations or foreground faces. White outlined dialogue stays separate from screen text."
+source_boxes = [[245,400,1700,605],[290,650,1670,710],[290,750,1220,800]]
+evidence = ["frames/style-b-triplets/sheet-078.jpg"]
+timing_status = "audio-only"
+max_width = 1080
+
+[[events]]
+id = "1-s231"
+font_role = "sans_regular"
+fontsize = 58
+x = 960
+y = 970
+align = 2
+outline = 3
+effect = "none"
+source_style = "Live-stream speech inside the lower edge of the video inset, below slide annotations or foreground faces. White outlined dialogue stays separate from screen text."
+source_boxes = [[245,400,1700,605],[290,650,1670,710],[290,750,1220,800]]
+evidence = ["frames/style-b-triplets/sheet-079.jpg"]
+timing_status = "audio-only"
+max_width = 1080
+
+[[events]]
+id = "1-s232"
+font_role = "sans_regular"
+fontsize = 58
+x = 960
+y = 970
+align = 2
+outline = 3
+effect = "none"
+source_style = "Live-stream speech inside the lower edge of the video inset, below slide annotations or foreground faces. White outlined dialogue stays separate from screen text."
+source_boxes = [[245,400,1700,605],[290,650,1670,710],[290,750,1220,800]]
+evidence = ["frames/style-b-triplets/sheet-080.jpg"]
+timing_status = "audio-only"
+max_width = 1080
+
+[[events]]
+id = "1-s233"
+font_role = "sans"
+fontsize = 58
+x = 960
+y = 970
+align = 2
+outline = 3
+effect = "none"
+source_style = "Live-stream speech inside the lower edge of the video inset, below slide annotations or foreground faces. White outlined dialogue stays separate from screen text."
+source_boxes = [[245,400,1700,605],[290,650,1670,710],[290,750,1220,800]]
+evidence = ["frames/style-b-triplets/sheet-081.jpg"]
+timing_status = "audio-only"
+max_width = 1080
+
+[[events]]
+id = "1-s234"
+font_role = "sans"
+fontsize = 58
+x = 960
+y = 970
+align = 2
+outline = 3
+effect = "none"
+source_style = "Live-stream speech inside the lower edge of the video inset, below slide annotations or foreground faces. White outlined dialogue stays separate from screen text."
+source_boxes = [[245,400,1700,605],[290,650,1670,710],[290,750,1220,800]]
+evidence = ["frames/style-b-triplets/sheet-082.jpg"]
+timing_status = "audio-only"
+max_width = 1080
+
+[[events]]
+id = "1-s236"
+font_role = "sans"
+fontsize = 58
+x = 960
+y = 970
+align = 2
+outline = 3
+effect = "none"
+source_style = "Live-stream speech inside the lower edge of the video inset, below slide annotations or foreground faces. White outlined dialogue stays separate from screen text."
+source_boxes = [[245,400,1700,605],[290,650,1670,710],[290,750,1220,800]]
+evidence = ["frames/style-b-triplets/sheet-083.jpg"]
+timing_status = "audio-only"
+limitations = "まずそう / 困りそう remains unresolved; styling adds no source certainty."
+max_width = 1080
+
+[[events]]
+id = "1-s237"
+font_role = "sans"
+fontsize = 58
+x = 960
+y = 970
+align = 2
+outline = 3
+effect = "none"
+source_style = "Live-stream speech inside the lower edge of the video inset, below slide annotations or foreground faces. White outlined dialogue stays separate from screen text."
+source_boxes = [[245,400,1700,605],[290,650,1670,710],[290,750,1220,800]]
+evidence = ["frames/style-b-triplets/sheet-084.jpg"]
+timing_status = "audio-only"
+max_width = 1080
+
+[[events]]
+id = "1-s239"
+font_role = "sans"
+fontsize = 58
+x = 960
+y = 115
+align = 8
+outline = 3
+effect = "none"
+source_style = "Live-stream speech centered inside the upper edge of the video inset, above the stop annotation, clear of the foreground avatar and owl."
+source_boxes = [[490,360,1500,570],[490,620,1430,780]]
+evidence = ["frames/style-b-triplets/sheet-085.jpg"]
+timing_status = "audio-only"
+max_width = 1080
+
+[[events]]
+id = "1-s240"
+font_role = "sans"
+fontsize = 58
+x = 960
+y = 115
+align = 8
+outline = 3
+effect = "none"
+source_style = "Live-stream speech centered inside the upper edge of the video inset, above the stop annotation, clear of the foreground avatar and owl."
+source_boxes = [[490,360,1500,570],[490,620,1430,780]]
+evidence = ["frames/style-b-triplets/sheet-086.jpg"]
+timing_status = "audio-only"
+max_width = 1080
+
+[[events]]
+id = "1-s241"
+font_role = "sans"
+fontsize = 58
+x = 960
+y = 115
+align = 8
+outline = 3
+effect = "none"
+source_style = "Live-stream speech centered inside the upper edge of the video inset, above the stop annotation, clear of the foreground avatar and owl."
+source_boxes = [[490,360,1500,570],[490,620,1430,780]]
+evidence = ["frames/style-b-triplets/sheet-087.jpg"]
+timing_status = "audio-only"
+limitations = "Opening filler remains uncertain; no frame-confirmed claim for voice timing."
+
+# Supplemental source captions; archive disposition of all 47 candidates is in design/SCHEMA.md.
+max_width = 1080
+[[events]]
+id = "b-s001"
+supplemental = true
+start = 353.533
+end = 355.767
+text_ja = "配信確認用\nipad"
+text_zh = "查看直播用\nipad"
+font_role = "hand"
+fontsize = 48
+bold = true
+x = 330
+y = 260
+align = 2
+outline = 0.6
+shadow = 0
+color = "#000000"
+outline_color = "#000000"
+effect = "none"
+source_style = "Black handwritten tablet annotation; Chinese above original arrow label, rotated 10 degrees counterclockwise to follow its rising baseline."
+source_boxes = [[205,285,450,390]]
+evidence = ["frames/supplemental-b-text/001/0001.jpg","frames/supplemental-b-final-boundaries/sheet-000.jpg"]
+timing_status = "frame-confirmed"
+rotation = 10
+
+[[events]]
+id = "b-s002"
+supplemental = true
+start = 353.533
+end = 355.767
+text_ja = "モニター"
+text_zh = "显示器"
+font_role = "hand"
+fontsize = 48
+bold = true
+x = 1510
+y = 150
+align = 2
+outline = 0.6
+shadow = 0
+color = "#000000"
+outline_color = "#000000"
+effect = "none"
+source_style = "Black handwritten monitor label; Chinese above source, rotated 8 degrees counterclockwise to follow its rising baseline."
+source_boxes = [[1430,170,1590,230]]
+evidence = ["frames/supplemental-b-text/001/0001.jpg","frames/supplemental-b-final-boundaries/sheet-000.jpg"]
+timing_status = "frame-confirmed"
+rotation = 8
+
+[[events]]
+id = "b-s003"
+supplemental = true
+start = 353.533
+end = 355.767
+text_ja = "カンペ カンニング＆\nコメント確認予備\nスマホ"
+text_zh = "偷看提词稿＆\n查看评论备用\n手机"
+font_role = "hand"
+fontsize = 42
+bold = true
+x = 1650
+y = 540
+align = 2
+outline = 0.6
+shadow = 0
+color = "#000000"
+outline_color = "#000000"
+effect = "none"
+source_style = "Three handwritten phone-note rows; Chinese occupies clear white region above original, rotated 6 degrees clockwise to follow the descending source rows."
+source_boxes = [[1510,565,1800,735]]
+evidence = ["frames/supplemental-b-text/001/0001.jpg","frames/supplemental-b-final-boundaries/sheet-000.jpg"]
+timing_status = "frame-confirmed"
+rotation = -6
+
+[[events]]
+id = "b-s004"
+supplemental = true
+start = 356.933
+end = 358.600
+text_ja = "わんコメ\nコメント"
+text_zh = "わんコメ\n评论"
+font_role = "hand"
+fontsize = 44
+bold = true
+x = 445
+y = 165
+align = 2
+outline = 0.6
+shadow = 0
+color = "#000000"
+outline_color = "#000000"
+effect = "none"
+source_style = "Handwritten left monitor label; full-size desktop state."
+source_boxes = [[390,180,510,280]]
+evidence = ["frames/supplemental-b-text/002/0001.jpg","frames/style-b-triplets/sheet-026.jpg"]
+timing_status = "start-frame-confirmed/editorial-state-split"
+
+[[events]]
+id = "b-s005"
+supplemental = true
+start = 356.933
+end = 358.600
+text_ja = "OBSコメント"
+text_zh = "OBS评论"
+font_role = "hand"
+fontsize = 42
+bold = true
+x = 650
+y = 155
+align = 2
+outline = 0.6
+shadow = 0
+color = "#000000"
+outline_color = "#000000"
+effect = "none"
+source_style = "Black handwritten OBS label; Chinese to left of source, clear of webcam and original annotation."
+source_boxes = [[780,100,940,165]]
+evidence = ["frames/supplemental-b-text/002/0001.jpg","frames/style-b-triplets/sheet-026.jpg"]
+timing_status = "start-frame-confirmed/editorial-state-split"
+
+[[events]]
+id = "b-s006"
+supplemental = true
+start = 356.933
+end = 358.600
+text_ja = "Youtube ポップアウト\nコメント"
+text_zh = "YouTube弹出窗口\n评论"
+font_role = "hand"
+fontsize = 40
+bold = true
+x = 1500
+y = 160
+align = 2
+outline = 0.6
+shadow = 0
+color = "#000000"
+outline_color = "#000000"
+effect = "none"
+source_style = "Upper-right monitor annotation, two rows above original."
+source_boxes = [[1360,175,1660,290]]
+evidence = ["frames/supplemental-b-text/002/0001.jpg","frames/style-b-triplets/sheet-026.jpg"]
+timing_status = "start-frame-confirmed/editorial-state-split"
+
+[[events]]
+id = "b-s007"
+supplemental = true
+start = 356.933
+end = 358.600
+text_ja = "YouTube\nコメント"
+text_zh = "YouTube\n评论"
+font_role = "hand"
+fontsize = 44
+bold = true
+x = 175
+y = 630
+align = 2
+outline = 0.6
+shadow = 0
+color = "#000000"
+outline_color = "#000000"
+effect = "none"
+source_style = "Tablet comment label, distinct from right phone annotation."
+source_boxes = [[115,665,245,750]]
+evidence = ["frames/supplemental-b-text/002/0001.jpg","frames/style-b-triplets/sheet-026.jpg"]
+timing_status = "start-frame-confirmed/editorial-state-split"
+
+[[events]]
+id = "b-s008"
+supplemental = true
+start = 356.933
+end = 358.600
+text_ja = "YouTube\nコメント"
+text_zh = "YouTube\n评论"
+font_role = "hand"
+fontsize = 44
+bold = true
+x = 1610
+y = 620
+align = 2
+outline = 0.6
+shadow = 0
+color = "#000000"
+outline_color = "#000000"
+effect = "none"
+source_style = "Right phone comment label, independently placed above original."
+source_boxes = [[1520,660,1650,735]]
+evidence = ["frames/supplemental-b-text/002/0001.jpg","frames/style-b-triplets/sheet-026.jpg"]
+timing_status = "start-frame-confirmed/editorial-state-split"
+
+[[events]]
+id = "b-s004-shrink"
+supplemental = true
+start = 358.600
+end = 361.600
+text_ja = "わんコメ\nコメント"
+text_zh = "わんコメ\n评论"
+font_role = "hand"
+fontsize = 34
+bold = true
+x = 589
+y = 245
+align = 2
+outline = 0.6
+shadow = 0
+color = "#000000"
+outline_color = "#000000"
+effect = "slide"
+from_x = 527
+from_y = 200
+in_ms = 3000
+extra_tags = '\fscx116\fscy116\t(0,3000,\fscx100\fscy100)\fad(0,400)'
+source_style = "Whole desktop shrinks and darkens; annotation follows approximate center scaling and withdraws before giant judgment."
+source_boxes = [[480,235,620,350]]
+evidence = ["frames/style-b-triplets/sheet-026.jpg","frames/style-b-triplets/sheet-027.jpg","frames/supplemental-b-fade/000/0013.jpg"]
+timing_status = "sampled-motion/editorial-visibility-window"
+limitations = "Scale trajectory is a visual approximation, not per-frame tracking. Source label remains faint until the 362.833 fade bracket."
+
+[[events]]
+id = "b-s005-shrink"
+supplemental = true
+start = 358.600
+end = 361.600
+text_ja = "OBSコメント"
+text_zh = "OBS评论"
+font_role = "hand"
+fontsize = 33
+bold = true
+x = 737
+y = 263
+align = 2
+outline = 0.6
+shadow = 0
+color = "#000000"
+outline_color = "#000000"
+effect = "slide"
+from_x = 700
+from_y = 217
+in_ms = 3000
+extra_tags = '\fscx116\fscy116\t(0,3000,\fscx100\fscy100)\fad(0,400)'
+source_style = "OBS annotation follows shrinking desktop and fades before foreground giant text."
+source_boxes = [[810,170,945,240]]
+evidence = ["frames/style-b-triplets/sheet-026.jpg","frames/style-b-triplets/sheet-027.jpg"]
+timing_status = "sampled-motion/editorial-visibility-window"
+limitations = "Approximate scale/position tracking; source label lifetime continues into fade."
+
+[[events]]
+id = "b-s006-shrink"
+supplemental = true
+start = 358.600
+end = 361.600
+text_ja = "Youtube ポップアウト\nコメント"
+text_zh = "YouTube弹出窗口\n评论"
+font_role = "hand"
+fontsize = 32
+bold = true
+x = 1349
+y = 240
+align = 2
+outline = 0.6
+shadow = 0
+color = "#000000"
+outline_color = "#000000"
+effect = "slide"
+from_x = 1414
+from_y = 195
+in_ms = 3000
+extra_tags = '\fscx116\fscy116\t(0,3000,\fscx100\fscy100)\fad(0,400)'
+source_style = "Pop-out comment annotation follows shrinking desk."
+source_boxes = [[1245,230,1550,350]]
+evidence = ["frames/style-b-triplets/sheet-026.jpg","frames/style-b-triplets/sheet-027.jpg"]
+timing_status = "sampled-motion/editorial-visibility-window"
+limitations = "Approximate scale trajectory. Readable full-size state precedes this retreat."
+
+[[events]]
+id = "b-s007-shrink"
+supplemental = true
+start = 358.600
+end = 361.600
+text_ja = "YouTube\nコメント"
+text_zh = "YouTube\n评论"
+font_role = "hand"
+fontsize = 34
+bold = true
+x = 395
+y = 590
+align = 2
+outline = 0.6
+shadow = 0
+color = "#000000"
+outline_color = "#000000"
+effect = "slide"
+from_x = 301
+from_y = 610
+in_ms = 3000
+extra_tags = '\fscx116\fscy116\t(0,3000,\fscx100\fscy100)\fad(0,400)'
+source_style = "Tablet annotation follows whole-scene shrinking; no independent bounce."
+source_boxes = [[250,625,450,730]]
+evidence = ["frames/style-b-triplets/sheet-026.jpg","frames/style-b-triplets/sheet-027.jpg"]
+timing_status = "sampled-motion/editorial-visibility-window"
+
+[[events]]
+id = "b-s008-shrink"
+supplemental = true
+start = 358.600
+end = 361.600
+text_ja = "YouTube\nコメント"
+text_zh = "YouTube\n评论"
+font_role = "hand"
+fontsize = 34
+bold = true
+x = 1428
+y = 585
+align = 2
+outline = 0.6
+shadow = 0
+color = "#000000"
+outline_color = "#000000"
+effect = "slide"
+from_x = 1506
+from_y = 600
+in_ms = 3000
+extra_tags = '\fscx116\fscy116\t(0,3000,\fscx100\fscy100)\fad(0,400)'
+source_style = "Phone annotation follows whole-scene shrinking and darkening."
+source_boxes = [[1360,620,1540,725]]
+evidence = ["frames/style-b-triplets/sheet-026.jpg","frames/style-b-triplets/sheet-027.jpg"]
+timing_status = "sampled-motion/editorial-visibility-window"
+
+[[events]]
+id = "b-s009"
+supplemental = true
+start = 361.600
+end = 362.933
+text_ja = "愚か"
+text_zh = "愚蠢"
+font_role = "mincho"
+fontsize = 130
+x = 960
+y = 300
+align = 2
+outline = 2
+effect = "none"
+source_style = "Huge white serif judgment over darkening desk; Chinese above original giant ink."
+source_boxes = [[600,345,1390,735]]
+evidence = ["frames/supplemental-b-text/003/0001.jpg","frames/supplemental-b-final-boundaries/sheet-001.jpg"]
+timing_status = "frame-confirmed"
+
+[[events]]
+id = "b-s047"
+supplemental = true
+start = 366.967
+end = 367.800
+text_ja = "生配信とは"
+text_zh = "这还叫直播吗"
+font_role = "mincho"
+fontsize = 100
+x = 960
+y = 365
+align = 2
+outline = 3
+effect = "none"
+source_style = "Huge rhetorical aside; translated above giant source, independent from spoken 'talking alone'."
+source_boxes = [[330,390,1590,650]]
+evidence = ["frames/supplemental-b-livestream-aside-exact/sheet-000.jpg","frames/supplemental-b-livestream-aside-exact/sheet-001.jpg","frames/style-b-triplets/sheet-030.jpg"]
+timing_status = "frame-confirmed"
+allow_face_overlap = true
+limitations = "Source intentionally fills foreground over character; Chinese may cross upper hair/forehead, while retaining original Japanese and main lower caption."
+
+[[events]]
+id = "b-s010"
+supplemental = true
+start = 373.000
+end = 376.888
+text_ja = "何奴？"
+text_zh = "何方神圣？"
+font_role = "mincho"
+fontsize = 76
+x = 800
+y = 650
+align = 2
+outline = 1
+shadow = 0
+color = "#000000"
+outline_color = "#FFFFFF"
+effect = "none"
+source_style = "Black serif opening slide; Chinese shown until spoken equivalent takes over. Chinese sits close beneath the Japanese inside the central white opening, clear of the radiating burst lines."
+source_boxes = [[520,430,1080,660]]
+evidence = ["frames/supplemental-b-text/004/0001.jpg","frames/supplemental-b-cuts/sheet-000.jpg"]
+timing_status = "source-start-frame-confirmed/editorial-handoff"
+limitations = "Original title remains until 379.333. Main 1-s171 provides the spoken rendering after handoff."
+
+[[events]]
+id = "b-s014"
+supplemental = true
+start = 386.733
+end = 390.033
+text_ja = "何奴"
+text_zh = "何方神圣"
+font_role = "mincho"
+fontsize = 88
+x = 800
+y = 740
+align = 2
+outline = 1
+shadow = 0
+color = "#000000"
+outline_color = "#FFFFFF"
+effect = "none"
+source_style = "Enlarged serif reprise; lower Chinese follows original emphatic scale. Chinese sits close beneath the Japanese inside the central white opening, clear of the radiating burst lines."
+source_boxes = [[550,435,1040,660]]
+evidence = ["frames/supplemental-b-text/008/0001.jpg","frames/supplemental-b-cuts/sheet-001.jpg"]
+timing_status = "frame-confirmed"
+
+[[events]]
+id = "b-s021"
+supplemental = true
+start = 417.733
+end = 423.433
+text_ja = "ヒント"
+text_zh = "提示"
+font_role = "round"
+fontsize = 38
+x = 800
+y = 330
+align = 2
+outline = 1
+shadow = 0
+color = "#777777"
+outline_color = "#FFFFFF"
+effect = "none"
+source_style = "Small gray hint heading; removed when foreground comment cards arrive."
+source_boxes = [[710,355,885,400]]
+evidence = ["frames/supplemental-b-text/013/0001.jpg","frames/supplemental-b-overlays/sheet-003.jpg"]
+timing_status = "frame-confirmed-visible-state"
+
+[[events]]
+id = "b-s021-return"
+supplemental = true
+start = 429.133
+end = 433.633
+text_ja = "ヒント"
+text_zh = "提示"
+font_role = "round"
+fontsize = 38
+x = 800
+y = 330
+align = 2
+outline = 1
+shadow = 0
+color = "#777777"
+outline_color = "#FFFFFF"
+effect = "none"
+source_style = "Hint heading reappears after featured comments leave."
+source_boxes = [[710,355,885,400]]
+evidence = ["frames/supplemental-b-overlays/sheet-006.jpg","frames/supplemental-b-cuts/sheet-002.jpg"]
+timing_status = "frame-confirmed-visible-state"
+
+[[events]]
+id = "b-s022"
+supplemental = true
+start = 421.368
+end = 423.433
+text_ja = "し"
+text_zh = "shi"
+font_role = "casual"
+fontsize = 60
+x = 800
+y = 830
+align = 2
+outline = 1
+shadow = 0
+color = "#B84F83"
+outline_color = "#FFFFFF"
+effect = "none"
+source_style = "Pink kana pronunciation, after spoken explanation and before card occlusion."
+source_boxes = [[645,430,1000,685]]
+evidence = ["frames/supplemental-b-text/013/0001.jpg","frames/supplemental-b-overlays/sheet-003.jpg"]
+timing_status = "editorial-handoff/source-occlusion-frame-confirmed"
+limitations = "Kana already appears at 417.733; main 1-s188 explains its sound first. No claim that 421.368 is a source cut."
+
+[[events]]
+id = "b-s022-return"
+supplemental = true
+start = 429.133
+end = 433.633
+text_ja = "し"
+text_zh = "shi"
+font_role = "casual"
+fontsize = 60
+x = 800
+y = 830
+align = 2
+outline = 1
+shadow = 0
+color = "#B84F83"
+outline_color = "#FFFFFF"
+effect = "none"
+source_style = "Pink pronunciation returns alongside revealed kana."
+source_boxes = [[645,430,1000,685]]
+evidence = ["frames/supplemental-b-overlays/sheet-006.jpg","frames/supplemental-b-cuts/sheet-002.jpg"]
+timing_status = "frame-confirmed-visible-state"
+
+[[events]]
+id = "b-s026"
+supplemental = true
+start = 428.333
+end = 429.133
+text_ja = "はい"
+text_zh = "对"
+font_role = "mincho"
+fontsize = 120
+x = 960
+y = 350
+align = 2
+outline = 2
+color = "#000000"
+outline_color = "#FFFFFF"
+shadow = 0
+effect = "fade"
+in_ms = 334
+out_ms = 0
+source_style = "Giant black response fades in over featured comment; Chinese above original."
+source_boxes = [[750,390,1290,700]]
+evidence = ["frames/supplemental-b-final-boundaries/sheet-002.jpg","frames/supplemental-b-overlays/sheet-006.jpg"]
+timing_status = "frame-confirmed"
+
+[[events]]
+id = "b-s035"
+supplemental = true
+start = 450.033
+end = 454.033
+text_ja = "やらない理由の方が少ない"
+text_zh = "反倒找不出几个不做的理由"
+font_role = "sans"
+fontsize = 58
+x = 800
+y = 650
+align = 2
+outline = 1
+color = "#000000"
+outline_color = "#FFFFFF"
+shadow = 0
+effect = "none"
+source_style = "Independent black slide statement below original; spoken conclusion has different content."
+source_boxes = [[285,475,1320,555]]
+evidence = ["frames/supplemental-b-text/024/0001.jpg","frames/supplemental-b-cuts/sheet-004.jpg"]
+timing_status = "frame-confirmed"
+
+[[events]]
+id = "b-s036"
+supplemental = true
+start = 456.628
+end = 464.267
+text_ja = "みんなとあそぼう！"
+text_zh = "和大家一起玩！"
+font_role = "round"
+fontsize = 44
+x = 800
+y = 290
+align = 2
+outline = 2
+outline_color = "#9B5D13"
+shadow = 0
+effect = "none"
+source_style = "White rounded small heading over orange section; takes over after spoken title."
+source_boxes = [[635,320,975,370]]
+evidence = ["frames/supplemental-b-text/025/0001.jpg","frames/supplemental-b-cuts/sheet-004.jpg","frames/style-b-triplets/sheet-057.jpg"]
+timing_status = "editorial-handoff/source-end-frame-confirmed"
+limitations = "Source heading begins at 454.033; 1-s205 provides earlier spoken translation."
+
+[[events]]
+id = "b-s037"
+supplemental = true
+start = 456.628
+end = 464.267
+text_ja = "ミニ企画コーナー"
+text_zh = "互动小环节"
+font_role = "round"
+fontsize = 50
+x = 800
+y = 585
+align = 2
+outline = 3
+outline_color = "#9B5D13"
+shadow = 0
+effect = "none"
+source_style = "Rounded section name in gap below original title and above cartoon hair; avoids eyes/mouth."
+source_boxes = [[280,395,1360,545]]
+evidence = ["frames/supplemental-b-text/025/0001.jpg","frames/supplemental-b-cuts/sheet-004.jpg","frames/style-b-triplets/sheet-057.jpg"]
+timing_status = "editorial-handoff/source-end-frame-confirmed"
+
+[[events]]
+id = "b-s041-heading"
+supplemental = true
+start = 468.967
+end = 484.133
+text_ja = "視聴者\n連投注意！"
+text_zh = "观众：注意连发频率！"
+font_role = "sans"
+fontsize = 42
+x = 960
+y = 12
+align = 8
+outline = 3
+effect = "none"
+source_style = "Audience heading and repeated-posting caution; top clear strip because original two-column card has tight interline spacing."
+source_boxes = [[930,480,1060,525],[1090,490,1240,515]]
+evidence = ["frames/supplemental-b-text/027/0001.jpg","frames/supplemental-b-cuts/sheet-004.jpg","frames/supplemental-b-cuts/sheet-005.jpg","frames/style-b-triplets/sheet-064.jpg"]
+timing_status = "frame-confirmed"
+limitations = "Spatial relocation preserves all Japanese column text and the moving avatar. This is a frequency warning, not a ban on comments."
+
+[[events]]
+id = "b-s041-types"
+supplemental = true
+start = 468.967
+end = 484.133
+text_ja = "・絵文字コメ\n・特殊文字コメ\n・長文コメ"
+text_zh = "表情评论／特殊字符评论\n长评论"
+font_role = "sans_regular"
+fontsize = 40
+x = 1100
+y = 835
+align = 2
+outline = 1
+shadow = 0
+color = "#000000"
+outline_color = "#FFFFFF"
+max_width = 430
+effect = "none"
+source_style = "Audience comment types in blank lower-right card region; two rows improve readability without covering original list."
+source_boxes = [[930,570,1150,605],[930,635,1195,670],[930,700,1110,735]]
+evidence = ["frames/supplemental-b-text/027/0001.jpg","frames/supplemental-b-cuts/sheet-004.jpg","frames/supplemental-b-cuts/sheet-005.jpg","frames/style-b-triplets/sheet-064.jpg"]
+timing_status = "frame-confirmed"
+
+[[events]]
+id = "b-s042"
+supplemental = true
+start = 484.133
+end = 489.100
+text_ja = "※ストレスフル配信中"
+text_zh = "※压力拉满直播中"
+font_role = "sans"
+fontsize = 64
+x = 960
+y = 330
+align = 2
+outline = 2
+color = "#D77A00"
+outline_color = "#FFFFFF"
+shadow = 0
+effect = "none"
+source_style = "Large rainbow stress-test heading; Chinese amber companion in clear space above title."
+source_boxes = [[225,350,1720,565]]
+evidence = ["frames/supplemental-b-text/028/0001.jpg","frames/supplemental-b-cuts/sheet-005.jpg","frames/style-b-state-changes/sheet-000.jpg"]
+timing_status = "source-start-frame-confirmed/editorial-visibility-window"
+limitations = "Original gradient retained. Chinese uses a related solid amber category. Withdraws at 489.100 before sampled chat occlusion at 489.500; original persists until 539.267."
+
+[[events]]
+id = "b-s043"
+supplemental = true
+start = 484.133
+end = 489.100
+text_ja = "・してはるの化石PCがどこまでの負荷に耐えられるか検証しています。"
+text_zh = "•正在测试してはる的古董电脑能扛住多大压力"
+font_role = "sans_regular"
+fontsize = 42
+x = 800
+y = 605
+align = 2
+outline = 1
+shadow = 0
+color = "#000000"
+outline_color = "#FFFFFF"
+max_width = 1100
+effect = "none"
+source_style = "First pressure-test explanatory bullet; one line between source heading and Japanese first bullet."
+source_boxes = [[290,620,1670,675]]
+evidence = ["frames/supplemental-b-text/028/0001.jpg","frames/supplemental-b-occlusion/002/0001.jpg","frames/style-b-state-changes/sheet-000.jpg"]
+timing_status = "source-start-frame-confirmed/editorial-visibility-window"
+limitations = "Source text verified across separate exposed states; Chinese withdraws before chat/bird/clone overlay sequence rather than covering those foreground objects."
+
+[[events]]
+id = "b-s044"
+supplemental = true
+start = 484.133
+end = 489.100
+text_ja = "・限界を察知したらコメントで教えてください。"
+text_zh = "•察觉快到极限时 请发评论提醒我"
+font_role = "sans_regular"
+fontsize = 42
+x = 790
+y = 710
+align = 2
+outline = 1
+shadow = 0
+color = "#000000"
+outline_color = "#FFFFFF"
+effect = "none"
+source_style = "Second explanatory bullet between original Japanese lines."
+source_boxes = [[285,720,1510,775]]
+evidence = ["frames/supplemental-b-text/028/0001.jpg","frames/supplemental-b-occlusion/003/0001.jpg","frames/style-b-state-changes/sheet-000.jpg"]
+timing_status = "source-start-frame-confirmed/editorial-visibility-window"
+limitations = "Ends before foreground occlusion, not at original card disappearance; narrow clear interline region requires composition audit."
+
+[[events]]
+id = "b-s045"
+supplemental = true
+start = 484.133
+end = 489.100
+text_ja = "ミニ企画コーナー"
+text_zh = "互动小环节"
+font_role = "round"
+fontsize = 30
+x = 1640
+y = 190
+align = 2
+outline = 1
+shadow = 0
+color = "#B68A16"
+outline_color = "#FFFFFF"
+effect = "none"
+source_style = "Small gold corner section label below original; withdrawn with explanatory-card layer."
+source_boxes = [[1540,120,1740,145]]
+evidence = ["frames/supplemental-b-text/028/0001.jpg","frames/supplemental-b-cuts/sheet-005.jpg","frames/style-b-state-changes/sheet-000.jpg"]
+timing_status = "source-start-frame-confirmed/editorial-visibility-window"
+
+[[events]]
+id = "b-s046"
+supplemental = true
+start = 530.433
+end = 539.267
+text_ja = "ストップ！\n落ち着いてね"
+text_zh = "停！冷静一下"
+font_role = "sans"
+fontsize = 100
+x = 960
+y = 280
+align = 2
+outline = 3
+shadow = 0
+effect = "none"
+source_style = "Large white stop prompt over dimmed pressure test; Chinese placed above two original rows and drifting avatar."
+source_boxes = [[490,350,1500,570],[490,620,1430,780]]
+evidence = ["frames/supplemental-b-text/029/0001.jpg","frames/supplemental-b-occlusion/000/0001.jpg","frames/supplemental-b-occlusion/001/0001.jpg","frames/supplemental-b-cuts/sheet-005.jpg","frames/style-b-triplets/sheet-087.jpg"]
+timing_status = "frame-confirmed"
+limitations = "Line break collapsed for performance only. All audio narration stays in lower black strip. Moving foreground was checked in start/middle/end source samples, not continuously frame by frame."

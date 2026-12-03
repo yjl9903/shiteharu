@@ -16,14 +16,16 @@
 
 ## 衍生字体
 
-以下字体仅包含有限字集；覆盖范围和字形来源见各自的 JSON 记录，使用前需确认所需字符是否齐全。
+以下字体均为子集，使用前请核对字体字符表是否包含字幕所需的字。
 
 | 字体 | 本地文件 | 基础字体与处理 | 来源记录与许可 |
 | --- | --- | --- | --- |
+| ShissouRippleSC | [ShissouRippleSC.ttf](shissou-ripple/ShissouRippleSC.ttf) | 基于悠哉体，对片中使用波形字的字幕笔画做连续曲线变形 | [悠哉体原字库](casual/Yozai-Regular.ttf) · [悠哉体 OFL](shissou-ripple/OFL.txt) |
 | ShingoukiFractureSC | [ShingoukiFractureSC.ttf](fracture/ShingoukiFractureSC.ttf) | [源界明朝](https://booth.pm/ja/items/1028548)字形，使用思源宋体补充简体字并添加裂纹效果 | [逐字来源与覆盖范围](fracture/ShingoukiFractureSC.json) · [源界明朝 OFL](fracture/OFL-Genkai.txt) · [思源宋体 OFL](fracture/OFL-SourceHanSerif.txt) |
 | ShingoukiMeltSC | [ShingoukiMeltSC.ttf](melt/ShingoukiMeltSC.ttf) | 基于思源宋体的变形字形，仅含「烫」及空格 | [逐字来源与覆盖范围](melt/ShingoukiMeltSC.json) · [思源宋体 OFL](melt/OFL-SourceHanSerif.txt) |
 | ShingoukiDiamondSC | [ShingoukiDiamondSC.ttf](diamond/ShingoukiDiamondSC.ttf) | 基于[风雅宋](https://github.com/maoken-fonts/fengyasong)的菱形装饰字形；视觉参考赤のアリス，未使用其字体轮廓 | [字形记录与覆盖范围](diamond/ShingoukiDiamondSC.json) · [风雅宋 OFL](diamond/OFL-FengYaSong.txt) |
 | ShiawaseFractureSC | [ShiawaseFractureSC.ttf](shiawase-fracture/ShiawaseFractureSC.ttf) | 源界明朝原轮廓；缺失的「该、剂、错、吧」使用思源宋体重字加固定裂纹，收紧全角标点留白 | [逐字来源](shiawase-fracture/ShiawaseFractureSC.json) · [配方](../production/shiawase/research/fonts/recipe.toml) · [源界 OFL](shiawase-fracture/OFL-Genkai.txt) · [思源 OFL](shiawase-fracture/OFL-SourceHanSerif.txt) |
+| ShissouFractureSC | [ShissouFractureSC.ttf](shissou-fracture/ShissouFractureSC.ttf) | 失踪主播片中破损大字，源界明朝原轮廓，简体缺字从思源宋体 Heavy 生成固定裂纹 | [逐字来源](shissou-fracture/ShissouFractureSC.json) · [源界明朝原字库](genkai/Genkaimincho.ttf) · [思源宋体原字库](mincho/SourceHanSerifSC-Heavy.otf) · [源界 OFL](shissou-fracture/OFL-Genkai.txt) · [思源 OFL](shissou-fracture/OFL-SourceHanSerif.txt) |
 
 银泽使用仓库内的[源界明朝](genkai/Genkaimincho.ttf)（[来源](genkai/provenance.json)、[OFL](genkai/OFL.txt)）；[GinzawaFractureSC](ginzawa-fracture/GinzawaFractureSC.ttf) 使用同一共享派生工具生成，[逐字来源](ginzawa-fracture/GinzawaFractureSC.json)与[配方](../production/ginzawa/research/fonts/recipe.toml)保留在仓库。简体缺字使用思源宋体重字加固定裂痕近似，并非确认原视频字体。
 
@@ -31,7 +33,7 @@
 
 银泽推文修订使用 MiSans Regular 真实常规字面。字体从 [MiSans 官方下载页](https://hyperos.mi.com/font/zh/download/) 获取；使用前阅读随包许可，将静态 `MiSans-Regular.ttf` 放到本目录的 `local/` 下，再运行工程 README 的 `fonts-prepare` 命令。本机字体文件不随仓库分发。
 
-完整本机依赖清单见 [local-fonts.toml](local-fonts.toml)，覆盖 MiSans Bold/Light/Regular、LXGW WenKai Regular、更纱等宽黑体 SC Bold、宋体 TTC、日文字体 W6 TTC。两个正式工程共用这些文件；信号灯研究的标注字体另用 MiSans Regular。将清单中的文件准备到 `fonts/local/`。宋体和日文 TTC 须从自己的合法安装准备，保留完整集合。
+完整本机依赖清单见 [local-fonts.toml](local-fonts.toml)，覆盖 MiSans Bold/Light/Normal/Regular、LXGW WenKai Regular、更纱等宽黑体 SC Bold、宋体 TTC、日文字体 W6 TTC。两个正式工程共用这些文件；信号灯研究的标注字体另用 MiSans Regular。将清单中的文件准备到 `fonts/local/`。宋体和日文 TTC 须从自己的合法安装准备，保留完整集合。
 
 ### 派生字体完整输入
 

@@ -9,6 +9,7 @@ import os
 import subprocess
 import tomllib
 from fonts import font_runs
+from captions import render_asset_paths
 
 REPOSITORY = Path(__file__).resolve().parents[2]
 CACHE_ROOT = REPOSITORY / ".cache/loupe"
@@ -60,6 +61,7 @@ class Project:
         # The configuration lives directly in production/<project>/.
         self.root = self.path.parent
         self.snapshots = {}
+        self.documents = {}
         self.config = self.read_config(self.path)
         if self.config.get("version") != 1:
             raise ValueError("预览配置 version 必须为 1")
@@ -83,9 +85,16 @@ class Project:
         return relative_path(self.root, value)
 
     def read(self, path):
+        stat = path.stat()
+        stamp = (stat.st_ino, stat.st_ctime_ns, stat.st_mtime_ns, stat.st_size)
+        cached = self.documents.get(path)
+        if cached and cached[0] == stamp:
+            return cached[1]
         raw = path.read_bytes()
         self.snapshots[os.path.relpath(path, self.root)] = digest(raw)
-        return tomllib.loads(raw.decode("utf-8")) if path.suffix == ".toml" else json.loads(raw)
+        document = tomllib.loads(raw.decode("utf-8")) if path.suffix == ".toml" else json.loads(raw)
+        self.documents[path] = (stamp, document)
+        return document
 
     def read_config(self, path):
         if path.suffix != ".toml":
@@ -143,7 +152,9 @@ class Project:
     def inputs(self):
         events = self.timeline()
         videos, metadata, stamps = [], {}, {}
-        for side in ("original", "rendered"):
+        forge = self.config.get('stills', {}).get('forge')
+        sides = ('original',) if forge and 'rendered' not in self.config['media'] else ('original', 'rendered')
+        for side in sides:
             name = self.config["media"][side]
             path = self.resolve(name)
             if not path.is_file():
@@ -156,30 +167,34 @@ class Project:
                 raise ValueError(f"{side} 视频正在写入，请稍后重试")
             stamps[name] = (after.st_size, after.st_mtime_ns)
             videos.append(path)
-        forge = self.config.get('stills', {}).get('forge')
         if forge:
             config = self.read_config(self.resolve(forge))
             if 'media_session' in config:
                 self.read_config(self.resolve(config['media_session']))
-            for key in ('timeline', 'defaults', 'fonts'):
-                self.read(self.resolve(config[key]))
+            timeline = self.read(self.resolve(config['timeline']))
+            rows = timeline[config['collection']] if config.get('collection') else timeline
+            defaults = self.read_config(self.resolve(config['defaults']))['default']
+            overlays = []
             for pattern in config['overlays']:
                 self.resolve(pattern)
                 for path in sorted(self.root.glob(pattern)):
-                    self.read_config(path)
+                    overlays.extend(self.read_config(path)['events'])
+            for asset in render_asset_paths(defaults, rows, overlays):
+                self.read_config(self.resolve(asset))
             forge_fonts = self.read_config(self.resolve(config['fonts']))
             for font in forge_fonts.values():
                 stat = self.resolve(font['file']).stat()
                 stamps[font['file']] = (stat.st_size, stat.st_mtime_ns)
-            receipt = videos[1].with_name(videos[1].name + '.render.json')
-            stamps['render_receipt'] = digest(receipt.read_bytes()) if receipt.is_file() else None
+            if 'rendered' in metadata:
+                receipt = videos[1].with_name(videos[1].name + '.render.json')
+                stamps['render_receipt'] = digest(receipt.read_bytes()) if receipt.is_file() else None
         tolerance = float(self.config.get("duration_tolerance", .25))
         if tolerance < 0 or not math.isfinite(tolerance):
             raise ValueError("duration_tolerance 必须是非负有限数")
-        if abs(metadata["original"]["duration"] - metadata["rendered"]["duration"]) > tolerance:
+        if 'rendered' in metadata and abs(metadata["original"]["duration"] - metadata["rendered"]["duration"]) > tolerance:
             raise ValueError("两路视频时长不一致，成片可能尚未完成；请检查配置来源")
         limit = min(m["duration"] for m in metadata.values())
-        frame = 1 / metadata["rendered"]["fps"]
+        frame = 1 / metadata[sides[-1]]["fps"]
         if any(e["end"] > limit + frame for e in events):
             raise ValueError("字幕超出视频时长，成片可能尚未完成")
         fonts = self.read_config(self.resolve(self.config["fonts"])) if self.config.get("fonts") else {}
@@ -199,8 +214,12 @@ class Project:
                       + sorted((Path(__file__).parent / "assets").glob("*"))
                       + sorted((REPOSITORY / 'tools/captions').glob('*.py')))
         if forge:
-            tool_files += sorted((REPOSITORY / 'tools/forge').rglob('*.py'))
-        tool_hash = digest(b"".join(p.read_bytes() for p in tool_files if p.is_file()))
-        revision = digest(json.dumps([self.snapshots, stamps, tool_hash], sort_keys=True).encode())[:20]
+            forge_root = REPOSITORY / 'tools/forge'
+            tool_files += [forge_root / 'forge.py', *sorted((forge_root / 'pipeline').rglob('*.py'))]
+        for file in tool_files:
+            if file.is_file():
+                stat = file.stat()
+                stamps[os.path.relpath(file, self.root)] = (stat.st_size, stat.st_mtime_ns, stat.st_ctime_ns)
+        revision = digest(json.dumps([self.snapshots, stamps], sort_keys=True).encode())[:20]
         return dict(revision=revision, timeline=events, videos=videos, media=metadata,
                     fonts=fonts, content=content)

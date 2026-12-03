@@ -1,0 +1,5 @@
+windows = [{start=374.0, end=394.0},{start=394.0,end=414.0},{start=414.0,end=434.0},{start=434.0,end=454.0},{start=454.0,end=474.0},{start=474.0,end=494.0},{start=494.0,end=514.0},{start=514.0,end=540.0}]
+stride = 60
+width = 640
+columns = 3
+groups_per_sheet = 1

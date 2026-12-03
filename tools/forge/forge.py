@@ -7,7 +7,7 @@ import sys
 
 COMMANDS = {
     'build': ('subtitles.build', '生成 ASS 和 SRT 字幕'),
-    'check-inputs': ('review.inputs', '只读检查迁移所需输入、字体校验值及视频工具'),
+    'check-inputs': ('review.inputs', '只读检查工程输入、字体名称与版本及视频工具'),
     'calibrate-top': ('subtitles.calibrate_top', '测量顶部字形并修改设计位置'),
     'fonts-prepare': ('fonts.prepare_fonts', '准备本地渲染字体缓存'),
     'fonts-merge': ('fonts.merge_font_proposal', '合入已审阅的字体提案，修改设计及共享字体'),

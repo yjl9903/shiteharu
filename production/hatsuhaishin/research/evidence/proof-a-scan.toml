@@ -1,0 +1,17 @@
+width = 640
+stride = 15
+columns = 3
+groups_per_sheet = 1
+crop = [0, 450, 1920, 630]
+windows = [
+ {start=0.0,end=10.0}, {start=10.0,end=20.0}, {start=20.0,end=30.0},
+ {start=30.0,end=40.0}, {start=40.0,end=50.0}, {start=50.0,end=60.0},
+ {start=60.0,end=70.0}, {start=70.0,end=80.0}, {start=80.0,end=90.0},
+ {start=90.0,end=100.0}, {start=100.0,end=110.0}, {start=110.0,end=120.0},
+ {start=120.0,end=130.0}, {start=130.0,end=140.0}, {start=140.0,end=150.0},
+ {start=150.0,end=160.0}, {start=160.0,end=170.0}, {start=170.0,end=180.0},
+ {start=180.0,end=190.0}, {start=190.0,end=200.0}, {start=200.0,end=210.0},
+ {start=210.0,end=220.0}, {start=220.0,end=230.0}, {start=230.0,end=240.0},
+ {start=240.0,end=250.0}, {start=250.0,end=260.0}, {start=260.0,end=270.0},
+ {start=270.0,end=280.0}
+]

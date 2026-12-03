@@ -6,12 +6,10 @@ from ..subtitles.render_plan import describe, prepare
 
 
 def main():
-    plan, text = describe()
+    plan, text = describe(for_stills=True)
     ass, fonts = prepare(plan, text)
     plan['ass'] = str(ass.relative_to(PROJECT))
     plan['fontsdir'] = os.path.relpath(fonts, PROJECT)
-    for event in plan['events']:
-        event.pop('ass')
     print(json.dumps(plan, ensure_ascii=False))
 
 

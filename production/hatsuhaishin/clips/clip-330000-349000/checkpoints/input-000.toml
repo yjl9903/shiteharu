@@ -1,0 +1,978 @@
+version = 1
+status = "done"
+input_index = 0
+audio = "source.m4a"
+start = 330
+end = 349
+provider = "elevenlabs"
+model = "scribe_v2"
+segmenter = "integrated"
+started_at = "2026-10-18T16:14:46.886Z"
+completed_at = "2026-10-18T16:14:50.569Z"
+
+[response]
+languageCode = "jpn"
+languageProbability = 1
+text = "いきましょう。ちょっとラグ大丈夫ですか？今挨拶されてるんですけど、こんなことになるとは思っておりませんでした。もうちょっとね、ちゃんとスマートにやるつもりだったんですよ。ちょっと皆様何に対して驚いているのか全然わかりません。はい、コメント。"
+transcriptionId = "bryM05b7FMaar7v8lrjf"
+audioDurationSecs = 19
+
+[[response.words]]
+text = "い"
+start = 0.08
+end = 0.2
+type = "word"
+speakerId = "speaker_0"
+logprob = -0.2629498243331909
+
+[[response.words]]
+text = "き"
+start = 0.2
+end = 0.28
+type = "word"
+speakerId = "speaker_0"
+logprob = -0.2629498243331909
+
+[[response.words]]
+text = "ま"
+start = 0.28
+end = 0.44
+type = "word"
+speakerId = "speaker_0"
+logprob = -3.576278118089249e-7
+
+[[response.words]]
+text = "し"
+start = 0.44
+end = 0.5
+type = "word"
+speakerId = "speaker_0"
+logprob = -3.576278118089249e-7
+
+[[response.words]]
+text = "ょ"
+start = 0.5
+end = 0.54
+type = "word"
+speakerId = "speaker_0"
+logprob = -3.576278118089249e-7
+
+[[response.words]]
+text = "う"
+start = 0.64
+end = 0.68
+type = "word"
+speakerId = "speaker_0"
+logprob = -3.576278118089249e-7
+
+[[response.words]]
+text = "。"
+start = 0.68
+end = 0.68
+type = "word"
+speakerId = "speaker_0"
+logprob = -0.0000023841830625315197
+
+[[response.words]]
+text = "ち"
+start = 1.78
+end = 1.8
+type = "word"
+speakerId = "speaker_0"
+logprob = -0.00024351492174901068
+
+[[response.words]]
+text = "ょ"
+start = 1.8
+end = 1.86
+type = "word"
+speakerId = "speaker_0"
+logprob = -0.00024351492174901068
+
+[[response.words]]
+text = "っ"
+start = 1.86
+end = 1.96
+type = "word"
+speakerId = "speaker_0"
+logprob = -0.00024351492174901068
+
+[[response.words]]
+text = "と"
+start = 2.3
+end = 2.4
+type = "word"
+speakerId = "speaker_0"
+logprob = -0.00024351492174901068
+
+[[response.words]]
+text = "ラ"
+start = 2.4
+end = 2.56
+type = "word"
+speakerId = "speaker_0"
+logprob = -0.00008821098163025454
+
+[[response.words]]
+text = "グ"
+start = 2.62
+end = 2.96
+type = "word"
+speakerId = "speaker_0"
+logprob = -0.00008821098163025454
+
+[[response.words]]
+text = "大"
+start = 3.16
+end = 3.36
+type = "word"
+speakerId = "speaker_0"
+logprob = -0.000001311301275563892
+
+[[response.words]]
+text = "丈"
+start = 3.36
+end = 3.48
+type = "word"
+speakerId = "speaker_0"
+logprob = -0.000001311301275563892
+
+[[response.words]]
+text = "夫"
+start = 3.48
+end = 3.62
+type = "word"
+speakerId = "speaker_0"
+logprob = -0.000001311301275563892
+
+[[response.words]]
+text = "で"
+start = 3.62
+end = 3.7
+type = "word"
+speakerId = "speaker_0"
+logprob = -0.00002074220174108632
+
+[[response.words]]
+text = "す"
+start = 3.7
+end = 3.88
+type = "word"
+speakerId = "speaker_0"
+logprob = -0.00002074220174108632
+
+[[response.words]]
+text = "か"
+start = 3.88
+end = 4.019
+type = "word"
+speakerId = "speaker_0"
+logprob = -0.00002074220174108632
+
+[[response.words]]
+text = "？"
+start = 4.38
+end = 4.46
+type = "word"
+speakerId = "speaker_0"
+logprob = -0.014581778086721897
+
+[[response.words]]
+text = "今"
+start = 4.62
+end = 4.92
+type = "word"
+speakerId = "speaker_0"
+logprob = -0.000009536697689327411
+
+[[response.words]]
+text = "挨"
+start = 5.1
+end = 5.12
+type = "word"
+speakerId = "speaker_0"
+logprob = -0.003017755225300789
+
+[[response.words]]
+text = "拶"
+start = 5.38
+end = 5.48
+type = "word"
+speakerId = "speaker_0"
+logprob = -0.003017755225300789
+
+[[response.words]]
+text = "さ"
+start = 5.48
+end = 5.6
+type = "word"
+speakerId = "speaker_0"
+logprob = -0.00012385078298393637
+
+[[response.words]]
+text = "れ"
+start = 5.6
+end = 5.72
+type = "word"
+speakerId = "speaker_0"
+logprob = -0.00012385078298393637
+
+[[response.words]]
+text = "て"
+start = 5.72
+end = 5.82
+type = "word"
+speakerId = "speaker_0"
+logprob = -0.00012385078298393637
+
+[[response.words]]
+text = "る"
+start = 5.82
+end = 5.9
+type = "word"
+speakerId = "speaker_0"
+logprob = -1.1920928244535389e-7
+
+[[response.words]]
+text = "ん"
+start = 5.9
+end = 6.02
+type = "word"
+speakerId = "speaker_0"
+logprob = -0.00001811964830267243
+
+[[response.words]]
+text = "で"
+start = 6.02
+end = 6.08
+type = "word"
+speakerId = "speaker_0"
+logprob = -0.00001811964830267243
+
+[[response.words]]
+text = "す"
+start = 6.08
+end = 6.2
+type = "word"
+speakerId = "speaker_0"
+logprob = -0.00001811964830267243
+
+[[response.words]]
+text = "け"
+start = 6.2
+end = 6.34
+type = "word"
+speakerId = "speaker_0"
+logprob = -0.00001811964830267243
+
+[[response.words]]
+text = "ど"
+start = 6.34
+end = 6.58
+type = "word"
+speakerId = "speaker_0"
+logprob = -0.00001811964830267243
+
+[[response.words]]
+text = "、"
+start = 6.58
+end = 6.58
+type = "word"
+speakerId = "speaker_0"
+logprob = -0.014164506457746029
+
+[[response.words]]
+text = "こ"
+start = 7.18
+end = 7.2
+type = "word"
+speakerId = "speaker_0"
+logprob = -0.000014781842764932662
+
+[[response.words]]
+text = "ん"
+start = 7.26
+end = 7.34
+type = "word"
+speakerId = "speaker_0"
+logprob = -0.000014781842764932662
+
+[[response.words]]
+text = "な"
+start = 7.34
+end = 7.46
+type = "word"
+speakerId = "speaker_0"
+logprob = -0.000014781842764932662
+
+[[response.words]]
+text = "こ"
+start = 7.46
+end = 7.54
+type = "word"
+speakerId = "speaker_0"
+logprob = -0.0006329201860353351
+
+[[response.words]]
+text = "と"
+start = 7.6
+end = 7.74
+type = "word"
+speakerId = "speaker_0"
+logprob = -0.0006329201860353351
+
+[[response.words]]
+text = "に"
+start = 7.74
+end = 7.92
+type = "word"
+speakerId = "speaker_0"
+logprob = -0.00007879423355916515
+
+[[response.words]]
+text = "な"
+start = 7.92
+end = 8.02
+type = "word"
+speakerId = "speaker_0"
+logprob = -0.00007879423355916515
+
+[[response.words]]
+text = "る"
+start = 8.02
+end = 8.16
+type = "word"
+speakerId = "speaker_0"
+logprob = -0.00007879423355916515
+
+[[response.words]]
+text = "と"
+start = 8.16
+end = 8.3
+type = "word"
+speakerId = "speaker_0"
+logprob = -0.00007879423355916515
+
+[[response.words]]
+text = "は"
+start = 8.5
+end = 8.64
+type = "word"
+speakerId = "speaker_0"
+logprob = -0.00012814177898690104
+
+[[response.words]]
+text = "思"
+start = 8.7
+end = 8.82
+type = "word"
+speakerId = "speaker_0"
+logprob = -0.000028609820219571702
+
+[[response.words]]
+text = "っ"
+start = 8.82
+end = 8.9
+type = "word"
+speakerId = "speaker_0"
+logprob = -0.001392586505971849
+
+[[response.words]]
+text = "て"
+start = 8.9
+end = 8.98
+type = "word"
+speakerId = "speaker_0"
+logprob = -0.001392586505971849
+
+[[response.words]]
+text = "お"
+start = 8.98
+end = 9.06
+type = "word"
+speakerId = "speaker_0"
+logprob = -0.001392586505971849
+
+[[response.words]]
+text = "り"
+start = 9.06
+end = 9.18
+type = "word"
+speakerId = "speaker_0"
+logprob = -0.001392586505971849
+
+[[response.words]]
+text = "ま"
+start = 9.18
+end = 9.32
+type = "word"
+speakerId = "speaker_0"
+logprob = -0.00007652943895664066
+
+[[response.words]]
+text = "せ"
+start = 9.32
+end = 9.4
+type = "word"
+speakerId = "speaker_0"
+logprob = -0.00007652943895664066
+
+[[response.words]]
+text = "ん"
+start = 9.4
+end = 9.54
+type = "word"
+speakerId = "speaker_0"
+logprob = -0.00007652943895664066
+
+[[response.words]]
+text = "で"
+start = 9.54
+end = 9.6
+type = "word"
+speakerId = "speaker_0"
+logprob = -0.00007652943895664066
+
+[[response.words]]
+text = "し"
+start = 9.6
+end = 9.78
+type = "word"
+speakerId = "speaker_0"
+logprob = -0.00007652943895664066
+
+[[response.words]]
+text = "た"
+start = 9.78
+end = 9.94
+type = "word"
+speakerId = "speaker_0"
+logprob = -0.00007652943895664066
+
+[[response.words]]
+text = "。"
+start = 9.94
+end = 9.94
+type = "word"
+speakerId = "speaker_0"
+logprob = -3.576278118089249e-7
+
+[[response.words]]
+text = "も"
+start = 10.36
+end = 10.5
+type = "word"
+speakerId = "speaker_0"
+logprob = -3.576278118089249e-7
+
+[[response.words]]
+text = "う"
+start = 10.5
+end = 10.54
+type = "word"
+speakerId = "speaker_0"
+logprob = -3.576278118089249e-7
+
+[[response.words]]
+text = "ち"
+start = 10.54
+end = 10.6
+type = "word"
+speakerId = "speaker_0"
+logprob = -0.0000015497195136049413
+
+[[response.words]]
+text = "ょ"
+start = 10.6
+end = 10.72
+type = "word"
+speakerId = "speaker_0"
+logprob = -0.0000015497195136049413
+
+[[response.words]]
+text = "っ"
+start = 10.72
+end = 10.8
+type = "word"
+speakerId = "speaker_0"
+logprob = -0.0000015497195136049413
+
+[[response.words]]
+text = "と"
+start = 10.8
+end = 10.96
+type = "word"
+speakerId = "speaker_0"
+logprob = -0.0000015497195136049413
+
+[[response.words]]
+text = "ね"
+start = 10.96
+end = 11.06
+type = "word"
+speakerId = "speaker_0"
+logprob = -1.1920928244535389e-7
+
+[[response.words]]
+text = "、"
+start = 11.06
+end = 11.06
+type = "word"
+speakerId = "speaker_0"
+logprob = -7.152555099310121e-7
+
+[[response.words]]
+text = "ち"
+start = 11.38
+end = 11.44
+type = "word"
+speakerId = "speaker_0"
+logprob = -0.0000016689286894688848
+
+[[response.words]]
+text = "ゃ"
+start = 11.44
+end = 11.52
+type = "word"
+speakerId = "speaker_0"
+logprob = -0.0000016689286894688848
+
+[[response.words]]
+text = "ん"
+start = 11.52
+end = 11.7
+type = "word"
+speakerId = "speaker_0"
+logprob = -0.0000016689286894688848
+
+[[response.words]]
+text = "と"
+start = 11.7
+end = 11.94
+type = "word"
+speakerId = "speaker_0"
+logprob = -0.0000016689286894688848
+
+[[response.words]]
+text = "ス"
+start = 11.94
+end = 12.1
+type = "word"
+speakerId = "speaker_0"
+logprob = -0.00010930894495686516
+
+[[response.words]]
+text = "マ"
+start = 12.1
+end = 12.14
+type = "word"
+speakerId = "speaker_0"
+logprob = -0.00010930894495686516
+
+[[response.words]]
+text = "ー"
+start = 12.16
+end = 12.32
+type = "word"
+speakerId = "speaker_0"
+logprob = -0.00010930894495686516
+
+[[response.words]]
+text = "ト"
+start = 12.32
+end = 12.48
+type = "word"
+speakerId = "speaker_0"
+logprob = -0.00010930894495686516
+
+[[response.words]]
+text = "に"
+start = 12.48
+end = 12.58
+type = "word"
+speakerId = "speaker_0"
+logprob = -0.00007593343616463244
+
+[[response.words]]
+text = "や"
+start = 12.58
+end = 12.68
+type = "word"
+speakerId = "speaker_0"
+logprob = -0.0002592465898487717
+
+[[response.words]]
+text = "る"
+start = 12.68
+end = 12.84
+type = "word"
+speakerId = "speaker_0"
+logprob = -0.0002592465898487717
+
+[[response.words]]
+text = "つ"
+start = 12.84
+end = 12.92
+type = "word"
+speakerId = "speaker_0"
+logprob = -0.000010609570381348021
+
+[[response.words]]
+text = "も"
+start = 13
+end = 13.1
+type = "word"
+speakerId = "speaker_0"
+logprob = -0.000010609570381348021
+
+[[response.words]]
+text = "り"
+start = 13.1
+end = 13.24
+type = "word"
+speakerId = "speaker_0"
+logprob = -0.000010609570381348021
+
+[[response.words]]
+text = "だ"
+start = 13.24
+end = 13.36
+type = "word"
+speakerId = "speaker_0"
+logprob = -0.000004410734163684538
+
+[[response.words]]
+text = "っ"
+start = 13.36
+end = 13.4
+type = "word"
+speakerId = "speaker_0"
+logprob = -0.000004410734163684538
+
+[[response.words]]
+text = "た"
+start = 13.4
+end = 13.52
+type = "word"
+speakerId = "speaker_0"
+logprob = -0.000004410734163684538
+
+[[response.words]]
+text = "ん"
+start = 13.52
+end = 13.58
+type = "word"
+speakerId = "speaker_0"
+logprob = -0.000027656173188006505
+
+[[response.words]]
+text = "で"
+start = 13.58
+end = 13.74
+type = "word"
+speakerId = "speaker_0"
+logprob = -0.000027656173188006505
+
+[[response.words]]
+text = "す"
+start = 13.74
+end = 13.84
+type = "word"
+speakerId = "speaker_0"
+logprob = -0.000027656173188006505
+
+[[response.words]]
+text = "よ"
+start = 13.84
+end = 13.92
+type = "word"
+speakerId = "speaker_0"
+logprob = -0.000027656173188006505
+
+[[response.words]]
+text = "。"
+start = 13.92
+end = 13.92
+type = "word"
+speakerId = "speaker_0"
+logprob = -2.3841855067985307e-7
+
+[[response.words]]
+text = "ち"
+start = 14.18
+end = 14.2
+type = "word"
+speakerId = "speaker_0"
+logprob = -0.009844562038779259
+
+[[response.words]]
+text = "ょ"
+start = 14.2
+end = 14.24
+type = "word"
+speakerId = "speaker_0"
+logprob = -0.009844562038779259
+
+[[response.words]]
+text = "っ"
+start = 14.24
+end = 14.32
+type = "word"
+speakerId = "speaker_0"
+logprob = -0.009844562038779259
+
+[[response.words]]
+text = "と"
+start = 14.32
+end = 14.54
+type = "word"
+speakerId = "speaker_0"
+logprob = -0.009844562038779259
+
+[[response.words]]
+text = "皆"
+start = 14.54
+end = 14.78
+type = "word"
+speakerId = "speaker_0"
+logprob = -0.0005689432728104293
+
+[[response.words]]
+text = "様"
+start = 14.84
+end = 15.04
+type = "word"
+speakerId = "speaker_0"
+logprob = -0.0005689432728104293
+
+[[response.words]]
+text = "何"
+start = 15.04
+end = 15.2
+type = "word"
+speakerId = "speaker_0"
+logprob = -0.0025053799618035555
+
+[[response.words]]
+text = "に"
+start = 15.2
+end = 15.56
+type = "word"
+speakerId = "speaker_0"
+logprob = -0.00023362292267847806
+
+[[response.words]]
+text = "対"
+start = 15.56
+end = 15.62
+type = "word"
+speakerId = "speaker_0"
+logprob = -0.00023362292267847806
+
+[[response.words]]
+text = "し"
+start = 15.62
+end = 15.76
+type = "word"
+speakerId = "speaker_0"
+logprob = -0.00023362292267847806
+
+[[response.words]]
+text = "て"
+start = 15.76
+end = 16.04
+type = "word"
+speakerId = "speaker_0"
+logprob = -0.00023362292267847806
+
+[[response.words]]
+text = "驚"
+start = 16.04
+end = 16.12
+type = "word"
+speakerId = "speaker_0"
+logprob = -0.000006079655122448457
+
+[[response.words]]
+text = "い"
+start = 16.12
+end = 16.219
+type = "word"
+speakerId = "speaker_0"
+logprob = -0.0001248043408850208
+
+[[response.words]]
+text = "て"
+start = 16.219
+end = 16.3
+type = "word"
+speakerId = "speaker_0"
+logprob = -0.0001248043408850208
+
+[[response.words]]
+text = "い"
+start = 16.3
+end = 16.379
+type = "word"
+speakerId = "speaker_0"
+logprob = -0.0001248043408850208
+
+[[response.words]]
+text = "る"
+start = 16.379
+end = 16.48
+type = "word"
+speakerId = "speaker_0"
+logprob = -0.0001248043408850208
+
+[[response.words]]
+text = "の"
+start = 16.48
+end = 16.6
+type = "word"
+speakerId = "speaker_0"
+logprob = -5.960462772236497e-7
+
+[[response.words]]
+text = "か"
+start = 16.6
+end = 16.82
+type = "word"
+speakerId = "speaker_0"
+logprob = -5.960462772236497e-7
+
+[[response.words]]
+text = "全"
+start = 16.82
+end = 17
+type = "word"
+speakerId = "speaker_0"
+logprob = -0.000021815061700181104
+
+[[response.words]]
+text = "然"
+start = 17
+end = 17.08
+type = "word"
+speakerId = "speaker_0"
+logprob = -0.000021815061700181104
+
+[[response.words]]
+text = "わ"
+start = 17.08
+end = 17.18
+type = "word"
+speakerId = "speaker_0"
+logprob = -0.04863604158163071
+
+[[response.words]]
+text = "か"
+start = 17.18
+end = 17.28
+type = "word"
+speakerId = "speaker_0"
+logprob = -0.04863604158163071
+
+[[response.words]]
+text = "り"
+start = 17.28
+end = 17.4
+type = "word"
+speakerId = "speaker_0"
+logprob = -0.04863604158163071
+
+[[response.words]]
+text = "ま"
+start = 17.4
+end = 17.54
+type = "word"
+speakerId = "speaker_0"
+logprob = -0.00002407998726994265
+
+[[response.words]]
+text = "せ"
+start = 17.54
+end = 17.58
+type = "word"
+speakerId = "speaker_0"
+logprob = -0.00002407998726994265
+
+[[response.words]]
+text = "ん"
+start = 17.58
+end = 17.72
+type = "word"
+speakerId = "speaker_0"
+logprob = -0.00002407998726994265
+
+[[response.words]]
+text = "。"
+start = 17.72
+end = 17.72
+type = "word"
+speakerId = "speaker_0"
+logprob = -0.000002861018856492592
+
+[[response.words]]
+text = "は"
+start = 18.16
+end = 18.26
+type = "word"
+speakerId = "speaker_0"
+logprob = -0.18698105216026306
+
+[[response.words]]
+text = "い"
+start = 18.26
+end = 18.44
+type = "word"
+speakerId = "speaker_0"
+logprob = -0.18698105216026306
+
+[[response.words]]
+text = "、"
+start = 18.44
+end = 18.44
+type = "word"
+speakerId = "speaker_0"
+logprob = -0.5792955160140991
+
+[[response.words]]
+text = "コ"
+start = 18.56
+end = 18.72
+type = "word"
+speakerId = "speaker_0"
+logprob = -0.0016261223936453462
+
+[[response.words]]
+text = "メ"
+start = 18.72
+end = 18.84
+type = "word"
+speakerId = "speaker_0"
+logprob = -0.0016261223936453462
+
+[[response.words]]
+text = "ン"
+start = 18.84
+end = 18.96
+type = "word"
+speakerId = "speaker_0"
+logprob = -0.0016261223936453462
+
+[[response.words]]
+text = "ト"
+start = 18.96
+end = 18.98
+type = "word"
+speakerId = "speaker_0"
+logprob = -0.0016261223936453462
+
+[[response.words]]
+text = "。"
+start = 18.98
+end = 18.98
+type = "word"
+speakerId = "speaker_0"
+logprob = -0.001506028464064002

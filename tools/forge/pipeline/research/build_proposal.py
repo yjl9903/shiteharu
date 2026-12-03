@@ -1,5 +1,5 @@
 """Read the active project's current design; write only this independent proof directory."""
-import concurrent.futures,copy,hashlib,html,json,os,re,shutil,subprocess,sys,time
+import concurrent.futures,copy,html,json,os,re,shutil,subprocess,sys,time
 from pathlib import Path
 import tomlkit
 from ..paths import PROJECT, CONFIG, research, path, source_media, design_files, setting_path
@@ -39,7 +39,7 @@ for e in events:
  absent=sorted({c for c in e['zh'] if not c.isspace() and p['font_role'] in cmaps and ord(c) not in cmaps[p['font_role']]})
  if absent:missing.append({'id':e['id'],'font_role':p['font_role'],'characters':''.join(absent)})
  patches.append({'id':e['id'],'set':p,'reason':reason,'base_fontsize':e['fontsize'],'base_design_file':e.get('_design_file',CONFIG['timeline'])})
-snapshot={'created_at':time.strftime('%Y-%m-%d %H:%M:%S %z'),'files':{os.path.relpath(p,ROOT):hashlib.sha256(p.read_bytes()).hexdigest() for p in [setting_path('fonts'),setting_path('defaults'),*design_files()]},'warning':'Event fields are a proposal. Recompute outline/fill ratios if production font sizes have changed. Preserve x/y/timings/text/current layout.'}
+snapshot={'created_at':time.strftime('%Y-%m-%d %H:%M:%S %z'),'files':[os.path.relpath(p,ROOT) for p in [setting_path('fonts'),setting_path('defaults'),*design_files()]],'warning':'Event fields are a proposal. Recompute outline/fill ratios if production font sizes have changed. Preserve x/y/timings/text/current layout.'}
 (H/'baseline-events.json').write_text(json.dumps(events,ensure_ascii=False,indent=2))
 (H/'proposed-events.json').write_text(json.dumps(proposed,ensure_ascii=False,indent=2))
 (H/'font-config.proposed.toml').write_text(tomlkit.dumps(fonts))

@@ -1,0 +1,457 @@
+created_by = "t8b6"
+start = 280.0
+end = 540.0
+summary = "Manual Chinese translation of all 88 assigned subtitles; source uncertainties retained in operation notes and review. Timing, IDs, speakers, Japanese text, and existing skip annotations are preserved."
+
+[[operations]]
+op = "edit"
+segment_id = "1-s140"
+zh = "可以吗？"
+confidence = "low"
+reason = "Source begins with clipped でしょうか; preceding uncertain audio does not establish the omitted predicate. Provisional question, no invented technical detail."
+
+[[operations]]
+op = "edit"
+segment_id = "1-s141"
+zh = "能听见了吧"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s143"
+zh = "开玩笑的"
+confidence = "low"
+reason = "Provisional なんちゃって from secondary ASR and prerecorded-opening context; initial ASR disagreed. No direct listening confirmation."
+
+[[operations]]
+op = "edit"
+segment_id = "1-s144"
+zh = "开玩笑的"
+confidence = "low"
+reason = "Repeat belongs to the exposed prerecorded-opening beat. Same unresolved source conflict as 1-s143."
+
+[[operations]]
+op = "edit"
+segment_id = "1-s145"
+zh = "真是吓我一跳"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s146"
+zh = "还以为这台古董电脑撑不住了"
+
+[[operations]]
+op = "edit"
+segment_id = "b001"
+zh = "就是这样！"
+
+[[operations]]
+op = "edit"
+segment_id = "b002"
+zh = "本来想着直播时能表现得从容些"
+
+[[operations]]
+op = "edit"
+segment_id = "b003"
+zh = "这个「钓鱼开场」"
+
+[[operations]]
+op = "edit"
+segment_id = "b004"
+zh = "我就提前做好了"
+
+[[operations]]
+op = "edit"
+segment_id = "b005"
+zh = "真丢人啊"
+
+[[operations]]
+op = "edit"
+segment_id = "b006"
+zh = "哼哼 我早就看穿一切了"
+
+[[operations]]
+op = "edit"
+segment_id = "b007"
+zh = "把整场直播设计成这副架势"
+
+[[operations]]
+op = "edit"
+segment_id = "b008"
+zh = "播起来简直别扭得不行"
+
+[[operations]]
+op = "edit"
+segment_id = "b009"
+zh = "接着往下看吧"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s154"
+zh = "延迟没问题吧？"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s155"
+zh = "现在才收到大家的招呼"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s156"
+zh = "我真没想到会搞成这样"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s157"
+zh = "本来还想着"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s158"
+zh = "能更从容些 顺顺利利地播完呢"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s159"
+zh = "完全不知道大家都在惊讶些什么"
+
+[[operations]]
+op = "edit"
+segment_id = "b010"
+zh = "好"
+
+[[operations]]
+op = "edit"
+segment_id = "b011"
+zh = "评论！"
+
+[[operations]]
+op = "edit"
+segment_id = "b012"
+zh = "为方便看评论 用别的设备打开直播"
+
+[[operations]]
+op = "edit"
+segment_id = "b013"
+zh = "提前做好了准备！"
+
+[[operations]]
+op = "edit"
+segment_id = "b014"
+zh = "这是当天桌上的配置"
+
+[[operations]]
+op = "edit"
+segment_id = "b015"
+zh = "这是开播后的样子"
+
+[[operations]]
+op = "edit"
+segment_id = "b016"
+zh = "呃——"
+reason = "Preserve the isolated embarrassed pause before the desk/comment overload punchline."
+
+[[operations]]
+op = "edit"
+segment_id = "b017"
+zh = "结果反倒不知道该看哪个了"
+
+[[operations]]
+op = "edit"
+segment_id = "b018"
+zh = "于是"
+
+[[operations]]
+op = "edit"
+segment_id = "b019"
+zh = "接下来基本没再跟评论互动"
+
+[[operations]]
+op = "edit"
+segment_id = "b020"
+zh = "全程一个人说"
+
+[[operations]]
+op = "edit"
+segment_id = "b021"
+zh = "考虑到有人嫌直播太长看不完"
+
+[[operations]]
+op = "edit"
+segment_id = "b022"
+zh = "下面就挑些片段给大家看看"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s170"
+zh = "我准备了幻灯片"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s171"
+zh = "你到底是何方神圣？"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s172"
+zh = "背后是不是有高人相助？"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s173"
+zh = "是不是有公司撑腰？"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s174"
+zh = "是不是转生来的？"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s175"
+zh = "那我就重新自我介绍一下"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s176"
+zh = "角色设计 插画 Live2D 企划"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s177"
+zh = "拍摄 剪辑 封面 宣传 社交账号运营等等"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s180"
+zh = "这些全都是我一个人在做"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s181"
+zh = "大家觉得这样下去会怎么样？"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s182"
+zh = "没错"
+
+[[operations]]
+op = "edit"
+segment_id = "b023"
+zh = "结果变得彻底孤立"
+
+[[operations]]
+op = "edit"
+segment_id = "b024"
+zh = "彻底成了孤家寡人"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s186"
+zh = "那我为什么会成为VTuber呢？"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s187"
+zh = "大家觉得是为什么呢？"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s188"
+zh = "提示是「shi」开头的日语词"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s189"
+zh = "猜猜是什么？"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s190"
+zh = "「想试试看」「工作没啦」"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s191"
+zh = "求认同的怪物"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s193"
+zh = "还没人答对呢"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s196"
+zh = "正确答案是这个"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s197"
+zh = "没错 就是死"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s198"
+zh = "用英语说就是dead"
+reason = "Keep spoken デッド as dead. Visual DEAD then DEATH are separate supplemental states; do not silently correct the speaker."
+
+[[operations]]
+op = "edit"
+segment_id = "1-s199"
+zh = "反正人终有一死 还装什么呢"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s200"
+zh = "我想 干嘛活得总要顾忌别人"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s201"
+zh = "于是 してはる就诞生了"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s204"
+zh = "刚才聊得有点认真了"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s205"
+zh = "接下来是和大家玩的互动环节"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s206"
+zh = "本来是这么安排的"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s207"
+zh = "现在还玩得起来吗"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s208"
+zh = "不管了 硬着头皮上吧"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s209"
+zh = "这次来挑战2013年电脑的极限"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s210"
+zh = "给してはる的电脑上点强度"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s211"
+zh = "多开些网页 让画面动个不停"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s212"
+zh = "再来个分身什么的"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s214"
+zh = "屏幕前的各位"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s215"
+zh = "也请发评论帮帮忙"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s217"
+zh = "给刚来的看 特意只写了三行"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s219"
+zh = "还准备了这只してはる鸮鹦鹉"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s220"
+zh = "还有してはる 还有してはる"
+reason = "Retain repeated name as she prepares clone effects; repetition carries the live technical-performance rhythm."
+
+[[operations]]
+op = "edit"
+segment_id = "1-s221"
+zh = "我也来分几个身"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s222"
+zh = "开始开网页"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s224"
+zh = "1 2 3 4 5 6 7 8"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s229"
+zh = "9 10 11 12 13 14 15 16"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s230"
+zh = "17 18 19 20 30 40"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s231"
+zh = "50"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s232"
+zh = "90"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s233"
+zh = "开了100个"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s234"
+zh = "咦？ 咦？"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s236"
+zh = "不妙"
+confidence = "low"
+reason = "Provisional source まずそう conflicts with two secondary ASR readings 困りそう. Best translation of current Japanese only; unresolved audio remains explicitly reported."
+
+[[operations]]
+op = "edit"
+segment_id = "1-s237"
+zh = "还是先停下吧"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s239"
+zh = "现在还在动吗？ 这样没问题吧？"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s240"
+zh = "现在开着193个网页"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s241"
+zh = "换个画面吧"
+confidence = "medium"
+reason = "Opening filler ちょっと versus secondary ASR そう remains unresolved; the clear request to change screen is retained. No claim of listening confirmation."

@@ -1,0 +1,2041 @@
+# Individually reviewed A events; main text is read from translation/work.
+# Coordinates are 1920x1080. Triplets are composition samples; boundary status
+# derives from the separately inspected proof-a adjacent-frame evidence.
+
+[[events]]
+id = "a001"
+font_role = "sans"
+fontsize = 58
+x = 960
+y = 1050
+align = 2
+outline = 3.5
+color = "FFFFFF"
+outline_color = "000000"
+effect = "none"
+source_style = "Opening spoken narration only: fixed bottom-center MiSans white text with black outline. Screenshot titles, UI labels and editorial notes remain untranslated; caption does not follow image zoom."
+source_boxes = [[350,180,1540,620],[570,625,1410,705],[80,80,300,145]]
+evidence = ["frames/style-a-triplets/contact-000.jpg","frames/supplemental-a-cuts/sheet-000.jpg"]
+timing_status = "card-boundaries-confirmed-audio-emphasis"
+shadow = 0
+line_advance = 64
+limitations = "Speech wording and timing follow the existing transcript; not ear-confirmed."
+
+[[events]]
+id = "a002"
+font_role = "sans"
+fontsize = 58
+x = 960
+y = 1050
+align = 2
+outline = 3.5
+shadow = 0
+color = "FFFFFF"
+effect = "none"
+source_style = "Opening spoken narration only: fixed bottom-center MiSans white text with black outline. Screenshot titles, UI labels and editorial notes remain untranslated; caption does not follow image zoom."
+source_boxes = [[220,10,990,1080]]
+evidence = ["frames/style-a-triplets/contact-000.jpg","frames/supplemental-a-cuts/sheet-000.jpg"]
+timing_status = "card-boundaries-confirmed-audio-emphasis"
+outline_color = "000000"
+line_advance = 64
+limitations = "Speech wording and timing follow the existing transcript; not ear-confirmed."
+
+[[events]]
+id = "a003"
+font_role = "sans"
+fontsize = 58
+x = 960
+y = 1050
+align = 2
+outline = 3.5
+effect = "none"
+source_style = "Opening spoken narration only: fixed bottom-center MiSans white text with black outline. Screenshot titles, UI labels and editorial notes remain untranslated; caption does not follow image zoom."
+source_boxes = [[55,320,1850,500],[395,570,1600,680]]
+evidence = ["frames/style-a-triplets/contact-000.jpg","frames/supplemental-a-cuts/sheet-000.jpg"]
+timing_status = "card-boundaries-confirmed-audio-emphasis"
+shadow = 0
+color = "FFFFFF"
+outline_color = "000000"
+line_advance = 64
+limitations = "Speech wording and timing follow the existing transcript; not ear-confirmed."
+
+[[events]]
+id = "a004"
+font_role = "sans"
+fontsize = 58
+x = 960
+y = 1050
+align = 2
+outline = 3.5
+effect = "none"
+source_style = "Opening spoken narration only: fixed bottom-center MiSans white text with black outline. Screenshot titles, UI labels and editorial notes remain untranslated; caption does not follow image zoom."
+source_boxes = [[430,220,1680,550],[770,550,1700,675]]
+evidence = ["frames/style-a-triplets/contact-001.jpg","frames/supplemental-a-cuts/sheet-001.jpg"]
+timing_status = "card-boundaries-confirmed-audio-emphasis"
+shadow = 0
+color = "FFFFFF"
+outline_color = "000000"
+line_advance = 64
+limitations = "Speech wording and timing follow the existing transcript; not ear-confirmed."
+
+[[events]]
+id = "a005"
+font_role = "sans"
+fontsize = 58
+x = 960
+y = 1050
+align = 2
+outline = 3.5
+effect = "none"
+source_style = "Opening spoken narration only: fixed bottom-center MiSans white text with black outline. Screenshot titles, UI labels and editorial notes remain untranslated; caption does not follow image zoom."
+source_boxes = [[210,390,1880,700],[170,800,1790,1070]]
+evidence = ["frames/style-a-triplets/contact-001.jpg","frames/supplemental-a-cuts/sheet-001.jpg"]
+timing_status = "card-boundaries-confirmed-audio-emphasis"
+shadow = 0
+color = "FFFFFF"
+outline_color = "000000"
+line_advance = 64
+limitations = "Speech wording and timing follow the existing transcript; not ear-confirmed."
+
+[[events]]
+id = "a006"
+font_role = "sans"
+fontsize = 58
+x = 960
+y = 1050
+align = 2
+outline = 3.5
+effect = "none"
+source_style = "Opening spoken narration only: fixed bottom-center MiSans white text with black outline. Screenshot titles, UI labels and editorial notes remain untranslated; caption does not follow image zoom."
+source_boxes = [[165,640,1880,780],[200,820,550,875]]
+evidence = ["frames/style-a-triplets/contact-001.jpg","frames/supplemental-a-cuts/sheet-002.jpg"]
+timing_status = "card-boundaries-confirmed-audio-emphasis"
+shadow = 0
+color = "FFFFFF"
+outline_color = "000000"
+line_advance = 64
+limitations = "Speech wording and timing follow the existing transcript; not ear-confirmed."
+
+[[events]]
+id = "a007"
+font_role = "sans"
+fontsize = 58
+x = 960
+y = 1050
+align = 2
+outline = 3.5
+effect = "none"
+source_style = "Opening spoken narration only: fixed bottom-center MiSans white text with black outline. Screenshot titles, UI labels and editorial notes remain untranslated; caption does not follow image zoom."
+source_boxes = [[110,110,1840,965]]
+evidence = ["frames/style-a-triplets/contact-002.jpg","frames/supplemental-a-cuts/sheet-002.jpg"]
+timing_status = "card-boundaries-confirmed-audio-emphasis"
+shadow = 0
+color = "FFFFFF"
+outline_color = "000000"
+line_advance = 64
+limitations = "Speech wording and timing follow the existing transcript; not ear-confirmed."
+
+[[events]]
+id = "a008"
+font_role = "sans"
+fontsize = 58
+x = 960
+y = 1050
+align = 2
+outline = 3.5
+effect = "none"
+source_style = "Opening spoken narration only: fixed bottom-center MiSans white text with black outline. Screenshot titles, UI labels and editorial notes remain untranslated; caption does not follow image zoom."
+source_boxes = [[430,280,1530,890]]
+evidence = ["frames/style-a-triplets/contact-002.jpg"]
+timing_status = "audio-only"
+shadow = 0
+color = "FFFFFF"
+outline_color = "000000"
+line_advance = 64
+limitations = "Speech wording and timing follow the existing transcript; not ear-confirmed."
+
+[[events]]
+id = "a009"
+font_role = "sans"
+fontsize = 58
+x = 960
+y = 1050
+align = 2
+outline = 3.5
+line_advance = 64
+effect = "none"
+source_style = "Opening spoken narration only: fixed bottom-center MiSans white text with black outline. Screenshot titles, UI labels and editorial notes remain untranslated; caption does not follow image zoom."
+source_boxes = [[100,165,1810,920]]
+evidence = ["frames/style-a-triplets/contact-002.jpg"]
+timing_status = "audio-only"
+shadow = 0
+color = "FFFFFF"
+outline_color = "000000"
+limitations = "Speech wording and timing follow the existing transcript; not ear-confirmed."
+
+[[events]]
+id = "a010"
+font_role = "sans"
+fontsize = 58
+x = 960
+y = 1050
+align = 2
+outline = 3.5
+effect = "none"
+source_style = "Opening spoken narration only: fixed bottom-center MiSans white text with black outline. Screenshot titles, UI labels and editorial notes remain untranslated; caption does not follow image zoom."
+source_boxes = [[100,165,1810,920]]
+evidence = ["frames/style-a-triplets/contact-003.jpg"]
+timing_status = "audio-only"
+shadow = 0
+color = "FFFFFF"
+outline_color = "000000"
+line_advance = 64
+limitations = "Speech wording and timing follow the existing transcript; not ear-confirmed."
+
+[[events]]
+id = "a011"
+font_role = "sans"
+fontsize = 58
+x = 960
+y = 1050
+align = 2
+outline = 3.5
+effect = "none"
+source_style = "Opening spoken narration only: fixed bottom-center MiSans white text with black outline. Screenshot titles, UI labels and editorial notes remain untranslated; caption does not follow image zoom."
+source_boxes = [[100,165,1810,920]]
+evidence = ["frames/style-a-triplets/contact-003.jpg"]
+timing_status = "audio-only"
+shadow = 0
+color = "FFFFFF"
+outline_color = "000000"
+line_advance = 64
+limitations = "Speech wording and timing follow the existing transcript; not ear-confirmed."
+
+[[events]]
+id = "a012"
+font_role = "sans"
+fontsize = 58
+x = 960
+y = 1050
+align = 2
+outline = 3.5
+effect = "none"
+source_style = "Opening spoken narration only: fixed bottom-center MiSans white text with black outline. Screenshot titles, UI labels and editorial notes remain untranslated; caption does not follow image zoom."
+source_boxes = [[380,325,1600,900],[260,450,1650,790]]
+evidence = ["frames/style-a-triplets/contact-003.jpg"]
+timing_status = "audio-only"
+shadow = 0
+color = "FFFFFF"
+outline_color = "000000"
+line_advance = 64
+limitations = "Speech wording and timing follow the existing transcript; not ear-confirmed."
+
+[[events]]
+id = "a013"
+font_role = "round"
+fontsize = 72
+x = 960
+y = 935
+align = 2
+outline = 5
+effect = "none"
+source_style = "Small rounded white greeting with thick black border, static bottom center; Chinese immediately above source at collar."
+source_boxes = [[730,960,1195,1040]]
+evidence = ["frames/style-a-triplets/contact-004.jpg","frames/proof-a-boundaries/sheet-002.jpg"]
+timing_status = "frame-confirmed"
+
+[[events]]
+id = "a014"
+font_role = "round"
+fontsize = 112
+x = 960
+y = 860
+align = 2
+outline = 6
+effect = "none"
+source_style = "Sudden oversized rounded two-character beat at lower center; hard replacement, no entry animation seen. Chinese likewise enlarged above source."
+source_boxes = [[780,895,1135,1045]]
+evidence = ["frames/style-a-triplets/contact-004.jpg","frames/proof-a-boundaries/sheet-002.jpg"]
+timing_status = "frame-confirmed"
+
+[[events]]
+id = "a015"
+font_role = "round"
+fontsize = 112
+x = 960
+y = 855
+align = 2
+outline = 6
+effect = "none"
+source_style = "Large rounded lower caption over closer face shot. Chinese is centered below the mouth and immediately above the Japanese caption."
+source_boxes = [[505,875,1380,1070]]
+evidence = ["frames/style-a-triplets/contact-004.jpg","frames/proof-a-boundaries/sheet-002.jpg"]
+timing_status = "frame-confirmed"
+
+[[events]]
+id = "a016"
+font_role = "round"
+fontsize = 112
+x = 960
+y = 830
+align = 2
+outline = 6
+effect = "none"
+source_style = "Wide giant rounded phrase along lower edge; static hard cut. Short Chinese can sit above source over collar."
+source_boxes = [[175,865,1745,1060]]
+evidence = ["frames/style-a-triplets/contact-005.jpg","frames/proof-a-boundaries/sheet-002.jpg"]
+timing_status = "frame-confirmed"
+
+[[events]]
+id = "a017"
+font_role = "round"
+fontsize = 76
+x = 960
+y = 940
+align = 2
+outline = 5
+effect = "none"
+source_style = "Small stretched greeting at bottom over analytics/close smiling face. Chinese stays at neck above source; statistics remain clear."
+source_boxes = [[700,965,1210,1040],[35,150,345,270],[1400,150,1880,270]]
+evidence = ["frames/style-a-triplets/contact-005.jpg","frames/proof-a-boundaries/sheet-003.jpg"]
+timing_status = "frame-confirmed"
+
+[[events]]
+id = "a018"
+font_role = "round"
+fontsize = 96
+x = 960
+y = 950
+align = 2
+outline = 5
+effect = "none"
+source_style = "Rounded fixed catchphrase after cut back to checkerboard. Chinese enlarged to match the source lettering height, centered closely above the Japanese, with no added motion."
+source_boxes = [[700,960,1220,1045]]
+evidence = ["frames/style-a-triplets/contact-005.jpg","frames/proof-a-boundaries/sheet-003.jpg"]
+timing_status = "frame-confirmed"
+
+[[events]]
+id = "a019"
+font_role = "round"
+fontsize = 96
+x = 960
+y = 950
+align = 2
+outline = 5
+effect = "none"
+source_style = "Rounded introductory caption, white with black outline at bottom. Chinese matches the source lettering height and shares the centered alignment and spacing of a018."
+source_boxes = [[580,960,1340,1040]]
+evidence = ["frames/style-a-triplets/contact-006.jpg","frames/proof-a-boundaries/sheet-003.jpg"]
+timing_status = "frame-confirmed"
+
+[[events]]
+id = "a020"
+font_role = "fracture"
+fontsize = 86
+x = 960
+y = 28
+align = 8
+outline = 4
+line_advance = 95
+effect = "none"
+source_style = "Two white distressed serif lines on black during slow head enlargement. Chinese uses limited fracture approximation in two lines at top."
+source_boxes = [[245,790,1680,1035]]
+evidence = ["frames/style-a-triplets/contact-006.jpg","frames/proof-a-boundaries/sheet-003.jpg"]
+timing_status = "frame-confirmed"
+limitations = "Derived fracture role approximates damaged serif category, not exact font identity. Top text may touch hair but leaves eye shadow and smile unobscured."
+
+[[events]]
+id = "a021"
+font_role = "mincho"
+fontsize = 80
+x = 960
+y = 920
+align = 2
+outline = 4
+effect = "none"
+source_style = "Thin-to-thick serif self-introduction with outlined white fill, static lower line. Chinese retains proper name above it."
+source_boxes = [[470,935,1430,1045]]
+evidence = ["frames/style-a-triplets/contact-006.jpg","frames/proof-a-boundaries/sheet-003.jpg"]
+timing_status = "frame-confirmed"
+
+[[events]]
+id = "a022"
+font_role = "round"
+fontsize = 96
+x = 960
+y = 950
+align = 2
+outline = 5
+effect = "none"
+source_style = "Rounded hesitation, static at collar. Chinese enlarged to match the source lettering height and centered closely above the Japanese."
+source_boxes = [[830,960,1090,1040]]
+evidence = ["frames/style-a-triplets/contact-007.jpg","frames/proof-a-boundaries/sheet-003.jpg"]
+timing_status = "frame-confirmed"
+
+[[events]]
+id = "a023"
+font_role = "mincho"
+fontsize = 76
+x = 960
+y = 900
+align = 2
+outline = 4
+effect = "none"
+source_style = "First serif plea over a tight face shot. Smaller Chinese serif text is centered below the mouth and above the Japanese caption."
+source_boxes = [[660,900,1240,1050]]
+evidence = ["frames/style-a-triplets/contact-007.jpg","frames/proof-a-boundaries/sheet-003.jpg"]
+timing_status = "frame-confirmed"
+
+[[events]]
+id = "a024"
+font_role = "round"
+fontsize = 96
+x = 960
+y = 935
+align = 2
+outline = 5
+effect = "none"
+source_style = "Camera backs out; rounded explanatory sentence returns. Chinese single line in lower collar area above original."
+source_boxes = [[405,960,1515,1040]]
+evidence = ["frames/style-a-triplets/contact-007.jpg","frames/proof-a-boundaries/sheet-004.jpg"]
+timing_status = "frame-confirmed"
+
+[[events]]
+id = "a025"
+font_role = "mincho"
+fontsize = 122
+x = 960
+y = 30
+align = 8
+outline = 4
+effect = "none"
+source_style = "Repeated plea becomes giant high-contrast serif at lower face. Stronger Chinese size at top avoids covering original giant ink and mouth."
+source_boxes = [[400,825,1465,1065]]
+evidence = ["frames/style-a-triplets/contact-008.jpg","frames/proof-a-boundaries/sheet-004.jpg"]
+timing_status = "frame-confirmed"
+
+[[events]]
+id = "a026"
+font_role = "round"
+fontsize = 96
+x = 960
+y = 935
+align = 2
+outline = 5
+effect = "none"
+source_style = "Ordinary rounded one-line setup, static after emphatic cut. Chinese above original at lower torso."
+source_boxes = [[365,960,1560,1040]]
+evidence = ["frames/style-a-triplets/contact-008.jpg","frames/proof-a-boundaries/sheet-004.jpg"]
+timing_status = "frame-confirmed"
+
+[[events]]
+id = "a027"
+font_role = "mincho"
+fontsize = 96
+x = 960
+y = 935
+align = 2
+outline = 4
+effect = "none"
+source_style = "Serif spoken question enlarged in the lower strip between the screenshot and Japanese caption; the independent foreground aside remains separate."
+source_boxes = [[10,400,1910,830],[160,960,1775,1055]]
+evidence = ["frames/style-a-triplets/contact-008.jpg","frames/proof-a-boundaries/sheet-004.jpg","frames/supplemental-a-detail/sheet-001.jpg"]
+timing_status = "frame-confirmed"
+limitations = "Central card translation sits inside the white card; the lower spoken line continues through the later foreground aside."
+
+[[events]]
+id = "a028"
+font_role = "round"
+fontsize = 96
+x = 960
+y = 935
+align = 2
+outline = 5
+effect = "none"
+source_style = "Rounded question after screenshot disappears; medium close head, ordinary static lower line."
+source_boxes = [[580,960,1330,1040]]
+evidence = ["frames/style-a-triplets/contact-009.jpg","frames/proof-a-boundaries/sheet-004.jpg"]
+timing_status = "frame-confirmed"
+
+[[events]]
+id = "a029"
+font_role = "round"
+fontsize = 106
+x = 960
+y = 880
+align = 2
+outline = 6
+effect = "none"
+source_style = "Brief enlarged rounded answer, hard cut for 0.434 seconds. Chinese strong single beat above source, no duration padding."
+source_boxes = [[790,920,1115,1040]]
+evidence = ["frames/style-a-triplets/contact-009.jpg","frames/proof-a-detail/sheet-000.jpg"]
+timing_status = "frame-confirmed"
+
+[[events]]
+id = "a030"
+font_role = "round"
+fontsize = 108
+x = 960
+y = 865
+align = 2
+outline = 6
+effect = "none"
+source_style = "Next larger rounded affirmation replaces short beat; Chinese stays near lower emphasis, separate from Japanese."
+source_boxes = [[510,905,1395,1040]]
+evidence = ["frames/style-a-triplets/contact-009.jpg","frames/proof-a-detail/sheet-000.jpg"]
+timing_status = "frame-confirmed"
+
+[[events]]
+id = "a031"
+font_role = "mincho"
+fontsize = 96
+x = 960
+y = 895
+align = 2
+outline = 4
+effect = "none"
+source_style = "Black background with smaller bust; long white serif explanation at bottom, static. Chinese placed above source over jacket."
+source_boxes = [[350,925,1570,1050]]
+evidence = ["frames/style-a-triplets/contact-010.jpg","frames/proof-a-boundaries/sheet-004.jpg"]
+timing_status = "frame-confirmed"
+
+[[events]]
+id = "a032"
+font_role = "fracture"
+fontsize = 112
+x = 960
+y = 30
+align = 8
+outline = 5
+effect = "none"
+source_style = "Damaged thick serif 私が over extreme close-up. Top Chinese preserves the punchline while avoiding mouth/source below."
+source_boxes = [[735,885,1175,1060]]
+evidence = ["frames/style-a-triplets/contact-010.jpg","frames/proof-a-boundaries/sheet-005.jpg"]
+timing_status = "frame-confirmed"
+limitations = "Derived fracture glyphs approximate distressed serif category rather than exact source font identity."
+
+[[events]]
+id = "a033"
+font_role = "round"
+fontsize = 96
+x = 960
+y = 935
+align = 2
+outline = 5
+effect = "none"
+source_style = "Black background and reduced bust; ordinary rounded lament along bottom, static after close-up cut."
+source_boxes = [[340,960,1570,1040]]
+evidence = ["frames/style-a-triplets/contact-010.jpg","frames/proof-a-boundaries/sheet-005.jpg"]
+timing_status = "frame-confirmed"
+
+[[events]]
+id = "a034"
+font_role = "marker"
+fontsize = 104
+x = 960
+y = 870
+align = 2
+outline = 5
+effect = "none"
+source_style = "Uneven chunky hand-drawn characters 共感性羞恥, individually tilted forms; whole phrase appears together. Marker category approximates rough handwritten source."
+source_boxes = [[605,905,1325,1055]]
+evidence = ["frames/style-a-triplets/contact-011.jpg","frames/proof-a-boundaries/sheet-005.jpg"]
+timing_status = "frame-confirmed"
+limitations = "No unsupported jitter: irregular glyph shapes are static, not evidence of shaking."
+
+[[events]]
+id = "a035"
+font_role = "round"
+fontsize = 96
+x = 960
+y = 935
+align = 2
+outline = 5
+effect = "none"
+source_style = "Small rounded self-correction between emphases; static bottom line."
+source_boxes = [[735,960,1180,1040]]
+evidence = ["frames/style-a-triplets/contact-011.jpg","frames/proof-a-boundaries/sheet-005.jpg"]
+timing_status = "frame-confirmed"
+
+[[events]]
+id = "a036"
+font_role = "mincho"
+fontsize = 120
+x = 960
+y = 30
+align = 8
+outline = 4
+effect = "none"
+source_style = "Giant bold white serif phrase on black, head enlarged behind source. Chinese top preserves severity and the face-shadow expression."
+source_boxes = [[350,830,1580,1060]]
+evidence = ["frames/style-a-triplets/contact-011.jpg","frames/proof-a-boundaries/sheet-005.jpg"]
+timing_status = "frame-confirmed"
+
+[[events]]
+id = "a037"
+font_role = "round"
+fontsize = 96
+x = 960
+y = 935
+align = 2
+outline = 5
+effect = "none"
+source_style = "Short rounded resolution after black emphasis; bright checkerboard returns. Chinese close above Japanese."
+source_boxes = [[805,960,1110,1040]]
+evidence = ["frames/style-a-triplets/contact-012.jpg","frames/proof-a-boundaries/sheet-005.jpg"]
+timing_status = "frame-confirmed"
+
+[[events]]
+id = "a038"
+font_role = "round"
+fontsize = 84
+x = 960
+y = 815
+align = 2
+outline = 5
+effect = "none"
+source_style = "Two rounded source lines at bottom over scrolling test list. Chinese one line above both, on torso below mouth."
+source_boxes = [[795,855,1125,930],[280,940,1645,1040]]
+evidence = ["frames/style-a-triplets/contact-012.jpg","frames/proof-a-boundaries/sheet-005.jpg"]
+timing_status = "frame-confirmed"
+limitations = "Background row labels move; only source main-caption boxes are reserved here. Test-list translation is merged into the spoken preparation context."
+
+[[events]]
+id = "a039"
+font_role = "round"
+fontsize = 96
+x = 960
+y = 935
+align = 2
+outline = 5
+effect = "none"
+source_style = "Single rounded admission with scrolling video list behind bust; Chinese above original on jacket."
+source_boxes = [[615,960,1290,1040]]
+evidence = ["frames/style-a-triplets/contact-012.jpg","frames/proof-a-boundaries/sheet-005.jpg"]
+timing_status = "frame-confirmed"
+
+[[events]]
+id = "a040"
+font_role = "round"
+fontsize = 96
+x = 960
+y = 935
+align = 2
+outline = 5
+effect = "none"
+source_style = "Rounded lower caption persists through 68.700 cut to inset practice video until 68.867. Chinese retains same position across that cut."
+source_boxes = [[470,960,1440,1040]]
+evidence = ["frames/style-a-triplets/contact-013.jpg","frames/proof-a-detail/sheet-001.jpg"]
+timing_status = "frame-confirmed"
+
+[[events]]
+id = "a041"
+font_role = "round"
+fontsize = 64
+x = 960
+y = 42
+align = 8
+outline = 4
+effect = "none"
+source_style = "Uncaptioned practice recording in inset window; small fixed practice label below. Unknown speech kept as explicit review placeholder in upper black margin."
+source_boxes = [[855,1020,1060,1065]]
+evidence = ["frames/style-a-triplets/contact-013.jpg"]
+timing_status = "audio-only"
+limitations = "Source audio unresolved; no typography can certify the words."
+
+[[events]]
+id = "a042"
+font_role = "round"
+fontsize = 64
+x = 960
+y = 42
+align = 8
+outline = 4
+effect = "none"
+source_style = "Uncaptioned practice instruction over inset comment window; upper black margin avoids moving avatar and labels."
+source_boxes = [[855,1020,1060,1065]]
+evidence = ["frames/style-a-triplets/contact-013.jpg"]
+timing_status = "audio-only"
+
+[[events]]
+id = "a043"
+font_role = "round"
+fontsize = 64
+x = 960
+y = 42
+align = 8
+outline = 4
+effect = "none"
+source_style = "Uncaptioned practice with repeated facial pose changes; unknown words remain small review text in top margin."
+source_boxes = [[855,1020,1060,1065]]
+evidence = ["frames/style-a-triplets/contact-014.jpg"]
+timing_status = "audio-only"
+limitations = "Unknown repeated utterance remains unresolved, not stylized as a known lyric."
+
+[[events]]
+id = "a044"
+font_role = "round"
+fontsize = 64
+x = 960
+y = 42
+align = 8
+outline = 4
+effect = "none"
+source_style = "Practice scene switches to dark YouTube chat and smaller avatar. Spoken reaction has no source caption; same unobstructed upper black strip."
+source_boxes = [[855,1020,1060,1065]]
+evidence = ["frames/style-a-triplets/contact-014.jpg"]
+timing_status = "audio-only"
+
+[[events]]
+id = "a045"
+font_role = "round"
+fontsize = 64
+x = 960
+y = 42
+align = 8
+outline = 4
+effect = "none"
+source_style = "Return to light comment-window practice; uncaptioned singing fragment. Plain reading line in upper margin, no invented karaoke reveal."
+source_boxes = [[855,1020,1060,1065]]
+evidence = ["frames/style-a-triplets/contact-014.jpg"]
+timing_status = "audio-only"
+
+[[events]]
+id = "a046"
+font_role = "round"
+fontsize = 64
+x = 960
+y = 42
+align = 8
+outline = 4
+effect = "none"
+source_style = "Uncaptioned possible lyric, same light practice inset. Plain top translation retains uncertainty marker."
+source_boxes = [[855,1020,1060,1065]]
+evidence = ["frames/style-a-triplets/contact-015.jpg"]
+timing_status = "audio-only"
+limitations = "I need you remains a disputed ASR reading, not a confirmed song identification."
+
+[[events]]
+id = "a047"
+font_role = "round"
+fontsize = 64
+x = 960
+y = 42
+align = 8
+outline = 4
+effect = "none"
+source_style = "Unknown lyric over animated practice face, no burned-in lyric. Upper-margin placeholder, static."
+source_boxes = [[855,1020,1060,1065]]
+evidence = ["frames/style-a-triplets/contact-015.jpg"]
+timing_status = "audio-only"
+limitations = "Unknown lyric not replaced with familiar song text."
+
+[[events]]
+id = "a048"
+font_role = "round"
+fontsize = 66
+x = 960
+y = 42
+align = 8
+outline = 4
+effect = "none"
+source_style = "Narrator resumes over practice; 100.733 cuts to huge central serif aside. Speech stays at top so the independent aside is not overwritten."
+source_boxes = [[25,405,1890,650],[855,1020,1060,1065]]
+evidence = ["frames/style-a-triplets/contact-015.jpg","frames/supplemental-a-cuts/sheet-003.jpg"]
+timing_status = "audio-only"
+
+[[events]]
+id = "a049"
+font_role = "round"
+fontsize = 56
+x = 960
+y = 855
+align = 2
+outline = 3.5
+line_advance = 60
+effect = "none"
+source_style = "Two-line rounded narration on checkerboard. Smaller Chinese lines sit below the mouth and above the two Japanese lines, with compact line spacing."
+source_boxes = [[465,870,1460,1045]]
+evidence = ["frames/style-a-triplets/contact-016.jpg","frames/proof-a-boundaries/sheet-007.jpg"]
+timing_status = "frame-confirmed"
+
+[[events]]
+id = "a050"
+font_role = "round"
+fontsize = 96
+x = 960
+y = 935
+align = 2
+outline = 5
+effect = "none"
+source_style = "Rounded one-line optimistic thought; static bottom over medium bust. Chinese close above source."
+source_boxes = [[475,960,1430,1040]]
+evidence = ["frames/style-a-triplets/contact-016.jpg","frames/proof-a-boundaries/sheet-007.jpg"]
+timing_status = "frame-confirmed"
+
+[[events]]
+id = "a051"
+font_role = "round"
+fontsize = 96
+x = 960
+y = 935
+align = 2
+outline = 5
+effect = "none"
+source_style = "Rounded checklist phrase; persists across switch to gold sparkles at end. Chinese stays fixed with the existing caption, no sparkle animation added."
+source_boxes = [[335,960,1565,1040]]
+evidence = ["frames/style-a-triplets/contact-016.jpg","frames/proof-a-detail/sheet-002.jpg"]
+timing_status = "frame-confirmed"
+
+[[events]]
+id = "a052"
+font_role = "brush"
+fontsize = 106
+x = 960
+y = 865
+align = 2
+outline = 5
+effect = "none"
+source_style = "Slanted brush-like bold white phrase on gold sparkle background. Entire phrase cuts in; brush category and larger size retained."
+source_boxes = [[470,890,1445,1055]]
+evidence = ["frames/style-a-triplets/contact-017.jpg","frames/proof-a-detail/sheet-002.jpg"]
+timing_status = "frame-confirmed"
+
+[[events]]
+id = "a053"
+font_role = "sans_regular"
+fontsize = 100
+x = 960
+y = 865
+align = 2
+outline = 3
+effect = "none"
+source_style = "Slim clean sans スマートに against gold; deliberately lighter than preceding brush word. Chinese uses regular sans."
+source_boxes = [[470,900,1390,1050]]
+evidence = ["frames/style-a-triplets/contact-017.jpg","frames/proof-a-boundaries/sheet-008.jpg"]
+timing_status = "frame-confirmed"
+
+[[events]]
+id = "a054"
+font_role = "mincho"
+fontsize = 112
+x = 960
+y = 30
+align = 8
+outline = 4
+effect = "none"
+source_style = "Angular outlined serif genius declaration during extreme close-up; top Chinese preserves mouth just above source ink."
+source_boxes = [[400,870,1530,1065]]
+evidence = ["frames/style-a-triplets/contact-017.jpg","frames/proof-a-boundaries/sheet-008.jpg"]
+timing_status = "frame-confirmed"
+
+[[events]]
+id = "a055"
+font_role = "mincho"
+fontsize = 132
+x = 960
+y = 800
+align = 2
+outline = 5
+effect = "none"
+source_style = "Heaviest large serif perfection beat as camera backs out; Japanese stays through background return. Chinese enlarged above source at upper jacket."
+source_boxes = [[535,835,1365,1070]]
+evidence = ["frames/style-a-triplets/contact-018.jpg","frames/proof-a-detail/sheet-003.jpg"]
+timing_status = "frame-confirmed"
+
+[[events]]
+id = "a056"
+font_role = "round"
+fontsize = 96
+x = 960
+y = 935
+align = 2
+outline = 5
+effect = "none"
+source_style = "Ordinary rounded deflation after flashy sequence; no text animation. Chinese above the original bottom line."
+source_boxes = [[420,960,1510,1040]]
+evidence = ["frames/style-a-triplets/contact-018.jpg","frames/proof-a-detail/sheet-003.jpg"]
+timing_status = "frame-confirmed"
+
+[[events]]
+id = "a057"
+font_role = "mincho"
+fontsize = 96
+x = 960
+y = 935
+align = 2
+outline = 4
+effect = "none"
+source_style = "Serif quoted imagined audience reaction, slightly closer head than prior line. Chinese serif just above lower source."
+source_boxes = [[300,950,1610,1045]]
+evidence = ["frames/style-a-triplets/contact-018.jpg","frames/proof-a-boundaries/sheet-008.jpg"]
+timing_status = "frame-confirmed"
+
+[[events]]
+id = "a058"
+font_role = "mincho"
+fontsize = 96
+x = 960
+y = 860
+align = 2
+outline = 4
+effect = "none"
+source_style = "Serif wishful sentence over pink glitter, larger lower lettering. Chinese above original and below face."
+source_boxes = [[180,900,1735,1045]]
+evidence = ["frames/style-a-triplets/contact-019.jpg","frames/proof-a-boundaries/sheet-008.jpg"]
+timing_status = "frame-confirmed"
+
+[[events]]
+id = "a059"
+font_role = "round"
+fontsize = 96
+x = 960
+y = 935
+align = 2
+outline = 5
+effect = "none"
+source_style = "Small rounded narration under enormous 恥 covering face on black. Chinese lower line stays subordinate; shame aside handled separately."
+source_boxes = [[480,960,1450,1040],[710,245,1220,810]]
+evidence = ["frames/style-a-triplets/contact-019.jpg","frames/supplemental-a-cuts/sheet-004.jpg"]
+timing_status = "frame-confirmed"
+
+[[events]]
+id = "a060"
+font_role = "round"
+fontsize = 96
+x = 960
+y = 905
+align = 2
+outline = 5
+effect = "none"
+source_style = "Sharp however beat, large rounded lower word with close face. Chinese is centered below the mouth and above the Japanese caption."
+source_boxes = [[675,915,1230,1055]]
+evidence = ["frames/style-a-triplets/contact-019.jpg","frames/proof-a-boundaries/sheet-008.jpg"]
+timing_status = "frame-confirmed"
+
+[[events]]
+id = "a061"
+font_role = "round"
+fontsize = 96
+x = 960
+y = 935
+align = 2
+outline = 5
+effect = "none"
+source_style = "Rounded introduction to culprit; medium bust and ordinary single lower line."
+source_boxes = [[585,960,1350,1040]]
+evidence = ["frames/style-a-triplets/contact-020.jpg","frames/proof-a-boundaries/sheet-008.jpg"]
+timing_status = "frame-confirmed"
+
+[[events]]
+id = "a062"
+font_role = "fracture"
+fontsize = 94
+x = 960
+y = 45
+align = 8
+outline = 3
+effect = "none"
+source_style = "Static one-second thumbnail on black with fractured serif description beneath. Chinese fractured heading in empty space above thumbnail."
+source_boxes = [[375,235,1545,880],[195,930,1740,1055]]
+evidence = ["frames/style-a-triplets/contact-020.jpg","frames/proof-a-boundaries/sheet-009.jpg"]
+timing_status = "frame-confirmed"
+limitations = "Thumbnail title/date and 0:01 stay visible. Derived texture is a category approximation."
+
+[[events]]
+id = "a063"
+font_role = "round"
+fontsize = 96
+x = 960
+y = 935
+align = 2
+outline = 5
+effect = "none"
+source_style = "Back to ordinary rounded explanatory sentence over checkerboard; no source movement of caption."
+source_boxes = [[300,960,1630,1040]]
+evidence = ["frames/style-a-triplets/contact-020.jpg","frames/proof-a-boundaries/sheet-009.jpg"]
+timing_status = "frame-confirmed"
+
+[[events]]
+id = "a064"
+font_role = "round"
+fontsize = 64
+x = 960
+y = 35
+align = 8
+outline = 5
+line_advance = 72
+effect = "none"
+source_style = "Two ordinary source lines explain unlisted stream. Two Chinese lines at top avoid creating four lines across the mouth."
+source_boxes = [[285,870,1630,1045]]
+evidence = ["frames/style-a-triplets/contact-021.jpg","frames/proof-a-boundaries/sheet-009.jpg"]
+timing_status = "frame-confirmed"
+
+[[events]]
+id = "a065"
+font_role = "mincho"
+fontsize = 96
+x = 960
+y = 885
+align = 2
+outline = 4
+effect = "none"
+source_style = "Long white outlined serif dismissal, somewhat enlarged lower text. Chinese shorter serif line above source over jacket."
+source_boxes = [[100,925,1810,1045]]
+evidence = ["frames/style-a-triplets/contact-021.jpg","frames/proof-a-boundaries/sheet-009.jpg"]
+timing_status = "frame-confirmed"
+
+[[events]]
+id = "a066"
+font_role = "mincho"
+fontsize = 88
+x = 960
+y = 845
+align = 2
+outline = 4
+effect = "none"
+source_style = "Large serif self-reflection under small sarcastic face-level annotation. Chinese in neck gap between annotation and source baseline."
+source_boxes = [[65,880,1850,1060],[455,455,1470,600]]
+evidence = ["frames/style-a-triplets/contact-021.jpg","frames/supplemental-a-cuts/sheet-005.jpg"]
+timing_status = "frame-confirmed"
+
+[[events]]
+id = "a067"
+font_role = "sans_regular"
+text_runs = [{length = 3, font_role = "sans_regular"}, {length = 4, font_role = "sans"}, {length = 1, font_role = "sans_regular"}]
+fontsize = 110
+x = 960
+y = 830
+align = 2
+outline = 4
+effect = "none"
+source_style = "Large sans announcement with mixed weights: source そして is regular, 配信時間 is bold, and the exclamation mark is narrow. Chinese matches this contrast with regular 然后 and punctuation, bold 直播时间, and white fill with a black outline."
+source_boxes = [[120,865,1710,1065]]
+evidence = ["frames/style-a-triplets/contact-022.jpg","frames/proof-a-boundaries/sheet-010.jpg"]
+timing_status = "frame-confirmed"
+
+[[events]]
+id = "a068"
+font_role = "round"
+fontsize = 108
+x = 960
+y = 35
+align = 8
+outline = 6
+effect = "none"
+source_style = "Large rounded arrival beat over sudden close-up. Chinese top avoids lower mouth and original."
+source_boxes = [[565,910,1310,1050]]
+evidence = ["frames/style-a-triplets/contact-022.jpg","frames/proof-a-boundaries/sheet-010.jpg"]
+timing_status = "frame-confirmed"
+
+[[events]]
+id = "a069"
+font_role = "round"
+fontsize = 68
+x = 960
+y = 35
+align = 8
+outline = 5
+max_width = 1420
+effect = "none"
+source_style = "OBS controls dominate; small avatar lower right. Repeated rounded phrase is a complete static bottom line. Chinese occupies upper black margin to preserve controls."
+source_boxes = [[265,960,1660,1040],[340,220,1680,935]]
+evidence = ["frames/style-a-triplets/contact-022.jpg","frames/proof-a-boundaries/sheet-010.jpg"]
+timing_status = "frame-confirmed"
+limitations = "Upper placement avoids the 配信開始 button, exit controls and lower-right face."
+
+[[events]]
+id = "a070"
+font_role = "round"
+fontsize = 72
+x = 960
+y = 35
+align = 8
+outline = 5
+effect = "none"
+source_style = "OBS controls zoom full-screen; little rounded click sound at bottom. Chinese top in empty panel header, leaving button labels visible."
+source_boxes = [[775,960,1145,1040],[650,500,1920,1080]]
+evidence = ["frames/style-a-triplets/contact-023.jpg","frames/proof-a-boundaries/sheet-010.jpg"]
+timing_status = "frame-confirmed"
+
+[[events]]
+id = "a071"
+font_role = "round"
+fontsize = 74
+x = 960
+y = 35
+align = 8
+outline = 5
+effect = "none"
+source_style = "Tiny rounded surprise after pause, OBS returns to inset with avatar right. Chinese top black margin retains 0.366-second flash."
+source_boxes = [[845,960,1060,1040]]
+evidence = ["frames/style-a-triplets/contact-023.jpg","frames/proof-a-detail/sheet-004.jpg"]
+timing_status = "frame-confirmed"
+
+[[events]]
+id = "a072"
+font_role = "round"
+fontsize = 72
+x = 960
+y = 35
+align = 8
+outline = 5
+effect = "none"
+source_style = "Rounded lower observation over inset controls; Chinese upper black strip keeps OBS explanation visible."
+source_boxes = [[735,960,1190,1040]]
+evidence = ["frames/style-a-triplets/contact-023.jpg","frames/proof-a-boundaries/sheet-011.jpg"]
+timing_status = "frame-confirmed"
+
+[[events]]
+id = "a073"
+font_role = "round"
+fontsize = 76
+x = 960
+y = 35
+align = 8
+outline = 5
+effect = "none"
+source_style = "Second small rounded click as controls zoom full-screen again. Chinese same header position as first click, no pop effect."
+source_boxes = [[870,960,1040,1040],[650,500,1920,1080]]
+evidence = ["frames/style-a-triplets/contact-024.jpg","frames/proof-a-boundaries/sheet-011.jpg"]
+timing_status = "frame-confirmed"
+
+[[events]]
+id = "a074"
+font_role = "mincho"
+fontsize = 112
+x = 960
+y = 35
+align = 8
+outline = 4
+effect = "none"
+source_style = "Foreground bust replaces small avatar; large serif accusation along bottom. Chinese top in black margin preserves smile and original."
+source_boxes = [[530,880,1395,1050]]
+evidence = ["frames/style-a-triplets/contact-024.jpg","frames/proof-a-boundaries/sheet-011.jpg"]
+timing_status = "frame-confirmed"
+
+[[events]]
+id = "a075"
+font_role = "fracture"
+fontsize = 132
+x = 960
+y = 30
+align = 8
+outline = 4
+effect = "none"
+source_style = "Damaged serif giant 大元凶 at bottom with larger face. Chinese fracture top repeats severity without covering source glyphs."
+source_boxes = [[455,860,1390,1075]]
+evidence = ["frames/style-a-triplets/contact-024.jpg","frames/proof-a-boundaries/sheet-011.jpg"]
+timing_status = "frame-confirmed"
+limitations = "Category-level fractured serif approximation; Chinese can overlap top hair, not eyes or mouth."
+
+[[events]]
+id = "a076"
+font_role = "mincho"
+fontsize = 86
+x = 960
+y = 35
+align = 8
+outline = 4
+effect = "none"
+source_style = "Finger illustration rises and tilts over dim OBS; source serif lower line remains fixed. Chinese at top leaves fingertip and cuff visible."
+source_boxes = [[490,935,1440,1055]]
+evidence = ["frames/style-a-triplets/contact-025.jpg","frames/proof-a-boundaries/sheet-011.jpg"]
+timing_status = "frame-confirmed"
+limitations = "Motion belongs to hand graphic, not caption; Chinese remains still."
+
+[[events]]
+id = "a077"
+font_role = "round"
+fontsize = 68
+x = 880
+y = 35
+align = 8
+outline = 5
+effect = "none"
+source_style = "Inset OBS with small finger and avatar lower right. Rounded source line bottom; upper black margin keeps controls and face clear."
+source_boxes = [[450,960,1510,1040]]
+evidence = ["frames/style-a-triplets/contact-025.jpg","frames/proof-a-boundaries/sheet-011.jpg"]
+timing_status = "frame-confirmed"
+
+[[events]]
+id = "a078"
+font_role = "round"
+fontsize = 70
+x = 880
+y = 35
+align = 8
+outline = 5
+effect = "none"
+source_style = "One-second thumbnail replaces controls on black, avatar remains right. Chinese at upper edge gives screenshot and arrow sequence space."
+source_boxes = [[240,960,1700,1040],[550,320,1370,765]]
+evidence = ["frames/style-a-triplets/contact-025.jpg","frames/proof-a-boundaries/sheet-011.jpg"]
+timing_status = "frame-confirmed"
+
+[[events]]
+id = "a079"
+font_role = "round"
+fontsize = 96
+x = 960
+y = 935
+align = 2
+outline = 5
+effect = "none"
+source_style = "Full-size speaker with finger on left; ordinary rounded lower caption. Chinese above source and to right of visible fingertip area."
+source_boxes = [[335,960,1590,1040]]
+evidence = ["frames/style-a-triplets/contact-026.jpg","frames/proof-a-boundaries/sheet-012.jpg"]
+timing_status = "frame-confirmed"
+
+[[events]]
+id = "a080"
+font_role = "round"
+fontsize = 96
+x = 960
+y = 935
+align = 2
+outline = 5
+effect = "none"
+source_style = "Black background returns with smaller bust and ordinary rounded phrase; Chinese near source over jacket."
+source_boxes = [[625,960,1300,1040]]
+evidence = ["frames/style-a-triplets/contact-026.jpg","frames/proof-a-boundaries/sheet-012.jpg"]
+timing_status = "frame-confirmed"
+
+[[events]]
+id = "a081"
+font_role = "mincho"
+fontsize = 86
+x = 960
+y = 35
+align = 8
+outline = 4
+effect = "none"
+source_style = "Black close-up and thin serif bottom confession; upper Chinese avoids the long source line and smiling mouth."
+source_boxes = [[240,935,1680,1055]]
+evidence = ["frames/style-a-triplets/contact-026.jpg"]
+timing_status = "frame-confirmed"
+
+[[events]]
+id = "a082"
+font_role = "mincho"
+fontsize = 80
+x = 960
+y = 35
+align = 8
+outline = 4
+effect = "none"
+source_style = "Black medium close-up; serif lower sentence. Chinese at top leaves original baseline and mouth visible."
+source_boxes = [[235,935,1685,1055]]
+evidence = ["frames/style-a-triplets/contact-027.jpg"]
+timing_status = "frame-confirmed"
+
+[[events]]
+id = "a083"
+font_role = "sans"
+fontsize = 96
+x = 960
+y = 935
+align = 2
+outline = 5
+effect = "none"
+source_style = "Bold white sans lettering with a thick black outline and rounded outer edges, rather than a thin regular face. Chinese matches the weight and outline category above the original; caption remains static as the bust shrinks."
+source_boxes = [[240,960,1670,1040]]
+evidence = ["frames/style-a-triplets/contact-027.jpg"]
+timing_status = "frame-confirmed"
+
+[[events]]
+id = "a084"
+font_role = "sans_regular"
+fontsize = 96
+x = 960
+y = 935
+align = 2
+outline = 3
+effect = "none"
+source_style = "Thin sans lower line while galaxy begins replacing checkerboard; text itself remains static."
+source_boxes = [[280,960,1630,1040]]
+evidence = ["frames/style-a-triplets/contact-027.jpg"]
+timing_status = "frame-confirmed"
+
+[[events]]
+id = "a085"
+font_role = "sans_regular"
+fontsize = 96
+x = 960
+y = 935
+align = 2
+outline = 3
+effect = "none"
+source_style = "Thin outlined sans lower phrase over gradual galaxy fade; Chinese occupies clear band above original."
+source_boxes = [[380,960,1545,1040]]
+evidence = ["frames/style-a-triplets/contact-028.jpg"]
+timing_status = "frame-confirmed"
+
+[[events]]
+id = "a086"
+font_role = "sans_regular"
+fontsize = 96
+x = 960
+y = 935
+align = 2
+outline = 3
+effect = "none"
+source_style = "Shrinking central bust and galaxy transition; narrow sans source caption remains at lower edge."
+source_boxes = [[235,960,1680,1040]]
+evidence = ["frames/style-a-triplets/contact-028.jpg"]
+timing_status = "frame-confirmed"
+
+[[events]]
+id = "a087"
+font_role = "sans_regular"
+fontsize = 96
+x = 960
+y = 935
+align = 2
+outline = 3
+effect = "none"
+source_style = "Galaxy nearly opaque with small bust; thin sans line below, no caption animation observed."
+source_boxes = [[235,960,1680,1040]]
+evidence = ["frames/style-a-triplets/contact-028.jpg"]
+timing_status = "frame-confirmed"
+
+[[events]]
+id = "a088"
+font_role = "sans_regular"
+fontsize = 96
+x = 960
+y = 935
+align = 2
+outline = 3
+effect = "none"
+source_style = "Full galaxy with small central bust and thin sans question at bottom. Chinese close above Japanese."
+source_boxes = [[470,960,1450,1040]]
+evidence = ["frames/style-a-triplets/contact-029.jpg"]
+timing_status = "frame-confirmed"
+
+[[events]]
+id = "a089"
+font_role = "round"
+fontsize = 64
+x = 960
+y = 35
+align = 8
+outline = 5
+effect = "none"
+source_style = "Checkerboard and large bust return abruptly; source has two heavy rounded lower lines. Upper Chinese preserves both lines and expression."
+source_boxes = [[435,860,1480,1045]]
+evidence = ["frames/style-a-triplets/contact-029.jpg"]
+timing_status = "frame-confirmed"
+
+[[events]]
+id = "a090"
+font_role = "round"
+fontsize = 72
+x = 960
+y = 35
+align = 8
+outline = 5
+effect = "none"
+source_style = "Close face with tightly shut eyes; ordinary rounded lower phrase. Top placement leaves the expression unobstructed."
+source_boxes = [[620,960,1300,1040]]
+evidence = ["frames/style-a-triplets/contact-029.jpg"]
+timing_status = "frame-confirmed"
+
+[[events]]
+id = "a091"
+font_role = "round"
+fontsize = 64
+x = 960
+y = 35
+align = 8
+outline = 5
+effect = "none"
+source_style = "Two lower rounded lines persist while thumbnail grows into title banner and giant aside. Chinese occupies clear top band across all three states."
+source_boxes = [[440,870,1470,1040],[240,250,1700,600],[400,650,1540,900]]
+evidence = ["frames/style-a-triplets/contact-030.jpg"]
+timing_status = "frame-confirmed"
+limitations = "Source graphic zoom remains in the video; fixed translation avoids crossing the source title and new aside."
+
+[[events]]
+id = "a092"
+font_role = "round"
+fontsize = 96
+x = 960
+y = 935
+align = 2
+outline = 5
+effect = "none"
+source_style = "OBS returns behind medium bust, short rounded interjection at bottom. Chinese immediately above Japanese over jacket."
+source_boxes = [[810,960,1110,1040]]
+evidence = ["frames/style-a-triplets/contact-030.jpg"]
+timing_status = "frame-confirmed"
+
+[[events]]
+id = "a093"
+font_role = "round"
+fontsize = 96
+x = 960
+y = 935
+align = 2
+outline = 5
+effect = "none"
+source_style = "Checkerboard medium close-up; rounded sentence at bottom. Static Chinese uses jacket band above original."
+source_boxes = [[475,960,1450,1040]]
+evidence = ["frames/style-a-triplets/contact-030.jpg"]
+timing_status = "frame-confirmed"
+
+[[events]]
+id = "a094"
+font_role = "mincho"
+fontsize = 96
+x = 960
+y = 895
+align = 2
+outline = 3
+effect = "none"
+source_style = "Black medium bust with serif lower sentence; Chinese keeps same quiet serif category above source."
+source_boxes = [[260,925,1660,1050]]
+evidence = ["frames/style-a-triplets/contact-031.jpg"]
+timing_status = "frame-confirmed"
+
+[[events]]
+id = "a095"
+font_role = "mincho"
+fontsize = 96
+x = 960
+y = 895
+align = 2
+outline = 3
+effect = "none"
+source_style = "Black close-up and long serif line; smaller face-level aside enters late. Main Chinese below mouth and above original; aside translation is separately top-aligned."
+source_boxes = [[120,930,1790,1050],[650,560,1270,650]]
+evidence = ["frames/style-a-triplets/contact-031.jpg"]
+timing_status = "frame-confirmed"
+
+[[events]]
+id = "a096"
+font_role = "round"
+fontsize = 64
+x = 960
+y = 780
+align = 2
+outline = 4
+effect = "none"
+source_style = "Live-stream speech without original dialogue lettering. Chinese sits inside the stream window, below the face and above the lower-right hashtag panel; the outer no-cut note remains separate."
+source_boxes = [[190,210,490,310],[1110,800,1730,950],[610,1010,1310,1060]]
+evidence = ["frames/style-a-triplets/contact-031.jpg"]
+timing_status = "audio-only"
+max_width = 1400
+
+[[events]]
+id = "a097"
+font_role = "round"
+fontsize = 64
+x = 960
+y = 780
+align = 2
+outline = 4
+effect = "none"
+source_style = "Live-stream speech without original dialogue lettering. Chinese sits inside the stream window, below the face and above the lower-right hashtag panel; the outer no-cut note remains separate."
+source_boxes = [[190,210,490,310],[1110,800,1730,950],[610,1010,1310,1060]]
+evidence = ["frames/style-a-triplets/contact-032.jpg"]
+timing_status = "audio-only"
+max_width = 1400
+
+[[events]]
+id = "a098"
+font_role = "round"
+fontsize = 64
+x = 960
+y = 780
+align = 2
+outline = 4
+effect = "none"
+source_style = "Live-stream speech without original dialogue lettering. Chinese sits inside the stream window, below the face and above the lower-right hashtag panel; the outer no-cut note remains separate."
+source_boxes = [[190,210,490,310],[1110,800,1730,950],[610,1010,1310,1060]]
+evidence = ["frames/style-a-triplets/contact-032.jpg"]
+timing_status = "audio-only"
+max_width = 1400
+
+[[events]]
+id = "a099"
+font_role = "round"
+fontsize = 64
+x = 960
+y = 780
+align = 2
+outline = 4
+effect = "none"
+source_style = "Live-stream speech without original dialogue lettering. Chinese sits inside the stream window, below the face and above the lower-right hashtag panel; the outer no-cut note remains separate."
+source_boxes = [[190,210,490,310],[1110,800,1730,950],[610,1010,1310,1060]]
+evidence = ["frames/style-a-triplets/contact-032.jpg"]
+timing_status = "audio-only"
+max_width = 1400
+
+[[events]]
+id = "a100"
+font_role = "round"
+fontsize = 64
+x = 960
+y = 780
+align = 2
+outline = 4
+effect = "none"
+source_style = "Live-stream speech without original dialogue lettering. Chinese sits inside the stream window, below the face and above the lower-right hashtag panel; the outer no-cut note remains separate."
+source_boxes = [[190,210,490,310],[1110,800,1730,950],[610,1010,1310,1060]]
+evidence = ["frames/style-a-triplets/contact-033.jpg"]
+timing_status = "audio-only"
+max_width = 1400
+
+[[events]]
+id = "a101"
+font_role = "round"
+fontsize = 64
+x = 960
+y = 780
+align = 2
+outline = 4
+effect = "none"
+source_style = "Live-stream speech without original dialogue lettering. Chinese sits inside the stream window, below the face and above the lower-right hashtag panel; the outer no-cut note remains separate."
+source_boxes = [[190,210,490,310],[1110,800,1730,950],[610,1010,1310,1060]]
+evidence = ["frames/style-a-triplets/contact-033.jpg"]
+timing_status = "audio-only"
+max_width = 1400
+
+[[events]]
+id = "a102"
+font_role = "round"
+fontsize = 64
+x = 960
+y = 780
+align = 2
+outline = 4
+effect = "none"
+source_style = "Live-stream speech without original dialogue lettering. Chinese sits inside the stream window, below the face and above the lower-right hashtag panel; the outer no-cut note remains separate."
+source_boxes = [[190,210,490,310],[1110,800,1730,950],[610,1010,1310,1060]]
+evidence = ["frames/style-a-triplets/contact-033.jpg"]
+timing_status = "audio-only"
+max_width = 1400
+
+[[events]]
+id = "a103"
+font_role = "round"
+fontsize = 64
+x = 960
+y = 780
+align = 2
+outline = 4
+effect = "none"
+source_style = "Live-stream speech without original dialogue lettering. Chinese sits inside the stream window, below the face and above the lower-right hashtag panel; the outer no-cut note remains separate."
+source_boxes = [[190,210,490,310],[1110,800,1730,950],[610,1010,1310,1060]]
+evidence = ["frames/style-a-triplets/contact-034.jpg"]
+timing_status = "audio-only"
+max_width = 1400
+
+[[events]]
+id = "a104"
+font_role = "round"
+fontsize = 64
+x = 960
+y = 780
+align = 2
+outline = 4
+effect = "none"
+source_style = "Live-stream speech without original dialogue lettering. Chinese sits inside the stream window, below the face and above the lower-right hashtag panel; the outer no-cut note remains separate."
+source_boxes = [[190,210,490,310],[1110,800,1730,950],[610,1010,1310,1060]]
+evidence = ["frames/style-a-triplets/contact-034.jpg"]
+timing_status = "audio-only"
+max_width = 1400
+
+[[events]]
+id = "a105"
+font_role = "round"
+fontsize = 64
+x = 960
+y = 780
+align = 2
+outline = 4
+effect = "none"
+source_style = "Live-stream speech without original dialogue lettering. Chinese sits inside the stream window, below the face and above the lower-right hashtag panel; the outer no-cut note remains separate."
+source_boxes = [[190,210,490,310],[1110,800,1730,950],[610,1010,1310,1060]]
+evidence = ["frames/style-a-triplets/contact-034.jpg"]
+timing_status = "audio-only"
+max_width = 1400
+
+[[events]]
+id = "a106"
+font_role = "round"
+fontsize = 64
+x = 960
+y = 780
+align = 2
+outline = 4
+effect = "none"
+source_style = "Live-stream speech without original dialogue lettering. Chinese sits inside the stream window, below the face and above the lower-right hashtag panel; the outer no-cut note remains separate."
+source_boxes = [[190,210,490,310],[1110,800,1730,950],[610,1010,1310,1060]]
+evidence = ["frames/style-a-triplets/contact-035.jpg"]
+timing_status = "audio-only"
+max_width = 1400
+
+[[events]]
+id = "a107"
+font_role = "round"
+fontsize = 64
+x = 960
+y = 780
+align = 2
+outline = 4
+effect = "none"
+source_style = "Live-stream speech without original dialogue lettering. Chinese sits inside the stream window, below the face and above the lower-right hashtag panel; the outer no-cut note remains separate."
+source_boxes = [[190,210,490,310],[1110,800,1730,950],[610,1010,1310,1060]]
+evidence = ["frames/style-a-triplets/contact-035.jpg"]
+timing_status = "audio-only"
+max_width = 1400
+
+[[events]]
+id = "a108"
+font_role = "round"
+fontsize = 64
+x = 960
+y = 780
+align = 2
+outline = 4
+effect = "none"
+source_style = "Live-stream speech without original dialogue lettering. Chinese sits inside the stream window, below the face and above the lower-right hashtag panel; the outer no-cut note remains separate."
+source_boxes = [[190,210,490,310],[1110,800,1730,950],[610,1010,1310,1060]]
+evidence = ["frames/style-a-triplets/contact-035.jpg"]
+timing_status = "audio-only"
+max_width = 1400
+
+[[events]]
+id = "a109"
+font_role = "round"
+fontsize = 64
+x = 960
+y = 780
+align = 2
+outline = 4
+effect = "none"
+source_style = "Live-stream speech without original dialogue lettering. Chinese sits inside the stream window, below the face and above the lower-right hashtag panel; the outer no-cut note remains separate."
+source_boxes = [[190,210,490,310],[1110,800,1730,950],[610,1010,1310,1060]]
+evidence = ["frames/style-a-triplets/contact-036.jpg"]
+timing_status = "audio-only"
+max_width = 1400
+
+[[events]]
+id = "a110"
+font_role = "round"
+fontsize = 64
+x = 960
+y = 780
+align = 2
+outline = 4
+effect = "none"
+source_style = "Live-stream speech without original dialogue lettering. Chinese sits inside the stream window, below the face and above the lower-right hashtag panel; the outer no-cut note remains separate."
+source_boxes = [[190,210,490,310],[1110,800,1730,950],[610,1010,1310,1060]]
+evidence = ["frames/style-a-triplets/contact-036.jpg"]
+timing_status = "audio-only"
+max_width = 1400
+
+[[events]]
+id = "a111"
+font_role = "round"
+fontsize = 64
+x = 960
+y = 780
+align = 2
+outline = 4
+effect = "none"
+source_style = "Live-stream speech without original dialogue lettering. Chinese sits inside the stream window, below the face and above the lower-right hashtag panel; the outer no-cut note remains separate."
+source_boxes = [[190,210,490,310],[1110,800,1730,950],[610,1010,1310,1060]]
+evidence = ["frames/style-a-triplets/contact-036.jpg"]
+timing_status = "audio-only"
+max_width = 1400
+
+[[events]]
+id = "a112"
+font_role = "round"
+fontsize = 64
+x = 960
+y = 780
+align = 2
+outline = 4
+effect = "none"
+source_style = "Live-stream speech without original dialogue lettering. Chinese sits inside the stream window, below the face and above the lower-right hashtag panel; the outer no-cut note remains separate."
+source_boxes = [[190,210,490,310],[1110,800,1730,950],[610,1010,1310,1060]]
+evidence = ["frames/style-a-triplets/contact-037.jpg"]
+timing_status = "audio-only"
+max_width = 1400
+
+[[events]]
+id = "a113"
+font_role = "round"
+fontsize = 64
+x = 960
+y = 780
+align = 2
+outline = 4
+effect = "none"
+source_style = "Live-stream speech without original dialogue lettering. Chinese sits inside the stream window, below the face and above the lower-right hashtag panel; the outer no-cut note remains separate."
+source_boxes = [[190,210,490,310],[1110,800,1730,950],[610,1010,1310,1060]]
+evidence = ["frames/style-a-triplets/contact-037.jpg"]
+timing_status = "audio-only"
+max_width = 1400
+
+[[events]]
+id = "a114"
+font_role = "round"
+fontsize = 64
+x = 960
+y = 780
+align = 2
+outline = 4
+effect = "none"
+source_style = "Live-stream speech without original dialogue lettering. Chinese sits inside the stream window, below the face and above the lower-right hashtag panel; the outer no-cut note remains separate."
+source_boxes = [[190,210,490,310],[1110,800,1730,950],[610,1010,1310,1060]]
+evidence = ["frames/style-a-triplets/contact-037.jpg"]
+timing_status = "audio-only"
+max_width = 1400
+
+[[events]]
+id = "a115"
+font_role = "round"
+fontsize = 64
+x = 960
+y = 780
+align = 2
+outline = 4
+effect = "none"
+source_style = "Live-stream speech without original dialogue lettering. Chinese sits inside the stream window, below the face and above the lower-right hashtag panel; the outer no-cut note remains separate."
+source_boxes = [[190,210,490,310],[1110,800,1730,950],[610,1010,1310,1060]]
+evidence = ["frames/style-a-triplets/contact-038.jpg"]
+timing_status = "audio-only"
+max_width = 1400
+
+[[events]]
+id = "a116"
+font_role = "round"
+fontsize = 64
+x = 960
+y = 780
+align = 2
+outline = 4
+effect = "none"
+source_style = "Live-stream speech without original dialogue lettering. Chinese sits inside the stream window, below the face and above the lower-right hashtag panel; the outer no-cut note remains separate."
+source_boxes = [[190,210,490,310],[1110,800,1730,950],[610,1010,1310,1060]]
+evidence = ["frames/style-a-triplets/contact-038.jpg"]
+timing_status = "audio-only"
+max_width = 1400
+
+[[events]]
+id = "a117"
+font_role = "round"
+fontsize = 64
+x = 960
+y = 780
+align = 2
+outline = 4
+effect = "none"
+source_style = "Live-stream speech without original dialogue lettering. Chinese sits inside the stream window, below the face and above the lower-right hashtag panel; the outer no-cut note remains separate."
+source_boxes = [[190,210,490,310],[1110,800,1730,950],[610,1010,1310,1060]]
+evidence = ["frames/style-a-triplets/contact-038.jpg"]
+timing_status = "audio-only"
+max_width = 1400
+
+[[events]]
+id = "a118"
+font_role = "round"
+fontsize = 64
+x = 960
+y = 780
+align = 2
+outline = 4
+effect = "none"
+source_style = "Live-stream speech without original dialogue lettering. Chinese sits inside the stream window, below the face and above the lower-right hashtag panel; the outer no-cut note remains separate."
+source_boxes = [[190,210,490,310],[1110,800,1730,950],[610,1010,1310,1060]]
+evidence = ["frames/style-a-triplets/contact-039.jpg"]
+timing_status = "audio-only"
+max_width = 1400
+
+[[events]]
+id = "a119"
+font_role = "round"
+fontsize = 64
+x = 960
+y = 780
+align = 2
+outline = 4
+effect = "none"
+source_style = "Live-stream speech without original dialogue lettering. Chinese sits inside the stream window, below the face and above the lower-right hashtag panel; the outer no-cut note remains separate."
+source_boxes = [[190,210,490,310],[1110,800,1730,950],[610,1010,1310,1060]]
+evidence = ["frames/style-a-triplets/contact-039.jpg"]
+timing_status = "audio-only"
+
+# Supplemental translations; IDs refer to research/evidence/supplemental-a.toml.
+max_width = 1400
+[[events]]
+id = "a-s017"
+supplemental = true
+start = 30.400
+end = 32.267
+text_ja = "同時視聴者数\nライブ配信中"
+text_zh = "同时在线人数（直播期间）"
+font_role = "sans_regular"
+fontsize = 48
+x = 40
+y = 110
+align = 7
+outline = 2
+color = "111111"
+outline_color = "FFFFFF"
+effect = "none"
+source_style = "Analytics heading at upper left behind speaker. Translation above original heading; graph and exact values retained."
+source_boxes = [[35,150,345,285]]
+evidence = ["frames/supplemental-a-detail/sheet-006.jpg","frames/supplemental-a-cuts-extra/sheet-000.jpg"]
+timing_status = "frame-confirmed"
+
+[[events]]
+id = "a-s018"
+supplemental = true
+start = 30.400
+end = 32.267
+text_ja = "最大\n11,884"
+text_zh = "最高"
+font_role = "sans_regular"
+fontsize = 48
+x = 1530
+y = 300
+align = 8
+outline = 2
+color = "111111"
+outline_color = "FFFFFF"
+effect = "none"
+source_style = "Small maximum label under original 11,884. Chinese label below Japanese; original numeric value supplies the data without duplicate digits."
+source_boxes = [[1425,150,1660,280]]
+evidence = ["frames/supplemental-a-detail/sheet-006.jpg","frames/supplemental-a-cuts-extra/sheet-000.jpg"]
+timing_status = "frame-confirmed"
+
+[[events]]
+id = "a-s020"
+supplemental = true
+start = 46.767
+end = 48.367
+text_ja = "18万回視聴 9日前に配信済み\nどうなってはるー？"
+text_zh = "18万次观看 · 9天前直播 · 这是怎么了哈噜～？"
+font_role = "sans_regular"
+fontsize = 58
+x = 960
+y = 420
+align = 2
+outline = 0
+effect = "none"
+source_style = "Single black Chinese line inside the white card, above the source 18万 metadata row. Stops when the foreground aside obscures the card."
+source_boxes = [[360,395,1580,830]]
+evidence = ["frames/dialogue-midpoints-a/sheet-008.jpg","frames/supplemental-a-detail/sheet-001.jpg"]
+timing_status = "start-frame-confirmed-end-foreground-occlusion"
+limitations = "Card persists to49.400, but Chinese ends at48.367 to follow the foreground aside occluding its readable area."
+shadow = 0
+color = "111111"
+max_width = 1760
+
+[[events]]
+id = "a-s021"
+supplemental = true
+start = 48.367
+end = 49.400
+text_ja = "いつの話してる？"
+text_zh = "这都多久以前的事了？"
+font_role = "mincho"
+fontsize = 96
+x = 960
+y = 35
+align = 8
+outline = 3
+effect = "none"
+source_style = "Giant serif question over screenshot. Top Chinese gives distinct foreground punch, replacing translated metadata without covering source question."
+source_boxes = [[90,420,1850,680]]
+evidence = ["frames/supplemental-a-text/009/0001.jpg","frames/supplemental-a-detail/sheet-001.jpg"]
+timing_status = "frame-confirmed"
+
+[[events]]
+id = "a-s023"
+supplemental = true
+start = 68.867
+end = 100.733
+text_ja = "※練習風景"
+text_zh = "※练习画面"
+font_role = "sans"
+fontsize = 54
+x = 1090
+y = 982
+align = 7
+outline = 0
+effect = "none"
+source_style = "Small fixed bold white sans practice label in the lower black margin. Chinese matches its weight and lettering height, positioned immediately to the right on the same horizontal line."
+source_boxes = [[855,1020,1060,1065]]
+evidence = ["frames/supplemental-a-text/010/0001.jpg","frames/supplemental-a-cuts/sheet-003.jpg"]
+timing_status = "fully-readable-onset-end-frame-confirmed"
+limitations = "Partial original glyphs already exist beneath old caption from68.700. Chinese starts68.867 when label becomes fully readable."
+
+[[events]]
+id = "a-s024"
+supplemental = true
+start = 100.733
+end = 102.067
+text_ja = "呑気なもんですね"
+text_zh = "还真是悠哉啊"
+font_role = "mincho"
+fontsize = 112
+x = 960
+y = 790
+align = 2
+outline = 3
+effect = "none"
+source_style = "Huge centered serif commentary intentionally covers practice avatar; Chinese mirrors its weight directly beneath original. Main audio stays top."
+source_boxes = [[25,405,1890,650]]
+allow_face_overlap = true
+evidence = ["frames/supplemental-a-text/011/0001.jpg","frames/style-a-triplets/contact-015.jpg"]
+timing_status = "frame-confirmed"
+limitations = "Intentional commentary-layer face overlap, matching original giant text; Chinese does not cover source glyphs."
+
+[[events]]
+id = "a-s025"
+supplemental = true
+start = 118.700
+end = 120.767
+text_ja = "恥"
+text_zh = "丢脸"
+font_role = "mincho"
+fontsize = 150
+x = 960
+y = 20
+align = 8
+outline = 3
+effect = "none"
+source_style = "Single giant serif 恥 on black over face; translated two-character judgment is centered above it at the top of the frame."
+source_boxes = [[710,245,1220,810]]
+evidence = ["frames/supplemental-a-text/012/0001.jpg","frames/style-a-triplets/contact-019.jpg"]
+timing_status = "frame-confirmed"
+
+[[events]]
+id = "a-s027"
+supplemental = true
+start = 133.833
+end = 135.833
+text_ja = "詰めの甘さに定評"
+text_zh = "细节掉链子是出了名的"
+font_role = "round"
+fontsize = 64
+x = 960
+y = 35
+align = 8
+outline = 4
+effect = "none"
+source_style = "White outlined aside across face-level center. Top Chinese preserves original aside and concurrent main serif sentence below."
+source_boxes = [[455,455,1470,600]]
+evidence = ["frames/supplemental-a-text/013/0001.jpg","frames/style-a-triplets/contact-021.jpg","frames/style-a-triplets/contact-022.jpg"]
+timing_status = "frame-confirmed"
+
+[[events]]
+id = "a-s029"
+supplemental = true
+start = 184.000
+end = 186.500
+text_ja = "してはる初配信2"
+text_zh = "してはる首次直播2"
+font_role = "sans"
+fontsize = 72
+x = 960
+y = 330
+align = 2
+outline = 0
+effect = "none"
+source_style = "Black bold sans title translation inside the upper whitespace of the white banner; original Japanese title and numeral 2 remain visible below."
+source_boxes = [[240,250,1700,600]]
+evidence = ["frames/supplemental-a-text/014/0001.jpg","frames/supplemental-a-detail/sheet-002.jpg"]
+timing_status = "frame-confirmed"
+color = "111111"
+
+[[events]]
+id = "a-s030"
+supplemental = true
+start = 184.033
+end = 186.500
+text_ja = "にしても"
+text_zh = "话说回来"
+font_role = "brush"
+fontsize = 72
+x = 960
+y = 1080
+align = 2
+max_width = 1200
+outline = 4
+effect = "fade"
+in_ms = 267
+out_ms = 0
+source_style = "Large white brush-like aside with a heavy black border fades beneath the title banner. Chinese uses brush lettering at bottom center below the original speech caption."
+source_boxes = [[400,650,1540,900],[240,250,1700,600]]
+evidence = ["frames/supplemental-a-text/014/0001.jpg","frames/supplemental-a-detail/sheet-002.jpg"]
+timing_status = "start-fade-first-visible-end-frame-confirmed"
+limitations = "Chinese reduced to fit the bottom whitespace beneath the original caption. Fade duration approximates observed onset to fully visible."
+
+[[events]]
+id = "a-s031"
+supplemental = true
+start = 192.833
+end = 194.100
+text_ja = "流すのは私だけか…"
+text_zh = "流血泪的只有我吧…"
+font_role = "round"
+fontsize = 60
+x = 960
+y = 35
+align = 8
+outline = 4
+effect = "none"
+source_style = "Small rounded face-level aside over black close-up. Upper Chinese avoids original eyes-level text and main lower serif line."
+source_boxes = [[650,560,1270,650]]
+evidence = ["frames/supplemental-a-text/015/0001.jpg","frames/supplemental-a-detail/sheet-003.jpg"]
+timing_status = "frame-confirmed"
+
+[[events]]
+id = "a-s032"
+supplemental = true
+start = 194.100
+end = 196.367
+text_ja = "始まるよ"
+text_zh = "要开始啦"
+font_role = "round"
+fontsize = 80
+x = 960
+y = 335
+align = 2
+outline = 3
+color = "555555"
+outline_color = "FFFFFF"
+effect = "fade"
+in_ms = 0
+out_ms = 434
+source_style = "Gray rounded holding-card label above central play icon. Chinese above source phrase, fading out with original crossfade."
+source_boxes = [[750,365,1170,465]]
+evidence = ["frames/supplemental-a-text/016/0001.jpg","frames/supplemental-a-detail/sheet-004.jpg","frames/supplemental-a-final/sheet-001.jpg"]
+timing_status = "start-frame-confirmed-end-fade-complete"
+
+[[events]]
+id = "a-s034"
+supplemental = true
+start = 194.100
+end = 312.800
+text_ja = "※冒頭ノーカット（お使いの端末は正常です）"
+text_zh = "※开场全程无剪辑（您的设备没有问题）"
+font_role = "sans_regular"
+fontsize = 34
+x = 960
+y = 2
+align = 8
+outline = 1
+effect = "none"
+source_style = "Persistent small white footer explains apparent playback freezes. Chinese small first tier at very top leaves Japanese footer and right hashtag intact; spoken dialogue is second tier at y42."
+source_boxes = [[610,1010,1310,1060]]
+evidence = ["frames/supplemental-a-text/016/0001.jpg","frames/supplemental-a-text/017/0001.jpg","frames/supplemental-a-note-end/sheet-000.jpg","frames/supplemental-a-final/sheet-000.jpg"]
+timing_status = "frame-confirmed"
+limitations = "Extends across A/B ownership boundary to312.800. Lead checked287/303 and found y125 over pale live-window content; moved to top2/34px. Main spoken line starts42. Original footer location is too crowded for another readable line."

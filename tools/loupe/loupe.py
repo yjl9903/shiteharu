@@ -34,7 +34,11 @@ def render_index(snapshot):
     page = page.replace('<title>Loupe</title>', f'<title>{title}</title>')
     page = page.replace('<h1 id="title">正在读取工程…</h1>', f'<h1 id="title">{title}</h1>')
     labels = {"original": "原片", "rendered": "当前版", "source_text": "原文", "text": "译文", **snapshot.get("labels", {})}
-    for side in ("original", "rendered"):
+    if 'rendered' not in snapshot['media']:
+        page = page.replace('class="side rendered"', 'class="side rendered" hidden')
+        page = page.replace('class="compare pair"', 'class="compare single"')
+        page = page.replace('id="layout"', 'id="layout" hidden')
+    for side in snapshot["media"]:
         ratio = float(snapshot["media"][side]["display_ratio"])
         page = page.replace(f'id="{side}"', f'id="{side}" style="--video-aspect:{ratio}"')
         page = page.replace(f'<p id="{side}Label">' + ("原片" if side == "original" else "当前版") + '</p>',
@@ -171,9 +175,10 @@ class Preview:
                  for side, source in zip(('original', 'rendered'), inputs['videos'])}
         state, stills = None, None
         if project.config.get('stills'):
-            plan = prepare_plan(project)
+            plan = prepare_plan(project, inputs['timeline'])
             frames, changed = render_frames(project, inputs, self.output, plan, previous, width, ffmpeg)
-            state = video_state(inputs['videos'][1], plan)
+            if 'rendered' in media:
+                state = video_state(inputs['videos'][1], plan)
             stills = dict(live=True, changed_images=changed)
         else:
             with tempfile.TemporaryDirectory(prefix="pending-", dir=versions) as tmp:
@@ -196,9 +201,10 @@ class Preview:
                        title=project.config.get("title", project.root.name),
                        labels=project.config.get("labels", {}), media=media, timeline=inputs["timeline"],
                        content=inputs["content"], frames=frames, fonts=fonts)
+        if stills is not None:
+            payload['stills'] = stills
         if state is not None:
             payload['video_state'] = state
-            payload['stills'] = stills
         atomic(manifest, payload)
         self.status("ready", revision=revision, video_dirty=bool(state and state['dirty']))
         print(f"Preview ready: {len(frames)} events, {revision}", flush=True)

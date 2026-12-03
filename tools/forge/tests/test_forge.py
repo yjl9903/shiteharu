@@ -36,7 +36,7 @@ def create_font(target):
     font.setupGlyphOrder(names); font.setupCharacterMap({32:'space', 65:'A', 66:'B'})
     font.setupGlyf(glyphs); font.setupHorizontalMetrics({n:(600, 0) for n in names})
     font.setupHorizontalHeader(ascent=800, descent=-200)
-    font.setupNameTable({'familyName':'ForgeFixture', 'styleName':'Regular', 'uniqueFontIdentifier':'ForgeFixture', 'fullName':'ForgeFixture', 'psName':'ForgeFixture'})
+    font.setupNameTable({'familyName':'ForgeFixture', 'styleName':'Regular', 'uniqueFontIdentifier':'ForgeFixture', 'fullName':'ForgeFixture', 'psName':'ForgeFixture', 'version':'Version 1.0'})
     font.setupOS2(); font.setupPost(); font.setupMaxp(); font.save(target)
 
 
@@ -117,24 +117,34 @@ class ForgeTests(unittest.TestCase):
         self.command('build',success=False)
 
     def test_migration_preflight_rejects_missing_changed_and_external_inputs(self):
-        import hashlib
+        from fontTools.ttLib import TTFont
         checkout = self.root / 'checkout'
         tool = checkout / 'tools/forge'
         shutil.copytree(TOOL, tool, ignore=shutil.ignore_patterns('__pycache__'))
+        shutil.copytree(TOOL.parent/'captions', tool.parent/'captions', ignore=shutil.ignore_patterns('__pycache__'))
         self.project = checkout / 'production/portable'
         shutil.copytree(FIXTURE, self.project)
         self.config = self.project / 'forge.toml'
         local = checkout / 'fonts/local/fixture.ttf'
         local.parent.mkdir(parents=True)
-        local.write_bytes(b'font identity')
+        create_font(local)
         write_data(checkout / 'fonts/local-fonts.toml', {'fonts': [{
-            'file': local.name, 'sha256': hashlib.sha256(local.read_bytes()).hexdigest()}]})
+            'file': local.name, 'version': 'Version 1.0', 'postscript_names': ['ForgeFixture']}]})
         write_data(self.project / 'fonts.toml', {'plain': {
             'file': '../../fonts/local/fixture.ttf', 'family': 'Fixture'}})
-        self.command('check-inputs', '--no-media', tool=tool)
-        local.write_bytes(b'different font with the same filename')
+        write_data(self.project/'events.toml', {'events': [
+            {'id': 'first', 'backplate': {'width': 40, 'height': 25, 'color': 'FFFFFF', 'stencil': 'plate.toml'}}]})
         result = self.command('check-inputs', '--no-media', tool=tool, success=False)
-        self.assertIn('SHA-256 mismatch', result.stdout)
+        self.assertIn('plate.toml: missing input', result.stdout)
+        write_data(self.project/'plate.toml', {'fills': [{'color': 'FFFFFF', 'drawing': 'm 0 0 l 40 0 40 25 0 25'}]})
+        self.command('check-inputs', '--no-media', tool=tool)
+        with TTFont(local) as fixture:
+            for name in fixture['name'].names:
+                if name.nameID == 6:
+                    name.string = 'DifferentFace'
+            fixture.save(local)
+        result = self.command('check-inputs', '--no-media', tool=tool, success=False)
+        self.assertIn('font face or version mismatch', result.stdout)
         local.unlink()
         result = self.command('check-inputs', '--no-media', tool=tool, success=False)
         self.assertIn('missing input', result.stdout)
@@ -195,6 +205,19 @@ class ForgeTests(unittest.TestCase):
         self.assertIn(r'\t(650,651,\alpha&H00&)',ass)
         self.assertIn('AB',(self.project/'output/translated.srt').read_text())
         self.assertIn('BA',(self.project/'output/translated.srt').read_text())
+        first = events['events'][0]
+        first['color'] = 'FFFFFF'
+        first['text_runs'][0]['color'] = 'CC1020'
+        first['text_runs'][0]['fontsize'] = 61
+        first['soft_shadow'] = dict(color='881A30', x=1, y=1, spread=2, blur=2, alpha='50')
+        write_data(self.project/'events.toml',events)
+        self.command('build')
+        layers = [line for line in (self.project/'output/translated.ass').read_text().splitlines() if ',first,' in line]
+        self.assertEqual(len(layers), 2)
+        self.assertIn(r'\1c&H301A88&', layers[0])
+        self.assertNotIn('&H2010CC&', layers[0])
+        self.assertIn(r'\fs61\1c&H2010CC&}A', layers[1])
+        self.assertIn(r'\1c&HFFFFFF&}B', layers[1])
         events['events'][1]['reveal_ms']=[650,0]
         write_data(self.project/'events.toml',events)
         self.command('build',success=False)
@@ -202,6 +225,76 @@ class ForgeTests(unittest.TestCase):
         events['events'][0]['text_runs'][0]['length']=2
         write_data(self.project/'events.toml',events)
         self.command('build',success=False)
+
+    def test_distress_only_during_observed_windows(self):
+        style = dict(id='first', effect='distress', glitch_windows_ms=[[200, 300], [500, 600]])
+        write_data(self.project/'events.toml', {'events': [style]})
+        self.command('build')
+        lines = (self.project/'output/translated.ass').read_text().splitlines()
+        ranges = {tuple(line.split(',')[1:3]) for line in lines if ',first,' in line and r'\clip' in line}
+        self.assertEqual(ranges, {('0:00:00.20', '0:00:00.30'), ('0:00:00.50', '0:00:00.60')})
+        self.assertTrue(any(r'\clip' not in line and ',0:00:00.30,0:00:00.50,' in line for line in lines))
+        style['glitch_windows_ms'] = [[200, 300], [250, 400]]
+        write_data(self.project/'events.toml', {'events': [style]})
+        self.command('build', success=False)
+
+    def test_keyframed_slide_keeps_shadow_with_ink(self):
+        keys = [dict(ms=0, x=20, alpha=90, scale=100), dict(ms=100, x=80, y=180, alpha=0, scale=110),
+                dict(ms=1000, x=125, y=160, alpha=255, scale=0)]
+        style = dict(id='first', effect='slide', slide_keyframes=keys,
+                     soft_shadow=dict(x=2, y=3, spread=2, blur=2, alpha='40'))
+        write_data(self.project/'events.toml', {'events': [style]})
+        self.command('build')
+        lines = [line for line in (self.project/'output/translated.ass').read_text().splitlines() if ',first,' in line]
+        self.assertEqual(len(lines), 4)
+        for line in lines[:2]:
+            self.assertIn(',0:00:00.00,0:00:00.10,', line)
+            self.assertIn(r'\fade(90,0,0,0,100,100,100)', line)
+            self.assertIn(r'\t(0,100,\fscx110\fscy110)', line)
+        for line in lines[2:]:
+            self.assertIn(r'\t(0,900,\fscx0\fscy0)', line)
+        self.assertIn(r'\move(22,213,82,183,0,100)', lines[0])
+        self.assertIn(r'\move(80,180,125,160,0,900)', lines[3])
+        self.assertIn(',0:00:00.10,0:00:01.00,', lines[3])
+        self.assertIn(r'\fade(0,255,255,0,900,900,900)', lines[3])
+        keys[1]['ms'] = 0
+        write_data(self.project/'events.toml', {'events': [style]})
+        self.command('build', success=False)
+
+    def test_zooming_comment_scales_second_row_and_plate(self):
+        timeline_path = self.project/'timeline.json'
+        timeline = json.loads(timeline_path.read_text())
+        timeline[0]['translation'] = 'A\nB'
+        write_data(timeline_path, timeline)
+        keys = [dict(ms=0, x=80, y=50, alpha=0, scale=100),
+                dict(ms=200, x=80, y=50, alpha=0, scale=100),
+                dict(ms=1000, x=70, y=45, alpha=0, scale=110)]
+        style = dict(id='first', align=7, effect='slide', line_advance=20,
+                     slide_keyframes=keys, backplate=dict(width=140, height=50,
+                     x_offset=-10, color='FFFFFF', color_ramp=dict(start='222222', ms=200)))
+        write_data(self.project/'events.toml', {'events': [style]})
+        self.command('build')
+        lines = [line for line in (self.project/'output/translated.ass').read_text().splitlines()
+                 if ',first,' in line and ',0:00:00.20,0:00:01.00,' in line]
+        self.assertEqual(len(lines), 3)
+        self.assertIn(r'\move(70,50,59,45,0,800)', lines[0])
+        self.assertNotIn('&H222222&', lines[0])
+        self.assertIn(r'\move(80,70.0,70,67.0,0,800)', lines[2])
+        for line in lines:
+            self.assertIn(r'\t(0,800,\fscx110\fscy110)', line)
+
+    def test_clipped_backplate_follows_moving_caption(self):
+        style = dict(id='first', x=105, y=90, from_x=85, from_y=110, align=5,
+                     effect='slide', in_ms=500, extra_tags=r'\clip(0,0,200,200)',
+                     backplate=dict(width=100, height=30, color='FFAA00', alpha='20', x_offset=5,
+                                    color_ramp=dict(start='111213', ms=170, accel=0.6)))
+        write_data(self.project/'events.toml', {'events': [style]})
+        self.command('build')
+        lines = [line for line in (self.project/'output/translated.ass').read_text().splitlines() if ',first,' in line]
+        self.assertEqual(len(lines), 2)
+        self.assertIn(r'\move(40,95,60,75,0,500)\clip(0,0,200,200)', lines[0])
+        self.assertIn(r'\1a&H20&\p1\1c&H131211&\t(0,170,0.6,\1c&H00AAFF&)}m 0 0 l 100 0 100 30 0 30', lines[0])
+        self.assertIn(r'\move(85,110,105,90,0,500)', lines[1])
 
     def test_font_merge_preflights_and_uses_effective_size(self):
         config=tomllib.loads(self.config.read_text());config['research']='research/recipe.toml';write_data(self.config,config)

@@ -31,8 +31,10 @@ def main():
         if not source.is_file():
             raise FileNotFoundError(f'Missing proposed font: {source.name}')
         shared = setting_path('shared_fonts')
-        identity = source.stem + '-' + hashlib.sha256(source.read_bytes()).hexdigest()[:16]
-        destination = source.parent if source.is_relative_to(shared) else shared / identity
+        destination = source.parent
+        if not source.is_relative_to(shared):
+            identity = source.stem + '-' + hashlib.sha256(source.read_bytes()).hexdigest()[:16]
+            destination = shared / identity
         copies.append((source, destination / source.name))
         copies.extend((extra, destination / extra.name) for extra in companions(source))
         fonts[role] = {**config, 'file': os.path.relpath(destination / source.name, PROJECT)}

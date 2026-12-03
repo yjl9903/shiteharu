@@ -1,4 +1,4 @@
-import json,html,hashlib
+import json,html
 from pathlib import Path
 from ..paths import PROJECT, CONFIG, research, path, source_media, design_files, setting_path
 RESEARCH=research()
@@ -27,6 +27,6 @@ im.save(H/'identification.jpg')
 inventory=[]
 for p in (H/'candidates').rglob('*'):
  if p.suffix.lower() not in ['.ttf','.otf']:continue
- f=TTFont(p);inventory.append({'file':str(p.relative_to(PROJECT)),'family':f['name'].getDebugName(1),'style':f['name'].getDebugName(2),'characters':len(f.getBestCmap()),'sha256':hashlib.sha256(p.read_bytes()).hexdigest()})
+ f=TTFont(p);inventory.append({'file':str(p.relative_to(PROJECT)),'family':f['name'].getDebugName(1),'style':f['name'].getDebugName(2),'characters':len(f.getBestCmap())})
 (H/'candidate-inventory.json').write_text(json.dumps(inventory,ensure_ascii=False,indent=2))
 print('Proof sheets:',len(samples),'proofs;',len(inventory),'candidate font files.')

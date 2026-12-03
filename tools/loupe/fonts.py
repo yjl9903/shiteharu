@@ -18,6 +18,7 @@ def export_fonts(project, config, events, folder):
     spans = {event['id']: font_runs(event['text'], event['style'], config, event['id'])
              for event in events}
     faces = []
+    font_digests = {}
     for role, spec in config.items():
         path = project.resolve(spec["file"])
         collection = TTCollection(path, lazy=True) if path.suffix.lower() in (".ttc", ".otc") else None
@@ -54,7 +55,12 @@ def export_fonts(project, config, events, folder):
                     ranges[-1][1] = cp
                 else:
                     ranges.append([cp, cp])
-            key = hashlib.sha256(path.read_bytes() + str(index).encode()).hexdigest()[:20]
+            if path not in font_digests:
+                with path.open('rb') as stream:
+                    font_digests[path] = hashlib.file_digest(stream, 'sha256')
+            face_digest = font_digests[path].copy()
+            face_digest.update(str(index).encode())
+            key = face_digest.hexdigest()[:20]
             dest = folder / (key + ".woff")
             font.flavor = "woff"
             if not dest.exists():

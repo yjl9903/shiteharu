@@ -1,4 +1,24 @@
-"""Font spans shared by subtitle rendering and review; no project state."""
+"""Caption style helpers shared by subtitle rendering and review."""
+import re
+import math
+
+
+def render_asset_paths(defaults, rows, overlays):
+    """Collect files used by the effective main and supplemental caption styles."""
+    styles = {row['id']: {**defaults, **row} for row in rows}
+    for event in overlays:
+        base = defaults if event.get('supplemental') else styles.get(event['id'], defaults)
+        styles[event['id']] = {**base, **event}
+    paths = set()
+    for style in styles.values():
+        if style.get('source_only'):
+            continue
+        if 'ink_mask_track' in style:
+            paths.add(style['ink_mask_track'])
+        plate = style.get('backplate', {})
+        if 'stencil' in plate:
+            paths.add(plate['stencil'])
+    return sorted(paths)
 
 
 def font_runs(text, style, fonts, event_id):
@@ -27,5 +47,16 @@ def font_runs(text, style, fonts, event_id):
         end = offset + run['length']
         result.append({'text': text[offset:end], 'font_role': role,
                        'bold': run.get('bold', spec.get('bold', False))})
+        if 'color' in run:
+            if not isinstance(run['color'], str) or not re.fullmatch('[0-9a-fA-F]{6}', run['color']):
+                raise ValueError(f'Invalid text_runs color for {event_id}')
+            result[-1]['color'] = run['color']
+        if 'fontsize' in run:
+            size = run['fontsize']
+            if type(size) not in (int, float) or not math.isfinite(size) or size <= 0:
+                raise ValueError(f'Invalid text_runs fontsize for {event_id}')
+            result[-1]['fontsize'] = size
+        if 'spacing' in run:
+            result[-1]['spacing'] = run['spacing']
         offset = end
     return result

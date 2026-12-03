@@ -1,0 +1,7 @@
+width = 640
+crop = [0, 800, 1920, 280]
+columns = 2
+groups_per_sheet = 8
+white_threshold = 220
+candidate_neighbors = 1
+windows = [{start=671.0,end=671.6},{start=681.0,end=681.7},{start=695.5,end=696.1},{start=760.5,end=761.2},{start=775.5,end=776.05},{start=777.0,end=778.0},{start=692.0,end=692.5}]

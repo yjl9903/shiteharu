@@ -17,22 +17,29 @@ def checksum(value):
     return hashlib.sha256(value).hexdigest()
 
 
-def describe():
+def describe(*, for_stills=False):
     events, fonts = load()
     preamble = header(fonts[CONFIG['default_font']]['family'])
+    dialogue = []
     rows = []
     for event in events:
         ass = render_with_shadow(event, fonts, render_event)
-        rows.append(dict(id=event['id'], start=event['start'], end=event['end'],
-                         text=event['zh'], signature=checksum(ass.encode()), ass=ass))
-    text = preamble + ''.join(row['ass'] for row in rows)
-    font_keys = {role: checksum((PROJECT / spec['file']).read_bytes()) for role, spec in fonts.items()}
+        dialogue.append(ass)
+        if for_stills:
+            rows.append(dict(id=event['id'], start=event['start'], end=event['end'],
+                             text=event['zh'], signature=checksum(ass.encode())))
+    text = preamble + ''.join(dialogue)
+    sources = {role: (PROJECT / spec['file']).resolve() for role, spec in fonts.items()}
+    signatures = {path: checksum(path.read_bytes()) for path in set(sources.values())}
+    font_keys = {role: signatures[path] for role, path in sources.items()}
     source = source_media()
     stat = source.stat()
     revision = checksum(json.dumps([text, font_keys, stat.st_size, stat.st_mtime_ns],
                                    sort_keys=True).encode())
-    return dict(revision=revision, header=checksum(preamble.encode()), events=rows,
-                fonts=font_keys, source=os.path.relpath(source, PROJECT)), text
+    plan = dict(revision=revision, fonts=font_keys, source=os.path.relpath(source, PROJECT))
+    if for_stills:
+        plan.update(header=checksum(preamble.encode()), events=rows)
+    return plan, text
 
 
 def prepare(plan, text):

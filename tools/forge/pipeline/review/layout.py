@@ -34,7 +34,10 @@ def main():
         ass = out / (event['id'] + '.ass')
         ass.write_text(header(fonts[CONFIG['default_font']]['family']) + render_with_shadow(local, fonts, render_event))
         samples = [duration / 2]
-        if event.get('effect', 'none') not in ('none', 'glow', 'distress'):
+        if event.get('effect') == 'distress' and event.get('glitch_windows_ms'):
+            samples.extend((begin + end) / 2000 for begin, end in event['glitch_windows_ms'])
+            samples = sorted(set(samples))
+        elif event.get('effect', 'none') not in ('none', 'glow', 'distress'):
             samples = [min(0.067, duration / 4), duration / 2, max(0, duration - 0.067)]
         for number, time in enumerate(samples):
             png = out / f'{event["id"]}-{number}.png'

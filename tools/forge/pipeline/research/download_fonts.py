@@ -1,4 +1,4 @@
-import concurrent.futures, hashlib, json, urllib.request, zipfile
+import concurrent.futures, json, urllib.request, zipfile
 from pathlib import Path
 from ..paths import PROJECT, CONFIG, research, path, source_media, design_files, setting_path
 RESEARCH=research()
@@ -24,7 +24,7 @@ def run(job):
                     dest=(p.parent/member.filename).resolve()
                     if dest.is_relative_to(p.parent.resolve()):z.extract(member,p.parent)
         print('OK',group,name,p.stat().st_size,flush=True)
-        return {'group':group,'url':url,'file':str(p.relative_to(PROJECT)),'sha256':hashlib.sha256(p.read_bytes()).hexdigest()}
+        return {'group':group,'url':url,'file':str(p.relative_to(PROJECT))}
     except Exception as e:print('FAILED',name,str(e),flush=True);return {'url':url,'error':type(e).__name__}
 with concurrent.futures.ThreadPoolExecutor(max_workers=5) as ex:results=list(ex.map(run,jobs))
 (H/'downloads.json').write_text(json.dumps(results,ensure_ascii=False,indent=2))

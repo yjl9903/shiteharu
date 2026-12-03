@@ -31,14 +31,13 @@
           <button type="button" data-layout="wipe" aria-pressed="false" data-tooltip="画面擦除"><span data-icon="wipe"></span><span>擦除</span></button>
         </div>
       </div>
-      <p id="videoState" class="video-state" role="status" hidden></p>
       <p id="playerStatus" class="loading-status" role="status">正在载入视频…</p>
       <div class="player-frame">
       <div id="compare" class="compare pair">
         <div class="side original"><p id="originalLabel">原片</p><video id="original" playsinline preload="metadata"></video></div>
         <div class="side rendered"><p id="renderedLabel">当前版</p><video id="rendered" playsinline preload="metadata" muted></video></div>
       </div>
-      <label id="wipeControl" class="wipe-control" hidden><span>原片</span><input id="wipe" aria-label="擦除位置" type="range" min="0" max="100" value="50"><span>当前版</span></label>
+      <label id="wipeControl" class="wipe-control" hidden><span>原片</span><input id="wipe" aria-label="擦除位置" type="range" min="0" max="100" value="50"><span id="wipeRenderedLabel">当前版</span></label>
       <div class="player-controls">
         <input id="seek" class="timeline" aria-label="播放进度" type="range" min="0" max="0" step="0.001" value="0">
         <div class="transport">
@@ -72,7 +71,7 @@
   </section>
   <section id="framesPanel">
     <div class="section-heading"><h2>字幕画面对照 <small id="count"></small></h2>
-      <div class="frame-filters"><label>字体角色 <select id="role"><option value="">全部</option></select></label><label><input id="focus" type="checkbox">仅重点样例</label></div>
+      <div class="frame-filters"><label>字体角色 <select id="role"><option value="">全部</option></select></label></div>
     </div>
     <div id="frames"></div><p id="empty" hidden>没有匹配的字幕。</p>
   </section>

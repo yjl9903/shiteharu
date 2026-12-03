@@ -139,7 +139,7 @@ class PreviewIntegration(unittest.TestCase):
     def test_inline_content_is_published_and_changes_invalidate_snapshot(self):
         cfg = self.root / "preview.toml"
         document = tomlkit.parse(cfg.read_text())
-        content = {"description": "页面说明", "focus_ids": ["caption-1"],
+        content = {"description": "页面说明",
                    "notes": ["待核对"], "role_labels": {"body": "正文"},
                    "links": [{"label": "来源", "url": "https://example.com/source"}],
                    "video": {"channel": "作者", "published": "2026-09-26"}}
@@ -396,6 +396,30 @@ supplemental_source_text = "extra_original"''')
             self.preview.sync()
         self.assertEqual((self.preview.output / 'snapshot.json').read_bytes(), published)
 
+    def test_live_stills_follow_stencil_edits(self):
+        self.enable_live_stills()
+        config = self.root / 'forge.toml'
+        doc = tomlkit.parse(config.read_text())
+        doc['overlays'] = ['events.toml']
+        config.write_text(tomlkit.dumps(doc))
+        plate = dict(width=60, height=30, color='FFFFFF', stencil='plate.toml')
+        (self.root / 'events.toml').write_text(tomlkit.dumps({'events': [dict(id='a', backplate=plate)]}))
+        stencil = self.root / 'plate.toml'
+        fill = dict(color='FF0000', drawing='m 0 0 l 60 0 60 30 0 30')
+        stencil.write_text(tomlkit.dumps({'fills': [fill]}))
+        first = self.preview.sync()
+        fill['color'] = '0000FF'
+        stencil.write_text(tomlkit.dumps({'fills': [fill]}))
+        second = self.preview.sync()
+        self.assertNotEqual(first['revision'], second['revision'])
+        before = {row['id']: row for row in first['frames']}
+        after = {row['id']: row for row in second['frames']}
+        def image(frames):
+            return (self.preview.output / frames['a']['rendered']).read_bytes()
+        self.assertNotEqual(image(before), image(after))
+        self.assertEqual(before['a']['original'], after['a']['original'])
+        self.assertEqual(before['c'], after['c'])
+
     def test_live_stills_watches_forge_media_session(self):
         self.enable_live_stills()
         config = self.root / 'forge.toml'
@@ -411,6 +435,24 @@ supplemental_source_text = "extra_original"''')
         with self.assertRaisesRegex(ValueError, '原片不一致'):
             self.preview.sync()
         self.assertEqual((self.preview.output / 'snapshot.json').read_bytes(), published)
+
+    def test_live_stills_before_first_export(self):
+        self.enable_live_stills()
+        cfg = self.root / 'preview.toml'
+        doc = tomlkit.parse(cfg.read_text())
+        rendered = doc['media'].pop('rendered')
+        cfg.write_text(tomlkit.dumps(doc))
+        (self.root / rendered).unlink()
+        snapshot = self.preview.sync()
+        self.assertEqual(set(snapshot['media']), {'original'})
+        self.assertTrue(snapshot['stills']['live'])
+        self.assertNotIn('video_state', snapshot)
+        self.assertTrue(all((self.preview.output / row['rendered']).is_file() for row in snapshot['frames']))
+        self.assertIn(b'initialSnapshot', render_index(snapshot))
+        doc['media']['rendered'] = rendered
+        cfg.write_text(tomlkit.dumps(doc))
+        with self.assertRaisesRegex(ValueError, 'rendered 视频不存在'):
+            self.preview.sync()
 
     def test_live_stills_rejects_another_forge_project_root(self):
         cfg = self.root / 'preview.toml'

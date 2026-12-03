@@ -1,0 +1,39 @@
+version = 1
+title = "同接1万を置き去りにした初配信、その裏側とは…"
+fonts = "design/fonts.toml"
+thumbnail_width = 960
+duration_tolerance = 0.25
+
+[media]
+original = "../../downloads/同接1万を置き去りにした初配信、その裏側とは… [-JWRBhLtfaA].mkv"
+rendered = "deliverables/zh.performance.1080p.mp4"
+
+[timeline]
+file = "translation/work/segments.toml"
+collection = "segments"
+source_text = "ja"
+text = "zh"
+defaults = "design/defaults.toml"
+defaults_key = "default"
+overlays = ["design/events-*.toml"]
+overlay_collection = "events"
+supplemental_flag = "supplemental"
+supplemental_source_text = "text_ja"
+supplemental_text = "text_zh"
+
+[labels]
+original = "原片 · 内嵌日文"
+rendered = "中文演出预览"
+source_text = "日文"
+text = "中文"
+
+[content]
+description = "首次直播幕后，中日字幕及演出对照。"
+notes = ["审阅版，待用户复查确认。口播与画面文字按场景分层，原片内嵌日文保留。", "字体和部分动画为同类近似；原音疑点、暂定译法及内容取舍见工程 description.md 与 design/SCHEMA.md。"]
+
+[content.video]
+channel = "してはる"
+published = "2026-06-30"
+url = "https://www.youtube.com/watch?v=-JWRBhLtfaA"
+description = "お久しぶりです、先日見つけていただいたVtuberです。\n皆様が盛り上げてくださったおかげで、大変良い経験となりました。\n\n最後のお名前は目視で観測しているので、誤字脱字、重複、抜け等ありましたら申し訳ありません。\nあったらありません、申し訳が。\n\n\n初配信本編はこちら↓\nhttps://www.youtube.com/watch?v=31na5EOFzXA&t=220s\n\nLINEスタンプはこちら↓\nhttps://store.line.me/stickershop/product/34528067/ja\n\nツイッターはこちら↓\nhttps://x.com/popico_pi\n\n公式まとめサイトはこちら↓\nhttps://shiteharu-matome.blog\nhttps://youtu.be/eJ1sZ5ryDtw\n\n\n------------------------------------------\n一部素材を使用させていただいております\nSE:OtoLogic 様\n\n#新人Vtuber #初配信"
+channel_url = "https://www.youtube.com/channel/UCm9fknC7ObBFKCtEXN-6Hgg"

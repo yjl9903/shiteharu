@@ -1,10 +1,13 @@
 """Read-only migration preflight; never repair inputs or use cached substitutes."""
 import argparse
 import hashlib
+import json
 from pathlib import Path
 import subprocess
+from fontTools.ttLib import TTCollection, TTFont, TTLibError
 
 from ..paths import PROJECT, REPOSITORY, CONFIG, read_config
+from captions import render_asset_paths
 
 
 def main():
@@ -14,7 +17,7 @@ def main():
     errors = []
     checked = set()
 
-    def require(value, sha256=None):
+    def require(value):
         relative = Path(value)
         if relative.is_absolute():
             errors.append(f'{relative.name}: expected project-relative path')
@@ -29,17 +32,14 @@ def main():
         if not file.is_file():
             errors.append(f'{value}: missing input')
             return None
-        if sha256:
-            with file.open('rb') as stream:
-                actual = hashlib.file_digest(stream, 'sha256').hexdigest()
-            if actual != sha256:
-                errors.append(f'{value}: SHA-256 mismatch (expected {sha256}, got {actual})')
         checked.add(file.resolve())
         return file
 
-    for key in ('timeline', 'defaults', 'clips'):
-        if key in CONFIG:
-            require(CONFIG[key])
+    timeline = require(CONFIG['timeline'])
+    defaults = require(CONFIG['defaults'])
+    if 'clips' in CONFIG:
+        require(CONFIG['clips'])
+    overlays = []
     for pattern in CONFIG['overlays']:
         if Path(pattern).is_absolute():
             errors.append('overlays: expected project-relative pattern')
@@ -48,19 +48,37 @@ def main():
         if not matches:
             errors.append(f'{pattern}: no design inputs')
         for file in matches:
-            require(str(file.relative_to(PROJECT)))
+            if require(str(file.relative_to(PROJECT))):
+                overlays.extend(read_config(file)['events'])
+    if timeline and defaults:
+        data = read_config(timeline) if timeline.suffix == '.toml' else json.loads(timeline.read_bytes())
+        rows = data[CONFIG['collection']] if CONFIG.get('collection') else data
+        for asset in render_asset_paths(read_config(defaults)['default'], rows, overlays):
+            require(asset)
 
     manifest = REPOSITORY / 'fonts/local-fonts.toml'
     local_fonts = {f['file']: f for f in read_config(manifest)['fonts']} if manifest.is_file() else {}
+    checked_fonts = set()
 
     def font(value):
-        file = (PROJECT / value).resolve()
-        record = None
-        if file.is_relative_to(REPOSITORY / 'fonts/local'):
-            record = local_fonts.get(file.name)
-            if not record:
-                errors.append(f'{value}: missing identity in fonts/local-fonts.toml')
-        require(value, record['sha256'] if record else None)
+        file = require(value)
+        if not file or not file.resolve().is_relative_to(REPOSITORY / 'fonts/local') or file.resolve() in checked_fonts:
+            return
+        checked_fonts.add(file.resolve())
+        record = local_fonts.get(file.name)
+        if not record:
+            errors.append(f'{value}: missing entry in fonts/local-fonts.toml')
+            return
+        try:
+            collection = file.suffix.lower() in ('.ttc', '.otc')
+            with (TTCollection if collection else TTFont)(file, lazy=True) as resource:
+                faces = resource.fonts if collection else [resource]
+                names = [face['name'].getDebugName(6) for face in faces]
+                versions = {face['name'].getDebugName(5) for face in faces}
+            if names != record['postscript_names'] or versions != {record['version']}:
+                errors.append(f'{value}: font face or version mismatch')
+        except TTLibError as exc:
+            errors.append(f'{value}: invalid font ({exc})')
 
     fonts_file = require(CONFIG['fonts'])
     if fonts_file:
@@ -85,9 +103,13 @@ def main():
             session = read_config(session_file)['input']
     if not args.no_media:
         if session:
+            media = require(session['media'])
             if not session.get('media_sha256'):
                 errors.append('session input: missing media_sha256')
-            require(session['media'], session.get('media_sha256'))
+            elif media:
+                with media.open('rb') as stream:
+                    if hashlib.file_digest(stream, 'sha256').hexdigest() != session['media_sha256']:
+                        errors.append(f'{session["media"]}: SHA-256 mismatch')
         elif CONFIG.get('media'):
             require(CONFIG['media'])
             print('NOTE: direct media configuration has no session SHA-256 baseline')

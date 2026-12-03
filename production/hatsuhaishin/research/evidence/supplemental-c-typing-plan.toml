@@ -1,0 +1,6 @@
+width = 640
+crop = [500, 350, 920, 430]
+stride = 3
+columns = 4
+groups_per_sheet = 1
+windows = [{start=688.0,end=689.0},{start=689.0,end=690.0},{start=690.0,end=691.0},{start=691.0,end=692.0},{start=692.0,end=693.0},{start=693.0,end=694.0},{start=694.0,end=695.0},{start=695.0,end=696.0}]

@@ -1,0 +1,13 @@
+created_by = "main"
+start = 321.9
+end = 323.7
+summary = "保留原画可见读点，不为机械标点规则改变日文"
+
+[[operations]]
+op = "edit"
+segment_id = "b006"
+ja = "フフン、全てを見透かしていますよ"
+skip_checks = [
+  {code = "subtitle_gap_too_short", reason = "321.900原画直接转换，无人为间隔；proof-b-boundaries相邻帧"},
+  {code = "ja_common_punctuation", reason = "322.500原分辨率确认原画读点；frames/supplemental-b-text/000/0001.jpg"},
+]

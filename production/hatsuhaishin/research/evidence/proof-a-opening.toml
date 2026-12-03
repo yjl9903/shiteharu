@@ -1,0 +1,5 @@
+width=960
+stride=30
+columns=2
+groups_per_sheet=1
+windows=[{start=0.5,end=10.5},{start=20.5,end=25.5}]

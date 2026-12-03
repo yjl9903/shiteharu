@@ -8,7 +8,7 @@
 - `source-events.json`、`source/`：重点字幕采样及原片裁切。
 - `font-config.proposed.toml`、`event-font-patches.json`、`diamond-event-patches.json`、`shadow-event-patches.json`：待人工审阅的资源及事件参数提案。
 - `baseline-events.json`、`proposed-events.json`、`proposed-full.ass`、`coverage.json`：历史提案及覆盖检查。
-- `downloads*.json`、`candidate-inventory.json`、发布记录及作者页摘录：候选来源与校验信息。
+- `downloads*.json`、`candidate-inventory.json`、发布记录及作者页摘录：候选字体的下载来源、字面与覆盖范围。
 - `derived/`：派生字库来源说明、许可及本地重建产物；正式使用的字库与许可在仓库顶层 `fonts/`。
 - `candidates/`、研究图片、试排视频和字体副本均被 Git 忽略。没有素材时可重新下载或生成，不影响 Loupe 审阅正式成片。
 

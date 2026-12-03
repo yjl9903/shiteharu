@@ -1,0 +1,1790 @@
+# Full-frame first/mid/last composition samples. 0.02-frame tolerance accounts for millisecond timeline rounding; actual PTS is authoritative.
+width=640
+stride=1
+columns=3
+groups_per_sheet=9
+
+# a001 first
+[[windows]]
+start=0.000000
+end=0.001000
+
+# a001 mid
+[[windows]]
+start=0.399990
+end=0.401000
+
+# a001 last
+[[windows]]
+start=0.766657
+end=0.767667
+
+# a002 first
+[[windows]]
+start=0.799990
+end=0.801000
+
+# a002 mid
+[[windows]]
+start=1.333323
+end=1.334333
+
+# a002 last
+[[windows]]
+start=1.866657
+end=1.867667
+
+# a003 first
+[[windows]]
+start=1.899990
+end=1.901000
+
+# a003 mid
+[[windows]]
+start=2.466657
+end=2.467667
+
+# a003 last
+[[windows]]
+start=2.999990
+end=3.001000
+
+# a004 first
+[[windows]]
+start=3.033323
+end=3.034333
+
+# a004 mid
+[[windows]]
+start=3.699990
+end=3.701000
+
+# a004 last
+[[windows]]
+start=4.366657
+end=4.367667
+
+# a005 first
+[[windows]]
+start=4.399990
+end=4.401000
+
+# a005 mid
+[[windows]]
+start=5.299990
+end=5.301000
+
+# a005 last
+[[windows]]
+start=6.133323
+end=6.134333
+
+# a006 first
+[[windows]]
+start=6.166657
+end=6.167667
+
+# a006 mid
+[[windows]]
+start=6.899990
+end=6.901000
+
+# a006 last
+[[windows]]
+start=7.599990
+end=7.601000
+
+# a007 first
+[[windows]]
+start=7.633323
+end=7.634333
+
+# a007 mid
+[[windows]]
+start=8.766657
+end=8.767667
+
+# a007 last
+[[windows]]
+start=9.866657
+end=9.867667
+
+# a008 first
+[[windows]]
+start=10.133323
+end=10.134333
+
+# a008 mid
+[[windows]]
+start=11.266657
+end=11.267667
+
+# a008 last
+[[windows]]
+start=12.399990
+end=12.401000
+
+# a009 first
+[[windows]]
+start=12.999990
+end=13.001000
+
+# a009 mid
+[[windows]]
+start=15.033323
+end=15.034333
+
+# a009 last
+[[windows]]
+start=17.033323
+end=17.034333
+
+# a010 first
+[[windows]]
+start=17.066657
+end=17.067667
+
+# a010 mid
+[[windows]]
+start=17.933323
+end=17.934333
+
+# a010 last
+[[windows]]
+start=18.799990
+end=18.801000
+
+# a011 first
+[[windows]]
+start=18.899990
+end=18.901000
+
+# a011 mid
+[[windows]]
+start=20.333323
+end=20.334333
+
+# a011 last
+[[windows]]
+start=21.766657
+end=21.767667
+
+# a012 first
+[[windows]]
+start=22.599990
+end=22.601000
+
+# a012 mid
+[[windows]]
+start=23.433323
+end=23.434333
+
+# a012 last
+[[windows]]
+start=24.233323
+end=24.234333
+
+# a013 first
+[[windows]]
+start=27.066657
+end=27.067667
+
+# a013 mid
+[[windows]]
+start=27.733323
+end=27.734333
+
+# a013 last
+[[windows]]
+start=28.399990
+end=28.401000
+
+# a014 first
+[[windows]]
+start=28.433323
+end=28.434333
+
+# a014 mid
+[[windows]]
+start=28.699990
+end=28.701000
+
+# a014 last
+[[windows]]
+start=28.966657
+end=28.967667
+
+# a015 first
+[[windows]]
+start=28.999990
+end=29.001000
+
+# a015 mid
+[[windows]]
+start=29.266657
+end=29.267667
+
+# a015 last
+[[windows]]
+start=29.466657
+end=29.467667
+
+# a016 first
+[[windows]]
+start=29.499990
+end=29.501000
+
+# a016 mid
+[[windows]]
+start=29.933323
+end=29.934333
+
+# a016 last
+[[windows]]
+start=30.366657
+end=30.367667
+
+# a017 first
+[[windows]]
+start=30.399990
+end=30.401000
+
+# a017 mid
+[[windows]]
+start=31.333323
+end=31.334333
+
+# a017 last
+[[windows]]
+start=32.233323
+end=32.234333
+
+# a018 first
+[[windows]]
+start=32.266657
+end=32.267667
+
+# a018 mid
+[[windows]]
+start=33.099990
+end=33.101000
+
+# a018 last
+[[windows]]
+start=33.866657
+end=33.867667
+
+# a019 first
+[[windows]]
+start=33.899990
+end=33.901000
+
+# a019 mid
+[[windows]]
+start=34.566657
+end=34.567667
+
+# a019 last
+[[windows]]
+start=35.199990
+end=35.201000
+
+# a020 first
+[[windows]]
+start=35.233323
+end=35.234333
+
+# a020 mid
+[[windows]]
+start=36.666657
+end=36.667667
+
+# a020 last
+[[windows]]
+start=38.066657
+end=38.067667
+
+# a021 first
+[[windows]]
+start=38.099990
+end=38.101000
+
+# a021 mid
+[[windows]]
+start=39.166657
+end=39.167667
+
+# a021 last
+[[windows]]
+start=40.166657
+end=40.167667
+
+# a022 first
+[[windows]]
+start=40.199990
+end=40.201000
+
+# a022 mid
+[[windows]]
+start=40.666657
+end=40.667667
+
+# a022 last
+[[windows]]
+start=41.066657
+end=41.067667
+
+# a023 first
+[[windows]]
+start=41.099990
+end=41.101000
+
+# a023 mid
+[[windows]]
+start=41.599990
+end=41.601000
+
+# a023 last
+[[windows]]
+start=42.099990
+end=42.101000
+
+# a024 first
+[[windows]]
+start=42.133323
+end=42.134333
+
+# a024 mid
+[[windows]]
+start=43.033323
+end=43.034333
+
+# a024 last
+[[windows]]
+start=43.899990
+end=43.901000
+
+# a025 first
+[[windows]]
+start=43.933323
+end=43.934333
+
+# a025 mid
+[[windows]]
+start=44.366657
+end=44.367667
+
+# a025 last
+[[windows]]
+start=44.766657
+end=44.767667
+
+# a026 first
+[[windows]]
+start=44.799990
+end=44.801000
+
+# a026 mid
+[[windows]]
+start=45.799990
+end=45.801000
+
+# a026 last
+[[windows]]
+start=46.733323
+end=46.734333
+
+# a027 first
+[[windows]]
+start=46.766657
+end=46.767667
+
+# a027 mid
+[[windows]]
+start=48.099990
+end=48.101000
+
+# a027 last
+[[windows]]
+start=49.366657
+end=49.367667
+
+# a028 first
+[[windows]]
+start=49.399990
+end=49.401000
+
+# a028 mid
+[[windows]]
+start=50.266657
+end=50.267667
+
+# a028 last
+[[windows]]
+start=51.099990
+end=51.101000
+
+# a029 first
+[[windows]]
+start=51.133323
+end=51.134333
+
+# a029 mid
+[[windows]]
+start=51.333323
+end=51.334333
+
+# a029 last
+[[windows]]
+start=51.533323
+end=51.534333
+
+# a030 first
+[[windows]]
+start=51.566657
+end=51.567667
+
+# a030 mid
+[[windows]]
+start=52.133323
+end=52.134333
+
+# a030 last
+[[windows]]
+start=52.666657
+end=52.667667
+
+# a031 first
+[[windows]]
+start=52.699990
+end=52.701000
+
+# a031 mid
+[[windows]]
+start=53.533323
+end=53.534333
+
+# a031 last
+[[windows]]
+start=54.333323
+end=54.334333
+
+# a032 first
+[[windows]]
+start=54.366657
+end=54.367667
+
+# a032 mid
+[[windows]]
+start=54.833323
+end=54.834333
+
+# a032 last
+[[windows]]
+start=55.299990
+end=55.301000
+
+# a033 first
+[[windows]]
+start=55.333323
+end=55.334333
+
+# a033 mid
+[[windows]]
+start=56.699990
+end=56.701000
+
+# a033 last
+[[windows]]
+start=58.033323
+end=58.034333
+
+# a034 first
+[[windows]]
+start=58.066657
+end=58.067667
+
+# a034 mid
+[[windows]]
+start=58.666657
+end=58.667667
+
+# a034 last
+[[windows]]
+start=59.199990
+end=59.201000
+
+# a035 first
+[[windows]]
+start=59.233323
+end=59.234333
+
+# a035 mid
+[[windows]]
+start=59.599990
+end=59.601000
+
+# a035 last
+[[windows]]
+start=59.933323
+end=59.934333
+
+# a036 first
+[[windows]]
+start=59.966657
+end=59.967667
+
+# a036 mid
+[[windows]]
+start=60.666657
+end=60.667667
+
+# a036 last
+[[windows]]
+start=61.299990
+end=61.301000
+
+# a037 first
+[[windows]]
+start=61.333323
+end=61.334333
+
+# a037 mid
+[[windows]]
+start=61.866657
+end=61.867667
+
+# a037 last
+[[windows]]
+start=62.399990
+end=62.401000
+
+# a038 first
+[[windows]]
+start=62.433323
+end=62.434333
+
+# a038 mid
+[[windows]]
+start=63.899990
+end=63.901000
+
+# a038 last
+[[windows]]
+start=65.366657
+end=65.367667
+
+# a039 first
+[[windows]]
+start=65.399990
+end=65.401000
+
+# a039 mid
+[[windows]]
+start=65.799990
+end=65.801000
+
+# a039 last
+[[windows]]
+start=66.133323
+end=66.134333
+
+# a040 first
+[[windows]]
+start=66.166657
+end=66.167667
+
+# a040 mid
+[[windows]]
+start=67.533323
+end=67.534333
+
+# a040 last
+[[windows]]
+start=68.833323
+end=68.834333
+
+# a041 first
+[[windows]]
+start=69.566657
+end=69.567667
+
+# a041 mid
+[[windows]]
+start=70.599990
+end=70.601000
+
+# a041 last
+[[windows]]
+start=71.633323
+end=71.634333
+
+# a042 first
+[[windows]]
+start=73.666657
+end=73.667667
+
+# a042 mid
+[[windows]]
+start=74.266657
+end=74.267667
+
+# a042 last
+[[windows]]
+start=74.866657
+end=74.867667
+
+# a043 first
+[[windows]]
+start=80.699990
+end=80.701000
+
+# a043 mid
+[[windows]]
+start=83.299990
+end=83.301000
+
+# a043 last
+[[windows]]
+start=85.866657
+end=85.867667
+
+# a044 first
+[[windows]]
+start=89.666657
+end=89.667667
+
+# a044 mid
+[[windows]]
+start=90.033323
+end=90.034333
+
+# a044 last
+[[windows]]
+start=90.366657
+end=90.367667
+
+# a045 first
+[[windows]]
+start=90.833323
+end=90.834333
+
+# a045 mid
+[[windows]]
+start=91.966657
+end=91.967667
+
+# a045 last
+[[windows]]
+start=93.066657
+end=93.067667
+
+# a046 first
+[[windows]]
+start=93.099990
+end=93.101000
+
+# a046 mid
+[[windows]]
+start=93.866657
+end=93.867667
+
+# a046 last
+[[windows]]
+start=94.566657
+end=94.567667
+
+# a047 first
+[[windows]]
+start=96.366657
+end=96.367667
+
+# a047 mid
+[[windows]]
+start=97.866657
+end=97.867667
+
+# a047 last
+[[windows]]
+start=99.366657
+end=99.367667
+
+# a048 first
+[[windows]]
+start=99.433323
+end=99.434333
+
+# a048 mid
+[[windows]]
+start=100.733323
+end=100.734333
+
+# a048 last
+[[windows]]
+start=102.033323
+end=102.034333
+
+# a049 first
+[[windows]]
+start=102.066657
+end=102.067667
+
+# a049 mid
+[[windows]]
+start=103.733323
+end=103.734333
+
+# a049 last
+[[windows]]
+start=105.366657
+end=105.367667
+
+# a050 first
+[[windows]]
+start=105.399990
+end=105.401000
+
+# a050 mid
+[[windows]]
+start=106.099990
+end=106.101000
+
+# a050 last
+[[windows]]
+start=106.733323
+end=106.734333
+
+# a051 first
+[[windows]]
+start=106.766657
+end=106.767667
+
+# a051 mid
+[[windows]]
+start=108.033323
+end=108.034333
+
+# a051 last
+[[windows]]
+start=109.266657
+end=109.267667
+
+# a052 first
+[[windows]]
+start=109.299990
+end=109.301000
+
+# a052 mid
+[[windows]]
+start=109.699990
+end=109.701000
+
+# a052 last
+[[windows]]
+start=110.099990
+end=110.101000
+
+# a053 first
+[[windows]]
+start=110.133323
+end=110.134333
+
+# a053 mid
+[[windows]]
+start=110.466657
+end=110.467667
+
+# a053 last
+[[windows]]
+start=110.799990
+end=110.801000
+
+# a054 first
+[[windows]]
+start=110.833323
+end=110.834333
+
+# a054 mid
+[[windows]]
+start=111.433323
+end=111.434333
+
+# a054 last
+[[windows]]
+start=111.999990
+end=112.001000
+
+# a055 first
+[[windows]]
+start=112.033323
+end=112.034333
+
+# a055 mid
+[[windows]]
+start=112.499990
+end=112.501000
+
+# a055 last
+[[windows]]
+start=112.933323
+end=112.934333
+
+# a056 first
+[[windows]]
+start=112.966657
+end=112.967667
+
+# a056 mid
+[[windows]]
+start=114.133323
+end=114.134333
+
+# a056 last
+[[windows]]
+start=115.233323
+end=115.234333
+
+# a057 first
+[[windows]]
+start=115.266657
+end=115.267667
+
+# a057 mid
+[[windows]]
+start=116.233323
+end=116.234333
+
+# a057 last
+[[windows]]
+start=117.133323
+end=117.134333
+
+# a058 first
+[[windows]]
+start=117.166657
+end=117.167667
+
+# a058 mid
+[[windows]]
+start=117.933323
+end=117.934333
+
+# a058 last
+[[windows]]
+start=118.666657
+end=118.667667
+
+# a059 first
+[[windows]]
+start=118.699990
+end=118.701000
+
+# a059 mid
+[[windows]]
+start=119.733323
+end=119.734333
+
+# a059 last
+[[windows]]
+start=120.733323
+end=120.734333
+
+# a060 first
+[[windows]]
+start=120.766657
+end=120.767667
+
+# a060 mid
+[[windows]]
+start=121.133323
+end=121.134333
+
+# a060 last
+[[windows]]
+start=121.433323
+end=121.434333
+
+# a061 first
+[[windows]]
+start=121.466657
+end=121.467667
+
+# a061 mid
+[[windows]]
+start=122.299990
+end=122.301000
+
+# a061 last
+[[windows]]
+start=123.099990
+end=123.101000
+
+# a062 first
+[[windows]]
+start=123.133323
+end=123.134333
+
+# a062 mid
+[[windows]]
+start=124.233323
+end=124.234333
+
+# a062 last
+[[windows]]
+start=125.299990
+end=125.301000
+
+# a063 first
+[[windows]]
+start=125.333323
+end=125.334333
+
+# a063 mid
+[[windows]]
+start=126.599990
+end=126.601000
+
+# a063 last
+[[windows]]
+start=127.866657
+end=127.867667
+
+# a064 first
+[[windows]]
+start=127.899990
+end=127.901000
+
+# a064 mid
+[[windows]]
+start=129.799990
+end=129.801000
+
+# a064 last
+[[windows]]
+start=131.666657
+end=131.667667
+
+# a065 first
+[[windows]]
+start=131.699990
+end=131.701000
+
+# a065 mid
+[[windows]]
+start=132.766657
+end=132.767667
+
+# a065 last
+[[windows]]
+start=133.799990
+end=133.801000
+
+# a066 first
+[[windows]]
+start=133.833323
+end=133.834333
+
+# a066 mid
+[[windows]]
+start=134.833323
+end=134.834333
+
+# a066 last
+[[windows]]
+start=135.799990
+end=135.801000
+
+# a067 first
+[[windows]]
+start=135.833323
+end=135.834333
+
+# a067 mid
+[[windows]]
+start=136.399990
+end=136.401000
+
+# a067 last
+[[windows]]
+start=136.966657
+end=136.967667
+
+# a068 first
+[[windows]]
+start=136.999990
+end=137.001000
+
+# a068 mid
+[[windows]]
+start=137.399990
+end=137.401000
+
+# a068 last
+[[windows]]
+start=137.766657
+end=137.767667
+
+# a069 first
+[[windows]]
+start=137.799990
+end=137.801000
+
+# a069 mid
+[[windows]]
+start=139.499990
+end=139.501000
+
+# a069 last
+[[windows]]
+start=141.166657
+end=141.167667
+
+# a070 first
+[[windows]]
+start=141.199990
+end=141.201000
+
+# a070 mid
+[[windows]]
+start=141.799990
+end=141.801000
+
+# a070 last
+[[windows]]
+start=142.333323
+end=142.334333
+
+# a071 first
+[[windows]]
+start=143.366657
+end=143.367667
+
+# a071 mid
+[[windows]]
+start=143.533323
+end=143.534333
+
+# a071 last
+[[windows]]
+start=143.699990
+end=143.701000
+
+# a072 first
+[[windows]]
+start=144.499990
+end=144.501000
+
+# a072 mid
+[[windows]]
+start=145.299990
+end=145.301000
+
+# a072 last
+[[windows]]
+start=146.066657
+end=146.067667
+
+# a073 first
+[[windows]]
+start=146.099990
+end=146.101000
+
+# a073 mid
+[[windows]]
+start=146.466657
+end=146.467667
+
+# a073 last
+[[windows]]
+start=146.766657
+end=146.767667
+
+# a074 first
+[[windows]]
+start=146.799990
+end=146.801000
+
+# a074 mid
+[[windows]]
+start=147.099990
+end=147.101000
+
+# a074 last
+[[windows]]
+start=147.399990
+end=147.401000
+
+# a075 first
+[[windows]]
+start=147.433323
+end=147.434333
+
+# a075 mid
+[[windows]]
+start=147.866657
+end=147.867667
+
+# a075 last
+[[windows]]
+start=148.266657
+end=148.267667
+
+# a076 first
+[[windows]]
+start=148.299990
+end=148.301000
+
+# a076 mid
+[[windows]]
+start=149.033323
+end=149.034333
+
+# a076 last
+[[windows]]
+start=149.733323
+end=149.734333
+
+# a077 first
+[[windows]]
+start=149.766657
+end=149.767667
+
+# a077 mid
+[[windows]]
+start=150.699990
+end=150.701000
+
+# a077 last
+[[windows]]
+start=151.599990
+end=151.601000
+
+# a078 first
+[[windows]]
+start=151.633323
+end=151.634333
+
+# a078 mid
+[[windows]]
+start=153.333323
+end=153.334333
+
+# a078 last
+[[windows]]
+start=154.999990
+end=155.001000
+
+# a079 first
+[[windows]]
+start=155.033323
+end=155.034333
+
+# a079 mid
+[[windows]]
+start=156.099990
+end=156.101000
+
+# a079 last
+[[windows]]
+start=157.133323
+end=157.134333
+
+# a080 first
+[[windows]]
+start=157.166657
+end=157.167667
+
+# a080 mid
+[[windows]]
+start=157.933323
+end=157.934333
+
+# a080 last
+[[windows]]
+start=158.633323
+end=158.634333
+
+# a081 first
+[[windows]]
+start=158.666657
+end=158.667667
+
+# a081 mid
+[[windows]]
+start=159.566657
+end=159.567667
+
+# a081 last
+[[windows]]
+start=160.433323
+end=160.434333
+
+# a082 first
+[[windows]]
+start=160.466657
+end=160.467667
+
+# a082 mid
+[[windows]]
+start=161.633323
+end=161.634333
+
+# a082 last
+[[windows]]
+start=162.766657
+end=162.767667
+
+# a083 first
+[[windows]]
+start=162.799990
+end=162.801000
+
+# a083 mid
+[[windows]]
+start=164.199990
+end=164.201000
+
+# a083 last
+[[windows]]
+start=165.533323
+end=165.534333
+
+# a084 first
+[[windows]]
+start=165.566657
+end=165.567667
+
+# a084 mid
+[[windows]]
+start=166.833323
+end=166.834333
+
+# a084 last
+[[windows]]
+start=168.033323
+end=168.034333
+
+# a085 first
+[[windows]]
+start=168.066657
+end=168.067667
+
+# a085 mid
+[[windows]]
+start=168.933323
+end=168.934333
+
+# a085 last
+[[windows]]
+start=169.799990
+end=169.801000
+
+# a086 first
+[[windows]]
+start=169.833323
+end=169.834333
+
+# a086 mid
+[[windows]]
+start=171.199990
+end=171.201000
+
+# a086 last
+[[windows]]
+start=172.533323
+end=172.534333
+
+# a087 first
+[[windows]]
+start=172.566657
+end=172.567667
+
+# a087 mid
+[[windows]]
+start=173.999990
+end=174.001000
+
+# a087 last
+[[windows]]
+start=175.366657
+end=175.367667
+
+# a088 first
+[[windows]]
+start=175.399990
+end=175.401000
+
+# a088 mid
+[[windows]]
+start=176.466657
+end=176.467667
+
+# a088 last
+[[windows]]
+start=177.499990
+end=177.501000
+
+# a089 first
+[[windows]]
+start=177.533323
+end=177.534333
+
+# a089 mid
+[[windows]]
+start=179.366657
+end=179.367667
+
+# a089 last
+[[windows]]
+start=181.199990
+end=181.201000
+
+# a090 first
+[[windows]]
+start=181.233323
+end=181.234333
+
+# a090 mid
+[[windows]]
+start=181.766657
+end=181.767667
+
+# a090 last
+[[windows]]
+start=182.266657
+end=182.267667
+
+# a091 first
+[[windows]]
+start=182.299990
+end=182.301000
+
+# a091 mid
+[[windows]]
+start=184.399990
+end=184.401000
+
+# a091 last
+[[windows]]
+start=186.466657
+end=186.467667
+
+# a092 first
+[[windows]]
+start=186.499990
+end=186.501000
+
+# a092 mid
+[[windows]]
+start=187.166657
+end=187.167667
+
+# a092 last
+[[windows]]
+start=187.799990
+end=187.801000
+
+# a093 first
+[[windows]]
+start=187.833323
+end=187.834333
+
+# a093 mid
+[[windows]]
+start=188.966657
+end=188.967667
+
+# a093 last
+[[windows]]
+start=190.099990
+end=190.101000
+
+# a094 first
+[[windows]]
+start=190.133323
+end=190.134333
+
+# a094 mid
+[[windows]]
+start=190.866657
+end=190.867667
+
+# a094 last
+[[windows]]
+start=191.599990
+end=191.601000
+
+# a095 first
+[[windows]]
+start=191.633323
+end=191.634333
+
+# a095 mid
+[[windows]]
+start=192.866657
+end=192.867667
+
+# a095 last
+[[windows]]
+start=194.066657
+end=194.067667
+
+# a096 first
+[[windows]]
+start=196.966657
+end=196.967667
+
+# a096 mid
+[[windows]]
+start=198.133323
+end=198.134333
+
+# a096 last
+[[windows]]
+start=199.266657
+end=199.267667
+
+# a097 first
+[[windows]]
+start=202.866657
+end=202.867667
+
+# a097 mid
+[[windows]]
+start=203.366657
+end=203.367667
+
+# a097 last
+[[windows]]
+start=203.866657
+end=203.867667
+
+# a098 first
+[[windows]]
+start=204.599990
+end=204.601000
+
+# a098 mid
+[[windows]]
+start=205.066657
+end=205.067667
+
+# a098 last
+[[windows]]
+start=205.533323
+end=205.534333
+
+# a099 first
+[[windows]]
+start=206.433323
+end=206.434333
+
+# a099 mid
+[[windows]]
+start=206.699990
+end=206.701000
+
+# a099 last
+[[windows]]
+start=206.933323
+end=206.934333
+
+# a100 first
+[[windows]]
+start=207.733323
+end=207.734333
+
+# a100 mid
+[[windows]]
+start=208.133323
+end=208.134333
+
+# a100 last
+[[windows]]
+start=208.499990
+end=208.501000
+
+# a101 first
+[[windows]]
+start=209.566657
+end=209.567667
+
+# a101 mid
+[[windows]]
+start=210.866657
+end=210.867667
+
+# a101 last
+[[windows]]
+start=212.166657
+end=212.167667
+
+# a102 first
+[[windows]]
+start=214.466657
+end=214.467667
+
+# a102 mid
+[[windows]]
+start=215.733323
+end=215.734333
+
+# a102 last
+[[windows]]
+start=217.033323
+end=217.034333
+
+# a103 first
+[[windows]]
+start=218.366657
+end=218.367667
+
+# a103 mid
+[[windows]]
+start=219.033323
+end=219.034333
+
+# a103 last
+[[windows]]
+start=219.699990
+end=219.701000
+
+# a104 first
+[[windows]]
+start=221.166657
+end=221.167667
+
+# a104 mid
+[[windows]]
+start=221.766657
+end=221.767667
+
+# a104 last
+[[windows]]
+start=222.366657
+end=222.367667
+
+# a105 first
+[[windows]]
+start=223.199990
+end=223.201000
+
+# a105 mid
+[[windows]]
+start=224.966657
+end=224.967667
+
+# a105 last
+[[windows]]
+start=226.766657
+end=226.767667
+
+# a106 first
+[[windows]]
+start=228.499990
+end=228.501000
+
+# a106 mid
+[[windows]]
+start=229.766657
+end=229.767667
+
+# a106 last
+[[windows]]
+start=231.033323
+end=231.034333
+
+# a107 first
+[[windows]]
+start=233.599990
+end=233.601000
+
+# a107 mid
+[[windows]]
+start=234.366657
+end=234.367667
+
+# a107 last
+[[windows]]
+start=235.133323
+end=235.134333
+
+# a108 first
+[[windows]]
+start=235.499990
+end=235.501000
+
+# a108 mid
+[[windows]]
+start=237.033323
+end=237.034333
+
+# a108 last
+[[windows]]
+start=238.533323
+end=238.534333
+
+# a109 first
+[[windows]]
+start=239.533323
+end=239.534333
+
+# a109 mid
+[[windows]]
+start=240.533323
+end=240.534333
+
+# a109 last
+[[windows]]
+start=241.533323
+end=241.534333
+
+# a110 first
+[[windows]]
+start=243.299990
+end=243.301000
+
+# a110 mid
+[[windows]]
+start=244.299990
+end=244.301000
+
+# a110 last
+[[windows]]
+start=245.299990
+end=245.301000
+
+# a111 first
+[[windows]]
+start=245.899990
+end=245.901000
+
+# a111 mid
+[[windows]]
+start=247.166657
+end=247.167667
+
+# a111 last
+[[windows]]
+start=248.433323
+end=248.434333
+
+# a112 first
+[[windows]]
+start=250.699990
+end=250.701000
+
+# a112 mid
+[[windows]]
+start=251.766657
+end=251.767667
+
+# a112 last
+[[windows]]
+start=252.866657
+end=252.867667
+
+# a113 first
+[[windows]]
+start=253.266657
+end=253.267667
+
+# a113 mid
+[[windows]]
+start=255.533323
+end=255.534333
+
+# a113 last
+[[windows]]
+start=257.766657
+end=257.767667
+
+# a114 first
+[[windows]]
+start=258.366657
+end=258.367667
+
+# a114 mid
+[[windows]]
+start=260.033323
+end=260.034333
+
+# a114 last
+[[windows]]
+start=261.733323
+end=261.734333
+
+# a115 first
+[[windows]]
+start=261.966657
+end=261.967667
+
+# a115 mid
+[[windows]]
+start=263.666657
+end=263.667667
+
+# a115 last
+[[windows]]
+start=265.366657
+end=265.367667
+
+# a116 first
+[[windows]]
+start=266.099990
+end=266.101000
+
+# a116 mid
+[[windows]]
+start=267.299990
+end=267.301000
+
+# a116 last
+[[windows]]
+start=268.466657
+end=268.467667
+
+# a117 first
+[[windows]]
+start=268.666657
+end=268.667667
+
+# a117 mid
+[[windows]]
+start=269.533323
+end=269.534333
+
+# a117 last
+[[windows]]
+start=270.433323
+end=270.434333
+
+# a118 first
+[[windows]]
+start=272.933323
+end=272.934333
+
+# a118 mid
+[[windows]]
+start=273.266657
+end=273.267667
+
+# a118 last
+[[windows]]
+start=273.566657
+end=273.567667
+
+# a119 first
+[[windows]]
+start=276.199990
+end=276.201000
+
+# a119 mid
+[[windows]]
+start=277.333323
+end=277.334333
+
+# a119 last
+[[windows]]
+start=278.499990
+end=278.501000

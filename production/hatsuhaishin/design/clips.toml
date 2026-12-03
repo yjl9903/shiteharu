@@ -1,0 +1,100 @@
+# Source left / Chinese performance right. Coverage of selected transitions only.
+[[clips]]
+name = "01-opening-news"
+start = 0
+end = 8
+
+[[clips]]
+name = "02-grok-summary"
+start = 18
+end = 24.5
+
+[[clips]]
+name = "03-viewer-statistics"
+start = 28.8
+end = 33.2
+
+[[clips]]
+name = "04-practice-uncertainty"
+start = 68.6
+end = 73
+
+[[clips]]
+name = "05-one-second-and-shame"
+start = 118.5
+end = 126
+
+[[clips]]
+name = "06-live-crossfade"
+start = 192.5
+end = 199
+
+[[clips]]
+name = "07-frozen-live-to-commentary"
+start = 310
+end = 321
+
+[[clips]]
+name = "08-desk-wipe"
+start = 353.2
+end = 363.2
+
+[[clips]]
+name = "09-independent-isolated-alone"
+start = 401
+end = 412
+
+[[clips]]
+name = "10-hint-comments"
+start = 422
+end = 429.5
+
+[[clips]]
+name = "11-dead-death"
+start = 433.3
+end = 439.4
+
+[[clips]]
+name = "12-stress-test-instructions"
+start = 468.6
+end = 476
+
+[[clips]]
+name = "13-stress-stop"
+start = 528.5
+end = 539.5
+
+[[clips]]
+name = "14-spoiler-asides"
+start = 552
+end = 563
+
+[[clips]]
+name = "15-sticker-release"
+start = 627
+end = 635
+
+[[clips]]
+name = "16-line-price-and-death"
+start = 645.5
+end = 660.2
+
+[[clips]]
+name = "17-typing-title"
+start = 689
+end = 696.3
+
+[[clips]]
+name = "18-retention-graph"
+start = 704.2
+end = 720.5
+
+[[clips]]
+name = "19-description-callout"
+start = 763.9
+end = 769
+
+[[clips]]
+name = "20-final-wipe-credits"
+start = 775.5
+end = 796.808

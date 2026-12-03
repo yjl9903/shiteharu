@@ -1,0 +1,806 @@
+{
+  "event_count": 364,
+  "supplemental_count": 68,
+  "missing_glyphs": [],
+  "timing_not_frame_confirmed": [
+    {
+      "id": "a001",
+      "status": "card-boundaries-confirmed-audio-emphasis"
+    },
+    {
+      "id": "a002",
+      "status": "card-boundaries-confirmed-audio-emphasis"
+    },
+    {
+      "id": "a003",
+      "status": "card-boundaries-confirmed-audio-emphasis"
+    },
+    {
+      "id": "a004",
+      "status": "card-boundaries-confirmed-audio-emphasis"
+    },
+    {
+      "id": "a005",
+      "status": "card-boundaries-confirmed-audio-emphasis"
+    },
+    {
+      "id": "a006",
+      "status": "card-boundaries-confirmed-audio-emphasis"
+    },
+    {
+      "id": "a007",
+      "status": "card-boundaries-confirmed-audio-emphasis"
+    },
+    {
+      "id": "a008",
+      "status": "audio-only"
+    },
+    {
+      "id": "a009",
+      "status": "audio-only"
+    },
+    {
+      "id": "a010",
+      "status": "audio-only"
+    },
+    {
+      "id": "a011",
+      "status": "audio-only"
+    },
+    {
+      "id": "a012",
+      "status": "audio-only"
+    },
+    {
+      "id": "a-s020",
+      "status": "start-frame-confirmed-end-foreground-occlusion"
+    },
+    {
+      "id": "a-s023",
+      "status": "fully-readable-onset-end-frame-confirmed"
+    },
+    {
+      "id": "a041",
+      "status": "audio-only"
+    },
+    {
+      "id": "a042",
+      "status": "audio-only"
+    },
+    {
+      "id": "a043",
+      "status": "audio-only"
+    },
+    {
+      "id": "a044",
+      "status": "audio-only"
+    },
+    {
+      "id": "a045",
+      "status": "audio-only"
+    },
+    {
+      "id": "a046",
+      "status": "audio-only"
+    },
+    {
+      "id": "a047",
+      "status": "audio-only"
+    },
+    {
+      "id": "a048",
+      "status": "audio-only"
+    },
+    {
+      "id": "a-s030",
+      "status": "start-fade-first-visible-end-frame-confirmed"
+    },
+    {
+      "id": "a-s032",
+      "status": "start-frame-confirmed-end-fade-complete"
+    },
+    {
+      "id": "a096",
+      "status": "audio-only"
+    },
+    {
+      "id": "a097",
+      "status": "audio-only"
+    },
+    {
+      "id": "a098",
+      "status": "audio-only"
+    },
+    {
+      "id": "a099",
+      "status": "audio-only"
+    },
+    {
+      "id": "a100",
+      "status": "audio-only"
+    },
+    {
+      "id": "a101",
+      "status": "audio-only"
+    },
+    {
+      "id": "a102",
+      "status": "audio-only"
+    },
+    {
+      "id": "a103",
+      "status": "audio-only"
+    },
+    {
+      "id": "a104",
+      "status": "audio-only"
+    },
+    {
+      "id": "a105",
+      "status": "audio-only"
+    },
+    {
+      "id": "a106",
+      "status": "audio-only"
+    },
+    {
+      "id": "a107",
+      "status": "audio-only"
+    },
+    {
+      "id": "a108",
+      "status": "audio-only"
+    },
+    {
+      "id": "a109",
+      "status": "audio-only"
+    },
+    {
+      "id": "a110",
+      "status": "audio-only"
+    },
+    {
+      "id": "a111",
+      "status": "audio-only"
+    },
+    {
+      "id": "a112",
+      "status": "audio-only"
+    },
+    {
+      "id": "a113",
+      "status": "audio-only"
+    },
+    {
+      "id": "a114",
+      "status": "audio-only"
+    },
+    {
+      "id": "a115",
+      "status": "audio-only"
+    },
+    {
+      "id": "a116",
+      "status": "audio-only"
+    },
+    {
+      "id": "a117",
+      "status": "audio-only"
+    },
+    {
+      "id": "a118",
+      "status": "audio-only"
+    },
+    {
+      "id": "a119",
+      "status": "audio-only"
+    },
+    {
+      "id": "1-s140",
+      "status": "audio-only"
+    },
+    {
+      "id": "1-s141",
+      "status": "audio-only"
+    },
+    {
+      "id": "1-s143",
+      "status": "audio-only"
+    },
+    {
+      "id": "1-s144",
+      "status": "audio-only"
+    },
+    {
+      "id": "1-s145",
+      "status": "audio-only"
+    },
+    {
+      "id": "1-s146",
+      "status": "audio-only"
+    },
+    {
+      "id": "1-s154",
+      "status": "audio-only"
+    },
+    {
+      "id": "1-s155",
+      "status": "audio-only"
+    },
+    {
+      "id": "1-s156",
+      "status": "audio-only"
+    },
+    {
+      "id": "1-s157",
+      "status": "audio-only"
+    },
+    {
+      "id": "1-s158",
+      "status": "audio-only"
+    },
+    {
+      "id": "1-s159",
+      "status": "audio-only"
+    },
+    {
+      "id": "b-s004",
+      "status": "start-frame-confirmed/editorial-state-split"
+    },
+    {
+      "id": "b-s005",
+      "status": "start-frame-confirmed/editorial-state-split"
+    },
+    {
+      "id": "b-s006",
+      "status": "start-frame-confirmed/editorial-state-split"
+    },
+    {
+      "id": "b-s007",
+      "status": "start-frame-confirmed/editorial-state-split"
+    },
+    {
+      "id": "b-s008",
+      "status": "start-frame-confirmed/editorial-state-split"
+    },
+    {
+      "id": "b-s004-shrink",
+      "status": "sampled-motion/editorial-visibility-window"
+    },
+    {
+      "id": "b-s005-shrink",
+      "status": "sampled-motion/editorial-visibility-window"
+    },
+    {
+      "id": "b-s006-shrink",
+      "status": "sampled-motion/editorial-visibility-window"
+    },
+    {
+      "id": "b-s007-shrink",
+      "status": "sampled-motion/editorial-visibility-window"
+    },
+    {
+      "id": "b-s008-shrink",
+      "status": "sampled-motion/editorial-visibility-window"
+    },
+    {
+      "id": "b-s010",
+      "status": "source-start-frame-confirmed/editorial-handoff"
+    },
+    {
+      "id": "1-s170",
+      "status": "audio-only"
+    },
+    {
+      "id": "1-s171",
+      "status": "audio-only"
+    },
+    {
+      "id": "1-s172",
+      "status": "audio-only"
+    },
+    {
+      "id": "1-s173",
+      "status": "audio-only"
+    },
+    {
+      "id": "1-s174",
+      "status": "audio-only"
+    },
+    {
+      "id": "1-s175",
+      "status": "audio-only"
+    },
+    {
+      "id": "1-s176",
+      "status": "audio-only"
+    },
+    {
+      "id": "1-s177",
+      "status": "audio-only"
+    },
+    {
+      "id": "1-s180",
+      "status": "audio-only"
+    },
+    {
+      "id": "1-s181",
+      "status": "audio-only"
+    },
+    {
+      "id": "1-s182",
+      "status": "audio-only"
+    },
+    {
+      "id": "b023",
+      "status": "audio-only"
+    },
+    {
+      "id": "b024",
+      "status": "audio-only"
+    },
+    {
+      "id": "1-s186",
+      "status": "audio-only"
+    },
+    {
+      "id": "1-s187",
+      "status": "audio-only"
+    },
+    {
+      "id": "1-s188",
+      "status": "audio-only"
+    },
+    {
+      "id": "b-s022",
+      "status": "editorial-handoff/source-occlusion-frame-confirmed"
+    },
+    {
+      "id": "1-s189",
+      "status": "audio-only"
+    },
+    {
+      "id": "1-s190",
+      "status": "audio-only"
+    },
+    {
+      "id": "1-s191",
+      "status": "audio-only"
+    },
+    {
+      "id": "1-s193",
+      "status": "audio-only"
+    },
+    {
+      "id": "1-s196",
+      "status": "audio-only"
+    },
+    {
+      "id": "1-s197",
+      "status": "audio-only"
+    },
+    {
+      "id": "1-s198",
+      "status": "audio-only"
+    },
+    {
+      "id": "1-s199",
+      "status": "audio-only"
+    },
+    {
+      "id": "1-s200",
+      "status": "audio-only"
+    },
+    {
+      "id": "1-s201",
+      "status": "audio-only"
+    },
+    {
+      "id": "1-s204",
+      "status": "audio-only"
+    },
+    {
+      "id": "1-s205",
+      "status": "audio-only"
+    },
+    {
+      "id": "b-s036",
+      "status": "editorial-handoff/source-end-frame-confirmed"
+    },
+    {
+      "id": "b-s037",
+      "status": "editorial-handoff/source-end-frame-confirmed"
+    },
+    {
+      "id": "1-s206",
+      "status": "audio-only"
+    },
+    {
+      "id": "1-s207",
+      "status": "audio-only"
+    },
+    {
+      "id": "1-s208",
+      "status": "audio-only"
+    },
+    {
+      "id": "1-s209",
+      "status": "audio-only"
+    },
+    {
+      "id": "1-s210",
+      "status": "audio-only"
+    },
+    {
+      "id": "1-s211",
+      "status": "audio-only"
+    },
+    {
+      "id": "1-s212",
+      "status": "audio-only"
+    },
+    {
+      "id": "1-s214",
+      "status": "audio-only"
+    },
+    {
+      "id": "1-s215",
+      "status": "audio-only"
+    },
+    {
+      "id": "b-s042",
+      "status": "source-start-frame-confirmed/editorial-visibility-window"
+    },
+    {
+      "id": "b-s043",
+      "status": "source-start-frame-confirmed/editorial-visibility-window"
+    },
+    {
+      "id": "b-s044",
+      "status": "source-start-frame-confirmed/editorial-visibility-window"
+    },
+    {
+      "id": "b-s045",
+      "status": "source-start-frame-confirmed/editorial-visibility-window"
+    },
+    {
+      "id": "1-s217",
+      "status": "audio-only"
+    },
+    {
+      "id": "1-s219",
+      "status": "audio-only"
+    },
+    {
+      "id": "1-s220",
+      "status": "audio-only"
+    },
+    {
+      "id": "1-s221",
+      "status": "audio-only"
+    },
+    {
+      "id": "1-s222",
+      "status": "audio-only"
+    },
+    {
+      "id": "1-s224",
+      "status": "audio-only"
+    },
+    {
+      "id": "1-s229",
+      "status": "audio-only"
+    },
+    {
+      "id": "1-s230",
+      "status": "audio-only"
+    },
+    {
+      "id": "1-s231",
+      "status": "audio-only"
+    },
+    {
+      "id": "1-s232",
+      "status": "audio-only"
+    },
+    {
+      "id": "1-s233",
+      "status": "audio-only"
+    },
+    {
+      "id": "1-s234",
+      "status": "audio-only"
+    },
+    {
+      "id": "1-s236",
+      "status": "audio-only"
+    },
+    {
+      "id": "1-s237",
+      "status": "audio-only"
+    },
+    {
+      "id": "1-s239",
+      "status": "audio-only"
+    },
+    {
+      "id": "1-s240",
+      "status": "audio-only"
+    },
+    {
+      "id": "1-s241",
+      "status": "audio-only"
+    },
+    {
+      "id": "1-s244",
+      "status": "audio-only"
+    },
+    {
+      "id": "1-s245",
+      "status": "audio-only"
+    },
+    {
+      "id": "1-s246",
+      "status": "audio-only"
+    },
+    {
+      "id": "1-s248",
+      "status": "audio-only"
+    },
+    {
+      "id": "1-s250",
+      "status": "audio-only"
+    },
+    {
+      "id": "1-s251",
+      "status": "audio-only"
+    },
+    {
+      "id": "1-s254",
+      "status": "audio-only"
+    },
+    {
+      "id": "1-s256",
+      "status": "audio-only"
+    },
+    {
+      "id": "1-s258",
+      "status": "audio-only"
+    },
+    {
+      "id": "1-s260",
+      "status": "audio-only"
+    },
+    {
+      "id": "1-s262",
+      "status": "audio-only"
+    },
+    {
+      "id": "1-s263",
+      "status": "audio-only"
+    },
+    {
+      "id": "1-s265",
+      "status": "audio-only"
+    },
+    {
+      "id": "1-s266",
+      "status": "audio-only"
+    },
+    {
+      "id": "c001",
+      "status": "audio-only"
+    },
+    {
+      "id": "c002",
+      "status": "audio-only"
+    },
+    {
+      "id": "1-s270",
+      "status": "audio-only"
+    },
+    {
+      "id": "1-s272",
+      "status": "audio-only"
+    },
+    {
+      "id": "1-s273",
+      "status": "audio-only"
+    },
+    {
+      "id": "1-s274",
+      "status": "audio-only"
+    },
+    {
+      "id": "c003",
+      "status": "audio-only"
+    },
+    {
+      "id": "c004",
+      "status": "audio-only"
+    },
+    {
+      "id": "1-s277",
+      "status": "audio-only"
+    },
+    {
+      "id": "1-s278",
+      "status": "audio-only"
+    },
+    {
+      "id": "1-s280",
+      "status": "audio-only"
+    },
+    {
+      "id": "1-s281",
+      "status": "audio-only"
+    },
+    {
+      "id": "1-s283",
+      "status": "audio-only"
+    },
+    {
+      "id": "1-s284",
+      "status": "audio-only"
+    },
+    {
+      "id": "1-s287",
+      "status": "audio-only"
+    },
+    {
+      "id": "1-s288",
+      "status": "audio-only"
+    },
+    {
+      "id": "1-s289",
+      "status": "audio-only"
+    },
+    {
+      "id": "1-s291",
+      "status": "audio-only"
+    },
+    {
+      "id": "1-s292",
+      "status": "audio-only"
+    },
+    {
+      "id": "1-s294",
+      "status": "audio-only"
+    },
+    {
+      "id": "c010",
+      "status": "audio-only"
+    },
+    {
+      "id": "c011",
+      "status": "audio-only"
+    },
+    {
+      "id": "c012",
+      "status": "audio-only"
+    }
+  ],
+  "missing_source_style": [],
+  "machine_specific_paths": [],
+  "missing_evidence": [],
+  "fonts": [
+    {
+      "role": "sans",
+      "family": "MiSans",
+      "file": "../../fonts/local/MiSans-Bold.ttf",
+      "face_index": 0
+    },
+    {
+      "role": "sans_regular",
+      "family": "MiSans",
+      "file": "../../fonts/local/MiSans-Regular.ttf",
+      "face_index": 0
+    },
+    {
+      "role": "ja",
+      "family": "Hiragino Sans",
+      "file": "../../fonts/local/ヒラギノ角ゴシック W6.ttc",
+      "face_index": 0
+    },
+    {
+      "role": "round",
+      "family": "Resource Han Rounded CN Heavy",
+      "file": "../../fonts/round/ResourceHanRoundedCN-Heavy.ttf",
+      "face_index": 0
+    },
+    {
+      "role": "mincho",
+      "family": "Source Han Serif SC Heavy",
+      "file": "../../fonts/mincho/SourceHanSerifSC-Heavy.otf",
+      "face_index": 0
+    },
+    {
+      "role": "hand",
+      "family": "LXGW WenKai",
+      "file": "../../fonts/local/LXGWWenKai-Regular.ttf",
+      "face_index": 0
+    },
+    {
+      "role": "marker",
+      "family": "LongZhuTi",
+      "file": "../../fonts/marker/LongZhuTi-Regular.ttf",
+      "face_index": 0
+    },
+    {
+      "role": "casual",
+      "family": "Yozai",
+      "file": "../../fonts/casual/Yozai-Regular.ttf",
+      "face_index": 0
+    },
+    {
+      "role": "brush",
+      "family": "Ma Shan Zheng",
+      "file": "../../fonts/mashanzheng/MaShanZheng-Regular.ttf",
+      "face_index": 0
+    },
+    {
+      "role": "fracture",
+      "family": "HatsuhaishinFractureSC",
+      "file": "research/fonts/derived/HatsuhaishinFractureSC.ttf",
+      "face_index": 0
+    }
+  ],
+  "used_font_faces": [
+    {
+      "role": "ja",
+      "bold": true,
+      "face_index": 0
+    },
+    {
+      "role": "sans",
+      "bold": true,
+      "face_index": 0
+    },
+    {
+      "role": "round",
+      "bold": false,
+      "face_index": 0
+    },
+    {
+      "role": "sans_regular",
+      "bold": false,
+      "face_index": 0
+    },
+    {
+      "role": "fracture",
+      "bold": false,
+      "face_index": 0
+    },
+    {
+      "role": "mincho",
+      "bold": false,
+      "face_index": 0
+    },
+    {
+      "role": "marker",
+      "bold": false,
+      "face_index": 0
+    },
+    {
+      "role": "brush",
+      "bold": false,
+      "face_index": 0
+    },
+    {
+      "role": "hand",
+      "bold": true,
+      "face_index": 0
+    },
+    {
+      "role": "casual",
+      "bold": false,
+      "face_index": 0
+    },
+    {
+      "role": "hand",
+      "bold": false,
+      "face_index": 0
+    }
+  ],
+  "note": "Technical audit only. Full visual review and comparison clips are separately required."
+}

@@ -1,0 +1,338 @@
+version = 1
+status = "done"
+input_index = 0
+audio = "source.m4a"
+start = 266
+end = 281
+provider = "elevenlabs"
+model = "scribe_v2"
+segmenter = "integrated"
+started_at = "2026-10-18T16:16:31.270Z"
+completed_at = "2026-10-18T16:16:33.013Z"
+
+[response]
+languageCode = "jpn"
+languageProbability = 1
+text = "ので、ちょっと音量の方だけね、皆様にご協力いただく。まさか。どうか音量設置の方。"
+transcriptionId = "xbqqdlMy6zki6VGJjQ9i"
+audioDurationSecs = 15
+
+[[response.words]]
+text = "の"
+start = 0.1
+end = 0.24
+type = "word"
+speakerId = "speaker_0"
+logprob = -0.06276148557662964
+
+[[response.words]]
+text = "で"
+start = 0.3
+end = 0.42
+type = "word"
+speakerId = "speaker_0"
+logprob = -0.06276148557662964
+
+[[response.words]]
+text = "、"
+start = 0.42
+end = 0.42
+type = "word"
+speakerId = "speaker_0"
+logprob = -0.004620708059519529
+
+[[response.words]]
+text = "ち"
+start = 0.56
+end = 0.58
+type = "word"
+speakerId = "speaker_0"
+logprob = -0.000006079655122448457
+
+[[response.words]]
+text = "ょ"
+start = 0.58
+end = 0.64
+type = "word"
+speakerId = "speaker_0"
+logprob = -0.000006079655122448457
+
+[[response.words]]
+text = "っ"
+start = 0.66
+end = 0.68
+type = "word"
+speakerId = "speaker_0"
+logprob = -0.000006079655122448457
+
+[[response.words]]
+text = "と"
+start = 0.68
+end = 0.8
+type = "word"
+speakerId = "speaker_0"
+logprob = -0.000006079655122448457
+
+[[response.words]]
+text = "音"
+start = 0.8
+end = 1.1
+type = "word"
+speakerId = "speaker_0"
+logprob = -0.00019810620869975537
+
+[[response.words]]
+text = "量"
+start = 1.1
+end = 1.36
+type = "word"
+speakerId = "speaker_0"
+logprob = -0.0016281455755233765
+
+[[response.words]]
+text = "の"
+start = 1.44
+end = 1.5
+type = "word"
+speakerId = "speaker_0"
+logprob = -8.344646857949556e-7
+
+[[response.words]]
+text = "方"
+start = 1.58
+end = 1.68
+type = "word"
+speakerId = "speaker_0"
+logprob = -8.344646857949556e-7
+
+[[response.words]]
+text = "だ"
+start = 1.68
+end = 1.9
+type = "word"
+speakerId = "speaker_0"
+logprob = -0.018881935626268387
+
+[[response.words]]
+text = "け"
+start = 1.9
+end = 1.92
+type = "word"
+speakerId = "speaker_0"
+logprob = -0.018881935626268387
+
+[[response.words]]
+text = "ね"
+start = 2.24
+end = 2.24
+type = "word"
+speakerId = "speaker_0"
+logprob = -0.1598959118127823
+
+[[response.words]]
+text = "、"
+start = 2.24
+end = 2.24
+type = "word"
+speakerId = "speaker_0"
+logprob = -0.0003607814433053136
+
+[[response.words]]
+text = "皆"
+start = 2.7
+end = 2.7
+type = "word"
+speakerId = "speaker_0"
+logprob = -0.0004204819560982287
+
+[[response.words]]
+text = "様"
+start = 2.84
+end = 3
+type = "word"
+speakerId = "speaker_0"
+logprob = -0.0004204819560982287
+
+[[response.words]]
+text = "に"
+start = 3
+end = 3.02
+type = "word"
+speakerId = "speaker_0"
+logprob = -0.00039033422945067286
+
+[[response.words]]
+text = "ご"
+start = 3.68
+end = 3.84
+type = "word"
+speakerId = "speaker_0"
+logprob = -0.00039033422945067286
+
+[[response.words]]
+text = "協"
+start = 3.84
+end = 4.04
+type = "word"
+speakerId = "speaker_0"
+logprob = -0.00004124556289752945
+
+[[response.words]]
+text = "力"
+start = 4.04
+end = 4.26
+type = "word"
+speakerId = "speaker_0"
+logprob = -0.00004124556289752945
+
+[[response.words]]
+text = "い"
+start = 4.26
+end = 4.36
+type = "word"
+speakerId = "speaker_0"
+logprob = -0.3092866539955139
+
+[[response.words]]
+text = "た"
+start = 4.38
+end = 4.42
+type = "word"
+speakerId = "speaker_0"
+logprob = -0.3092866539955139
+
+[[response.words]]
+text = "だ"
+start = 4.42
+end = 4.42
+type = "word"
+speakerId = "speaker_0"
+logprob = -0.3092866539955139
+
+[[response.words]]
+text = "く"
+start = 4.44
+end = 4.44
+type = "word"
+speakerId = "speaker_0"
+logprob = -0.3092866539955139
+
+[[response.words]]
+text = "。"
+start = 4.44
+end = 4.44
+type = "word"
+speakerId = "speaker_0"
+logprob = -0.2500058710575104
+
+[[response.words]]
+text = "ま"
+start = 6.92
+end = 7.06
+type = "word"
+speakerId = "speaker_0"
+logprob = -0.3745572566986084
+
+[[response.words]]
+text = "さ"
+start = 7.1
+end = 7.18
+type = "word"
+speakerId = "speaker_0"
+logprob = -0.3745572566986084
+
+[[response.words]]
+text = "か"
+start = 7.18
+end = 7.52
+type = "word"
+speakerId = "speaker_0"
+logprob = -0.015725532546639442
+
+[[response.words]]
+text = "。"
+start = 7.52
+end = 7.52
+type = "word"
+speakerId = "speaker_0"
+logprob = -0.08698452264070511
+
+[[response.words]]
+text = "ど"
+start = 10.22
+end = 10.3
+type = "word"
+speakerId = "speaker_0"
+logprob = -0.6478046774864197
+
+[[response.words]]
+text = "う"
+start = 10.3
+end = 10.42
+type = "word"
+speakerId = "speaker_0"
+logprob = -0.6478046774864197
+
+[[response.words]]
+text = "か"
+start = 10.42
+end = 10.56
+type = "word"
+speakerId = "speaker_0"
+logprob = -0.6478046774864197
+
+[[response.words]]
+text = "音"
+start = 11.26
+end = 11.52
+type = "word"
+speakerId = "speaker_0"
+logprob = -0.0880175456404686
+
+[[response.words]]
+text = "量"
+start = 11.52
+end = 11.66
+type = "word"
+speakerId = "speaker_0"
+logprob = -0.002653175499290228
+
+[[response.words]]
+text = "設"
+start = 11.66
+end = 11.84
+type = "word"
+speakerId = "speaker_0"
+logprob = -1.2599345445632935
+
+[[response.words]]
+text = "置"
+start = 11.98
+end = 12.08
+type = "word"
+speakerId = "speaker_0"
+logprob = -1.2599345445632935
+
+[[response.words]]
+text = "の"
+start = 12.08
+end = 12.16
+type = "word"
+speakerId = "speaker_0"
+logprob = -0.00002729855441430118
+
+[[response.words]]
+text = "方"
+start = 12.16
+end = 12.38
+type = "word"
+speakerId = "speaker_0"
+logprob = -0.00002729855441430118
+
+[[response.words]]
+text = "。"
+start = 12.38
+end = 12.38
+type = "word"
+speakerId = "speaker_0"
+logprob = -0.003949461970478296

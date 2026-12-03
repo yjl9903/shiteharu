@@ -1,0 +1,379 @@
+[Script Info]
+Title: 首次直播幕后 · 中文演出
+ScriptType: v4.00+
+PlayResX: 1920
+PlayResY: 1080
+WrapStyle: 2
+ScaledBorderAndShadow: yes
+YCbCr Matrix: TV.709
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Hiragino Sans,58,&H00FFFFFF,&H00FFFFFF,&H00000000,&H90000000,-1,0,0,0,100,100,0,0,1,3.5,1,2,60,60,265,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.00,0:00:00.80,Default,a001,0,0,0,,{\an8\pos(960,45)\fs52\fscx100.00\bord3\shad1}初配信
+Dialogue: 0,0:00:00.80,0:00:01.90,Default,a002,0,0,0,,{\an8\pos(960,45)\fs52\fscx100.00\bord3\shad1}日本のトレンド
+Dialogue: 0,0:00:01.90,0:00:03.03,Default,a003,0,0,0,,{\an8\pos(960,45)\fs52\fscx100.00\bord3\shad1}1秒で終了
+Dialogue: 0,0:00:03.03,0:00:04.40,Default,a004,0,0,0,,{\an8\pos(960,45)\fs52\fscx100.00\bord3\shad1}ゲームで大盛り上がり
+Dialogue: 0,0:00:04.40,0:00:06.16,Default,a005,0,0,0,,{\an8\pos(960,45)\fs52\fscx100.00\bord3\shad1}最大同接1.5万人
+Dialogue: 0,0:00:06.16,0:00:07.63,Default,a006,0,0,0,,{\an8\pos(960,45)\fs52\fscx100.00\bord3\shad1}Yahooニュースまとめ
+Dialogue: 0,0:00:07.63,0:00:09.90,Default,a007,0,0,0,,{\an8\pos(960,45)\fs52\fscx100.00\bord3\shad1}同接1万人超えのカオスクイズ
+Dialogue: 0,0:00:10.12,0:00:12.42,Default,a008,0,0,0,,{\an8\pos(960,45)\fs52\fscx100.00\bord3\shad1}同接1万人超えのカオスクイズ？
+Dialogue: 0,0:00:13.00,0:00:17.06,Default,a009,0,0,0,,{\an8\pos(960,45)\fs52\fscx100.00\bord3\shad1}視聴者にXで「#初配信してはる」を\Nつけて回答を促す
+Dialogue: 0,0:00:17.06,0:00:18.82,Default,a010,0,0,0,,{\an8\pos(960,45)\fs52\fscx100.00\bord3\shad1}「何してはる？」クイズが大ウケし
+Dialogue: 0,0:00:18.90,0:00:21.80,Default,a011,0,0,0,,{\an8\pos(960,45)\fs52\fscx100.00\bord3\shad1}同時視聴者数はピークで1万人を超えました
+Dialogue: 0,0:00:22.58,0:00:24.26,Default,a012,0,0,0,,{\an8\pos(960,45)\fs52\fscx100.00\bord3\shad1}知らないクイズの話してる
+Dialogue: 0,0:00:27.06,0:00:28.43,Default,a013,0,0,0,,{\an8\pos(960,45)\fs52\fscx100.00\bord3\shad1}ばんわんこ～
+Dialogue: 0,0:00:28.43,0:00:29.00,Default,a014,0,0,0,,{\an8\pos(960,45)\fs52\fscx100.00\bord3\shad1}先日
+Dialogue: 0,0:00:29.00,0:00:29.50,Default,a015,0,0,0,,{\an8\pos(960,45)\fs52\fscx100.00\bord3\shad1}初配信に
+Dialogue: 0,0:00:29.50,0:00:30.40,Default,a016,0,0,0,,{\an8\pos(960,45)\fs52\fscx100.00\bord3\shad1}来てくださった
+Dialogue: 0,0:00:30.40,0:00:32.26,Default,a-s017,0,0,0,,{\an8\pos(960,45)\fs52\fscx100.00\bord3\shad1}同時視聴者数\Nライブ配信中
+Dialogue: 0,0:00:30.40,0:00:32.26,Default,a-s018,0,0,0,,{\an8\pos(960,194.20000000000002)\fs52\fscx100.00\bord3\shad1}最大\N11,884
+Dialogue: 0,0:00:30.40,0:00:32.26,Default,a017,0,0,0,,{\an8\pos(960,343.40000000000003)\fs52\fscx100.00\bord3\shad1}みなさーーん！
+Dialogue: 0,0:00:32.26,0:00:33.90,Default,a018,0,0,0,,{\an8\pos(960,45)\fs52\fscx100.00\bord3\shad1}なにしてはる～
+Dialogue: 0,0:00:33.90,0:00:35.23,Default,a019,0,0,0,,{\an8\pos(960,45)\fs52\fscx100.00\bord3\shad1}どうも新人動画投稿者
+Dialogue: 0,0:00:35.23,0:00:38.10,Default,a020,0,0,0,,{\an8\pos(960,45)\fs52\fscx100.00\bord3\shad1}そしてこんなはずじゃなかった\N初配信を終えたVTuber
+Dialogue: 0,0:00:38.10,0:00:40.20,Default,a021,0,0,0,,{\an8\pos(960,45)\fs52\fscx100.00\bord3\shad1}してはると申しまーす
+Dialogue: 0,0:00:40.20,0:00:41.10,Default,a022,0,0,0,,{\an8\pos(960,45)\fs52\fscx100.00\bord3\shad1}あの～
+Dialogue: 0,0:00:41.10,0:00:42.13,Default,a023,0,0,0,,{\an8\pos(960,45)\fs52\fscx100.00\bord3\shad1}言い訳を！
+Dialogue: 0,0:00:42.13,0:00:43.93,Default,a024,0,0,0,,{\an8\pos(960,45)\fs52\fscx100.00\bord3\shad1}させてもらってもいいでしょうか
+Dialogue: 0,0:00:43.93,0:00:44.80,Default,a025,0,0,0,,{\an8\pos(960,45)\fs52\fscx100.00\bord3\shad1}言い訳を！
+Dialogue: 0,0:00:44.80,0:00:46.76,Default,a026,0,0,0,,{\an8\pos(960,45)\fs52\fscx100.00\bord3\shad1}まず鉄は熱いうちに打てというのに
+Dialogue: 0,0:00:46.76,0:00:48.36,Default,a-s020,0,0,0,,{\an8\pos(960,45)\fs52\fscx100.00\bord3\shad1}18万回視聴 9日前に配信済み\Nどうなってはるー？
+Dialogue: 0,0:00:46.76,0:00:49.40,Default,a027,0,0,0,,{\an8\pos(960,194.20000000000002)\fs52\fscx100.00\bord3\shad1}今回なぜこの動画を出すのが遅れたのか！
+Dialogue: 0,0:00:48.36,0:00:49.40,Default,a-s021,0,0,0,,{\an8\pos(960,45)\fs52\fscx100.00\bord3\shad1}いつの話してる？
+Dialogue: 0,0:00:49.40,0:00:51.13,Default,a028,0,0,0,,{\an8\pos(960,45)\fs52\fscx100.00\bord3\shad1}なぜだと思いますか？
+Dialogue: 0,0:00:51.13,0:00:51.56,Default,a029,0,0,0,,{\an8\pos(960,45)\fs52\fscx100.00\bord3\shad1}そう！
+Dialogue: 0,0:00:51.56,0:00:52.70,Default,a030,0,0,0,,{\an8\pos(960,45)\fs52\fscx100.00\bord3\shad1}その通りです！
+Dialogue: 0,0:00:52.70,0:00:54.36,Default,a031,0,0,0,,{\an8\pos(960,45)\fs52\fscx100.00\bord3\shad1}見られないからですねー
+Dialogue: 0,0:00:54.36,0:00:55.33,Default,a032,0,0,0,,{\an8\pos(960,45)\fs52\fscx100.00\bord3\shad1}私が
+Dialogue: 0,0:00:55.33,0:00:58.06,Default,a033,0,0,0,,{\an8\pos(960,45)\fs52\fscx100.00\bord3\shad1}こんなはずではなかったからですね～
+Dialogue: 0,0:00:58.06,0:00:59.23,Default,a034,0,0,0,,{\an8\pos(960,45)\fs52\fscx100.00\bord3\shad1}共感性羞恥
+Dialogue: 0,0:00:59.23,0:00:59.96,Default,a035,0,0,0,,{\an8\pos(960,45)\fs52\fscx100.00\bord3\shad1}というかあの
+Dialogue: 0,0:00:59.96,0:01:01.33,Default,a036,0,0,0,,{\an8\pos(960,45)\fs52\fscx100.00\bord3\shad1}当事者意識が
+Dialogue: 0,0:01:01.33,0:01:02.43,Default,a037,0,0,0,,{\an8\pos(960,45)\fs52\fscx100.00\bord3\shad1}働いて！
+Dialogue: 0,0:01:02.43,0:01:05.40,Default,a038,0,0,0,,{\an8\pos(960,45)\fs52\fscx100.00\bord3\shad1}実はこれ\Nめちゃくちゃ準備と練習してたんですよ
+Dialogue: 0,0:01:05.40,0:01:06.16,Default,a039,0,0,0,,{\an8\pos(960,45)\fs52\fscx100.00\bord3\shad1}かっこ悪いですけど
+Dialogue: 0,0:01:06.16,0:01:08.86,Default,a040,0,0,0,,{\an8\pos(960,45)\fs52\fscx100.00\bord3\shad1}ほら何回もテスト配信をして
+Dialogue: 0,0:01:08.86,0:01:40.73,Default,a-s023,0,0,0,,{\an8\pos(960,45)\fs52\fscx100.00\bord3\shad1}※練習風景
+Dialogue: 0,0:01:09.56,0:01:11.64,Default,a041,0,0,0,,{\an8\pos(960,126.60000000000001)\fs52\fscx100.00\bord3\shad1}（聞き取り不明）
+Dialogue: 0,0:01:13.66,0:01:14.90,Default,a042,0,0,0,,{\an8\pos(960,126.60000000000001)\fs52\fscx100.00\bord3\shad1}これを乗せてみると
+Dialogue: 0,0:01:20.70,0:01:25.90,Default,a043,0,0,0,,{\an8\pos(960,126.60000000000001)\fs52\fscx100.00\bord3\shad1}（聞き取り不明）
+Dialogue: 0,0:01:29.64,0:01:30.40,Default,a044,0,0,0,,{\an8\pos(960,126.60000000000001)\fs52\fscx100.00\bord3\shad1}ダメだこりゃ
+Dialogue: 0,0:01:30.82,0:01:33.10,Default,a045,0,0,0,,{\an8\pos(960,126.60000000000001)\fs52\fscx100.00\bord3\shad1}世界の果てから
+Dialogue: 0,0:01:33.10,0:01:34.60,Default,a046,0,0,0,,{\an8\pos(960,126.60000000000001)\fs52\fscx100.00\bord3\shad1}I need you
+Dialogue: 0,0:01:36.34,0:01:39.40,Default,a047,0,0,0,,{\an8\pos(960,126.60000000000001)\fs52\fscx100.00\bord3\shad1}（歌詞聞き取り不明）
+Dialogue: 0,0:01:39.42,0:01:42.06,Default,a048,0,0,0,,{\an8\pos(960,126.60000000000001)\fs52\fscx100.00\bord3\shad1}まあちょっと遊んでますけど
+Dialogue: 0,0:01:40.73,0:01:42.06,Default,a-s024,0,0,0,,{\an8\pos(960,45)\fs52\fscx100.00\bord3\shad1}呑気なもんですね
+Dialogue: 0,0:01:42.06,0:01:45.40,Default,a049,0,0,0,,{\an8\pos(960,45)\fs52\fscx100.00\bord3\shad1}意外とPC動いてくれそうだし\N構成変えようかなーとか
+Dialogue: 0,0:01:45.40,0:01:46.76,Default,a050,0,0,0,,{\an8\pos(960,45)\fs52\fscx100.00\bord3\shad1}これもやれそうだなーとか！
+Dialogue: 0,0:01:46.76,0:01:49.30,Default,a051,0,0,0,,{\an8\pos(960,45)\fs52\fscx100.00\bord3\shad1}ラグとか時間とか段取りも確認して！
+Dialogue: 0,0:01:49.30,0:01:50.13,Default,a052,0,0,0,,{\an8\pos(960,45)\fs52\fscx100.00\bord3\shad1}さらっとしれっと
+Dialogue: 0,0:01:50.13,0:01:50.83,Default,a053,0,0,0,,{\an8\pos(960,45)\fs52\fscx100.00\bord3\shad1}スマートに！
+Dialogue: 0,0:01:50.83,0:01:52.03,Default,a054,0,0,0,,{\an8\pos(960,45)\fs52\fscx100.00\bord3\shad1}ジーニアスに！
+Dialogue: 0,0:01:52.03,0:01:52.96,Default,a055,0,0,0,,{\an8\pos(960,45)\fs52\fscx100.00\bord3\shad1}完璧に！
+Dialogue: 0,0:01:52.96,0:01:55.26,Default,a056,0,0,0,,{\an8\pos(960,45)\fs52\fscx100.00\bord3\shad1}こなすつもりだったんですよね～
+Dialogue: 0,0:01:55.26,0:01:57.16,Default,a057,0,0,0,,{\an8\pos(960,45)\fs52\fscx100.00\bord3\shad1}なんなら「やっぱり転生だろ」とか
+Dialogue: 0,0:01:57.16,0:01:58.70,Default,a058,0,0,0,,{\an8\pos(960,45)\fs52\fscx100.00\bord3\shad1}言われちゃおっかなとか！
+Dialogue: 0,0:01:58.70,0:02:00.76,Default,a-s025,0,0,0,,{\an8\pos(960,45)\fs52\fscx100.00\bord3\shad1}恥
+Dialogue: 0,0:01:58.70,0:02:00.76,Default,a059,0,0,0,,{\an8\pos(960,126.60000000000001)\fs52\fscx100.00\bord3\shad1}思っていたわけなんですね～
+Dialogue: 0,0:02:00.76,0:02:01.46,Default,a060,0,0,0,,{\an8\pos(960,45)\fs52\fscx100.00\bord3\shad1}しかし！
+Dialogue: 0,0:02:01.46,0:02:03.13,Default,a061,0,0,0,,{\an8\pos(960,45)\fs52\fscx100.00\bord3\shad1}ことの始まりはこやつ
+Dialogue: 0,0:02:03.13,0:02:05.33,Default,a062,0,0,0,,{\an8\pos(960,45)\fs52\fscx100.00\bord3\shad1}開始1秒で終わる初配信枠
+Dialogue: 0,0:02:05.33,0:02:07.90,Default,a063,0,0,0,,{\an8\pos(960,45)\fs52\fscx100.00\bord3\shad1}配信前に練習してたのって本番と違って
+Dialogue: 0,0:02:07.90,0:02:11.70,Default,a064,0,0,0,,{\an8\pos(960,45)\fs52\fscx100.00\bord3\shad1}「枠を立てずにそのまま限定公開で配信」\Nしてたんですよ
+Dialogue: 0,0:02:11.70,0:02:13.83,Default,a065,0,0,0,,{\an8\pos(960,45)\fs52\fscx100.00\bord3\shad1}でもまあそんなものは誤差だろうと！
+Dialogue: 0,0:02:13.83,0:02:15.83,Default,a-s027,0,0,0,,{\an8\pos(960,45)\fs52\fscx100.00\bord3\shad1}詰めの甘さに定評
+Dialogue: 0,0:02:13.83,0:02:15.83,Default,a066,0,0,0,,{\an8\pos(960,126.60000000000001)\fs52\fscx100.00\bord3\shad1}思っていたわけなんですね
+Dialogue: 0,0:02:15.83,0:02:17.00,Default,a067,0,0,0,,{\an8\pos(960,45)\fs52\fscx100.00\bord3\shad1}そして配信時間！
+Dialogue: 0,0:02:17.00,0:02:17.80,Default,a068,0,0,0,,{\an8\pos(960,45)\fs52\fscx100.00\bord3\shad1}きました！
+Dialogue: 0,0:02:17.80,0:02:21.20,Default,a069,0,0,0,,{\an8\pos(960,45)\fs52\fscx100.00\bord3\shad1}いくぞいくぞいくぞやるぞやるぞやるぞ～
+Dialogue: 0,0:02:21.20,0:02:22.36,Default,a070,0,0,0,,{\an8\pos(960,45)\fs52\fscx100.00\bord3\shad1}ぽちーーー
+Dialogue: 0,0:02:23.36,0:02:23.73,Default,a071,0,0,0,,{\an8\pos(960,45)\fs52\fscx100.00\bord3\shad1}おや？
+Dialogue: 0,0:02:24.50,0:02:26.10,Default,a072,0,0,0,,{\an8\pos(960,45)\fs52\fscx100.00\bord3\shad1}はじまらない
+Dialogue: 0,0:02:26.10,0:02:26.80,Default,a073,0,0,0,,{\an8\pos(960,45)\fs52\fscx100.00\bord3\shad1}ぽち
+Dialogue: 0,0:02:26.80,0:02:27.43,Default,a074,0,0,0,,{\an8\pos(960,45)\fs52\fscx100.00\bord3\shad1}これです！
+Dialogue: 0,0:02:27.43,0:02:28.30,Default,a075,0,0,0,,{\an8\pos(960,45)\fs52\fscx100.00\bord3\shad1}大元凶！
+Dialogue: 0,0:02:28.30,0:02:29.76,Default,a076,0,0,0,,{\an8\pos(960,45)\fs52\fscx100.00\bord3\shad1}この人差し指です！
+Dialogue: 0,0:02:29.76,0:02:31.63,Default,a077,0,0,0,,{\an8\pos(960,45)\fs52\fscx100.00\bord3\shad1}二回クリックしたこの1秒間で
+Dialogue: 0,0:02:31.63,0:02:35.03,Default,a078,0,0,0,,{\an8\pos(960,45)\fs52\fscx100.00\bord3\shad1}開始→終了までが行われてしまったんですね
+Dialogue: 0,0:02:35.03,0:02:37.16,Default,a079,0,0,0,,{\an8\pos(960,45)\fs52\fscx100.00\bord3\shad1}完全に想定していなかった事態ですが
+Dialogue: 0,0:02:37.16,0:02:38.66,Default,a080,0,0,0,,{\an8\pos(960,45)\fs52\fscx100.00\bord3\shad1}人間は焦りを越すと
+Dialogue: 0,0:02:38.66,0:02:40.46,Default,a081,0,0,0,,{\an8\pos(960,45)\fs52\fscx100.00\bord3\shad1}「笑い」が出てしまうモノなのだな
+Dialogue: 0,0:02:40.46,0:02:42.80,Default,a082,0,0,0,,{\an8\pos(960,45)\fs52\fscx100.00\bord3\shad1}という知見を得た瞬間でしたね
+Dialogue: 0,0:02:42.80,0:02:45.56,Default,a083,0,0,0,,{\an8\pos(960,45)\fs52\fscx100.00\bord3\shad1}閉じてしまった枠はもう一回再開できるのか
+Dialogue: 0,0:02:45.56,0:02:48.06,Default,a084,0,0,0,,{\an8\pos(960,45)\fs52\fscx100.00\bord3\shad1}それとももう一回枠を立てるしかないのか
+Dialogue: 0,0:02:48.06,0:02:49.83,Default,a085,0,0,0,,{\an8\pos(960,45)\fs52\fscx100.00\bord3\shad1}でもちゃんと対策しないまま開始して
+Dialogue: 0,0:02:49.83,0:02:52.56,Default,a086,0,0,0,,{\an8\pos(960,45)\fs52\fscx100.00\bord3\shad1}また1秒で終わったらマズすぎるのではないか
+Dialogue: 0,0:02:52.56,0:02:55.40,Default,a087,0,0,0,,{\an8\pos(960,45)\fs52\fscx100.00\bord3\shad1}それより先に現状報告しないといけなくないか
+Dialogue: 0,0:02:55.40,0:02:57.53,Default,a088,0,0,0,,{\an8\pos(960,45)\fs52\fscx100.00\bord3\shad1}なんか思ったより人多くないか
+Dialogue: 0,0:02:57.53,0:03:01.23,Default,a089,0,0,0,,{\an8\pos(960,45)\fs52\fscx100.00\bord3\shad1}調べる時間もchatGPTに\N説明してる時間もなかったので
+Dialogue: 0,0:03:01.23,0:03:02.30,Default,a090,0,0,0,,{\an8\pos(960,45)\fs52\fscx100.00\bord3\shad1}ええい、ままよ！と
+Dialogue: 0,0:03:02.30,0:03:06.50,Default,a091,0,0,0,,{\an8\pos(960,45)\fs52\fscx100.00\bord3\shad1}適当なタイトルで新たに配信を\N開始してみたわけなんですね
+Dialogue: 0,0:03:04.00,0:03:06.50,Default,a-s029,0,0,0,,{\an8\pos(960,194.20000000000002)\fs52\fscx100.00\bord3\shad1}してはる初配信2
+Dialogue: 0,0:03:04.03,0:03:06.50,Default,a-s030,0,0,0,,{\an8\pos(960,275.8)\fs52\fscx100.00\bord3\shad1}にしても
+Dialogue: 0,0:03:06.50,0:03:07.83,Default,a092,0,0,0,,{\an8\pos(960,45)\fs52\fscx100.00\bord3\shad1}ぽち～と
+Dialogue: 0,0:03:07.83,0:03:10.13,Default,a093,0,0,0,,{\an8\pos(960,45)\fs52\fscx100.00\bord3\shad1}その配信、冒頭がこちらです
+Dialogue: 0,0:03:10.13,0:03:11.63,Default,a094,0,0,0,,{\an8\pos(960,45)\fs52\fscx100.00\bord3\shad1}一緒に血涙を流しながら
+Dialogue: 0,0:03:11.63,0:03:14.10,Default,a095,0,0,0,,{\an8\pos(960,45)\fs52\fscx100.00\bord3\shad1}配信を振り返ってまいりましょう
+Dialogue: 0,0:03:12.83,0:03:14.10,Default,a-s031,0,0,0,,{\an8\pos(960,126.60000000000001)\fs52\fscx100.00\bord3\shad1}流すのは私だけか…
+Dialogue: 0,0:03:14.10,0:03:16.36,Default,a-s032,0,0,0,,{\an8\pos(960,45)\fs52\fscx100.00\bord3\shad1}始まるよ
+Dialogue: 0,0:03:14.10,0:05:12.80,Default,a-s034,0,0,0,,{\an8\pos(960,126.60000000000001)\fs52\fscx100.00\bord3\shad1}※冒頭ノーカット（お使いの端末は正常です）
+Dialogue: 0,0:03:16.96,0:03:19.30,Default,a096,0,0,0,,{\an8\pos(960,45)\fs52\fscx100.00\bord3\shad1}あ…あー
+Dialogue: 0,0:03:22.84,0:03:23.90,Default,a097,0,0,0,,{\an8\pos(960,45)\fs52\fscx100.00\bord3\shad1}聞こえてますか？
+Dialogue: 0,0:03:24.60,0:03:25.54,Default,a098,0,0,0,,{\an8\pos(960,45)\fs52\fscx100.00\bord3\shad1}聞こえてますか？
+Dialogue: 0,0:03:26.42,0:03:26.95,Default,a099,0,0,0,,{\an8\pos(960,45)\fs52\fscx100.00\bord3\shad1}皆さん
+Dialogue: 0,0:03:27.72,0:03:28.52,Default,a100,0,0,0,,{\an8\pos(960,45)\fs52\fscx100.00\bord3\shad1}ばんわんこ～
+Dialogue: 0,0:03:29.56,0:03:32.18,Default,a101,0,0,0,,{\an8\pos(960,45)\fs52\fscx100.00\bord3\shad1}待機してくださっていた皆さん
+Dialogue: 0,0:03:34.44,0:03:37.06,Default,a102,0,0,0,,{\an8\pos(960,45)\fs52\fscx100.00\bord3\shad1}初配信来てくださった皆さん
+Dialogue: 0,0:03:38.34,0:03:39.72,Default,a103,0,0,0,,{\an8\pos(960,45)\fs52\fscx100.00\bord3\shad1}なにしてはる～
+Dialogue: 0,0:03:41.16,0:03:42.38,Default,a104,0,0,0,,{\an8\pos(960,45)\fs52\fscx100.00\bord3\shad1}どうも皆様
+Dialogue: 0,0:03:43.18,0:03:46.78,Default,a105,0,0,0,,{\an8\pos(960,45)\fs52\fscx100.00\bord3\shad1}新進気鋭の動画投稿者 してはると申します
+Dialogue: 0,0:03:48.50,0:03:51.04,Default,a106,0,0,0,,{\an8\pos(960,45)\fs52\fscx100.00\bord3\shad1}どうでしょうか 見えておりますでしょうか
+Dialogue: 0,0:03:53.58,0:03:55.16,Default,a107,0,0,0,,{\an8\pos(960,45)\fs52\fscx100.00\bord3\shad1}音量 音質
+Dialogue: 0,0:03:55.50,0:03:58.54,Default,a108,0,0,0,,{\an8\pos(960,208.20000000000002)\fs52\fscx100.00\bord3\shad1}音質が悪いのはちょっと\N確認済みなんですけど
+Dialogue: 0,0:03:59.52,0:04:01.54,Default,a109,0,0,0,,{\an8\pos(960,45)\fs52\fscx100.00\bord3\shad1}などなど大丈夫でしょうか
+Dialogue: 0,0:04:03.30,0:04:05.32,Default,a110,0,0,0,,{\an8\pos(960,45)\fs52\fscx100.00\bord3\shad1}なんとこの配信ですね
+Dialogue: 0,0:04:05.90,0:04:08.46,Default,a111,0,0,0,,{\an8\pos(960,208.20000000000002)\fs52\fscx100.00\bord3\shad1}（年数聞き取り不明）のパソコンから\Nお送りしておりまして
+Dialogue: 0,0:04:10.68,0:04:12.88,Default,a112,0,0,0,,{\an8\pos(960,45)\fs52\fscx100.00\bord3\shad1}マイクはいいやつ使ってるんですけど
+Dialogue: 0,0:04:13.26,0:04:17.77,Default,a113,0,0,0,,{\an8\pos(960,45)\fs52\fscx100.00\bord3\shad1}このどうも2013年のパソコンのせいで
+Dialogue: 0,0:04:18.34,0:04:21.76,Default,a114,0,0,0,,{\an8\pos(960,45)\fs52\fscx100.00\bord3\shad1}音質はね かなり悪い
+Dialogue: 0,0:04:21.96,0:04:25.40,Default,a115,0,0,0,,{\an8\pos(960,208.20000000000002)\fs52\fscx100.00\bord3\shad1}というところは\Nご了承いただけますと幸いです
+Dialogue: 0,0:04:26.10,0:04:28.48,Default,a116,0,0,0,,{\an8\pos(960,45)\fs52\fscx100.00\bord3\shad1}ので ちょっと音量の方だけね
+Dialogue: 0,0:04:28.66,0:04:30.44,Default,a117,0,0,0,,{\an8\pos(960,45)\fs52\fscx100.00\bord3\shad1}皆様にご協力いただく
+Dialogue: 0,0:04:32.92,0:04:33.58,Default,a118,0,0,0,,{\an8\pos(960,45)\fs52\fscx100.00\bord3\shad1}まさか
+Dialogue: 0,0:04:36.18,0:04:38.52,Default,a119,0,0,0,,{\an8\pos(960,45)\fs52\fscx100.00\bord3\shad1}（聞き取り不明）
+Dialogue: 0,0:04:46.78,0:04:47.30,Default,1-s140,0,0,0,,{\an8\pos(960,45)\fs52\fscx100.00\bord3\shad1}でしょうか？
+Dialogue: 0,0:04:47.62,0:04:48.58,Default,1-s141,0,0,0,,{\an8\pos(960,45)\fs52\fscx100.00\bord3\shad1}聞こえておりますね
+Dialogue: 0,0:05:02.04,0:05:03.38,Default,1-s143,0,0,0,,{\an8\pos(960,45)\fs52\fscx100.00\bord3\shad1}なんちゃって
+Dialogue: 0,0:05:03.54,0:05:04.28,Default,1-s144,0,0,0,,{\an8\pos(960,45)\fs52\fscx100.00\bord3\shad1}なんちゃって
+Dialogue: 0,0:05:05.46,0:05:07.36,Default,1-s145,0,0,0,,{\an8\pos(960,45)\fs52\fscx100.00\bord3\shad1}いやー びっくりしました
+Dialogue: 0,0:05:08.48,0:05:12.04,Default,1-s146,0,0,0,,{\an8\pos(960,45)\fs52\fscx100.00\bord3\shad1}化石パソコン 耐えられなかったなと思いました
+Dialogue: 0,0:05:13.10,0:05:14.10,Default,b001,0,0,0,,{\an8\pos(960,45)\fs52\fscx100.00\bord3\shad1}このように！
+Dialogue: 0,0:05:14.10,0:05:16.66,Default,b002,0,0,0,,{\an8\pos(960,45)\fs52\fscx100.00\bord3\shad1}私はスマートに生配信をこなす前提で
+Dialogue: 0,0:05:16.66,0:05:17.76,Default,b003,0,0,0,,{\an8\pos(960,45)\fs52\fscx100.00\bord3\shad1}「ひっかけOP」
+Dialogue: 0,0:05:17.76,0:05:20.20,Default,b004,0,0,0,,{\an8\pos(960,45)\fs52\fscx100.00\bord3\shad1}作ってしまっていたわけなんですね
+Dialogue: 0,0:05:20.20,0:05:21.90,Default,b005,0,0,0,,{\an8\pos(960,45)\fs52\fscx100.00\bord3\shad1}恥ずかしいですね
+Dialogue: 0,0:05:21.90,0:05:23.70,Default,b006,0,0,0,,{\an8\pos(960,45)\fs52\fscx100.00\bord3\shad1}フフン、全てを見透かしていますよ
+Dialogue: 0,0:05:23.70,0:05:26.13,Default,b007,0,0,0,,{\an8\pos(960,45)\fs52\fscx100.00\bord3\shad1}というふうに\N構成してしまっているこの配信
+Dialogue: 0,0:05:26.13,0:05:28.93,Default,b008,0,0,0,,{\an8\pos(960,45)\fs52\fscx100.00\bord3\shad1}やりづらさが半端ではなかったですね
+Dialogue: 0,0:05:28.93,0:05:30.76,Default,b009,0,0,0,,{\an8\pos(960,45)\fs52\fscx100.00\bord3\shad1}では続きを見ていきましょう
+Dialogue: 0,0:05:31.78,0:05:34.46,Default,1-s154,0,0,0,,{\an8\pos(960,45)\fs52\fscx100.00\bord3\shad1}ちょっとラグ大丈夫ですか？
+Dialogue: 0,0:05:34.62,0:05:36.56,Default,1-s155,0,0,0,,{\an8\pos(960,45)\fs52\fscx100.00\bord3\shad1}今 挨拶されてるんですけど
+Dialogue: 0,0:05:37.12,0:05:39.94,Default,1-s156,0,0,0,,{\an8\pos(960,45)\fs52\fscx100.00\bord3\shad1}こんなことになるとは思っておりませんでした
+Dialogue: 0,0:05:40.34,0:05:41.06,Default,1-s157,0,0,0,,{\an8\pos(960,45)\fs52\fscx100.00\bord3\shad1}もうちょっとね
+Dialogue: 0,0:05:41.36,0:05:43.86,Default,1-s158,0,0,0,,{\an8\pos(960,45)\fs52\fscx100.00\bord3\shad1}ちゃんとスマートにやるつもりだったんですよ
+Dialogue: 0,0:05:44.18,0:05:47.68,Default,1-s159,0,0,0,,{\an8\pos(960,45)\fs52\fscx100.00\bord3\shad1}ちょっと皆様 何に対して驚いているのか\N全然わかりません
+Dialogue: 0,0:05:47.70,0:05:48.46,Default,b010,0,0,0,,{\an8\pos(960,45)\fs52\fscx100.00\bord3\shad1}はい
+Dialogue: 0,0:05:48.46,0:05:49.13,Default,b011,0,0,0,,{\an8\pos(960,45)\fs52\fscx100.00\bord3\shad1}コメント！
+Dialogue: 0,0:05:49.23,0:05:52.16,Default,b012,0,0,0,,{\an8\pos(960,45)\fs52\fscx100.00\bord3\shad1}ちゃんと拾えるように\N別端末で自分の配信をつけて
+Dialogue: 0,0:05:52.16,0:05:53.53,Default,b013,0,0,0,,{\an8\pos(960,45)\fs52\fscx100.00\bord3\shad1}準備をしていました！
+Dialogue: 0,0:05:53.53,0:05:55.76,Default,b-s001,0,0,0,,{\an8\pos(960,45)\fs52\fscx100.00\bord3\shad1}配信確認用\Nipad
+Dialogue: 0,0:05:53.53,0:05:55.76,Default,b-s002,0,0,0,,{\an8\pos(960,194.20000000000002)\fs52\fscx100.00\bord3\shad1}モニター
+Dialogue: 0,0:05:53.53,0:05:55.76,Default,b-s003,0,0,0,,{\an8\pos(960,275.8)\fs52\fscx100.00\bord3\shad1}カンペ カンニング＆\Nコメント確認予備\Nスマホ
+Dialogue: 0,0:05:53.53,0:05:55.76,Default,b014,0,0,0,,{\an8\pos(960,492.6)\fs52\fscx100.00\bord3\shad1}当日のデスクの様子がこちら
+Dialogue: 0,0:05:55.76,0:05:58.60,Default,b015,0,0,0,,{\an8\pos(960,45)\fs52\fscx100.00\bord3\shad1}そして配信中の様子がこちら
+Dialogue: 0,0:05:56.93,0:05:58.60,Default,b-s004,0,0,0,,{\an8\pos(960,126.60000000000001)\fs52\fscx100.00\bord3\shad1}わんコメ\Nコメント
+Dialogue: 0,0:05:56.93,0:05:58.60,Default,b-s005,0,0,0,,{\an8\pos(960,275.8)\fs52\fscx100.00\bord3\shad1}OBSコメント
+Dialogue: 0,0:05:56.93,0:05:58.60,Default,b-s006,0,0,0,,{\an8\pos(960,357.40000000000003)\fs52\fscx100.00\bord3\shad1}Youtube ポップアウト\Nコメント
+Dialogue: 0,0:05:56.93,0:05:58.60,Default,b-s007,0,0,0,,{\an8\pos(960,506.6)\fs52\fscx100.00\bord3\shad1}YouTube\Nコメント
+Dialogue: 0,0:05:56.93,0:05:58.60,Default,b-s008,0,0,0,,{\an8\pos(960,655.8000000000001)\fs52\fscx100.00\bord3\shad1}YouTube\Nコメント
+Dialogue: 0,0:05:58.60,0:06:01.60,Default,b-s004-shrink,0,0,0,,{\an8\pos(960,45)\fs52\fscx100.00\bord3\shad1}わんコメ\Nコメント
+Dialogue: 0,0:05:58.60,0:06:01.60,Default,b-s005-shrink,0,0,0,,{\an8\pos(960,194.20000000000002)\fs52\fscx100.00\bord3\shad1}OBSコメント
+Dialogue: 0,0:05:58.60,0:06:01.60,Default,b-s006-shrink,0,0,0,,{\an8\pos(960,275.8)\fs52\fscx100.00\bord3\shad1}Youtube ポップアウト\Nコメント
+Dialogue: 0,0:05:58.60,0:06:01.60,Default,b-s007-shrink,0,0,0,,{\an8\pos(960,425.0)\fs52\fscx100.00\bord3\shad1}YouTube\Nコメント
+Dialogue: 0,0:05:58.60,0:06:01.60,Default,b-s008-shrink,0,0,0,,{\an8\pos(960,574.2)\fs52\fscx100.00\bord3\shad1}YouTube\Nコメント
+Dialogue: 0,0:05:58.60,0:05:59.50,Default,b016,0,0,0,,{\an8\pos(960,723.4000000000001)\fs52\fscx100.00\bord3\shad1}えー
+Dialogue: 0,0:05:59.50,0:06:02.93,Default,b017,0,0,0,,{\an8\pos(960,723.4000000000001)\fs52\fscx100.00\bord3\shad1}どれを見たらいいか分からなくなってしまいました
+Dialogue: 0,0:06:01.60,0:06:02.93,Default,b-s009,0,0,0,,{\an8\pos(960,45)\fs52\fscx100.00\bord3\shad1}愚か
+Dialogue: 0,0:06:02.93,0:06:03.93,Default,b018,0,0,0,,{\an8\pos(960,45)\fs52\fscx100.00\bord3\shad1}ということで
+Dialogue: 0,0:06:03.93,0:06:06.30,Default,b019,0,0,0,,{\an8\pos(960,45)\fs52\fscx100.00\bord3\shad1}ここからはコメントとのやり取りをほぼせず
+Dialogue: 0,0:06:06.30,0:06:07.80,Default,b020,0,0,0,,{\an8\pos(960,45)\fs52\fscx100.00\bord3\shad1}一人で喋っています
+Dialogue: 0,0:06:06.96,0:06:07.80,Default,b-s047,0,0,0,,{\an8\pos(960,126.60000000000001)\fs52\fscx100.00\bord3\shad1}生配信とは
+Dialogue: 0,0:06:07.80,0:06:10.36,Default,b021,0,0,0,,{\an8\pos(960,45)\fs52\fscx100.00\bord3\shad1}配信長くて見られねーわという方のために
+Dialogue: 0,0:06:10.36,0:06:13.00,Default,b022,0,0,0,,{\an8\pos(960,45)\fs52\fscx100.00\bord3\shad1}かいつまんで配信の切り抜きをお送りします
+Dialogue: 0,0:06:13.00,0:06:16.88,Default,b-s010,0,0,0,,{\an8\pos(960,45)\fs52\fscx100.00\bord3\shad1}何奴？
+Dialogue: 0,0:06:14.16,0:06:16.02,Default,1-s170,0,0,0,,{\an8\pos(960,126.60000000000001)\fs52\fscx100.00\bord3\shad1}スライドを作ってまいりました
+Dialogue: 0,0:06:16.88,0:06:19.18,Default,1-s171,0,0,0,,{\an8\pos(960,45)\fs52\fscx100.00\bord3\shad1}お前は一体何奴なのかと
+Dialogue: 0,0:06:19.48,0:06:21.96,Default,1-s172,0,0,0,,{\an8\pos(960,45)\fs52\fscx100.00\bord3\shad1}バックに誰かいるのではないかと
+Dialogue: 0,0:06:22.34,0:06:24.50,Default,1-s173,0,0,0,,{\an8\pos(960,45)\fs52\fscx100.00\bord3\shad1}企業がついているのではないかと
+Dialogue: 0,0:06:24.92,0:06:26.62,Default,1-s174,0,0,0,,{\an8\pos(960,45)\fs52\fscx100.00\bord3\shad1}転生なのではないかと
+Dialogue: 0,0:06:26.73,0:06:30.03,Default,b-s014,0,0,0,,{\an8\pos(960,45)\fs52\fscx100.00\bord3\shad1}何奴
+Dialogue: 0,0:06:26.94,0:06:29.66,Default,1-s175,0,0,0,,{\an8\pos(960,126.60000000000001)\fs52\fscx100.00\bord3\shad1}改めて自己紹介をさせていただきます
+Dialogue: 0,0:06:30.20,0:06:32.96,Default,1-s176,0,0,0,,{\an8\pos(960,45)\fs52\fscx100.00\bord3\shad1}キャラデザ イラスト Live2D 企画
+Dialogue: 0,0:06:33.20,0:06:37.18,Default,1-s177,0,0,0,,{\an8\pos(960,45)\fs52\fscx100.00\bord3\shad1}撮影 編集 サムネ 告知 SNS運用などなど
+Dialogue: 0,0:06:37.38,0:06:40.28,Default,1-s180,0,0,0,,{\an8\pos(960,45)\fs52\fscx100.00\bord3\shad1}全て個人で運営をしております
+Dialogue: 0,0:06:40.80,0:06:43.44,Default,1-s181,0,0,0,,{\an8\pos(960,45)\fs52\fscx100.00\bord3\shad1}こうなってくるとどうなると思いますか？ 皆さん
+Dialogue: 0,0:06:44.42,0:06:44.94,Default,1-s182,0,0,0,,{\an8\pos(960,45)\fs52\fscx100.00\bord3\shad1}そうです
+Dialogue: 0,0:06:45.62,0:06:48.14,Default,b023,0,0,0,,{\an8\pos(960,45)\fs52\fscx100.00\bord3\shad1}完全孤立してしまうわけなんですね
+Dialogue: 0,0:06:48.16,0:06:51.38,Default,b024,0,0,0,,{\an8\pos(960,45)\fs52\fscx100.00\bord3\shad1}完全孤独になってしまっているわけなんですね
+Dialogue: 0,0:06:51.92,0:06:55.12,Default,1-s186,0,0,0,,{\an8\pos(960,45)\fs52\fscx100.00\bord3\shad1}では なぜしてはるはVTuberになったのか？
+Dialogue: 0,0:06:55.98,0:06:57.50,Default,1-s187,0,0,0,,{\an8\pos(960,45)\fs52\fscx100.00\bord3\shad1}なぜだと思いますか？ 皆さん
+Dialogue: 0,0:06:57.73,0:07:03.43,Default,b-s021,0,0,0,,{\an8\pos(960,45)\fs52\fscx100.00\bord3\shad1}ヒント
+Dialogue: 0,0:06:57.96,0:07:01.36,Default,1-s188,0,0,0,,{\an8\pos(960,126.60000000000001)\fs52\fscx100.00\bord3\shad1}ヒントは「し」です 「し」から始まる言葉ですね
+Dialogue: 0,0:07:01.36,0:07:03.43,Default,b-s022,0,0,0,,{\an8\pos(960,126.60000000000001)\fs52\fscx100.00\bord3\shad1}し
+Dialogue: 0,0:07:02.02,0:07:03.12,Default,1-s189,0,0,0,,{\an8\pos(960,208.20000000000002)\fs52\fscx100.00\bord3\shad1}何だと思いますか？
+Dialogue: 0,0:07:03.32,0:07:06.50,Default,1-s190,0,0,0,,{\an8\pos(960,208.20000000000002)\fs52\fscx100.00\bord3\shad1}「してみたかったから」「仕事がないなった」
+Dialogue: 0,0:07:07.34,0:07:08.78,Default,1-s191,0,0,0,,{\an8\pos(960,45)\fs52\fscx100.00\bord3\shad1}承認欲求モンスター
+Dialogue: 0,0:07:08.33,0:07:09.13,Default,b-s026,0,0,0,,{\an8\pos(960,126.60000000000001)\fs52\fscx100.00\bord3\shad1}はい
+Dialogue: 0,0:07:09.13,0:07:13.63,Default,b-s021-return,0,0,0,,{\an8\pos(960,45)\fs52\fscx100.00\bord3\shad1}ヒント
+Dialogue: 0,0:07:09.13,0:07:13.63,Default,b-s022-return,0,0,0,,{\an8\pos(960,126.60000000000001)\fs52\fscx100.00\bord3\shad1}し
+Dialogue: 0,0:07:09.38,0:07:11.34,Default,1-s193,0,0,0,,{\an8\pos(960,208.20000000000002)\fs52\fscx100.00\bord3\shad1}皆様 正解が出ていませんね
+Dialogue: 0,0:07:12.48,0:07:13.72,Default,1-s196,0,0,0,,{\an8\pos(960,208.20000000000002)\fs52\fscx100.00\bord3\shad1}正解はこちらです
+Dialogue: 0,0:07:14.06,0:07:15.10,Default,1-s197,0,0,0,,{\an8\pos(960,45)\fs52\fscx100.00\bord3\shad1}そう 死ですね
+Dialogue: 0,0:07:16.28,0:07:18.64,Default,1-s198,0,0,0,,{\an8\pos(960,45)\fs52\fscx100.00\bord3\shad1}英語でいうところのデッドですね
+Dialogue: 0,0:07:19.28,0:07:22.76,Default,1-s199,0,0,0,,{\an8\pos(960,45)\fs52\fscx100.00\bord3\shad1}人間は死ぬのに何を取り繕う必要があるのか
+Dialogue: 0,0:07:23.08,0:07:26.10,Default,1-s200,0,0,0,,{\an8\pos(960,45)\fs52\fscx100.00\bord3\shad1}誰に気を遣って生きているのかと思って
+Dialogue: 0,0:07:26.36,0:07:29.42,Default,1-s201,0,0,0,,{\an8\pos(960,45)\fs52\fscx100.00\bord3\shad1}してはるが誕生したというわけなんですね
+Dialogue: 0,0:07:30.03,0:07:34.03,Default,b-s035,0,0,0,,{\an8\pos(960,45)\fs52\fscx100.00\bord3\shad1}やらない理由の方が少ない
+Dialogue: 0,0:07:30.16,0:07:33.06,Default,1-s204,0,0,0,,{\an8\pos(960,126.60000000000001)\fs52\fscx100.00\bord3\shad1}ちょっと真面目な話をしてしまったので
+Dialogue: 0,0:07:33.34,0:07:36.62,Default,1-s205,0,0,0,,{\an8\pos(960,126.60000000000001)\fs52\fscx100.00\bord3\shad1}ここでみんなと遊ぶミニ企画コーナー
+Dialogue: 0,0:07:36.62,0:07:44.26,Default,b-s036,0,0,0,,{\an8\pos(960,45)\fs52\fscx100.00\bord3\shad1}みんなとあそぼう！
+Dialogue: 0,0:07:36.62,0:07:44.26,Default,b-s037,0,0,0,,{\an8\pos(960,126.60000000000001)\fs52\fscx100.00\bord3\shad1}ミニ企画コーナー
+Dialogue: 0,0:07:37.26,0:07:39.56,Default,1-s206,0,0,0,,{\an8\pos(960,208.20000000000002)\fs52\fscx100.00\bord3\shad1}をやろうと思ったんですが
+Dialogue: 0,0:07:39.76,0:07:41.38,Default,1-s207,0,0,0,,{\an8\pos(960,208.20000000000002)\fs52\fscx100.00\bord3\shad1}ちょっとできるかな
+Dialogue: 0,0:07:41.92,0:07:43.20,Default,1-s208,0,0,0,,{\an8\pos(960,208.20000000000002)\fs52\fscx100.00\bord3\shad1}強行突破していきます
+Dialogue: 0,0:07:43.74,0:07:49.10,Default,1-s209,0,0,0,,{\an8\pos(960,208.20000000000002)\fs52\fscx100.00\bord3\shad1}今回は2013年PCの限界を知ろうということで
+Dialogue: 0,0:07:48.96,0:08:04.13,Default,b-s041-heading,0,0,0,,{\an8\pos(960,45)\fs52\fscx100.00\bord3\shad1}視聴者\N連投注意！
+Dialogue: 0,0:07:48.96,0:08:04.13,Default,b-s041-types,0,0,0,,{\an8\pos(960,289.8)\fs52\fscx100.00\bord3\shad1}・絵文字コメ\N・特殊文字コメ\N・長文コメ
+Dialogue: 0,0:07:49.38,0:07:52.00,Default,1-s210,0,0,0,,{\an8\pos(960,194.20000000000002)\fs52\fscx100.00\bord3\shad1}してはるのPCに負荷をかけていきます
+Dialogue: 0,0:07:52.40,0:07:55.86,Default,1-s211,0,0,0,,{\an8\pos(960,506.6)\fs52\fscx100.00\bord3\shad1}サイトをいっぱい開くとか\N画面いっぱい動かすとか
+Dialogue: 0,0:07:55.96,0:07:57.92,Default,1-s212,0,0,0,,{\an8\pos(960,194.20000000000002)\fs52\fscx100.00\bord3\shad1}分身するとかをしていきますので
+Dialogue: 0,0:07:58.46,0:08:00.94,Default,1-s214,0,0,0,,{\an8\pos(960,194.20000000000002)\fs52\fscx100.00\bord3\shad1}視聴者の皆様におかれましては
+Dialogue: 0,0:08:01.40,0:08:03.94,Default,1-s215,0,0,0,,{\an8\pos(960,194.20000000000002)\fs52\fscx100.00\bord3\shad1}よければコメントでご協力ください
+Dialogue: 0,0:08:04.13,0:08:09.10,Default,b-s042,0,0,0,,{\an8\pos(960,45)\fs52\fscx100.00\bord3\shad1}※ストレスフル配信中
+Dialogue: 0,0:08:04.13,0:08:09.10,Default,b-s043,0,0,0,,{\an8\pos(960,126.60000000000001)\fs52\fscx100.00\bord3\shad1}・してはるの化石PCがどこまでの負荷に耐えられるか検証しています。
+Dialogue: 0,0:08:04.13,0:08:09.10,Default,b-s044,0,0,0,,{\an8\pos(960,208.20000000000002)\fs52\fscx100.00\bord3\shad1}・限界を察知したらコメントで教えてください。
+Dialogue: 0,0:08:04.13,0:08:09.10,Default,b-s045,0,0,0,,{\an8\pos(960,289.8)\fs52\fscx100.00\bord3\shad1}ミニ企画コーナー
+Dialogue: 0,0:08:06.42,0:08:09.12,Default,1-s217,0,0,0,,{\an8\pos(960,371.40000000000003)\fs52\fscx100.00\bord3\shad1}今北産業用に\Nちゃんと三行で収めておきました
+Dialogue: 0,0:08:11.22,0:08:14.20,Default,1-s219,0,0,0,,{\an8\pos(960,45)\fs52\fscx100.00\bord3\shad1}こちら してはるカカポも用意しました
+Dialogue: 0,0:08:15.00,0:08:17.46,Default,1-s220,0,0,0,,{\an8\pos(960,45)\fs52\fscx100.00\bord3\shad1}そして してはるも してはるも
+Dialogue: 0,0:08:18.04,0:08:19.60,Default,1-s221,0,0,0,,{\an8\pos(960,45)\fs52\fscx100.00\bord3\shad1}分身していこうと思います
+Dialogue: 0,0:08:21.92,0:08:23.18,Default,1-s222,0,0,0,,{\an8\pos(960,45)\fs52\fscx100.00\bord3\shad1}サイト開きます
+Dialogue: 0,0:08:25.14,0:08:28.40,Default,1-s224,0,0,0,,{\an8\pos(960,45)\fs52\fscx100.00\bord3\shad1}1 2 3 4 5 6 7 8
+Dialogue: 0,0:08:28.64,0:08:30.40,Default,1-s229,0,0,0,,{\an8\pos(960,45)\fs52\fscx100.00\bord3\shad1}9 10 11 12 13 14 15 16
+Dialogue: 0,0:08:30.58,0:08:34.20,Default,1-s230,0,0,0,,{\an8\pos(960,45)\fs52\fscx100.00\bord3\shad1}17 18 19 20 30 40
+Dialogue: 0,0:08:36.04,0:08:36.60,Default,1-s231,0,0,0,,{\an8\pos(960,45)\fs52\fscx100.00\bord3\shad1}50
+Dialogue: 0,0:08:37.90,0:08:38.45,Default,1-s232,0,0,0,,{\an8\pos(960,45)\fs52\fscx100.00\bord3\shad1}90
+Dialogue: 0,0:08:40.44,0:08:41.54,Default,1-s233,0,0,0,,{\an8\pos(960,45)\fs52\fscx100.00\bord3\shad1}100開きました
+Dialogue: 0,0:08:43.66,0:08:44.62,Default,1-s234,0,0,0,,{\an8\pos(960,45)\fs52\fscx100.00\bord3\shad1}あれ？ あれ？
+Dialogue: 0,0:08:45.06,0:08:45.64,Default,1-s236,0,0,0,,{\an8\pos(960,45)\fs52\fscx100.00\bord3\shad1}まずそう
+Dialogue: 0,0:08:48.48,0:08:49.82,Default,1-s237,0,0,0,,{\an8\pos(960,45)\fs52\fscx100.00\bord3\shad1}ちょっとやめておきましょうか
+Dialogue: 0,0:08:50.43,0:08:59.26,Default,b-s046,0,0,0,,{\an8\pos(960,45)\fs52\fscx100.00\bord3\shad1}ストップ！\N落ち着いてね
+Dialogue: 0,0:08:50.62,0:08:53.58,Default,1-s239,0,0,0,,{\an8\pos(960,194.20000000000002)\fs52\fscx100.00\bord3\shad1}それ今動いてますか？ これ今大丈夫ですか？
+Dialogue: 0,0:08:54.08,0:08:56.84,Default,1-s240,0,0,0,,{\an8\pos(960,194.20000000000002)\fs52\fscx100.00\bord3\shad1}今193ページ開いております
+Dialogue: 0,0:08:57.36,0:08:58.82,Default,1-s241,0,0,0,,{\an8\pos(960,194.20000000000002)\fs52\fscx100.00\bord3\shad1}ちょっと画面変えましょうか
+Dialogue: 0,0:09:00.30,0:09:01.64,Default,1-s244,0,0,0,,{\an8\pos(960,45)\fs52\fscx100.00\bord3\shad1}全部がぐるぐるになっています
+Dialogue: 0,0:09:02.34,0:09:03.02,Default,1-s245,0,0,0,,{\an8\pos(960,45)\fs52\fscx100.00\bord3\shad1}消えないです
+Dialogue: 0,0:09:04.26,0:09:07.44,Default,1-s246,0,0,0,,{\an8\pos(960,45)\fs52\fscx100.00\bord3\shad1}ちょっとカクカク待ちに話すんですけど
+Dialogue: 0,0:09:07.72,0:09:10.52,Default,1-s248,0,0,0,,{\an8\pos(960,45)\fs52\fscx100.00\bord3\shad1}ここの数字 気がつきました？
+Dialogue: 0,0:09:10.72,0:09:12.02,Default,1-s250,0,0,0,,{\an8\pos(960,45)\fs52\fscx100.00\bord3\shad1}これですね
+Dialogue: 0,0:09:12.38,0:09:14.54,Default,1-s251,0,0,0,,{\an8\pos(960,45)\fs52\fscx100.00\bord3\shad1}心拍数となっております
+Dialogue: 0,0:09:12.46,0:09:16.23,Default,c-s001,0,0,0,,{\an8\pos(960,126.60000000000001)\fs52\fscx100.00\bord3\shad1}本来、これを中心に\N振り返る予定でした
+Dialogue: 0,0:09:15.60,0:09:20.36,Default,1-s254,0,0,0,,{\an8\pos(960,275.8)\fs52\fscx100.00\bord3\shad1}してはる初配信を心拍数で\N表しておこうかなと思って
+Dialogue: 0,0:09:16.23,0:09:19.53,Default,c-s002,0,0,0,,{\an8\pos(960,45)\fs52\fscx100.00\bord3\shad1}それどころでは\Nなくなったため
+Dialogue: 0,0:09:19.53,0:09:22.46,Default,c-s003,0,0,0,,{\an8\pos(960,45)\fs52\fscx100.00\bord3\shad1}バラしちゃった
+Dialogue: 0,0:09:20.82,0:09:27.00,Default,1-s256,0,0,0,,{\an8\pos(960,126.60000000000001)\fs52\fscx100.00\bord3\shad1}いつも心拍数が遅いので\N50とかになる時も全然あるんですけど
+Dialogue: 0,0:09:27.38,0:09:29.44,Default,1-s258,0,0,0,,{\an8\pos(960,45)\fs52\fscx100.00\bord3\shad1}ちょっと破裂してしまいます
+Dialogue: 0,0:09:29.92,0:09:32.26,Default,1-s260,0,0,0,,{\an8\pos(960,45)\fs52\fscx100.00\bord3\shad1}これは成長型コンテンツなので
+Dialogue: 0,0:09:32.98,0:09:37.06,Default,1-s262,0,0,0,,{\an8\pos(960,45)\fs52\fscx100.00\bord3\shad1}これが3年後どうなるか\N見ものだと思いませんか？
+Dialogue: 0,0:09:37.24,0:09:40.32,Default,1-s263,0,0,0,,{\an8\pos(960,45)\fs52\fscx100.00\bord3\shad1}私は50のまま配信に耐えたいですよ
+Dialogue: 0,0:09:40.96,0:09:42.22,Default,1-s265,0,0,0,,{\an8\pos(960,45)\fs52\fscx100.00\bord3\shad1}最後になるんですけど
+Dialogue: 0,0:09:42.74,0:09:45.18,Default,1-s266,0,0,0,,{\an8\pos(960,45)\fs52\fscx100.00\bord3\shad1}お知らせがございます
+Dialogue: 0,0:09:47.18,0:09:48.40,Default,c001,0,0,0,,{\an8\pos(960,45)\fs52\fscx100.00\bord3\shad1}やってみたいんですけど
+Dialogue: 0,0:09:48.45,0:09:50.82,Default,c002,0,0,0,,{\an8\pos(960,45)\fs52\fscx100.00\bord3\shad1}ごめんなさい\Nお知らせとは全く関係ないんですが
+Dialogue: 0,0:09:51.34,0:09:53.22,Default,1-s270,0,0,0,,{\an8\pos(960,45)\fs52\fscx100.00\bord3\shad1}やってみたいことがあるんですが
+Dialogue: 0,0:09:54.00,0:09:55.52,Default,1-s272,0,0,0,,{\an8\pos(960,45)\fs52\fscx100.00\bord3\shad1}この心拍数ね
+Dialogue: 0,0:09:56.50,0:09:58.62,Default,1-s273,0,0,0,,{\an8\pos(960,45)\fs52\fscx100.00\bord3\shad1}アンガーマネジメントならぬ
+Dialogue: 0,0:09:59.38,0:10:01.06,Default,1-s274,0,0,0,,{\an8\pos(960,45)\fs52\fscx100.00\bord3\shad1}緊張マネジメントをしたくて
+Dialogue: 0,0:10:01.48,0:10:03.75,Default,c003,0,0,0,,{\an8\pos(960,45)\fs52\fscx100.00\bord3\shad1}一旦落ち着いてみていいですか？
+Dialogue: 0,0:10:03.80,0:10:06.18,Default,c004,0,0,0,,{\an8\pos(960,45)\fs52\fscx100.00\bord3\shad1}どこまで下げられるか\Nちょっとやってみたくて
+Dialogue: 0,0:10:06.86,0:10:07.86,Default,1-s277,0,0,0,,{\an8\pos(960,45)\fs52\fscx100.00\bord3\shad1}深呼吸をします
+Dialogue: 0,0:10:20.04,0:10:22.80,Default,1-s278,0,0,0,,{\an8\pos(960,45)\fs52\fscx100.00\bord3\shad1}私にかかればこんなもんですよ
+Dialogue: 0,0:10:23.38,0:10:24.92,Default,1-s280,0,0,0,,{\an8\pos(960,45)\fs52\fscx100.00\bord3\shad1}ということでお知らせです
+Dialogue: 0,0:10:25.18,0:10:27.14,Default,1-s281,0,0,0,,{\an8\pos(960,45)\fs52\fscx100.00\bord3\shad1}この度 なんとなんと
+Dialogue: 0,0:10:27.42,0:10:31.18,Default,1-s283,0,0,0,,{\an8\pos(960,45)\fs52\fscx100.00\bord3\shad1}してはるのLINEスタンプを発売いたします
+Dialogue: 0,0:10:32.72,0:10:37.02,Default,1-s284,0,0,0,,{\an8\pos(960,45)\fs52\fscx100.00\bord3\shad1}全32種 250円となっております
+Dialogue: 0,0:10:37.70,0:10:39.64,Default,1-s287,0,0,0,,{\an8\pos(960,45)\fs52\fscx100.00\bord3\shad1}全部描き下ろしましたのでね
+Dialogue: 0,0:10:40.14,0:10:41.48,Default,1-s288,0,0,0,,{\an8\pos(960,45)\fs52\fscx100.00\bord3\shad1}いっぱい描いたので
+Dialogue: 0,0:10:41.98,0:10:45.56,Default,1-s289,0,0,0,,{\an8\pos(960,45)\fs52\fscx100.00\bord3\shad1}ぜひいっぱい使ってくださると嬉しいです
+Dialogue: 0,0:10:46.04,0:10:50.08,Default,1-s291,0,0,0,,{\an8\pos(960,45)\fs52\fscx100.00\bord3\shad1}なんとLINEスタンプ 7月から値上げをします
+Dialogue: 0,0:10:51.00,0:10:55.34,Default,1-s292,0,0,0,,{\an8\pos(960,45)\fs52\fscx100.00\bord3\shad1}6月中にご購入いただいた方がお得ですよ
+Dialogue: 0,0:10:55.58,0:10:57.22,Default,1-s294,0,0,0,,{\an8\pos(960,45)\fs52\fscx100.00\bord3\shad1}ということをここで言わせていただきます
+Dialogue: 0,0:10:59.03,0:11:00.10,Default,c005,0,0,0,,{\an8\pos(960,45)\fs52\fscx100.00\bord3\shad1}ということでみなさま
+Dialogue: 0,0:11:00.10,0:11:02.23,Default,c006,0,0,0,,{\an8\pos(960,45)\fs52\fscx100.00\bord3\shad1}LINEスタンプを発売いたします！
+Dialogue: 0,0:11:02.23,0:11:05.30,Default,c007,0,0,0,,{\an8\pos(960,45)\fs52\fscx100.00\bord3\shad1}なんとこのLINEスタンプ\N7月から値上げとなりますので
+Dialogue: 0,0:11:05.30,0:11:08.26,Default,c008,0,0,0,,{\an8\pos(960,45)\fs52\fscx100.00\bord3\shad1}買おうかなーと思っていた\N気になるスタンプがある方は
+Dialogue: 0,0:11:08.26,0:11:11.56,Default,c009,0,0,0,,{\an8\pos(960,45)\fs52\fscx100.00\bord3\shad1}7月になる前に買っておくことを\Nおすすめいたします
+Dialogue: 0,0:11:10.00,0:11:11.56,Default,c-s010,0,0,0,,{\an8\pos(960,194.20000000000002)\fs52\fscx100.00\bord3\shad1}明日ですけど
+Dialogue: 0,0:11:12.12,0:11:16.48,Default,c010,0,0,0,,{\an8\pos(960,45)\fs52\fscx100.00\bord3\shad1}じゃあ皆様 またお会いしましょう\Nありがとうございました
+Dialogue: 0,0:11:18.08,0:11:19.54,Default,c011,0,0,0,,{\an8\pos(960,45)\fs52\fscx100.00\bord3\shad1}お水が飲みたいです
+Dialogue: 0,0:11:20.58,0:11:21.53,Default,c012,0,0,0,,{\an8\pos(960,45)\fs52\fscx100.00\bord3\shad1}バイバイ
+Dialogue: 0,0:11:21.53,0:11:23.16,Default,c013,0,0,0,,{\an8\pos(960,45)\fs52\fscx100.00\bord3\shad1}そして配信が終わります
+Dialogue: 0,0:11:23.16,0:11:24.30,Default,c014,0,0,0,,{\an8\pos(960,45)\fs52\fscx100.00\bord3\shad1}終わるということは
+Dialogue: 0,0:11:24.30,0:11:26.06,Default,c015,0,0,0,,{\an8\pos(960,45)\fs52\fscx100.00\bord3\shad1}何かが始まるということです
+Dialogue: 0,0:11:29.16,0:11:32.56,Default,c-s011,0,0,0,,{\an8\pos(960,45)\fs52\fscx100.00\bord3\shad1}ドパミンデトックス
+Dialogue: 0,0:11:32.16,0:11:32.56,Default,c016,0,0,0,,{\an8\pos(960,126.60000000000001)\fs52\fscx100.00\bord3\shad1}そう
+Dialogue: 0,0:11:32.56,0:11:35.96,Default,c017,0,0,0,,{\an8\pos(960,45)\fs52\fscx100.00\bord3\shad1}ドパミンデトックス初配信編ですね
+Dialogue: 0,0:11:35.96,0:11:37.26,Default,c018,0,0,0,,{\an8\pos(960,45)\fs52\fscx100.00\bord3\shad1}今回はこの画面のまま
+Dialogue: 0,0:11:37.26,0:11:38.36,Default,c019,0,0,0,,{\an8\pos(960,45)\fs52\fscx100.00\bord3\shad1}1時間
+Dialogue: 0,0:11:38.36,0:11:40.23,Default,c020,0,0,0,,{\an8\pos(960,45)\fs52\fscx100.00\bord3\shad1}みなさまには耐久していただきました
+Dialogue: 0,0:11:40.23,0:11:42.43,Default,c021,0,0,0,,{\an8\pos(960,45)\fs52\fscx100.00\bord3\shad1}この動画を見てくださった皆様だけに
+Dialogue: 0,0:11:42.43,0:11:44.50,Default,c022,0,0,0,,{\an8\pos(960,45)\fs52\fscx100.00\bord3\shad1}耐久率をお見せいたしましょう
+Dialogue: 0,0:11:44.50,0:11:48.10,Default,c-s014-a,0,0,0,,{\an8\pos(960,45)\fs52\fscx100.00\bord3\shad1}平均視聴率
+Dialogue: 0,0:11:44.50,0:11:48.10,Default,c-s015-a,0,0,0,,{\an8\pos(960,126.60000000000001)\fs52\fscx100.00\bord3\shad1}この動画
+Dialogue: 0,0:11:44.50,0:11:48.10,Default,c-s016-a,0,0,0,,{\an8\pos(960,208.20000000000002)\fs52\fscx100.00\bord3\shad1}通常の維持率を利用できません
+Dialogue: 0,0:11:44.50,0:11:48.10,Default,c-s017-a,0,0,0,,{\an8\pos(960,289.8)\fs52\fscx100.00\bord3\shad1}グラフガイドをご覧ください
+Dialogue: 0,0:11:44.50,0:11:45.23,Default,c023,0,0,0,,{\an8\pos(960,371.40000000000003)\fs52\fscx100.00\bord3\shad1}ジャジャン！
+Dialogue: 0,0:11:45.63,0:11:48.16,Default,c024,0,0,0,,{\an8\pos(960,371.40000000000003)\fs52\fscx100.00\bord3\shad1}終わりの見えない時間を耐え抜いた視聴者
+Dialogue: 0,0:11:48.16,0:11:49.53,Default,c025,0,0,0,,{\an8\pos(960,45)\fs52\fscx100.00\bord3\shad1}なんと3%
+Dialogue: 0,0:11:49.53,0:11:52.16,Default,c026,0,0,0,,{\an8\pos(960,45)\fs52\fscx100.00\bord3\shad1}そしてネタバレを求めて\Nシークバーに乗って飛んできた
+Dialogue: 0,0:11:49.63,0:11:54.06,Default,c-s014-b,0,0,0,,{\an8\pos(960,194.20000000000002)\fs52\fscx100.00\bord3\shad1}平均視聴率
+Dialogue: 0,0:11:49.63,0:11:54.06,Default,c-s015-b,0,0,0,,{\an8\pos(960,275.8)\fs52\fscx100.00\bord3\shad1}この動画
+Dialogue: 0,0:11:49.63,0:11:54.06,Default,c-s016-b,0,0,0,,{\an8\pos(960,357.40000000000003)\fs52\fscx100.00\bord3\shad1}通常の維持率を利用できません
+Dialogue: 0,0:11:49.63,0:11:54.06,Default,c-s017-b,0,0,0,,{\an8\pos(960,439.00000000000006)\fs52\fscx100.00\bord3\shad1}グラフガイドをご覧ください
+Dialogue: 0,0:11:52.16,0:11:54.06,Default,c027,0,0,0,,{\an8\pos(960,45)\fs52\fscx100.00\bord3\shad1}現役ドパミン中毒者
+Dialogue: 0,0:11:54.06,0:11:55.60,Default,c028,0,0,0,,{\an8\pos(960,45)\fs52\fscx100.00\bord3\shad1}6%！
+Dialogue: 0,0:11:55.60,0:11:57.93,Default,c-s014-c,0,0,0,,{\an8\pos(960,45)\fs52\fscx100.00\bord3\shad1}平均視聴率
+Dialogue: 0,0:11:55.60,0:11:57.93,Default,c-s015-c,0,0,0,,{\an8\pos(960,126.60000000000001)\fs52\fscx100.00\bord3\shad1}この動画
+Dialogue: 0,0:11:55.60,0:11:57.93,Default,c029,0,0,0,,{\an8\pos(960,208.20000000000002)\fs52\fscx100.00\bord3\shad1}6%の皆さ〜ん！
+Dialogue: 0,0:11:57.93,0:12:00.20,Default,c-s014-d,0,0,0,,{\an8\pos(960,45)\fs52\fscx100.00\bord3\shad1}平均視聴率
+Dialogue: 0,0:11:57.93,0:12:00.20,Default,c-s015-d,0,0,0,,{\an8\pos(960,126.60000000000001)\fs52\fscx100.00\bord3\shad1}この動画
+Dialogue: 0,0:11:57.93,0:12:00.20,Default,c030,0,0,0,,{\an8\pos(960,208.20000000000002)\fs52\fscx100.00\bord3\shad1}ば〜れてますよ〜！
+Dialogue: 0,0:12:00.20,0:12:02.06,Default,c031,0,0,0,,{\an8\pos(960,45)\fs52\fscx100.00\bord3\shad1}そして完全配信終了
+Dialogue: 0,0:12:02.06,0:12:04.23,Default,c032,0,0,0,,{\an8\pos(960,45)\fs52\fscx100.00\bord3\shad1}私がどうなったかと申しますと
+Dialogue: 0,0:12:04.23,0:12:05.93,Default,c033,0,0,0,,{\an8\pos(960,45)\fs52\fscx100.00\bord3\shad1}これですね〜
+Dialogue: 0,0:12:05.93,0:12:09.46,Default,c-s020-a,0,0,0,,{\an8\pos(960,45)\fs52\fscx100.00\bord3\shad1}祝10万人
+Dialogue: 0,0:12:05.93,0:12:09.46,Default,c-s020-b,0,0,0,,{\an8\pos(960,126.60000000000001)\fs52\fscx100.00\bord3\shad1}重大告知
+Dialogue: 0,0:12:05.93,0:12:08.66,Default,c034,0,0,0,,{\an8\pos(960,208.20000000000002)\fs52\fscx100.00\bord3\shad1}「10万人の瞬間を見逃した時のしてはる」
+Dialogue: 0,0:12:08.66,0:12:09.46,Default,c035,0,0,0,,{\an8\pos(960,208.20000000000002)\fs52\fscx100.00\bord3\shad1}なんですけども
+Dialogue: 0,0:12:09.46,0:12:12.96,Default,c036,0,0,0,,{\an8\pos(960,45)\fs52\fscx100.00\bord3\shad1}まさかこの絵を\N使い回すことになるとは思いませんでした
+Dialogue: 0,0:12:12.96,0:12:13.76,Default,c037,0,0,0,,{\an8\pos(960,45)\fs52\fscx100.00\bord3\shad1}いやはや
+Dialogue: 0,0:12:13.76,0:12:16.16,Default,c038,0,0,0,,{\an8\pos(960,45)\fs52\fscx100.00\bord3\shad1}使用回数が増えたことで単価が下がって
+Dialogue: 0,0:12:16.16,0:12:18.26,Default,c039,0,0,0,,{\an8\pos(960,45)\fs52\fscx100.00\bord3\shad1}ラッキーリサイクルですねぇ
+Dialogue: 0,0:12:18.26,0:12:19.50,Default,c040,0,0,0,,{\an8\pos(960,45)\fs52\fscx100.00\bord3\shad1}いかがでしたかみなさん
+Dialogue: 0,0:12:19.50,0:12:21.50,Default,c041,0,0,0,,{\an8\pos(960,45)\fs52\fscx100.00\bord3\shad1}動画のしてはると配信のしてはる
+Dialogue: 0,0:12:21.50,0:12:22.50,Default,c042,0,0,0,,{\an8\pos(960,45)\fs52\fscx100.00\bord3\shad1}編集の偉大さを
+Dialogue: 0,0:12:22.50,0:12:24.63,Default,c043,0,0,0,,{\an8\pos(960,45)\fs52\fscx100.00\bord3\shad1}感じていただけたのではないでしょうか
+Dialogue: 0,0:12:24.63,0:12:27.73,Default,c044,0,0,0,,{\an8\pos(960,45)\fs52\fscx100.00\bord3\shad1}また遠くないうちに\N配信を試みようと思っています
+Dialogue: 0,0:12:27.73,0:12:31.53,Default,c045,0,0,0,,{\an8\pos(960,45)\fs52\fscx100.00\bord3\shad1}ただ動画を中心に活動する方針には\Nおそらく変わりないので
+Dialogue: 0,0:12:31.53,0:12:32.93,Default,c046,0,0,0,,{\an8\pos(960,45)\fs52\fscx100.00\bord3\shad1}ご安心くださいね
+Dialogue: 0,0:12:32.93,0:12:34.70,Default,c047,0,0,0,,{\an8\pos(960,45)\fs52\fscx100.00\bord3\shad1}これからも私はやりたいように
+Dialogue: 0,0:12:34.70,0:12:36.96,Default,c048,0,0,0,,{\an8\pos(960,45)\fs52\fscx100.00\bord3\shad1}作りたい動画を楽しく作っていきます
+Dialogue: 0,0:12:36.96,0:12:38.76,Default,c049,0,0,0,,{\an8\pos(960,45)\fs52\fscx100.00\bord3\shad1}またいつかの振り返り配信まで
+Dialogue: 0,0:12:38.76,0:12:41.00,Default,c050,0,0,0,,{\an8\pos(960,45)\fs52\fscx100.00\bord3\shad1}この配信は奥の奥の奥底に
+Dialogue: 0,0:12:41.00,0:12:42.93,Default,c051,0,0,0,,{\an8\pos(960,45)\fs52\fscx100.00\bord3\shad1}封印しておきましょうね
+Dialogue: 0,0:12:42.93,0:12:44.33,Default,c052,0,0,0,,{\an8\pos(960,45)\fs52\fscx100.00\bord3\shad1}アーカイブは残してあるので
+Dialogue: 0,0:12:44.33,0:12:48.73,Default,c-s021,0,0,0,,{\an8\pos(960,45)\fs52\fscx100.00\bord3\shad1}どうなってはるー？
+Dialogue: 0,0:12:44.33,0:12:48.73,Default,c-s022,0,0,0,,{\an8\pos(960,126.60000000000001)\fs52\fscx100.00\bord3\shad1}追記：\NしてはるLINEスタンプこちらか…
+Dialogue: 0,0:12:44.33,0:12:48.73,Default,c-s023,0,0,0,,{\an8\pos(960,275.8)\fs52\fscx100.00\bord3\shad1}チャンネル登録者数
+Dialogue: 0,0:12:44.33,0:12:46.26,Default,c053,0,0,0,,{\an8\pos(960,357.40000000000003)\fs52\fscx100.00\bord3\shad1}概要欄にペチッと貼っておきます
+Dialogue: 0,0:12:46.26,0:12:48.73,Default,c054,0,0,0,,{\an8\pos(960,357.40000000000003)\fs52\fscx100.00\bord3\shad1}本編気になる方は覗いてみてください
+Dialogue: 0,0:12:48.73,0:12:49.93,Default,c055,0,0,0,,{\an8\pos(960,45)\fs52\fscx100.00\bord3\shad1}それでは！
+Dialogue: 0,0:12:55.90,0:12:57.96,Default,c056,0,0,0,,{\an8\pos(960,45)\fs52\fscx100.00\bord3\shad1}な〜んちゃって！
+Dialogue: 0,0:12:57.96,0:12:59.66,Default,c057,0,0,0,,{\an8\pos(960,45)\fs52\fscx100.00\bord3\shad1}ここまで全部仕込みですよ
+Dialogue: 0,0:12:59.66,0:13:01.40,Default,c058,0,0,0,,{\an8\pos(960,45)\fs52\fscx100.00\bord3\shad1}ここまで全てが想定内
+Dialogue: 0,0:13:01.40,0:13:03.23,Default,c059,0,0,0,,{\an8\pos(960,45)\fs52\fscx100.00\bord3\shad1}かつここまで全てがテンプレで
+Dialogue: 0,0:13:10.86,0:13:16.80,Default,c-s013,0,0,0,,{\an8\pos(960,45)\fs52\fscx100.00\bord3\shad1}Super Chat Thank You!

@@ -1,4 +1,4 @@
-import concurrent.futures,hashlib,json,tarfile,urllib.request,zipfile
+import concurrent.futures,json,tarfile,urllib.request,zipfile
 from pathlib import Path
 from ..paths import PROJECT, CONFIG, research, path, source_media, design_files, setting_path
 RESEARCH=research()
@@ -13,7 +13,7 @@ def run(j):
    with tarfile.open(p) as t:t.extractall(p.parent,filter='data')
   if p.suffix=='.zip':
    with zipfile.ZipFile(p) as z:z.extractall(p.parent)
-  print(n,p.stat().st_size,flush=True);return {'file':str(p.relative_to(PROJECT)),'url':u,'sha256':hashlib.sha256(p.read_bytes()).hexdigest()}
+  print(n,p.stat().st_size,flush=True);return {'file':str(p.relative_to(PROJECT)),'url':u}
  except Exception as e: print(n,e,flush=True);return {'url':u,'error':type(e).__name__}
 with concurrent.futures.ThreadPoolExecutor(max_workers=5) as ex:r=list(ex.map(run,jobs))
 (H/'downloads-extra.json').write_text(json.dumps(r,indent=2))

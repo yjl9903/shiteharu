@@ -4,7 +4,7 @@ from ..paths import PROJECT, CONFIG, research, path, source_media, design_files,
 RESEARCH=research()
 from datetime import datetime
 from zoneinfo import ZoneInfo
-import hashlib,json,os,subprocess,tomllib,sys
+import json,os,subprocess,tomllib,sys
 H=path(RESEARCH['directory']);ROOT=PROJECT
 source=source_media()
 ass=H/'proposed-full.ass';out=H/'current-full.mp4';temp=H/'current-full.rendering.mp4'

@@ -1,0 +1,350 @@
+created_by = "p7c2a / t9a4"
+start = 0.0
+end = 280.0
+scope = "Supplemental source text and Chinese translation. Main-track text, timing and formal design are unchanged. Times are source seconds; end is exclusive. Whole-card text overlapping narration is indexed for later consolidation, not an instruction to repeat it on screen."
+method = "Manually read full-frame stills and adjacent decoded frames. Text stills are 1280 pixels wide; boundary sheets are 640 or 960 pixels wide. Fade onsets mean first visibly detectable text, not full opacity. No audio content is inferred from these visual captions."
+preserved_source_elements = ["してはる / SHITEHARU logos", "#初配信してはる", "LIVE", "Yahoo! JAPAN / KAI-YOU", "unrelated trend entries and incidental interface controls"]
+carry_out = "a-s034 continues across 280 and ends at 312.800, confirmed present 312.767 and absent 312.800. Worker B has this carry-in and does not duplicate it. a-s035 is clipped at 280 for ownership only: the hashtag continues beyond this range, including later resized background layouts; its actual final exit is not certified here."
+recipes = ["research/evidence/supplemental-a-text.toml", "research/evidence/supplemental-a-search.toml", "research/evidence/supplemental-a-cuts.toml", "research/evidence/supplemental-a-detail.toml", "research/evidence/supplemental-a-cuts-extra.toml", "research/evidence/supplemental-a-note-end.toml", "research/evidence/supplemental-a-final.toml", "research/evidence/supplemental-a-test-list.toml"]
+reproduce = "From repository root: .venv/bin/python tools/forge/forge.py --config production/hatsuhaishin/forge.toml source-atlas --plan research/evidence/<recipe-name>.toml --label <recipe-name>. Plans above match output labels. Source media is resolved by project configuration. Read source-atlas index.json for exact frame times."
+review = "All 34 Japanese/Chinese entries reread in order. 30 entries have adjacent-frame card/cut boundaries (a-s001 starts at source frame zero); three qualify fade boundaries; one hashtag has a fade start and range-clipped end. No entry relies only on a midpoint sample. Scrolling test-list rows share a verified card interval, not individually certified row lifetimes. Grok body was also read by the lead reviewer, confirming 怠惰."
+
+[[captions]]
+id = "a-s001"
+start = 0.0
+end = 0.800
+ja = "初配信\n6/20(土)19:00〜\nLIVE"
+zh = "首次直播\n6/20（周六）19:00起\nLIVE"
+evidence = ["frames/supplemental-a-text/000/0001.jpg", "frames/supplemental-a-detail/sheet-005.jpg", "frames/supplemental-a-cuts/sheet-000.jpg"]
+timing_status = "source-start-and-end-frame-confirmed"
+notes = "Already visible at source frame zero; title and date move with opening graphic. Title overlaps a001. Original date, weekday and LIVE retained as displayed."
+
+[[captions]]
+id = "a-s002"
+start = 0.800
+end = 1.900
+ja = "日本のトレンド\n#初配信してはる"
+zh = "日本热搜\n#初配信してはる"
+evidence = ["frames/supplemental-a-text/001/0001.jpg", "frames/supplemental-a-cuts/sheet-000.jpg"]
+timing_status = "frame-confirmed"
+notes = "Relevant trend row only; unrelated adjacent hashtags stay as source background. Overlaps a002."
+
+[[captions]]
+id = "a-s003"
+start = 1.900
+end = 3.033
+ja = "VTuber「してはる」さん、初配信がわずか1秒で終了し話題に"
+zh = "VTuber「してはる」首次直播仅一秒就结束 引发热议"
+evidence = ["frames/supplemental-a-text/002/0001.jpg", "frames/supplemental-a-cuts/sheet-000.jpg"]
+timing_status = "frame-confirmed"
+notes = "Full news headline. Spoken a003 quotes only part, so preserve the complete candidate and consolidate overlap during layout. Card cuts are not the timing of each spoken word."
+
+[[captions]]
+id = "a-s004"
+start = 1.900
+end = 3.033
+ja = "速報・エンターテインメント・77件のポスト"
+zh = "快讯・娱乐・77条帖子"
+evidence = ["frames/supplemental-a-text/002/0001.jpg", "frames/supplemental-a-cuts/sheet-000.jpg"]
+timing_status = "frame-confirmed"
+notes = "Metadata below headline; optional low-priority interface text, source number preserved."
+
+[[captions]]
+id = "a-s005"
+start = 3.033
+end = 4.400
+ja = "してはる初配信2\n15万回視聴・1日前に配信済み"
+zh = "してはる首次直播2\n15万次观看・1天前直播"
+evidence = ["frames/supplemental-a-text/003/0001.jpg", "frames/supplemental-a-cuts/sheet-000.jpg", "frames/supplemental-a-cuts/sheet-001.jpg"]
+timing_status = "frame-confirmed"
+notes = "YouTube result title and metadata. Keep the numeral 2 and relative date; neither is a new utterance."
+
+[[captions]]
+id = "a-s006"
+start = 3.033
+end = 4.400
+ja = "「ゲーム」で大盛り上がり"
+zh = "“游戏”环节嗨翻全场"
+evidence = ["frames/supplemental-a-text/003/0001.jpg", "frames/supplemental-a-cuts/sheet-000.jpg", "frames/supplemental-a-cuts/sheet-001.jpg"]
+timing_status = "frame-confirmed"
+notes = "Featured text on same card; overlaps a004 and should not be repeated redundantly. Shooting-star icon is graphical."
+
+[[captions]]
+id = "a-s007"
+start = 4.400
+end = 6.167
+ja = "5\nしてはる\nしてはる初配信2\n15345 watching\n36分"
+zh = "第5名\nしてはる\nしてはる首次直播2\n15345人正在观看\n36分钟"
+evidence = ["frames/supplemental-a-text/004/0001.jpg", "frames/supplemental-a-cuts/sheet-001.jpg"]
+timing_status = "frame-confirmed"
+notes = "Ranking row. Source 15345 is not silently corrected to the later 1.1万人 note. Small genre labels remain background. Overlaps narrated a005 but provides the numerical setup for the correction."
+
+[[captions]]
+id = "a-s008"
+start = 5.233
+end = 6.167
+ja = "※1.1万人です"
+zh = "※其实是1.1万人"
+evidence = ["frames/supplemental-a-text/004/0001.jpg", "frames/supplemental-a-cuts/sheet-001.jpg"]
+timing_status = "frame-confirmed"
+notes = "Independent foreground correction. Preserve concurrent contradiction with the 1.5万 narration and ranking value; this is the original joke, not an error to reconcile. Decimal point is meaningful."
+
+[[captions]]
+id = "a-s009"
+start = 6.167
+end = 7.633
+ja = "個人勢VTuberの新星・してはる、初のライブ配信を実施 高密度すぎる配信後“ドパミンデトックス”を敢行"
+zh = "个人势VTuber新星してはる首次开播 高密度直播后挑战“多巴胺戒断”"
+evidence = ["frames/supplemental-a-text/005/0001.jpg", "frames/supplemental-a-cuts/sheet-001.jpg", "frames/supplemental-a-cuts/sheet-002.jpg"]
+timing_status = "frame-confirmed"
+notes = "Full Yahoo/KAI-YOU headline, with source brands retained. Overlaps a006; whole-headline translation is a consolidation candidate."
+
+[[captions]]
+id = "a-s010"
+start = 6.167
+end = 7.633
+ja = "6/22(月)19:40 配信"
+zh = "6/22（周一）19:40发布"
+evidence = ["frames/supplemental-a-text/005/0001.jpg", "frames/supplemental-a-cuts/sheet-001.jpg", "frames/supplemental-a-cuts/sheet-002.jpg"]
+timing_status = "frame-confirmed"
+notes = "Article publication timestamp. 配信 means publication here, not another live broadcast. Date/weekday transcribed as shown, without calendar correction."
+
+[[captions]]
+id = "a-s011"
+start = 7.633
+end = 24.400
+ja = "個人VTuber「してはる」初配信が大盛況 同接1万人超えのカオスクイズ"
+zh = "个人VTuber「してはる」首次直播大获成功 混乱问答吸引逾万人同时观看"
+evidence = ["frames/supplemental-a-text/006/0001.jpg", "frames/supplemental-a-text/007/0001.jpg", "frames/supplemental-a-cuts/sheet-002.jpg"]
+timing_status = "frame-confirmed"
+notes = "Grok summary headline. This is a quotation of the source summary, not a verified factual statement. Overlaps a007–a011; text grows as card zooms."
+
+[[captions]]
+id = "a-s012"
+start = 7.633
+end = 24.400
+ja = "最終更新: 3分前"
+zh = "最后更新：3分钟前"
+evidence = ["frames/supplemental-a-text/007/0001.jpg", "frames/supplemental-a-cuts/sheet-002.jpg"]
+timing_status = "frame-confirmed"
+notes = "Relative update timestamp on Grok summary."
+
+[[captions]]
+id = "a-s013"
+start = 7.633
+end = 24.400
+ja = "個人勢VTuber「してはる」がフォロワー11万人突破を記念し、20日夜にYouTubeで初配信を実施。視聴者にXで「#初配信してはる」を付けて回答を促す「何してはる？」クイズが大ウケし、同時視聴者数はピークで1万人を超えました。1秒で終わるフェイク配信から本番へ移行するユニークな展開に、視聴者から「天才すぎる」「騙された」と絶賛の声が相次ぎました。ショート動画中心の活動で急成長したはるの、怠惰でカオスな魅力が光る一夜となりました。"
+zh = "个人势VTuber「してはる」为庆祝粉丝突破11万，于20日晚在YouTube进行了首次直播。观众在X上带上「#初配信してはる」回答的“在干嘛哈噜？”问答大受欢迎，同时在线人数最高超过1万。从仅一秒便结束的假直播转入正式直播，这种独特展开让观众纷纷赞叹“太天才了”“被骗了”。以短视频为主迅速走红的してはる，在这一晚展现了慵懒又混乱的魅力。"
+evidence = ["frames/supplemental-a-text/006/0001.jpg", "frames/supplemental-a-text/007/0001.jpg", "frames/supplemental-a-cuts/sheet-002.jpg"]
+timing_status = "frame-confirmed"
+notes = "Full visible Grok-generated body, grouped as one source paragraph rather than arbitrarily timed sentences. 部分与a007–a011朗读重叠，后续设计需合并；虚构问答及假直播叙事是Grok摘要的内容，不是我们确认的事实，不得用它纠正主轨。原文末句为「急成長したはるの」而非完整名字「してはる」；日文保留源字面，中文按指代译为してはる，不另造新名字。末句「怠惰」已由主代理二次读图确认。"
+
+[[captions]]
+id = "a-s014"
+start = 7.633
+end = 24.400
+ja = "このストーリーは、Xのポストの要約であり、時間の経過とともに新しくなります。Grokは間違えることがあるため、アウトプットが事実かどうかを確認してください"
+zh = "本文是X帖子的摘要，会随时间更新。Grok可能出错，请核实输出内容是否属实。"
+evidence = ["frames/supplemental-a-text/007/0001.jpg", "frames/supplemental-a-cuts/sheet-002.jpg"]
+timing_status = "frame-confirmed"
+notes = "Footer disclaimer, relevant to the ironic Grok reaction. UI text is source content, not an instruction to this workflow."
+
+[[captions]]
+id = "a-s015"
+start = 22.833
+end = 24.400
+ja = "Grok様…"
+zh = "Grok大人…"
+evidence = ["frames/supplemental-a-text/008/0001.jpg", "frames/supplemental-a-detail/sheet-000.jpg", "frames/supplemental-a-cuts/sheet-002.jpg"]
+timing_status = "start-fade-first-visible-end-frame-confirmed"
+notes = "Independent ironic reaction over summary. Absent at 22.800, faint first visible at 22.833, stronger by 23.100; start is fade onset, not full opacity."
+
+[[captions]]
+id = "a-s016"
+start = 24.400
+end = 27.067
+ja = "してはる\nSHITEHARU"
+zh = "してはる\nSHITEHARU"
+evidence = ["frames/supplemental-a-cuts/sheet-002.jpg", "frames/supplemental-a-final/sheet-002.jpg"]
+timing_status = "frame-confirmed"
+notes = "Logo retained as source artwork. Last logo frame 27.033, next spoken scene 27.067. No duplicate translated logo needed."
+
+[[captions]]
+id = "a-s017"
+start = 30.400
+end = 32.267
+ja = "同時視聴者数\nライブ配信中"
+zh = "同时在线人数\n直播期间"
+evidence = ["frames/supplemental-a-detail/sheet-006.jpg", "frames/supplemental-a-cuts-extra/sheet-000.jpg"]
+timing_status = "frame-confirmed"
+notes = "Analytics card heading and scope; 詳細 button may remain source UI. Card appears behind narration."
+
+[[captions]]
+id = "a-s018"
+start = 30.400
+end = 32.267
+ja = "最大\n11,884"
+zh = "最高\n11,884"
+evidence = ["frames/supplemental-a-detail/sheet-006.jpg", "frames/supplemental-a-cuts-extra/sheet-000.jpg"]
+timing_status = "frame-confirmed"
+notes = "Peak concurrent viewers; exact source number and comma preserved, not rounded to narrated 1.1万."
+
+[[captions]]
+id = "a-s019"
+start = 30.400
+end = 32.267
+ja = "平均\n7,885"
+zh = "平均\n7,885"
+evidence = ["frames/supplemental-a-detail/sheet-006.jpg", "frames/supplemental-a-cuts-extra/sheet-000.jpg"]
+timing_status = "frame-confirmed"
+notes = "Average concurrent viewers; exact source number and comma preserved."
+
+[[captions]]
+id = "a-s020"
+start = 46.767
+end = 49.400
+ja = "18万回視聴 9日前に配信済み\nどうなってはるー？"
+zh = "18万次观看 9天前直播\n这是怎么了哈噜～？"
+evidence = ["frames/dialogue-midpoints-a/sheet-008.jpg", "frames/supplemental-a-text/009/0001.jpg", "frames/supplemental-a-cuts-extra/sheet-000.jpg", "frames/supplemental-a-cuts/sheet-002.jpg"]
+timing_status = "frame-confirmed"
+notes = "Central screenshot title and metadata. Later foreground question obscures parts; earlier midpoint supplies unobscured text. Preserve nine days ago, which motivates the separate joke."
+
+[[captions]]
+id = "a-s021"
+start = 48.367
+end = 49.400
+ja = "いつの話してる？"
+zh = "这都多久以前的事了？"
+evidence = ["frames/supplemental-a-text/009/0001.jpg", "frames/supplemental-a-detail/sheet-001.jpg", "frames/supplemental-a-cuts/sheet-002.jpg"]
+timing_status = "frame-confirmed"
+notes = "Independent large foreground aside. Absent at 48.333, present at 48.367. Does not replace the screenshot content a-s020."
+
+[[captions]]
+id = "a-s022"
+start = 62.433
+end = 68.700
+ja = "て～すと\n限定公開"
+zh = "测～试\n仅凭链接观看"
+evidence = ["frames/supplemental-a-detail/sheet-009.jpg", "frames/supplemental-a-test-list/sheet-000.jpg", "frames/supplemental-a-test-list/sheet-001.jpg"]
+timing_status = "card-frame-confirmed-row-motion-unsegmented"
+notes = "Repeated labels in a scrolling test-stream list. Whole list absent 62.400, present 62.433; last list frame 68.667, practice-window cut 68.700. This interval does not claim each repeated row stays visible throughout. Individual incidental timestamps and icons stay as source UI."
+
+[[captions]]
+id = "a-s023"
+start = 68.867
+end = 100.733
+ja = "※練習風景"
+zh = "※练习画面"
+evidence = ["frames/supplemental-a-text/010/0001.jpg", "frames/supplemental-a-cuts/sheet-003.jpg"]
+timing_status = "fully-readable-onset-end-frame-confirmed"
+notes = "68.867 is the first fully readable state after old main caption disappears; partly occluded glyphs are already present from the 68.700 background cut. It is not certified as first visual onset. Chinese begins at the fully readable state. Unclear practice audio remains unresolved in the main track."
+
+[[captions]]
+id = "a-s024"
+start = 100.733
+end = 102.067
+ja = "呑気なもんですね"
+zh = "还真是悠哉啊"
+evidence = ["frames/supplemental-a-text/011/0001.jpg", "frames/supplemental-a-cuts/sheet-003.jpg", "frames/supplemental-a-cuts/sheet-004.jpg"]
+timing_status = "frame-confirmed"
+notes = "Foreground commentary distinct from concurrent spoken a048."
+
+[[captions]]
+id = "a-s025"
+start = 118.700
+end = 120.767
+ja = "恥"
+zh = "丢脸"
+evidence = ["frames/supplemental-a-text/012/0001.jpg", "frames/supplemental-a-cuts/sheet-004.jpg"]
+timing_status = "frame-confirmed"
+notes = "Large one-character self-judgment. Independent from main speech; Chinese uses natural spoken judgment here."
+
+[[captions]]
+id = "a-s026"
+start = 123.133
+end = 125.333
+ja = "初配信\n6/20(土)19:00〜\n0:01"
+zh = "首次直播\n6/20（周六）19:00起\n0:01"
+evidence = ["frames/supplemental-a-detail/sheet-007.jpg", "frames/supplemental-a-cuts-extra/sheet-001.jpg"]
+timing_status = "frame-confirmed"
+notes = "Original stream thumbnail with one-second duration badge. Keep source duration as evidence of accidental immediate ending; title/date repeat the opening artwork."
+
+[[captions]]
+id = "a-s027"
+start = 133.833
+end = 135.833
+ja = "詰めの甘さに定評"
+zh = "细节掉链子是出了名的"
+evidence = ["frames/supplemental-a-text/013/0001.jpg", "frames/supplemental-a-cuts/sheet-005.jpg"]
+timing_status = "frame-confirmed"
+notes = "Separate sardonic aside over narration about stream setup."
+
+[[captions]]
+id = "a-s028"
+start = 182.300
+end = 184.000
+ja = "初配信\n6/20(土)19:00〜\n1:58:52\nしてはる初配信2"
+zh = "首次直播\n6/20（周六）19:00起\n1:58:52\nしてはる首次直播2"
+evidence = ["frames/supplemental-a-detail/sheet-008.jpg", "frames/supplemental-a-cuts-extra/sheet-001.jpg", "frames/supplemental-a-detail/sheet-002.jpg"]
+timing_status = "frame-confirmed"
+notes = "Second stream thumbnail and title; source duration retained. Last full thumbnail 183.967; zoomed title replaces it at 184.000."
+
+[[captions]]
+id = "a-s029"
+start = 184.000
+end = 186.500
+ja = "してはる初配信2"
+zh = "してはる首次直播2"
+evidence = ["frames/supplemental-a-text/014/0001.jpg", "frames/supplemental-a-detail/sheet-002.jpg", "frames/supplemental-a-cuts/sheet-005.jpg"]
+timing_status = "frame-confirmed"
+notes = "Zoomed title state; retains numeral 2, which is the target of the concurrent aside."
+
+[[captions]]
+id = "a-s030"
+start = 184.033
+end = 186.500
+ja = "にしても"
+zh = "话说回来"
+evidence = ["frames/supplemental-a-text/014/0001.jpg", "frames/supplemental-a-detail/sheet-002.jpg", "frames/supplemental-a-cuts/sheet-005.jpg"]
+timing_status = "start-fade-first-visible-end-frame-confirmed"
+notes = "Complete visible aside consists only of these four kana, over the newly zoomed title. Absent 184.000, faint 184.033, fully visible by 184.300. Do not invent an unspoken continuation such as naming the title lazy."
+
+[[captions]]
+id = "a-s031"
+start = 192.833
+end = 194.100
+ja = "流すのは私だけか…"
+zh = "流血泪的只有我吧…"
+evidence = ["frames/supplemental-a-text/015/0001.jpg", "frames/supplemental-a-detail/sheet-003.jpg", "frames/supplemental-a-cuts/sheet-006.jpg"]
+timing_status = "frame-confirmed"
+notes = "Small face-level aside. Its omitted object refers back to the just-spoken blood-and-tears expression; kept separate from concurrent invitation to rewatch. Absent 192.800, visible 192.833."
+
+[[captions]]
+id = "a-s032"
+start = 194.100
+end = 196.367
+ja = "始まるよ"
+zh = "要开始啦"
+evidence = ["frames/supplemental-a-text/016/0001.jpg", "frames/supplemental-a-cuts/sheet-006.jpg", "frames/supplemental-a-detail/sheet-004.jpg", "frames/supplemental-a-final/sheet-001.jpg"]
+timing_status = "start-frame-confirmed-end-fade-complete"
+notes = "Opening holding card. Crossfade starts 195.933; residual text visible 196.333 and absent 196.367. End records fade completion, not a hard-cut transition."
+
+[[captions]]
+id = "a-s034"
+start = 194.100
+end = 312.800
+ja = "※冒頭ノーカット（お使いの端末は正常です）"
+zh = "※开场全程无剪辑（您的设备没有问题）"
+evidence = ["frames/supplemental-a-text/016/0001.jpg", "frames/supplemental-a-text/017/0001.jpg", "frames/supplemental-a-cuts/sheet-006.jpg", "frames/supplemental-a-note-end/sheet-000.jpg", "frames/supplemental-a-final/sheet-000.jpg"]
+timing_status = "frame-confirmed"
+notes = "Bottom fixed note continues across 280; coordinated with B. Still present at 312.767, absent at 312.800 when the frozen video darkens. 313.100 is a later narrator cut and is not this note's end."
+
+[[captions]]
+id = "a-s035"
+start = 195.933
+end = 280.000
+ja = "#初配信してはる"
+zh = "#初配信してはる"
+evidence = ["frames/supplemental-a-text/017/0001.jpg", "frames/supplemental-a-detail/sheet-004.jpg"]
+timing_status = "start-fade-first-visible-end-range-clipped"
+notes = "Fixed live-layout hashtag first faintly visible during crossfade at 195.933; previous frame 195.900 has only the holding card. Keep original hashtag unchanged. End 280 is ownership clipping, not disappearance. B confirms it remains in later background layouts but its actual final exit has not been certified."
