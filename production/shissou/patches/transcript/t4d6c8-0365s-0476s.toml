@@ -1,0 +1,358 @@
+created_by = "t4d6c8"
+start = 365
+end = 476
+summary = "365-476s原画字幕に合わせて源字・改行・フレーム境界PTSを完全同期。手持ち映像小字幕(384-423s)と赤強調字幕を復元し、428-431sの張り紙朗読(1-s160)は画面の掲示文面に合わせて校正。"
+# Evidence inspected:
+# - frames/source/scan-1fps/scan-19.jpg through scan-24.jpg (1 fps overview)
+# - frames/source/transcript-d/bound-01-367-376.jpg through bound-09-457-475.jpg (exact decoded frames & PTS around every transition)
+# - frames/source/transcript-d/hires-verify.jpg, hires-verify-2.jpg, notice-406s.jpg, notice-429s.jpg (native 1920x1080 character verification)
+# Source boundaries use exact first-visible / switch / disappear frame PTS matching .cache/frame-pts.json.
+# Continuous on-screen hard cuts intentionally keep zero gap (prev.end == next.start).
+
+[[operations]]
+op = "delete"
+segment_id = "1-s146"
+
+[[operations]]
+op = "delete"
+segment_id = "1-s148"
+
+[[operations]]
+op = "delete"
+segment_id = "1-s155"
+
+[[operations]]
+op = "delete"
+segment_id = "1-s156"
+
+[[operations]]
+op = "delete"
+segment_id = "1-s168"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s139"
+start = 367.200
+end = 369.202
+ja = "不可解な点三つ目"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s140"
+start = 369.202
+end = 372.289
+ja = "③『牧瀬凛々子という住人はいません』"
+skip_checks = [{ code = "subtitle_gap_too_short", reason = "原画369.160/369.202秒の連続切替。" }]
+
+[[operations]]
+op = "edit"
+segment_id = "1-s141"
+start = 372.289
+end = 374.291
+ja = "凛々子氏が住んでいたとされるマンションが"
+skip_checks = [{ code = "subtitle_gap_too_short", reason = "原画372.247/372.289秒の連続切替。" }]
+
+[[operations]]
+op = "edit"
+segment_id = "1-s142"
+start = 374.291
+end = 375.959
+ja = "すでに特定されているんですが"
+skip_checks = [{ code = "subtitle_gap_too_short", reason = "原画374.249/374.291秒の連続切替。" }]
+
+[[operations]]
+op = "edit"
+segment_id = "1-s143"
+start = 375.959
+end = 376.668
+ja = "いや～"
+skip_checks = [{ code = "subtitle_gap_too_short", reason = "原画375.918/375.959秒の連続切替。" }]
+
+[[operations]]
+op = "edit"
+segment_id = "1-s144"
+start = 378.795
+end = 382.507
+ja = "リスナーが実際に行った\n映像を送ってくれました"
+skip_checks = [{ code = "subtitle_gap_too_short", reason = "原画378.753/378.795秒の連続切替。" }]
+
+[[operations]]
+op = "edit"
+segment_id = "1-s145"
+start = 384.551
+end = 389.389
+speaker = "speaker_2"
+ja = "えー凛々子のマンションに向かってまーす"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s147"
+start = 389.389
+end = 391.933
+speaker = "speaker_2"
+ja = "黒猫いました"
+skip_checks = [{ code = "subtitle_gap_too_short", reason = "原画389.347/389.389秒の連続切替。" }]
+
+[[operations]]
+op = "edit"
+segment_id = "1-s149"
+start = 391.933
+end = 394.936
+speaker = "speaker_2"
+ja = "不吉ですね"
+skip_checks = [{ code = "subtitle_gap_too_short", reason = "原画391.892/391.933秒の連続切替。" }]
+
+[[operations]]
+op = "edit"
+segment_id = "1-s150"
+start = 394.936
+end = 396.438
+speaker = "speaker_2"
+ja = "情報によると"
+skip_checks = [{ code = "subtitle_gap_too_short", reason = "原画394.895/394.936秒の連続切替。" }]
+
+[[operations]]
+op = "edit"
+segment_id = "1-s151"
+start = 398.857
+end = 400.609
+speaker = "speaker_2"
+ja = "あったあった"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s152"
+start = 400.609
+end = 401.777
+speaker = "speaker_2"
+ja = "あれじゃないか？"
+skip_checks = [{ code = "subtitle_gap_too_short", reason = "原画400.567/400.609秒の連続切替。" }]
+
+[[operations]]
+op = "edit"
+segment_id = "1-s153"
+start = 406.406
+end = 407.199
+speaker = "speaker_3"
+ja = "なんの用ですか？"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s154"
+start = 415.623
+end = 420.086
+speaker = "speaker_2"
+ja = "なんか管理人？の人かな"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s157"
+start = 420.086
+end = 421.671
+speaker = "speaker_2"
+ja = "60代の"
+skip_checks = [{ code = "subtitle_gap_too_short", reason = "原画420.045/420.086秒の連続切替。" }]
+
+[[operations]]
+op = "edit"
+segment_id = "1-s158"
+start = 421.671
+end = 423.465
+speaker = "speaker_2"
+ja = "びっくりした"
+skip_checks = [{ code = "subtitle_gap_too_short", reason = "原画421.629/421.671秒の連続切替。" }]
+
+[[operations]]
+op = "edit"
+segment_id = "1-s159"
+start = 424.758
+end = 427.594
+ja = "マンションに貼られている張り紙がこちら"
+skip_checks = [{ code = "subtitle_gap_too_short", reason = "原画424.716/424.758秒の連続切替。" }]
+
+[[operations]]
+op = "edit"
+segment_id = "1-s160"
+start = 428.364
+end = 431.664
+speaker = "speaker_2"
+ja = "当マンションに、牧瀬凛々子という住人はいません。"
+reason = "画面は張り紙クローズアップ（427.594-432.432秒）で下部テロップなし。音声朗読区間に掲示文面をそのまま反映。"
+skip_checks = [
+  { code = "ja_common_punctuation", reason = "画面の張り紙原文「当マンションに、牧瀬凛々子という住人はいません。」の読点を保持。" },
+  { code = "ja_terminal_punctuation", reason = "画面の張り紙原文の句点を保持。" },
+]
+
+[[operations]]
+op = "edit"
+segment_id = "1-s161"
+start = 432.432
+end = 434.100
+ja = "この張り紙普通なら"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s162"
+start = 434.100
+end = 437.061
+ja = "『関係者以外の立ち入りはご遠慮ください』"
+skip_checks = [{ code = "subtitle_gap_too_short", reason = "原画434.058/434.100秒の連続切替。" }]
+
+[[operations]]
+op = "edit"
+segment_id = "1-s163"
+start = 437.061
+end = 440.315
+ja = "『居住者への訪問はお控えください』"
+skip_checks = [{ code = "subtitle_gap_too_short", reason = "原画437.020/437.061秒の連続切替。" }]
+
+[[operations]]
+op = "edit"
+segment_id = "1-s164"
+start = 440.315
+end = 442.692
+ja = "わざわざ個人名を挙げている点"
+skip_checks = [{ code = "subtitle_gap_too_short", reason = "原画440.273/440.315秒の連続切替。" }]
+
+[[operations]]
+op = "edit"
+segment_id = "1-s165"
+start = 442.692
+end = 444.068
+ja = "異質"
+skip_checks = [{ code = "subtitle_gap_too_short", reason = "原画442.650/442.692秒の連続切替。" }]
+
+[[operations]]
+op = "edit"
+segment_id = "1-s166"
+start = 444.068
+end = 448.031
+ja = "牧瀬凛々子という人間は\nここに存在しない"
+skip_checks = [
+  { code = "subtitle_gap_too_short", reason = "原画444.027/444.068秒の連続切替。" },
+  { code = "ja_line_break_can_merge_soft", reason = "原画はこの位置で二行表示。原画の改行を保持。" },
+]
+
+[[operations]]
+op = "edit"
+segment_id = "1-s167"
+start = 448.031
+end = 450.742
+ja = "あまりにも明確な存在否定"
+skip_checks = [{ code = "subtitle_gap_too_short", reason = "原画447.989/448.031秒の連続切替。" }]
+
+[[operations]]
+op = "edit"
+segment_id = "1-s169"
+start = 450.742
+end = 454.496
+ja = "もしこの張り紙が\n単なる迷惑行為への対策ではなく"
+skip_checks = [{ code = "subtitle_gap_too_short", reason = "原画450.700/450.742秒の連続切替。" }]
+
+[[operations]]
+op = "edit"
+segment_id = "1-s170"
+start = 454.496
+end = 457.583
+ja = "『牧瀬凛々子の痕跡削除』の一端"
+skip_checks = [{ code = "subtitle_gap_too_short", reason = "原画454.455/454.496秒の連続切替。" }]
+
+[[operations]]
+op = "edit"
+segment_id = "1-s171"
+start = 457.583
+end = 461.169
+ja = "『存在否定自体』が目的"
+skip_checks = [{ code = "subtitle_gap_too_short", reason = "原画457.541/457.583秒の連続切替。" }]
+
+[[operations]]
+op = "edit"
+segment_id = "1-s172"
+start = 461.169
+end = 465.340
+ja = "居住記録そのものを\n否定する必要があったのかもしれません"
+skip_checks = [{ code = "subtitle_gap_too_short", reason = "原画461.127/461.169秒の連続切替。" }]
+
+[[operations]]
+op = "edit"
+segment_id = "1-s173"
+start = 465.340
+end = 468.093
+ja = "リスナーが接触した謎の人物"
+skip_checks = [{ code = "subtitle_gap_too_short", reason = "原画465.299/465.340秒の連続切替。" }]
+
+[[operations]]
+op = "edit"
+segment_id = "1-s174"
+start = 468.093
+end = 470.428
+ja = "まるで測ったようなタイミング"
+skip_checks = [{ code = "subtitle_gap_too_short", reason = "原画468.051/468.093秒の連続切替。" }]
+
+[[operations]]
+op = "edit"
+segment_id = "1-s175"
+start = 470.428
+end = 474.557
+ja = "本当に管理人だったのか？"
+skip_checks = [{ code = "subtitle_gap_too_short", reason = "原画470.387/470.428秒の連続切替。" }]
+
+[[operations]]
+op = "insert"
+segment_id = "d001"
+start = 376.668
+end = 378.336
+speaker = "speaker_0"
+ja = "特定やめてね～"
+
+[[operations]]
+op = "edit"
+segment_id = "d001"
+skip_checks = [{ code = "subtitle_gap_too_short", reason = "原画376.627/376.668秒の連続切替。" }]
+
+[[operations]]
+op = "insert"
+segment_id = "d002"
+start = 378.336
+end = 378.795
+speaker = "speaker_0"
+ja = "ということで"
+
+[[operations]]
+op = "edit"
+segment_id = "d002"
+skip_checks = [{ code = "subtitle_gap_too_short", reason = "原画378.295/378.336秒の連続切替。" }]
+
+[[operations]]
+op = "insert"
+segment_id = "d003"
+start = 396.438
+end = 398.148
+speaker = "speaker_2"
+ja = "この辺なんですけどね"
+
+[[operations]]
+op = "edit"
+segment_id = "d003"
+skip_checks = [{ code = "subtitle_gap_too_short", reason = "原画396.396/396.438秒の連続切替。" }]
+
+[[operations]]
+op = "insert"
+segment_id = "d004"
+start = 407.199
+end = 408.200
+speaker = "speaker_2"
+ja = "すみません"
+
+[[operations]]
+op = "edit"
+segment_id = "d004"
+skip_checks = [{ code = "subtitle_gap_too_short", reason = "原画407.157/407.199秒の連続切替。" }]
+
+[[operations]]
+op = "insert"
+segment_id = "d005"
+start = 424.174
+end = 424.758
+speaker = "speaker_0"
+ja = "ということで"

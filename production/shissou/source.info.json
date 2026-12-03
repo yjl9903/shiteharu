@@ -1,0 +1,53 @@
+{
+  "id": "o5EOiarXUoE",
+  "title": "突然失踪した配信者について【削除覚悟】",
+  "channel": "してはる ",
+  "channel_id": "UCm9fknC7ObBFKCtEXN-6Hgg",
+  "channel_url": "https://www.youtube.com/channel/UCm9fknC7ObBFKCtEXN-6Hgg",
+  "webpage_url": "https://www.youtube.com/watch?v=o5EOiarXUoE",
+  "upload_date": "20261201",
+  "duration": 735,
+  "description": "イラストレーターとして装画を描かせていただきました！\n\n安全圏から石を投げる時の、ドロドロと粘度の高い背徳的な味がする文章にドキドキします。\nドロドロした悪感情をぶつけることができたり、はたまた理想の綺麗な自分で生きることができたり、匿名インターネットは毒にも薬にもなって面白いですね。\n\n★『そうして牧瀬凛々子はアカウントを消した』発売中です。\n\n試し読みはこちらから↓\nhttps://viewer-trial.bookwalker.jp/03/21/viewer.html?cid=53b0c024-c9d5-407c-84d7-5bf159cd69c2&cty=0\n\nSS第一弾こちら↓\nhttps://x.com/Yaku_yuki/status/2112484732768580036?a=JI42FE_p484i7m4oWkk&s=20\n\n——————————————\nグッズ販売してはる屋さん\nhttps://shiteharu.booth.pm\n\nLINEスタンプ屋さん\nhttps://store.line.me/stickershop/pro...\n\nツイッター屋さん\nhttps://x.com/popico_pi\n——————————————\n#Vtuber #屋久ユウキ #そうして牧瀬凛々子はアカウントを消した",
+  "thumbnail": "https://i.ytimg.com/vi_webp/o5EOiarXUoE/maxresdefault.webp",
+  "published_at": "2026-12-01T19:00:25+08:00",
+  "download": {
+    "format_id": "616+251",
+    "media": "../../downloads/突然失踪した配信者について【削除覚悟】 [o5EOiarXUoE].mkv",
+    "info_file": "../../downloads/突然失踪した配信者について【削除覚悟】 [o5EOiarXUoE].info.json",
+    "description_file": "../../downloads/突然失踪した配信者について【削除覚悟】 [o5EOiarXUoE].description",
+    "thumbnail_file": "../../downloads/突然失踪した配信者について【削除覚悟】 [o5EOiarXUoE].webp",
+    "media_sha256": "81e7f12d81600eba561c4f45d4288b6c99a697a10ec2baf67d0eef949c64b608",
+    "media_bytes": 296528870,
+    "probe": {
+      "programs": [],
+      "stream_groups": [],
+      "streams": [
+        {
+          "index": 0,
+          "codec_name": "vp9",
+          "codec_type": "video",
+          "width": 1920,
+          "height": 1080,
+          "pix_fmt": "yuv420p",
+          "r_frame_rate": "23428/977",
+          "avg_frame_rate": "23428/977",
+          "time_base": "1/1000"
+        },
+        {
+          "index": 1,
+          "codec_name": "opus",
+          "codec_type": "audio",
+          "sample_rate": "48000",
+          "channels": 2,
+          "r_frame_rate": "0/0",
+          "avg_frame_rate": "0/0",
+          "time_base": "1/1000"
+        }
+      ],
+      "format": {
+        "duration": "735.261000",
+        "size": "296528870"
+      }
+    }
+  }
+}

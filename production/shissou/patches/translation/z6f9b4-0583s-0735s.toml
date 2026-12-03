@@ -1,0 +1,326 @@
+created_by = "z6f9b4"
+start = 583.708
+end = 735.261
+summary = "583.708-735.261s（1-s217 至 1-s272，共61段）简体中文字幕初译，严格对齐原画术语、符号与反转宣传语气。"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s217"
+zh = "没错"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s218"
+zh = "事态有了重大进展"
+
+[[operations]]
+op = "edit"
+segment_id = "f001"
+zh = "那就是"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s219"
+zh = "新书发布"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s220"
+zh = "书名为"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s221"
+zh = "『于是牧濑凛凛子注销了账号』"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s222"
+zh = "一本记述她行踪与失踪真相的书"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s224"
+zh = "以『弱角友崎同学』等作品闻名的人气作家"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s225"
+zh = "屋久悠树老师的「首部文艺小说」"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s226"
+zh = "而发行方『SB文库』"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s227"
+zh = "听着很陌生？"
+
+[[operations]]
+op = "edit"
+segment_id = "f002"
+zh = "没错"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s228"
+zh = "因为这个书系"
+
+[[operations]]
+op = "edit"
+segment_id = "f003"
+zh = "本月创刊"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s229"
+zh = "本书将作为创刊号发售"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s230"
+zh = "而且负责封面插画的是"
+
+[[operations]]
+op = "edit"
+segment_id = "f004"
+zh = "新人Vtuber「してはる」"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s231"
+zh = "新书系的创刊号\n作家的首部文艺小说\n封面插画是Vtuber的首份工作"
+skip_checks = [
+  { code = "subtitle_gap_too_short", reason = "原画619.535/619.577秒の連続切替。" },
+  { code = "ja_line_break_hard_limit", reason = "原画で3行同時表示の強調テロップのため改行構造を保持。" },
+  { code = "zh_line_break_hard_limit", reason = "对齐原画3行居中强调卡片结构，保留3行分行。" },
+]
+
+[[operations]]
+op = "edit"
+segment_id = "1-s235"
+zh = "有什么不对劲"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s236"
+zh = "『首次』实在太多了"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s238"
+zh = "没错 这次她的失踪"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s239"
+zh = "有预谋的失踪？"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s240"
+zh = "配合这次出版创立新书系"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s241"
+zh = "拉拢屋久老师 打造出Vtuber"
+
+[[operations]]
+op = "edit"
+segment_id = "f005"
+zh = "布置好舞台"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s242"
+zh = "随后等一切准备就绪才正式失踪"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s243"
+zh = "名为牧濑凛凛子的「作品」就此完成"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s244"
+zh = "以她整个人生为题材的"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s245"
+zh = "庞大企划"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s246"
+zh = "也就是说这起事件的幕后黑手是"
+
+[[operations]]
+op = "edit"
+segment_id = "f006"
+zh = "出版社"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s247"
+zh = "如果是收买的话"
+
+[[operations]]
+op = "edit"
+segment_id = "f007"
+zh = "想必谈了一笔相当可观的金额"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s248"
+zh = "大费周章才要讲述的究竟是什么"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s249"
+zh = "她到底是真的失踪了"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s250"
+zh = "还是失踪本身就是目的"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s251"
+zh = "而这本书"
+
+[[operations]]
+op = "edit"
+segment_id = "f008"
+zh = "究竟是为了揭开事件真相"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s252"
+zh = "还是说它也是"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s253"
+zh = "掩盖真相的一环"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s254"
+zh = "如果抹除凛凛子痕迹的是另一股势力"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s255"
+zh = "也不排除本书近期会被抹除的可能"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s257"
+zh = "建议趁还能买到赶紧先读一读"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s258"
+zh = "而且真让人惊喜 试读版已经公开了"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s259"
+zh = "200页"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s260"
+zh = "而且更让人惊喜的是"
+
+[[operations]]
+op = "edit"
+segment_id = "f009"
+zh = "してはる封面插画有8版初期草图方案"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s261"
+zh = "原本无缘面世的7张草图每张都"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s262"
+zh = "配有屋久老师全新撰写的番外短篇"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s263"
+zh = "7篇中有3篇是门店购书特典"
+
+[[operations]]
+op = "edit"
+segment_id = "f010"
+zh = "另外4篇居然会免费公开"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s264"
+zh = "顺带一提 后来"
+
+[[operations]]
+op = "edit"
+segment_id = "f011"
+zh = "「一口气发四五版方案来真让人拿不定主意」"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s265"
+zh = "类似这样一条路人推文被我刷到"
+
+[[operations]]
+op = "edit"
+segment_id = "f012"
+zh = "发了8版方案的我"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s266"
+zh = "心脏吓得猛地一紧"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s267"
+zh = "接下来也会继续推进调查"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s268"
+zh = "但如果今后这个频道被删了"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s269"
+zh = "到时候..."
+skip_checks = [
+  { code = "subtitle_gap_too_short", reason = "原画717.926/717.968秒の連続切替。" },
+  { code = "ja_common_punctuation", reason = "原画表記「その時は...」のベースライン三点表記を保持。" },
+  { code = "ja_terminal_punctuation", reason = "原画表記「その時は...」の末尾三点表記を保持。" },
+  { code = "zh_common_punctuation", reason = "对齐原画「その時は...」的三点省略符号。" },
+  { code = "zh_terminal_punctuation", reason = "对齐原画「その時は...」的末尾三点省略符号。" },
+]
+
+[[operations]]
+op = "edit"
+segment_id = "1-s271"
+zh = "那么今天也"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s272"
+zh = "各自的地狱，辛苦了"
+skip_checks = [
+  { code = "subtitle_gap_too_short", reason = "原画722.305/722.347秒の連続切替。" },
+  { code = "ja_common_punctuation", reason = "原画表記「各自の地獄、お疲れ様でした」の読点を保持。" },
+  { code = "zh_common_punctuation", reason = "对齐原画「各自の地獄、お疲れ様でした」的顿停逗号。" },
+]

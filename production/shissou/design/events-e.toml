@@ -1,0 +1,1156 @@
+# 第四个疑点、回顾与转场。坐标按 1920×1080 原片。
+
+[[events]]
+id = "1-s176"
+font_role = "mincho"
+fontsize = 154
+x = 960
+y = 889
+align = 2
+color = "FFFFFF"
+outline_color = "000000"
+outline = 3
+shadow = 0
+soft_shadow = { x = 0, y = 2, spread = 4, blur = 9, alpha = "42" }
+source_boxes = [[374, 902, 1536, 1056]]
+timing_status = "frame-confirmed"
+source_style = "高反差明朝白字、细黑边和柔影。"
+evidence = ["frames/source/scan-1fps/scan-25.jpg", "frames/source/transcript-e/boundaries-01.jpg"]
+
+[[events]]
+id = "1-s177"
+ink_mask_track = "design/stencils/signal-1-s177.toml"
+font_role = "fracture_sc"
+fontsize = 205
+x = 960
+y = 901
+align = 2
+color = "F20609"
+outline_color = "000000"
+outline = 6.2
+shadow = 0
+soft_shadow = { x = 0, y = 2, spread = 10.5, blur = 12.5, alpha = "24" }
+source_boxes = [[134, 461, 1790, 701]]
+timing_status = "frame-confirmed"
+source_style = "红色章节扉页。约 0.67 秒起先向左错位，回正后又向右偏；笔画局部的信号干扰随帧变化。"
+evidence = ["frames/source/transcript-e/detail-482-title4.jpg", "frames/source/scan-1fps/scan-25.jpg", "frames/source/transcript-e/boundaries-01.jpg"]
+
+[[events]]
+id = "1-s178"
+font_role = "round"
+fontsize = 123
+x = 960
+y = 932
+align = 2
+color = "FFFFFF"
+outline_color = "000000"
+outline = 5.8
+shadow = 0
+source_boxes = [[302, 946, 1618, 1056]]
+timing_status = "frame-confirmed"
+source_style = "圆粗白字配实黑描边。"
+evidence = ["frames/source/scan-1fps/scan-25.jpg", "frames/source/transcript-e/boundaries-01.jpg"]
+
+[[events]]
+id = "e001"
+font_role = "round"
+fontsize = 115
+x = 960
+y = 950
+align = 2
+color = "FFFFFF"
+outline_color = "000000"
+outline = 5.8
+shadow = 0
+source_boxes = [[106, 941, 1810, 1061]]
+timing_status = "frame-confirmed"
+source_style = "圆粗白字配实黑描边。"
+evidence = ["frames/source/transcript-e/detail-486-clickbait1.jpg", "frames/source/scan-1fps/scan-25.jpg", "frames/source/transcript-e/boundaries-01.jpg"]
+
+[[events]]
+id = "1-s179"
+font_role = "round"
+fontsize = 123
+x = 960
+y = 936
+align = 2
+color = "FFFFFF"
+outline_color = "000000"
+outline = 5.8
+shadow = 0
+source_boxes = [[58, 950, 1862, 1056]]
+timing_status = "frame-confirmed"
+source_style = "圆粗白字配实黑描边。"
+evidence = ["frames/source/transcript-e/detail-489-arashi-clickbait2.jpg", "frames/source/scan-1fps/scan-25.jpg", "frames/source/transcript-e/boundaries-08.jpg"]
+
+[[events]]
+id = "1-s180"
+font_role = "round"
+fontsize = 89
+x = 960
+y = 1062
+align = 2
+effect = "slide"
+slide_keyframes = [
+  { ms = 0, x = 960, alpha = 0, scale = 100 },
+  { ms = 4262, x = 960, alpha = 0, scale = 100 },
+  { ms = 4263, x = 1520, alpha = 0, scale = 86 },
+  { ms = 4750, x = 1520, alpha = 0, scale = 86 },
+]
+color = "FFFFFF"
+outline_color = "000000"
+outline = 4
+shadow = 0
+timing_status = "audio-only"
+extra_tags = "\\xbord8\\ybord7\\3c&H13101A&"
+source_style = "两行白色口播放在推文卡片下方；切到滚动列表时靠右下避开正文。"
+evidence = ["frames/source/transcript-e/detail-493-kaiser-tweet1.jpg", "frames/source/scan-1fps/scan-25.jpg"]
+
+[[events]]
+id = "1-s181"
+font_role = "round"
+fontsize = 90
+x = 960
+y = 1062
+align = 2
+color = "FFFFFF"
+outline_color = "000000"
+outline = 4
+shadow = 0
+timing_status = "audio-only"
+extra_tags = "\\xbord8\\ybord7\\3c&H13101A&"
+source_style = "底部口播置于贴合字宽的深色衬底上，和滚动经过的推文正文区分。"
+evidence = ["frames/source/transcript-e/detail-497-kaiser-scroll2.jpg", "frames/source/scan-1fps/scan-25.jpg"]
+backplate = {width = 785, height = 89, color = "222125", alpha = "10", x_offset = 0, y_offset = 4}
+
+[[events]]
+id = "1-s182"
+font_role = "round"
+fontsize = 90
+x = 960
+y = 1062
+align = 2
+color = "FFFFFF"
+outline_color = "000000"
+outline = 4
+shadow = 0
+timing_status = "audio-only"
+extra_tags = "\\xbord8\\ybord7\\3c&H13101A&"
+source_style = "底部口播置于贴合字宽的深色衬底上，和滚动经过的推文正文区分。"
+evidence = ["frames/source/transcript-e/detail-501-kaiser-scroll4.jpg", "frames/source/scan-1fps/scan-26.jpg"]
+backplate = {width = 812, height = 89, color = "222125", alpha = "10", x_offset = -18, y_offset = 4}
+
+[[events]]
+id = "1-s183"
+font_role = "round"
+fontsize = 87
+x = 960
+y = 1062
+align = 2
+color = "FFFFFF"
+outline_color = "000000"
+outline = 4
+shadow = 0
+timing_status = "audio-only"
+extra_tags = "\\xbord8\\ybord7\\3c&H13101A&"
+source_style = "推文画面无内嵌口播字，白色解说放在下沿。"
+evidence = ["frames/source/transcript-e/detail-503-teppei-popup.jpg", "frames/source/scan-1fps/scan-26.jpg"]
+
+[[events]]
+id = "1-s184"
+font_role = "round"
+fontsize = 123
+x = 960
+y = 932
+align = 2
+color = "FFFFFF"
+outline_color = "000000"
+outline = 5.8
+shadow = 0
+source_boxes = [[494, 946, 1430, 1056]]
+timing_status = "frame-confirmed"
+source_style = "圆粗白字配实黑描边。"
+evidence = ["frames/source/scan-1fps/scan-26.jpg", "frames/source/transcript-e/boundaries-02.jpg"]
+
+[[events]]
+id = "1-s185"
+font_role = "round"
+fontsize = 123
+x = 960
+y = 932
+align = 2
+color = "FFFFFF"
+outline_color = "000000"
+outline = 5.8
+shadow = 0
+source_boxes = [[72, 946, 1853, 1056]]
+timing_status = "frame-confirmed"
+source_style = "圆粗白字配实黑描边。"
+evidence = ["frames/source/scan-1fps/scan-26.jpg", "frames/source/transcript-e/boundaries-02.jpg"]
+
+[[events]]
+id = "1-s186"
+font_role = "round"
+fontsize = 123
+x = 960
+y = 932
+align = 2
+color = "FFFFFF"
+outline_color = "000000"
+outline = 5.8
+shadow = 0
+source_boxes = [[523, 946, 1387, 1056]]
+timing_status = "frame-confirmed"
+source_style = "圆粗白字配实黑描边。"
+evidence = ["frames/source/scan-1fps/scan-26.jpg", "frames/source/transcript-e/boundaries-02.jpg"]
+
+[[events]]
+id = "e002"
+font_role = "fracture_sc"
+fontsize = 228
+x = 960
+y = 223
+align = 2
+color = "F20609"
+outline_color = "000000"
+outline = 6.8
+shadow = 0
+soft_shadow = { x = 0, y = 2, spread = 12, blur = 14, alpha = "20" }
+source_boxes = [[365, 773, 1555, 1075]]
+timing_status = "frame-confirmed"
+source_style = "红色破损明朝、黑轮廓及虚边。"
+evidence = ["frames/source/scan-1fps/scan-26.jpg", "frames/source/transcript-e/boundaries-02.jpg"]
+
+[[events]]
+id = "1-s187"
+font_role = "round"
+fontsize = 123
+x = 960
+y = 932
+align = 2
+color = "FFFFFF"
+outline_color = "000000"
+outline = 5.8
+shadow = 0
+source_boxes = [[398, 946, 1512, 1056]]
+timing_status = "frame-confirmed"
+source_style = "圆粗白字配实黑描边。"
+evidence = ["frames/source/scan-1fps/scan-26.jpg", "frames/source/transcript-e/boundaries-03.jpg"]
+
+[[events]]
+id = "1-s188"
+font_role = "fracture_sc"
+fontsize = 151
+x = 960
+y = 859
+align = 2
+color = "F20609"
+outline_color = "000000"
+outline = 5.8
+shadow = 0
+soft_shadow = { x = 0, y = 2, spread = 10, blur = 12, alpha = "24" }
+source_boxes = [[432, 878, 1493, 1066]]
+timing_status = "frame-confirmed"
+source_style = "红色破损明朝、黑轮廓及虚边。"
+evidence = ["frames/source/scan-1fps/scan-26.jpg", "frames/source/transcript-e/boundaries-03.jpg"]
+
+[[events]]
+id = "1-s189"
+font_role = "round"
+fontsize = 123
+x = 960
+y = 932
+align = 2
+color = "FFFFFF"
+outline_color = "000000"
+outline = 5.8
+shadow = 0
+source_boxes = [[58, 946, 1853, 1056]]
+timing_status = "frame-confirmed"
+source_style = "圆粗白字配实黑描边。"
+evidence = ["frames/source/scan-1fps/scan-27.jpg", "frames/source/transcript-e/boundaries-03.jpg"]
+
+[[events]]
+id = "1-s190"
+font_role = "mincho"
+fontsize = 190
+x = 960
+y = 178
+align = 2
+color = "F20609"
+outline_color = "000000"
+outline = 6
+shadow = 0
+soft_shadow = { x = 0, y = 2, spread = 11, blur = 13, alpha = "22" }
+source_boxes = [[158, 835, 1766, 1056]]
+timing_status = "frame-confirmed"
+source_style = "红明朝，字缘完整、黑描边与柔影。"
+evidence = ["frames/source/transcript-e/detail-524-gyakuichi-card.jpg", "frames/source/scan-1fps/scan-27.jpg", "frames/source/transcript-e/boundaries-03.jpg"]
+
+[[events]]
+id = "1-s192"
+font_role = "round"
+fontsize = 99
+x = 960
+y = 942
+align = 2
+color = "FFFFFF"
+outline_color = "000000"
+outline = 5.8
+shadow = 0
+source_boxes = [[365, 941, 1560, 1056]]
+timing_status = "frame-confirmed"
+source_style = "圆粗白字配实黑描边。"
+evidence = ["frames/source/transcript-e/detail-527-discord.jpg", "frames/source/scan-1fps/scan-27.jpg", "frames/source/transcript-e/boundaries-03.jpg"]
+
+[[events]]
+id = "1-s194"
+font_role = "mincho"
+fontsize = 134
+x = 960
+y = 134
+align = 2
+color = "FFFFFF"
+outline_color = "000000"
+outline = 3
+shadow = 0
+soft_shadow = { x = 0, y = 2, spread = 4, blur = 9, alpha = "42" }
+source_boxes = [[86, 912, 1848, 1061]]
+timing_status = "frame-confirmed"
+source_style = "高反差明朝白字、细黑边和柔影。"
+evidence = ["frames/source/transcript-e/detail-527-discord.jpg", "frames/source/scan-1fps/scan-27.jpg", "frames/source/transcript-e/boundaries-03.jpg"]
+
+[[events]]
+id = "1-s195"
+font_role = "mincho"
+fontsize = 160
+x = 960
+y = 919
+align = 2
+color = "FFFFFF"
+outline_color = "000000"
+outline = 5.4
+shadow = 0
+soft_shadow = { x = 0, y = 2, spread = 10, blur = 12, alpha = "24" }
+source_boxes = [[168, 917, 1752, 1061]]
+timing_status = "frame-confirmed"
+source_style = "高反差明朝白字、细黑边和柔影。"
+evidence = ["frames/source/transcript-e/detail-531-saoringo-del.jpg", "frames/source/scan-1fps/scan-27.jpg", "frames/source/transcript-e/boundaries-04.jpg"]
+
+[[events]]
+id = "e003"
+font_role = "mincho"
+fontsize = 143
+x = 1095
+y = 908
+align = 2
+color = "FFFFFF"
+outline_color = "000000"
+outline = 6.2
+shadow = 0
+soft_shadow = { x = 0, y = 2, spread = 12.5, blur = 14, alpha = "18" }
+source_boxes = [[77, 912, 1853, 1056]]
+timing_status = "frame-confirmed"
+source_style = "高反差明朝白字，略向右收在原解说上方，留出左侧简介末行。"
+evidence = ["frames/source/transcript-e/detail-534-saoringo-prof.jpg", "frames/source/scan-1fps/scan-27.jpg", "frames/source/transcript-e/boundaries-04.jpg"]
+
+[[events]]
+id = "e004"
+font_role = "mincho"
+fontsize = 140
+x = 960
+y = 877
+align = 2
+color = "FFFFFF"
+outline_color = "000000"
+outline = 5
+shadow = 0
+soft_shadow = { x = 0, y = 2, spread = 9, blur = 11, alpha = "2A" }
+source_boxes = [[552, 883, 1358, 1056]]
+timing_status = "frame-confirmed"
+source_style = "在日文大字上方水平居中，顶部与简介首行留出空隙。"
+evidence = ["frames/source/transcript-e/detail-534-saoringo-prof.jpg", "frames/source/scan-1fps/scan-27.jpg", "frames/source/transcript-e/boundaries-04.jpg"]
+
+[[events]]
+id = "1-s196"
+font_role = "round"
+fontsize = 123
+x = 960
+y = 927
+align = 2
+color = "FFFFFF"
+outline_color = "000000"
+outline = 5.8
+shadow = 0
+source_boxes = [[96, 941, 1829, 1056]]
+timing_status = "frame-confirmed"
+source_style = "圆粗白字配实黑描边。"
+evidence = ["frames/source/scan-1fps/scan-27.jpg", "frames/source/transcript-e/boundaries-04.jpg"]
+
+[[events]]
+id = "1-s197"
+font_role = "round"
+fontsize = 123
+x = 960
+y = 927
+align = 2
+color = "FFFFFF"
+outline_color = "000000"
+outline = 5.8
+shadow = 0
+source_boxes = [[192, 941, 1733, 1056]]
+timing_status = "frame-confirmed"
+source_style = "圆粗白字配实黑描边。"
+evidence = ["frames/source/scan-1fps/scan-27.jpg", "frames/source/transcript-e/boundaries-04.jpg"]
+
+[[events]]
+id = "1-s198"
+font_role = "mincho"
+fontsize = 176
+x = 960
+y = 820
+align = 2
+color = "FFFFFF"
+outline_color = "000000"
+outline = 5.4
+shadow = 0
+soft_shadow = { x = 0, y = 2, spread = 10, blur = 12, alpha = "24" }
+source_boxes = [[288, 830, 1632, 1066]]
+timing_status = "frame-confirmed"
+source_style = "高反差明朝白字、细黑边和柔影。"
+evidence = ["frames/source/scan-1fps/scan-28.jpg", "frames/source/transcript-e/boundaries-04.jpg"]
+
+[[events]]
+id = "1-s199"
+font_role = "mincho"
+fontsize = 106
+x = 960
+y = 783
+align = 2
+color = "FFFFFF"
+outline_color = "000000"
+outline = 3
+shadow = 0
+soft_shadow = { x = 0, y = 2, spread = 4, blur = 9, alpha = "42" }
+source_boxes = [[331, 806, 1598, 1061]]
+timing_status = "frame-confirmed"
+source_style = "高反差明朝白字、细黑边和柔影。"
+evidence = ["frames/source/scan-1fps/scan-28.jpg", "frames/source/transcript-e/boundaries-05.jpg"]
+
+[[events]]
+id = "1-s200"
+font_role = "round"
+fontsize = 98
+x = 960
+y = 104
+align = 2
+color = "FFFFFF"
+outline_color = "000000"
+outline = 5.8
+shadow = 0
+source_boxes = [[235, 941, 1685, 1056]]
+timing_status = "frame-confirmed"
+source_style = "圆粗白字配实黑描边。"
+evidence = ["frames/source/transcript-e/detail-548-kaiser-tweets2.jpg", "frames/source/scan-1fps/scan-28.jpg", "frames/source/transcript-e/boundaries-05.jpg"]
+
+[[events]]
+id = "1-s201"
+font_role = "round"
+fontsize = 98
+x = 960
+y = 104
+align = 2
+color = "FFFFFF"
+outline_color = "000000"
+outline = 5.8
+shadow = 0
+source_boxes = [[365, 821, 1555, 1056]]
+timing_status = "frame-confirmed"
+source_style = "圆粗白字配实黑描边。"
+evidence = ["frames/source/transcript-e/detail-548-kaiser-tweets2.jpg", "frames/source/scan-1fps/scan-28.jpg", "frames/source/transcript-e/boundaries-05.jpg"]
+
+[[events]]
+id = "1-s202"
+font_role = "mincho"
+fontsize = 171
+x = 960
+y = 891
+align = 2
+color = "FFFFFF"
+outline_color = "000000"
+outline = 5
+shadow = 0
+soft_shadow = { x = 0, y = 2, spread = 9, blur = 11, alpha = "2A" }
+source_boxes = [[72, 902, 1853, 1056]]
+timing_status = "frame-confirmed"
+source_style = "高反差明朝白字、细黑边和柔影。"
+evidence = ["frames/source/scan-1fps/scan-28.jpg", "frames/source/transcript-e/boundaries-05.jpg"]
+
+[[events]]
+id = "1-s203"
+font_role = "mincho"
+fontsize = 113
+x = 960
+y = 894
+align = 2
+color = "FFFFFF"
+outline_color = "000000"
+outline = 4.4
+shadow = 0
+soft_shadow = { x = 0, y = 2, spread = 8, blur = 10, alpha = "2A" }
+source_boxes = [[0, 907, 1920, 1056]]
+timing_status = "frame-confirmed"
+source_style = "高反差明朝白字、细黑边和柔影。"
+evidence = ["frames/source/transcript-e/detail-557-tarot.jpg", "frames/source/scan-1fps/scan-28.jpg", "frames/source/transcript-e/boundaries-05.jpg"]
+
+[[events]]
+id = "1-s206"
+font_role = "mincho"
+fontsize = 130
+x = 960
+y = 898
+align = 2
+color = "FFFFFF"
+outline_color = "000000"
+outline = 4.4
+shadow = 0
+soft_shadow = { x = 0, y = 2, spread = 8, blur = 10, alpha = "2A" }
+source_boxes = [[278, 907, 1627, 1056]]
+timing_status = "frame-confirmed"
+source_style = "高反差明朝白字、细黑边和柔影。"
+evidence = ["frames/source/transcript-e/detail-557-tarot.jpg", "frames/source/scan-1fps/scan-28.jpg", "frames/source/transcript-e/boundaries-05.jpg"]
+
+[[events]]
+id = "1-s207"
+ink_mask_track = "design/stencils/signal-1-s207.toml"
+font_role = "fracture_sc"
+fontsize = 172
+x = 960
+y = 852
+align = 2
+color = "B90005"
+outline_color = "000000"
+outline = 5.8
+shadow = 0
+soft_shadow = { x = 0, y = 2, spread = 10, blur = 12, alpha = "24" }
+source_boxes = [[53, 869, 1867, 1066]]
+timing_status = "frame-confirmed"
+source_style = "红色破损明朝配黑轮廓，逐帧对应原字笔画中的闪烁和间歇横向重影。"
+evidence = ["frames/source/transcript-e/detail-561-hitoku.jpg", "frames/source/scan-1fps/scan-29.jpg", "frames/source/transcript-e/boundaries-06.jpg"]
+
+[[events]]
+id = "1-s211"
+font_role = "mincho"
+fontsize = 171
+x = 960
+y = 891
+align = 2
+color = "FFFFFF"
+outline_color = "000000"
+outline = 3
+shadow = 0
+soft_shadow = { x = 0, y = 2, spread = 4, blur = 9, alpha = "42" }
+source_boxes = [[355, 902, 1579, 1056]]
+timing_status = "frame-confirmed"
+source_style = "高反差明朝白字、细黑边和柔影。"
+evidence = ["frames/source/scan-1fps/scan-29.jpg", "frames/source/transcript-e/boundaries-06.jpg"]
+
+[[events]]
+id = "e005"
+font_role = "mincho"
+fontsize = 146
+x = 960
+y = 819
+align = 2
+color = "F20609"
+outline_color = "000000"
+outline = 4.8
+shadow = 0
+soft_shadow = { x = 0, y = 2, spread = 8.5, blur = 10, alpha = "2A" }
+source_boxes = [[638, 835, 1291, 1066]]
+timing_status = "frame-confirmed"
+source_style = "红明朝，字缘完整、黑描边与柔影。"
+evidence = ["frames/source/scan-1fps/scan-29.jpg", "frames/source/transcript-e/boundaries-06.jpg"]
+
+[[events]]
+id = "1-s212"
+font_role = "mincho"
+fontsize = 115
+x = 960
+y = 856
+align = 2
+color = "FFFFFF"
+outline_color = "000000"
+outline = 3
+shadow = 0
+soft_shadow = { x = 0, y = 2, spread = 4, blur = 9, alpha = "42" }
+text_runs = [{ length = 2, font_role = "mincho", color = "FFFFFF" }, { length = 4, font_role = "mincho", color = "CD0006", fontsize = 169 }, { length = 5, font_role = "mincho", color = "FFFFFF" }]
+source_boxes = [[365, 869, 1555, 1066]]
+timing_status = "frame-confirmed"
+source_style = "局部红明朝，保留其余白字。"
+evidence = ["frames/source/scan-1fps/scan-29.jpg", "frames/source/transcript-e/boundaries-06.jpg"]
+
+[[events]]
+id = "1-s213"
+font_role = "round"
+fontsize = 110
+x = 960
+y = 790
+align = 2
+color = "FFFFFF"
+outline_color = "000000"
+outline = 5.8
+shadow = 0
+source_boxes = [[418, 806, 1507, 1056]]
+timing_status = "frame-confirmed"
+source_style = "圆粗白字配实黑描边。"
+evidence = ["frames/source/scan-1fps/scan-29.jpg", "frames/source/transcript-e/boundaries-07.jpg"]
+
+[[events]]
+id = "e006"
+font_role = "mincho"
+fontsize = 171
+x = 960
+y = 890
+align = 2
+color = "FFFFFF"
+outline_color = "000000"
+outline = 3
+shadow = 0
+soft_shadow = { x = 0, y = 2, spread = 4, blur = 9, alpha = "42" }
+source_boxes = [[317, 902, 1603, 1056]]
+timing_status = "frame-confirmed"
+source_style = "高反差明朝白字、细黑边和柔影。"
+evidence = ["frames/source/scan-1fps/scan-29.jpg", "frames/source/transcript-e/boundaries-07.jpg"]
+
+[[events]]
+id = "1-s214"
+font_role = "round"
+fontsize = 123
+x = 960
+y = 932
+align = 2
+color = "FFFFFF"
+outline_color = "000000"
+outline = 5.8
+shadow = 0
+source_boxes = [[437, 946, 1474, 1056]]
+timing_status = "frame-confirmed"
+source_style = "圆粗白字配实黑描边。"
+evidence = ["frames/source/scan-1fps/scan-29.jpg", "frames/source/transcript-e/boundaries-07.jpg"]
+
+[[events]]
+id = "1-s215"
+font_role = "round"
+fontsize = 123
+x = 960
+y = 932
+align = 2
+color = "FFFFFF"
+outline_color = "000000"
+outline = 5.8
+shadow = 0
+source_boxes = [[490, 946, 1426, 1056]]
+timing_status = "frame-confirmed"
+source_style = "圆粗白字配实黑描边。"
+evidence = ["frames/source/scan-1fps/scan-30.jpg", "frames/source/transcript-e/boundaries-07.jpg"]
+
+[[events]]
+id = "1-s216"
+font_role = "mincho"
+fontsize = 136
+x = 960
+y = 896
+align = 2
+color = "FFFFFF"
+outline_color = "000000"
+outline = 4.4
+shadow = 0
+soft_shadow = { x = 0, y = 2, spread = 8, blur = 10, alpha = "2A" }
+source_boxes = [[67, 912, 1853, 1061]]
+timing_status = "frame-confirmed"
+source_style = "高反差明朝白字、细黑边和柔影。"
+evidence = ["frames/source/transcript-e/detail-582-fumeiryo.jpg", "frames/source/scan-1fps/scan-30.jpg", "frames/source/transcript-e/boundaries-07.jpg"]
+
+[[events]]
+id = "badge-ch4-a"
+supplemental = true
+start = 483.859
+end = 514.889
+text_ja = "④攪乱者の出現"
+text_zh = "④搅局者的出现"
+font_role = "sans_normal"
+fontsize = 53
+x = 15
+y = 63
+align = 7
+color = "F6F6F6"
+outline_color = "000000"
+outline = 3.0
+shadow = 0
+source_style = "左上章节角标。常态为窄黑底上的常规无衬线，回顾镜头字号变大并加粗描边。"
+timing_status = "frame-confirmed"
+evidence = ["frames/source/transcript-e/detail-486-clickbait1.jpg"]
+backplate = {width = 286, height = 49, color = "000000", alpha = "8E", x_offset = -5, y_offset = 2}
+
+[[events]]
+id = "badge-ch2-recap"
+supplemental = true
+start = 530.53
+end = 536.036
+text_ja = "②消えていく痕跡"
+text_zh = "②不断消失的痕迹"
+font_role = "sans"
+fontsize = 81
+x = -1
+y = 73
+align = 7
+color = "FFFFFF"
+outline_color = "000000"
+outline = 8.0
+shadow = 0
+source_style = "左上章节角标。常态为窄黑底上的常规无衬线，回顾镜头字号变大并加粗描边。"
+timing_status = "frame-confirmed"
+evidence = ["frames/source/transcript-e/detail-531-saoringo-del.jpg"]
+
+[[events]]
+id = "badge-ch3-recap"
+supplemental = true
+start = 536.036
+end = 546.713
+text_ja = "③牧瀬凛々子という住人はいません"
+text_zh = "③没有名为牧濑凛凛子的住户"
+font_role = "sans"
+fontsize = 81
+x = -1
+y = 73
+align = 7
+color = "FFFFFF"
+outline_color = "000000"
+outline = 8.0
+shadow = 0
+source_style = "左上章节角标。常态为窄黑底上的常规无衬线，回顾镜头字号变大并加粗描边。"
+timing_status = "frame-confirmed"
+evidence = ["frames/source/transcript-e/detail-537-cctv.jpg"]
+
+[[events]]
+id = "badge-ch4-recap"
+supplemental = true
+start = 546.713
+end = 555.722
+text_ja = "④攪乱者の出現"
+text_zh = "④搅局者的出现"
+font_role = "sans"
+fontsize = 81
+x = -1
+y = 73
+align = 7
+color = "FFFFFF"
+outline_color = "000000"
+outline = 8.0
+shadow = 0
+source_style = "左上章节角标。常态为窄黑底上的常规无衬线，回顾镜头字号变大并加粗描边。"
+timing_status = "frame-confirmed"
+evidence = ["frames/source/transcript-e/detail-548-kaiser-tweets2.jpg"]
+
+[[events]]
+id = "ui-e-clickbait-thumb"
+supplemental = true
+source_only = true
+start = 486.236
+end = 489.823
+text_ja = "牧瀬凛々子失踪／衝撃の理由"
+text_zh = "牧濑凛凛子失踪：令人震惊的原因"
+source_style = "沿用原片缩略图上的标题。"
+timing_status = "source-sampled"
+evidence = ["frames/source/transcript-e/detail-486-clickbait1.jpg"]
+
+[[events]]
+id = "ui-e-clickbait-classmate"
+supplemental = true
+start = 486.236
+end = 491.908
+text_ja = "【牧瀬凛々子】元同級生です 真実をお話しします"
+text_zh = "【牧濑凛凛子】我是她以前的同学，来说说真相"
+font_role = "sans"
+fontsize = 39
+x = 858
+y = 89
+align = 7
+color = "707070"
+outline_color = "FFFFFF"
+outline = 0
+shadow = 0
+source_style = "列表画面向上滚动；中文覆盖原结果标题，字面随拍屏虚焦，补底随原纸面亮度渐变。"
+timing_status = "frame-confirmed"
+evidence = ["frames/source/transcript-e/detail-489-arashi-clickbait2.jpg"]
+from_x = 858
+from_y = 572
+in_ms = 5672
+effect = "slide"
+allow_offscreen = true
+extra_tags = "\\clip(844,0,1919,944)"
+blur = 4.2
+layer = -2
+backplate = {width = 598, height = 48, color = "FFFFFF", x_offset = 0, y_offset = -6, stencil = "design/stencils/clickbait-classmate.toml"}
+
+[[events]]
+id = "ui-e-clickbait-mourning"
+supplemental = true
+start = 487.571
+end = 491.908
+text_ja = "牧瀬凛々子さんのご冥福をお祈りします"
+text_zh = "愿牧濑凛凛子安息"
+font_role = "sans"
+fontsize = 39
+x = 867
+y = 577
+align = 7
+color = "707070"
+outline_color = "FFFFFF"
+outline = 0
+shadow = 0
+source_style = "列表画面向上滚动；中文覆盖原结果标题，字面随拍屏虚焦，补底随原纸面亮度渐变。"
+timing_status = "source-sampled"
+evidence = ["frames/source/transcript-e/detail-491-clickbait3.jpg"]
+from_x = 867
+from_y = 946
+in_ms = 4337
+effect = "slide"
+allow_offscreen = true
+extra_tags = "\\clip(844,0,1919,944)"
+blur = 4.2
+layer = -2
+backplate = {width = 502, height = 48, color = "FFFFFF", x_offset = -9, y_offset = -6, stencil = "design/stencils/clickbait-mourning.toml"}
+
+[[events]]
+id = "ui-e-kaiser-first-post"
+supplemental = true
+start = 491.908
+end = 496.413
+text_ja = "牧瀬凛々子の配信で使われていた文章を書いていたのは、俺です。"
+text_zh = "牧濑凛凛子直播用的文案，\n是我写的。"
+font_role = "sans_regular"
+fontsize = 85
+x = 274
+y = 448
+align = 7
+color = "101010"
+outline_color = "FFFFFF"
+outline = 0
+shadow = 0
+source_style = "译文替换白卡正文字段，按原字段左齐，保留账号与界面层级。"
+timing_status = "frame-confirmed"
+evidence = ["frames/source/transcript-e/detail-493-kaiser-tweet1.jpg"]
+backplate = {width = 1500, height = 204, color = "FFFFFF", x_offset = -4, y_offset = -3}
+line_advance = 90
+
+[[events]]
+id = "ui-e-kaiser-writing"
+supplemental = true
+start = 496.413
+end = 498.415
+text_ja = "牧瀬凛々子は俺がコメントや投稿として書いた内容を、自分の言葉として使っていました。"
+text_zh = "牧濑凛凛子把我在评论和帖子里写的内容，\n当成了她自己的话。"
+font_role = "sans_regular"
+fontsize = 77
+x = 370
+y = 1081
+align = 7
+color = "101010"
+outline_color = "FFFFFF"
+outline = 0
+shadow = 0
+source_style = "中文及白底一起随推文正文滚动，到画幅边界自然裁切，用户名与互动栏沿用原画。"
+timing_status = "source-sampled"
+evidence = ["frames/source/transcript-e/detail-496-kaiser-scroll1.jpg"]
+effect = "slide"
+from_x = 370
+from_y = 236
+in_ms = 2002
+allow_offscreen = true
+line_advance = 87
+backplate = { width = 1430, height = 164, color = "FFFFFF", alpha = "00", x_offset = -15, y_offset = 0 }
+layer = -1
+
+[[events]]
+id = "ui-e-kaiser-black-hand"
+supplemental = true
+start = 496.413
+end = 497.289
+text_ja = "逆位置の女教皇を今回の中心人物だと考えている人が多いようですが、順序が逆です。本当の黒幕は、俺です。"
+text_zh = "以为逆位女教皇是关键？弄反了。\n真正的幕后黑手是我。"
+font_role = "sans_regular"
+fontsize = 77
+x = 370
+y = 1075
+align = 7
+color = "101010"
+outline_color = "FFFFFF"
+outline = 0
+shadow = 0
+source_style = "中文及白底一起随推文正文滚动，到画幅边界自然裁切，用户名与互动栏沿用原画。"
+timing_status = "source-sampled"
+evidence = ["frames/source/transcript-e/detail-496-kaiser-scroll1.jpg"]
+effect = "slide"
+from_x = 370
+from_y = 705
+in_ms = 876
+allow_offscreen = true
+line_advance = 87
+backplate = { width = 1430, height = 250, color = "FFFFFF", alpha = "00", x_offset = -15, y_offset = 0 }
+layer = -1
+
+[[events]]
+id = "ui-e-kaiser-sequence"
+supplemental = true
+start = 496.413
+end = 499.666
+text_ja = "偶然だと思う人は、俺の過去のコメントと、その後の牧瀬凛々子の配信を時系列順に並べてみてください。どちらが先だったか分かります。"
+text_zh = "觉得是巧合？把我的旧评论和凛凛子后来的直播\n按时间排一排，就知道谁在先了。"
+font_role = "sans_regular"
+fontsize = 77
+x = 370
+y = 954
+align = 7
+color = "101010"
+outline_color = "FFFFFF"
+outline = 0
+shadow = 0
+source_style = "中文及白底一起随推文正文滚动，到画幅边界自然裁切，用户名与互动栏沿用原画。"
+timing_status = "source-sampled"
+evidence = ["frames/source/transcript-e/detail-497-kaiser-scroll2.jpg"]
+effect = "slide"
+from_x = 370
+from_y = -419
+in_ms = 3253
+allow_offscreen = true
+line_advance = 87
+backplate = { width = 1430, height = 336, color = "FFFFFF", alpha = "00", x_offset = -15, y_offset = 0 }
+layer = -1
+
+[[events]]
+id = "ui-e-kaiser-sequence-film"
+supplemental = true
+start = 499.666
+end = 499.958
+text_ja = "偶然だと思う人は、俺の過去のコメントと、その後の牧瀬凛々子の配信を時系列順に並べてみてください。どちらが先だったか分かります。"
+text_zh = "觉得是巧合？把我的旧评论和凛凛子后来的直播\n按时间排一排，就知道谁在先了。"
+font_role = "sans_regular"
+fontsize = 77
+x = 370
+y = 1077
+align = 7
+color = "171717"
+outline_color = "FFFFFF"
+outline = 0
+shadow = 0
+source_style = "画面转为带暗角的屏摄效果后，继续跟随向下出画的推文，用原画局部灰度修复日文笔画。"
+timing_status = "source-sampled"
+evidence = ["frames/source/transcript-e/detail-497-kaiser-scroll2.jpg"]
+effect = "slide"
+from_x = 370
+from_y = 954
+in_ms = 292
+allow_offscreen = true
+line_advance = 87
+backplate = { width = 1430, height = 126, color = "FFFFFF", alpha = "00", x_offset = -15, y_offset = 0, stencil = "design/stencils/sequence-exit.toml"}
+layer = -1
+
+[[events]]
+id = "ui-e-kaiser-mark"
+supplemental = true
+start = 500.208
+end = 501.543
+text_ja = "疑うならこれを見てください。後も傷の位置も、一致しているのが分かると思います。"
+text_zh = "不信就看看这个，\n痕迹和伤的位置\n都对得上。"
+font_role = "sans_regular"
+fontsize = 80
+x = 365
+y = 329
+align = 7
+color = "272727"
+outline_color = "FFFFFF"
+outline = 0
+shadow = 0
+source_style = "三行正文随推文下滚。遮罩沿日文笔画修补，各处灰度随原片纸面与竖向划痕变化。"
+timing_status = "source-sampled"
+evidence = ["frames/source/transcript-e/detail-501-kaiser-scroll4.jpg"]
+effect = "slide"
+from_x = 365
+from_y = -233
+in_ms = 1335
+allow_offscreen = true
+extra_tags = "\\clip(340,0,1880,1050)"
+line_advance = 87
+backplate = {width = 1420, height = 252, color = "FFFFFF", x_offset = -10, y_offset = 0, stencil = "design/stencils/marks.toml"}
+layer = -1
+blur = 0.7
+
+[[events]]
+id = "ui-e-teppei"
+supplemental = true
+start = 501.543
+end = 505.672
+text_ja = "やばすぎwww"
+text_zh = "也太离谱了www"
+font_role = "sans_regular"
+fontsize = 53
+x = 592
+y = 216
+align = 7
+color = "101010"
+outline_color = "FFFFFF"
+outline = 0
+shadow = 0
+source_style = "译文替换白卡正文字段，按原字段左齐，保留账号与界面层级。"
+timing_status = "frame-confirmed"
+evidence = ["frames/source/transcript-e/detail-503-teppei-popup.jpg"]
+backplate = {width = 615, height = 70, color = "FFFFFF", x_offset = -4, y_offset = -3}
+
+[[events]]
+id = "ui-e-discord-join"
+supplemental = true
+start = 525.4
+end = 530.53
+text_ja = "逆位置の女教皇 がサーバーに飛び乗りました。"
+text_zh = "逆位女教皇 跳进了服务器。"
+font_role = "sans_regular"
+fontsize = 73
+x = 506
+y = 354
+align = 7
+color = "929196"
+text_runs = [{ length = 5, font_role = "sans", color = "FFFFFF" }, { length = 8 }]
+blur = 0.8
+outline_color = "282A2E"
+outline = 0
+shadow = 0
+source_style = "与原通知左齐；用户名白色粗体，入服提示灰色常规字。"
+timing_status = "frame-confirmed"
+evidence = ["frames/source/transcript-e/detail-527-discord.jpg"]
+
+[[events]]
+id = "ui-e-discord-wave"
+supplemental = true
+start = 525.4
+end = 530.53
+text_ja = "手を振って挨拶しましょう！"
+text_zh = "挥挥手，打个招呼吧！"
+font_role = "sans"
+fontsize = 42
+x = 659
+y = 604
+align = 7
+color = "F5F5F6"
+outline_color = "282A2E"
+outline = 0
+shadow = 0
+source_style = "中文与按钮日文首字左齐，置于日文与按钮下缘之间。"
+timing_status = "frame-confirmed"
+evidence = ["frames/source/transcript-e/detail-527-discord.jpg"]
+
+[[events]]
+id = "ui-e-deleted-recap"
+supplemental = true
+source_only = true
+start = 530.53
+end = 532.907
+text_ja = "著作権者からの申し立てにより、このメディアは表示できません"
+text_zh = "应版权所有者要求，此媒体无法显示。"
+source_style = "沿用原片 Discord 卡片内的版权提示。"
+timing_status = "frame-confirmed"
+evidence = ["frames/source/transcript-e/detail-531-saoringo-del.jpg"]
+
+[[events]]
+id = "ui-e-saoringo-recap"
+supplemental = true
+start = 532.907
+end = 536.036
+text_ja = "さおりんご／牧瀬凛々子さんの失踪に関する情報を発信するアカウント／情報提供はDMまでお願いします"
+text_zh = "发布牧濑凛凛子失踪的相关消息\n有线索请私信"
+font_role = "sans_regular"
+fontsize = 71
+x = 214
+y = 685
+align = 7
+color = "202122"
+outline_color = "FFFFFF"
+outline = 0
+shadow = 0
+source_style = "中文按原简介两行回贴；分色遮罩仅修补原字笔画，让暗角和划痕透出。"
+timing_status = "frame-confirmed"
+evidence = ["frames/source/transcript-e/detail-534-saoringo-prof.jpg"]
+line_advance = 84
+blur = 1.2
+layer = -1
+backplate = {width = 1460, height = 160, x_offset = -8, y_offset = 3, color = "FFFFFF", stencil = "design/stencils/profile-recap.toml"}
+
+[[events]]
+id = "ui-e-kaiser-tweets2-a"
+supplemental = true
+start = 546.713
+end = 551.634
+text_ja = "まさか逆位置の女教皇が、ここまで俺の計算通りに動いてくれるとは。自分が少し恐ろしいです。"
+text_zh = "没想到逆位女教皇会这么照着我的计划行动，\n连我都有点怕自己了。"
+font_role = "sans_regular"
+fontsize = 65
+x = 357
+y = 150
+align = 7
+color = "2F2F2F"
+outline_color = "FFFFFF"
+outline = 0
+shadow = 0
+source_style = "局部修复原字笔画并保留实拍暗角、细划痕及纸面层次。正文仿屏摄软黑字。"
+timing_status = "frame-confirmed"
+evidence = ["frames/source/transcript-e/detail-548-kaiser-tweets2.jpg"]
+line_advance = 71
+backplate = {width = 1252, height = 230, color = "FFFFFF", x_offset = -9, y_offset = 0, stencil = "design/stencils/recap-upper.toml"}
+blur = 1.1
+
+[[events]]
+id = "ui-e-kaiser-tweets2-b"
+supplemental = true
+start = 546.713
+end = 548.798
+text_ja = "逆位置の女教皇を調べても、これ以上の答えは出ません。続きを知りたい人は、俺がこれまで書いてきたものを読んでください。"
+text_zh = "继续查逆位女教皇，也找不到更多线索。\n想知道后续，就去看我以前写的东西吧。"
+font_role = "sans_regular"
+fontsize = 65
+x = 357
+y = 646
+align = 7
+color = "2F2F2F"
+outline_color = "FFFFFF"
+outline = 0
+shadow = 0
+source_style = "局部修复原字笔画并保留实拍暗角、细划痕及纸面层次。正文仿屏摄软黑字。"
+timing_status = "frame-confirmed"
+evidence = ["frames/source/transcript-e/detail-548-kaiser-tweets2.jpg"]
+line_advance = 71
+backplate = {width = 1252, height = 230, color = "FFFFFF", x_offset = -9, y_offset = 0, stencil = "design/stencils/recap-lower.toml"}
+blur = 1.1
+[[events]]
+id = "ui-e-kaiser-tweets2-b-cropped"
+supplemental = true
+start = 548.798
+end = 551.634
+text_ja = "逆位置の女教皇を調べても、これ以上の答えは出ません。続きを知りたい人は、俺がこれまで書いてきたものを読んでください。"
+text_zh = "继续查逆位女教皇，也找不到更多线索。\n想知道后续，就去看我以前写的东西吧。"
+font_role = "sans_regular"
+fontsize = 65
+x = 357
+y = 646
+align = 7
+color = "2F2F2F"
+outline_color = "FFFFFF"
+outline = 0
+shadow = 0
+source_style = "译文原位覆盖到推文末行，沿前景解说的上沿保留原字及黑边。"
+timing_status = "frame-confirmed"
+evidence = ["frames/source/transcript-e/detail-548-kaiser-tweets2.jpg"]
+line_advance = 71
+backplate = {width = 1252, height = 230, color = "FFFFFF", x_offset = -9, y_offset = 0, stencil = "design/stencils/recap-lower.toml"}
+blur = 1.1
+extra_tags = "\\iclip(m 0 882 l 342 882 377 882 378 874 379 871 384 866 385 854 386 848 390 840 401 834 417 832 429 832 430 835 440 835 441 832 461 834 470 838 473 841 474 846 480 846 486 841 489 841 490 838 493 835 499 832 508 833 516 839 520 839 528 831 543 832 549 837 558 836 563 840 567 840 573 847 574 856 578 856 580 849 582 845 585 844 586 840 588 838 594 838 596 836 609 838 612 843 623 841 654 842 663 845 664 849 667 850 668 854 669 882 704 882 705 851 711 844 712 838 715 835 729 830 757 832 767 841 783 836 784 838 789 838 795 843 799 843 801 839 809 833 822 832 827 836 831 836 835 833 847 833 856 838 859 846 862 849 867 849 871 842 873 841 874 837 880 833 892 833 896 835 900 840 907 840 909 835 917 830 928 830 934 832 941 841 959 843 963 838 976 833 1022 832 1041 835 1048 839 1052 845 1053 849 1054 857 1058 857 1074 844 1090 838 1112 837 1129 842 1920 882 1920 1080 0 1080)"

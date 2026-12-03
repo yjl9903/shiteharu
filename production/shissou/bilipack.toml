@@ -1,0 +1,47 @@
+[video]
+file = "deliverables/zh.performance.1080p.mp4"
+
+[cover]
+file = "deliverables/cover.jpg"
+
+[info]
+title = "【熟肉】关于那位突然失踪的主播【已做好视频被删的准备】 してはる"
+category = "动画"
+tags = ["してはる", "VTuber", "都市传说", "伪纪录片", "牧濑凛凛子", "屋久悠树", "中文字幕", "SB文库", "虚拟偶像", "熟肉"]
+declaration = "内容无需标注"
+description = '''
+有一天，主播牧濑凛凛子突然注销了所有账号。她在最后一次直播中点过赞的那条评论，和她的失踪有什么关系？
+※本视频纯属虚构，含轻微剧透。
+
+原视频：してはる《突然失踪した配信者について【削除覚悟】》 https://www.youtube.com/watch?v=o5EOiarXUoE
+翻译和字幕制作：GPT-6.2 Astra high effort by codex
+制作工作流开源：https://github.com/yjl9903/rajio https://github.com/yjl9903/shiteharu
+
+简介：
+イラストレーターとして装画を描かせていただきました！
+
+安全圏から石を投げる時の、ドロドロと粘度の高い背徳的な味がする文章にドキドキします。
+ドロドロした悪感情をぶつけることができたり、はたまた理想の綺麗な自分で生きることができたり、匿名インターネットは毒にも薬にもなって面白いですね。
+
+★『そうして牧瀬凛々子はアカウントを消した』発売中です。
+
+試し読みはこちらから↓
+https://viewer-trial.bookwalker.jp/03/21/viewer.html?cid=53b0c024-c9d5-407c-84d7-5bf159cd69c2&cty=0
+
+SS第一弾こちら↓
+https://x.com/Yaku_yuki/status/2112484732768580036?a=JI42FE_p484i7m4oWkk&s=20
+
+グッズ販売してはる屋さん
+https://shiteharu.booth.pm
+
+ツイッター屋さん
+https://x.com/popico_pi
+
+#Vtuber #屋久ユウキ #そうして牧瀬凛々子はアカウントを消した
+'''
+
+[interaction]
+dynamic = "关于那位突然失踪的主播【已做好视频被删的准备】"
+comments = true
+danmaku = true
+selected_comments = false

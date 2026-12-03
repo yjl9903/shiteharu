@@ -1,0 +1,439 @@
+created_by = "t2b8e4"
+start = 103
+end = 222
+summary = "103-222秒（自殺説の浮上）の原画内嵌字幕に合わせて源字・記号・分行・フレーム単位PTSを復元。1-s45/1-s46は画面上のYouTubeコメント（@逆位置の女教皇）の朗読に対応。"
+# Evidence inspected:
+# - frames/source/scan-1fps/scan-06.jpg through scan-12.jpg
+# - frames/source/transcript-b/sheet-00.jpg through sheet-18.jpg (exact decoded frames & source PTS
+#   matching .cache/frame-pts.json around every caption transition in 105.0-221.5s)
+# - frames/source/transcript-b/detail-*.jpg (native 1920x1080 frames for titles, tweets, comments,
+#   Nature paper, 4-line quote box, account-deleted banner, and typography verification)
+# Continuous on-screen hard cuts intentionally keep prev.end == next.start with no inserted gap.
+
+[[operations]]
+op = "delete"
+segment_id = "1-s47"
+[[operations]]
+op = "delete"
+segment_id = "1-s52"
+[[operations]]
+op = "delete"
+segment_id = "1-s54"
+[[operations]]
+op = "delete"
+segment_id = "1-s61"
+[[operations]]
+op = "delete"
+segment_id = "1-s65"
+[[operations]]
+op = "delete"
+segment_id = "1-s68"
+[[operations]]
+op = "delete"
+segment_id = "1-s71"
+[[operations]]
+op = "delete"
+segment_id = "1-s78"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s37"
+start = 105.898
+end = 108.233
+ja = "自●説の浮上"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s38"
+start = 108.233
+end = 109.401
+ja = "凛々子氏の失踪後"
+skip_checks = [{ code = "subtitle_gap_too_short", reason = "原画108.192/108.233秒で連続切替を確認。人工的な空白を挿入しない。" }]
+
+[[operations]]
+op = "edit"
+segment_id = "1-s39"
+start = 112.821
+end = 113.697
+ja = "原因はとある"
+skip_checks = [{ code = "subtitle_gap_too_short", reason = "原画112.779/112.821秒で連続切替を確認。" }]
+
+[[operations]]
+op = "edit"
+segment_id = "1-s40"
+start = 115.282
+end = 117.576
+ja = "発端は、凛々子氏が失踪した後"
+skip_checks = [
+  { code = "subtitle_gap_too_short", reason = "原画115.240/115.282秒で連続切替を確認。" },
+  { code = "ja_common_punctuation", reason = "原画の「発端は、凛々子氏が失踪した後」の読点を保持。" },
+]
+
+[[operations]]
+op = "edit"
+segment_id = "1-s41"
+start = 117.576
+end = 119.036
+ja = "彼女の使用していたハッシュタグ"
+skip_checks = [{ code = "subtitle_gap_too_short", reason = "原画117.534/117.576秒で連続切替を確認。" }]
+
+[[operations]]
+op = "edit"
+segment_id = "1-s42"
+start = 119.036
+end = 120.454
+ja = "#凛々シズム"
+skip_checks = [{ code = "subtitle_gap_too_short", reason = "原画118.994/119.036秒で連続切替を確認。" }]
+
+[[operations]]
+op = "edit"
+segment_id = "1-s43"
+start = 120.454
+end = 121.872
+ja = "投稿されたスクリーンショット"
+skip_checks = [{ code = "subtitle_gap_too_short", reason = "原画120.412/120.454秒で連続切替を確認。" }]
+
+[[operations]]
+op = "edit"
+segment_id = "1-s44"
+start = 121.872
+end = 123.582
+ja = "その内容がこちら"
+skip_checks = [{ code = "subtitle_gap_too_short", reason = "原画121.830/121.872秒で連続切替を確認。" }]
+
+[[operations]]
+op = "edit"
+segment_id = "1-s45"
+start = 123.791
+end = 126.377
+speaker = "speaker_1"
+ja = "凛々子、ブドウ側の配信者と同じになっちゃったね。"
+skip_checks = [
+  { code = "ja_common_punctuation", reason = "画面上の@逆位置の女教皇コメント1行目の読点をそのまま保持。" },
+  { code = "ja_terminal_punctuation", reason = "画面上の@逆位置の女教皇コメント1行目の句点をそのまま保持。" },
+]
+
+[[operations]]
+op = "edit"
+segment_id = "1-s46"
+start = 126.544
+end = 129.964
+speaker = "speaker_1"
+ja = "一回「救われた」って言われたら、もう間違いも直せなくなっちゃうんだ。"
+skip_checks = [
+  { code = "ja_line_hard_limit", reason = "画面上の@逆位置の女教皇コメント2行目全文を1行のまま保持。" },
+  { code = "ja_common_punctuation", reason = "画面上の@逆位置の女教皇コメント2行目の読点をそのまま保持。" },
+  { code = "ja_terminal_punctuation", reason = "画面上の@逆位置の女教皇コメント2行目の句点をそのまま保持。" },
+]
+
+[[operations]]
+op = "edit"
+segment_id = "1-s48"
+start = 130.213
+end = 131.548
+ja = "こちら解説しますと"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s49"
+start = 131.548
+end = 132.424
+ja = "以前から凛々子氏は"
+skip_checks = [{ code = "subtitle_gap_too_short", reason = "原画131.506/131.548秒で連続切替を確認。" }]
+
+[[operations]]
+op = "edit"
+segment_id = "1-s50"
+start = 132.424
+end = 136.011
+ja = "キュウリとブドウの実験"
+skip_checks = [{ code = "subtitle_gap_too_short", reason = "原画132.382/132.424秒で連続切替を確認。" }]
+
+[[operations]]
+op = "edit"
+segment_id = "1-s51"
+start = 136.011
+end = 138.430
+ja = "これはオランダの霊長類学者の研究で"
+skip_checks = [{ code = "subtitle_gap_too_short", reason = "原画135.969/136.011秒で連続切替を確認。" }]
+
+[[operations]]
+op = "edit"
+segment_id = "1-s53"
+start = 138.430
+end = 143.268
+ja = "あるオマキザルが研究者に石を渡すと\nご褒美にキュウリをもらって喜ぶ"
+skip_checks = [{ code = "subtitle_gap_too_short", reason = "原画138.388/138.430秒で連続切替を確認。" }]
+
+[[operations]]
+op = "edit"
+segment_id = "1-s55"
+start = 143.268
+end = 147.022
+ja = "しかし他のサルが同じ作業で\n好物のブドウをもらっていたと知り"
+skip_checks = [{ code = "subtitle_gap_too_short", reason = "原画143.227/143.268秒で連続切替を確認。" }]
+
+[[operations]]
+op = "edit"
+segment_id = "1-s56"
+start = 147.022
+end = 150.025
+ja = "もう一度石を持っていくが\n再びキュウリを渡される"
+skip_checks = [{ code = "subtitle_gap_too_short", reason = "原画146.980/147.022秒で連続切替を確認。" }]
+
+[[operations]]
+op = "edit"
+segment_id = "1-s57"
+start = 150.025
+end = 153.528
+ja = "するとサルは怒って食べるのを\n拒否して研究者にキュウリを投げつけ"
+skip_checks = [{ code = "subtitle_gap_too_short", reason = "原画149.983/150.025秒で連続切替を確認。" }]
+
+[[operations]]
+op = "edit"
+segment_id = "1-s58"
+start = 153.528
+end = 156.906
+ja = "檻をガタガタと揺らして不満を露わにした。"
+skip_checks = [
+  { code = "subtitle_gap_too_short", reason = "原画153.487/153.528秒で連続切替を確認。" },
+  { code = "ja_common_punctuation", reason = "原画の「檻をガタガタと揺らして不満を露わにした。」の句点を保持。" },
+  { code = "ja_terminal_punctuation", reason = "原画の末尾句点「露わにした。」を保持。" },
+]
+
+[[operations]]
+op = "edit"
+segment_id = "1-s59"
+start = 156.906
+end = 160.369
+ja = "『不平等に対する怒りや妬み』\nに関する実験"
+skip_checks = [
+  { code = "subtitle_gap_too_short", reason = "原画156.865/156.906秒で連続切替を確認。" },
+  { code = "ja_line_break_can_merge_soft", reason = "原画はこの位置で二行表示。原画の分行を保持。" },
+]
+
+[[operations]]
+op = "edit"
+segment_id = "1-s60"
+start = 160.369
+end = 163.330
+ja = "彼女はそんな檻で溢れる\n世界を「地獄」と呼んで"
+skip_checks = [
+  { code = "subtitle_gap_too_short", reason = "原画160.326/160.369秒で連続切替を確認。" },
+  { code = "ja_line_break_can_merge_soft", reason = "原画はこの位置で二行表示。原画の分行を保持。" },
+]
+
+[[operations]]
+op = "edit"
+segment_id = "1-s62"
+start = 163.330
+end = 165.791
+ja = "キュウリ側に寄り添う発言をしていました"
+skip_checks = [{ code = "subtitle_gap_too_short", reason = "原画163.289/163.330秒で連続切替を確認。" }]
+
+[[operations]]
+op = "edit"
+segment_id = "1-s63"
+start = 165.791
+end = 167.126
+ja = "つまりこのコメントは"
+skip_checks = [{ code = "subtitle_gap_too_short", reason = "原画165.749/165.791秒で連続切替を確認。" }]
+
+[[operations]]
+op = "edit"
+segment_id = "1-s64"
+start = 167.126
+end = 175.384
+ja = "『不平等を訴えていたくせに\n羨望されるブドウ側になった途端\nその支持を失わないために自分の\n間違いすら認められなくなった』"
+skip_checks = [
+  { code = "subtitle_gap_too_short", reason = "原画167.084/167.126秒で連続切替を確認。" },
+  { code = "ja_line_break_hard_limit", reason = "原画は中央グレー枠の4行一括表示。原画の4行構成を保持。" },
+]
+
+[[operations]]
+op = "edit"
+segment_id = "1-s66"
+start = 175.384
+end = 177.260
+ja = "皮肉を言っているわけですね"
+skip_checks = [{ code = "subtitle_gap_too_short", reason = "原画175.342/175.384秒で連続切替を確認。" }]
+
+[[operations]]
+op = "edit"
+segment_id = "1-s67"
+start = 177.260
+end = 181.347
+ja = "アンチコメントとしては\n特段過激というわけでもなさそうですよね"
+skip_checks = [{ code = "subtitle_gap_too_short", reason = "原画177.219/177.260秒で連続切替を確認。" }]
+
+[[operations]]
+op = "edit"
+segment_id = "1-s69"
+start = 181.347
+end = 182.724
+ja = "問題はそう"
+skip_checks = [{ code = "subtitle_gap_too_short", reason = "原画181.306/181.347秒で連続切替を確認。" }]
+
+[[operations]]
+op = "edit"
+segment_id = "1-s70"
+start = 182.724
+end = 184.851
+ja = "「失踪前最後の配信」"
+skip_checks = [{ code = "subtitle_gap_too_short", reason = "原画182.682/182.724秒で連続切替を確認。" }]
+
+[[operations]]
+op = "edit"
+segment_id = "1-s72"
+start = 184.851
+end = 188.480
+ja = "最初で最後の\"いいね\""
+skip_checks = [{ code = "subtitle_gap_too_short", reason = "原画184.809/184.851秒で連続切替を確認。" }]
+
+[[operations]]
+op = "edit"
+segment_id = "1-s73"
+start = 188.480
+end = 191.984
+ja = "彼女は3年間の活動の中で一度も\n「いいね」を押したことがなく"
+skip_checks = [{ code = "subtitle_gap_too_short", reason = "原画188.438/188.480秒で連続切替を確認。" }]
+
+[[operations]]
+op = "edit"
+segment_id = "1-s74"
+start = 191.984
+end = 194.194
+ja = "ただ唯一最後の配信につけられた"
+skip_checks = [{ code = "subtitle_gap_too_short", reason = "原画191.942/191.984秒で連続切替を確認。" }]
+
+[[operations]]
+op = "edit"
+segment_id = "1-s75"
+start = 196.363
+end = 198.615
+ja = "直後に失踪"
+skip_checks = [{ code = "subtitle_gap_too_short", reason = "原画196.321/196.363秒で連続切替を確認。" }]
+
+[[operations]]
+op = "edit"
+segment_id = "1-s76"
+start = 198.615
+end = 201.868
+ja = "同アカウントの過去コメントに対しても反応はなく"
+skip_checks = [{ code = "subtitle_gap_too_short", reason = "原画198.573/198.615秒で連続切替を確認。" }]
+
+[[operations]]
+op = "edit"
+segment_id = "1-s77"
+start = 201.868
+end = 206.164
+ja = "意図してこのコメントにだけ\n特別な意味を持たせた"
+skip_checks = [{ code = "subtitle_gap_too_short", reason = "原画201.827/201.868秒で連続切替を確認。" }]
+
+[[operations]]
+op = "edit"
+segment_id = "1-s79"
+start = 206.164
+end = 208.500
+ja = "このコメントが失踪の引き金になった"
+skip_checks = [{ code = "subtitle_gap_too_short", reason = "原画206.122/206.164秒で連続切替を確認。" }]
+
+[[operations]]
+op = "edit"
+segment_id = "1-s80"
+start = 209.292
+end = 212.003
+ja = "そのまま定着するかに思われました"
+skip_checks = [{ code = "subtitle_gap_too_short", reason = "原画209.250/209.292秒で連続切替を確認。" }]
+
+[[operations]]
+op = "edit"
+segment_id = "1-s81"
+start = 212.003
+end = 213.004
+ja = "が、"
+skip_checks = [
+  { code = "subtitle_gap_too_short", reason = "原画211.961/212.003秒で連続切替を確認。" },
+  { code = "ja_common_punctuation", reason = "原画の赤い強調字幕「が、」の読点を保持。" },
+  { code = "ja_terminal_punctuation", reason = "原画の赤い強調字幕「が、」の末尾読点を保持。" },
+]
+
+[[operations]]
+op = "edit"
+segment_id = "1-s82"
+start = 213.004
+end = 215.924
+ja = "ただ純粋にこの説だけに依存するにしては"
+skip_checks = [{ code = "subtitle_gap_too_short", reason = "原画212.962/213.004秒で連続切替を確認。" }]
+
+[[operations]]
+op = "edit"
+segment_id = "1-s83"
+start = 215.924
+end = 216.966
+ja = "この事件"
+skip_checks = [{ code = "subtitle_gap_too_short", reason = "原画215.882/215.924秒で連続切替を確認。" }]
+
+[[operations]]
+op = "edit"
+segment_id = "1-s84"
+start = 216.966
+end = 218.593
+ja = "不可解な点が多い"
+skip_checks = [{ code = "subtitle_gap_too_short", reason = "原画216.925/216.966秒で連続切替を確認。" }]
+
+[[operations]]
+op = "edit"
+segment_id = "1-s85"
+start = 218.593
+end = 220.595
+ja = "一つ一つご紹介していきましょう"
+skip_checks = [{ code = "subtitle_gap_too_short", reason = "原画218.551/218.593秒で連続切替を確認。" }]
+
+[[operations]]
+op = "insert"
+segment_id = "b001"
+start = 109.401
+end = 112.821
+speaker = "speaker_0"
+ja = "まず有力候補として騒がれたのがこちらの説"
+[[operations]]
+op = "edit"
+segment_id = "b001"
+skip_checks = [{ code = "subtitle_gap_too_short", reason = "原画109.359/109.401秒で連続切替を確認。" }]
+
+[[operations]]
+op = "insert"
+segment_id = "b002"
+start = 113.697
+end = 115.282
+speaker = "speaker_0"
+ja = "アンチコメント"
+[[operations]]
+op = "edit"
+segment_id = "b002"
+skip_checks = [{ code = "subtitle_gap_too_short", reason = "原画113.655/113.697秒で連続切替を確認。" }]
+
+[[operations]]
+op = "insert"
+segment_id = "b003"
+start = 194.194
+end = 196.363
+speaker = "speaker_0"
+ja = "このコメントのみに「いいね」を押し"
+[[operations]]
+op = "edit"
+segment_id = "b003"
+skip_checks = [{ code = "subtitle_gap_too_short", reason = "原画194.152/194.194秒で連続切替を確認。" }]
+
+[[operations]]
+op = "insert"
+segment_id = "b004"
+start = 208.500
+end = 209.292
+speaker = "speaker_0"
+ja = "として話題になり"
+[[operations]]
+op = "edit"
+segment_id = "b004"
+skip_checks = [{ code = "subtitle_gap_too_short", reason = "原画208.458/208.500秒で連続切替を確認。" }]

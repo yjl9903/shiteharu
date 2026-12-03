@@ -1,0 +1,1231 @@
+# 两个疑点、统计图与调查账号。
+
+[[events]]
+id = "1-s86"
+font_role = "round"
+fontsize = 126
+align = 2
+x = 960
+y = 947
+outline = 4.8
+shadow = 0
+source_style = "粗圆白字、黑描边，口播硬切。"
+source_boxes = [[604, 956, 1316, 1048]]
+timing_status = "frame-confirmed"
+evidence = ["frames/source/transcript-c/boundary-sheet-00.jpg", "frames/source/scan-1fps/scan-12.jpg"]
+
+[[events]]
+id = "1-s88"
+ink_mask_track = "design/stencils/signal-1-s88.toml"
+font_role = "fracture_sc"
+fontsize = 255
+align = 8
+x = 960
+y = 701
+outline = 7.2
+shadow = 0
+color = "F50004"
+soft_shadow = { blur = 14, spread = 12.5, x = 0, y = 1, alpha = "22" }
+max_width = 2280
+source_style = "章节扉页的红色破损明朝。细碎干扰贯穿字卡，中段的横向错位和扫描线重影增强。"
+source_boxes = [[56, 460, 1864, 684]]
+timing_status = "frame-confirmed"
+evidence = ["frames/source/transcript-c/boundary-sheet-00.jpg", "frames/source/scan-1fps/scan-12.jpg"]
+
+[[events]]
+id = "1-s89"
+font_role = "round"
+fontsize = 123
+align = 2
+x = 960
+y = 835
+outline = 4.8
+shadow = 0
+source_style = "粗圆白字、黑描边，口播硬切。"
+source_boxes = [[180, 844, 1740, 1048]]
+timing_status = "frame-confirmed"
+evidence = ["frames/source/transcript-c/boundary-sheet-00.jpg", "frames/source/scan-1fps/scan-12.jpg"]
+
+[[events]]
+id = "1-s90"
+font_role = "mincho"
+fontsize = 150
+align = 8
+x = 960
+y = -2
+outline = 7
+shadow = 0
+soft_shadow = {blur = 15, spread = 14, x = 3, y = 5, alpha = "18"}
+line_breaks = [4, 11]
+line_advance = 121
+source_style = "粗明朝白字，黑描边外有浓而宽的柔影。"
+source_boxes = [[72, 744, 1848, 1052]]
+timing_status = "frame-confirmed"
+evidence = ["frames/source/transcript-c/boundary-sheet-00.jpg", "frames/source/scan-1fps/scan-12.jpg"]
+
+[[events]]
+id = "1-s92"
+font_role = "fracture_sc"
+fontsize = 206
+align = 8
+x = 960
+y = -7
+outline = 6.2
+shadow = 0
+color = "E00008"
+soft_shadow = { blur = 12.5, spread = 10.5, x = 0, y = 1, alpha = "24" }
+source_style = "源界明朝风格的破损红字、外沿黑影。"
+source_boxes = [[276, 816, 1644, 1064]]
+timing_status = "frame-confirmed"
+evidence = ["frames/source/transcript-c/boundary-sheet-00.jpg", "frames/source/scan-1fps/scan-12.jpg"]
+
+[[events]]
+id = "1-s93"
+font_role = "round"
+fontsize = 126
+align = 2
+x = 960
+y = 943
+outline = 4.8
+shadow = 0
+source_style = "粗圆白字、黑描边，口播硬切。"
+source_boxes = [[452, 952, 1468, 1056]]
+timing_status = "frame-confirmed"
+evidence = ["frames/source/transcript-c/boundary-sheet-00.jpg", "frames/source/scan-1fps/scan-13.jpg"]
+
+[[events]]
+id = "c001"
+font_role = "round"
+fontsize = 126
+align = 2
+x = 960
+y = 943
+outline = 5.9
+shadow = 0
+source_style = "粗圆白字、黑描边，口播硬切。"
+source_boxes = [[364, 952, 1556, 1056]]
+timing_status = "frame-confirmed"
+evidence = ["frames/source/transcript-c/boundary-sheet-01.jpg", "frames/source/scan-1fps/scan-13.jpg"]
+
+[[events]]
+id = "1-s94"
+font_role = "round"
+fontsize = 126
+align = 2
+x = 960
+y = 943
+outline = 4.8
+shadow = 0
+source_style = "粗圆白字、黑描边，口播硬切。"
+source_boxes = [[732, 952, 1188, 1056]]
+timing_status = "frame-confirmed"
+evidence = ["frames/source/transcript-c/boundary-sheet-01.jpg", "frames/source/scan-1fps/scan-13.jpg"]
+
+[[events]]
+id = "c002"
+font_role = "mincho"
+fontsize = 127
+align = 2
+x = 960
+y = 726
+outline = 8
+shadow = 0
+soft_shadow = {x = 1, y = 3, spread = 13, blur = 13, alpha = "13"}
+line_advance = 110
+source_style = "粗明朝白字，紧黑边外有较宽浓黑柔影。"
+source_boxes = [[72, 736, 1848, 1052]]
+timing_status = "frame-confirmed"
+evidence = ["frames/source/transcript-c/boundary-sheet-01.jpg", "frames/source/scan-1fps/scan-13.jpg"]
+
+[[events]]
+id = "1-s95"
+font_role = "round"
+fontsize = 126
+align = 2
+x = 960
+y = 947
+outline = 4.8
+shadow = 0
+source_style = "粗圆白字、黑描边，口播硬切。"
+source_boxes = [[360, 956, 1560, 1048]]
+timing_status = "frame-confirmed"
+evidence = ["frames/source/transcript-c/boundary-sheet-01.jpg", "frames/source/scan-1fps/scan-13.jpg"]
+
+[[events]]
+id = "1-s96"
+font_role = "round"
+fontsize = 123
+align = 2
+x = 960
+y = 835
+outline = 4.8
+shadow = 0
+source_style = "粗圆白字、黑描边，口播硬切。原字分为两行。"
+source_boxes = [[212, 844, 1708, 1048]]
+timing_status = "frame-confirmed"
+evidence = ["frames/source/transcript-c/boundary-sheet-01.jpg", "frames/source/scan-1fps/scan-13.jpg"]
+
+[[events]]
+id = "1-s97"
+font_role = "round"
+fontsize = 120
+align = 2
+x = 960
+y = 835
+outline = 4.8
+shadow = 0
+source_style = "粗圆白字、黑描边，口播硬切。原字分为两行。"
+source_boxes = [[56, 844, 1864, 1048]]
+timing_status = "frame-confirmed"
+evidence = ["frames/source/transcript-c/boundary-sheet-01.jpg", "frames/source/scan-1fps/scan-13.jpg"]
+
+[[events]]
+id = "1-s98"
+font_role = "mincho"
+fontsize = 157
+align = 2
+x = 960
+y = 895
+outline = 4
+shadow = 0
+source_style = "高反差粗明朝白字，黑色轮廓。"
+source_boxes = [[104, 904, 1816, 1052]]
+timing_status = "frame-confirmed"
+evidence = ["frames/source/transcript-c/boundary-sheet-02.jpg", "frames/source/scan-1fps/scan-13.jpg"]
+
+[[events]]
+id = "1-s99"
+font_role = "round"
+fontsize = 126
+align = 2
+x = 960
+y = 947
+outline = 4.8
+shadow = 0
+source_style = "粗圆白字、黑描边，口播硬切。"
+source_boxes = [[504, 956, 1416, 1048]]
+timing_status = "frame-confirmed"
+evidence = ["frames/source/transcript-c/boundary-sheet-02.jpg", "frames/source/scan-1fps/scan-14.jpg"]
+
+[[events]]
+id = "1-s100"
+font_role = "mincho"
+fontsize = 151
+align = 2
+x = 960
+y = 851
+outline = 5
+shadow = 0
+source_style = "高反差粗明朝白字，黑色轮廓。"
+source_boxes = [[40, 844, 1880, 1056]]
+timing_status = "frame-confirmed"
+evidence = ["frames/source/transcript-c/boundary-sheet-02.jpg", "frames/source/scan-1fps/scan-14.jpg"]
+soft_shadow = {x = 1, y = 3, spread = 13, blur = 13, alpha = "13"}
+
+[[events]]
+id = "1-s101"
+font_role = "fracture_sc"
+fontsize = 258
+align = 8
+x = 960
+y = -13
+outline = 7.2
+shadow = 0
+color = "E00008"
+soft_shadow = { blur = 14, spread = 12.5, x = 0, y = 1, alpha = "22" }
+source_style = "源界明朝风格的破损红字、外沿黑影。"
+source_boxes = [[220, 744, 1700, 1056]]
+timing_status = "frame-confirmed"
+evidence = ["frames/source/transcript-c/boundary-sheet-02.jpg", "frames/source/scan-1fps/scan-14.jpg"]
+
+[[events]]
+id = "1-s102"
+font_role = "round"
+fontsize = 126
+align = 2
+x = 960
+y = 947
+outline = 4.8
+shadow = 0
+source_style = "粗圆白字、黑描边，口播硬切。"
+source_boxes = [[308, 956, 1612, 1048]]
+timing_status = "frame-confirmed"
+evidence = ["frames/source/transcript-c/boundary-sheet-02.jpg", "frames/source/scan-1fps/scan-14.jpg"]
+
+[[events]]
+id = "1-s103"
+font_role = "round"
+fontsize = 123
+align = 2
+x = 960
+y = 835
+outline = 4.8
+shadow = 0
+source_style = "粗圆白字、黑描边，口播硬切。原字分为两行。"
+source_boxes = [[384, 844, 1536, 1048]]
+timing_status = "frame-confirmed"
+evidence = ["frames/source/transcript-c/boundary-sheet-02.jpg", "frames/source/scan-1fps/scan-14.jpg"]
+
+[[events]]
+id = "1-s104"
+font_role = "round"
+fontsize = 126
+align = 2
+x = 960
+y = 947
+outline = 4.8
+shadow = 0
+source_style = "粗圆白字、黑描边，口播硬切。"
+source_boxes = [[264, 956, 1656, 1048]]
+timing_status = "frame-confirmed"
+evidence = ["frames/source/transcript-c/boundary-sheet-03.jpg", "frames/source/scan-1fps/scan-14.jpg"]
+
+[[events]]
+id = "1-s105"
+font_role = "mincho"
+fontsize = 164
+align = 2
+x = 960
+y = 879
+outline = 4
+shadow = 0
+source_style = "高反差粗明朝白字，黑色轮廓。"
+source_boxes = [[92, 888, 1828, 1048]]
+timing_status = "frame-confirmed"
+evidence = ["frames/source/transcript-c/boundary-sheet-03.jpg", "frames/source/scan-1fps/scan-14.jpg"]
+
+[[events]]
+id = "1-s106"
+font_role = "mincho"
+fontsize = 154
+align = 2
+x = 960
+y = 891
+outline = 4
+shadow = 0
+source_style = "高反差粗明朝白字，黑色轮廓。"
+source_boxes = [[384, 900, 1536, 1052]]
+timing_status = "frame-confirmed"
+evidence = ["frames/source/transcript-c/boundary-sheet-03.jpg", "frames/source/scan-1fps/scan-15.jpg"]
+
+[[events]]
+id = "1-s107"
+ink_mask_track = "design/stencils/signal-1-s107.toml"
+font_role = "fracture_sc"
+fontsize = 274
+align = 8
+x = 960
+y = 710
+outline = 5
+shadow = 0
+color = "F50004"
+soft_shadow = {x = 1, y = 3, spread = 13, blur = 13, alpha = "13"}
+max_width = 2280
+source_style = "章节扉页的红色破损明朝。细碎干扰贯穿字卡，中段的横向错位和扫描线重影增强。"
+source_boxes = [[80, 416, 1840, 684]]
+timing_status = "frame-confirmed"
+evidence = ["frames/source/transcript-c/boundary-sheet-03.jpg", "frames/source/scan-1fps/scan-15.jpg"]
+backplate = {width = 1728, height = 237, color = "101015", x_offset = 0, y_offset = 28, alpha = "52"}
+
+[[events]]
+id = "1-s109"
+font_role = "round"
+fontsize = 126
+align = 2
+x = 960
+y = 943
+outline = 4.8
+shadow = 0
+source_style = "粗圆白字、黑描边，口播硬切。"
+source_boxes = [[408, 952, 1512, 1056]]
+timing_status = "frame-confirmed"
+evidence = ["frames/source/transcript-c/boundary-sheet-03.jpg", "frames/source/scan-1fps/scan-15.jpg"]
+
+[[events]]
+id = "c003"
+font_role = "mincho"
+fontsize = 135
+align = 2
+x = 960
+y = 899
+outline = 5.4
+shadow = 0
+soft_shadow = { blur = 12, spread = 10, x = 0, y = 1, alpha = "24" }
+source_style = "高反差粗明朝白字，黑色轮廓。"
+source_boxes = [[100, 908, 1820, 1052]]
+timing_status = "frame-confirmed"
+evidence = ["frames/source/transcript-c/boundary-sheet-04.jpg", "frames/source/scan-1fps/scan-15.jpg"]
+
+[[events]]
+id = "1-s110"
+font_role = "fracture_sc"
+fontsize = 260
+align = 2
+x = 960
+y = 770
+outline = 8
+shadow = 0
+color = "E00008"
+soft_shadow = { blur = 14, spread = 14, x = 0, y = 1, alpha = "16" }
+source_style = "源界明朝风格的破损红字、外沿黑影。"
+source_boxes = [[272, 760, 1648, 1072]]
+timing_status = "frame-confirmed"
+evidence = ["frames/source/transcript-c/boundary-sheet-04.jpg", "frames/source/scan-1fps/scan-15.jpg"]
+
+[[events]]
+id = "1-s111"
+font_role = "round"
+fontsize = 126
+align = 2
+x = 960
+y = 947
+outline = 4.8
+shadow = 0
+source_style = "粗圆白字、黑描边，口播硬切。"
+source_boxes = [[120, 956, 1800, 1048]]
+timing_status = "frame-confirmed"
+evidence = ["frames/source/transcript-c/boundary-sheet-04.jpg", "frames/source/scan-1fps/scan-15.jpg"]
+
+[[events]]
+id = "1-s112"
+font_role = "round"
+fontsize = 126
+align = 2
+x = 960
+y = 947
+outline = 4.8
+shadow = 0
+source_style = "粗圆白字、黑描边，口播硬切。"
+source_boxes = [[388, 956, 1532, 1048]]
+timing_status = "frame-confirmed"
+evidence = ["frames/source/transcript-c/boundary-sheet-04.jpg", "frames/source/scan-1fps/scan-15.jpg"]
+
+[[events]]
+id = "1-s113"
+font_role = "mincho"
+fontsize = 181
+align = 2
+x = 960
+y = 863
+outline = 5
+shadow = 0
+soft_shadow = { blur = 11, spread = 9, x = 0, y = 1, alpha = "2A" }
+source_style = "高反差粗明朝白字，黑色轮廓。"
+source_boxes = [[124, 872, 1796, 1052]]
+timing_status = "frame-confirmed"
+evidence = ["frames/source/transcript-c/boundary-sheet-04.jpg", "frames/source/scan-1fps/scan-16.jpg"]
+
+[[events]]
+id = "1-s114"
+font_role = "round"
+fontsize = 126
+align = 2
+x = 960
+y = 947
+outline = 4.8
+shadow = 0
+source_style = "粗圆白字、黑描边，口播硬切。"
+source_boxes = [[812, 956, 1108, 1048]]
+timing_status = "frame-confirmed"
+evidence = ["frames/source/transcript-c/boundary-sheet-04.jpg", "frames/source/scan-1fps/scan-16.jpg"]
+
+[[events]]
+id = "1-s115"
+font_role = "round"
+fontsize = 119
+align = 2
+x = 960
+y = 843
+outline = 4.8
+shadow = 0
+source_style = "粗圆白字、黑描边，口播硬切。原字分为两行。"
+source_boxes = [[380, 844, 1540, 1048]]
+timing_status = "frame-confirmed"
+evidence = ["frames/source/transcript-c/boundary-sheet-05.jpg", "frames/source/scan-1fps/scan-16.jpg"]
+
+[[events]]
+id = "1-s117"
+font_role = "round"
+fontsize = 116
+align = 8
+x = 960
+y = 1
+outline = 4.8
+shadow = 0
+source_style = "粗圆白字、黑描边，口播硬切。"
+source_boxes = [[68, 956, 1852, 1048]]
+timing_status = "frame-confirmed"
+evidence = ["frames/source/transcript-c/boundary-sheet-05.jpg", "frames/source/scan-1fps/scan-16.jpg"]
+
+[[events]]
+id = "1-s118"
+font_role = "mincho"
+fontsize = 141
+align = 8
+x = 960
+y = 0
+outline = 4.9
+shadow = 0
+soft_shadow = { blur = 9, spread = 7, x = 0, y = 1, alpha = "52" }
+source_style = "高反差粗明朝白字，黑色轮廓。"
+source_boxes = [[240, 908, 1680, 1052]]
+timing_status = "frame-confirmed"
+evidence = ["frames/source/transcript-c/boundary-sheet-05.jpg", "frames/source/scan-1fps/scan-16.jpg"]
+
+[[events]]
+id = "1-s120"
+font_role = "fracture_sc"
+fontsize = 244
+align = 8
+x = 960
+y = 1
+outline = 7.5
+shadow = 0
+color = "E00008"
+soft_shadow = { blur = 13, spread = 13, x = 0, y = 1, alpha = "16" }
+source_style = "源界明朝风格的破损红字、外沿黑影。"
+source_boxes = [[384, 404, 1536, 692]]
+timing_status = "frame-confirmed"
+evidence = ["frames/source/transcript-c/boundary-sheet-05.jpg", "frames/source/scan-1fps/scan-16.jpg"]
+
+[[events]]
+id = "1-s121"
+font_role = "round"
+fontsize = 123
+align = 2
+x = 960
+y = 835
+outline = 4.8
+shadow = 0
+source_style = "粗圆白字、黑描边，口播硬切。原字分为两行。"
+source_boxes = [[540, 844, 1380, 1048]]
+timing_status = "frame-confirmed"
+evidence = ["frames/source/transcript-c/boundary-sheet-05.jpg", "frames/source/scan-1fps/scan-16.jpg"]
+
+[[events]]
+id = "1-s122"
+font_role = "sans_regular"
+fontsize = 57
+align = 7
+x = 290
+y = 826
+outline = 2.2
+shadow = 0
+max_width = 1340
+source_style = "画外音逐句读出原帖，两句共用卡片内完整中文正文。"
+source_boxes = [[288, 300, 1632, 784]]
+timing_status = "audio-only"
+evidence = ["frames/source/transcript-c/stills/still-318.0s.jpg", "frames/source/scan-1fps/scan-16.jpg"]
+source_only = true
+
+[[events]]
+id = "1-s123"
+font_role = "sans_regular"
+fontsize = 57
+align = 7
+x = 290
+y = 826
+outline = 2.2
+shadow = 0
+max_width = 1340
+source_style = "画外音逐句读出原帖，两句共用卡片内完整中文正文。"
+source_boxes = [[288, 300, 1632, 784]]
+timing_status = "audio-only"
+evidence = ["frames/source/transcript-c/stills/still-318.0s.jpg", "frames/source/scan-1fps/scan-17.jpg"]
+source_only = true
+
+[[events]]
+id = "1-s124"
+font_role = "round"
+fontsize = 126
+align = 2
+x = 960
+y = 947
+outline = 4.8
+shadow = 0
+source_style = "粗圆白字、黑描边，口播硬切。"
+source_boxes = [[392, 956, 1528, 1048]]
+timing_status = "frame-confirmed"
+evidence = ["frames/source/transcript-c/boundary-sheet-06.jpg", "frames/source/scan-1fps/scan-17.jpg"]
+
+[[events]]
+id = "1-s125"
+font_role = "mincho"
+fontsize = 118
+align = 2
+x = 960
+y = 916
+outline = 4
+shadow = 0
+soft_shadow = { blur = 9, spread = 7, x = 0, y = 1, alpha = "52" }
+source_style = "高反差粗明朝白字，黑色轮廓。"
+source_boxes = [[140, 904, 1780, 1052]]
+timing_status = "frame-confirmed"
+evidence = ["frames/source/transcript-c/boundary-sheet-06.jpg", "frames/source/scan-1fps/scan-17.jpg"]
+
+[[events]]
+id = "1-s126"
+font_role = "round"
+fontsize = 126
+align = 2
+x = 960
+y = 947
+outline = 4.8
+shadow = 0
+source_style = "粗圆白字、黑描边，口播硬切。"
+source_boxes = [[488, 956, 1432, 1048]]
+timing_status = "frame-confirmed"
+evidence = ["frames/source/transcript-c/boundary-sheet-06.jpg", "frames/source/scan-1fps/scan-17.jpg"]
+
+[[events]]
+id = "1-s127"
+font_role = "fracture_sc"
+fontsize = 152
+align = 8
+x = 960
+y = 810
+outline = 6.6
+shadow = 0
+color = "E00008"
+soft_shadow = { blur = 13, spread = 12, x = 0, y = 1, alpha = "18" }
+source_style = "源界明朝风格的破损红字、外沿黑影。"
+source_boxes = [[56, 468, 1864, 648]]
+timing_status = "frame-confirmed"
+evidence = ["frames/source/transcript-c/boundary-sheet-06.jpg", "frames/source/scan-1fps/scan-17.jpg"]
+
+[[events]]
+id = "c004"
+font_role = "round"
+fontsize = 110
+align = 2
+x = 960
+y = 1060
+outline = 4.8
+shadow = 0
+source_style = "白底推文局部放大、无内嵌底字，口播放在下方黑带。"
+source_boxes = [[0, 172, 1920, 904]]
+timing_status = "audio-only"
+evidence = ["frames/source/transcript-c/boundary-sheet-06.jpg", "frames/source/scan-1fps/scan-17.jpg"]
+
+[[events]]
+id = "1-s128"
+font_role = "round"
+fontsize = 124
+align = 2
+x = 960
+y = 947
+outline = 4.8
+shadow = 0
+source_style = "粗圆白字、黑描边，口播硬切。"
+source_boxes = [[308, 956, 1612, 1048]]
+timing_status = "frame-confirmed"
+evidence = ["frames/source/transcript-c/boundary-sheet-06.jpg", "frames/source/scan-1fps/scan-17.jpg"]
+
+[[events]]
+id = "1-s129"
+font_role = "round"
+fontsize = 122
+align = 2
+x = 960
+y = 947
+outline = 4.8
+shadow = 0
+source_style = "粗圆白字、黑描边，口播硬切。"
+source_boxes = [[212, 956, 1708, 1048]]
+timing_status = "frame-confirmed"
+evidence = ["frames/source/transcript-c/boundary-sheet-07.jpg", "frames/source/scan-1fps/scan-17.jpg"]
+
+[[events]]
+id = "1-s130"
+font_role = "round"
+fontsize = 98
+align = 2
+x = 960
+y = 842
+outline = 4.8
+shadow = 0
+source_style = "粗圆白字、黑描边，口播硬切。"
+source_boxes = [[396, 844, 1524, 1048]]
+timing_status = "frame-confirmed"
+evidence = ["frames/source/transcript-c/boundary-sheet-07.jpg", "frames/source/scan-1fps/scan-17.jpg"]
+
+[[events]]
+id = "1-s131"
+font_role = "mincho"
+fontsize = 160
+align = 2
+x = 960
+y = 875
+outline = 5.4
+shadow = 0
+soft_shadow = { blur = 12, spread = 10, x = 0, y = 1, alpha = "24" }
+source_style = "高反差粗明朝白字，黑色轮廓。"
+source_boxes = [[116, 884, 1804, 1052]]
+timing_status = "frame-confirmed"
+evidence = ["frames/source/transcript-c/boundary-sheet-07.jpg", "frames/source/scan-1fps/scan-18.jpg"]
+
+[[events]]
+id = "1-s132"
+font_role = "round"
+fontsize = 122
+align = 2
+x = 960
+y = 947
+outline = 4.8
+shadow = 0
+source_style = "粗圆白字、黑描边，口播硬切。"
+source_boxes = [[72, 956, 1848, 1048]]
+timing_status = "frame-confirmed"
+evidence = ["frames/source/transcript-c/boundary-sheet-07.jpg", "frames/source/scan-1fps/scan-18.jpg"]
+
+[[events]]
+id = "1-s133"
+font_role = "fracture_sc"
+fontsize = 139
+align = 2
+x = 960
+y = 871
+outline = 4.4
+shadow = 0
+soft_shadow = { blur = 9, spread = 7, x = 0, y = 1, alpha = "52" }
+source_style = "白色破损明朝、黑轮廓与黑色柔影。"
+source_boxes = [[52, 872, 1868, 1024]]
+timing_status = "frame-confirmed"
+evidence = ["frames/source/transcript-c/boundary-sheet-07.jpg", "frames/source/scan-1fps/scan-18.jpg"]
+
+[[events]]
+id = "1-s134"
+font_role = "round"
+fontsize = 126
+align = 2
+x = 960
+y = 947
+outline = 4.8
+shadow = 0
+source_style = "粗圆白字、黑描边，口播硬切。"
+source_boxes = [[448, 956, 1472, 1048]]
+timing_status = "frame-confirmed"
+evidence = ["frames/source/transcript-c/boundary-sheet-07.jpg", "frames/source/scan-1fps/scan-18.jpg"]
+
+[[events]]
+id = "1-s135"
+font_role = "fracture_sc"
+fontsize = 222
+align = 8
+x = 960
+y = -2
+outline = 5.8
+shadow = 0
+color = "E00008"
+soft_shadow = { blur = 11, spread = 9, x = 0, y = 1, alpha = "28" }
+source_style = "源界明朝风格的破损红字、外沿黑影。"
+source_boxes = [[440, 828, 1480, 1056]]
+timing_status = "frame-confirmed"
+evidence = ["frames/source/transcript-c/boundary-sheet-08.jpg", "frames/source/scan-1fps/scan-18.jpg"]
+
+[[events]]
+id = "c005"
+font_role = "fracture_sc"
+fontsize = 190
+align = 8
+x = 960
+y = 2
+outline = 5.8
+shadow = 0
+color = "E00008"
+soft_shadow = { blur = 11, spread = 9, x = 0, y = 1, alpha = "28" }
+source_style = "源界明朝风格的破损红字、外沿黑影。"
+source_boxes = [[64, 852, 1856, 1056]]
+timing_status = "frame-confirmed"
+evidence = ["frames/source/transcript-c/boundary-sheet-08.jpg", "frames/source/scan-1fps/scan-18.jpg"]
+
+[[events]]
+id = "1-s136"
+font_role = "round"
+fontsize = 125
+align = 2
+x = 960
+y = 915
+outline = 4.8
+shadow = 0
+text_runs = [{ length = 6 }, { length = 3, font_role = "fracture_sc", color = "E00008", fontsize = 167 }]
+source_style = "圆黑白字接破损红字「违和感」。"
+source_boxes = [[212, 924, 1708, 1052]]
+timing_status = "frame-confirmed"
+evidence = ["frames/source/transcript-c/boundary-sheet-08.jpg", "frames/source/scan-1fps/scan-18.jpg"]
+
+[[events]]
+id = "1-s137"
+font_role = "round"
+fontsize = 126
+align = 2
+x = 960
+y = 947
+outline = 4.8
+shadow = 0
+source_style = "粗圆白字、黑描边，口播硬切。"
+source_boxes = [[392, 956, 1528, 1048]]
+timing_status = "frame-confirmed"
+evidence = ["frames/source/transcript-c/boundary-sheet-08.jpg", "frames/source/scan-1fps/scan-18.jpg"]
+
+[[events]]
+id = "1-s138"
+font_role = "mincho"
+fontsize = 153
+align = 8
+x = 960
+y = 95
+outline = 5.4
+shadow = 0
+soft_shadow = { blur = 12, spread = 10, x = 0, y = 1, alpha = "24" }
+text_runs = [{ length = 4, font_role = "fracture_sc", color = "E00008", fontsize = 183 }, { length = 9 }]
+source_style = "首部『真相』为破损红字，后半句为完好白色明朝。"
+source_boxes = [[52, 864, 1868, 1052]]
+timing_status = "frame-confirmed"
+evidence = ["frames/source/transcript-c/boundary-sheet-08.jpg", "frames/source/scan-1fps/scan-19.jpg"]
+
+[[events]]
+id = "badge-ch1"
+supplemental = true
+start = 228.645
+end = 280.071
+text_ja = "①水曜2〜4時の空白"
+text_zh = "①周三2～4点的空白"
+font_role = "sans_normal"
+fontsize = 53
+x = 15
+y = 63
+align = 7
+outline = 3.0
+shadow = 0
+source_style = "左上章节角标。常态为窄黑底上的常规无衬线，回顾镜头字号变大并加粗描边。"
+source_boxes = [[8, 4, 374, 51]]
+evidence = ["frames/source/transcript-c/stills/still-241.0s.jpg"]
+timing_status = "frame-confirmed"
+color = "F6F6F6"
+backplate = {width = 369, height = 49, color = "000000", alpha = "8E", x_offset = -5, y_offset = 2}
+
+[[events]]
+id = "badge-ch2"
+supplemental = true
+start = 288.455
+end = 292.501
+text_ja = "②消えていく痕跡"
+text_zh = "②不断消失的痕迹"
+font_role = "sans_normal"
+fontsize = 53
+x = 15
+y = 63
+align = 7
+outline = 3.0
+shadow = 0
+source_style = "左上章节角标。常态为窄黑底上的常规无衬线，回顾镜头字号变大并加粗描边。"
+source_boxes = [[8, 4, 328, 51]]
+evidence = ["frames/source/transcript-c/stills/still-290.5s.jpg"]
+timing_status = "frame-confirmed"
+effect = "distress"
+amplitude = 1.3
+glitch_windows_ms = [[0, 250]]
+color = "F6F6F6"
+backplate = {width = 326, height = 49, color = "000000", alpha = "8E", x_offset = -5, y_offset = 2}
+
+[[events]]
+id = "badge-ch2-resumed"
+supplemental = true
+start = 295.587
+end = 364.072
+text_ja = "②消えていく痕跡"
+text_zh = "②不断消失的痕迹"
+font_role = "sans_normal"
+fontsize = 53
+x = 15
+y = 63
+align = 7
+outline = 3.0
+shadow = 0
+source_style = "推文特写结束后恢复左上章节角标，沿用切镜前的字号、位置和半透明黑底。"
+source_boxes = [[8, 4, 328, 51]]
+evidence = ["frames/source/transcript-c/boundary-sheet-04.jpg"]
+timing_status = "frame-confirmed"
+color = "F6F6F6"
+backplate = {width = 326, height = 49, color = "000000", alpha = "8E", x_offset = -5, y_offset = 2}
+
+[[events]]
+id = "ui-c-scatter-axes"
+supplemental = true
+start = 240.156
+end = 244.035
+text_ja = "配信開始時刻／月曜日〜日曜日"
+text_zh = "开播时间（0～24点）／周一至周日"
+font_role = "sans_regular"
+fontsize = 36
+x = 1890
+y = 24
+align = 9
+outline = 2.1
+shadow = 0
+source_style = "散点图全景的星期、时刻轴；缩放裁去横轴时退出。"
+source_boxes = []
+evidence = ["frames/source/transcript-c/stills/still-241.0s.jpg"]
+timing_status = "frame-confirmed"
+color = "323A40"
+outline_color = "FFFFFF"
+
+[[events]]
+id = "ui-c-scatter-note"
+supplemental = true
+start = 240.156
+end = 244.035
+text_ja = "※架空の配信履歴をもとに作成"
+text_zh = "※根据虚构的直播记录制作"
+font_role = "sans_regular"
+fontsize = 29
+x = 1906
+y = 1030
+align = 3
+outline = 1.8
+shadow = 0
+source_style = "原图右下角图注的上方留白。"
+source_boxes = [[1685, 1038, 1919, 1068]]
+evidence = ["frames/source/transcript-c/stills/still-241.0s.jpg"]
+timing_status = "frame-confirmed"
+color = "45505A"
+outline_color = "FFFFFF"
+
+[[events]]
+id = "ui-c-scatter-time"
+supplemental = true
+start = 244.035
+end = 248.832
+text_ja = "配信開始時刻"
+text_zh = "开播时间"
+font_role = "sans_regular"
+fontsize = 37
+x = 68
+y = 532
+align = 8
+outline = 1.5
+shadow = 0
+source_style = "放大的图表只保留纵轴，纵排译文紧邻原轴标题。"
+source_boxes = [[0, 568, 31, 806]]
+evidence = ["frames/source/transcript-c/stills/still-245.5s.jpg"]
+timing_status = "frame-confirmed"
+text_layout = "vertical"
+vertical_columns = [4]
+row_gap = 1.03
+color = "323A40"
+outline_color = "FFFFFF"
+
+[[events]]
+id = "ui-c-discord-tweet"
+supplemental = true
+start = 288.705
+end = 292.501
+text_ja = "星海月：ファンの検証配信の最中に、リアルタイムで削除が入った時の記録です。 #凛々子は消された"
+text_zh = "粉丝直播查证时，资料被实时删除。\n这是当时的记录。"
+font_role = "sans_normal"
+fontsize = 39
+x = 647
+y = 54
+align = 7
+outline = 0
+shadow = 0
+source_style = "按原卡片正文字段左齐覆盖，保留原账号、头像与互动栏。"
+source_boxes = [[647, 53, 1377, 140]]
+evidence = ["frames/source/transcript-c/stills/still-290.5s.jpg"]
+timing_status = "frame-confirmed"
+max_width = 730
+color = "1E1D20"
+backplate = {width = 737, height = 87, color = "FFFFFF", x_offset = -4, y_offset = -1}
+line_advance = 42
+blur = 1.0
+
+[[events]]
+id = "ui-c-discord-tweet-zoom"
+layer = -1
+supplemental = true
+start = 292.501
+end = 295.587
+text_ja = "ファンの検証配信の最中に、リアルタイムで削除が入った時の記録です。 #凛々子は消された"
+text_zh = "粉丝直播查证时，资料被实时删除。\n这是当时的记录。"
+font_role = "sans_normal"
+fontsize = 90
+x = 247
+y = 69
+align = 7
+outline = 0
+shadow = 0
+source_style = "按原卡片正文字段左齐覆盖，保留原账号、头像与互动栏。"
+source_boxes = [[243, 63, 1830, 257]]
+evidence = ["frames/source/transcript-c/stills/still-294.0s.jpg"]
+timing_status = "frame-confirmed"
+max_width = 1587
+color = "1E1D20"
+backplate = {width = 1593, height = 193, color = "FFFFFF", x_offset = -8, y_offset = -6}
+line_advance = 97
+blur = 2.1
+
+[[events]]
+id = "ui-c-discord-file"
+supplemental = true
+source_only = true
+start = 295.587
+end = 297.964
+text_ja = "著作権者からの申し立てにより、このメディアは表示できません"
+text_zh = "因版权方投诉，无法显示此媒体。"
+source_style = "沿用原片媒体占位框内的版权提示。"
+source_boxes = []
+evidence = ["frames/source/transcript-c/stills/still-299.0s.jpg"]
+timing_status = "frame-confirmed"
+
+[[events]]
+id = "ui-c-discord-file-next"
+supplemental = true
+source_only = true
+start = 297.964
+end = 302.01
+text_ja = "著作権者からの申し立てにより、このメディアは表示できません"
+text_zh = "因版权方投诉，无法显示此媒体。"
+source_style = "沿用原片媒体占位框内的版权提示。"
+source_boxes = []
+evidence = ["frames/source/transcript-c/stills/still-301.0s.jpg"]
+timing_status = "frame-confirmed"
+
+[[events]]
+id = "ui-c-discord-reaction"
+supplemental = true
+source_only = true
+start = 298.507
+end = 302.01
+text_ja = "すごい　鳥肌"
+text_zh = "好厉害\n起鸡皮疙瘩了"
+source_style = "沿用原片左下方随消息滚动的 Discord 回复。"
+source_boxes = []
+evidence = ["frames/source/transcript-c/stills/still-301.0s.jpg"]
+timing_status = "sampled-scroll"
+
+[[events]]
+id = "ui-c-discord-hearing"
+supplemental = true
+source_only = true
+start = 300.884
+end = 302.01
+text_ja = "星海月：耳の勝利じゃん。ていうかこれめちゃめちゃ重要な情報じゃない？"
+text_zh = "耳朵立功了。\n这条线索也太重要了吧？"
+source_style = "沿用原片聊天区内星海月的留言。"
+source_boxes = []
+evidence = ["frames/source/transcript-c/stills/still-301.0s.jpg"]
+timing_status = "sampled-scroll"
+
+[[events]]
+id = "ui-c-discord-detectives"
+supplemental = true
+start = 302.01
+end = 302.677
+text_ja = "六デナシ：そんなことある！！！！？？？？！！？ さすがに特定班が有能すぎる！！"
+text_zh = "这都行！！！！？？？\n考据组也太强了！！"
+font_role = "sans_regular"
+fontsize = 54
+x = 35
+y = 119
+align = 7
+outline = 2
+shadow = 0
+source_style = "前景大字撤下后，左侧聊天内容显露；切到版权横条时退出。"
+source_boxes = []
+evidence = ["frames/source/transcript-c/stills/still-302.0s.jpg"]
+timing_status = "frame-confirmed"
+max_width = 625
+
+[[events]]
+id = "ui-c-saoringo-profile"
+supplemental = true
+start = 306.765
+end = 310.602
+text_ja = "さおりんご：牧瀬凛々子さんの失踪に関する情報を発信するアカウント／情報提供はDMまでお願いします"
+text_zh = "发布牧濑凛凛子小姐失踪的相关信息。\n欢迎私信提供线索。"
+font_role = "sans_regular"
+fontsize = 69
+x = 170
+y = 712
+align = 7
+outline = 0
+shadow = 0
+source_style = "两行简介与覆盖原文的白底随资料卡缓慢推近，行首向左下方移动。"
+source_boxes = [[192, 462, 698, 623], [185, 698, 1760, 850]]
+evidence = ["frames/source/transcript-c/stills/still-308.0s.jpg"]
+timing_status = "frame-confirmed"
+color = "080808"
+max_width = 1110
+backplate = {width = 1405, height = 147, color = "FFFFFF", x_offset = -6, y_offset = -1}
+line_advance = 79
+effect = "slide"
+slide_keyframes = [
+    {ms = 0, x = 202, y = 701, scale = 100, alpha = 0},
+    {ms = 3837, x = 170, y = 712, scale = 104.2, alpha = 0},
+]
+
+[[events]]
+id = "ui-c-saoringo-missing"
+supplemental = true
+source_only = true
+start = 310.602
+end = 313.23
+text_ja = "このアカウントは存在しません／キーワードを変えて検索してみてください。"
+text_zh = "此账号不存在。请换个关键词试试。"
+source_style = "沿用原片注销页的底部提示。"
+source_boxes = [[472, 701, 1410, 956]]
+evidence = ["frames/source/transcript-c/stills/still-311.5s.jpg"]
+timing_status = "frame-confirmed"
+
+[[events]]
+id = "ui-c-saoringo-neutral-1"
+supplemental = true
+start = 324.282
+end = 326.075
+text_ja = "A氏の投稿と削除の時期は一致しています。判断は各自にお任せします"
+text_zh = "A某发帖和资料被删的时间吻合。\n请各位自行判断。"
+font_role = "sans_normal"
+fontsize = 67
+x = 437
+y = 451
+align = 7
+outline = 0
+shadow = 0
+source_style = "译文替换白卡正文字段，按原字段左齐，保留账号与界面层级。"
+source_boxes = [[437, 460, 1422, 580]]
+evidence = ["frames/source/transcript-c/stills/still-325.0s.jpg"]
+timing_status = "frame-confirmed"
+max_width = 1010
+color = "000000"
+backplate = {width = 1001, height = 134, color = "FFFFFF", x_offset = -6, y_offset = 3}
+line_advance = 71
+
+[[events]]
+id = "ui-c-saoringo-neutral-2"
+supplemental = true
+start = 326.075
+end = 327.66
+text_ja = "凛々子の案件先だったA社は、ファンコミュニティの運営を別会社に委託しています。その委託先が昨年、特商法違反で行政指導を受けていました。判断は各自にお任せします"
+text_zh = "与凛凛子合作的A公司把粉丝社群\n委托给了另一家公司。\n受托方去年因违反《特定商业交易法》\n受到行政指导。\n请各位自行判断。"
+font_role = "sans_normal"
+fontsize = 73
+x = 404
+y = 331
+align = 7
+outline = 0
+shadow = 0
+source_style = "译文替换白卡正文字段，按原字段左齐，保留账号与界面层级。"
+source_boxes = [[406, 340, 1688, 709]]
+evidence = ["frames/source/transcript-c/stills/still-326.5s.jpg"]
+timing_status = "frame-confirmed"
+line_advance = 78.5
+max_width = 1290
+color = "000000"
+backplate = {width = 1300, height = 383, color = "FFFFFF", x_offset = -5, y_offset = 2}
+
+[[events]]
+id = "ui-c-saoringo-last-reprise"
+supplemental = true
+start = 327.66
+end = 329.454
+text_ja = "牧瀬凛々子さんの失踪から、今日で四十九日になります。そろそろ、区切りをつけて、本当のことに向き合いませんか"
+text_zh = "距离牧濑凛凛子小姐失踪，\n今天正好满四十九天。\n差不多也该做个了断，\n要不要直面真相呢？"
+font_role = "sans_regular"
+fontsize = 61
+x = 497
+y = 410
+align = 7
+outline = 0
+shadow = 0
+source_style = "按原卡片正文字段左齐覆盖，保留原账号、头像与互动栏。"
+source_boxes = [[497, 407, 1553, 660]]
+evidence = ["frames/source/transcript-c/boundary-sheet-06.jpg"]
+timing_status = "frame-confirmed"
+max_width = 1057
+color = "080808"
+backplate = {width = 1063, height = 253, color = "FFFFFF", x_offset = -4, y_offset = -3}
+line_advance = 67
+[[events]]
+id = "ui-c-discord-tweet-tag"
+supplemental = true
+start = 288.705
+end = 292.501
+text_ja = "#凛々子は消された"
+text_zh = "#凛凛子被抹除了"
+font_role = "sans_normal"
+fontsize = 40
+x = 647
+y = 143
+align = 7
+outline = 0
+shadow = 0
+source_style = "蓝色话题标签按原行左齐覆盖，字号随卡片画幅。"
+source_boxes = [[647, 140, 937, 187]]
+evidence = ["frames/source/transcript-c/stills/still-290.5s.jpg"]
+timing_status = "frame-confirmed"
+max_width = 290
+color = "579BC8"
+backplate = {width = 297, height = 47, color = "FFFFFF", x_offset = -4, y_offset = -3}
+blur = 1.1
+
+[[events]]
+id = "ui-c-discord-tweet-zoom-tag"
+supplemental = true
+start = 292.501
+end = 295.587
+text_ja = "#凛々子は消された"
+text_zh = "#凛凛子被抹除了"
+font_role = "sans_normal"
+fontsize = 90
+x = 240
+y = 263
+align = 7
+outline = 0
+shadow = 0
+source_style = "蓝色话题标签按原行左齐覆盖，字号随卡片画幅。"
+source_boxes = [[240, 260, 887, 360]]
+evidence = ["frames/source/transcript-c/stills/still-294.0s.jpg"]
+timing_status = "frame-confirmed"
+max_width = 647
+color = "579BC8"
+backplate = {width = 653, height = 100, color = "FFFFFF", x_offset = -4, y_offset = -3}
+blur = 2.5
+
+[[events]]
+id = "ui-c-saoringo-last"
+supplemental = true
+start = 315.983
+end = 324.282
+text_ja = "牧瀬凛々子さんの失踪から、今日で四十九日になります。そろそろ、区切りをつけて、本当のことに向き合いませんか"
+text_zh = "距离牧濑凛凛子小姐失踪，\n今天正好满四十九天。\n差不多也该做个了断，\n要不要直面真相呢？"
+evidence = ["frames/source/transcript-c/boundary-sheet-06.jpg"]
+timing_status = "source-sampled"
+font_role = "sans_regular"
+fontsize = 61
+x = 470
+y = 403
+align = 7
+color = "080808"
+outline = 0
+shadow = 0
+max_width = 1110
+source_boxes = [[497, 407, 1553, 660]]
+backplate = {width = 1063, height = 253, color = "FFFFFF", x_offset = -4, y_offset = -3, color_ramp = {start = "46444A", ms = 839, accel = 0.61}}
+source_style = "中文原位替换两段推文，底色随卡片渐亮，字号、行距及覆盖区随卡片缓慢放大。"
+line_advance = 67
+effect = "slide"
+slide_keyframes = [{ms = 0, x = 497, y = 410, scale = 100, alpha = 0}, {ms = 8299, x = 470, y = 403, scale = 106, alpha = 0}]
+
+[[events]]
+id = "ui-c-saoringo-truth"
+supplemental = true
+source_only = true
+start = 332.123
+end = 333.834
+text_ja = "本当のことに向き合いませんか"
+text_zh = "直面真相"
+evidence = ["frames/source/transcript-c/boundary-sheet-06.jpg"]
+timing_status = "source-sampled"
+source_boxes = [[0, 397, 1920, 687]]
+source_style = "直接呈现原片放大的日文推文，中文口播放在下方黑带。"

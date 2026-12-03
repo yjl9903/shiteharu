@@ -1,0 +1,1167 @@
+# 1920×1080；原字框为源画坐标，译文锚点按 libass 可见墨迹校准。
+
+[[events]]
+id = "1-s1"
+font_role = "round"
+fontsize = 111
+x = 960
+y = 941
+align = 2
+outline = 5.4
+shadow = 0
+source_style = "圆体粗白字黑边。"
+source_boxes = [[736, 956, 1172, 1052]]
+evidence = ["frames/source/transcript-a/b01-opening.jpg"]
+timing_status = "frame-confirmed"
+
+[[events]]
+id = "1-s2"
+font_role = "sans"
+fontsize = 276
+x = -9967
+y = -9
+align = 7
+outline = 5.8
+shadow = 0
+source_style = "中文在上方横滚。开头两帧与日文「都」的左缘对齐，随后按原片速度向左移动，切镜时两行尾字的右缘对齐。"
+source_boxes = [[0, 820, 1920, 1060]]
+evidence = ["frames/source/transcript-a/b02-marquee-text.jpg"]
+timing_status = "frame-confirmed"
+effect = "slide"
+scale_x = 95.36
+slide_keyframes = [{ms = 0, x = 1832, alpha = 0}, {ms = 35, x = 1847, alpha = 0}, {ms = 5714, x = -9967, alpha = 0}]
+max_width = 20000
+allow_offscreen = true
+
+[[events]]
+id = "1-s3"
+font_role = "sans"
+fontsize = 318
+x = 960
+y = 304
+align = 2
+outline = 8.6
+shadow = 0
+source_style = "超大粗黑体白字黑边，放射线只在背景。中文在顶部居中带呈现，给嘴和原字留出空间。"
+source_boxes = [[432, 780, 1492, 1080]]
+evidence = ["frames/source/transcript-a/b03-greeting-end.jpg"]
+timing_status = "frame-confirmed"
+
+[[events]]
+id = "1-s4"
+font_role = "round"
+fontsize = 111
+x = 960
+y = 937
+align = 2
+outline = 5.4
+shadow = 0
+source_style = "圆体粗白字黑边。"
+source_boxes = [[632, 952, 1292, 1052]]
+evidence = ["frames/source/transcript-a/b03-greeting-end.jpg"]
+timing_status = "frame-confirmed"
+
+[[events]]
+id = "1-s5"
+font_role = "ripple"
+fontsize = 100
+x = 960
+y = 934
+align = 2
+outline = 0.6
+shadow = 0
+source_style = "原字笔画呈连续波形弯曲。中文按笔画轮廓弯曲，整行保持原画的稳定。"
+source_boxes = [[204, 948, 1708, 1052]]
+evidence = ["frames/source/transcript-a/b04-intro-ikiteru.jpg"]
+timing_status = "frame-confirmed"
+max_width = 2600
+outline_color = "FFFFFF"
+outer_outline = {width = 5.3, color = "100E13"}
+
+[[events.text_runs]]
+length = 16
+
+[[events.text_runs]]
+length = 6
+fontsize = 87
+[[events]]
+id = "a001"
+font_role = "round"
+fontsize = 111
+x = 960
+y = 942
+align = 2
+outline = 4.8
+shadow = 0
+source_style = "圆体粗白字黑边。"
+source_boxes = [[556, 956, 1348, 1052]]
+evidence = ["frames/source/transcript-a/b04-intro-ikiteru.jpg"]
+timing_status = "frame-confirmed"
+
+[[events]]
+id = "1-s6"
+font_role = "round"
+fontsize = 111
+x = 960
+y = 937
+align = 2
+outline = 5.4
+shadow = 0
+source_style = "圆体粗白字黑边。"
+source_boxes = [[72, 952, 1848, 1052]]
+evidence = ["frames/source/transcript-a/b04-intro-ikiteru.jpg"]
+timing_status = "frame-confirmed"
+max_width = 1887
+
+[[events]]
+id = "a002"
+font_role = "sans_regular"
+fontsize = 86
+x = 513
+y = 609
+align = 7
+outline = 0
+shadow = 0
+source_style = "气泡内的常规黑字，译文在日文下一行，两行字面左缘对齐。"
+source_boxes = [[517, 469, 1232, 601]]
+evidence = ["frames/source/transcript-a/b04-intro-ikiteru.jpg"]
+timing_status = "frame-confirmed"
+color = "202020"
+outline_color = "FFFFFF"
+
+[[events]]
+id = "a003"
+font_role = "round"
+fontsize = 111
+x = 960
+y = 942
+align = 2
+outline = 4.8
+shadow = 0
+source_style = "圆体粗白字黑边。"
+source_boxes = [[504, 956, 1412, 1052]]
+evidence = ["frames/source/transcript-a/b04-intro-ikiteru.jpg"]
+timing_status = "frame-confirmed"
+
+[[events]]
+id = "sup-a-sumimasen"
+supplemental = true
+start = 17.017
+end = 18.06
+text_ja = "本当にすみません"
+text_zh = "实在非常抱歉"
+font_role = "mincho"
+fontsize = 188
+x = 960
+y = 423
+align = 2
+outline = 5.5
+shadow = 0
+source_style = "中央白色大明朝配黑边，中文居中紧邻日文上方；底部解释另行并发。"
+source_boxes = [[279, 422, 1643, 615]]
+evidence = ["frames/source/transcript-a/b04-intro-ikiteru.jpg"]
+timing_status = "frame-confirmed"
+
+[[events]]
+id = "1-s7"
+font_role = "mincho"
+fontsize = 153
+x = 960
+y = 302
+align = 2
+outline = 4.1
+shadow = 0
+source_style = "粗明朝白字配黑色柔影。"
+source_boxes = [[184, 768, 1736, 1056]]
+evidence = ["frames/source/transcript-a/b05-kodokushi.jpg"]
+timing_status = "frame-confirmed"
+soft_shadow = { x = 2, y = 3, spread = 6, blur = 8.4, alpha = "38" }
+line_breaks = [4, 13]
+max_width = 1989
+
+[[events]]
+id = "1-s8"
+font_role = "mincho"
+fontsize = 220
+x = 960
+y = 207
+align = 2
+outline = 5.9
+shadow = 0
+source_style = "粗明朝白字配黑色柔影。"
+source_boxes = [[536, 872, 1368, 1068]]
+evidence = ["frames/source/transcript-a/b05-kodokushi.jpg"]
+timing_status = "frame-confirmed"
+soft_shadow = { x = 2, y = 3, spread = 9, blur = 12.6, alpha = "38" }
+
+[[events]]
+id = "1-s9"
+font_role = "round"
+fontsize = 111
+x = 960
+y = 942
+align = 2
+outline = 4.8
+shadow = 0
+source_style = "圆体粗白字黑边。"
+source_boxes = [[512, 956, 1404, 1052]]
+evidence = ["frames/source/transcript-a/b05-kodokushi.jpg"]
+timing_status = "frame-confirmed"
+
+[[events]]
+id = "a004"
+font_role = "ripple"
+fontsize = 145
+x = 960
+y = 878
+align = 2
+outline = 1.05
+shadow = 0
+source_style = "原字笔画呈连续波形弯曲。中文按笔画轮廓弯曲，整行保持原画的稳定。"
+source_boxes = [[256, 912, 1680, 1056]]
+evidence = ["frames/source/transcript-a/b06-jiken-title.jpg"]
+timing_status = "frame-confirmed"
+outline_color = "FFFFFF"
+outer_outline = {width = 6.7, color = "100E13"}
+max_width = 1990
+
+[[events]]
+id = "a005"
+font_role = "ripple"
+fontsize = 166
+x = 960
+y = 871
+align = 2
+outline = 1.05
+shadow = 0
+source_style = "原字笔画呈连续波形弯曲。中文按笔画轮廓弯曲，整行保持原画的稳定。"
+source_boxes = [[176, 888, 1736, 1060]]
+evidence = ["frames/source/transcript-a/b06-jiken-title.jpg"]
+timing_status = "frame-confirmed"
+outline_color = "FFFFFF"
+outer_outline = {width = 6.7, color = "100E13"}
+max_width = 1990
+
+[[events]]
+id = "1-s10"
+font_role = "round"
+fontsize = 111
+x = 960
+y = 938
+align = 2
+outline = 4.8
+shadow = 0
+source_style = "白色粗圆字和黑边；笔画边缘有橙、青通道错位，细横带出现短距离撕裂。"
+source_boxes = [[808, 952, 1104, 1052]]
+evidence = ["frames/source/transcript-a/b06-jiken-title.jpg"]
+timing_status = "frame-confirmed"
+effect = "distress"
+amplitude = 0.9
+chromatic_offset = 2.3
+
+[[events]]
+id = "a006"
+font_role = "fracture_sc"
+fontsize = 243
+x = 1007
+y = 444
+align = 2
+outline = 6.8
+shadow = 0
+source_style = "标题字身稳定，横向扫描带随帧跳位，边缘带橙蓝色差。左引号收紧。"
+source_boxes = [[32, 444, 1888, 652], [660, 718, 1260, 840]]
+evidence = ["frames/source/transcript-a/b06-jiken-title.jpg"]
+timing_status = "frame-confirmed"
+soft_shadow = { x = 2, y = 3, spread = 9, blur = 12.6, alpha = "38" }
+effect = "distress"
+amplitude = 1.45
+chromatic_offset = 1.8
+interference_bands = [
+  [0, 42, 272, 278, 18],
+  [0, 42, 372, 378, 12],
+  [42, 83, 358, 364, 14],
+  [42, 83, 310, 316, -12],
+  [83, 125, 378, 384, 14],
+  [83, 125, 294, 300, 12],
+  [125, 167, 416, 422, 14],
+  [125, 167, 326, 332, -20],
+  [167, 209, 264, 270, 28],
+  [167, 209, 326, 332, 14],
+  [209, 250, 318, 324, 28],
+  [209, 250, 276, 282, -12],
+  [250, 292, 374, 380, -12],
+  [250, 292, 392, 398, -12],
+  [292, 334, 378, 384, -16],
+  [292, 334, 328, 334, 14],
+  [334, 375, 390, 396, 22],
+  [334, 375, 358, 364, -16],
+  [375, 417, 368, 374, -20],
+  [375, 417, 412, 418, 18],
+  [417, 459, 404, 410, 16],
+  [417, 459, 368, 374, 58],
+  [459, 501, 310, 316, 16],
+  [459, 501, 268, 274, -16],
+  [501, 542, 296, 302, -36],
+  [501, 542, 402, 408, -20],
+  [542, 584, 296, 302, 18],
+  [542, 584, 242, 248, 18],
+  [584, 626, 370, 376, -20],
+  [584, 626, 344, 350, -14],
+  [626, 667, 382, 388, 32],
+  [626, 667, 272, 278, -20],
+  [667, 709, 414, 420, 22],
+  [667, 709, 382, 388, 18],
+  [709, 751, 360, 366, -18],
+  [709, 751, 394, 400, 46],
+  [751, 792, 312, 318, 30],
+  [751, 792, 294, 300, -18],
+  [792, 834, 390, 396, -26],
+  [792, 834, 412, 418, 22],
+  [834, 876, 360, 366, 28],
+  [834, 876, 382, 388, -30],
+  [876, 918, 358, 364, -34],
+  [876, 918, 276, 282, -32],
+  [918, 959, 394, 400, 32],
+  [918, 959, 294, 300, 32],
+  [959, 1001, 242, 248, -28],
+  [959, 1001, 412, 418, -32],
+  [1001, 1043, 272, 278, -26],
+  [1001, 1043, 412, 418, -32],
+  [1043, 1084, 242, 248, 40],
+  [1043, 1084, 382, 388, 34],
+  [1084, 1126, 296, 302, -34],
+  [1084, 1126, 384, 390, 38],
+  [1126, 1168, 394, 400, 38],
+  [1126, 1168, 374, 380, -34],
+  [1168, 1210, 358, 364, -36],
+  [1168, 1210, 276, 282, -36],
+  [1210, 1251, 358, 364, -36],
+  [1210, 1251, 296, 302, -30],
+  [1251, 1293, 390, 396, -24],
+  [1251, 1293, 412, 418, 22],
+  [1293, 1335, 312, 318, 20],
+  [1293, 1335, 276, 282, -28],
+  [1335, 1376, 314, 320, 12],
+  [1335, 1376, 272, 278, -12],
+  [1376, 1418, 412, 418, 16],
+  [1376, 1418, 374, 380, 14],
+  [1418, 1460, 378, 384, 14],
+  [1418, 1460, 358, 364, -10],
+  [1460, 1502, 390, 396, -12],
+  [1460, 1502, 340, 346, -10],
+  [1502, 1543, 318, 324, 12],
+  [1502, 1543, 264, 270, 14],
+  [1543, 1585, 296, 302, 12],
+  [1543, 1585, 358, 364, -12],
+  [1585, 1627, 296, 302, 10],
+  [1585, 1627, 402, 408, -20],
+  [1627, 1668, 310, 316, 12],
+  [1627, 1668, 270, 276, -14],
+  [1668, 1710, 314, 320, 10],
+  [1668, 1710, 378, 384, -14],
+  [1710, 1752, 288, 294, -48],
+  [1710, 1752, 380, 386, 12],
+  [1752, 1793, 316, 322, 8],
+  [1752, 1793, 370, 376, -16],
+  [1793, 1835, 344, 350, -8],
+  [1793, 1835, 402, 408, 8],
+  [1835, 1877, 328, 334, 8],
+  [1835, 1877, 376, 382, 10],
+  [1877, 1919, 300, 306, 12],
+  [1877, 1919, 272, 278, 8],
+  [1919, 1960, 358, 364, 24],
+  [1919, 1960, 376, 382, 10],
+  [1960, 2002, 318, 324, 6],
+  [1960, 2002, 390, 396, 20],
+  [2002, 2044, 358, 364, 18],
+  [2002, 2044, 328, 334, 6],
+  [2044, 2085, 374, 380, 12],
+  [2044, 2085, 406, 412, 6],
+]
+max_width = 2430
+
+[[events]]
+id = "sup-a-fiction"
+supplemental = true
+ink_mask_track = "design/stencils/fiction-signal.toml"
+start = 28.612
+end = 30.697
+text_ja = "※この動画はフィクションです。\n※また軽いネタバレを含みます。"
+text_zh = "※本视频纯属虚构。\n※且包含轻微剧透。"
+font_role = "serif_regular"
+fontsize = 38
+x = 665
+y = 846
+align = 7
+outline = 4
+shadow = 0
+source_style = "两行小号白色明朝字配黑边。局部笔画随原片的扫描线逐帧错位，红蓝色边先拉开再收拢。"
+source_boxes = [[657, 722, 1265, 842]]
+evidence = ["frames/source/transcript-a/b06-jiken-title.jpg"]
+timing_status = "frame-confirmed"
+line_advance = 44
+color = "FFFFFF"
+
+[[events]]
+id = "1-s11"
+font_role = "round"
+fontsize = 111
+x = 960
+y = 942
+align = 2
+outline = 4.8
+shadow = 0
+source_style = "圆体粗白字黑边。"
+source_boxes = [[724, 956, 1180, 1052]]
+evidence = ["frames/source/transcript-a/b07-ririko-name.jpg"]
+timing_status = "frame-confirmed"
+
+[[events]]
+id = "a007"
+font_role = "mincho"
+fontsize = 291
+x = 960
+y = 812
+align = 5
+outline = 7.9
+shadow = 0
+source_style = "姓名首帧已隐约可见，前四帧迅速显现，随后渐缓至全亮；全程绕文字中心匀速等比放大约 10%。"
+scale_x = 95
+scale_y = 95
+extra_tags = '\fade(197,97,0,0,150,150,417)\t(0,2920,\fscx104.5\fscy104.5)'
+source_boxes = [[356, 416, 1556, 676]]
+evidence = ["frames/source/transcript-a/b07-ririko-name.jpg"]
+timing_status = "frame-confirmed"
+soft_shadow = { x = 2, y = 3, spread = 9, blur = 12.6, alpha = "38" }
+
+[[events]]
+id = "1-s12"
+font_role = "round"
+fontsize = 111
+x = 960
+y = 941
+align = 2
+outline = 4.8
+shadow = 0
+source_style = "圆体粗白字黑边。"
+source_boxes = [[664, 956, 1236, 1052]]
+evidence = ["frames/source/transcript-a/b07-ririko-name.jpg"]
+timing_status = "frame-confirmed"
+
+[[events]]
+id = "a008"
+font_role = "mincho"
+fontsize = 121
+x = 960
+y = 890
+align = 2
+outline = 3.7
+shadow = 0
+source_style = "底部粗明朝白字配黑影；中文缩小一档，贴近原字上沿。"
+source_boxes = [[100, 892, 1820, 1056]]
+evidence = ["frames/source/transcript-a/b07-ririko-name.jpg"]
+timing_status = "frame-confirmed"
+soft_shadow = { x = 2, y = 3, spread = 6, blur = 8.4, alpha = "38" }
+
+[[events]]
+id = "sup-a-internet"
+supplemental = true
+start = 36.119
+end = 36.829
+text_ja = "インターネットは広いなあ"
+text_zh = "互联网可真大啊"
+font_role = "round"
+fontsize = 84
+x = 960
+y = 706
+align = 2
+outline = 4.8
+shadow = 0
+source_style = "白色粗圆字在屏幕中央贴脸弹出，保留本体与下侧大字的空间。"
+source_boxes = [[423, 485, 1501, 602]]
+evidence = ["frames/source/transcript-a/b07-ririko-name.jpg"]
+timing_status = "frame-confirmed"
+
+[[events]]
+id = "1-s13"
+font_role = "round"
+fontsize = 111
+x = 960
+y = 942
+align = 2
+outline = 4.8
+shadow = 0
+source_style = "圆体粗白字黑边。"
+source_boxes = [[724, 956, 1180, 1052]]
+evidence = ["frames/source/transcript-a/b08-jigoku-profile.jpg"]
+timing_status = "frame-confirmed"
+
+[[events]]
+id = "1-s14"
+font_role = "mincho"
+fontsize = 176
+x = 960
+y = 831
+align = 2
+outline = 4.8
+shadow = 0
+source_style = "画面中央白色大明朝、黑色柔影。"
+source_boxes = [[64, 472, 1832, 652]]
+evidence = ["frames/source/transcript-a/b08-jigoku-profile.jpg"]
+timing_status = "frame-confirmed"
+soft_shadow = { x = 2, y = 3, spread = 6, blur = 8.4, alpha = "38" }
+
+[[events]]
+id = "a009"
+font_role = "round"
+fontsize = 111
+x = 960
+y = 942
+align = 2
+outline = 4.8
+shadow = 0
+source_style = "圆体粗白字黑边。"
+source_boxes = [[740, 956, 1168, 1052]]
+evidence = ["frames/source/transcript-a/b08-jigoku-profile.jpg"]
+timing_status = "frame-confirmed"
+
+[[events]]
+id = "1-s15"
+font_role = "round"
+fontsize = 71
+x = 960
+y = 952
+align = 2
+outline = 3.2
+shadow = 0
+source_style = "白色粗圆字黑边，中文置于账号卡和底部日文之间，共用同一基线。"
+source_boxes = [[624, 956, 1284, 1052], [247, 618, 1673, 883]]
+evidence = ["frames/source/transcript-a/b09-profile-sns.jpg"]
+timing_status = "frame-confirmed"
+
+[[events]]
+id = "1-s16"
+font_role = "round"
+fontsize = 71
+x = 960
+y = 952
+align = 2
+outline = 3.2
+shadow = 0
+source_style = "白色粗圆字黑边，中文置于账号卡和底部日文之间，共用同一基线。"
+source_boxes = [[692, 956, 1220, 1052], [247, 618, 1673, 883]]
+evidence = ["frames/source/transcript-a/b09-profile-sns.jpg"]
+timing_status = "frame-confirmed"
+
+[[events]]
+id = "1-s17"
+font_role = "round"
+fontsize = 71
+x = 960
+y = 952
+align = 2
+outline = 3.2
+shadow = 0
+source_style = "白色粗圆字黑边，中文置于账号卡和底部日文之间，共用同一基线。"
+source_boxes = [[416, 956, 1492, 1052], [247, 618, 1673, 883]]
+evidence = ["frames/source/transcript-a/b09-profile-sns.jpg"]
+timing_status = "frame-confirmed"
+
+[[events]]
+id = "a010"
+font_role = "round"
+fontsize = 71
+x = 960
+y = 952
+align = 2
+outline = 3.2
+shadow = 0
+source_style = "白色粗圆字黑边，中文置于账号卡和底部日文之间，共用同一基线。"
+source_boxes = [[512, 956, 1408, 1052], [247, 618, 1673, 883]]
+evidence = ["frames/source/transcript-a/b09-profile-sns.jpg"]
+timing_status = "frame-confirmed"
+
+[[events]]
+id = "1-s18"
+font_role = "mincho"
+fontsize = 185
+x = 960
+y = 893
+align = 2
+outline = 5.0
+shadow = 0
+source_style = "粗明朝白字配黑色柔影。"
+source_boxes = [[408, 892, 1496, 1060]]
+evidence = ["frames/source/transcript-a/b09-profile-sns.jpg"]
+timing_status = "frame-confirmed"
+soft_shadow = { x = 2, y = 3, spread = 6, blur = 8.4, alpha = "38" }
+
+[[events]]
+id = "a011"
+font_role = "mincho"
+fontsize = 196
+x = 960
+y = 866
+align = 2
+outline = 5.3
+shadow = 0
+source_style = "粗明朝白字配黑色柔影。"
+source_boxes = [[80, 864, 1828, 1060]]
+evidence = ["frames/source/transcript-a/b09-profile-sns.jpg"]
+timing_status = "frame-confirmed"
+soft_shadow = { x = 2, y = 3, spread = 6, blur = 8.4, alpha = "38" }
+
+[[events]]
+id = "1-s19"
+font_role = "round"
+fontsize = 83
+x = 960
+y = 1059
+align = 2
+outline = 3.6
+shadow = 0
+source_style = "平台标志依次弹出。底部口播随标志的干扰强弱出现红青彩边与横向笔画错位。"
+ink_mask_track = "design/stencils/platform-signal.toml"
+source_boxes = [[171, 146, 1250, 504], [1306, 304, 1790, 757], [205, 632, 1435, 986]]
+evidence = ["frames/source/transcript-a/b09-profile-sns.jpg"]
+timing_status = "audio-only"
+max_width = 1992
+
+[[events]]
+id = "1-s20"
+font_role = "fracture_sc"
+fontsize = 261
+x = 960
+y = 923
+align = 2
+outline = 7.0
+shadow = 0
+source_style = "中央破损粗明朝、黑影。"
+source_boxes = [[712, 404, 1208, 664]]
+evidence = ["frames/source/transcript-a/b10-sakujo-anpi.jpg"]
+timing_status = "frame-confirmed"
+soft_shadow = { x = 2, y = 3, spread = 9, blur = 12.6, alpha = "38" }
+
+[[events]]
+id = "1-s20-card"
+supplemental = true
+start = 56.2
+end = 57.974
+text_ja = "削除"
+text_zh = "注销"
+font_role = "fracture_sc"
+fontsize = 261
+x = 960
+y = 923
+align = 2
+outline = 7.0
+shadow = 0
+source_style = "中央破损粗明朝、黑影。"
+source_boxes = [[712, 404, 1208, 664]]
+evidence = ["frames/source/transcript-a/b10-sakujo-anpi.jpg"]
+timing_status = "audio-only"
+soft_shadow = { x = 2, y = 3, spread = 9, blur = 12.6, alpha = "38" }
+
+[[events]]
+id = "narr-a-trace"
+font_role = "round"
+fontsize = 76
+x = 960
+y = 1047
+align = 2
+outline = 4.5
+shadow = 0
+source_style = "画面中央保留原片大字，后续旁白按语音另列于画面下沿。"
+timing_status = "audio-only"
+evidence = ["transcript/raw/segments.toml", "frames/source/transcript-a/b10-sakujo-anpi.jpg"]
+
+[[events]]
+id = "1-s21"
+font_role = "fracture_sc"
+fontsize = 254
+x = 960
+y = 922
+align = 2
+outline = 6.9
+shadow = 0
+source_style = "中央破损粗明朝、黑影。"
+source_boxes = [[248, 416, 1660, 668]]
+evidence = ["frames/source/transcript-a/b10-sakujo-anpi.jpg"]
+timing_status = "frame-confirmed"
+soft_shadow = { x = 2, y = 3, spread = 9, blur = 12.6, alpha = "38" }
+
+[[events]]
+id = "1-s21-card"
+supplemental = true
+start = 58.82
+end = 61.561
+text_ja = "安否すら不明"
+text_zh = "甚至安危不明"
+font_role = "fracture_sc"
+fontsize = 254
+x = 960
+y = 922
+align = 2
+outline = 6.9
+shadow = 0
+source_style = "中央破损粗明朝、黑影。"
+source_boxes = [[248, 416, 1660, 668]]
+evidence = ["frames/source/transcript-a/b10-sakujo-anpi.jpg"]
+timing_status = "audio-only"
+soft_shadow = { x = 2, y = 3, spread = 9, blur = 12.6, alpha = "38" }
+
+[[events]]
+id = "narr-a-stir"
+font_role = "round"
+fontsize = 76
+x = 960
+y = 1047
+align = 2
+outline = 4.5
+shadow = 0
+source_style = "画面中央保留原片大字，后续旁白按语音另列于画面下沿。"
+timing_status = "audio-only"
+evidence = ["transcript/raw/segments.toml", "frames/source/transcript-a/b10-sakujo-anpi.jpg"]
+
+[[events]]
+id = "1-s22"
+font_role = "mincho"
+fontsize = 130
+x = 960
+y = 912
+align = 2
+outline = 3.5
+shadow = 0
+source_style = "粗明朝白字配黑色柔影。"
+source_boxes = [[660, 932, 1252, 1052]]
+evidence = ["frames/source/transcript-a/b10-sakujo-anpi.jpg"]
+timing_status = "frame-confirmed"
+soft_shadow = { x = 2, y = 3, spread = 6, blur = 8.4, alpha = "38" }
+
+[[events]]
+id = "a012"
+font_role = "fracture_sc"
+fontsize = 191
+x = 960
+y = 867
+align = 2
+outline = 5.8
+shadow = 0
+source_style = "破损红色粗明朝、黑影。"
+source_boxes = [[80, 884, 1824, 1064]]
+evidence = ["frames/source/transcript-a/b11-nazo-cards1.jpg"]
+timing_status = "frame-confirmed"
+soft_shadow = { x = 2, y = 3, spread = 8, blur = 10, alpha = "28" }
+color = "DD0010"
+
+[[events]]
+id = "1-s23"
+font_role = "mincho"
+fontsize = 129
+x = 960
+y = 916
+align = 2
+outline = 3.5
+shadow = 0
+source_style = "粗明朝白字配黑色柔影。"
+source_boxes = [[260, 936, 1652, 1052]]
+evidence = ["frames/source/transcript-a/b11-nazo-cards1.jpg"]
+timing_status = "frame-confirmed"
+soft_shadow = { x = 2, y = 3, spread = 6, blur = 8.4, alpha = "38" }
+
+[[events]]
+id = "a013"
+font_role = "mincho"
+fontsize = 132
+x = 960
+y = 916
+align = 2
+outline = 3.6
+shadow = 0
+source_style = "粗明朝白字配黑色柔影。"
+source_boxes = [[696, 936, 1204, 1052]]
+evidence = ["frames/source/transcript-a/b11-nazo-cards1.jpg"]
+timing_status = "frame-confirmed"
+soft_shadow = { x = 2, y = 3, spread = 6, blur = 8.4, alpha = "38" }
+
+[[events]]
+id = "a014"
+font_role = "fracture_sc"
+fontsize = 256
+x = 960
+y = 974
+align = 2
+outline = 7.5
+shadow = 0
+source_style = "中央破损粗明朝、黑影。"
+source_boxes = [[336, 444, 1572, 720]]
+evidence = ["frames/source/transcript-a/b11-nazo-cards1.jpg"]
+timing_status = "frame-confirmed"
+soft_shadow = { x = 2, y = 3, spread = 11, blur = 14, alpha = "28" }
+color = "DD0010"
+max_width = 1792
+
+[[events]]
+id = "1-s24"
+font_role = "mincho"
+fontsize = 147
+x = 814
+y = 170
+align = 2
+outline = 4.2
+shadow = 0
+source_style = "上方首卡白色明朝从左入画，向右漂移。三卡分别叠留，按先后渐隐。"
+source_boxes = [[0, 160, 1320, 332]]
+evidence = ["frames/source/transcript-a/b11-nazo-cards1.jpg"]
+timing_status = "frame-confirmed"
+soft_shadow = { x = 2, y = 3, spread = 6, blur = 8.4, alpha = "38" }
+end = 73.824
+effect = "slide"
+
+[[events.slide_keyframes]]
+ms = 0
+x = 244
+alpha = 105
+
+[[events.slide_keyframes]]
+ms = 83
+x = 562
+alpha = 0
+
+[[events.slide_keyframes]]
+ms = 4602
+x = 785
+alpha = 0
+
+[[events.slide_keyframes]]
+ms = 5172
+x = 814
+alpha = 255
+[[events]]
+id = "1-s25"
+font_role = "mincho"
+fontsize = 137
+x = 788
+y = 801
+align = 2
+outline = 3.9
+shadow = 0
+source_style = "下方第二卡为更大的白色明朝，从右入画后向左漂移。三卡分别叠留，按先后渐隐。"
+source_boxes = [[36, 792, 1744, 1032]]
+evidence = ["frames/source/transcript-a/b11-nazo-cards1.jpg"]
+timing_status = "frame-confirmed"
+soft_shadow = { x = 2, y = 3, spread = 6, blur = 8.4, alpha = "38" }
+end = 74.032
+effect = "slide"
+
+[[events.slide_keyframes]]
+ms = 0
+x = 973
+alpha = 110
+
+[[events.slide_keyframes]]
+ms = 125
+x = 888
+alpha = 0
+
+[[events.slide_keyframes]]
+ms = 3555
+x = 794
+alpha = 0
+
+[[events.slide_keyframes]]
+ms = 3795
+x = 788
+alpha = 255
+[[events]]
+id = "1-s26"
+font_role = "mincho"
+fontsize = 116
+x = 1165
+y = 507
+align = 2
+outline = 3.3
+shadow = 0
+source_style = "中部偏右第三张白色明朝卡，从左入画后向右漂移。三卡分别叠留，按先后渐隐。"
+source_boxes = [[280, 496, 1920, 644]]
+evidence = ["frames/source/transcript-a/b12-cards2-keikoku.jpg"]
+timing_status = "frame-confirmed"
+soft_shadow = { x = 2, y = 3, spread = 6, blur = 8.4, alpha = "38" }
+end = 74.116
+effect = "slide"
+
+[[events.slide_keyframes]]
+ms = 0
+x = 1061
+alpha = 105
+
+[[events.slide_keyframes]]
+ms = 41
+x = 1144
+alpha = 45
+
+[[events.slide_keyframes]]
+ms = 125
+x = 1145
+alpha = 0
+
+[[events.slide_keyframes]]
+ms = 1552
+x = 1162
+alpha = 0
+
+[[events.slide_keyframes]]
+ms = 1752
+x = 1165
+alpha = 255
+[[events]]
+id = "1-s27"
+font_role = "mincho"
+fontsize = 132
+x = 960
+y = 916
+align = 2
+outline = 3.6
+shadow = 0
+source_style = "粗明朝白字配黑色柔影。"
+source_boxes = [[656, 936, 1256, 1056]]
+evidence = ["frames/source/transcript-a/b12-cards2-keikoku.jpg"]
+timing_status = "frame-confirmed"
+soft_shadow = { x = 2, y = 3, spread = 6, blur = 8.4, alpha = "38" }
+
+[[events]]
+id = "1-s28"
+font_role = "mincho"
+fontsize = 132
+x = 960
+y = 265
+align = 2
+outline = 3.6
+shadow = 0
+source_style = "粗明朝白字配黑色柔影。"
+source_boxes = [[304, 808, 1604, 1056]]
+evidence = ["frames/source/transcript-a/b12-cards2-keikoku.jpg"]
+timing_status = "frame-confirmed"
+soft_shadow = { x = 2, y = 3, spread = 6, blur = 8.4, alpha = "38" }
+line_breaks = [9, 8]
+
+[[events]]
+id = "1-s29"
+source_only = true
+source_style = "旁白前半与画面大字同义，中文由同时出现的删除字卡呈现。"
+timing_status = "audio-only"
+evidence = ["transcript/raw/segments.toml", "frames/source/transcript-a/b12-cards2-keikoku.jpg"]
+
+[[events]]
+id = "1-s29-card"
+supplemental = true
+start = 78.662
+end = 82.624
+text_ja = "動画ごと削除"
+text_zh = "整条视频被删除"
+font_role = "fracture_sc"
+fontsize = 276
+x = 960
+y = 981
+align = 2
+outline = 7.5
+shadow = 0
+source_style = "中央破损粗明朝、黑影。"
+source_boxes = [[216, 428, 1688, 708]]
+evidence = ["frames/source/transcript-a/b12-cards2-keikoku.jpg"]
+timing_status = "frame-confirmed"
+soft_shadow = { x = 2, y = 3, spread = 9, blur = 12.6, alpha = "38" }
+max_width = 1932
+
+[[events]]
+id = "narr-a-unusual-deletion"
+font_role = "round"
+fontsize = 72
+x = 960
+y = 1064
+align = 2
+outline = 4
+shadow = 0
+source_style = "下沿白色口播字幕，接在删除字卡下方。"
+timing_status = "audio-only"
+evidence = ["transcript/raw/segments.toml", "frames/source/transcript-a/b12-cards2-keikoku.jpg"]
+
+[[events]]
+id = "1-s31"
+font_role = "mincho"
+fontsize = 126
+x = 960
+y = 914
+align = 2
+outline = 3.4
+shadow = 0
+source_style = "粗明朝白字配黑色柔影。"
+source_boxes = [[172, 936, 1740, 1052]]
+evidence = ["frames/source/transcript-a/b12-cards2-keikoku.jpg"]
+timing_status = "frame-confirmed"
+soft_shadow = { x = 2, y = 3, spread = 6, blur = 8.4, alpha = "38" }
+max_width = 1890
+
+[[events]]
+id = "1-s32"
+font_role = "round"
+fontsize = 94
+x = 960
+y = 919
+align = 2
+outline = 5.4
+shadow = 0
+source_style = "圆体粗白字黑边。"
+source_boxes = [[620, 936, 1292, 1056], [300, 355, 1580, 766]]
+evidence = ["frames/source/transcript-a/b13-outro-bumper.jpg"]
+timing_status = "frame-confirmed"
+
+[[events]]
+id = "sup-a-ou"
+supplemental = true
+source_only = true
+start = 87.087
+end = 87.796
+text_ja = "追う!!!"
+text_zh = "追!!!"
+source_style = "沿用原片中央的手写大字「追う!!!」。"
+source_boxes = [[311, 347, 1573, 765]]
+evidence = ["frames/source/transcript-a/b13-outro-bumper.jpg"]
+timing_status = "frame-confirmed"
+
+[[events]]
+id = "a015"
+font_role = "round"
+fontsize = 126
+x = 960
+y = 923
+align = 2
+outline = 5.4
+shadow = 0
+source_style = "圆体粗白字黑边。"
+source_boxes = [[232, 936, 1668, 1056]]
+evidence = ["frames/source/transcript-a/b13-outro-bumper.jpg"]
+timing_status = "frame-confirmed"
+
+[[events]]
+id = "1-s33"
+font_role = "round"
+fontsize = 126
+x = 960
+y = 923
+align = 2
+outline = 5.4
+shadow = 0
+source_style = "圆体粗白字黑边。"
+source_boxes = [[72, 936, 1836, 1056]]
+evidence = ["frames/source/transcript-a/b13-outro-bumper.jpg"]
+timing_status = "frame-confirmed"
+
+[[events]]
+id = "1-s34"
+font_role = "fracture_sc"
+fontsize = 310
+x = 960
+y = 1022
+align = 2
+outline = 8.4
+shadow = 0
+source_style = "中央破损粗明朝、黑影。"
+source_boxes = [[360, 384, 1544, 720]]
+evidence = ["frames/source/transcript-a/b13-outro-bumper.jpg"]
+timing_status = "frame-confirmed"
+soft_shadow = { x = 2, y = 3, spread = 9, blur = 12.6, alpha = "38" }
+max_width = 2170
+
+[[events]]
+id = "1-s35"
+font_role = "round"
+fontsize = 115
+x = 960
+y = 231
+align = 2
+outline = 4.9
+shadow = 0
+source_style = "圆体粗白字黑边。"
+source_boxes = [[204, 828, 1712, 1060], [372, 431, 1596, 643]]
+evidence = ["frames/source/transcript-a/b13-outro-bumper.jpg"]
+timing_status = "frame-confirmed"
+line_breaks = [7, 10]
+
+[[events]]
+id = "sup-a-subscribe"
+supplemental = true
+start = 94.428
+end = 95.929
+text_ja = "チャンネル登録"
+text_zh = "订阅频道"
+font_role = "sans"
+fontsize = 43
+x = 988
+y = 633
+align = 2
+outline = 0
+shadow = 0
+source_style = "按钮内白色粗黑体，中文小一号，居中贴在日文下方。"
+source_boxes = [[690, 487, 1336, 604]]
+evidence = ["frames/source/transcript-a/b13-outro-bumper.jpg"]
+timing_status = "frame-confirmed"
+
+[[events]]
+id = "sup-a-subscribed"
+supplemental = true
+start = 95.971
+end = 99.183
+text_ja = "登録済み"
+text_zh = "已订阅"
+font_role = "sans"
+fontsize = 43
+x = 988
+y = 633
+align = 2
+outline = 0
+shadow = 0
+source_style = "灰按钮退场前略微放大，随后向按钮中心迅速缩小；中文与按钮同时消失。"
+source_boxes = [[755, 490, 1270, 604]]
+evidence = ["frames/source/transcript-a/b13-outro-bumper.jpg"]
+timing_status = "frame-confirmed"
+
+effect = "slide"
+slide_keyframes = [
+  {ms = 0, x = 988, y = 633, scale = 100, alpha = 0},
+  {ms = 2962, x = 988, y = 633, scale = 100, alpha = 0},
+  {ms = 3003, x = 988, y = 638, scale = 105.6, alpha = 0},
+  {ms = 3045, x = 988, y = 643, scale = 110.8, alpha = 0},
+  {ms = 3087, x = 988, y = 617, scale = 83.1, alpha = 0},
+  {ms = 3129, x = 988, y = 580, scale = 45.1, alpha = 0},
+  {ms = 3170, x = 988, y = 546, scale = 9.2, alpha = 0},
+  {ms = 3212, x = 988, y = 537, scale = 0, alpha = 0},
+]
+
+[[events]]
+id = "a016"
+font_role = "round"
+fontsize = 116
+x = 960
+y = 922
+align = 2
+outline = 5.0
+shadow = 0
+source_style = "圆体粗白字黑边。"
+source_boxes = [[72, 936, 1836, 1056]]
+evidence = ["frames/source/transcript-a/b13-outro-bumper.jpg"]
+timing_status = "frame-confirmed"
+
+[[events]]
+id = "1-s36"
+font_role = "round"
+fontsize = 115
+x = 960
+y = 926
+align = 2
+outline = 4.9
+shadow = 0
+source_style = "圆体粗白字黑边。"
+source_boxes = [[456, 940, 1460, 1056]]
+evidence = ["frames/source/transcript-a/b13-outro-bumper.jpg"]
+timing_status = "frame-confirmed"

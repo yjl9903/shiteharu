@@ -1,0 +1,14 @@
+[[operations]]
+op = "edit"
+segment_id = "1-s64"
+zh = "『明明一直控诉着不平等 一跻身令人羡慕的葡萄阵营\n就为了不失去这份支持 连自己的错误都没法承认了』"
+
+skip_checks = [
+  { code = "subtitle_gap_too_short", reason = "原画167.084/167.126秒で連続切替を確認。" },
+  { code = "ja_line_break_hard_limit", reason = "原画は中央グレー枠の4行一括表示。原画の4行構成を保持。" },
+]
+
+[[operations]]
+op = "edit"
+segment_id = "1-s67"
+zh = "作为黑粉评论来说 似乎也算不上特别过激吧"

@@ -1,0 +1,3517 @@
+version = 1
+
+[source]
+kind = "translation"
+generated_at = "2026-12-01T18:51:53.631Z"
+
+[[segments]]
+id = "1-s1"
+start = 0
+end = 1.335
+speaker = "speaker_0"
+ja = "ばんわんこ"
+zh = "汪上好"
+
+[[segments]]
+id = "1-s2"
+start = 1.335
+end = 7.049
+speaker = "speaker_0"
+ja = "都市伝説って全然信じないし作り話だと思ってるよ当たり前じゃんって言いながら本当はちょっとだけ信じてる"
+zh = "都市传说什么的我根本不信也觉得那全都是编出来的故事这不是理所当然的嘛嘴上这么说着其实心里还是有那么一点点相信的"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "原画1.293/1.335秒で横スクロール開始（連続切替）。"
+
+[[segments.skip_checks]]
+code = "ja_line_hard_limit"
+reason = "原画の一続きの巨大横スクロール字幕全文。静的字幕の字数上限で分割しない。"
+
+[[segments.skip_checks]]
+code = "zh_line_hard_limit"
+reason = "开场巨大横滚跑马灯整句，按原画一口气说完的横滚节奏适度扩写，不按静态字数上限拆分。"
+
+[[segments]]
+id = "1-s3"
+start = 7.049
+end = 8.384
+speaker = "speaker_0"
+ja = "皆さーん"
+zh = "大家——"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "原画7.007/7.049秒の連続切替。"
+
+[[segments]]
+id = "1-s4"
+start = 8.384
+end = 9.635
+speaker = "speaker_0"
+ja = "なにしてはる～"
+zh = "都在干嘛哈噜～"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "原画8.342/8.384秒の連続切替。"
+
+[[segments]]
+id = "1-s5"
+start = 9.635
+end = 12.179
+speaker = "speaker_0"
+ja = "どうも時事解説・都市伝説系Vtuberの"
+zh = "大家好 我是时事解说·都市传说系Vtuber"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "原画9.593/9.635秒の連続切替。"
+
+[[segments]]
+id = "a001"
+start = 12.179
+end = 13.597
+speaker = "speaker_0"
+ja = "してはると申します"
+zh = "名叫 してはる"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "原画12.137/12.179秒の連続切替。"
+
+[[segments]]
+id = "1-s6"
+start = 13.597
+end = 16.225
+speaker = "speaker_0"
+ja = "連絡周りが苦手すぎて連絡をもらうとき大体"
+zh = "我太不擅长和人联系 收到消息时基本"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "原画13.556/13.597秒の連続切替。"
+
+[[segments]]
+id = "a002"
+start = 16.225
+end = 17.017
+speaker = "speaker_0"
+ja = "生きてる？"
+zh = "还活着吗？"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "原画16.183/16.225秒の連続切替。"
+
+[[segments]]
+id = "a003"
+start = 17.017
+end = 18.06
+speaker = "speaker_0"
+ja = "から始まりがちなので"
+zh = "都以这句开头 所以"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "原画16.975/17.017秒の連続切替。"
+
+[[segments]]
+id = "1-s7"
+start = 18.06
+end = 20.938
+speaker = "speaker_0"
+ja = "死んでも平気で半年くらい\n見つからないんじゃないかな"
+zh = "就算死了 轻轻松松半年都没人发现吧"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "原画18.018/18.060秒の連続切替。"
+
+[[segments]]
+id = "1-s8"
+start = 20.938
+end = 22.105
+speaker = "speaker_0"
+ja = "孤独死か？"
+zh = "孤独死吗？"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "原画20.896/20.938秒の連続切替。"
+
+[[segments]]
+id = "1-s9"
+start = 22.105
+end = 23.857
+speaker = "speaker_0"
+ja = "さて今回解説するのは"
+zh = "那么这次要解说的是"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "原画22.064/22.105秒の連続切替。"
+
+[[segments]]
+id = "a004"
+start = 23.857
+end = 25.817
+speaker = "speaker_0"
+ja = "そんな忽然と姿を消した"
+zh = "围绕就这样忽然消失的"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "原画23.815/23.857秒の連続切替。"
+
+[[segments]]
+id = "a005"
+start = 25.817
+end = 27.944
+speaker = "speaker_0"
+ja = "一人の活動者を巡る事件"
+zh = "一位创作者展开的事件"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "原画25.775/25.817秒の連続切替。"
+
+[[segments]]
+id = "1-s10"
+start = 27.944
+end = 28.612
+speaker = "speaker_0"
+ja = "謎多き"
+zh = "谜团重重的"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "原画27.902/27.944秒の連続切替。"
+
+[[segments]]
+id = "a006"
+start = 28.612
+end = 30.697
+speaker = "speaker_0"
+ja = "『有名配信者失踪事件』"
+zh = "『知名主播失踪事件』"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "原画28.570/28.612秒の連続切替。"
+
+[[segments]]
+id = "1-s11"
+start = 30.697
+end = 31.406
+speaker = "speaker_0"
+ja = "みなさんは"
+zh = "大家听说过吗"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "原画30.656/30.697秒の連続切替。"
+
+[[segments]]
+id = "a007"
+start = 31.448
+end = 34.368
+speaker = "speaker_0"
+ja = "牧瀬凛々子"
+zh = "牧濑凛凛子"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "原画31.406秒の1フレーム空欄を経て31.448秒にフェードイン開始（実測42ms）。"
+
+[[segments]]
+id = "1-s12"
+start = 34.368
+end = 35.327
+speaker = "speaker_0"
+ja = "私はこの件で"
+zh = "我是通过这件事"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "原画34.326/34.368秒の連続切替。"
+
+[[segments]]
+id = "a008"
+start = 35.327
+end = 36.829
+speaker = "speaker_0"
+ja = "初めて知ったんですけども"
+zh = "才第一次知道她的"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "原画35.285/35.327秒の連続切替。"
+
+[[segments]]
+id = "1-s13"
+start = 36.829
+end = 37.913
+speaker = "speaker_0"
+ja = "冒頭の挨拶"
+zh = "以开场问候"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "原画36.787/36.829秒の連続切替。"
+
+[[segments]]
+id = "1-s14"
+start = 37.913
+end = 40.165
+speaker = "speaker_0"
+ja = "「各自の地獄お疲れ様です」"
+zh = "「各自的地狱辛苦了」"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "原画37.871/37.913秒の連続切替。"
+
+[[segments]]
+id = "a009"
+start = 40.165
+end = 40.916
+speaker = "speaker_0"
+ja = "で知られる"
+zh = "而为人熟知"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "原画40.123/40.165秒の連続切替。"
+
+[[segments]]
+id = "1-s15"
+start = 40.916
+end = 42.167
+speaker = "speaker_0"
+ja = "登録者約17万人"
+zh = "订阅约17万"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "原画40.874/40.916秒の連続切替。"
+
+[[segments]]
+id = "1-s16"
+start = 42.167
+end = 43.835
+speaker = "speaker_0"
+ja = "活動歴約3年"
+zh = "活动时间约3年"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "原画42.125/42.167秒の連続切替。"
+
+[[segments]]
+id = "1-s17"
+start = 43.835
+end = 47.089
+speaker = "speaker_0"
+ja = "夜の雑談配信・お悩み相談"
+zh = "夜间杂谈直播·烦恼咨询"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "原画43.794/43.835秒の連続切替。"
+
+[[segments]]
+id = "a010"
+start = 47.089
+end = 49.3
+speaker = "speaker_0"
+ja = "ごくごく普通の配信者"
+zh = "再普通不过的主播"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "原画47.047/47.089秒の連続切替。"
+
+[[segments]]
+id = "1-s18"
+start = 49.3
+end = 50.884
+speaker = "speaker_0"
+ja = "しかしある日の夜"
+zh = "然而某天夜里"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "原画49.258/49.300秒の連続切替。"
+
+[[segments]]
+id = "a011"
+start = 50.884
+end = 52.386
+speaker = "speaker_0"
+ja = "突如なんの前触れもなく"
+zh = "突然毫无征兆地"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "原画50.843/50.884秒の連続切替。"
+
+[[segments]]
+id = "1-s19"
+start = 52.386
+end = 55.639
+speaker = "speaker_0"
+ja = "YouTube・X・Instagram すべてのアカウントを"
+zh = "将 YouTube X Instagram 所有账号"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "原画52.344/52.386秒で前字幕消去と同時にYouTubeロゴ出現。"
+
+[[segments]]
+id = "1-s20"
+start = 55.639
+end = 56.2
+speaker = "speaker_0"
+ja = "削除"
+zh = "注销"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "原画55.597/55.639秒でロゴ演出から「削除」へ連続切替。"
+
+[[segments]]
+id = "narr-a-trace"
+start = 56.25
+end = 57.64
+speaker = "speaker_0"
+ja = "完全に消息を絶ち"
+zh = "从此音讯全无"
+
+[[segments]]
+id = "1-s21"
+start = 57.974
+end = 58.82
+speaker = "speaker_0"
+ja = "安否すら不明"
+zh = "甚至安危不明"
+
+[[segments]]
+id = "narr-a-stir"
+start = 58.94
+end = 61.52
+speaker = "speaker_0"
+ja = "という一部界隈を騒然とさせている事件です"
+zh = "这件事在一些圈子里引起了轰动"
+
+[[segments]]
+id = "1-s22"
+start = 61.561
+end = 62.688
+speaker = "speaker_0"
+ja = "そしてこの件"
+zh = "而且这件事"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "原画61.520/61.561秒の連続切替。"
+
+[[segments]]
+id = "a012"
+start = 62.688
+end = 64.94
+speaker = "speaker_0"
+ja = "単なる失踪事件ではない"
+zh = "并非单纯的失踪事件"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "原画62.646/62.688秒の連続切替。"
+
+[[segments]]
+id = "1-s23"
+start = 64.94
+end = 66.483
+speaker = "speaker_0"
+ja = "追えば追うほど浮き彫りになる"
+zh = "越是追查 越会浮现出"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "原画64.898/64.940秒の連続切替。"
+
+[[segments]]
+id = "a013"
+start = 66.483
+end = 67.192
+speaker = "speaker_0"
+ja = "いくつもの"
+zh = "一个个"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "原画66.442/66.483秒の連続切替。"
+
+[[segments]]
+id = "a014"
+start = 67.192
+end = 68.61
+speaker = "speaker_0"
+ja = "不可解な謎"
+zh = "难以解释的谜团"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "原画67.151/67.192秒の連続切替。"
+
+[[segments]]
+id = "1-s24"
+start = 68.652
+end = 70.237
+speaker = "speaker_0"
+ja = "水曜深夜の空白"
+zh = "周三深夜的空白"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "原画68.610秒の1フレーム空欄を経て68.652秒に左から出現（実測42ms）。"
+
+[[segments]]
+id = "1-s25"
+start = 70.237
+end = 72.364
+speaker = "speaker_0"
+ja = "消えていく痕跡"
+zh = "不断消失的痕迹"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "原画70.237秒に2枚目のカードとして出現。"
+
+[[segments]]
+id = "1-s26"
+start = 72.364
+end = 74.116
+speaker = "speaker_0"
+ja = "不自然なマンションの張り紙"
+zh = "不自然的公寓告示"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "原画72.364秒に3枚目のカードとして出現、74.116秒に完全消去。"
+
+[[segments]]
+id = "1-s27"
+start = 74.199
+end = 75.242
+speaker = "speaker_0"
+ja = "皆さんご存じ"
+zh = "大家都知道"
+
+[[segments]]
+id = "1-s28"
+start = 75.242
+end = 78.662
+speaker = "speaker_0"
+ja = "大手某都市伝説チャンネルが\nこの事件を取り上げた後"
+zh = "某大型都市传说频道 谈及这起事件后"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "原画75.200/75.242秒の連続切替。"
+
+[[segments]]
+id = "1-s29"
+start = 78.8
+end = 80.72
+speaker = "speaker_0"
+ja = "なんとその動画ごと削除される"
+zh = "没想到整条视频都被删了"
+
+[[segments]]
+id = "narr-a-unusual-deletion"
+start = 80.72
+end = 82.48
+speaker = "speaker_0"
+ja = "という異例の事態が起こりました"
+zh = "这种事还真少见"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "「されるという」の連続発話。引用した出来事とそれに対する説明の境界。"
+
+[[segments]]
+id = "1-s31"
+start = 82.624
+end = 87.087
+speaker = "speaker_0"
+ja = "まるで「これ以上追うな」という警告"
+zh = "仿佛是在警告「别再追查下去了」"
+
+[[segments]]
+id = "1-s32"
+start = 87.087
+end = 87.796
+speaker = "speaker_0"
+ja = "ということで"
+zh = "所以说"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "原画87.045/87.087秒の連続切替。"
+
+[[segments]]
+id = "a015"
+start = 87.796
+end = 89.715
+speaker = "speaker_0"
+ja = "今回は時系列を追うとともに"
+zh = "这次在梳理时间线的同时"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "原画87.754/87.796秒の連続切替。"
+
+[[segments]]
+id = "1-s33"
+start = 89.715
+end = 91.967
+speaker = "speaker_0"
+ja = "なぜ今取り上げることになったのか"
+zh = "也会讲讲为何现在要谈及此事"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "原画89.673/89.715秒の連続切替。"
+
+[[segments]]
+id = "1-s34"
+start = 91.967
+end = 94.428
+speaker = "speaker_0"
+ja = "削除覚悟"
+zh = "做好被删的觉悟"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "原画91.925/91.967秒の連続切替。"
+
+[[segments]]
+id = "1-s35"
+start = 94.428
+end = 96.805
+speaker = "speaker_0"
+ja = "消される前に\nチャンネル登録と通知をONにして"
+zh = "趁视频还没被删 订阅频道并开启通知"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "原画94.386/94.428秒の連続切替。"
+
+[[segments]]
+id = "a016"
+start = 96.805
+end = 99.35
+speaker = "speaker_0"
+ja = "ご視聴いただくことをお勧めいたします"
+zh = "建议各位这样继续观看"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "原画96.763/96.805秒の連続切替。"
+
+[[segments]]
+id = "1-s36"
+start = 99.35
+end = 101.602
+speaker = "speaker_0"
+ja = "それでは参りましょう"
+zh = "那么我们开始吧"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "原画99.308/99.350秒の連続切替。"
+
+[[segments]]
+id = "1-s37"
+start = 105.898
+end = 108.233
+speaker = "speaker_0"
+ja = "自●説の浮上"
+zh = "自●说浮出水面"
+
+[[segments]]
+id = "1-s38"
+start = 108.233
+end = 109.401
+speaker = "speaker_0"
+ja = "凛々子氏の失踪後"
+zh = "凛凛子失踪后"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "原画108.192/108.233秒で連続切替を確認。人工的な空白を挿入しない。"
+
+[[segments]]
+id = "b001"
+start = 109.401
+end = 112.821
+speaker = "speaker_0"
+ja = "まず有力候補として騒がれたのがこちらの説"
+zh = "有个说法很快就传开了"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "原画109.359/109.401秒で連続切替を確認。"
+
+[[segments]]
+id = "1-s39"
+start = 112.821
+end = 113.697
+speaker = "speaker_0"
+ja = "原因はとある"
+zh = "说是因为一条"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "原画112.779/112.821秒で連続切替を確認。"
+
+[[segments]]
+id = "b002"
+start = 113.697
+end = 115.282
+speaker = "speaker_0"
+ja = "アンチコメント"
+zh = "黑粉评论"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "原画113.655/113.697秒で連続切替を確認。"
+
+[[segments]]
+id = "1-s40"
+start = 115.282
+end = 117.576
+speaker = "speaker_0"
+ja = "発端は、凛々子氏が失踪した後"
+zh = "事情始于凛凛子失踪后"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "原画115.240/115.282秒で連続切替を確認。"
+
+[[segments.skip_checks]]
+code = "ja_common_punctuation"
+reason = "原画の「発端は、凛々子氏が失踪した後」の読点を保持。"
+
+[[segments]]
+id = "1-s41"
+start = 117.576
+end = 119.036
+speaker = "speaker_0"
+ja = "彼女の使用していたハッシュタグ"
+zh = "在她常用的话题标签"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "原画117.534/117.576秒で連続切替を確認。"
+
+[[segments]]
+id = "1-s42"
+start = 119.036
+end = 120.454
+speaker = "speaker_0"
+ja = "#凛々シズム"
+zh = "#凛凛主义"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "原画118.994/119.036秒で連続切替を確認。"
+
+[[segments]]
+id = "1-s43"
+start = 120.454
+end = 121.872
+speaker = "speaker_0"
+ja = "投稿されたスクリーンショット"
+zh = "下发出的一张截图"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "原画120.412/120.454秒で連続切替を確認。"
+
+[[segments]]
+id = "1-s44"
+start = 121.872
+end = 123.582
+speaker = "speaker_0"
+ja = "その内容がこちら"
+zh = "具体内容如下"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "原画121.830/121.872秒で連続切替を確認。"
+
+[[segments]]
+id = "1-s45"
+start = 123.791
+end = 126.377
+speaker = "speaker_1"
+ja = "凛々子、ブドウ側の配信者と同じになっちゃったね。"
+zh = "凛凛子 你跟葡萄那边的主播一样了呢"
+
+[[segments.skip_checks]]
+code = "ja_common_punctuation"
+reason = "画面上の@逆位置の女教皇コメント1行目の読点をそのまま保持。"
+
+[[segments.skip_checks]]
+code = "ja_terminal_punctuation"
+reason = "画面上の@逆位置の女教皇コメント1行目の句点をそのまま保持。"
+
+[[segments]]
+id = "1-s46"
+start = 126.544
+end = 129.964
+speaker = "speaker_1"
+ja = "一回「救われた」って言われたら、もう間違いも直せなくなっちゃうんだ。"
+zh = "只要被人说过一次「被救赎了」\n就连错都没法改了呀"
+
+[[segments.skip_checks]]
+code = "ja_line_hard_limit"
+reason = "画面上の@逆位置の女教皇コメント2行目全文を1行のまま保持。"
+
+[[segments.skip_checks]]
+code = "ja_common_punctuation"
+reason = "画面上の@逆位置の女教皇コメント2行目の読点をそのまま保持。"
+
+[[segments.skip_checks]]
+code = "ja_terminal_punctuation"
+reason = "画面上の@逆位置の女教皇コメント2行目の句点をそのまま保持。"
+
+[[segments]]
+id = "1-s48"
+start = 130.213
+end = 131.548
+speaker = "speaker_0"
+ja = "こちら解説しますと"
+zh = "这里来解释一下"
+
+[[segments]]
+id = "1-s49"
+start = 131.548
+end = 132.424
+speaker = "speaker_0"
+ja = "以前から凛々子氏は"
+zh = "凛凛子此前常提到"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "原画131.506/131.548秒で連続切替を確認。"
+
+[[segments]]
+id = "1-s50"
+start = 132.424
+end = 136.011
+speaker = "speaker_0"
+ja = "キュウリとブドウの実験"
+zh = "黄瓜与葡萄实验"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "原画132.382/132.424秒で連続切替を確認。"
+
+[[segments]]
+id = "1-s51"
+start = 136.011
+end = 138.43
+speaker = "speaker_0"
+ja = "これはオランダの霊長類学者の研究で"
+zh = "这是荷兰灵长类学者的研究"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "原画135.969/136.011秒で連続切替を確認。"
+
+[[segments]]
+id = "1-s53"
+start = 138.43
+end = 143.268
+speaker = "speaker_0"
+ja = "あるオマキザルが研究者に石を渡すと\nご褒美にキュウリをもらって喜ぶ"
+zh = "一只卷尾猴把石头递给研究者\n得到黄瓜作为奖励会很开心"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "原画138.388/138.430秒で連続切替を確認。"
+
+[[segments]]
+id = "1-s55"
+start = 143.268
+end = 147.022
+speaker = "speaker_0"
+ja = "しかし他のサルが同じ作業で\n好物のブドウをもらっていたと知り"
+zh = "但得知其他猴子做同样的事\n却拿到了爱吃的葡萄后"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "原画143.227/143.268秒で連続切替を確認。"
+
+[[segments]]
+id = "1-s56"
+start = 147.022
+end = 150.025
+speaker = "speaker_0"
+ja = "もう一度石を持っていくが\n再びキュウリを渡される"
+zh = "它再次把石头拿过去\n结果还是只给了黄瓜"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "原画146.980/147.022秒で連続切替を確認。"
+
+[[segments]]
+id = "1-s57"
+start = 150.025
+end = 153.528
+speaker = "speaker_0"
+ja = "するとサルは怒って食べるのを\n拒否して研究者にキュウリを投げつけ"
+zh = "于是猴子气得拒绝进食\n把黄瓜朝研究者扔过去"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "原画149.983/150.025秒で連続切替を確認。"
+
+[[segments]]
+id = "1-s58"
+start = 153.528
+end = 156.906
+speaker = "speaker_0"
+ja = "檻をガタガタと揺らして不満を露わにした。"
+zh = "还把笼子摇得哐哐响 显露出不满"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "原画153.487/153.528秒で連続切替を確認。"
+
+[[segments.skip_checks]]
+code = "ja_common_punctuation"
+reason = "原画の「檻をガタガタと揺らして不満を露わにした。」の句点を保持。"
+
+[[segments.skip_checks]]
+code = "ja_terminal_punctuation"
+reason = "原画の末尾句点「露わにした。」を保持。"
+
+[[segments]]
+id = "1-s59"
+start = 156.906
+end = 160.369
+speaker = "speaker_0"
+ja = "『不平等に対する怒りや妬み』\nに関する実験"
+zh = "『面对不平等的愤怒与嫉妒』\n相关实验"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "原画156.865/156.906秒で連続切替を確認。"
+
+[[segments.skip_checks]]
+code = "ja_line_break_can_merge_soft"
+reason = "原画はこの位置で二行表示。原画の分行を保持。"
+
+[[segments.skip_checks]]
+code = "zh_line_break_can_merge_soft"
+reason = "匹配原画居中两行标题排版节奏。"
+
+[[segments]]
+id = "1-s60"
+start = 160.369
+end = 163.33
+speaker = "speaker_0"
+ja = "彼女はそんな檻で溢れる\n世界を「地獄」と呼んで"
+zh = "她把满是这种笼子的世界称为「地狱」"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "原画160.326/160.369秒で連続切替を確認。"
+
+[[segments.skip_checks]]
+code = "ja_line_break_can_merge_soft"
+reason = "原画はこの位置で二行表示。原画の分行を保持。"
+
+[[segments]]
+id = "1-s62"
+start = 163.33
+end = 165.791
+speaker = "speaker_0"
+ja = "キュウリ側に寄り添う発言をしていました"
+zh = "一直站在黄瓜阵营这边发声"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "原画163.289/163.330秒で連続切替を確認。"
+
+[[segments]]
+id = "1-s63"
+start = 165.791
+end = 167.126
+speaker = "speaker_0"
+ja = "つまりこのコメントは"
+zh = "也就是说这条评论"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "原画165.749/165.791秒で連続切替を確認。"
+
+[[segments]]
+id = "1-s64"
+start = 167.126
+end = 175.384
+speaker = "speaker_0"
+ja = "『不平等を訴えていたくせに\n羨望されるブドウ側になった途端\nその支持を失わないために自分の\n間違いすら認められなくなった』"
+zh = "『明明一直控诉着不平等 一跻身令人羡慕的葡萄阵营\n就为了不失去这份支持 连自己的错误都没法承认了』"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "原画167.084/167.126秒で連続切替を確認。"
+
+[[segments.skip_checks]]
+code = "ja_line_break_hard_limit"
+reason = "原画は中央グレー枠の4行一括表示。原画の4行構成を保持。"
+
+[[segments]]
+id = "1-s66"
+start = 175.384
+end = 177.26
+speaker = "speaker_0"
+ja = "皮肉を言っているわけですね"
+zh = "是在这样讽刺她呢"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "原画175.342/175.384秒で連続切替を確認。"
+
+[[segments]]
+id = "1-s67"
+start = 177.26
+end = 181.347
+speaker = "speaker_0"
+ja = "アンチコメントとしては\n特段過激というわけでもなさそうですよね"
+zh = "作为黑粉评论来说 似乎也算不上特别过激吧"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "原画177.219/177.260秒で連続切替を確認。"
+
+[[segments]]
+id = "1-s69"
+start = 181.347
+end = 182.724
+speaker = "speaker_0"
+ja = "問題はそう"
+zh = "问题就在于"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "原画181.306/181.347秒で連続切替を確認。"
+
+[[segments]]
+id = "1-s70"
+start = 182.724
+end = 184.851
+speaker = "speaker_0"
+ja = "「失踪前最後の配信」"
+zh = "「失踪前最后一次直播」"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "原画182.682/182.724秒で連続切替を確認。"
+
+[[segments]]
+id = "1-s72"
+start = 184.851
+end = 188.48
+speaker = "speaker_0"
+ja = "最初で最後の\"いいね\""
+zh = "最初也是最后的\"点赞\""
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "原画184.809/184.851秒で連続切替を確認。"
+
+[[segments]]
+id = "1-s73"
+start = 188.48
+end = 191.984
+speaker = "speaker_0"
+ja = "彼女は3年間の活動の中で一度も\n「いいね」を押したことがなく"
+zh = "她在3年活动期间从未点过一次「赞」"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "原画188.438/188.480秒で連続切替を確認。"
+
+[[segments]]
+id = "1-s74"
+start = 191.984
+end = 194.194
+speaker = "speaker_0"
+ja = "ただ唯一最後の配信につけられた"
+zh = "唯独在最后那场直播下"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "原画191.942/191.984秒で連続切替を確認。"
+
+[[segments]]
+id = "b003"
+start = 194.194
+end = 196.363
+speaker = "speaker_0"
+ja = "このコメントのみに「いいね」を押し"
+zh = "只给这条评论点了「赞」"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "原画194.152/194.194秒で連続切替を確認。"
+
+[[segments]]
+id = "1-s75"
+start = 196.363
+end = 198.615
+speaker = "speaker_0"
+ja = "直後に失踪"
+zh = "随即失踪"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "原画196.321/196.363秒で連続切替を確認。"
+
+[[segments]]
+id = "1-s76"
+start = 198.615
+end = 201.868
+speaker = "speaker_0"
+ja = "同アカウントの過去コメントに対しても反応はなく"
+zh = "对该账号过去的评论也毫无回应"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "原画198.573/198.615秒で連続切替を確認。"
+
+[[segments]]
+id = "1-s77"
+start = 201.868
+end = 206.164
+speaker = "speaker_0"
+ja = "意図してこのコメントにだけ\n特別な意味を持たせた"
+zh = "像是有意只给这条评论\n赋予了特殊含义"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "原画201.827/201.868秒で連続切替を確認。"
+
+[[segments]]
+id = "1-s79"
+start = 206.164
+end = 208.5
+speaker = "speaker_0"
+ja = "このコメントが失踪の引き金になった"
+zh = "这条评论成了失踪的导火索"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "原画206.122/206.164秒で連続切替を確認。"
+
+[[segments]]
+id = "b004"
+start = 208.5
+end = 209.292
+speaker = "speaker_0"
+ja = "として話題になり"
+zh = "由此引发热议"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "原画208.458/208.500秒で連続切替を確認。"
+
+[[segments]]
+id = "1-s80"
+start = 209.292
+end = 212.003
+speaker = "speaker_0"
+ja = "そのまま定着するかに思われました"
+zh = "原本以为就要就此成为定论"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "原画209.250/209.292秒で連続切替を確認。"
+
+[[segments]]
+id = "1-s81"
+start = 212.003
+end = 213.004
+speaker = "speaker_0"
+ja = "が、"
+zh = "然而"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "原画211.961/212.003秒で連続切替を確認。"
+
+[[segments.skip_checks]]
+code = "ja_common_punctuation"
+reason = "原画の赤い強調字幕「が、」の読点を保持。"
+
+[[segments.skip_checks]]
+code = "ja_terminal_punctuation"
+reason = "原画の赤い強調字幕「が、」の末尾読点を保持。"
+
+[[segments]]
+id = "1-s82"
+start = 213.004
+end = 215.924
+speaker = "speaker_0"
+ja = "ただ純粋にこの説だけに依存するにしては"
+zh = "若只是单纯依赖这一说法"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "原画212.962/213.004秒で連続切替を確認。"
+
+[[segments]]
+id = "1-s83"
+start = 215.924
+end = 216.966
+speaker = "speaker_0"
+ja = "この事件"
+zh = "这起事件"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "原画215.882/215.924秒で連続切替を確認。"
+
+[[segments]]
+id = "1-s84"
+start = 216.966
+end = 218.593
+speaker = "speaker_0"
+ja = "不可解な点が多い"
+zh = "难以解释的疑点太多"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "原画216.925/216.966秒で連続切替を確認。"
+
+[[segments]]
+id = "1-s85"
+start = 218.593
+end = 220.595
+speaker = "speaker_0"
+ja = "一つ一つご紹介していきましょう"
+zh = "那就逐一为大家介绍吧"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "原画218.551/218.593秒で連続切替を確認。"
+
+[[segments]]
+id = "1-s86"
+start = 223.765
+end = 225.892
+speaker = "speaker_0"
+ja = "不可解な点1つ目"
+zh = "第一个疑点"
+
+[[segments]]
+id = "1-s88"
+start = 225.892
+end = 228.645
+speaker = "speaker_0"
+ja = "①水曜2時〜4時の空白"
+zh = "①周三凌晨2点～4点的空白"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "原画225.850/225.892秒硬切连续切换，不插入人工留白。"
+
+[[segments]]
+id = "1-s89"
+start = 228.645
+end = 231.898
+speaker = "speaker_0"
+ja = "凛々子氏の配信時間は\n日によってバラバラだったようですが"
+zh = "凛凛子每天的直播时间似乎并不固定"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "原画228.603/228.645秒硬切连续切换，不插入人工留白。"
+
+[[segments]]
+id = "1-s90"
+start = 231.898
+end = 237.779
+speaker = "speaker_0"
+ja = "三年間で一度も\n配信の行われなかった時間帯"
+zh = "却有一个三年间从未开播的时间段"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "原画231.857/231.898秒硬切连续切换，不插入人工留白。"
+
+[[segments.skip_checks]]
+code = "ja_line_break_can_merge_soft"
+reason = "原画内嵌字幕固定为两行排版。"
+
+[[segments]]
+id = "1-s92"
+start = 237.779
+end = 240.156
+speaker = "speaker_0"
+ja = "水曜2時〜4時"
+zh = "周三2点～4点"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "原画237.737/237.779秒硬切连续切换，不插入人工留白。"
+
+[[segments]]
+id = "1-s93"
+start = 240.156
+end = 241.825
+speaker = "speaker_0"
+ja = "こちらは3年間の配信を"
+zh = "这是把三年间的直播"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "原画240.115/240.156秒硬切连续切换，不插入人工留白。"
+
+[[segments]]
+id = "c001"
+start = 241.825
+end = 244.035
+speaker = "speaker_0"
+ja = "曜日と時間別にまとめた図"
+zh = "按星期和时段整理的图表"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "原画241.783/241.825秒硬切连续切换，不插入人工留白。"
+
+[[segments]]
+id = "1-s94"
+start = 244.035
+end = 245.119
+speaker = "speaker_0"
+ja = "ご覧の通り"
+zh = "如大家所见"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "原画243.994/244.035秒硬切连续切换，不插入人工留白。"
+
+[[segments]]
+id = "c002"
+start = 245.119
+end = 248.832
+speaker = "speaker_0"
+ja = "水曜2時から4時の間だけが\n不自然に抜け落ちている"
+zh = "唯独周三凌晨2点到4点之间\n不自然地空了出来"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "原画245.078/245.119秒硬切连续切换，不插入人工留白。"
+
+[[segments]]
+id = "1-s95"
+start = 248.832
+end = 250.751
+speaker = "speaker_0"
+ja = "毎週この時間に差し掛かると"
+zh = "每周一临近这个时间"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "原画248.790/248.832秒硬切连续切换，不插入人工留白。"
+
+[[segments]]
+id = "1-s96"
+start = 250.751
+end = 254.588
+speaker = "speaker_0"
+ja = "慌てて配信が切り上げられる様子も\n目撃されています"
+zh = "还有人目击到她慌忙下播的情形"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "原画250.709/250.751秒硬切连续切换，不插入人工留白。"
+
+[[segments]]
+id = "1-s97"
+start = 254.588
+end = 258.049
+speaker = "speaker_0"
+ja = "この件に関して\n本人が触れることは一度もないことから"
+zh = "由于本人从未提起过这件事"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "原画254.546/254.588秒硬切连续切换，不插入人工留白。"
+
+[[segments]]
+id = "1-s98"
+start = 258.049
+end = 261.386
+speaker = "speaker_0"
+ja = "徹底して言及を避けている？"
+zh = "是在彻底避而不谈？"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "原画258.007/258.049秒硬切连续切换，不插入人工留白。"
+
+[[segments]]
+id = "1-s99"
+start = 261.386
+end = 263.221
+speaker = "speaker_0"
+ja = "さらに注目されるのが"
+zh = "更引人注目的是"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "原画261.344/261.386秒硬切连续切换，不插入人工留白。"
+
+[[segments]]
+id = "1-s100"
+start = 263.221
+end = 266.308
+speaker = "speaker_0"
+ja = "アカウント削除の時間"
+zh = "注销账号的时间"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "原画263.179/263.221秒硬切连续切换，不插入人工留白。"
+
+[[segments]]
+id = "1-s101"
+start = 266.308
+end = 268.268
+speaker = "speaker_0"
+ja = "水曜02:01"
+zh = "周三02:01"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "原画266.266/266.308秒硬切连续切换，不插入人工留白。"
+
+[[segments]]
+id = "1-s102"
+start = 268.268
+end = 271.313
+speaker = "speaker_0"
+ja = "偶然にしては出来過ぎですよね"
+zh = "说是巧合也未免太巧了吧"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "原画268.227/268.268秒硬切连续切换，不插入人工留白。"
+
+[[segments]]
+id = "1-s103"
+start = 271.313
+end = 274.817
+speaker = "speaker_0"
+ja = "一週間に一度\n2時間という固定の空白時間"
+zh = "每周一次 固定两小时的空白时间"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "原画271.271/271.313秒硬切连续切换，不插入人工留白。"
+
+[[segments.skip_checks]]
+code = "ja_line_break_can_merge_soft"
+reason = "原画内嵌字幕固定为两行排版。"
+
+[[segments]]
+id = "1-s104"
+start = 274.817
+end = 277.069
+speaker = "speaker_0"
+ja = "そしてそのタイミングで一斉削除"
+zh = "而且就在那个时间点一齐注销"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "原画274.775/274.817秒硬切连续切换，不插入人工留白。"
+
+[[segments]]
+id = "1-s105"
+start = 277.069
+end = 280.071
+speaker = "speaker_0"
+ja = "一体何が行われていたのか"
+zh = "究竟在进行着什么"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "原画277.027/277.069秒硬切连续切换，不插入人工留白。"
+
+[[segments]]
+id = "1-s106"
+start = 283.95
+end = 286.161
+speaker = "speaker_0"
+ja = "不可解な点二つ目"
+zh = "第二个疑点"
+
+[[segments]]
+id = "1-s107"
+start = 286.161
+end = 288.705
+speaker = "speaker_0"
+ja = "②消えていく痕跡"
+zh = "②不断消失的痕迹"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "原画286.119/286.161秒硬切连续切换，不插入人工留白。"
+
+[[segments]]
+id = "1-s109"
+start = 288.705
+end = 289.956
+speaker = "speaker_0"
+ja = "少しずつ収集してきた"
+zh = "一点点搜集起来的"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "原画288.664/288.705秒硬切连续切换，不插入人工留白。"
+
+[[segments]]
+id = "c003"
+start = 289.956
+end = 292.501
+speaker = "speaker_0"
+ja = "牧瀬凛々子に関する資料や情報"
+zh = "关于牧濑凛凛子的资料和信息"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "原画289.915/289.956秒硬切连续切换，不插入人工留白。"
+
+[[segments]]
+id = "1-s110"
+start = 292.501
+end = 295.587
+speaker = "speaker_0"
+ja = "一斉に削除"
+zh = "被一齐删除"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "原画292.459/292.501秒硬切连续切换，不插入人工留白。"
+
+[[segments]]
+id = "1-s111"
+start = 295.587
+end = 297.964
+speaker = "speaker_0"
+ja = "ファンサーバーで検証配信をしていた際"
+zh = "在粉丝服务器进行查证直播时"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "原画295.546/295.587秒硬切连续切换，不插入人工留白。"
+
+[[segments]]
+id = "1-s112"
+start = 297.964
+end = 299.966
+speaker = "speaker_0"
+ja = "一次資料や参考画像などが"
+zh = "一手资料和参考图片"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "原画297.923/297.964秒硬切连续切换，不插入人工留白。"
+
+[[segments]]
+id = "1-s113"
+start = 299.966
+end = 302.01
+speaker = "speaker_0"
+ja = "次々に消されていった"
+zh = "接连被删除"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "原画299.925/299.966秒硬切连续切换，不插入人工留白。"
+
+[[segments]]
+id = "1-s114"
+start = 302.01
+end = 302.677
+speaker = "speaker_0"
+ja = "さらに"
+zh = "不仅如此"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "原画301.968/302.010秒硬切连续切换，不插入人工留白。"
+
+[[segments]]
+id = "1-s115"
+start = 302.677
+end = 306.765
+speaker = "speaker_0"
+ja = "削除の範囲は証拠画像や\n情報資料だけに留まりません"
+zh = "删除的范围不止证据图片和资料"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "原画302.636/302.677秒硬切连续切换，不插入人工留白。"
+
+[[segments]]
+id = "1-s117"
+start = 306.765
+end = 309.101
+speaker = "speaker_0"
+ja = "牧瀬凛々子に関する情報発信を率いていた"
+zh = "连主导发布牧濑凛凛子信息的"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "原画306.723/306.765秒硬切连续切换，不插入人工留白。"
+
+[[segments]]
+id = "1-s118"
+start = 309.101
+end = 310.602
+speaker = "speaker_0"
+ja = "調査アカウントまでもが"
+zh = "调查账号也"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "原画309.059/309.101秒硬切连续切换，不插入人工留白。"
+
+[[segments]]
+id = "1-s120"
+start = 310.602
+end = 313.23
+speaker = "speaker_0"
+ja = "突然削除"
+zh = "突然注销"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "原画310.560/310.602秒硬切连续切换，不插入人工留白。"
+
+[[segments]]
+id = "1-s121"
+start = 313.23
+end = 315.941
+speaker = "speaker_0"
+ja = "そして彼女が残した\n最後の投稿がこちら"
+zh = "而这就是她留下的最后一条推文"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "原画313.188/313.230秒硬切连续切换，不插入人工留白。"
+
+[[segments.skip_checks]]
+code = "ja_line_break_can_merge_soft"
+reason = "原画内嵌字幕固定为两行排版。"
+
+[[segments]]
+id = "1-s122"
+start = 316.46
+end = 319.56
+speaker = "speaker_1"
+ja = "牧瀬凛々子さんの失踪から、今日で四十九日になります。"
+zh = "距离牧濑凛凛子小姐失踪，今天正好满四十九天。"
+
+[[segments.skip_checks]]
+code = "ja_common_punctuation"
+reason = "原画推文卡片原文含顿号与句号，按画面原文保留。"
+
+[[segments.skip_checks]]
+code = "ja_terminal_punctuation"
+reason = "原画推文卡片原文第一句带句号，按画面原文保留。"
+
+[[segments.skip_checks]]
+code = "zh_common_punctuation"
+reason = "原画全屏推文卡片正文保留逗号与句号，还原书面推文语感。"
+
+[[segments.skip_checks]]
+code = "zh_terminal_punctuation"
+reason = "原画推文卡片第一句带句号、第二句刻意无结尾标点，中文保留句号以维持反差。"
+
+[[segments]]
+id = "1-s123"
+start = 319.82
+end = 322.8
+speaker = "speaker_1"
+ja = "そろそろ、区切りをつけて、本当のことに向き合いませんか"
+zh = "差不多，也该做个了断，要不要直面真相呢"
+
+[[segments.skip_checks]]
+code = "ja_common_punctuation"
+reason = "原画推文卡片原文含顿号，按画面原文保留。"
+
+[[segments.skip_checks]]
+code = "zh_common_punctuation"
+reason = "原画全屏推文卡片正文三段停顿带顿号，中文保留逗号还原书面推文节奏，并保留无结尾标点的诡异感。"
+
+[[segments]]
+id = "1-s124"
+start = 322.989
+end = 324.282
+speaker = "speaker_0"
+ja = "これまでこのアカウントは"
+zh = "此前这个账号"
+
+[[segments]]
+id = "1-s125"
+start = 324.282
+end = 327.66
+speaker = "speaker_0"
+ja = "あくまで中立的な立ち位置"
+zh = "始终保持中立立场"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "原画324.240/324.282秒硬切连续切换，不插入人工留白。"
+
+[[segments]]
+id = "1-s126"
+start = 327.66
+end = 329.454
+speaker = "speaker_0"
+ja = "しかし最後のこの投稿"
+zh = "但最后这条推文"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "原画327.619/327.660秒硬切连续切换，不插入人工留白。"
+
+[[segments]]
+id = "1-s127"
+start = 329.454
+end = 332.123
+speaker = "speaker_0"
+ja = "『本当のことに向き合いませんか』"
+zh = "『要不要直面真相呢』"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "原画329.412/329.454秒硬切连续切换，不插入人工留白。"
+
+[[segments]]
+id = "c004"
+start = 332.123
+end = 333.834
+speaker = "speaker_0"
+ja = "本当のこととは"
+zh = "所谓真相究竟是什么"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "原画332.082/332.123秒硬切为白底推文特写镜头（无底部内嵌字幕，对应口播）。"
+
+[[segments]]
+id = "1-s128"
+start = 333.834
+end = 335.794
+speaker = "speaker_0"
+ja = "四十九日と添えていることから"
+zh = "由于特意提到了四十九天"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "原画333.792/333.834秒由白底推文特写硬切至此字幕，不插入人工留白。"
+
+[[segments]]
+id = "1-s129"
+start = 335.794
+end = 337.755
+speaker = "speaker_0"
+ja = "一見死亡説を指しているようですが"
+zh = "乍一看似乎是在指死亡说"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "原画335.753/335.794秒硬切连续切换，不插入人工留白。"
+
+[[segments]]
+id = "1-s130"
+start = 337.755
+end = 340.757
+speaker = "speaker_0"
+ja = "これまでの傾向から見ても\nかなり主観的な文章であり"
+zh = "但从以往的风格来看 措辞相当主观"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "原画337.713/337.755秒硬切连续切换，不插入人工留白。"
+
+[[segments]]
+id = "1-s131"
+start = 340.757
+end = 343.426
+speaker = "speaker_0"
+ja = "わざと明言を避けている？"
+zh = "是在故意回避明说？"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "原画340.716/340.757秒硬切连续切换，不插入人工留白。"
+
+[[segments]]
+id = "1-s132"
+start = 343.426
+end = 346.221
+speaker = "speaker_0"
+ja = "もし本当にその結論に至っただけだとして"
+zh = "就算真的只是得出了那个结论"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "原画343.385/343.426秒硬切连续切换，不插入人工留白。"
+
+[[segments]]
+id = "1-s133"
+start = 346.221
+end = 349.85
+speaker = "speaker_0"
+ja = "アカウントを削除する必要は？"
+zh = "又有必要注销账号吗？"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "原画346.179/346.221秒硬切连续切换，不插入人工留白。"
+
+[[segments]]
+id = "1-s134"
+start = 349.85
+end = 351.601
+speaker = "speaker_0"
+ja = "そう、消したのではなく"
+zh = "没错 不是主动注销的"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "原画349.808/349.850秒硬切连续切换，不插入人工留白。"
+
+[[segments.skip_checks]]
+code = "ja_common_punctuation"
+reason = "原画内嵌字幕原文「そう、消したのではなく」保留顿号。"
+
+[[segments]]
+id = "1-s135"
+start = 351.601
+end = 353.019
+speaker = "speaker_0"
+ja = "『消された』"
+zh = "『被抹除了』"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "原画351.560/351.601秒硬切连续切换，不插入人工留白。"
+
+[[segments]]
+id = "c005"
+start = 353.019
+end = 355.605
+speaker = "speaker_0"
+ja = "『消さざるを得なかった』"
+zh = "『不得不注销』"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "原画352.977/353.019秒硬切连续切换，不插入人工留白。"
+
+[[segments]]
+id = "1-s136"
+start = 355.605
+end = 357.857
+speaker = "speaker_0"
+ja = "彼女が最後に置いていった違和感"
+zh = "她最后留下的违和感"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "原画355.563/355.605秒硬切连续切换，不插入人工留白。"
+
+[[segments]]
+id = "1-s137"
+start = 357.857
+end = 359.192
+speaker = "speaker_0"
+ja = "言いたくても言えなかった"
+zh = "想说却无法说出口的"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "原画357.816/357.857秒硬切连续切换，不插入人工留白。"
+
+[[segments]]
+id = "1-s138"
+start = 359.192
+end = 364.072
+speaker = "speaker_0"
+ja = "『本当のこと』が指し示すもの"
+zh = "『真相』所指向的究竟是什么"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "原画359.150/359.192秒硬切连续切换，不插入人工留白。"
+
+[[segments]]
+id = "1-s139"
+start = 367.2
+end = 369.202
+speaker = "speaker_0"
+ja = "不可解な点三つ目"
+zh = "第三个疑点"
+
+[[segments]]
+id = "1-s140"
+start = 369.202
+end = 372.289
+speaker = "speaker_0"
+ja = "③『牧瀬凛々子という住人はいません』"
+zh = "③『没有名为牧濑凛凛子的住户』"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "原画369.160/369.202秒の連続切替。"
+
+[[segments]]
+id = "1-s141"
+start = 372.289
+end = 374.291
+speaker = "speaker_0"
+ja = "凛々子氏が住んでいたとされるマンションが"
+zh = "据说凛凛子曾住过的公寓"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "原画372.247/372.289秒の連続切替。"
+
+[[segments]]
+id = "1-s142"
+start = 374.291
+end = 375.959
+speaker = "speaker_0"
+ja = "すでに特定されているんですが"
+zh = "其实早就被扒出来了"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "原画374.249/374.291秒の連続切替。"
+
+[[segments]]
+id = "1-s143"
+start = 375.959
+end = 376.668
+speaker = "speaker_0"
+ja = "いや～"
+zh = "哎呀～"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "原画375.918/375.959秒の連続切替。"
+
+[[segments]]
+id = "d001"
+start = 376.668
+end = 378.336
+speaker = "speaker_0"
+ja = "特定やめてね～"
+zh = "大家别开盒哦～"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "原画376.627/376.668秒の連続切替。"
+
+[[segments]]
+id = "d002"
+start = 378.336
+end = 378.795
+speaker = "speaker_0"
+ja = "ということで"
+zh = "总之"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "原画378.295/378.336秒の連続切替。"
+
+[[segments]]
+id = "1-s144"
+start = 378.795
+end = 382.507
+speaker = "speaker_0"
+ja = "リスナーが実際に行った\n映像を送ってくれました"
+zh = "有观众发来了实地探访的视频"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "原画378.753/378.795秒の連続切替。"
+
+[[segments]]
+id = "1-s145"
+start = 384.551
+end = 389.389
+speaker = "speaker_2"
+ja = "えー凛々子のマンションに向かってまーす"
+zh = "呃 现在正往凛凛子的公寓走"
+
+[[segments]]
+id = "1-s147"
+start = 389.389
+end = 391.933
+speaker = "speaker_2"
+ja = "黒猫いました"
+zh = "看到黑猫了"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "原画389.347/389.389秒の連続切替。"
+
+[[segments]]
+id = "1-s149"
+start = 391.933
+end = 394.936
+speaker = "speaker_2"
+ja = "不吉ですね"
+zh = "真不吉利啊"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "原画391.892/391.933秒の連続切替。"
+
+[[segments]]
+id = "1-s150"
+start = 394.936
+end = 396.438
+speaker = "speaker_2"
+ja = "情報によると"
+zh = "根据情报"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "原画394.895/394.936秒の連続切替。"
+
+[[segments]]
+id = "d003"
+start = 396.438
+end = 398.148
+speaker = "speaker_2"
+ja = "この辺なんですけどね"
+zh = "应该就在这附近来着"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "原画396.396/396.438秒の連続切替。"
+
+[[segments]]
+id = "1-s151"
+start = 398.857
+end = 400.609
+speaker = "speaker_2"
+ja = "あったあった"
+zh = "找到了找到了"
+
+[[segments]]
+id = "1-s152"
+start = 400.609
+end = 401.777
+speaker = "speaker_2"
+ja = "あれじゃないか？"
+zh = "不就是那栋吗？"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "原画400.567/400.609秒の連続切替。"
+
+[[segments]]
+id = "1-s153"
+start = 406.406
+end = 407.199
+speaker = "speaker_3"
+ja = "なんの用ですか？"
+zh = "你有什么事？"
+
+[[segments]]
+id = "d004"
+start = 407.199
+end = 408.2
+speaker = "speaker_2"
+ja = "すみません"
+zh = "不好意思"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "原画407.157/407.199秒の連続切替。"
+
+[[segments]]
+id = "1-s154"
+start = 415.623
+end = 420.086
+speaker = "speaker_2"
+ja = "なんか管理人？の人かな"
+zh = "好像是管理员？之类的人吧"
+
+[[segments]]
+id = "1-s157"
+start = 420.086
+end = 421.671
+speaker = "speaker_2"
+ja = "60代の"
+zh = "60多岁的"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "原画420.045/420.086秒の連続切替。"
+
+[[segments]]
+id = "1-s158"
+start = 421.671
+end = 423.465
+speaker = "speaker_2"
+ja = "びっくりした"
+zh = "吓我一跳"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "原画421.629/421.671秒の連続切替。"
+
+[[segments]]
+id = "d005"
+start = 424.174
+end = 424.758
+speaker = "speaker_0"
+ja = "ということで"
+zh = "那么"
+
+[[segments]]
+id = "1-s159"
+start = 424.758
+end = 427.594
+speaker = "speaker_0"
+ja = "マンションに貼られている張り紙がこちら"
+zh = "这就是公寓里贴着的告示"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "原画424.716/424.758秒の連続切替。"
+
+[[segments]]
+id = "1-s160"
+start = 428.364
+end = 431.664
+speaker = "speaker_2"
+ja = "当マンションに、牧瀬凛々子という住人はいません。"
+zh = "本公寓没有名为牧濑凛凛子的住户"
+
+[[segments.skip_checks]]
+code = "ja_common_punctuation"
+reason = "画面の張り紙原文「当マンションに、牧瀬凛々子という住人はいません。」の読点を保持。"
+
+[[segments.skip_checks]]
+code = "ja_terminal_punctuation"
+reason = "画面の張り紙原文の句点を保持。"
+
+[[segments]]
+id = "1-s161"
+start = 432.432
+end = 434.1
+speaker = "speaker_0"
+ja = "この張り紙普通なら"
+zh = "这种告示一般只会写"
+
+[[segments]]
+id = "1-s162"
+start = 434.1
+end = 437.061
+speaker = "speaker_0"
+ja = "『関係者以外の立ち入りはご遠慮ください』"
+zh = "『非相关人员谢绝入内』"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "原画434.058/434.100秒の連続切替。"
+
+[[segments]]
+id = "1-s163"
+start = 437.061
+end = 440.315
+speaker = "speaker_0"
+ja = "『居住者への訪問はお控えください』"
+zh = "『请勿擅自拜访住户』"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "原画437.020/437.061秒の連続切替。"
+
+[[segments]]
+id = "1-s164"
+start = 440.315
+end = 442.692
+speaker = "speaker_0"
+ja = "わざわざ個人名を挙げている点"
+zh = "特意点出个人姓名这一点"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "原画440.273/440.315秒の連続切替。"
+
+[[segments]]
+id = "1-s165"
+start = 442.692
+end = 444.068
+speaker = "speaker_0"
+ja = "異質"
+zh = "反常"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "原画442.650/442.692秒の連続切替。"
+
+[[segments]]
+id = "1-s166"
+start = 444.068
+end = 448.031
+speaker = "speaker_0"
+ja = "牧瀬凛々子という人間は\nここに存在しない"
+zh = "牧濑凛凛子这个人并不存在于此"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "原画444.027/444.068秒の連続切替。"
+
+[[segments.skip_checks]]
+code = "ja_line_break_can_merge_soft"
+reason = "原画はこの位置で二行表示。原画の改行を保持。"
+
+[[segments]]
+id = "1-s167"
+start = 448.031
+end = 450.742
+speaker = "speaker_0"
+ja = "あまりにも明確な存在否定"
+zh = "再明确不过的存在否定"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "原画447.989/448.031秒の連続切替。"
+
+[[segments]]
+id = "1-s169"
+start = 450.742
+end = 454.496
+speaker = "speaker_0"
+ja = "もしこの張り紙が\n単なる迷惑行為への対策ではなく"
+zh = "如果这张告示并非单纯为了应对骚扰"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "原画450.700/450.742秒の連続切替。"
+
+[[segments]]
+id = "1-s170"
+start = 454.496
+end = 457.583
+speaker = "speaker_0"
+ja = "『牧瀬凛々子の痕跡削除』の一端"
+zh = "而是『抹除牧濑凛凛子痕迹』的一环"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "原画454.455/454.496秒の連続切替。"
+
+[[segments]]
+id = "1-s171"
+start = 457.583
+end = 461.169
+speaker = "speaker_0"
+ja = "『存在否定自体』が目的"
+zh = "以『否定存在本身』为目的"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "原画457.541/457.583秒の連続切替。"
+
+[[segments]]
+id = "1-s172"
+start = 461.169
+end = 465.34
+speaker = "speaker_0"
+ja = "居住記録そのものを\n否定する必要があったのかもしれません"
+zh = "或许就有必要否定居住记录本身"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "原画461.127/461.169秒の連続切替。"
+
+[[segments]]
+id = "1-s173"
+start = 465.34
+end = 468.093
+speaker = "speaker_0"
+ja = "リスナーが接触した謎の人物"
+zh = "与观众接触的神秘人物"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "原画465.299/465.340秒の連続切替。"
+
+[[segments]]
+id = "1-s174"
+start = 468.093
+end = 470.428
+speaker = "speaker_0"
+ja = "まるで測ったようなタイミング"
+zh = "仿佛算准了一般的时机"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "原画468.051/468.093秒の連続切替。"
+
+[[segments]]
+id = "1-s175"
+start = 470.428
+end = 474.557
+speaker = "speaker_0"
+ja = "本当に管理人だったのか？"
+zh = "他真的是管理员吗？"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "原画470.387/470.428秒の連続切替。"
+
+[[segments]]
+id = "1-s176"
+start = 479.646
+end = 481.773
+speaker = "speaker_0"
+ja = "不可解な点四つ目"
+zh = "第四个疑点"
+
+[[segments]]
+id = "1-s177"
+start = 481.773
+end = 483.859
+speaker = "speaker_0"
+ja = "④攪乱者の出現"
+zh = "④搅局者的出现"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "原画481.731/481.773秒で連続切替を確認。人工的な空白を挿入しない。"
+
+[[segments]]
+id = "1-s178"
+start = 483.859
+end = 486.236
+speaker = "speaker_0"
+ja = "有志グループの筆頭が消えた後"
+zh = "志愿调查组的领头人消失后"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "原画483.817/483.859秒で連続切替を確認。"
+
+[[segments]]
+id = "e001"
+start = 486.236
+end = 489.448
+speaker = "speaker_0"
+ja = "凛々子の同級生や親族を騙った釣り動画"
+zh = "冒充凛凛子同学或亲属的钓鱼视频"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "原画486.194/486.236秒で連続切替を確認。"
+
+[[segments]]
+id = "1-s179"
+start = 489.448
+end = 491.908
+speaker = "speaker_0"
+ja = "インプレッション目的の荒らしが増え初めます"
+zh = "以及为了蹭流量的捣乱分子越来越多"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "原画489.406/489.448秒で連続切替を確認。原画表記「増え初めます」を保持。"
+
+[[segments]]
+id = "1-s180"
+start = 492.15
+end = 496.9
+speaker = "speaker_0"
+ja = "「凛々子の配信で使われていた文章を\n書いていたのは俺です」という人物まで現れ"
+zh = "甚至还有人跳出来声称\n「凛凛子直播用的文案是我写的」"
+
+[[segments]]
+id = "1-s181"
+start = 497.064
+end = 499.45
+speaker = "speaker_0"
+ja = "一時ネットはお祭り騒ぎになりました"
+zh = "一时间网上掀起了吃瓜狂欢"
+
+[[segments]]
+id = "1-s182"
+start = 499.804
+end = 501.85
+speaker = "speaker_0"
+ja = "「自分の記事が全部パクられた」と"
+zh = "嚷嚷着「我的文章全被抄了」"
+
+[[segments]]
+id = "1-s183"
+start = 502.004
+end = 505.52
+speaker = "speaker_0"
+ja = "大暴れする配信は まあ有名というか伝説ですよね"
+zh = "大闹一场的直播 简直有名到堪称传说"
+
+[[segments]]
+id = "1-s184"
+start = 505.672
+end = 507.382
+speaker = "speaker_0"
+ja = "しかしこの一連の流れ"
+zh = "然而这一连串动向"
+
+[[segments]]
+id = "1-s185"
+start = 507.382
+end = 510.051
+speaker = "speaker_0"
+ja = "凛々子氏の情報や痕跡を消し去ると同時に"
+zh = "在抹去凛凛子信息与痕迹的同时"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "原画507.340/507.382秒で連続切替を確認。"
+
+[[segments]]
+id = "1-s186"
+start = 510.051
+end = 512.011
+speaker = "speaker_0"
+ja = "偽情報を大量に流す"
+zh = "大量散布虚假信息"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "原画510.010/510.051秒で連続切替を確認。"
+
+[[segments]]
+id = "e002"
+start = 512.011
+end = 514.889
+speaker = "speaker_0"
+ja = "攪乱工作"
+zh = "搅局行动"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "原画511.969/512.011秒で連続切替を確認。"
+
+[[segments]]
+id = "1-s187"
+start = 514.889
+end = 516.891
+speaker = "speaker_0"
+ja = "さてここまでの情報で実は"
+zh = "那么目前为止的信息里其实"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "原画514.847/514.889秒で連続切替を確認。"
+
+[[segments]]
+id = "1-s188"
+start = 516.891
+end = 519.602
+speaker = "speaker_0"
+ja = "共通している点"
+zh = "有一个共通点"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "原画516.849/516.891秒で連続切替を確認。"
+
+[[segments]]
+id = "1-s189"
+start = 519.602
+end = 523.314
+speaker = "speaker_0"
+ja = "失踪の原因とされるアンチコメントの投稿者"
+zh = "被视为失踪原因的黑粉评论发布者"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "原画519.560/519.602秒で連続切替を確認。"
+
+[[segments]]
+id = "1-s190"
+start = 523.314
+end = 525.4
+speaker = "speaker_0"
+ja = "『逆位置の女教皇』"
+zh = "『逆位女教皇』"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "原画523.272/523.314秒で連続切替を確認。"
+
+[[segments]]
+id = "1-s192"
+start = 525.4
+end = 526.943
+speaker = "speaker_0"
+ja = "失踪後ファンサーバーに"
+zh = "失踪后 粉丝服务器里"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "原画525.358/525.400秒で連続切替を確認。"
+
+[[segments]]
+id = "1-s194"
+start = 526.943
+end = 530.53
+speaker = "speaker_0"
+ja = "『逆位置の女教皇』が途中加入"
+zh = "『逆位女教皇』中途加了进来"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "原画526.902/526.943秒で連続切替を確認。"
+
+[[segments]]
+id = "1-s195"
+start = 530.53
+end = 532.907
+speaker = "speaker_0"
+ja = "サーバー内の画像証拠の隠滅"
+zh = "销毁服务器里的图片证据"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "原画530.488/530.530秒で連続切替を確認。"
+
+[[segments]]
+id = "e003"
+start = 532.907
+end = 534.867
+speaker = "speaker_0"
+ja = "リーダー格「さおりんご」への干渉"
+zh = "干涉核心人物「沙织苹果」"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "原画532.865/532.907秒で連続切替を確認。"
+
+[[segments]]
+id = "e004"
+start = 534.867
+end = 536.036
+speaker = "speaker_0"
+ja = "容易だった"
+zh = "都轻而易举"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "原画534.826/534.867秒で連続切替を確認。"
+
+[[segments]]
+id = "1-s196"
+start = 536.036
+end = 537.955
+speaker = "speaker_0"
+ja = "そしてマンションの監視カメラには"
+zh = "而且公寓的监控摄像头拍到"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "原画535.993/536.036秒で連続切替を確認。"
+
+[[segments]]
+id = "1-s197"
+start = 537.955
+end = 540.29
+speaker = "speaker_0"
+ja = "失踪直後建物の周りをウロつく"
+zh = "失踪后随即在楼外徘徊的"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "原画537.913/537.955秒で連続切替を確認。"
+
+[[segments]]
+id = "1-s198"
+start = 540.29
+end = 542.543
+speaker = "speaker_0"
+ja = "怪しげな人物"
+zh = "可疑人物"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "原画540.249/540.290秒で連続切替を確認。"
+
+[[segments]]
+id = "1-s199"
+start = 542.543
+end = 546.713
+speaker = "speaker_0"
+ja = "これが『逆位置の女教皇』と\n噂される写真と酷似"
+zh = "这与网传『逆位女教皇』的照片酷似"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "原画542.501/542.543秒で連続切替を確認。"
+
+[[segments.skip_checks]]
+code = "ja_line_break_can_merge_soft"
+reason = "原画はこの位置で二行表示。原画の分行を保持。"
+
+[[segments]]
+id = "1-s200"
+start = 546.713
+end = 548.798
+speaker = "speaker_0"
+ja = "さらに攪乱者『カイザー森木』も"
+zh = "此外搅局者『凯撒森木』也"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "原画546.671/546.713秒で連続切替を確認。"
+
+[[segments]]
+id = "1-s201"
+start = 548.798
+end = 551.634
+speaker = "speaker_0"
+ja = "最後に『逆位置の女教皇』\nについて触れており"
+zh = "在最后提到了『逆位女教皇』"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "原画548.757/548.798秒で連続切替を確認。"
+
+[[segments.skip_checks]]
+code = "ja_line_break_can_merge_soft"
+reason = "原画はこの位置で二行表示。原画の分行を保持。"
+
+[[segments]]
+id = "1-s202"
+start = 551.634
+end = 555.722
+speaker = "speaker_0"
+ja = "自身も彼の配信へ姿を現した"
+zh = "本人也曾现身他的直播间"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "原画551.593/551.634秒で連続切替を確認。"
+
+[[segments]]
+id = "1-s203"
+start = 555.722
+end = 558.558
+speaker = "speaker_0"
+ja = "タロットカード『逆位置の女教皇』"
+zh = "塔罗牌『逆位女教皇』"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "原画555.680/555.722秒で連続切替を確認。"
+
+[[segments]]
+id = "1-s206"
+start = 558.558
+end = 560.31
+speaker = "speaker_0"
+ja = "そのカードの示す意味"
+zh = "这张牌所代表的含义"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "原画558.516/558.558秒で連続切替を確認。"
+
+[[segments]]
+id = "1-s207"
+start = 560.31
+end = 563.23
+speaker = "speaker_0"
+ja = "秘匿 欺瞞 閉ざされた直感"
+zh = "隐秘 欺瞒 封闭的直觉"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "原画560.268/560.310秒で連続切替を確認。"
+
+[[segments]]
+id = "1-s211"
+start = 563.23
+end = 564.106
+speaker = "speaker_0"
+ja = "この事件においての"
+zh = "在这起事件中的"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "原画563.188/563.230秒で連続切替を確認。"
+
+[[segments]]
+id = "e005"
+start = 564.106
+end = 565.774
+speaker = "speaker_0"
+ja = "『秘匿』"
+zh = "『隐秘』"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "原画564.064/564.106秒で連続切替を確認。"
+
+[[segments]]
+id = "1-s212"
+start = 565.774
+end = 569.027
+speaker = "speaker_0"
+ja = "そして『救い』とは"
+zh = "以及『救赎』究竟是什么"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "原画565.732/565.774秒で連続切替を確認。"
+
+[[segments]]
+id = "1-s213"
+start = 571.988
+end = 575.075
+speaker = "speaker_0"
+ja = "さてここまでの考察は\n決定的な証拠もなく"
+zh = "不过以上的推测都缺乏决定性证据"
+
+[[segments.skip_checks]]
+code = "ja_line_break_can_merge_soft"
+reason = "原画はこの位置で二行表示。原画の分行を保持。"
+
+[[segments]]
+id = "e006"
+start = 575.075
+end = 576.993
+speaker = "speaker_0"
+ja = "未だ真実は謎のまま"
+zh = "真相至今依然成谜"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "原画575.033/575.075秒で連続切替を確認。"
+
+[[segments]]
+id = "1-s214"
+start = 576.993
+end = 578.787
+speaker = "speaker_0"
+ja = "ただの憶測に過ぎません"
+zh = "终究只是臆测罢了"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "原画576.952/576.993秒で連続切替を確認。"
+
+[[segments]]
+id = "1-s215"
+start = 578.787
+end = 580.538
+speaker = "speaker_0"
+ja = "では一体なぜわざわざ"
+zh = "那么究竟为什么要特意"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "原画578.745/578.787秒で連続切替を確認。"
+
+[[segments]]
+id = "1-s216"
+start = 580.538
+end = 583.708
+speaker = "speaker_0"
+ja = "不明瞭な失踪事件を取り上げた？"
+zh = "提起这起悬而未决的失踪事件？"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "原画580.497/580.538秒で連続切替を確認。原画は583.708秒で次字幕へ切替（本バッチ上限583.5秒で仮止め）。"
+
+[[segments]]
+id = "1-s217"
+start = 583.708
+end = 585.001
+speaker = "speaker_0"
+ja = "そう"
+zh = "没错"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "原画583.666/583.708秒の連続切替。"
+
+[[segments]]
+id = "1-s218"
+start = 585.001
+end = 587.587
+speaker = "speaker_0"
+ja = "事態が大きく動いた"
+zh = "事态有了重大进展"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "原画584.959/585.001秒の連続切替。"
+
+[[segments]]
+id = "f001"
+start = 587.587
+end = 588.338
+speaker = "speaker_0"
+ja = "それが"
+zh = "那就是"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "原画587.545/587.587秒の連続切替。"
+
+[[segments]]
+id = "1-s219"
+start = 588.338
+end = 590.423
+speaker = "speaker_0"
+ja = "書籍の発表"
+zh = "新书发布"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "原画588.296/588.338秒の連続切替。"
+
+[[segments]]
+id = "1-s220"
+start = 590.423
+end = 591.132
+speaker = "speaker_0"
+ja = "タイトル"
+zh = "书名为"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "原画590.381/590.423秒の連続切替。"
+
+[[segments]]
+id = "1-s221"
+start = 591.132
+end = 594.385
+speaker = "speaker_0"
+ja = "『そうして牧瀬凛々子はアカウントを消した』"
+zh = "『于是牧濑凛凛子注销了账号』"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "原画591.090/591.132秒の連続切替。"
+
+[[segments]]
+id = "1-s222"
+start = 594.385
+end = 600.225
+speaker = "speaker_0"
+ja = "彼女の行方と失踪の真実を綴った書籍"
+zh = "一本记述她行踪与失踪真相的书"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "原画594.344/594.385秒の連続切替。"
+
+[[segments]]
+id = "1-s224"
+start = 600.225
+end = 602.519
+speaker = "speaker_0"
+ja = "『弱キャラ友崎くん』などで知られる人気作家"
+zh = "以『弱角友崎同学』等作品闻名的人气作家"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "原画600.182/600.225秒の連続切替。"
+
+[[segments]]
+id = "1-s225"
+start = 602.519
+end = 605.605
+speaker = "speaker_0"
+ja = "屋久ユウキ先生による「初文芸小説」"
+zh = "屋久悠树老师的「首部文艺小说」"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "原画602.477/602.519秒の連続切替。"
+
+[[segments]]
+id = "1-s226"
+start = 605.605
+end = 607.774
+speaker = "speaker_0"
+ja = "そして発行元『SB文庫』"
+zh = "而发行方『SB文库』"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "原画605.564/605.605秒の連続切替。"
+
+[[segments]]
+id = "1-s227"
+start = 607.774
+end = 609.109
+speaker = "speaker_0"
+ja = "聞き馴染みがない？"
+zh = "听着很陌生？"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "原画607.732/607.774秒の連続切替。"
+
+[[segments]]
+id = "f002"
+start = 609.109
+end = 609.818
+speaker = "speaker_0"
+ja = "そう"
+zh = "没错"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "原画609.067/609.109秒の連続切替。"
+
+[[segments]]
+id = "1-s228"
+start = 609.818
+end = 611.319
+speaker = "speaker_0"
+ja = "何故ならこのレーベル"
+zh = "因为这个书系"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "原画609.776/609.818秒の連続切替。"
+
+[[segments]]
+id = "f003"
+start = 611.319
+end = 612.987
+speaker = "speaker_0"
+ja = "今月創刊"
+zh = "本月创刊"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "原画611.277/611.319秒の連続切替。"
+
+[[segments]]
+id = "1-s229"
+start = 612.987
+end = 615.532
+speaker = "speaker_0"
+ja = "創刊号として発売される"
+zh = "本书将作为创刊号发售"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "原画612.946/612.987秒の連続切替。"
+
+[[segments]]
+id = "1-s230"
+start = 615.532
+end = 617.408
+speaker = "speaker_0"
+ja = "さらに装画を担当しているのは"
+zh = "而且负责封面插画的是"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "原画615.490/615.532秒の連続切替。"
+
+[[segments]]
+id = "f004"
+start = 617.408
+end = 619.577
+speaker = "speaker_0"
+ja = "新人Vtuber「してはる」"
+zh = "新人Vtuber「してはる」"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "原画617.367/617.408秒の連続切替。"
+
+[[segments]]
+id = "1-s231"
+start = 619.577
+end = 625.292
+speaker = "speaker_0"
+ja = "新レーベルの創刊号で\n作家の初文芸小説で\n装画はVtuberの初仕事"
+zh = "新书系的创刊号\n作家的首部文艺小说\n封面插画是Vtuber的首份工作"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "原画619.535/619.577秒の連続切替。"
+
+[[segments.skip_checks]]
+code = "ja_line_break_hard_limit"
+reason = "原画で3行同時表示の強調テロップのため改行構造を保持。"
+
+[[segments.skip_checks]]
+code = "zh_line_break_hard_limit"
+reason = "对齐原画3行居中强调卡片结构，保留3行分行。"
+
+[[segments]]
+id = "1-s235"
+start = 625.292
+end = 627.252
+speaker = "speaker_0"
+ja = "何かがおかしい"
+zh = "有什么不对劲"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "原画625.250/625.292秒の連続切替。"
+
+[[segments]]
+id = "1-s236"
+start = 627.252
+end = 629.546
+speaker = "speaker_0"
+ja = "あまりにも『初』が多すぎる"
+zh = "『首次』实在太多了"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "原画627.210/627.252秒の連続切替。"
+
+[[segments]]
+id = "1-s238"
+start = 629.546
+end = 632.382
+speaker = "speaker_0"
+ja = "そう 今回の彼女の失踪"
+zh = "没错 这次她的失踪"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "原画629.504/629.546秒の連続切替。"
+
+[[segments]]
+id = "1-s239"
+start = 632.382
+end = 635.51
+speaker = "speaker_0"
+ja = "計画的失踪？"
+zh = "有预谋的失踪？"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "原画632.340/632.382秒の連続切替。"
+
+[[segments]]
+id = "1-s240"
+start = 635.51
+end = 638.388
+speaker = "speaker_0"
+ja = "今回の出版に合わせて新レーベルを立ち上げ"
+zh = "配合这次出版创立新书系"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "原画635.468/635.510秒の連続切替。"
+
+[[segments]]
+id = "1-s241"
+start = 638.388
+end = 641.057
+speaker = "speaker_0"
+ja = "屋久先生を囲い込みVtuberを生み出し"
+zh = "拉拢屋久老师 打造出Vtuber"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "原画638.346/638.388秒の連続切替。"
+
+[[segments]]
+id = "f005"
+start = 641.057
+end = 642.434
+speaker = "speaker_0"
+ja = "舞台を整える"
+zh = "布置好舞台"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "原画641.016/641.057秒の連続切替。"
+
+[[segments]]
+id = "1-s242"
+start = 642.434
+end = 646.229
+speaker = "speaker_0"
+ja = "そして全ての準備を終え満を持してから失踪"
+zh = "随后一切准备就绪 便顺势失踪"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "原画642.392/642.434秒の連続切替。"
+
+[[segments]]
+id = "1-s243"
+start = 646.229
+end = 648.982
+speaker = "speaker_0"
+ja = "牧瀬凛々子という「作品」の完成"
+zh = "名为牧濑凛凛子的「作品」就此完成"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "原画646.187/646.229秒の連続切替。"
+
+[[segments]]
+id = "1-s244"
+start = 648.982
+end = 650.942
+speaker = "speaker_0"
+ja = "彼女の人生まるごと扱った"
+zh = "以她整个人生为题材的"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "原画648.940/648.982秒の連続切替。"
+
+[[segments]]
+id = "1-s245"
+start = 650.942
+end = 653.361
+speaker = "speaker_0"
+ja = "巨大なプロジェクト"
+zh = "庞大企划"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "原画650.900/650.942秒の連続切替。"
+
+[[segments]]
+id = "1-s246"
+start = 653.361
+end = 655.405
+speaker = "speaker_0"
+ja = "つまり今回の事件の黒幕は"
+zh = "也就是说这起事件的幕后黑手是"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "原画653.319/653.361秒の連続切替。"
+
+[[segments]]
+id = "f006"
+start = 655.405
+end = 657.782
+speaker = "speaker_0"
+ja = "出版社"
+zh = "出版社"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "原画655.363/655.405秒の連続切替。"
+
+[[segments]]
+id = "1-s247"
+start = 657.782
+end = 659.033
+speaker = "speaker_0"
+ja = "もし買収であれば"
+zh = "如果是收买的话"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "原画657.740/657.782秒の連続切替。"
+
+[[segments]]
+id = "f007"
+start = 659.033
+end = 661.244
+speaker = "speaker_0"
+ja = "かなりの額が交渉されたはず"
+zh = "想必谈了一笔相当可观的金额"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "原画658.992/659.033秒の連続切替。"
+
+[[segments]]
+id = "1-s248"
+start = 661.244
+end = 663.997
+speaker = "speaker_0"
+ja = "果たしてここまでして語られるものとは"
+zh = "大费周章才要讲述的究竟是什么"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "原画661.202/661.244秒の連続切替。"
+
+[[segments]]
+id = "1-s249"
+start = 663.997
+end = 666.04
+speaker = "speaker_0"
+ja = "彼女は本当に失踪したのか"
+zh = "她到底是真的失踪了"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "原画663.955/663.997秒の連続切替。"
+
+[[segments]]
+id = "1-s250"
+start = 666.04
+end = 668.876
+speaker = "speaker_0"
+ja = "失踪すること自体が目的だったのか"
+zh = "还是失踪本身就是目的"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "原画665.999/666.040秒の連続切替。"
+
+[[segments]]
+id = "1-s251"
+start = 668.876
+end = 669.836
+speaker = "speaker_0"
+ja = "そしてこの本は"
+zh = "而这本书"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "原画668.835/668.876秒の連続切替。"
+
+[[segments]]
+id = "f008"
+start = 669.836
+end = 672.63
+speaker = "speaker_0"
+ja = "事件の真相を明かすためのものなのか"
+zh = "究竟是为了揭开事件真相"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "原画669.794/669.836秒の連続切替。"
+
+[[segments]]
+id = "1-s252"
+start = 672.63
+end = 673.673
+speaker = "speaker_0"
+ja = "あるいはこれも"
+zh = "还是说它也是"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "原画672.588/672.630秒の連続切替。"
+
+[[segments]]
+id = "1-s253"
+start = 673.673
+end = 675.8
+speaker = "speaker_0"
+ja = "真相隠蔽の一角"
+zh = "掩盖真相的一环"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "原画673.631/673.673秒の連続切替。"
+
+[[segments]]
+id = "1-s254"
+start = 675.8
+end = 679.053
+speaker = "speaker_0"
+ja = "凛々子氏の痕跡を消しているのが\n別の勢力だった場合"
+zh = "如果抹除凛凛子痕迹的是另一股势力"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "原画675.758/675.800秒の連続切替。"
+
+[[segments]]
+id = "1-s255"
+start = 679.053
+end = 681.973
+speaker = "speaker_0"
+ja = "近く本書が消される可能性も否めませんので"
+zh = "也不排除本书近期会被抹除的可能"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "原画679.012/679.053秒の連続切替。"
+
+[[segments]]
+id = "1-s257"
+start = 681.973
+end = 684.934
+speaker = "speaker_0"
+ja = "手に入るうちに\n一読しておくことをおすすめします"
+zh = "建议趁还能买到赶紧先读一读"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "原画681.931/681.973秒の連続切替。"
+
+[[segments]]
+id = "1-s258"
+start = 684.934
+end = 687.687
+speaker = "speaker_0"
+ja = "そしてなんとびっくり\n試し読みが公開されています"
+zh = "而且没想到吧 试读版已经公开了"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "原画684.893/684.934秒の連続切替。"
+
+[[segments]]
+id = "1-s259"
+start = 687.687
+end = 688.646
+speaker = "speaker_0"
+ja = "200ページ"
+zh = "200页"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "原画687.645/687.687秒の連続切替。"
+
+[[segments]]
+id = "1-s260"
+start = 688.646
+end = 690.064
+speaker = "speaker_0"
+ja = "そしてさらにびっくり"
+zh = "而且更没想到的是"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "原画688.605/688.646秒の連続切替。"
+
+[[segments]]
+id = "f009"
+start = 690.064
+end = 692.233
+speaker = "speaker_0"
+ja = "してはる装画の初期ラフ案が8本"
+zh = "してはる 封面插画的初期草图有8版"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "原画690.023/690.064秒の連続切替。"
+
+[[segments]]
+id = "1-s261"
+start = 692.233
+end = 695.319
+speaker = "speaker_0"
+ja = "日の目を浴びる予定のなかった\n7本のラフ画それぞれに"
+zh = "原本无缘面世的7张草图"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "原画692.192/692.233秒の連続切替。"
+
+[[segments]]
+id = "1-s262"
+start = 695.319
+end = 698.448
+speaker = "speaker_0"
+ja = "屋久先生のSSが書き下ろされています"
+zh = "屋久老师为每张都新写了番外短篇"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "原画695.278/695.319秒の連続切替。"
+
+[[segments]]
+id = "1-s263"
+start = 698.448
+end = 701.034
+speaker = "speaker_0"
+ja = "7本のうち3本は店舗購入特典"
+zh = "7篇中有3篇是门店购书特典"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "原画698.406/698.448秒の連続切替。"
+
+[[segments]]
+id = "f010"
+start = 701.034
+end = 703.787
+speaker = "speaker_0"
+ja = "4本分はなんと無料で公開されます"
+zh = "另外4篇居然会免费公开"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "原画700.992/701.034秒の連続切替。"
+
+[[segments]]
+id = "1-s264"
+start = 703.787
+end = 704.829
+speaker = "speaker_0"
+ja = "ちなみにその後"
+zh = "顺带一提 后来"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "原画703.745/703.787秒の連続切替。"
+
+[[segments]]
+id = "f011"
+start = 704.829
+end = 707.791
+speaker = "speaker_0"
+ja = "「4案も5案も送られてくると決めかねるから困る」"
+zh = "「一口气发四五版方案来真让人拿不定主意」"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "原画704.788/704.829秒の連続切替。"
+
+[[segments]]
+id = "1-s265"
+start = 707.791
+end = 709.668
+speaker = "speaker_0"
+ja = "みたいな野良ツイートが流れてきて"
+zh = "我刷到类似这样一条路人推文"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "原画707.749/707.791秒の連続切替。"
+
+[[segments]]
+id = "f012"
+start = 709.668
+end = 711.086
+speaker = "speaker_0"
+ja = "8案送った私は"
+zh = "发了8版方案的我"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "原画709.626/709.668秒の連続切替。"
+
+[[segments]]
+id = "1-s266"
+start = 711.086
+end = 713.213
+speaker = "speaker_0"
+ja = "心臓がピャッとなりました"
+zh = "心脏吓得猛地一紧"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "原画711.044/711.086秒の連続切替。"
+
+[[segments]]
+id = "1-s267"
+start = 713.213
+end = 715.34
+speaker = "speaker_0"
+ja = "引き続き調査を進めて参りますが"
+zh = "接下来也会继续推进调查"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "原画713.171/713.213秒の連続切替。"
+
+[[segments]]
+id = "1-s268"
+start = 715.34
+end = 717.968
+speaker = "speaker_0"
+ja = "今後このチャンネルが消されることがあれば"
+zh = "但如果今后这个频道被删了"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "原画715.298/715.340秒の連続切替。"
+
+[[segments]]
+id = "1-s269"
+start = 717.968
+end = 720.387
+speaker = "speaker_0"
+ja = "その時は..."
+zh = "到时候..."
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "原画717.926/717.968秒の連続切替。"
+
+[[segments.skip_checks]]
+code = "ja_common_punctuation"
+reason = "原画表記「その時は...」のベースライン三点表記を保持。"
+
+[[segments.skip_checks]]
+code = "ja_terminal_punctuation"
+reason = "原画表記「その時は...」の末尾三点表記を保持。"
+
+[[segments.skip_checks]]
+code = "zh_common_punctuation"
+reason = "对齐原画「その時は...」的三点省略符号。"
+
+[[segments.skip_checks]]
+code = "zh_terminal_punctuation"
+reason = "对齐原画「その時は...」的末尾三点省略符号。"
+
+[[segments]]
+id = "1-s271"
+start = 720.887
+end = 722.347
+speaker = "speaker_0"
+ja = "それでは今日も"
+zh = "那么今天也"
+
+[[segments]]
+id = "1-s272"
+start = 722.347
+end = 725.183
+speaker = "speaker_0"
+ja = "各自の地獄、お疲れ様でした"
+zh = "各自的地狱，辛苦了"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "原画722.305/722.347秒の連続切替。"
+
+[[segments.skip_checks]]
+code = "ja_common_punctuation"
+reason = "原画表記「各自の地獄、お疲れ様でした」の読点を保持。"
+
+[[segments.skip_checks]]
+code = "zh_common_punctuation"
+reason = "对齐原画「各自の地獄、お疲れ様でした」的顿停逗号。"

@@ -1,0 +1,264 @@
+created_by = "z1a4c9"
+start = 0
+end = 103
+summary = "0-103s 首轮中文字幕翻译（1-s1 至 1-s36，共 51 条）：严格遵循开场固定译法、开场横滚跑马灯自然扩写、术语表与原画符号/分行对齐。"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s1"
+zh = "汪上好"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s2"
+zh = "都市传说什么的我根本不信也觉得那全都是编出来的故事这不是理所当然的嘛嘴上这么说着其实心里还是有那么一点点相信的"
+skip_checks = [
+  { code = "subtitle_gap_too_short", reason = "原画1.293/1.335秒で横スクロール開始（連続切替）。" },
+  { code = "ja_line_hard_limit", reason = "原画の一続きの巨大横スクロール字幕全文。静的字幕の字数上限で分割しない。" },
+  { code = "zh_line_hard_limit", reason = "开场巨大横滚跑马灯整句，按原画一口气说完的横滚节奏适度扩写，不按静态字数上限拆分。" },
+]
+
+[[operations]]
+op = "edit"
+segment_id = "1-s3"
+zh = "大家——"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s4"
+zh = "都在干嘛哈噜～"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s5"
+zh = "大家好 我是时事解说·都市传说系Vtuber"
+
+[[operations]]
+op = "edit"
+segment_id = "a001"
+zh = "名叫してはる"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s6"
+zh = "我太不擅长和人联系 收到消息时基本"
+
+[[operations]]
+op = "edit"
+segment_id = "a002"
+zh = "还活着吗？"
+
+[[operations]]
+op = "edit"
+segment_id = "a003"
+zh = "都以这句开头 所以"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s7"
+zh = "就算死了 轻轻松松半年没人发现吧"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s8"
+zh = "孤独死吗？"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s9"
+zh = "那么这次要解说的是"
+
+[[operations]]
+op = "edit"
+segment_id = "a004"
+zh = "围绕就这样忽然消失的"
+
+[[operations]]
+op = "edit"
+segment_id = "a005"
+zh = "一位创作者展开的事件"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s10"
+zh = "谜团重重的"
+
+[[operations]]
+op = "edit"
+segment_id = "a006"
+zh = "『知名主播失踪事件』"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s11"
+zh = "大家听说过吗"
+
+[[operations]]
+op = "edit"
+segment_id = "a007"
+zh = "牧濑凛凛子"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s12"
+zh = "我是通过这件事"
+
+[[operations]]
+op = "edit"
+segment_id = "a008"
+zh = "才第一次知道她的"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s13"
+zh = "以开场问候"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s14"
+zh = "「各自的地狱辛苦了」"
+
+[[operations]]
+op = "edit"
+segment_id = "a009"
+zh = "而为人熟知"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s15"
+zh = "订阅约17万人"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s16"
+zh = "活动时间约3年"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s17"
+zh = "夜间杂谈直播·烦恼咨询"
+
+[[operations]]
+op = "edit"
+segment_id = "a010"
+zh = "再普通不过的主播"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s18"
+zh = "然而某天夜里"
+
+[[operations]]
+op = "edit"
+segment_id = "a011"
+zh = "突然毫无征兆地"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s19"
+zh = "将YouTube·X·Instagram所有账号"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s20"
+zh = "删除"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s21"
+zh = "甚至安危不明"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s22"
+zh = "而且这件事"
+
+[[operations]]
+op = "edit"
+segment_id = "a012"
+zh = "并非单纯的失踪事件"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s23"
+zh = "越是追查 越会浮现出"
+
+[[operations]]
+op = "edit"
+segment_id = "a013"
+zh = "一个个"
+
+[[operations]]
+op = "edit"
+segment_id = "a014"
+zh = "难以解释的谜团"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s24"
+zh = "周三深夜的空白"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s25"
+zh = "逐渐消失的痕迹"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s26"
+zh = "不自然的公寓告示"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s27"
+zh = "大家都知道的"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s28"
+zh = "某大型都市传说频道 谈及这起事件后"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s29"
+zh = "整条视频被删除"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s31"
+zh = "仿佛是在警告「别再追查下去了」"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s32"
+zh = "所以说"
+
+[[operations]]
+op = "edit"
+segment_id = "a015"
+zh = "这次在梳理时间线的同时"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s33"
+zh = "也会讲讲为何现在要谈及此事"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s34"
+zh = "做好被删的觉悟"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s35"
+zh = "趁视频还没被删 订阅频道并开启通知"
+
+[[operations]]
+op = "edit"
+segment_id = "a016"
+zh = "建议各位这样继续观看"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s36"
+zh = "那么我们开始吧"

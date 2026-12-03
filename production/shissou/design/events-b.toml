@@ -1,0 +1,1196 @@
+# 1920×1080；原字框为源画坐标，译文锚点按 libass 可见墨迹校准。
+
+[[events]]
+id = "1-s37"
+ink_mask_track = "design/stencils/signal-1-s37.toml"
+font_role = "fracture_sc"
+fontsize = 318
+x = 960
+y = 1028
+align = 2
+outline = 8.6
+shadow = 0
+source_style = "白色破损明朝与柔黑影，随原片的信号干扰逐帧错位、分色并跳出局部横带。"
+source_boxes = [[176, 400, 1740, 720]]
+evidence = ["frames/source/transcript-b/sheet-00.jpg", "frames/source/transcript-b/detail-title_jisatsu.jpg"]
+timing_status = "frame-confirmed"
+soft_shadow = { x = 2, y = 3, spread = 9, blur = 12.6, alpha = "38" }
+max_width = 2226
+
+[[events]]
+id = "1-s38"
+font_role = "round"
+fontsize = 111
+x = 960
+y = 938
+align = 2
+outline = 4.8
+shadow = 0
+source_style = "圆体粗白字黑边。"
+source_boxes = [[596, 952, 1320, 1052]]
+evidence = ["frames/source/transcript-b/sheet-00.jpg"]
+timing_status = "frame-confirmed"
+
+[[events]]
+id = "b001"
+font_role = "round"
+fontsize = 111
+x = 960
+y = 938
+align = 2
+outline = 4.8
+shadow = 0
+source_style = "圆体粗白字黑边。"
+source_boxes = [[76, 952, 1840, 1052]]
+evidence = ["frames/source/transcript-b/sheet-00.jpg"]
+timing_status = "frame-confirmed"
+max_width = 1776
+
+[[events]]
+id = "1-s39"
+font_role = "round"
+fontsize = 111
+x = 960
+y = 942
+align = 2
+outline = 4.8
+shadow = 0
+source_style = "圆体粗白字黑边。"
+source_boxes = [[684, 956, 1228, 1052]]
+evidence = ["frames/source/transcript-b/sheet-00.jpg"]
+timing_status = "frame-confirmed"
+
+[[events]]
+id = "b002"
+font_role = "fracture_sc"
+fontsize = 269
+x = 960
+y = 262
+align = 2
+outline = 7.5
+shadow = 0
+source_style = "破损标题大字。"
+source_boxes = [[220, 804, 1688, 1068]]
+evidence = ["frames/source/transcript-b/sheet-01.jpg"]
+timing_status = "frame-confirmed"
+soft_shadow = { x = 2, y = 3, spread = 11, blur = 14, alpha = "28" }
+color = "DD0010"
+
+[[events]]
+id = "1-s40"
+font_role = "round"
+fontsize = 111
+x = 960
+y = 937
+align = 2
+outline = 4.8
+shadow = 0
+source_style = "圆体粗白字黑边。"
+source_boxes = [[332, 952, 1584, 1052]]
+evidence = ["frames/source/transcript-b/sheet-01.jpg"]
+timing_status = "frame-confirmed"
+
+[[events]]
+id = "1-s41"
+font_role = "round"
+fontsize = 111
+x = 960
+y = 938
+align = 2
+outline = 4.8
+shadow = 0
+source_style = "圆体粗白字黑边。"
+source_boxes = [[292, 952, 1620, 1052]]
+evidence = ["frames/source/transcript-b/sheet-01.jpg"]
+timing_status = "frame-confirmed"
+
+[[events]]
+id = "1-s42"
+font_role = "round"
+fontsize = 148
+x = 960
+y = 901
+align = 2
+outline = 6.4
+shadow = 0
+source_style = "圆体粗白字黑边。"
+source_boxes = [[556, 912, 1356, 1056]]
+evidence = ["frames/source/transcript-b/sheet-02.jpg", "frames/source/transcript-b/detail-search_tag.jpg"]
+timing_status = "frame-confirmed"
+
+[[events]]
+id = "1-s43"
+font_role = "round"
+fontsize = 105
+x = 960
+y = 108
+align = 2
+outline = 4.5
+shadow = 0
+source_style = "圆体粗白字黑边。"
+source_boxes = [[344, 948, 1572, 1056], [375, 121, 1652, 938]]
+evidence = ["frames/source/transcript-b/sheet-02.jpg", "frames/source/transcript-b/detail-tweet_suihearth.jpg"]
+timing_status = "frame-confirmed"
+
+[[events]]
+id = "ui-b-suihearth"
+supplemental = true
+start = 120.454
+end = 123.582
+text_ja = "凛々子が消えたの、こいつのせいじゃね？"
+text_zh = "凛凛子消失，是这家伙害的吧？"
+font_role = "sans_regular"
+fontsize = 60
+x = 493
+y = 285
+align = 7
+outline = 0
+shadow = 0
+source_style = "按原卡片的推近幅度同步放大，文字、行距和底色共用原行首锚点。"
+source_boxes = [[493, 283, 1397, 347]]
+evidence = ["frames/source/transcript-b/detail-tweet_suihearth.jpg"]
+timing_status = "frame-confirmed"
+color = "090909"
+outline_color = "FFFFFF"
+max_width = 903
+backplate = {width = 865, height = 63, color = "FFFFFF", x_offset = -4, y_offset = -2}
+effect = "slide"
+slide_keyframes = [
+    {ms = 0, x = 493, y = 285, scale = 100, alpha = 0},
+    {ms = 3128, x = 477, y = 277, scale = 103.5, alpha = 0},
+]
+
+[[events]]
+id = "1-s44"
+font_role = "round"
+fontsize = 105
+x = 960
+y = 109
+align = 2
+outline = 4.5
+shadow = 0
+source_style = "圆体粗白字黑边。"
+source_boxes = [[596, 952, 1316, 1056], [375, 121, 1652, 938]]
+evidence = ["frames/source/transcript-b/sheet-02.jpg", "frames/source/transcript-b/detail-tweet_suihearth.jpg"]
+timing_status = "frame-confirmed"
+
+[[events]]
+id = "1-s45"
+font_role = "sans_regular"
+fontsize = 71
+x = 165
+y = 1073
+align = 1
+outline = 1.9
+shadow = 0
+source_style = "口播逐句朗读屏幕评论，整条译文由同屏评论卡呈现。"
+source_boxes = [[208, 380, 1784, 624]]
+evidence = ["frames/source/transcript-b/sheet-03.jpg", "frames/source/transcript-b/detail-comment_priestess.jpg"]
+timing_status = "audio-only"
+source_only = true
+
+[[events]]
+id = "ui-b-priestess-comment"
+supplemental = true
+start = 123.624
+end = 130.213
+text_ja = "凛々子、ブドウ側の配信者と同じになっちゃったね。\n一回「救われた」って言われたら、もう間違いも直せなくなっちゃうんだ。"
+text_zh = "凛凛子，你跟葡萄那边的主播一样了呢。\n只要被人说过一次「被救赎了」，就连错都没法改了呀。"
+font_role = "sans_regular"
+fontsize = 59
+x = 272
+y = 464
+align = 7
+outline = 0.8
+shadow = 0
+source_style = "按原卡片的推近幅度同步放大，文字、行距和底色共用原行首锚点。"
+source_boxes = [[273, 460, 1877, 603]]
+evidence = ["frames/source/transcript-b/detail-comment_priestess.jpg"]
+timing_status = "frame-confirmed"
+color = "333333"
+max_width = 1603
+backplate = {width = 1496, height = 143, color = "FFFFFF", x_offset = -4, y_offset = -4, color_ramp = {start = "242424", ms = 250}}
+line_advance = 73
+blur = 0.7
+effect = "slide"
+outline_color = "333333"
+slide_keyframes = [
+    {ms = 0, x = 272, y = 464, scale = 100, alpha = 0},
+    {ms = 292, x = 272, y = 464, scale = 100, alpha = 0},
+    {ms = 6589, x = 230, y = 459, scale = 106.7, alpha = 0},
+]
+
+[[events]]
+id = "1-s46"
+font_role = "sans_regular"
+fontsize = 71
+x = 165
+y = 1073
+align = 1
+outline = 1.9
+shadow = 0
+source_style = "口播逐句朗读屏幕评论，整条译文由同屏评论卡呈现。"
+source_boxes = [[200, 372, 1788, 624]]
+evidence = ["frames/source/transcript-b/sheet-04.jpg", "frames/source/transcript-b/detail-comment_priestess.jpg"]
+timing_status = "audio-only"
+source_only = true
+
+[[events]]
+id = "1-s48"
+font_role = "round"
+fontsize = 111
+x = 960
+y = 938
+align = 2
+outline = 4.8
+shadow = 0
+source_style = "圆体粗白字黑边。"
+source_boxes = [[548, 952, 1356, 1056]]
+evidence = ["frames/source/transcript-b/sheet-05.jpg"]
+timing_status = "frame-confirmed"
+
+[[events]]
+id = "1-s49"
+font_role = "round"
+fontsize = 111
+x = 960
+y = 938
+align = 2
+outline = 4.8
+shadow = 0
+source_style = "圆体粗白字黑边。"
+source_boxes = [[548, 952, 1364, 1056]]
+evidence = ["frames/source/transcript-b/sheet-13.jpg"]
+timing_status = "frame-confirmed"
+
+[[events]]
+id = "1-s50"
+font_role = "mincho"
+fontsize = 235
+x = 960
+y = 220
+align = 2
+outline = 7.2
+shadow = 0
+source_style = "粗明朝白字配黑色柔影。"
+source_boxes = [[108, 828, 1816, 1080]]
+evidence = ["frames/source/transcript-b/sheet-13.jpg"]
+timing_status = "frame-confirmed"
+soft_shadow = { x = 2, y = 3, spread = 12, blur = 14, alpha = "22" }
+
+[[events]]
+id = "1-s51"
+font_role = "round"
+fontsize = 100
+x = 960
+y = 939
+align = 2
+outline = 5.6
+shadow = 0
+source_style = "白色粗圆字、黑描边及浅灰底。"
+source_boxes = [[144, 948, 1776, 1056]]
+evidence = ["frames/source/transcript-b/sheet-14.jpg", "frames/source/transcript-b/detail-nature_paper.jpg"]
+timing_status = "frame-confirmed"
+color = "FFFFFF"
+outline_color = "000000"
+backplate = {width = 861, height = 90, x_offset = 0, y_offset = -1, color = "949494"}
+
+[[events]]
+id = "ui-b-nature-title"
+supplemental = true
+start = 136.011
+end = 143.852
+text_ja = "Monkeys reject unequal pay"
+text_zh = "猴子拒绝不平等的报酬"
+font_role = "mincho"
+fontsize = 65
+x = 988
+y = -63
+align = 7
+outline = 0
+shadow = 0
+source_style = "论文标题为加粗衬线体，呈轻度失焦。译文位于英文标题右侧，同基线随页面上滚。"
+source_boxes = [[100, 0, 963, 246]]
+evidence = ["frames/source/transcript-b/detail-nature_paper.jpg"]
+timing_status = "sampled-scroll"
+effect = "slide"
+from_x = 988
+from_y = 187
+in_ms = 7841
+color = "575757"
+outline_color = "FFFFFF"
+allow_offscreen = true
+blur = 2.5
+
+[[events]]
+id = "1-s53"
+font_role = "round"
+fontsize = 105
+x = 960
+y = 792
+align = 2
+outline = 5.4
+shadow = 0
+source_style = "深灰底的白色粗圆字略带倾斜，黑描边跟随字形。"
+source_boxes = [[204, 808, 1704, 1080]]
+evidence = ["frames/source/transcript-b/sheet-14.jpg"]
+timing_status = "frame-confirmed"
+color = "FFFFFF"
+outline_color = "000000"
+backplate = {width = 974, height = 198, x_offset = -5, y_offset = -2, color = "3F3F3F"}
+extra_tags = "\\fax-0.08"
+
+[[events]]
+id = "1-s55"
+font_role = "round"
+fontsize = 105
+x = 960
+y = 792
+align = 2
+outline = 5.4
+shadow = 0
+source_style = "深灰底的白色粗圆字略带倾斜，黑描边跟随字形。"
+source_boxes = [[276, 808, 1636, 1080]]
+evidence = ["frames/source/transcript-b/sheet-14.jpg"]
+timing_status = "frame-confirmed"
+color = "FFFFFF"
+outline_color = "000000"
+backplate = {width = 903, height = 198, x_offset = -4, y_offset = -2, color = "3F3F3F"}
+extra_tags = "\\fax-0.08"
+
+[[events]]
+id = "1-s56"
+font_role = "round"
+fontsize = 105
+x = 960
+y = 792
+align = 2
+outline = 5.4
+shadow = 0
+source_style = "深灰底的白色粗圆字略带倾斜，黑描边跟随字形。"
+source_boxes = [[444, 808, 1492, 1080]]
+evidence = ["frames/source/transcript-b/sheet-14.jpg"]
+timing_status = "frame-confirmed"
+color = "FFFFFF"
+outline_color = "000000"
+backplate = {width = 686, height = 198, x_offset = -6, y_offset = -2, color = "3F3F3F"}
+extra_tags = "\\fax-0.08"
+
+[[events]]
+id = "1-s57"
+font_role = "round"
+fontsize = 105
+x = 960
+y = 792
+align = 2
+outline = 5.4
+shadow = 0
+source_style = "深灰底的白色粗圆字略带倾斜，黑描边跟随字形。"
+source_boxes = [[200, 808, 1704, 1080]]
+evidence = ["frames/source/transcript-b/sheet-15.jpg"]
+timing_status = "frame-confirmed"
+color = "FFFFFF"
+outline_color = "000000"
+backplate = {width = 757, height = 198, x_offset = -4, y_offset = -2, color = "3F3F3F"}
+extra_tags = "\\fax-0.08"
+
+[[events]]
+id = "1-s58"
+font_role = "round"
+fontsize = 105
+x = 960
+y = 900
+align = 2
+outline = 5.4
+shadow = 0
+source_style = "深灰底的白色粗圆字略带倾斜，黑描边跟随字形。"
+source_boxes = [[104, 916, 1784, 1080]]
+evidence = ["frames/source/transcript-b/sheet-15.jpg"]
+timing_status = "frame-confirmed"
+color = "FFFFFF"
+outline_color = "000000"
+backplate = {width = 1067, height = 93, x_offset = -6, y_offset = -2, color = "3F3F3F"}
+extra_tags = "\\fax-0.08"
+
+[[events]]
+id = "1-s59"
+font_role = "sans"
+fontsize = 108
+x = 960
+y = 954
+align = 2
+outline = 9
+shadow = 0
+source_style = "浅灰底、厚黑边，白色粗黑字总结实验。"
+source_boxes = [[172, 384, 1748, 736]]
+evidence = ["frames/source/transcript-b/sheet-15.jpg"]
+timing_status = "frame-confirmed"
+line_advance = 99
+color = "FFFFFF"
+outline_color = "000000"
+backplate = {width = 1028, height = 207, x_offset = 0, y_offset = -1, color = "DBDBDB"}
+
+[[events]]
+id = "1-s60"
+font_role = "round"
+fontsize = 89
+x = 960
+y = 843
+align = 2
+outline = 3.6
+shadow = 0
+source_style = "底部粗圆白字黑边，中文居中靠近原句；上下两行保持阅读连续。"
+source_boxes = [[476, 844, 1444, 1056]]
+evidence = ["frames/source/transcript-b/sheet-15.jpg"]
+timing_status = "frame-confirmed"
+
+[[events]]
+id = "1-s62"
+font_role = "round"
+fontsize = 111
+x = 960
+y = 938
+align = 2
+outline = 4.8
+shadow = 0
+source_style = "圆体粗白字黑边。"
+source_boxes = [[128, 952, 1772, 1056]]
+evidence = ["frames/source/transcript-b/sheet-06.jpg"]
+timing_status = "frame-confirmed"
+
+[[events]]
+id = "1-s63"
+font_role = "round"
+fontsize = 70
+x = 960
+y = 949
+align = 2
+outline = 3.6
+shadow = 0
+source_style = "底部粗圆白字黑边，中文居中靠近原句；上下两行保持阅读连续。"
+source_boxes = [[520, 952, 1400, 1052], [197, 371, 1746, 608]]
+evidence = ["frames/source/transcript-b/sheet-06.jpg"]
+timing_status = "frame-confirmed"
+
+[[events]]
+id = "ui-b-comment-reprise"
+supplemental = true
+start = 165.791
+end = 167.126
+text_ja = "凛々子、ブドウ側の配信者と同じになっちゃったね。\n一回「救われた」って言われたら、もう間違いも直せなくなっちゃうんだ。"
+text_zh = "凛凛子，你跟葡萄那边的主播一样了呢。\n只要被人说过一次「被救赎了」，就连错都没法改了呀。"
+font_role = "sans_regular"
+fontsize = 59
+x = 274
+y = 464
+align = 7
+outline = 0.8
+shadow = 0
+source_style = "按原卡片的推近幅度同步放大，文字、行距和底色共用原行首锚点。"
+source_boxes = [[273, 460, 1790, 600]]
+evidence = ["frames/source/transcript-b/detail-comment_priestess.jpg"]
+timing_status = "frame-confirmed"
+color = "333333"
+outline_color = "333333"
+max_width = 1517
+backplate = {width = 1496, height = 140, color = "FFFFFF", x_offset = -4, y_offset = -4}
+line_advance = 73
+blur = 0.7
+effect = "slide"
+slide_keyframes = [
+    {ms = 0, x = 274, y = 464, scale = 100, alpha = 0},
+    {ms = 334, x = 274, y = 464, scale = 100, alpha = 0},
+    {ms = 1335, x = 269, y = 463, scale = 100.9, alpha = 0},
+]
+
+[[events]]
+id = "1-s64"
+font_role = "sans"
+fontsize = 74
+x = 960
+y = 1016
+align = 2
+outline = 6
+shadow = 0
+source_style = "半透明深灰引语框，白色粗字配厚黑边。中文按两个意群排两行。"
+source_boxes = [[232, 264, 1692, 812]]
+evidence = ["frames/source/transcript-b/sheet-06.jpg", "frames/source/transcript-b/detail-box_quote_4lines.jpg"]
+timing_status = "frame-confirmed"
+line_advance = 71
+color = "FFFFFF"
+outline_color = "000000"
+max_width = 1850
+backplate = {width = 1331, height = 149, x_offset = 0, y_offset = 1, color = "585858", alpha = "5D"}
+
+[[events]]
+id = "1-s66"
+font_role = "round"
+fontsize = 111
+x = 960
+y = 938
+align = 2
+outline = 4.8
+shadow = 0
+source_style = "圆体粗白字黑边。"
+source_boxes = [[392, 952, 1520, 1056]]
+evidence = ["frames/source/transcript-b/sheet-08.jpg"]
+timing_status = "frame-confirmed"
+
+[[events]]
+id = "1-s67"
+font_role = "round"
+fontsize = 82
+x = 960
+y = 844
+align = 2
+outline = 3.6
+shadow = 0
+source_style = "底部粗圆白字黑边，中文居中靠近原句；上下两行保持阅读连续。"
+source_boxes = [[132, 844, 1764, 1056]]
+evidence = ["frames/source/transcript-b/sheet-08.jpg"]
+timing_status = "frame-confirmed"
+
+[[events]]
+id = "1-s69"
+font_role = "round"
+fontsize = 111
+x = 960
+y = 938
+align = 2
+outline = 4.8
+shadow = 0
+source_style = "圆体粗白字黑边。"
+source_boxes = [[716, 952, 1208, 1052]]
+evidence = ["frames/source/transcript-b/sheet-08.jpg"]
+timing_status = "frame-confirmed"
+
+[[events]]
+id = "1-s70"
+font_role = "fracture_sc"
+fontsize = 185
+x = 960
+y = 1054
+align = 2
+outline = 6.6
+shadow = 0
+source_style = "下半屏白色破损明朝与黑影位置稳定，笔画中的碎纹先短暂停留，再逐帧跳变并逐渐减弱。"
+ink_mask_track = "design/stencils/last-stream.toml"
+source_boxes = [[256, 632, 1664, 864]]
+evidence = ["frames/source/transcript-b/sheet-16.jpg", "frames/source/transcript-b/detail-iine_quotes.jpg"]
+timing_status = "frame-confirmed"
+soft_shadow = { x = 2, y = 3, spread = 10.5, blur = 12, alpha = "20" }
+max_width = 2035
+
+[[events]]
+id = "1-s72"
+ink_mask_track = "design/stencils/signal-1-s72.toml"
+font_role = "fracture_sc"
+fontsize = 185
+x = 960
+y = 1057
+align = 2
+outline = 6.6
+shadow = 0
+source_style = "白色破损明朝与柔黑影，随原片的信号干扰逐帧错位、分色并跳出局部横带。"
+source_boxes = [[28, 628, 1888, 868]]
+evidence = ["frames/source/transcript-b/sheet-16.jpg", "frames/source/transcript-b/detail-iine_quotes.jpg"]
+timing_status = "frame-confirmed"
+soft_shadow = { x = 2, y = 3, spread = 10.5, blur = 12, alpha = "20" }
+max_width = 2035
+
+[[events]]
+id = "1-s73"
+font_role = "round"
+fontsize = 86
+x = 960
+y = 840
+align = 2
+outline = 3.6
+shadow = 0
+source_style = "底部粗圆白字黑边，中文居中靠近原句；上下两行保持阅读连续。"
+source_boxes = [[312, 840, 1604, 1060]]
+evidence = ["frames/source/transcript-b/sheet-16.jpg"]
+timing_status = "frame-confirmed"
+max_width = 1802
+
+[[events]]
+id = "1-s74"
+font_role = "round"
+fontsize = 108
+x = 960
+y = 937
+align = 2
+outline = 4.6
+shadow = 0
+source_style = "圆体粗白字黑边。"
+source_boxes = [[296, 952, 1604, 1052]]
+evidence = ["frames/source/transcript-b/sheet-17.jpg"]
+timing_status = "frame-confirmed"
+
+[[events]]
+id = "b003"
+font_role = "mincho"
+fontsize = 143
+x = 960
+y = 888
+align = 2
+outline = 3.9
+shadow = 0
+source_style = "粗明朝白字配黑色柔影。"
+source_boxes = [[120, 908, 1804, 1060]]
+evidence = ["frames/source/transcript-b/sheet-17.jpg"]
+timing_status = "frame-confirmed"
+soft_shadow = { x = 2, y = 3, spread = 6, blur = 8.4, alpha = "38" }
+
+[[events]]
+id = "1-s75"
+font_role = "fracture_sc"
+fontsize = 192
+x = 960
+y = 766
+align = 2
+outline = 6.8
+shadow = 0
+source_style = "前景下沿破损大字配黑影。"
+source_boxes = [[288, 788, 1616, 1072], [95, 293, 1830, 430]]
+evidence = ["frames/source/transcript-b/sheet-18.jpg", "frames/source/transcript-b/detail-account_deleted.jpg"]
+timing_status = "frame-confirmed"
+soft_shadow = { x = 2, y = 3, spread = 11, blur = 13, alpha = "24" }
+
+[[events]]
+id = "ui-b-deleted-banner"
+supplemental = true
+start = 196.363
+end = 198.615
+text_ja = "このアカウントは削除されました。"
+text_zh = "此账号已被注销。"
+font_role = "sans"
+fontsize = 67
+x = 960
+y = 289
+align = 2
+outline = 1.1
+shadow = 0
+source_style = "暗红色横幅内的浅灰白系统字，略微失焦、带偏红的低反差暗影，接近拍屏画面的字缘。"
+source_boxes = [[98, 297, 1823, 435]]
+evidence = ["frames/source/transcript-b/detail-account_deleted.jpg"]
+timing_status = "frame-confirmed"
+color = "DBCDC5"
+outline_color = "512825"
+blur = 1.5
+soft_shadow = {x = 2, y = 1, spread = 1.3, blur = 2, color = "481814", alpha = "45"}
+extra_tags = "\\1a&H22&"
+
+[[events]]
+id = "1-s76"
+font_role = "round"
+fontsize = 105
+x = 960
+y = 108
+align = 2
+outline = 4.5
+shadow = 0
+source_style = "圆体粗白字黑边。"
+source_boxes = [[56, 952, 1864, 1052], [207, 353, 1628, 612]]
+evidence = ["frames/source/transcript-b/sheet-10.jpg", "frames/source/transcript-b/detail-past_comment.jpg"]
+timing_status = "frame-confirmed"
+
+[[events]]
+id = "ui-b-past-comment"
+supplemental = true
+start = 198.615
+end = 201.868
+text_ja = "@逆位置の女教皇：前にこの会社のことボロクソに言ってたの忘れたの？\nお金もらったらなんでも肯定できるようになったんだね。"
+text_zh = "忘了你以前怎么把这家公司骂得一文不值了吗？\n原来收了钱就什么都能说好啊。"
+font_role = "sans_regular"
+fontsize = 65
+x = 411
+y = 452
+align = 7
+outline = 0.8
+shadow = 0
+source_style = "按原卡片的推近幅度同步放大，文字、行距和底色共用原行首锚点。"
+source_boxes = [[410, 450, 1717, 600]]
+evidence = ["frames/source/transcript-b/detail-past_comment.jpg"]
+timing_status = "frame-confirmed"
+color = "333333"
+outline_color = "333333"
+max_width = 1307
+backplate = {width = 1220, height = 150, color = "FFFFFF", x_offset = -4, y_offset = -2}
+line_advance = 77
+blur = 0.7
+effect = "slide"
+slide_keyframes = [
+    {ms = 0, x = 411, y = 452, scale = 100, alpha = 0},
+    {ms = 3253, x = 373, y = 446, scale = 107, alpha = 0},
+]
+
+[[events]]
+id = "1-s77"
+font_role = "mincho"
+fontsize = 156
+x = 960
+y = 290
+align = 2
+outline = 6.2
+shadow = 0
+source_style = "粗明朝白字配黑色柔影。"
+source_boxes = [[140, 744, 1756, 1056]]
+evidence = ["frames/source/transcript-b/sheet-10.jpg"]
+timing_status = "frame-confirmed"
+soft_shadow = { x = 2, y = 3, spread = 11, blur = 13, alpha = "20" }
+line_advance = 137
+
+[[events]]
+id = "1-s79"
+font_role = "round"
+fontsize = 68
+x = 960
+y = 954
+align = 2
+outline = 3.6
+shadow = 0
+source_style = "底部粗圆白字黑边，中文居中靠近原句；上下两行保持阅读连续。"
+source_boxes = [[184, 944, 1732, 1056], [626, 50, 1320, 185], [620, 762, 1360, 908]]
+evidence = ["frames/source/transcript-b/sheet-10.jpg", "frames/source/transcript-b/detail-tweets_group1.jpg"]
+timing_status = "frame-confirmed"
+
+[[events]]
+id = "ui-b-hakkaisan"
+supplemental = true
+start = 206.164
+end = 209.292
+text_ja = "八海山：凛々子、この一文で心折れたんじゃないの"
+text_zh = "凛凛子是不是被这句话伤透了心？"
+font_role = "sans_regular"
+fontsize = 41
+x = 640
+y = 109
+align = 7
+outline = 0
+shadow = 0
+source_style = "按原卡片正文字段左齐覆盖，保留原账号、头像与互动栏。"
+source_boxes = [[640, 107, 1280, 150]]
+evidence = ["frames/source/transcript-b/detail-tweets_group1.jpg"]
+timing_status = "frame-confirmed"
+color = "090909"
+max_width = 640
+backplate = {width = 647, height = 43, color = "FFFFFF", x_offset = -4, y_offset = -2}
+
+[[events]]
+id = "ui-b-nimo"
+supplemental = true
+start = 206.164
+end = 209.292
+text_ja = "二毛：これ、普通に自殺じゃない？"
+text_zh = "这不就是自杀吗？"
+font_role = "sans_regular"
+fontsize = 41
+x = 640
+y = 822
+align = 7
+outline = 0
+shadow = 0
+source_style = "按原卡片正文字段左齐覆盖，保留原账号、头像与互动栏。"
+source_boxes = [[640, 820, 1080, 863]]
+evidence = ["frames/source/transcript-b/detail-tweets_group1.jpg"]
+timing_status = "frame-confirmed"
+color = "090909"
+max_width = 440
+backplate = {width = 447, height = 43, color = "FFFFFF", x_offset = -4, y_offset = -2}
+
+[[events]]
+id = "b004"
+font_role = "round"
+fontsize = 68
+x = 960
+y = 954
+align = 2
+outline = 3.6
+shadow = 0
+source_style = "底部粗圆白字黑边，中文居中靠近原句；上下两行保持阅读连续。"
+source_boxes = [[580, 944, 1340, 1056], [626, 50, 1320, 185], [620, 762, 1360, 908]]
+evidence = ["frames/source/transcript-b/sheet-11.jpg", "frames/source/transcript-b/detail-tweets_group1.jpg"]
+timing_status = "frame-confirmed"
+
+[[events]]
+id = "1-s80"
+font_role = "round"
+fontsize = 68
+x = 960
+y = 948
+align = 2
+outline = 3.6
+shadow = 0
+source_style = "底部粗圆白字黑边，中文居中靠近原句；上下两行保持阅读连续。"
+source_boxes = [[120, 940, 1804, 1056], [625, 40, 1290, 162], [626, 702, 1400, 868]]
+evidence = ["frames/source/transcript-b/sheet-11.jpg", "frames/source/transcript-b/detail-tweets_group2.jpg"]
+timing_status = "frame-confirmed"
+
+[[events]]
+id = "ui-b-sonota"
+supplemental = true
+start = 209.292
+end = 212.003
+text_ja = "その太：この人、元からアンチだったの？"
+text_zh = "这人本来就是黑粉吗？"
+font_role = "sans_regular"
+fontsize = 39
+x = 663
+y = 89
+align = 7
+outline = 0
+shadow = 0
+source_style = "按原卡片正文字段左齐覆盖，保留原账号、头像与互动栏。"
+source_boxes = [[663, 87, 1150, 133]]
+evidence = ["frames/source/transcript-b/detail-tweets_group2.jpg"]
+timing_status = "frame-confirmed"
+color = "090909"
+max_width = 487
+backplate = {width = 493, height = 47, color = "FFFFFF", x_offset = -4, y_offset = -2}
+
+[[events]]
+id = "ui-b-pichan"
+supplemental = true
+start = 209.292
+end = 212.003
+text_ja = "ピちゃん：最後にいいね押されてたコメント、あれ普通に引き金では"
+text_zh = "最后被点赞的那条评论，\n不就是导火索吗？"
+font_role = "sans_regular"
+fontsize = 39
+x = 663
+y = 742
+align = 7
+outline = 0
+shadow = 0
+source_style = "按原卡片正文字段左齐覆盖，保留原账号、头像与互动栏。"
+source_boxes = [[663, 740, 1343, 827]]
+evidence = ["frames/source/transcript-b/detail-tweets_group2.jpg"]
+timing_status = "frame-confirmed"
+color = "090909"
+max_width = 680
+backplate = {width = 687, height = 87, color = "FFFFFF", x_offset = -4, y_offset = -2}
+line_advance = 43
+
+[[events]]
+id = "1-s81"
+font_role = "mincho"
+fontsize = 233
+x = 960
+y = 217
+align = 2
+outline = 7.2
+shadow = 0
+source_style = "粗明朝白字配黑色柔影。"
+source_boxes = [[760, 824, 1140, 1064]]
+evidence = ["frames/source/transcript-b/sheet-11.jpg"]
+timing_status = "frame-confirmed"
+soft_shadow = { x = 2, y = 3, spread = 12, blur = 14, alpha = "22" }
+color = "DD0010"
+
+[[events]]
+id = "1-s82"
+font_role = "round"
+fontsize = 111
+x = 960
+y = 926
+align = 2
+outline = 4.8
+shadow = 0
+source_style = "圆体粗白字黑边。"
+source_boxes = [[40, 940, 1872, 1052]]
+evidence = ["frames/source/transcript-b/sheet-11.jpg"]
+timing_status = "frame-confirmed"
+
+[[events]]
+id = "1-s83"
+font_role = "round"
+fontsize = 111
+x = 960
+y = 938
+align = 2
+outline = 4.8
+shadow = 0
+source_style = "圆体粗白字黑边。"
+source_boxes = [[772, 952, 1148, 1052]]
+evidence = ["frames/source/transcript-b/sheet-12.jpg"]
+timing_status = "frame-confirmed"
+
+[[events]]
+id = "1-s84"
+font_role = "mincho"
+fontsize = 218
+x = 960
+y = 207
+align = 2
+outline = 7.2
+shadow = 0
+source_style = "粗明朝白字配黑色柔影。"
+source_boxes = [[212, 860, 1704, 1064]]
+evidence = ["frames/source/transcript-b/sheet-12.jpg"]
+timing_status = "frame-confirmed"
+soft_shadow = { x = 2, y = 3, spread = 12, blur = 14, alpha = "22" }
+color = "DD0010"
+max_width = 1962
+
+[[events]]
+id = "1-s85"
+font_role = "round"
+fontsize = 112
+x = 960
+y = 930
+align = 2
+outline = 4.8
+shadow = 0
+source_style = "圆体粗白字黑边。"
+source_boxes = [[224, 944, 1692, 1052]]
+evidence = ["frames/source/transcript-b/sheet-12.jpg"]
+timing_status = "frame-confirmed"
+[[events]]
+id = "ui-b-suihearth-tag"
+supplemental = true
+start = 120.454
+end = 123.582
+text_ja = "#凛々シズム"
+text_zh = "#凛凛主义"
+evidence = ["frames/source/transcript-b/detail-tweet_suihearth.jpg"]
+timing_status = "source-sampled"
+font_role = "sans_regular"
+fontsize = 58
+x = 493
+y = 349
+align = 7
+color = "1185C1"
+outline = 0
+shadow = 0
+max_width = 290
+source_boxes = [[493, 347, 783, 413]]
+backplate = {width = 287, height = 67, color = "FFFFFF", x_offset = -4, y_offset = -2}
+source_style = "按原卡片的推近幅度同步放大，文字、行距和底色共用原行首锚点。"
+effect = "slide"
+slide_keyframes = [
+    {ms = 0, x = 493, y = 349, scale = 100, alpha = 0},
+    {ms = 3128, x = 477, y = 342, scale = 103.5, alpha = 0},
+]
+[[events]]
+id = "ui-b-suihearth-quoted-comment"
+supplemental = true
+start = 120.454
+end = 123.582
+text_ja = "凛々子、ブドウ側の配信者と同じになっちゃったね。\n一回「救われた」って言われたら、もう間違いも直せなくなっちゃうんだ。"
+text_zh = "凛凛子，你跟葡萄那边的主播一样了呢。\n只要被人说过一次「被救赎了」，就连错都没法改了呀。"
+evidence = ["frames/source/transcript-b/detail-tweet_suihearth.jpg"]
+timing_status = "source-sampled"
+font_role = "sans_regular"
+fontsize = 35
+x = 600
+y = 594
+align = 7
+color = "444444"
+outline = 0
+shadow = 0
+max_width = 887
+source_boxes = [[600, 590, 1487, 677]]
+backplate = {width = 875, height = 87, color = "FFFFFF", x_offset = -4, y_offset = -4}
+source_style = "按原卡片的推近幅度同步放大，文字、行距和底色共用原行首锚点。"
+line_advance = 42
+blur = 0.6
+effect = "slide"
+slide_keyframes = [
+    {ms = 0, x = 600, y = 594, scale = 100, alpha = 0},
+    {ms = 3128, x = 587, y = 596, scale = 103.5, alpha = 0},
+]
+[[events]]
+id = "ui-b-hakkaisan-quoted-comment"
+supplemental = true
+start = 206.164
+end = 209.292
+text_ja = "凛々子、ブドウ側の配信者と同じになっちゃったね。\n一回「救われた」って言われたら、もう間違いも直せなくなっちゃうんだ。"
+text_zh = "凛凛子，你跟葡萄那边的主播一样了呢。\n只要被人说过一次「被救赎了」，就连错都没法改了呀。"
+evidence = ["frames/source/transcript-b/detail-tweets_group1.jpg"]
+timing_status = "source-sampled"
+font_role = "sans_regular"
+fontsize = 23
+x = 730
+y = 507
+align = 7
+color = "666568"
+outline = 0
+shadow = 0
+max_width = 610
+source_boxes = [[730, 503, 1340, 560]]
+backplate = {width = 617, height = 57, color = "FFFFFF", x_offset = -4, y_offset = -4}
+source_style = "按原卡片正文字段左齐覆盖，保留原账号、头像与互动栏。"
+line_advance = 30
+blur = 0.6
+[[events]]
+id = "ui-b-sonota-quoted-comment"
+supplemental = true
+start = 209.292
+end = 212.003
+text_ja = "凛々子、ブドウ側の配信者と同じになっちゃったね。\n一回「救われた」って言われたら、もう間違いも直せなくなっちゃうんだ。"
+text_zh = "凛凛子，你跟葡萄那边的主播一样了呢。\n只要被人说过一次「被救赎了」，就连错都没法改了呀。"
+evidence = ["frames/source/transcript-b/detail-tweets_group2.jpg"]
+timing_status = "source-sampled"
+font_role = "sans_regular"
+fontsize = 23
+x = 725
+y = 441
+align = 7
+color = "666568"
+outline = 0
+shadow = 0
+max_width = 592
+source_boxes = [[725, 437, 1317, 497]]
+backplate = {width = 598, height = 60, color = "FFFFFF", x_offset = -4, y_offset = -4}
+source_style = "按原卡片正文字段左齐覆盖，保留原账号、头像与互动栏。"
+line_advance = 30
+blur = 0.6
+[[events]]
+id = "ui-b-hakkaisan-tag"
+supplemental = true
+start = 206.164
+end = 209.292
+text_ja = "#凛々シズム"
+text_zh = "#凛凛主义"
+evidence = ["frames/source/transcript-b/detail-tweets_group1.jpg"]
+timing_status = "source-sampled"
+font_role = "sans_regular"
+fontsize = 39
+x = 640
+y = 152
+align = 7
+color = "1185C1"
+outline = 0
+shadow = 0
+max_width = 197
+source_boxes = [[640, 150, 837, 193]]
+backplate = {width = 203, height = 43, color = "FFFFFF", x_offset = -4, y_offset = -2}
+source_style = "蓝色话题标签按原行左齐覆盖，字号随卡片画幅。"
+[[events]]
+id = "ui-b-nimo-tag"
+supplemental = true
+layer = -1
+start = 206.164
+end = 209.292
+text_ja = "#凛々シズム"
+text_zh = "#凛凛主义"
+evidence = ["frames/source/transcript-b/detail-tweets_group1.jpg"]
+timing_status = "source-sampled"
+font_role = "sans_regular"
+fontsize = 37
+x = 640
+y = 857
+align = 7
+color = "1185C1"
+outline = 0
+shadow = 0
+max_width = 200
+source_boxes = [[640, 863, 840, 907]]
+backplate = {width = 207, height = 43, color = "FFFFFF", x_offset = -4, y_offset = 6}
+source_style = "蓝色话题标签按原行左齐覆盖，字号随卡片画幅。"
+[[events]]
+id = "ui-b-pichan-tag"
+supplemental = true
+start = 209.292
+end = 212.003
+text_ja = "#凛々シズム"
+text_zh = "#凛凛主义"
+evidence = ["frames/source/transcript-b/detail-tweets_group2.jpg"]
+timing_status = "source-sampled"
+font_role = "sans_regular"
+fontsize = 38
+x = 663
+y = 829
+align = 7
+color = "1185C1"
+outline = 0
+shadow = 0
+max_width = 203
+source_boxes = [[663, 827, 867, 873]]
+backplate = {width = 210, height = 47, color = "FFFFFF", x_offset = -4, y_offset = -2}
+source_style = "蓝色话题标签按原行左齐覆盖，字号随卡片画幅。"
+[[events]]
+id = "ui-b-hakkaisan-quoted-post"
+supplemental = true
+start = 206.164
+end = 209.292
+text_ja = "凛々子が消えたの、こいつのせいじゃね？"
+text_zh = "凛凛子消失，是这家伙害的吧？"
+evidence = ["frames/source/transcript-b/detail-tweets_group1.jpg"]
+timing_status = "source-sampled"
+font_role = "sans_regular"
+fontsize = 39
+x = 667
+y = 299
+align = 7
+color = "090909"
+outline = 0
+shadow = 0
+max_width = 637
+source_boxes = [[667, 297, 1303, 340]]
+backplate = {width = 643, height = 43, color = "FFFFFF", x_offset = -4, y_offset = -2}
+source_style = "按原卡片正文字段左齐覆盖，保留原账号、头像与互动栏。"
+[[events]]
+id = "ui-b-hakkaisan-quoted-post-tag"
+supplemental = true
+start = 206.164
+end = 209.292
+text_ja = "#凛々シズム"
+text_zh = "#凛凛主义"
+evidence = ["frames/source/transcript-b/detail-tweets_group1.jpg"]
+timing_status = "source-sampled"
+font_role = "sans_regular"
+fontsize = 38
+x = 667
+y = 342
+align = 7
+color = "1185C1"
+outline = 0
+shadow = 0
+max_width = 193
+source_boxes = [[667, 340, 860, 383]]
+backplate = {width = 200, height = 43, color = "FFFFFF", x_offset = -4, y_offset = -2}
+source_style = "蓝色话题标签按原行左齐覆盖，字号随卡片画幅。"
+[[events]]
+id = "ui-b-sonota-quoted-post"
+supplemental = true
+start = 209.292
+end = 212.003
+text_ja = "凛々子が消えたの、こいつのせいじゃね？"
+text_zh = "凛凛子消失，是这家伙害的吧？"
+evidence = ["frames/source/transcript-b/detail-tweets_group2.jpg"]
+timing_status = "source-sampled"
+font_role = "sans_regular"
+fontsize = 39
+x = 690
+y = 235
+align = 7
+color = "090909"
+outline = 0
+shadow = 0
+max_width = 607
+source_boxes = [[690, 233, 1297, 277]]
+backplate = {width = 613, height = 43, color = "FFFFFF", x_offset = -4, y_offset = -2}
+source_style = "按原卡片正文字段左齐覆盖，保留原账号、头像与互动栏。"
+[[events]]
+id = "ui-b-sonota-quoted-post-tag"
+supplemental = true
+start = 209.292
+end = 212.003
+text_ja = "#凛々シズム"
+text_zh = "#凛凛主义"
+evidence = ["frames/source/transcript-b/detail-tweets_group2.jpg"]
+timing_status = "source-sampled"
+font_role = "sans_regular"
+fontsize = 38
+x = 690
+y = 279
+align = 7
+color = "1185C1"
+outline = 0
+shadow = 0
+max_width = 193
+source_boxes = [[690, 277, 883, 320]]
+backplate = {width = 200, height = 43, color = "FFFFFF", x_offset = -4, y_offset = -2}
+source_style = "蓝色话题标签按原行左齐覆盖，字号随卡片画幅。"

@@ -1,0 +1,41 @@
+version = 1
+title = "突然失踪した配信者について【削除覚悟】"
+fonts = "design/fonts.toml"
+thumbnail_width = 960
+duration_tolerance = 0.25
+
+[stills]
+forge = "forge.toml"
+
+[media]
+original = "../../downloads/突然失踪した配信者について【削除覚悟】 [o5EOiarXUoE].mkv"
+rendered = "deliverables/zh.performance.1080p.mp4"
+
+[timeline]
+file = "translation/work/segments.toml"
+collection = "segments"
+source_text = "ja"
+text = "zh"
+defaults = "design/defaults.toml"
+defaults_key = "default"
+overlays = ["design/events-*.toml"]
+overlay_collection = "events"
+supplemental_flag = "supplemental"
+supplemental_source_text = "text_ja"
+supplemental_text = "text_zh"
+
+[labels]
+original = "原片 · 内嵌日文"
+rendered = "中文演出预览"
+source_text = "日文"
+text = "中文"
+
+[content]
+
+[content.video]
+channel = "してはる"
+channel_url = "https://www.youtube.com/channel/UCm9fknC7ObBFKCtEXN-6Hgg"
+published = "2026-12-01"
+url = "https://www.youtube.com/watch?v=o5EOiarXUoE"
+thumbnail = "https://i.ytimg.com/vi_webp/o5EOiarXUoE/maxresdefault.webp"
+description = "イラストレーターとして装画を描かせていただきました！\n\n安全圏から石を投げる時の、ドロドロと粘度の高い背徳的な味がする文章にドキドキします。\nドロドロした悪感情をぶつけることができたり、はたまた理想の綺麗な自分で生きることができたり、匿名インターネットは毒にも薬にもなって面白いですね。\n\n★『そうして牧瀬凛々子はアカウントを消した』発売中です。\n\n試し読みはこちらから↓\nhttps://viewer-trial.bookwalker.jp/03/21/viewer.html?cid=53b0c024-c9d5-407c-84d7-5bf159cd69c2&cty=0\n\nSS第一弾こちら↓\nhttps://x.com/Yaku_yuki/status/2112484732768580036?a=JI42FE_p484i7m4oWkk&s=20\n\n——————————————\nグッズ販売してはる屋さん\nhttps://shiteharu.booth.pm\n\nLINEスタンプ屋さん\nhttps://store.line.me/stickershop/pro...\n\nツイッター屋さん\nhttps://x.com/popico_pi\n——————————————\n#Vtuber #屋久ユウキ #そうして牧瀬凛々子はアカウントを消した"

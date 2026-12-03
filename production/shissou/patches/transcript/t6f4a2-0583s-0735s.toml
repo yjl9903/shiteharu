@@ -1,0 +1,511 @@
+created_by = "t6f4a2"
+start = 583.5
+end = 735.261
+summary = "583.5-735.261s の原画内嵌字幕に合わせて全61表示単位の源字・改行・記号とフレーム精度PTSを復元（全境界を実デコードフレームで目視確認済み）。"
+# Evidence inspected:
+# - frames/source/scan-1fps/scan-30.jpg through scan-37.jpg
+# - frames/source/transcript-f/boundaries-00.jpg through boundaries-12.jpg
+# - frames/source/transcript-f/boundaries-detail.jpg, fade-719s.jpg
+# - frames/source/transcript-f/punct-native.jpg, check-native-2.jpg
+# - frames/source/transcript-f/bg-601s-yaku-profile.jpg, bg-612s-press-release.jpg,
+#   bg-618s-book-info.jpg, bg-692.4s-post-1.jpg, bg-694.8s-post-2.jpg,
+#   bg-697.8s-post-3.jpg, bg-735.1s-outro-end.jpg
+# All start/end values are exact decoded source frame PTS verified against .cache/frame-pts.json.
+# Continuous hard cuts preserve 0ms gap (prev.end == next.start).
+
+[[operations]]
+op = "delete"
+segment_id = "1-s223"
+[[operations]]
+op = "delete"
+segment_id = "1-s232"
+[[operations]]
+op = "delete"
+segment_id = "1-s233"
+[[operations]]
+op = "delete"
+segment_id = "1-s234"
+[[operations]]
+op = "delete"
+segment_id = "1-s237"
+[[operations]]
+op = "delete"
+segment_id = "1-s256"
+[[operations]]
+op = "delete"
+segment_id = "1-s270"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s217"
+start = 583.708
+end = 585.001
+ja = "そう"
+[[operations]]
+op = "edit"
+segment_id = "1-s218"
+start = 585.001
+end = 587.587
+ja = "事態が大きく動いた"
+skip_checks = [{code="subtitle_gap_too_short",reason="原画584.959/585.001秒の連続切替。"}]
+[[operations]]
+op = "edit"
+segment_id = "1-s219"
+start = 588.338
+end = 590.423
+ja = "書籍の発表"
+skip_checks = [{code="subtitle_gap_too_short",reason="原画588.296/588.338秒の連続切替。"}]
+[[operations]]
+op = "edit"
+segment_id = "1-s220"
+start = 590.423
+end = 591.132
+ja = "タイトル"
+skip_checks = [{code="subtitle_gap_too_short",reason="原画590.381/590.423秒の連続切替。"}]
+[[operations]]
+op = "edit"
+segment_id = "1-s221"
+start = 591.132
+end = 594.385
+ja = "『そうして牧瀬凛々子はアカウントを消した』"
+skip_checks = [{code="subtitle_gap_too_short",reason="原画591.090/591.132秒の連続切替。"}]
+[[operations]]
+op = "edit"
+segment_id = "1-s222"
+start = 594.385
+end = 600.225
+ja = "彼女の行方と失踪の真実を綴った書籍"
+skip_checks = [{code="subtitle_gap_too_short",reason="原画594.344/594.385秒の連続切替。"}]
+[[operations]]
+op = "edit"
+segment_id = "1-s224"
+start = 600.225
+end = 602.519
+ja = "『弱キャラ友崎くん』などで知られる人気作家"
+skip_checks = [{code="subtitle_gap_too_short",reason="原画600.182/600.225秒の連続切替。"}]
+[[operations]]
+op = "edit"
+segment_id = "1-s225"
+start = 602.519
+end = 605.605
+ja = "屋久ユウキ先生による「初文芸小説」"
+skip_checks = [{code="subtitle_gap_too_short",reason="原画602.477/602.519秒の連続切替。"}]
+[[operations]]
+op = "edit"
+segment_id = "1-s226"
+start = 605.605
+end = 607.774
+ja = "そして発行元『SB文庫』"
+skip_checks = [{code="subtitle_gap_too_short",reason="原画605.564/605.605秒の連続切替。"}]
+[[operations]]
+op = "edit"
+segment_id = "1-s227"
+start = 607.774
+end = 609.109
+ja = "聞き馴染みがない？"
+skip_checks = [{code="subtitle_gap_too_short",reason="原画607.732/607.774秒の連続切替。"}]
+[[operations]]
+op = "edit"
+segment_id = "1-s228"
+start = 609.818
+end = 611.319
+ja = "何故ならこのレーベル"
+skip_checks = [{code="subtitle_gap_too_short",reason="原画609.776/609.818秒の連続切替。"}]
+[[operations]]
+op = "edit"
+segment_id = "1-s229"
+start = 612.987
+end = 615.532
+ja = "創刊号として発売される"
+skip_checks = [{code="subtitle_gap_too_short",reason="原画612.946/612.987秒の連続切替。"}]
+[[operations]]
+op = "edit"
+segment_id = "1-s230"
+start = 615.532
+end = 617.408
+ja = "さらに装画を担当しているのは"
+skip_checks = [{code="subtitle_gap_too_short",reason="原画615.490/615.532秒の連続切替。"}]
+[[operations]]
+op = "edit"
+segment_id = "1-s231"
+start = 619.577
+end = 625.292
+ja = "新レーベルの創刊号で\n作家の初文芸小説で\n装画はVtuberの初仕事"
+skip_checks = [{code="subtitle_gap_too_short",reason="原画619.535/619.577秒の連続切替。"},{code="ja_line_break_hard_limit",reason="原画で3行同時表示の強調テロップのため改行構造を保持。"}]
+[[operations]]
+op = "edit"
+segment_id = "1-s235"
+start = 625.292
+end = 627.252
+ja = "何かがおかしい"
+skip_checks = [{code="subtitle_gap_too_short",reason="原画625.250/625.292秒の連続切替。"}]
+[[operations]]
+op = "edit"
+segment_id = "1-s236"
+start = 627.252
+end = 629.546
+ja = "あまりにも『初』が多すぎる"
+skip_checks = [{code="subtitle_gap_too_short",reason="原画627.210/627.252秒の連続切替。"}]
+[[operations]]
+op = "edit"
+segment_id = "1-s238"
+start = 629.546
+end = 632.382
+ja = "そう 今回の彼女の失踪"
+skip_checks = [{code="subtitle_gap_too_short",reason="原画629.504/629.546秒の連続切替。"}]
+[[operations]]
+op = "edit"
+segment_id = "1-s239"
+start = 632.382
+end = 635.510
+ja = "計画的失踪？"
+skip_checks = [{code="subtitle_gap_too_short",reason="原画632.340/632.382秒の連続切替。"}]
+[[operations]]
+op = "edit"
+segment_id = "1-s240"
+start = 635.510
+end = 638.388
+ja = "今回の出版に合わせて新レーベルを立ち上げ"
+skip_checks = [{code="subtitle_gap_too_short",reason="原画635.468/635.510秒の連続切替。"}]
+[[operations]]
+op = "edit"
+segment_id = "1-s241"
+start = 638.388
+end = 641.057
+ja = "屋久先生を囲い込みVtuberを生み出し"
+skip_checks = [{code="subtitle_gap_too_short",reason="原画638.346/638.388秒の連続切替。"}]
+[[operations]]
+op = "edit"
+segment_id = "1-s242"
+start = 642.434
+end = 646.229
+ja = "そして全ての準備を終え満を持してから失踪"
+skip_checks = [{code="subtitle_gap_too_short",reason="原画642.392/642.434秒の連続切替。"}]
+[[operations]]
+op = "edit"
+segment_id = "1-s243"
+start = 646.229
+end = 648.982
+ja = "牧瀬凛々子という「作品」の完成"
+skip_checks = [{code="subtitle_gap_too_short",reason="原画646.187/646.229秒の連続切替。"}]
+[[operations]]
+op = "edit"
+segment_id = "1-s244"
+start = 648.982
+end = 650.942
+ja = "彼女の人生まるごと扱った"
+skip_checks = [{code="subtitle_gap_too_short",reason="原画648.940/648.982秒の連続切替。"}]
+[[operations]]
+op = "edit"
+segment_id = "1-s245"
+start = 650.942
+end = 653.361
+ja = "巨大なプロジェクト"
+skip_checks = [{code="subtitle_gap_too_short",reason="原画650.900/650.942秒の連続切替。"}]
+[[operations]]
+op = "edit"
+segment_id = "1-s246"
+start = 653.361
+end = 655.405
+ja = "つまり今回の事件の黒幕は"
+skip_checks = [{code="subtitle_gap_too_short",reason="原画653.319/653.361秒の連続切替。"}]
+[[operations]]
+op = "edit"
+segment_id = "1-s247"
+start = 657.782
+end = 659.033
+ja = "もし買収であれば"
+skip_checks = [{code="subtitle_gap_too_short",reason="原画657.740/657.782秒の連続切替。"}]
+[[operations]]
+op = "edit"
+segment_id = "1-s248"
+start = 661.244
+end = 663.997
+ja = "果たしてここまでして語られるものとは"
+skip_checks = [{code="subtitle_gap_too_short",reason="原画661.202/661.244秒の連続切替。"}]
+[[operations]]
+op = "edit"
+segment_id = "1-s249"
+start = 663.997
+end = 666.040
+ja = "彼女は本当に失踪したのか"
+skip_checks = [{code="subtitle_gap_too_short",reason="原画663.955/663.997秒の連続切替。"}]
+[[operations]]
+op = "edit"
+segment_id = "1-s250"
+start = 666.040
+end = 668.876
+ja = "失踪すること自体が目的だったのか"
+skip_checks = [{code="subtitle_gap_too_short",reason="原画665.999/666.040秒の連続切替。"}]
+[[operations]]
+op = "edit"
+segment_id = "1-s251"
+start = 668.876
+end = 669.836
+ja = "そしてこの本は"
+skip_checks = [{code="subtitle_gap_too_short",reason="原画668.835/668.876秒の連続切替。"}]
+[[operations]]
+op = "edit"
+segment_id = "1-s252"
+start = 672.630
+end = 673.673
+ja = "あるいはこれも"
+skip_checks = [{code="subtitle_gap_too_short",reason="原画672.588/672.630秒の連続切替。"}]
+[[operations]]
+op = "edit"
+segment_id = "1-s253"
+start = 673.673
+end = 675.800
+ja = "真相隠蔽の一角"
+skip_checks = [{code="subtitle_gap_too_short",reason="原画673.631/673.673秒の連続切替。"}]
+[[operations]]
+op = "edit"
+segment_id = "1-s254"
+start = 675.800
+end = 679.053
+ja = "凛々子氏の痕跡を消しているのが\n別の勢力だった場合"
+skip_checks = [{code="subtitle_gap_too_short",reason="原画675.758/675.800秒の連続切替。"}]
+[[operations]]
+op = "edit"
+segment_id = "1-s255"
+start = 679.053
+end = 681.973
+ja = "近く本書が消される可能性も否めませんので"
+skip_checks = [{code="subtitle_gap_too_short",reason="原画679.012/679.053秒の連続切替。"}]
+[[operations]]
+op = "edit"
+segment_id = "1-s257"
+start = 681.973
+end = 684.934
+ja = "手に入るうちに\n一読しておくことをおすすめします"
+skip_checks = [{code="subtitle_gap_too_short",reason="原画681.931/681.973秒の連続切替。"}]
+[[operations]]
+op = "edit"
+segment_id = "1-s258"
+start = 684.934
+end = 687.687
+ja = "そしてなんとびっくり\n試し読みが公開されています"
+skip_checks = [{code="subtitle_gap_too_short",reason="原画684.893/684.934秒の連続切替。"}]
+[[operations]]
+op = "edit"
+segment_id = "1-s259"
+start = 687.687
+end = 688.646
+ja = "200ページ"
+skip_checks = [{code="subtitle_gap_too_short",reason="原画687.645/687.687秒の連続切替。"}]
+[[operations]]
+op = "edit"
+segment_id = "1-s260"
+start = 688.646
+end = 690.064
+ja = "そしてさらにびっくり"
+skip_checks = [{code="subtitle_gap_too_short",reason="原画688.605/688.646秒の連続切替。"}]
+[[operations]]
+op = "edit"
+segment_id = "1-s261"
+start = 692.233
+end = 695.319
+ja = "日の目を浴びる予定のなかった\n7本のラフ画それぞれに"
+skip_checks = [{code="subtitle_gap_too_short",reason="原画692.192/692.233秒の連続切替。"}]
+[[operations]]
+op = "edit"
+segment_id = "1-s262"
+start = 695.319
+end = 698.448
+ja = "屋久先生のSSが書き下ろされています"
+skip_checks = [{code="subtitle_gap_too_short",reason="原画695.278/695.319秒の連続切替。"}]
+[[operations]]
+op = "edit"
+segment_id = "1-s263"
+start = 698.448
+end = 701.034
+ja = "7本のうち3本は店舗購入特典"
+skip_checks = [{code="subtitle_gap_too_short",reason="原画698.406/698.448秒の連続切替。"}]
+[[operations]]
+op = "edit"
+segment_id = "1-s264"
+start = 703.787
+end = 704.829
+ja = "ちなみにその後"
+skip_checks = [{code="subtitle_gap_too_short",reason="原画703.745/703.787秒の連続切替。"}]
+[[operations]]
+op = "edit"
+segment_id = "1-s265"
+start = 707.791
+end = 709.668
+ja = "みたいな野良ツイートが流れてきて"
+skip_checks = [{code="subtitle_gap_too_short",reason="原画707.749/707.791秒の連続切替。"}]
+[[operations]]
+op = "edit"
+segment_id = "1-s266"
+start = 711.086
+end = 713.213
+ja = "心臓がピャッとなりました"
+skip_checks = [{code="subtitle_gap_too_short",reason="原画711.044/711.086秒の連続切替。"}]
+[[operations]]
+op = "edit"
+segment_id = "1-s267"
+start = 713.213
+end = 715.340
+ja = "引き続き調査を進めて参りますが"
+skip_checks = [{code="subtitle_gap_too_short",reason="原画713.171/713.213秒の連続切替。"}]
+[[operations]]
+op = "edit"
+segment_id = "1-s268"
+start = 715.340
+end = 717.968
+ja = "今後このチャンネルが消されることがあれば"
+skip_checks = [{code="subtitle_gap_too_short",reason="原画715.298/715.340秒の連続切替。"}]
+[[operations]]
+op = "edit"
+segment_id = "1-s269"
+start = 717.968
+end = 720.387
+ja = "その時は..."
+skip_checks = [{code="subtitle_gap_too_short",reason="原画717.926/717.968秒の連続切替。"},{code="ja_common_punctuation",reason="原画表記「その時は...」のベースライン三点表記を保持。"},{code="ja_terminal_punctuation",reason="原画表記「その時は...」の末尾三点表記を保持。"}]
+[[operations]]
+op = "edit"
+segment_id = "1-s271"
+start = 720.887
+end = 722.347
+ja = "それでは今日も"
+[[operations]]
+op = "edit"
+segment_id = "1-s272"
+start = 722.347
+end = 725.183
+ja = "各自の地獄、お疲れ様でした"
+skip_checks = [{code="subtitle_gap_too_short",reason="原画722.305/722.347秒の連続切替。"},{code="ja_common_punctuation",reason="原画表記「各自の地獄、お疲れ様でした」の読点を保持。"}]
+
+[[operations]]
+op = "insert"
+segment_id = "f001"
+start = 587.587
+end = 588.338
+speaker = "speaker_0"
+ja = "それが"
+[[operations]]
+op = "edit"
+segment_id = "f001"
+skip_checks = [{code="subtitle_gap_too_short",reason="原画587.545/587.587秒の連続切替。"}]
+[[operations]]
+op = "insert"
+segment_id = "f002"
+start = 609.109
+end = 609.818
+speaker = "speaker_0"
+ja = "そう"
+[[operations]]
+op = "edit"
+segment_id = "f002"
+skip_checks = [{code="subtitle_gap_too_short",reason="原画609.067/609.109秒の連続切替。"}]
+[[operations]]
+op = "insert"
+segment_id = "f003"
+start = 611.319
+end = 612.987
+speaker = "speaker_0"
+ja = "今月創刊"
+[[operations]]
+op = "edit"
+segment_id = "f003"
+skip_checks = [{code="subtitle_gap_too_short",reason="原画611.277/611.319秒の連続切替。"}]
+[[operations]]
+op = "insert"
+segment_id = "f004"
+start = 617.408
+end = 619.577
+speaker = "speaker_0"
+ja = "新人Vtuber「してはる」"
+[[operations]]
+op = "edit"
+segment_id = "f004"
+skip_checks = [{code="subtitle_gap_too_short",reason="原画617.367/617.408秒の連続切替。"}]
+[[operations]]
+op = "insert"
+segment_id = "f005"
+start = 641.057
+end = 642.434
+speaker = "speaker_0"
+ja = "舞台を整える"
+[[operations]]
+op = "edit"
+segment_id = "f005"
+skip_checks = [{code="subtitle_gap_too_short",reason="原画641.016/641.057秒の連続切替。"}]
+[[operations]]
+op = "insert"
+segment_id = "f006"
+start = 655.405
+end = 657.782
+speaker = "speaker_0"
+ja = "出版社"
+[[operations]]
+op = "edit"
+segment_id = "f006"
+skip_checks = [{code="subtitle_gap_too_short",reason="原画655.363/655.405秒の連続切替。"}]
+[[operations]]
+op = "insert"
+segment_id = "f007"
+start = 659.033
+end = 661.244
+speaker = "speaker_0"
+ja = "かなりの額が交渉されたはず"
+[[operations]]
+op = "edit"
+segment_id = "f007"
+skip_checks = [{code="subtitle_gap_too_short",reason="原画658.992/659.033秒の連続切替。"}]
+[[operations]]
+op = "insert"
+segment_id = "f008"
+start = 669.836
+end = 672.630
+speaker = "speaker_0"
+ja = "事件の真相を明かすためのものなのか"
+[[operations]]
+op = "edit"
+segment_id = "f008"
+skip_checks = [{code="subtitle_gap_too_short",reason="原画669.794/669.836秒の連続切替。"}]
+[[operations]]
+op = "insert"
+segment_id = "f009"
+start = 690.064
+end = 692.233
+speaker = "speaker_0"
+ja = "してはる装画の初期ラフ案が8本"
+[[operations]]
+op = "edit"
+segment_id = "f009"
+skip_checks = [{code="subtitle_gap_too_short",reason="原画690.023/690.064秒の連続切替。"}]
+[[operations]]
+op = "insert"
+segment_id = "f010"
+start = 701.034
+end = 703.787
+speaker = "speaker_0"
+ja = "4本分はなんと無料で公開されます"
+[[operations]]
+op = "edit"
+segment_id = "f010"
+skip_checks = [{code="subtitle_gap_too_short",reason="原画700.992/701.034秒の連続切替。"}]
+[[operations]]
+op = "insert"
+segment_id = "f011"
+start = 704.829
+end = 707.791
+speaker = "speaker_0"
+ja = "「4案も5案も送られてくると決めかねるから困る」"
+[[operations]]
+op = "edit"
+segment_id = "f011"
+skip_checks = [{code="subtitle_gap_too_short",reason="原画704.788/704.829秒の連続切替。"}]
+[[operations]]
+op = "insert"
+segment_id = "f012"
+start = 709.668
+end = 711.086
+speaker = "speaker_0"
+ja = "8案送った私は"
+[[operations]]
+op = "edit"
+segment_id = "f012"
+skip_checks = [{code="subtitle_gap_too_short",reason="原画709.626/709.668秒の連続切替。"}]

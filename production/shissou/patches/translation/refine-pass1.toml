@@ -1,0 +1,69 @@
+created_by = "main-refine-1"
+start = 0
+end = 735.261
+summary = "第一轮全片中文润色：统一跨批次术语（不断消失的痕迹、黑粉评论、账号注销）、规范 してはる 空格、润色反差语气与口语流畅度。"
+
+[[operations]]
+op = "edit"
+segment_id = "a001"
+zh = "名叫 してはる"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s15"
+zh = "订阅约17万"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s20"
+zh = "注销"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s25"
+zh = "不断消失的痕迹"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s73"
+zh = "她在3年活动期间从未点过一次「赞」"
+
+[[operations]]
+op = "edit"
+segment_id = "c001"
+zh = "按星期和时段整理的图表"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s115"
+zh = "删除的范围不止证据图片和资料"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s189"
+zh = "被视为失踪原因的黑粉评论发布者"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s202"
+zh = "本人也曾现身他的直播间"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s258"
+zh = "而且没想到吧 试读版已经公开了"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s260"
+zh = "而且更没想到的是"
+
+[[operations]]
+op = "edit"
+segment_id = "f009"
+zh = "してはる 封面插画的初期草图有8版"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s265"
+zh = "我刷到类似这样一条路人推文"

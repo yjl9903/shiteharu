@@ -1,0 +1,19 @@
+created_by = "main-refine-3"
+start = 0
+end = 735.261
+summary = "第三轮全片中文定稿微调：压缩 b001 冗余字、优化 1-s27 衔接、使用更地道的直播用语（下播）。"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s27"
+zh = "大家都知道"
+
+[[operations]]
+op = "edit"
+segment_id = "b001"
+zh = "最先作为有力猜测热议的正是这一说"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s96"
+zh = "还有人目击到她慌忙下播的情形"

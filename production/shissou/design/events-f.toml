@@ -1,0 +1,1109 @@
+# 新书发布、宣传反转与片尾。坐标按 1920×1080 原片。
+
+[[events]]
+id = "1-s217"
+font_role = "round"
+fontsize = 123
+x = 960
+y = 933
+align = 2
+color = "FFFFFF"
+outline_color = "000000"
+outline = 5.8
+shadow = 0
+source_boxes = [[859, 946, 1056, 1056]]
+timing_status = "frame-confirmed"
+source_style = "圆粗白字配实黑描边。"
+evidence = ["frames/source/scan-1fps/scan-30.jpg", "frames/source/transcript-f/boundaries-00.jpg"]
+
+[[events]]
+id = "1-s218"
+font_role = "fracture_sc"
+fontsize = 204
+x = 960
+y = 203
+align = 2
+color = "F20609"
+outline_color = "000000"
+outline = 6.8
+shadow = 0
+soft_shadow = { x = 0, y = 2, spread = 12, blur = 14, alpha = "20" }
+source_boxes = [[91, 854, 1819, 1066]]
+timing_status = "frame-confirmed"
+source_style = "红色破损明朝、黑轮廓及虚边。"
+evidence = ["frames/source/scan-1fps/scan-30.jpg", "frames/source/transcript-f/boundaries-00.jpg"]
+
+[[events]]
+id = "f001"
+font_role = "round"
+fontsize = 123
+x = 960
+y = 932
+align = 2
+color = "FFFFFF"
+outline_color = "000000"
+outline = 5.8
+shadow = 0
+source_boxes = [[816, 946, 1104, 1056]]
+timing_status = "frame-confirmed"
+source_style = "圆粗白字配实黑描边。"
+evidence = ["frames/source/scan-1fps/scan-30.jpg", "frames/source/transcript-f/boundaries-00.jpg"]
+
+[[events]]
+id = "1-s219"
+ink_mask_track = "design/stencils/signal-1-s219.toml"
+font_role = "fracture_sc"
+fontsize = 244
+x = 960
+y = 926
+align = 2
+color = "F20609"
+outline_color = "000000"
+outline = 6.8
+shadow = 0
+soft_shadow = { x = 0, y = 2, spread = 12, blur = 14, alpha = "20" }
+source_boxes = [[278, 408, 1637, 696]]
+timing_status = "frame-confirmed"
+source_style = "红色破损明朝配黑轮廓，逐帧对应原字笔画中的闪烁和间歇横向重影。"
+evidence = ["frames/source/scan-1fps/scan-30.jpg", "frames/source/transcript-f/boundaries-00.jpg"]
+
+[[events]]
+id = "1-s220"
+font_role = "mincho"
+fontsize = 118
+x = 960
+y = 932
+align = 2
+color = "FFFFFF"
+outline_color = "000000"
+outline = 3
+shadow = 0
+soft_shadow = { x = 0, y = 2, spread = 4, blur = 9, alpha = "42" }
+source_boxes = [[792, 950, 1123, 1056]]
+timing_status = "frame-confirmed"
+source_style = "高反差明朝白字、细黑边和柔影。"
+evidence = ["frames/source/scan-1fps/scan-30.jpg", "frames/source/transcript-f/boundaries-00.jpg"]
+
+[[events]]
+id = "1-s221"
+font_role = "mincho"
+fontsize = 104
+x = 960
+y = 919
+align = 2
+color = "FFFFFF"
+outline_color = "000000"
+outline = 3
+shadow = 0
+soft_shadow = { x = 0, y = 2, spread = 4, blur = 9, alpha = "42" }
+source_boxes = [[91, 941, 1824, 1056]]
+timing_status = "frame-confirmed"
+source_style = "高反差明朝白字、细黑边和柔影。"
+evidence = ["frames/source/scan-1fps/scan-30.jpg", "frames/source/transcript-f/boundaries-00.jpg"]
+
+[[events]]
+id = "1-s222"
+font_role = "mincho"
+fontsize = 128
+x = 960
+y = 924
+align = 2
+color = "FFFFFF"
+outline_color = "000000"
+outline = 4.4
+shadow = 0
+soft_shadow = { x = 0, y = 2, spread = 8, blur = 10, alpha = "2A" }
+source_boxes = [[202, 941, 1728, 1056]]
+timing_status = "frame-confirmed"
+source_style = "高反差明朝白字、细黑边和柔影。"
+evidence = ["frames/source/scan-1fps/scan-30.jpg", "frames/source/transcript-f/boundaries-00.jpg"]
+
+[[events]]
+id = "1-s224"
+font_role = "sans"
+fontsize = 96
+x = 960
+y = 934
+align = 2
+color = "FFFFFF"
+outline_color = "000000"
+outline = 4.9
+shadow = 0
+source_boxes = [[86, 941, 1824, 1056]]
+timing_status = "frame-confirmed"
+source_style = "粗黑体白字配黑边。"
+evidence = ["frames/source/transcript-f/bg-601s-yaku-profile.jpg", "frames/source/scan-1fps/scan-31.jpg", "frames/source/transcript-f/boundaries-01.jpg"]
+
+[[events]]
+id = "1-s225"
+font_role = "sans"
+fontsize = 106
+x = 960
+y = 889
+align = 2
+color = "FFFFFF"
+outline_color = "000000"
+outline = 3
+shadow = 0
+soft_shadow = { x = 0, y = 2, spread = 4, blur = 9, alpha = "42" }
+text_runs = [{ length = 7, font_role = "sans", color = "FFFFFF" }, { length = 8, font_role = "mincho", color = "CD0006", fontsize = 156 }]
+source_boxes = [[96, 898, 1824, 1061]]
+timing_status = "frame-confirmed"
+source_style = "局部红明朝，保留其余白字。"
+evidence = ["frames/source/transcript-f/bg-601s-yaku-profile.jpg", "frames/source/scan-1fps/scan-31.jpg", "frames/source/transcript-f/boundaries-02.jpg"]
+
+[[events]]
+id = "1-s226"
+font_role = "sans"
+fontsize = 123
+x = 960
+y = 931
+align = 2
+color = "FFFFFF"
+outline_color = "000000"
+outline = 4
+shadow = 0
+source_boxes = [[494, 941, 1430, 1056]]
+timing_status = "frame-confirmed"
+source_style = "粗黑体白字配黑边。"
+evidence = ["frames/source/scan-1fps/scan-31.jpg", "frames/source/transcript-f/boundaries-02.jpg"]
+
+[[events]]
+id = "1-s227"
+font_role = "round"
+fontsize = 123
+x = 960
+y = 932
+align = 2
+color = "FFFFFF"
+outline_color = "000000"
+outline = 5.8
+shadow = 0
+source_boxes = [[547, 946, 1363, 1056]]
+timing_status = "frame-confirmed"
+source_style = "圆粗白字配实黑描边。"
+evidence = ["frames/source/scan-1fps/scan-31.jpg", "frames/source/transcript-f/boundaries-02.jpg"]
+
+[[events]]
+id = "f002"
+font_role = "round"
+fontsize = 123
+x = 960
+y = 933
+align = 2
+color = "FFFFFF"
+outline_color = "000000"
+outline = 5.8
+shadow = 0
+source_boxes = [[864, 946, 1056, 1056]]
+timing_status = "frame-confirmed"
+source_style = "圆粗白字配实黑描边。"
+evidence = ["frames/source/scan-1fps/scan-31.jpg", "frames/source/transcript-f/boundaries-02.jpg"]
+
+[[events]]
+id = "1-s228"
+font_role = "round"
+fontsize = 123
+x = 960
+y = 932
+align = 2
+color = "FFFFFF"
+outline_color = "000000"
+outline = 5.8
+shadow = 0
+source_boxes = [[490, 946, 1430, 1056]]
+timing_status = "frame-confirmed"
+source_style = "圆粗白字配实黑描边。"
+evidence = ["frames/source/scan-1fps/scan-31.jpg", "frames/source/transcript-f/boundaries-02.jpg"]
+
+[[events]]
+id = "f003"
+font_role = "fracture_sc"
+fontsize = 182
+x = 960
+y = 181
+align = 2
+color = "F20609"
+outline_color = "000000"
+outline = 6
+shadow = 0
+soft_shadow = {x = 1, y = 3, spread = 13, blur = 13, alpha = "13"}
+source_boxes = [[442, 797, 1478, 1070]]
+timing_status = "frame-confirmed"
+source_style = "红色破损明朝、黑轮廓及虚边。书封／新闻稿叠层。"
+evidence = ["frames/source/transcript-f/bg-612s-press-release.jpg", "frames/source/scan-1fps/scan-31.jpg", "frames/source/transcript-f/boundaries-03.jpg"]
+
+[[events]]
+id = "1-s229"
+font_role = "mincho"
+fontsize = 171
+x = 960
+y = 890
+align = 2
+color = "FFFFFF"
+outline_color = "000000"
+outline = 5
+shadow = 0
+soft_shadow = { x = 0, y = 2, spread = 9, blur = 11, alpha = "2A" }
+source_boxes = [[221, 902, 1704, 1056]]
+timing_status = "frame-confirmed"
+source_style = "高反差明朝白字、细黑边和柔影。"
+evidence = ["frames/source/scan-1fps/scan-31.jpg", "frames/source/transcript-f/boundaries-03.jpg"]
+
+[[events]]
+id = "1-s230"
+font_role = "round"
+fontsize = 123
+x = 960
+y = 932
+align = 2
+color = "FFFFFF"
+outline_color = "000000"
+outline = 5.8
+shadow = 0
+source_boxes = [[312, 946, 1622, 1056]]
+timing_status = "frame-confirmed"
+source_style = "圆粗白字配实黑描边。"
+evidence = ["frames/source/scan-1fps/scan-31.jpg", "frames/source/transcript-f/boundaries-03.jpg"]
+
+[[events]]
+id = "f004"
+font_role = "mincho"
+fontsize = 171
+x = 960
+y = 960
+align = 2
+color = "FFFFFF"
+outline_color = "000000"
+outline = 3
+shadow = 0
+source_only = true
+source_boxes = [[192, 902, 1723, 1056]]
+timing_status = "frame-confirmed"
+source_style = "中日同形。底部红明朝，保留书籍制作人员卡与原字。"
+evidence = ["frames/source/transcript-f/bg-618s-book-info.jpg", "frames/source/scan-1fps/scan-31.jpg", "frames/source/transcript-f/boundaries-04.jpg"]
+
+[[events]]
+id = "1-s231"
+font_role = "mincho"
+fontsize = 74
+x = 960
+y = 1050
+align = 2
+color = "FFFFFF"
+outline_color = "000000"
+outline = 3
+shadow = 0
+soft_shadow = { x = 0, y = 2, spread = 4, blur = 9, alpha = "42" }
+line_advance = 59
+source_boxes = [[115, 283, 1810, 859]]
+timing_status = "frame-confirmed"
+source_style = "高反差明朝白字、细黑边和柔影。"
+evidence = ["frames/source/scan-1fps/scan-32.jpg", "frames/source/transcript-f/boundaries-04.jpg"]
+
+[[events]]
+id = "1-s235"
+font_role = "fracture_sc"
+fontsize = 205
+x = 960
+y = 203
+align = 2
+color = "F20609"
+outline_color = "000000"
+outline = 6.2
+shadow = 0
+soft_shadow = { x = 0, y = 2, spread = 10.5, blur = 12.5, alpha = "24" }
+source_boxes = [[115, 797, 1814, 1066]]
+timing_status = "frame-confirmed"
+source_style = "红色破损明朝、黑轮廓及虚边。"
+evidence = ["frames/source/scan-1fps/scan-32.jpg", "frames/source/transcript-f/boundaries-04.jpg"]
+
+[[events]]
+id = "1-s236"
+font_role = "mincho"
+fontsize = 171
+x = 960
+y = 889
+align = 2
+color = "FFFFFF"
+outline_color = "000000"
+outline = 3
+shadow = 0
+soft_shadow = { x = 0, y = 2, spread = 4, blur = 9, alpha = "42" }
+source_boxes = [[168, 902, 1747, 1056]]
+timing_status = "frame-confirmed"
+source_style = "高反差明朝白字、细黑边和柔影。"
+evidence = ["frames/source/scan-1fps/scan-32.jpg", "frames/source/transcript-f/boundaries-04.jpg"]
+
+[[events]]
+id = "1-s238"
+ink_mask_track = "design/stencils/signal-1-s238.toml"
+font_role = "round"
+fontsize = 123
+x = 960
+y = 932
+align = 2
+color = "FFFFFF"
+outline_color = "000000"
+outline = 5.8
+shadow = 0
+source_boxes = [[470, 946, 1450, 1056]]
+timing_status = "frame-confirmed"
+source_style = "粗圆白字配黑边。原片字面间歇出现横向撕裂和彩边，中文笔画随同一拍错位。"
+evidence = ["frames/source/scan-1fps/scan-32.jpg", "frames/source/transcript-f/boundaries-04.jpg"]
+
+[[events]]
+id = "1-s239"
+ink_mask_track = "design/stencils/signal-1-s239.toml"
+font_role = "fracture_sc"
+fontsize = 241
+x = 960
+y = 926
+align = 2
+color = "F20609"
+outline_color = "000000"
+outline = 6.8
+shadow = 0
+soft_shadow = { x = 0, y = 2, spread = 12, blur = 14, alpha = "20" }
+source_boxes = [[120, 389, 1718, 691]]
+timing_status = "frame-confirmed"
+source_style = "红色破损明朝配黑轮廓，逐帧对应原字笔画中的闪烁和间歇横向重影。"
+evidence = ["frames/source/scan-1fps/scan-32.jpg", "frames/source/transcript-f/boundaries-05.jpg"]
+
+[[events]]
+id = "1-s240"
+font_role = "sans"
+fontsize = 123
+x = 960
+y = 931
+align = 2
+color = "FFFFFF"
+outline_color = "000000"
+outline = 4
+shadow = 0
+source_boxes = [[62, 941, 1853, 1056]]
+timing_status = "frame-confirmed"
+source_style = "粗黑体白字配黑边。"
+evidence = ["frames/source/scan-1fps/scan-32.jpg", "frames/source/transcript-f/boundaries-05.jpg"]
+
+[[events]]
+id = "1-s241"
+font_role = "sans"
+fontsize = 123
+x = 960
+y = 931
+align = 2
+color = "FFFFFF"
+outline_color = "000000"
+outline = 4
+shadow = 0
+source_boxes = [[173, 941, 1747, 1056]]
+timing_status = "frame-confirmed"
+source_style = "粗黑体白字配黑边。"
+evidence = ["frames/source/scan-1fps/scan-33.jpg", "frames/source/transcript-f/boundaries-05.jpg"]
+
+[[events]]
+id = "f005"
+font_role = "sans"
+fontsize = 123
+x = 960
+y = 902
+align = 2
+color = "FFFFFF"
+outline_color = "000000"
+outline = 4
+shadow = 0
+source_boxes = [[590, 912, 1334, 1056]]
+timing_status = "frame-confirmed"
+source_style = "粗黑体白字配黑边。"
+evidence = ["frames/source/scan-1fps/scan-33.jpg", "frames/source/transcript-f/boundaries-05.jpg"]
+
+[[events]]
+id = "1-s242"
+font_role = "sans"
+fontsize = 123
+x = 960
+y = 931
+align = 2
+color = "FFFFFF"
+outline_color = "000000"
+outline = 4
+shadow = 0
+source_boxes = [[91, 941, 1824, 1056]]
+timing_status = "frame-confirmed"
+source_style = "粗黑体白字配黑边。"
+evidence = ["frames/source/scan-1fps/scan-33.jpg", "frames/source/transcript-f/boundaries-05.jpg"]
+
+[[events]]
+id = "1-s243"
+ink_mask_track = "design/stencils/signal-1-s243.toml"
+font_role = "mincho"
+fontsize = 136
+x = 960
+y = 881
+align = 2
+color = "F20609"
+outline_color = "000000"
+outline = 4.8
+shadow = 0
+soft_shadow = { x = 0, y = 2, spread = 8.5, blur = 10, alpha = "2A" }
+source_boxes = [[38, 898, 1877, 1061]]
+timing_status = "frame-confirmed"
+source_style = "红色明朝配黑边和柔影。字面先轻微抖动，中段出现短促的横向撕裂，再逐渐平稳。"
+evidence = ["frames/source/scan-1fps/scan-33.jpg", "frames/source/transcript-f/boundaries-06.jpg"]
+
+[[events]]
+id = "1-s244"
+font_role = "mincho"
+fontsize = 176
+x = 960
+y = 887
+align = 2
+color = "FFFFFF"
+outline_color = "000000"
+outline = 3
+shadow = 0
+soft_shadow = { x = 0, y = 2, spread = 4, blur = 9, alpha = "42" }
+source_boxes = [[187, 898, 1723, 1061]]
+timing_status = "frame-confirmed"
+source_style = "高反差明朝白字、细黑边和柔影。"
+evidence = ["frames/source/scan-1fps/scan-33.jpg", "frames/source/transcript-f/boundaries-06.jpg"]
+
+[[events]]
+id = "1-s245"
+font_role = "mincho"
+fontsize = 166
+x = 960
+y = 853
+align = 2
+color = "FFFFFF"
+outline_color = "000000"
+outline = 3
+shadow = 0
+soft_shadow = { x = 0, y = 2, spread = 4, blur = 9, alpha = "42" }
+source_boxes = [[110, 830, 1814, 1066]]
+timing_status = "frame-confirmed"
+source_style = "高反差明朝白字、细黑边和柔影。"
+evidence = ["frames/source/scan-1fps/scan-33.jpg", "frames/source/transcript-f/boundaries-06.jpg"]
+
+[[events]]
+id = "1-s246"
+font_role = "mincho"
+fontsize = 171
+x = 960
+y = 891
+align = 2
+color = "FFFFFF"
+outline_color = "000000"
+outline = 3
+shadow = 0
+soft_shadow = { x = 0, y = 2, spread = 4, blur = 9, alpha = "42" }
+source_boxes = [[163, 902, 1757, 1056]]
+timing_status = "frame-confirmed"
+source_style = "高反差明朝白字、细黑边和柔影。"
+evidence = ["frames/source/scan-1fps/scan-33.jpg", "frames/source/transcript-f/boundaries-06.jpg"]
+
+[[events]]
+id = "f006"
+font_role = "mincho"
+fontsize = 176
+x = 960
+y = 960
+align = 2
+color = "FFFFFF"
+outline_color = "000000"
+outline = 3
+shadow = 0
+source_only = true
+source_boxes = [[490, 739, 1440, 1075]]
+timing_status = "frame-confirmed"
+source_style = "中日同形。红色带缺口的大明朝，保留原字。"
+evidence = ["frames/source/scan-1fps/scan-33.jpg", "frames/source/transcript-f/boundaries-06.jpg"]
+
+[[events]]
+id = "1-s247"
+font_role = "round"
+fontsize = 123
+x = 960
+y = 932
+align = 2
+color = "FFFFFF"
+outline_color = "000000"
+outline = 5.8
+shadow = 0
+source_boxes = [[586, 946, 1344, 1056]]
+timing_status = "frame-confirmed"
+source_style = "圆粗白字配实黑描边。"
+evidence = ["frames/source/scan-1fps/scan-33.jpg", "frames/source/transcript-f/boundaries-07.jpg"]
+
+[[events]]
+id = "f007"
+font_role = "fracture_sc"
+fontsize = 147
+x = 960
+y = 882
+align = 2
+color = "FFFFFF"
+outline_color = "000000"
+outline = 5.5
+shadow = 0
+soft_shadow = { x = 0, y = 2, spread = 10, blur = 12, alpha = "24" }
+source_boxes = [[62, 902, 1853, 1061]]
+timing_status = "frame-confirmed"
+source_style = "白色破损明朝，黑边与静态缺口。"
+evidence = ["frames/source/scan-1fps/scan-34.jpg", "frames/source/transcript-f/boundaries-07.jpg"]
+
+[[events]]
+id = "1-s248"
+font_role = "mincho"
+fontsize = 128
+x = 960
+y = 924
+align = 2
+color = "FFFFFF"
+outline_color = "000000"
+outline = 3
+shadow = 0
+soft_shadow = { x = 0, y = 2, spread = 4, blur = 9, alpha = "42" }
+source_boxes = [[130, 941, 1790, 1056]]
+timing_status = "frame-confirmed"
+source_style = "高反差明朝白字、细黑边和柔影。"
+evidence = ["frames/source/scan-1fps/scan-34.jpg", "frames/source/transcript-f/boundaries-07.jpg"]
+
+[[events]]
+id = "1-s249"
+font_role = "mincho"
+fontsize = 122
+x = 960
+y = 928
+align = 2
+color = "FFFFFF"
+outline_color = "000000"
+outline = 3
+shadow = 0
+soft_shadow = { x = 0, y = 2, spread = 4, blur = 9, alpha = "42" }
+source_boxes = [[403, 946, 1526, 1056]]
+timing_status = "frame-confirmed"
+source_style = "高反差明朝白字、细黑边和柔影。"
+evidence = ["frames/source/scan-1fps/scan-34.jpg", "frames/source/transcript-f/boundaries-07.jpg"]
+
+[[events]]
+id = "1-s250"
+font_role = "mincho"
+fontsize = 133
+x = 960
+y = 920
+align = 2
+color = "FFFFFF"
+outline_color = "000000"
+outline = 3
+shadow = 0
+soft_shadow = { x = 0, y = 2, spread = 4, blur = 9, alpha = "42" }
+source_boxes = [[106, 936, 1814, 1056]]
+timing_status = "frame-confirmed"
+source_style = "高反差明朝白字、细黑边和柔影。"
+evidence = ["frames/source/scan-1fps/scan-34.jpg", "frames/source/transcript-f/boundaries-07.jpg"]
+
+[[events]]
+id = "1-s251"
+font_role = "mincho"
+fontsize = 118
+x = 960
+y = 932
+align = 2
+color = "FFFFFF"
+outline_color = "000000"
+outline = 3
+shadow = 0
+soft_shadow = { x = 0, y = 2, spread = 4, blur = 9, alpha = "42" }
+source_boxes = [[653, 950, 1262, 1056]]
+timing_status = "frame-confirmed"
+source_style = "高反差明朝白字、细黑边和柔影。"
+evidence = ["frames/source/scan-1fps/scan-34.jpg", "frames/source/transcript-f/boundaries-07.jpg"]
+
+[[events]]
+id = "f008"
+font_role = "mincho"
+fontsize = 133
+x = 960
+y = 920
+align = 2
+color = "FFFFFF"
+outline_color = "000000"
+outline = 3
+shadow = 0
+soft_shadow = { x = 0, y = 2, spread = 4, blur = 9, alpha = "42" }
+source_boxes = [[86, 936, 1824, 1056]]
+timing_status = "frame-confirmed"
+source_style = "高反差明朝白字、细黑边和柔影。"
+evidence = ["frames/source/scan-1fps/scan-34.jpg", "frames/source/transcript-f/boundaries-08.jpg"]
+
+[[events]]
+id = "1-s252"
+font_role = "mincho"
+fontsize = 122
+x = 960
+y = 928
+align = 2
+color = "FFFFFF"
+outline_color = "000000"
+outline = 3
+shadow = 0
+soft_shadow = { x = 0, y = 2, spread = 4, blur = 9, alpha = "42" }
+source_boxes = [[648, 946, 1272, 1056]]
+timing_status = "frame-confirmed"
+source_style = "高反差明朝白字、细黑边和柔影。"
+evidence = ["frames/source/scan-1fps/scan-34.jpg", "frames/source/transcript-f/boundaries-08.jpg"]
+
+[[events]]
+id = "1-s253"
+ink_mask_track = "design/stencils/signal-1-s253.toml"
+font_role = "fracture_sc"
+fontsize = 207
+x = 960
+y = 206
+align = 2
+color = "F20609"
+outline_color = "000000"
+outline = 6.2
+shadow = 0
+soft_shadow = { x = 0, y = 2, spread = 10.5, blur = 12.5, alpha = "24" }
+source_boxes = [[134, 802, 1781, 1066]]
+timing_status = "frame-confirmed"
+source_style = "红色破损明朝配黑轮廓，逐帧对应原字笔画中的闪烁和间歇横向重影。"
+evidence = ["frames/source/scan-1fps/scan-34.jpg", "frames/source/transcript-f/boundaries-08.jpg"]
+
+[[events]]
+id = "1-s254"
+font_role = "round"
+fontsize = 100
+x = 960
+y = 818
+align = 2
+color = "FFFFFF"
+outline_color = "000000"
+outline = 5.8
+shadow = 0
+source_boxes = [[269, 835, 1651, 1056]]
+timing_status = "frame-confirmed"
+source_style = "圆粗白字配实黑描边。"
+evidence = ["frames/source/scan-1fps/scan-34.jpg", "frames/source/transcript-f/boundaries-08.jpg"]
+
+[[events]]
+id = "1-s255"
+font_role = "round"
+fontsize = 123
+x = 960
+y = 932
+align = 2
+color = "FFFFFF"
+outline_color = "000000"
+outline = 6.6
+shadow = 0
+source_boxes = [[43, 946, 1872, 1056]]
+timing_status = "frame-confirmed"
+source_style = "圆粗白字配实黑描边。"
+evidence = ["frames/source/scan-1fps/scan-35.jpg", "frames/source/transcript-f/boundaries-08.jpg"]
+
+[[events]]
+id = "1-s257"
+font_role = "round"
+fontsize = 100
+x = 960
+y = 818
+align = 2
+color = "FFFFFF"
+outline_color = "000000"
+outline = 5.8
+shadow = 0
+source_boxes = [[226, 835, 1694, 1056]]
+timing_status = "frame-confirmed"
+source_style = "圆粗白字配实黑描边。"
+evidence = ["frames/source/scan-1fps/scan-35.jpg", "frames/source/transcript-f/boundaries-08.jpg"]
+
+[[events]]
+id = "1-s258"
+font_role = "round"
+fontsize = 100
+x = 960
+y = 818
+align = 2
+color = "FFFFFF"
+outline_color = "000000"
+outline = 5.8
+shadow = 0
+source_boxes = [[365, 835, 1546, 1056]]
+timing_status = "frame-confirmed"
+source_style = "圆粗白字配实黑描边。"
+evidence = ["frames/source/scan-1fps/scan-35.jpg", "frames/source/transcript-f/boundaries-09.jpg"]
+
+[[events]]
+id = "1-s259"
+font_role = "round"
+fontsize = 113
+x = 960
+y = 937
+align = 2
+color = "FFFFFF"
+outline_color = "000000"
+outline = 6.5
+shadow = 0
+source_boxes = [[720, 946, 1200, 1056]]
+timing_status = "frame-confirmed"
+source_style = "圆粗白字配实黑描边。"
+evidence = ["frames/source/scan-1fps/scan-35.jpg", "frames/source/transcript-f/boundaries-09.jpg"]
+
+[[events]]
+id = "1-s260"
+font_role = "round"
+fontsize = 123
+x = 960
+y = 932
+align = 2
+color = "FFFFFF"
+outline_color = "000000"
+outline = 5.8
+shadow = 0
+source_boxes = [[494, 946, 1421, 1056]]
+timing_status = "frame-confirmed"
+source_style = "圆粗白字配实黑描边。"
+evidence = ["frames/source/scan-1fps/scan-35.jpg", "frames/source/transcript-f/boundaries-09.jpg"]
+
+[[events]]
+id = "f009"
+font_role = "round"
+fontsize = 123
+x = 960
+y = 932
+align = 2
+color = "FFFFFF"
+outline_color = "000000"
+outline = 5.8
+shadow = 0
+source_boxes = [[288, 946, 1627, 1056]]
+timing_status = "frame-confirmed"
+source_style = "圆粗白字配实黑描边。"
+evidence = ["frames/source/scan-1fps/scan-35.jpg", "frames/source/transcript-f/boundaries-09.jpg"]
+
+[[events]]
+id = "1-s261"
+font_role = "round"
+fontsize = 100
+x = 960
+y = 817
+align = 2
+color = "FFFFFF"
+outline_color = "000000"
+outline = 5.8
+shadow = 0
+source_boxes = [[322, 835, 1608, 1056]]
+timing_status = "frame-confirmed"
+source_style = "圆粗白字配实黑描边。"
+evidence = ["frames/source/transcript-f/bg-692.4s-post-1.jpg", "frames/source/scan-1fps/scan-35.jpg", "frames/source/transcript-f/boundaries-09.jpg"]
+
+[[events]]
+id = "1-s262"
+font_role = "round"
+fontsize = 123
+x = 960
+y = 930
+align = 2
+color = "FFFFFF"
+outline_color = "000000"
+outline = 5.8
+shadow = 0
+source_boxes = [[173, 941, 1742, 1061]]
+timing_status = "frame-confirmed"
+source_style = "圆粗白字配实黑描边。"
+evidence = ["frames/source/transcript-f/bg-697.8s-post-3.jpg", "frames/source/scan-1fps/scan-35.jpg", "frames/source/transcript-f/boundaries-09.jpg"]
+
+[[events]]
+id = "1-s263"
+font_role = "round"
+fontsize = 123
+x = 960
+y = 932
+align = 2
+color = "FFFFFF"
+outline_color = "000000"
+outline = 5.8
+shadow = 0
+source_boxes = [[346, 946, 1579, 1056]]
+timing_status = "frame-confirmed"
+source_style = "圆粗白字配实黑描边。"
+evidence = ["frames/source/scan-1fps/scan-36.jpg", "frames/source/transcript-f/boundaries-09.jpg"]
+
+[[events]]
+id = "f010"
+font_role = "round"
+fontsize = 123
+x = 960
+y = 936
+align = 2
+color = "FFFFFF"
+outline_color = "000000"
+outline = 5.8
+shadow = 0
+source_boxes = [[254, 946, 1670, 1056]]
+timing_status = "frame-confirmed"
+source_style = "圆粗白字配实黑描边。"
+evidence = ["frames/source/scan-1fps/scan-36.jpg", "frames/source/transcript-f/boundaries-09.jpg"]
+
+[[events]]
+id = "1-s264"
+font_role = "round"
+fontsize = 123
+x = 960
+y = 932
+align = 2
+color = "FFFFFF"
+outline_color = "000000"
+outline = 5.8
+shadow = 0
+source_boxes = [[638, 946, 1282, 1056]]
+timing_status = "frame-confirmed"
+source_style = "圆粗白字配实黑描边。"
+evidence = ["frames/source/scan-1fps/scan-36.jpg", "frames/source/transcript-f/boundaries-10.jpg"]
+
+[[events]]
+id = "f011"
+font_role = "round"
+fontsize = 123
+x = 960
+y = 936
+align = 2
+color = "FFFFFF"
+outline_color = "000000"
+outline = 5.8
+shadow = 0
+source_boxes = [[58, 950, 1867, 1056]]
+timing_status = "frame-confirmed"
+source_style = "圆粗白字配实黑描边。"
+evidence = ["frames/source/scan-1fps/scan-36.jpg", "frames/source/transcript-f/boundaries-10.jpg"]
+
+[[events]]
+id = "1-s265"
+font_role = "round"
+fontsize = 123
+x = 960
+y = 932
+align = 2
+color = "FFFFFF"
+outline_color = "000000"
+outline = 5.8
+shadow = 0
+source_boxes = [[221, 946, 1694, 1056]]
+timing_status = "frame-confirmed"
+source_style = "圆粗白字配实黑描边。"
+evidence = ["frames/source/scan-1fps/scan-36.jpg", "frames/source/transcript-f/boundaries-10.jpg"]
+
+[[events]]
+id = "f012"
+font_role = "round"
+fontsize = 123
+x = 960
+y = 932
+align = 2
+color = "FFFFFF"
+outline_color = "000000"
+outline = 5.8
+shadow = 0
+source_boxes = [[643, 946, 1267, 1056]]
+timing_status = "frame-confirmed"
+source_style = "圆粗白字配实黑描边。"
+evidence = ["frames/source/scan-1fps/scan-36.jpg", "frames/source/transcript-f/boundaries-10.jpg"]
+
+[[events]]
+id = "1-s266"
+font_role = "fracture_sc"
+fontsize = 150
+x = 960
+y = 868
+align = 2
+color = "FFFFFF"
+outline_color = "000000"
+outline = 5.5
+shadow = 0
+soft_shadow = { x = 0, y = 2, spread = 10, blur = 12, alpha = "24" }
+source_boxes = [[91, 888, 1814, 1066]]
+timing_status = "frame-confirmed"
+source_style = "白色破损明朝，黑边与静态缺口。"
+evidence = ["frames/source/scan-1fps/scan-36.jpg", "frames/source/transcript-f/boundaries-10.jpg"]
+
+[[events]]
+id = "1-s267"
+font_role = "round"
+fontsize = 123
+x = 960
+y = 936
+align = 2
+color = "FFFFFF"
+outline_color = "000000"
+outline = 5.8
+shadow = 0
+source_boxes = [[269, 946, 1642, 1056]]
+timing_status = "frame-confirmed"
+source_style = "粗圆白字，笔画末端圆钝，配实黑描边。"
+evidence = ["frames/source/scan-1fps/scan-36.jpg", "frames/source/transcript-f/boundaries-10.jpg"]
+
+[[events]]
+id = "1-s268"
+font_role = "mincho"
+fontsize = 122
+x = 960
+y = 927
+align = 2
+color = "FFFFFF"
+outline_color = "000000"
+outline = 3
+shadow = 0
+soft_shadow = { x = 0, y = 2, spread = 4, blur = 9, alpha = "42" }
+source_boxes = [[101, 946, 1814, 1056]]
+timing_status = "frame-confirmed"
+source_style = "高反差明朝白字、细黑边和柔影。"
+evidence = ["frames/source/scan-1fps/scan-36.jpg", "frames/source/transcript-f/boundaries-11.jpg"]
+
+[[events]]
+id = "1-s269"
+font_role = "mincho"
+fontsize = 163
+x = 960
+y = 850
+align = 2
+color = "FFFFFF"
+outline_color = "000000"
+outline = 3
+shadow = 0
+soft_shadow = { x = 0, y = 2, spread = 4, blur = 9, alpha = "42" }
+effect = "fade"
+in_ms = 0
+out_ms = 834
+source_boxes = [[470, 864, 1445, 1056]]
+timing_status = "frame-confirmed"
+source_style = "高反差明朝白字、细黑边和柔影。719.553 秒起随画面渐暗。"
+evidence = ["frames/source/transcript-f/fade-719s.jpg", "frames/source/scan-1fps/scan-36.jpg", "frames/source/transcript-f/boundaries-11.jpg"]
+
+[[events]]
+id = "1-s271"
+font_role = "sans"
+fontsize = 123
+x = 960
+y = 935
+align = 2
+color = "FFFFFF"
+outline_color = "000000"
+outline = 4
+shadow = 0
+source_boxes = [[638, 946, 1277, 1056]]
+timing_status = "frame-confirmed"
+source_style = "粗黑体白字配黑边。"
+evidence = ["frames/source/scan-1fps/scan-37.jpg", "frames/source/transcript-f/boundaries-11.jpg"]
+
+[[events]]
+id = "1-s272"
+ink_mask_track = "design/stencils/signal-1-s272.toml"
+font_role = "sans"
+fontsize = 123
+x = 960
+y = 917
+align = 2
+color = "FFFFFF"
+outline_color = "000000"
+outline = 4
+shadow = 0
+source_boxes = [[403, 941, 1522, 1056]]
+timing_status = "frame-confirmed"
+source_style = "粗黑体白字配黑描边，末尾出现横向撕裂和红蓝分色，跟随原片切走。"
+evidence = ["frames/source/scan-1fps/scan-37.jpg", "frames/source/transcript-f/boundaries-11.jpg"]
+
+[[events]]
+id = "sup-f-october"
+supplemental = true
+start = 611.319
+end = 612.987
+text_ja = "10月の話をしています"
+text_zh = "说的是10月"
+font_role = "ripple"
+bold = true
+fontsize = 157
+x = 960
+y = 414
+align = 2
+color = "FFFFFF"
+outline_color = "000000"
+outline = 12
+shadow = 0
+backplate = {width = 680, height = 152, color = "414141", alpha = "70", x_offset = -8, y_offset = 3}
+source_style = "白色弯曲笔画配实黑描边，半透明灰底衬在中文字后，与原注上下居中对齐。"
+timing_status = "frame-confirmed"
+evidence = ["frames/source/transcript-f/bg-612s-press-release.jpg"]
+soft_shadow = {x = 1, y = 1, spread = 2, blur = 2, alpha = "50"}
+
+[[events]]
+id = "ui-f-book-illustrator"
+supplemental = true
+start = 617.408
+end = 619.577
+text_ja = "装画・イラスト：してはる"
+text_zh = "封面插画、插图：してはる"
+font_role = "sans_regular"
+fontsize = 71
+x = 80
+y = 608
+align = 7
+color = "111111"
+outline_color = "F6F6F6"
+outline = 0
+shadow = 0
+source_style = "高亮白行内的原署名下方，字距保持自然。"
+timing_status = "frame-confirmed"
+evidence = ["frames/source/transcript-f/bg-618s-book-info.jpg"]
+
+[[events.text_runs]]
+length = 8
+font_role = "sans"
+
+[[events.text_runs]]
+length = 4
+font_role = "sans_regular"
+[[events]]
+id = "sup-f-misesugi-1"
+supplemental = true
+start = 687.687
+end = 688.646
+text_ja = "見せすぎだろ"
+text_zh = "给看的也太多了吧"
+font_role = "mincho"
+fontsize = 150
+x = 960
+y = 467
+align = 2
+color = "FFFFFF"
+outline_color = "000000"
+outline = 6
+shadow = 0
+source_style = "眼部横条上的白色明朝吐槽，译文位于原文上沿；下方保留独立口播。"
+timing_status = "frame-confirmed"
+evidence = ["frames/source/transcript-f/boundaries-09.jpg"]
+soft_shadow = {x = 1, y = 3, spread = 13, blur = 13, alpha = "13"}
+
+[[events]]
+id = "sup-f-misesugi-2"
+supplemental = true
+start = 701.034
+end = 703.787
+text_ja = "見せすぎだろ"
+text_zh = "给看的也太多了吧"
+font_role = "mincho"
+fontsize = 150
+x = 960
+y = 467
+align = 2
+color = "FFFFFF"
+outline_color = "000000"
+outline = 6
+shadow = 0
+source_style = "眼部横条上的白色明朝吐槽，译文位于原文上沿；下方保留独立口播。"
+timing_status = "frame-confirmed"
+evidence = ["frames/source/transcript-f/boundaries-09.jpg"]
+soft_shadow = {x = 1, y = 3, spread = 13, blur = 13, alpha = "13"}

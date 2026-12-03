@@ -1,0 +1,15 @@
+width = 1920
+height = 1080
+
+[default]
+font_role = "mincho"
+fontsize = 78
+x = 960
+y = 880
+align = 2
+outline = 4
+shadow = 0
+color = "FFFFFF"
+outline_color = "000000"
+effect = "none"
+max_width = 1760

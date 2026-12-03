@@ -1,0 +1,696 @@
+# 公寓探访、告示与回放。
+
+[[events]]
+id = "1-s139"
+font_role = "mincho"
+fontsize = 146
+align = 2
+x = 960
+y = 903
+outline = 4
+shadow = 0
+source_style = "高反差粗明朝白字，黑色轮廓。"
+source_boxes = [[424, 912, 1496, 1056]]
+timing_status = "frame-confirmed"
+evidence = ["frames/source/transcript-d/bound-01-367-376.jpg", "frames/source/scan-1fps/scan-19.jpg"]
+
+[[events]]
+id = "1-s140"
+ink_mask_track = "design/stencils/signal-1-s140.toml"
+font_role = "fracture_sc"
+fontsize = 163
+align = 8
+x = 960
+y = 655
+outline = 5
+shadow = 0
+color = "F50004"
+soft_shadow = { blur = 9, spread = 7, x = 0, y = 1, alpha = "52" }
+max_width = 2280
+source_style = "章节扉页的红色破损明朝。细碎干扰贯穿字卡，中段的横向错位和扫描线重影增强。"
+source_boxes = [[52, 464, 1868, 620]]
+timing_status = "frame-confirmed"
+evidence = ["frames/source/transcript-d/bound-01-367-376.jpg", "frames/source/scan-1fps/scan-19.jpg"]
+
+[[events]]
+id = "1-s141"
+font_role = "round"
+fontsize = 122
+align = 2
+x = 960
+y = 947
+outline = 4.8
+shadow = 0
+source_style = "粗圆白字、黑描边，口播硬切。"
+source_boxes = [[40, 956, 1880, 1048]]
+timing_status = "frame-confirmed"
+evidence = ["frames/source/transcript-d/bound-01-367-376.jpg", "frames/source/scan-1fps/scan-19.jpg"]
+
+[[events]]
+id = "1-s142"
+font_role = "round"
+fontsize = 126
+align = 2
+x = 960
+y = 947
+outline = 4.8
+shadow = 0
+source_style = "粗圆白字、黑描边，口播硬切。"
+source_boxes = [[316, 956, 1604, 1048]]
+timing_status = "frame-confirmed"
+evidence = ["frames/source/transcript-d/bound-01-367-376.jpg", "frames/source/scan-1fps/scan-19.jpg"]
+
+[[events]]
+id = "1-s143"
+font_role = "round"
+fontsize = 126
+align = 2
+x = 960
+y = 947
+outline = 4.8
+shadow = 0
+source_style = "粗圆白字、黑描边，口播硬切。"
+source_boxes = [[816, 956, 1104, 1048]]
+timing_status = "frame-confirmed"
+evidence = ["frames/source/transcript-d/bound-01-367-376.jpg", "frames/source/scan-1fps/scan-19.jpg"]
+
+[[events]]
+id = "d001"
+font_role = "mincho"
+fontsize = 156
+align = 2
+x = 960
+y = 863
+outline = 4
+shadow = 0
+source_style = "高反差粗明朝白字，黑色轮廓。"
+source_boxes = [[320, 860, 1600, 1052]]
+timing_status = "frame-confirmed"
+evidence = ["frames/source/transcript-d/bound-02-376-383.jpg", "frames/source/scan-1fps/scan-19.jpg"]
+
+[[events]]
+id = "d002"
+font_role = "round"
+fontsize = 126
+align = 2
+x = 960
+y = 947
+outline = 4.8
+shadow = 0
+source_style = "粗圆白字、黑描边，口播硬切。"
+source_boxes = [[684, 956, 1236, 1048]]
+timing_status = "frame-confirmed"
+evidence = ["frames/source/transcript-d/bound-02-376-383.jpg", "frames/source/scan-1fps/scan-19.jpg"]
+
+[[events]]
+id = "1-s144"
+font_role = "round"
+fontsize = 120
+align = 2
+x = 960
+y = 835
+outline = 4.8
+shadow = 0
+source_style = "粗圆白字、黑描边，口播硬切。原字分为两行。"
+source_boxes = [[448, 844, 1472, 1048]]
+timing_status = "frame-confirmed"
+evidence = ["frames/source/transcript-d/bound-02-376-383.jpg", "frames/source/scan-1fps/scan-20.jpg"]
+
+[[events]]
+id = "1-s145"
+font_role = "sans_light"
+fontsize = 72
+align = 2
+x = 960
+y = 971
+outline = 1.6
+shadow = 0
+color = "F5F5F4"
+source_style = "手持实拍中的细白小字幕；译文留在画内原字上方。"
+source_boxes = [[444, 980, 1476, 1044]]
+timing_status = "frame-confirmed"
+evidence = ["frames/source/transcript-d/bound-03-384-399.jpg", "frames/source/scan-1fps/scan-20.jpg"]
+
+[[events]]
+id = "1-s147"
+font_role = "sans_light"
+fontsize = 72
+align = 2
+x = 960
+y = 971
+outline = 1.6
+shadow = 0
+color = "F5F5F4"
+source_style = "手持实拍中的细白小字幕；译文留在画内原字上方。"
+source_boxes = [[788, 980, 1132, 1044]]
+timing_status = "frame-confirmed"
+evidence = ["frames/source/transcript-d/bound-03-384-399.jpg", "frames/source/scan-1fps/scan-20.jpg"]
+
+[[events]]
+id = "1-s149"
+font_role = "sans_light"
+fontsize = 72
+align = 2
+x = 960
+y = 971
+outline = 1.6
+shadow = 0
+color = "F5F5F4"
+source_style = "手持实拍中的细白小字幕；译文留在画内原字上方。"
+source_boxes = [[808, 980, 1112, 1044]]
+timing_status = "frame-confirmed"
+evidence = ["frames/source/transcript-d/bound-03-384-399.jpg", "frames/source/scan-1fps/scan-20.jpg"]
+
+[[events]]
+id = "1-s150"
+font_role = "sans_light"
+fontsize = 72
+align = 2
+x = 960
+y = 971
+outline = 1.6
+shadow = 0
+color = "F5F5F4"
+source_style = "手持实拍中的细白小字幕；译文留在画内原字上方。"
+source_boxes = [[788, 980, 1132, 1044]]
+timing_status = "frame-confirmed"
+evidence = ["frames/source/transcript-d/bound-03-384-399.jpg", "frames/source/scan-1fps/scan-20.jpg"]
+
+[[events]]
+id = "d003"
+font_role = "sans_light"
+fontsize = 72
+align = 2
+x = 960
+y = 971
+outline = 1.6
+shadow = 0
+color = "F5F5F4"
+source_style = "手持实拍中的细白小字幕；译文留在画内原字上方。"
+source_boxes = [[676, 980, 1244, 1044]]
+timing_status = "frame-confirmed"
+evidence = ["frames/source/transcript-d/bound-03-384-399.jpg", "frames/source/scan-1fps/scan-20.jpg"]
+
+[[events]]
+id = "1-s151"
+font_role = "sans_light"
+fontsize = 72
+align = 2
+x = 960
+y = 971
+outline = 1.6
+shadow = 0
+color = "F5F5F4"
+source_style = "手持实拍中的细白小字幕；译文留在画内原字上方。"
+source_boxes = [[788, 980, 1132, 1044]]
+timing_status = "frame-confirmed"
+evidence = ["frames/source/transcript-d/bound-03-384-399.jpg", "frames/source/scan-1fps/scan-20.jpg"]
+
+[[events]]
+id = "1-s152"
+font_role = "sans_regular"
+fontsize = 70
+align = 2
+x = 960
+y = 971
+outline = 4.4
+shadow = 0
+color = "EEEFEF"
+source_style = "现场收音字幕的常规白字，依原画匹配黑边或深色底条。"
+source_boxes = [[740, 980, 1180, 1044]]
+timing_status = "frame-confirmed"
+evidence = ["frames/source/transcript-d/bound-04-400-402.jpg", "frames/source/scan-1fps/scan-21.jpg"]
+
+[[events]]
+id = "1-s153"
+font_role = "sans_regular"
+fontsize = 70
+align = 2
+x = 960
+y = 967
+outline = 0.8
+shadow = 0
+color = "EEEFEF"
+source_style = "现场收音字幕的常规白字，依原画匹配黑边或深色底条。"
+source_boxes = [[740, 976, 1180, 1048]]
+timing_status = "frame-confirmed"
+evidence = ["frames/source/transcript-d/bound-05-406-408.jpg", "frames/source/scan-1fps/scan-21.jpg"]
+backplate = {width = 356, height = 70, color = "111214", x_offset = 0, y_offset = -2, alpha = "15"}
+
+[[events]]
+id = "d004"
+font_role = "sans_regular"
+fontsize = 70
+align = 2
+x = 960
+y = 971
+outline = 4.4
+shadow = 0
+color = "EEEFEF"
+source_style = "现场收音字幕的常规白字，依原画匹配黑边或深色底条。"
+source_boxes = [[812, 980, 1108, 1044]]
+timing_status = "frame-confirmed"
+evidence = ["frames/source/transcript-d/bound-05-406-408.jpg", "frames/source/scan-1fps/scan-21.jpg"]
+
+[[events]]
+id = "1-s154"
+font_role = "sans_light"
+fontsize = 72
+align = 2
+x = 960
+y = 971
+outline = 1.6
+shadow = 0
+color = "F5F5F4"
+source_style = "手持实拍中的细白小字幕；译文留在画内原字上方。"
+source_boxes = [[648, 980, 1272, 1044]]
+timing_status = "frame-confirmed"
+evidence = ["frames/source/transcript-d/bound-06-415-424.jpg", "frames/source/scan-1fps/scan-21.jpg"]
+
+[[events]]
+id = "1-s157"
+font_role = "sans_light"
+fontsize = 72
+align = 2
+x = 960
+y = 971
+outline = 1.6
+shadow = 0
+color = "F5F5F4"
+source_style = "手持实拍中的细白小字幕；译文留在画内原字上方。"
+source_boxes = [[856, 980, 1064, 1044]]
+timing_status = "frame-confirmed"
+evidence = ["frames/source/transcript-d/bound-06-415-424.jpg", "frames/source/scan-1fps/scan-22.jpg"]
+
+[[events]]
+id = "1-s158"
+font_role = "sans_light"
+fontsize = 72
+align = 2
+x = 960
+y = 971
+outline = 1.6
+shadow = 0
+color = "F5F5F4"
+source_style = "手持实拍中的细白小字幕；译文留在画内原字上方。"
+source_boxes = [[808, 980, 1112, 1044]]
+timing_status = "frame-confirmed"
+evidence = ["frames/source/transcript-d/bound-06-415-424.jpg", "frames/source/scan-1fps/scan-22.jpg"]
+
+[[events]]
+id = "d005"
+font_role = "round"
+fontsize = 126
+align = 2
+x = 960
+y = 947
+outline = 4.8
+shadow = 0
+source_style = "粗圆白字、黑描边，口播硬切。"
+source_boxes = [[680, 956, 1240, 1048]]
+timing_status = "frame-confirmed"
+evidence = ["frames/source/transcript-d/bound-07-424-437.jpg", "frames/source/scan-1fps/scan-22.jpg"]
+
+[[events]]
+id = "1-s159"
+font_role = "round"
+fontsize = 123
+align = 2
+x = 960
+y = 947
+outline = 4.8
+shadow = 0
+source_style = "粗圆白字、黑描边，口播硬切。"
+source_boxes = [[84, 956, 1836, 1048]]
+timing_status = "frame-confirmed"
+evidence = ["frames/source/transcript-d/bound-07-424-437.jpg", "frames/source/scan-1fps/scan-22.jpg"]
+
+[[events]]
+id = "1-s160"
+font_role = "serif_regular"
+fontsize = 63
+align = 5
+x = 1061
+y = 745
+outline = 0
+shadow = 0
+color = "46474A"
+source_style = "纸面印刷宋体，译文沿实拍行的斜度落在对应日文下方，跟随纸张位移。"
+source_boxes = [[90, 474, 1820, 900]]
+timing_status = "audio-only"
+evidence = ["frames/source/transcript-d/notice-429s.jpg", "frames/source/scan-1fps/scan-22.jpg"]
+rotation = 9.5
+blur = 0.8
+effect = "slide"
+slide_keyframes = [{ms = 0, x = 973, y = 806, alpha = 0}, {ms = 148, x = 973, y = 806, alpha = 0}, {ms = 189, x = 937, y = 783, alpha = 0}, {ms = 356, x = 937, y = 783, alpha = 0}, {ms = 398, x = 907, y = 763, alpha = 0}, {ms = 565, x = 907, y = 763, alpha = 0}, {ms = 607, x = 873, y = 766, alpha = 0}, {ms = 773, x = 873, y = 766, alpha = 0}, {ms = 815, x = 867, y = 786, alpha = 0}, {ms = 982, x = 867, y = 786, alpha = 0}, {ms = 1023, x = 893, y = 796, alpha = 0}, {ms = 1190, x = 893, y = 796, alpha = 0}, {ms = 1232, x = 930, y = 789, alpha = 0}, {ms = 1398, x = 930, y = 789, alpha = 0}, {ms = 1440, x = 943, y = 779, alpha = 0}, {ms = 2024, x = 937, y = 773, alpha = 0}, {ms = 2066, x = 960, y = 776, alpha = 0}, {ms = 2233, x = 960, y = 776, alpha = 0}, {ms = 2274, x = 990, y = 776, alpha = 0}, {ms = 2441, x = 990, y = 776, alpha = 0}, {ms = 2483, x = 1010, y = 776, alpha = 0}, {ms = 2650, x = 1010, y = 776, alpha = 0}, {ms = 2691, x = 1033, y = 753, alpha = 0}, {ms = 2858, x = 1033, y = 753, alpha = 0}, {ms = 2900, x = 1053, y = 743, alpha = 0}, {ms = 3067, x = 1053, y = 743, alpha = 0}, {ms = 3108, x = 1057, y = 753, alpha = 0}, {ms = 3275, x = 1057, y = 753, alpha = 0}, {ms = 3300, x = 1061, y = 745, alpha = 0}]
+
+[[events]]
+id = "1-s161"
+font_role = "round"
+fontsize = 125
+align = 2
+x = 960
+y = 947
+outline = 4.8
+shadow = 0
+source_style = "粗圆白字、黑描边，口播硬切。"
+source_boxes = [[544, 956, 1376, 1048]]
+timing_status = "frame-confirmed"
+evidence = ["frames/source/transcript-d/bound-07-424-437.jpg", "frames/source/scan-1fps/scan-22.jpg"]
+
+[[events]]
+id = "1-s162"
+font_role = "sans"
+fontsize = 110
+align = 2
+x = 960
+y = 939
+outline = 4.6
+shadow = 0
+source_style = "引用管理告示措辞，方黑白字、实黑边。"
+source_boxes = [[140, 948, 1780, 1052]]
+timing_status = "frame-confirmed"
+evidence = ["frames/source/transcript-d/bound-07-424-437.jpg", "frames/source/scan-1fps/scan-22.jpg"]
+
+[[events]]
+id = "1-s163"
+font_role = "sans"
+fontsize = 110
+align = 2
+x = 960
+y = 939
+outline = 4.6
+shadow = 0
+source_style = "引用管理告示措辞，方黑白字、实黑边。"
+source_boxes = [[264, 948, 1656, 1052]]
+timing_status = "frame-confirmed"
+evidence = ["frames/source/transcript-d/bound-07-424-437.jpg", "frames/source/scan-1fps/scan-22.jpg"]
+
+[[events]]
+id = "1-s164"
+font_role = "mincho"
+fontsize = 142
+align = 2
+x = 960
+y = 911
+outline = 4
+shadow = 0
+source_style = "高反差粗明朝白字，黑色轮廓。"
+source_boxes = [[180, 920, 1740, 1052]]
+timing_status = "frame-confirmed"
+evidence = ["frames/source/transcript-d/bound-08-440-455.jpg", "frames/source/scan-1fps/scan-23.jpg"]
+
+[[events]]
+id = "1-s165"
+font_role = "fracture_sc"
+fontsize = 226
+align = 8
+x = 960
+y = -4
+outline = 7
+shadow = 0
+color = "E00008"
+soft_shadow = { blur = 14, spread = 13, x = 0, y = 1, alpha = "18" }
+source_style = "源界明朝风格的破损红字、外沿黑影。"
+source_boxes = [[712, 828, 1208, 1068]]
+timing_status = "frame-confirmed"
+evidence = ["frames/source/transcript-d/bound-08-440-455.jpg", "frames/source/scan-1fps/scan-23.jpg"]
+
+[[events]]
+id = "1-s166"
+font_role = "fracture_sc"
+fontsize = 132
+align = 2
+x = 960
+y = 742
+outline = 7
+shadow = 0
+soft_shadow = {x = 1, y = 3, spread = 13, blur = 13, alpha = "13"}
+source_style = "作为画面解说居中且水平，紧贴底部日文上方，破损白字配浓黑影。"
+source_boxes = [[220, 732, 1700, 1060]]
+timing_status = "frame-confirmed"
+evidence = ["frames/source/transcript-d/bound-08-440-455.jpg", "frames/source/scan-1fps/scan-23.jpg"]
+
+[[events]]
+id = "1-s167"
+font_role = "mincho"
+fontsize = 154
+align = 2
+x = 960
+y = 895
+outline = 7.2
+shadow = 0
+soft_shadow = {x = 1, y = 3, spread = 13, blur = 13, alpha = "13"}
+source_style = "高反差粗明朝白字，黑色轮廓。"
+source_boxes = [[148, 892, 1772, 1056]]
+timing_status = "frame-confirmed"
+evidence = ["frames/source/transcript-d/bound-08-440-455.jpg", "frames/source/scan-1fps/scan-23.jpg"]
+
+[[events]]
+id = "1-s169"
+font_role = "round"
+fontsize = 120
+align = 8
+x = 960
+y = 0
+outline = 4.8
+shadow = 0
+line_breaks = [6, 10]
+line_advance = 109
+source_style = "粗圆白字、黑描边，口播硬切。原字分为两行。"
+source_boxes = [[308, 844, 1612, 1048]]
+timing_status = "frame-confirmed"
+evidence = ["frames/source/transcript-d/bound-08-440-455.jpg", "frames/source/scan-1fps/scan-23.jpg"]
+
+[[events]]
+id = "1-s170"
+font_role = "mincho"
+fontsize = 135
+align = 2
+x = 960
+y = 899
+outline = 7.2
+shadow = 0
+soft_shadow = {x = 1, y = 3, spread = 13, blur = 13, alpha = "13"}
+source_style = "高反差粗明朝白字，黑色轮廓。"
+source_boxes = [[120, 908, 1800, 1052]]
+timing_status = "frame-confirmed"
+evidence = ["frames/source/transcript-d/bound-08-440-455.jpg", "frames/source/scan-1fps/scan-23.jpg"]
+
+[[events]]
+id = "1-s171"
+font_role = "mincho"
+fontsize = 187
+align = 8
+x = 960
+y = 80
+outline = 6
+shadow = 0
+color = "E00008"
+soft_shadow = { blur = 13, spread = 11, x = 0, y = 1, alpha = "22" }
+source_style = "完好笔画的粗明朝红字，黑轮廓与柔影。"
+source_boxes = [[48, 840, 1872, 1060]]
+timing_status = "frame-confirmed"
+evidence = ["frames/source/transcript-d/bound-09-457-475.jpg", "frames/source/scan-1fps/scan-23.jpg"]
+
+[[events]]
+id = "1-s172"
+font_role = "mincho"
+fontsize = 113
+align = 8
+x = 960
+y = 0
+outline = 5.6
+shadow = 0
+soft_shadow = { blur = 13, spread = 11, x = 0, y = 1, alpha = "22" }
+line_breaks = [6, 8]
+line_advance = 104
+source_style = "高反差粗明朝白字，黑色轮廓。原字分为两行。"
+source_boxes = [[100, 812, 1820, 1052]]
+timing_status = "frame-confirmed"
+evidence = ["frames/source/transcript-d/bound-09-457-475.jpg", "frames/source/scan-1fps/scan-24.jpg"]
+
+[[events]]
+id = "1-s173"
+font_role = "mincho"
+fontsize = 148
+align = 8
+x = 960
+y = 90
+outline = 7.2
+shadow = 0
+soft_shadow = {x = 1, y = 3, spread = 13, blur = 13, alpha = "13"}
+source_style = "高反差粗明朝白字，黑色轮廓。"
+source_boxes = [[112, 904, 1808, 1052]]
+timing_status = "frame-confirmed"
+evidence = ["frames/source/transcript-d/bound-09-457-475.jpg", "frames/source/scan-1fps/scan-24.jpg"]
+
+[[events]]
+id = "1-s174"
+font_role = "mincho"
+fontsize = 145
+align = 8
+x = 960
+y = 88
+outline = 5.4
+shadow = 0
+soft_shadow = { blur = 12, spread = 10, x = 0, y = 1, alpha = "24" }
+source_style = "高反差粗明朝白字，黑色轮廓。"
+source_boxes = [[112, 904, 1808, 1052]]
+timing_status = "frame-confirmed"
+evidence = ["frames/source/transcript-d/bound-09-457-475.jpg", "frames/source/scan-1fps/scan-24.jpg"]
+
+[[events]]
+id = "1-s175"
+font_role = "fracture_sc"
+fontsize = 216
+align = 8
+x = 960
+y = 86
+outline = 7
+shadow = 0
+color = "E00008"
+soft_shadow = { blur = 14, spread = 13, x = 0, y = 1, alpha = "18" }
+source_style = "源界明朝风格的破损红字、外沿黑影。"
+source_boxes = [[40, 816, 1880, 1068]]
+timing_status = "frame-confirmed"
+evidence = ["frames/source/transcript-d/bound-09-457-475.jpg", "frames/source/scan-1fps/scan-24.jpg"]
+
+[[events]]
+id = "badge-ch3"
+supplemental = true
+start = 372.289
+end = 474.557
+text_ja = "③牧瀬凛々子という住人はいません"
+text_zh = "③没有名为牧濑凛凛子的住户"
+font_role = "sans_normal"
+fontsize = 53
+x = 15
+y = 63
+align = 7
+outline = 3.0
+shadow = 0
+source_style = "左上章节角标。常态为窄黑底上的常规无衬线，回顾镜头字号变大并加粗描边。"
+source_boxes = [[8, 4, 645, 51]]
+evidence = ["frames/source/transcript-d/notice-429s.jpg"]
+timing_status = "frame-confirmed"
+color = "F6F6F6"
+backplate = {width = 523, height = 49, color = "000000", alpha = "8E", x_offset = -5, y_offset = 2}
+
+[[events]]
+id = "sup-d-disclaimer"
+supplemental = true
+start = 380.63
+end = 382.507
+text_ja = "※ネットに載っている住所へ行くのは迷惑になるのでやめましょう"
+text_zh = "※请勿前往网上流传的地址，以免打扰他人"
+font_role = "sans_regular"
+fontsize = 54
+x = 960
+y = 108
+align = 8
+outline = 2
+shadow = 0
+source_style = "提醒居中，置于原字上方；和暂停小窗及底部口播同时存在。"
+source_boxes = [[207, 169, 1709, 231]]
+evidence = ["frames/source/transcript-d/hires-verify-2.jpg"]
+timing_status = "frame-confirmed"
+
+[[events]]
+id = "ui-d-field-notice"
+supplemental = true
+start = 406.031
+end = 406.698
+text_ja = "【管理室からのお知らせ】"
+text_zh = "【管理室通知】"
+font_role = "serif_regular"
+fontsize = 35
+x = 1041
+y = 514
+align = 5
+outline = 0
+shadow = 0
+source_style = "纸面印刷宋体，译文沿实拍行的斜度落在对应日文下方，跟随纸张位移。"
+source_boxes = [[610, 413, 1250, 680]]
+evidence = ["frames/source/transcript-d/notice-406s.jpg"]
+timing_status = "sampled-motion"
+color = "46474A"
+outline_color = "DDDDDD"
+rotation = 9.5
+blur = 0.8
+effect = "slide"
+slide_keyframes = [{ms = 0, x = 915, y = 527, alpha = 0}, {ms = 292, x = 938, y = 504, alpha = 0}, {ms = 417, x = 941, y = 520, alpha = 0}, {ms = 542, x = 1015, y = 530, alpha = 0}, {ms = 626, x = 1041, y = 514, alpha = 0}, {ms = 667, x = 1041, y = 514, alpha = 0}]
+
+[[events]]
+id = "ui-d-notice"
+supplemental = true
+start = 427.594
+end = 432.432
+text_ja = "【管理室からのお知らせ】"
+text_zh = "【管理室通知】"
+font_role = "serif_regular"
+fontsize = 74
+x = 1050
+y = 381
+align = 5
+outline = 0
+shadow = 0
+source_style = "纸面印刷宋体，译文沿实拍行的斜度落在对应日文下方，跟随纸张位移。"
+source_boxes = []
+evidence = ["frames/source/transcript-d/notice-429s.jpg"]
+timing_status = "frame-confirmed"
+color = "46474A"
+outline_color = "D7D7D4"
+rotation = 9.5
+blur = 0.8
+effect = "slide"
+slide_keyframes = [{ms = 0, x = 1097, y = 545, alpha = 0}, {ms = 84, x = 1097, y = 545, alpha = 0}, {ms = 125, x = 1084, y = 525, alpha = 0}, {ms = 292, x = 1084, y = 525, alpha = 0}, {ms = 334, x = 1054, y = 501, alpha = 0}, {ms = 501, x = 1054, y = 501, alpha = 0}, {ms = 542, x = 1007, y = 481, alpha = 0}, {ms = 709, x = 1007, y = 481, alpha = 0}, {ms = 751, x = 960, y = 458, alpha = 0}, {ms = 918, x = 960, y = 458, alpha = 0}, {ms = 959, x = 924, y = 435, alpha = 0}, {ms = 1126, x = 924, y = 435, alpha = 0}, {ms = 1168, x = 894, y = 415, alpha = 0}, {ms = 1335, x = 894, y = 415, alpha = 0}, {ms = 1377, x = 860, y = 418, alpha = 0}, {ms = 1543, x = 860, y = 418, alpha = 0}, {ms = 1585, x = 854, y = 438, alpha = 0}, {ms = 1752, x = 854, y = 438, alpha = 0}, {ms = 1793, x = 880, y = 448, alpha = 0}, {ms = 1960, x = 880, y = 448, alpha = 0}, {ms = 2002, x = 917, y = 441, alpha = 0}, {ms = 2168, x = 917, y = 441, alpha = 0}, {ms = 2210, x = 930, y = 431, alpha = 0}, {ms = 2794, x = 924, y = 425, alpha = 0}, {ms = 2836, x = 947, y = 428, alpha = 0}, {ms = 3003, x = 947, y = 428, alpha = 0}, {ms = 3044, x = 977, y = 428, alpha = 0}, {ms = 3211, x = 977, y = 428, alpha = 0}, {ms = 3253, x = 997, y = 428, alpha = 0}, {ms = 3420, x = 997, y = 428, alpha = 0}, {ms = 3461, x = 1020, y = 405, alpha = 0}, {ms = 3628, x = 1020, y = 405, alpha = 0}, {ms = 3670, x = 1040, y = 395, alpha = 0}, {ms = 4045, x = 1044, y = 405, alpha = 0}, {ms = 4087, x = 1050, y = 391, alpha = 0}, {ms = 4254, x = 1050, y = 391, alpha = 0}, {ms = 4296, x = 1050, y = 381, alpha = 0}, {ms = 4504, x = 1057, y = 375, alpha = 0}, {ms = 4838, x = 1050, y = 381, alpha = 0}]
+
+[[events]]
+id = "ui-d-window-dialogue"
+supplemental = true
+start = 465.34
+end = 470.428
+text_ja = "なんの用ですか？"
+text_zh = "你有什么事？"
+font_role = "sans_regular"
+fontsize = 53
+x = 960
+y = 772
+align = 2
+outline = 0.8
+shadow = 0
+source_style = "画中画缓慢放大，内嵌对白沿中线下移。中文和黑底随原对白同步放大，贴在日文底条上方。"
+source_boxes = [[776, 778, 1144, 836]]
+evidence = ["frames/source/transcript-d/bound-09-457-475.jpg"]
+timing_status = "frame-confirmed"
+color = "EEEFEF"
+backplate = {width = 282, height = 55, color = "000000", x_offset = 0, y_offset = -2, alpha = "59"}
+effect = "slide"
+slide_keyframes = [{ms = 0, x = 960, y = 772, scale = 100, alpha = 0}, {ms = 5088, x = 960, y = 816, scale = 112, alpha = 0}]
+
+[[events]]
+id = "ui-d-field-notice-body"
+supplemental = true
+start = 406.031
+end = 406.698
+text_ja = "当マンションに、牧瀬凛々子という住人はいません。"
+text_zh = "本公寓没有名为牧濑凛凛子的住户。"
+font_role = "serif_regular"
+fontsize = 33
+x = 1051
+y = 658
+align = 5
+outline = 0
+shadow = 0
+source_style = "纸面印刷宋体，译文沿实拍行的斜度落在对应日文下方，跟随纸张位移。"
+source_boxes = [[610, 413, 1250, 680]]
+evidence = ["frames/source/transcript-d/notice-406s.jpg"]
+timing_status = "sampled-motion"
+color = "46474A"
+outline_color = "DDDDDD"
+rotation = 9.5
+blur = 0.8
+effect = "slide"
+slide_keyframes = [{ms = 0, x = 925, y = 671, alpha = 0}, {ms = 292, x = 948, y = 648, alpha = 0}, {ms = 417, x = 951, y = 664, alpha = 0}, {ms = 542, x = 1025, y = 674, alpha = 0}, {ms = 626, x = 1051, y = 658, alpha = 0}, {ms = 667, x = 1051, y = 658, alpha = 0}]
+

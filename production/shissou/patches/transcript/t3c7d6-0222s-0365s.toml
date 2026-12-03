@@ -1,0 +1,481 @@
+created_by = "t3c7d6"
+start = 222
+end = 365
+summary = "222-365s 依据原画内嵌字幕逐帧对齐源字、分行、标点与精确帧 PTS；1-s122/1-s123 为画面推文卡片朗读（无底部内嵌字幕），c004 为推文特写切镜期间的口播（无底部内嵌字幕）。"
+# Visual evidence inspected:
+# - frames/source/scan-1fps/scan-12.jpg through scan-19.jpg (1 fps overview)
+# - frames/source/transcript-c/boundary-sheet-00.jpg through boundary-sheet-11.jpg (decoded frame-exact PTS around every transition)
+# - frames/source/transcript-c/detail-331-334.jpg, detail-362-364.jpg (dense frame checks)
+# - frames/source/transcript-c/stills/still-*.jpg (1920x1080 full-res glyph & concurrent on-screen text verification)
+
+[[operations]]
+op = "delete"
+segment_id = "1-s87"
+[[operations]]
+op = "delete"
+segment_id = "1-s91"
+[[operations]]
+op = "delete"
+segment_id = "1-s108"
+[[operations]]
+op = "delete"
+segment_id = "1-s116"
+[[operations]]
+op = "delete"
+segment_id = "1-s119"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s86"
+start = 223.765
+end = 225.892
+ja = "不可解な点1つ目"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s88"
+start = 225.892
+end = 228.645
+ja = "①水曜2時〜4時の空白"
+skip_checks = [{ code = "subtitle_gap_too_short", reason = "原画225.850/225.892秒硬切连续切换，不插入人工留白。" }]
+
+[[operations]]
+op = "edit"
+segment_id = "1-s89"
+start = 228.645
+end = 231.898
+ja = "凛々子氏の配信時間は\n日によってバラバラだったようですが"
+skip_checks = [{ code = "subtitle_gap_too_short", reason = "原画228.603/228.645秒硬切连续切换，不插入人工留白。" }]
+
+[[operations]]
+op = "edit"
+segment_id = "1-s90"
+start = 231.898
+end = 237.779
+ja = "三年間で一度も\n配信の行われなかった時間帯"
+skip_checks = [
+  { code = "subtitle_gap_too_short", reason = "原画231.857/231.898秒硬切连续切换，不插入人工留白。" },
+  { code = "ja_line_break_can_merge_soft", reason = "原画内嵌字幕固定为两行排版。" },
+]
+
+[[operations]]
+op = "edit"
+segment_id = "1-s92"
+start = 237.779
+end = 240.156
+ja = "水曜2時〜4時"
+skip_checks = [{ code = "subtitle_gap_too_short", reason = "原画237.737/237.779秒硬切连续切换，不插入人工留白。" }]
+
+[[operations]]
+op = "edit"
+segment_id = "1-s93"
+start = 240.156
+end = 241.825
+ja = "こちらは3年間の配信を"
+skip_checks = [{ code = "subtitle_gap_too_short", reason = "原画240.115/240.156秒硬切连续切换，不插入人工留白。" }]
+
+[[operations]]
+op = "edit"
+segment_id = "1-s94"
+start = 244.035
+end = 245.119
+ja = "ご覧の通り"
+skip_checks = [{ code = "subtitle_gap_too_short", reason = "原画243.994/244.035秒硬切连续切换，不插入人工留白。" }]
+
+[[operations]]
+op = "edit"
+segment_id = "1-s95"
+start = 248.832
+end = 250.751
+ja = "毎週この時間に差し掛かると"
+skip_checks = [{ code = "subtitle_gap_too_short", reason = "原画248.790/248.832秒硬切连续切换，不插入人工留白。" }]
+
+[[operations]]
+op = "edit"
+segment_id = "1-s96"
+start = 250.751
+end = 254.588
+ja = "慌てて配信が切り上げられる様子も\n目撃されています"
+skip_checks = [{ code = "subtitle_gap_too_short", reason = "原画250.709/250.751秒硬切连续切换，不插入人工留白。" }]
+
+[[operations]]
+op = "edit"
+segment_id = "1-s97"
+start = 254.588
+end = 258.049
+ja = "この件に関して\n本人が触れることは一度もないことから"
+skip_checks = [{ code = "subtitle_gap_too_short", reason = "原画254.546/254.588秒硬切连续切换，不插入人工留白。" }]
+
+[[operations]]
+op = "edit"
+segment_id = "1-s98"
+start = 258.049
+end = 261.386
+ja = "徹底して言及を避けている？"
+skip_checks = [{ code = "subtitle_gap_too_short", reason = "原画258.007/258.049秒硬切连续切换，不插入人工留白。" }]
+
+[[operations]]
+op = "edit"
+segment_id = "1-s99"
+start = 261.386
+end = 263.221
+ja = "さらに注目されるのが"
+skip_checks = [{ code = "subtitle_gap_too_short", reason = "原画261.344/261.386秒硬切连续切换，不插入人工留白。" }]
+
+[[operations]]
+op = "edit"
+segment_id = "1-s100"
+start = 263.221
+end = 266.308
+ja = "アカウント削除の時間"
+skip_checks = [{ code = "subtitle_gap_too_short", reason = "原画263.179/263.221秒硬切连续切换，不插入人工留白。" }]
+
+[[operations]]
+op = "edit"
+segment_id = "1-s101"
+start = 266.308
+end = 268.268
+ja = "水曜02:01"
+skip_checks = [{ code = "subtitle_gap_too_short", reason = "原画266.266/266.308秒硬切连续切换，不插入人工留白。" }]
+
+[[operations]]
+op = "edit"
+segment_id = "1-s102"
+start = 268.268
+end = 271.313
+ja = "偶然にしては出来過ぎですよね"
+skip_checks = [{ code = "subtitle_gap_too_short", reason = "原画268.227/268.268秒硬切连续切换，不插入人工留白。" }]
+
+[[operations]]
+op = "edit"
+segment_id = "1-s103"
+start = 271.313
+end = 274.817
+ja = "一週間に一度\n2時間という固定の空白時間"
+skip_checks = [
+  { code = "subtitle_gap_too_short", reason = "原画271.271/271.313秒硬切连续切换，不插入人工留白。" },
+  { code = "ja_line_break_can_merge_soft", reason = "原画内嵌字幕固定为两行排版。" },
+]
+
+[[operations]]
+op = "edit"
+segment_id = "1-s104"
+start = 274.817
+end = 277.069
+ja = "そしてそのタイミングで一斉削除"
+skip_checks = [{ code = "subtitle_gap_too_short", reason = "原画274.775/274.817秒硬切连续切换，不插入人工留白。" }]
+
+[[operations]]
+op = "edit"
+segment_id = "1-s105"
+start = 277.069
+end = 280.071
+ja = "一体何が行われていたのか"
+skip_checks = [{ code = "subtitle_gap_too_short", reason = "原画277.027/277.069秒硬切连续切换，不插入人工留白。" }]
+
+[[operations]]
+op = "edit"
+segment_id = "1-s106"
+start = 283.950
+end = 286.161
+ja = "不可解な点二つ目"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s107"
+start = 286.161
+end = 288.705
+ja = "②消えていく痕跡"
+skip_checks = [{ code = "subtitle_gap_too_short", reason = "原画286.119/286.161秒硬切连续切换，不插入人工留白。" }]
+
+[[operations]]
+op = "edit"
+segment_id = "1-s109"
+start = 288.705
+end = 289.956
+ja = "少しずつ収集してきた"
+skip_checks = [{ code = "subtitle_gap_too_short", reason = "原画288.664/288.705秒硬切连续切换，不插入人工留白。" }]
+
+[[operations]]
+op = "edit"
+segment_id = "1-s110"
+start = 292.501
+end = 295.587
+ja = "一斉に削除"
+skip_checks = [{ code = "subtitle_gap_too_short", reason = "原画292.459/292.501秒硬切连续切换，不插入人工留白。" }]
+
+[[operations]]
+op = "edit"
+segment_id = "1-s111"
+start = 295.587
+end = 297.964
+ja = "ファンサーバーで検証配信をしていた際"
+skip_checks = [{ code = "subtitle_gap_too_short", reason = "原画295.546/295.587秒硬切连续切换，不插入人工留白。" }]
+
+[[operations]]
+op = "edit"
+segment_id = "1-s112"
+start = 297.964
+end = 299.966
+ja = "一次資料や参考画像などが"
+skip_checks = [{ code = "subtitle_gap_too_short", reason = "原画297.923/297.964秒硬切连续切换，不插入人工留白。" }]
+
+[[operations]]
+op = "edit"
+segment_id = "1-s113"
+start = 299.966
+end = 302.010
+ja = "次々に消されていった"
+skip_checks = [{ code = "subtitle_gap_too_short", reason = "原画299.925/299.966秒硬切连续切换，不插入人工留白。" }]
+
+[[operations]]
+op = "edit"
+segment_id = "1-s114"
+start = 302.010
+end = 302.677
+ja = "さらに"
+skip_checks = [{ code = "subtitle_gap_too_short", reason = "原画301.968/302.010秒硬切连续切换，不插入人工留白。" }]
+
+[[operations]]
+op = "edit"
+segment_id = "1-s115"
+start = 302.677
+end = 306.765
+ja = "削除の範囲は証拠画像や\n情報資料だけに留まりません"
+skip_checks = [{ code = "subtitle_gap_too_short", reason = "原画302.636/302.677秒硬切连续切换，不插入人工留白。" }]
+
+[[operations]]
+op = "edit"
+segment_id = "1-s117"
+start = 306.765
+end = 309.101
+ja = "牧瀬凛々子に関する情報発信を率いていた"
+skip_checks = [{ code = "subtitle_gap_too_short", reason = "原画306.723/306.765秒硬切连续切换，不插入人工留白。" }]
+
+[[operations]]
+op = "edit"
+segment_id = "1-s118"
+start = 309.101
+end = 310.602
+ja = "調査アカウントまでもが"
+skip_checks = [{ code = "subtitle_gap_too_short", reason = "原画309.059/309.101秒硬切连续切换，不插入人工留白。" }]
+
+[[operations]]
+op = "edit"
+segment_id = "1-s120"
+start = 310.602
+end = 313.230
+ja = "突然削除"
+skip_checks = [{ code = "subtitle_gap_too_short", reason = "原画310.560/310.602秒硬切连续切换，不插入人工留白。" }]
+
+[[operations]]
+op = "edit"
+segment_id = "1-s121"
+start = 313.230
+end = 315.941
+ja = "そして彼女が残した\n最後の投稿がこちら"
+skip_checks = [
+  { code = "subtitle_gap_too_short", reason = "原画313.188/313.230秒硬切连续切换，不插入人工留白。" },
+  { code = "ja_line_break_can_merge_soft", reason = "原画内嵌字幕固定为两行排版。" },
+]
+
+[[operations]]
+op = "edit"
+segment_id = "1-s122"
+start = 316.46
+end = 319.56
+ja = "牧瀬凛々子さんの失踪から、今日で四十九日になります。"
+skip_checks = [
+  { code = "ja_common_punctuation", reason = "原画推文卡片原文含顿号与句号，按画面原文保留。" },
+  { code = "ja_terminal_punctuation", reason = "原画推文卡片原文第一句带句号，按画面原文保留。" },
+]
+
+[[operations]]
+op = "edit"
+segment_id = "1-s123"
+start = 319.82
+end = 322.80
+ja = "そろそろ、区切りをつけて、本当のことに向き合いませんか"
+skip_checks = [{ code = "ja_common_punctuation", reason = "原画推文卡片原文含顿号，按画面原文保留。" }]
+
+[[operations]]
+op = "edit"
+segment_id = "1-s124"
+start = 322.989
+end = 324.282
+ja = "これまでこのアカウントは"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s125"
+start = 324.282
+end = 327.660
+ja = "あくまで中立的な立ち位置"
+skip_checks = [{ code = "subtitle_gap_too_short", reason = "原画324.240/324.282秒硬切连续切换，不插入人工留白。" }]
+
+[[operations]]
+op = "edit"
+segment_id = "1-s126"
+start = 327.660
+end = 329.454
+ja = "しかし最後のこの投稿"
+skip_checks = [{ code = "subtitle_gap_too_short", reason = "原画327.619/327.660秒硬切连续切换，不插入人工留白。" }]
+
+[[operations]]
+op = "edit"
+segment_id = "1-s127"
+start = 329.454
+end = 332.123
+ja = "『本当のことに向き合いませんか』"
+skip_checks = [{ code = "subtitle_gap_too_short", reason = "原画329.412/329.454秒硬切连续切换，不插入人工留白。" }]
+
+[[operations]]
+op = "edit"
+segment_id = "1-s128"
+start = 333.834
+end = 335.794
+ja = "四十九日と添えていることから"
+skip_checks = [{ code = "subtitle_gap_too_short", reason = "原画333.792/333.834秒由白底推文特写硬切至此字幕，不插入人工留白。" }]
+
+[[operations]]
+op = "edit"
+segment_id = "1-s129"
+start = 335.794
+end = 337.755
+ja = "一見死亡説を指しているようですが"
+skip_checks = [{ code = "subtitle_gap_too_short", reason = "原画335.753/335.794秒硬切连续切换，不插入人工留白。" }]
+
+[[operations]]
+op = "edit"
+segment_id = "1-s130"
+start = 337.755
+end = 340.757
+ja = "これまでの傾向から見ても\nかなり主観的な文章であり"
+skip_checks = [{ code = "subtitle_gap_too_short", reason = "原画337.713/337.755秒硬切连续切换，不插入人工留白。" }]
+
+[[operations]]
+op = "edit"
+segment_id = "1-s131"
+start = 340.757
+end = 343.426
+ja = "わざと明言を避けている？"
+skip_checks = [{ code = "subtitle_gap_too_short", reason = "原画340.716/340.757秒硬切连续切换，不插入人工留白。" }]
+
+[[operations]]
+op = "edit"
+segment_id = "1-s132"
+start = 343.426
+end = 346.221
+ja = "もし本当にその結論に至っただけだとして"
+skip_checks = [{ code = "subtitle_gap_too_short", reason = "原画343.385/343.426秒硬切连续切换，不插入人工留白。" }]
+
+[[operations]]
+op = "edit"
+segment_id = "1-s133"
+start = 346.221
+end = 349.850
+ja = "アカウントを削除する必要は？"
+skip_checks = [{ code = "subtitle_gap_too_short", reason = "原画346.179/346.221秒硬切连续切换，不插入人工留白。" }]
+
+[[operations]]
+op = "edit"
+segment_id = "1-s134"
+start = 349.850
+end = 351.601
+ja = "そう、消したのではなく"
+skip_checks = [
+  { code = "subtitle_gap_too_short", reason = "原画349.808/349.850秒硬切连续切换，不插入人工留白。" },
+  { code = "ja_common_punctuation", reason = "原画内嵌字幕原文「そう、消したのではなく」保留顿号。" },
+]
+
+[[operations]]
+op = "edit"
+segment_id = "1-s135"
+start = 351.601
+end = 353.019
+ja = "『消された』"
+skip_checks = [{ code = "subtitle_gap_too_short", reason = "原画351.560/351.601秒硬切连续切换，不插入人工留白。" }]
+
+[[operations]]
+op = "edit"
+segment_id = "1-s136"
+start = 355.605
+end = 357.857
+ja = "彼女が最後に置いていった違和感"
+skip_checks = [{ code = "subtitle_gap_too_short", reason = "原画355.563/355.605秒硬切连续切换，不插入人工留白。" }]
+
+[[operations]]
+op = "edit"
+segment_id = "1-s137"
+start = 357.857
+end = 359.192
+ja = "言いたくても言えなかった"
+skip_checks = [{ code = "subtitle_gap_too_short", reason = "原画357.816/357.857秒硬切连续切换，不插入人工留白。" }]
+
+[[operations]]
+op = "edit"
+segment_id = "1-s138"
+start = 359.192
+end = 364.072
+ja = "『本当のこと』が指し示すもの"
+skip_checks = [{ code = "subtitle_gap_too_short", reason = "原画359.150/359.192秒硬切连续切换，不插入人工留白。" }]
+
+[[operations]]
+op = "insert"
+segment_id = "c001"
+start = 241.825
+end = 244.035
+speaker = "speaker_0"
+ja = "曜日と時間別にまとめた図"
+[[operations]]
+op = "edit"
+segment_id = "c001"
+skip_checks = [{ code = "subtitle_gap_too_short", reason = "原画241.783/241.825秒硬切连续切换，不插入人工留白。" }]
+
+[[operations]]
+op = "insert"
+segment_id = "c002"
+start = 245.119
+end = 248.832
+speaker = "speaker_0"
+ja = "水曜2時から4時の間だけが\n不自然に抜け落ちている"
+[[operations]]
+op = "edit"
+segment_id = "c002"
+skip_checks = [{ code = "subtitle_gap_too_short", reason = "原画245.078/245.119秒硬切连续切换，不插入人工留白。" }]
+
+[[operations]]
+op = "insert"
+segment_id = "c003"
+start = 289.956
+end = 292.501
+speaker = "speaker_0"
+ja = "牧瀬凛々子に関する資料や情報"
+[[operations]]
+op = "edit"
+segment_id = "c003"
+skip_checks = [{ code = "subtitle_gap_too_short", reason = "原画289.915/289.956秒硬切连续切换，不插入人工留白。" }]
+
+[[operations]]
+op = "insert"
+segment_id = "c004"
+start = 332.123
+end = 333.834
+speaker = "speaker_0"
+ja = "本当のこととは"
+[[operations]]
+op = "edit"
+segment_id = "c004"
+skip_checks = [{ code = "subtitle_gap_too_short", reason = "原画332.082/332.123秒硬切为白底推文特写镜头（无底部内嵌字幕，对应口播）。" }]
+
+[[operations]]
+op = "insert"
+segment_id = "c005"
+start = 353.019
+end = 355.605
+speaker = "speaker_0"
+ja = "『消さざるを得なかった』"
+[[operations]]
+op = "edit"
+segment_id = "c005"
+skip_checks = [{ code = "subtitle_gap_too_short", reason = "原画352.977/353.019秒硬切连续切换，不插入人工留白。" }]

@@ -1,0 +1,21 @@
+directory = ".cache/fracture"
+
+[fracture]
+original = "../../fonts/genkai/Genkaimincho.ttf"
+fallback = "../../fonts/mincho/SourceHanSerifSC-Heavy.otf"
+original_label = "Genkai Mincho original outline"
+fallback_label = "Source Han Serif SC Heavy + static fracture approximation"
+license = "../../fonts/mincho/LICENSE.txt"
+fallback_license_name = "OFL-SourceHanSerif.txt"
+original_license_name = "OFL-Genkai.txt"
+original_license_note = "Derivative design: FLOP DESIGN / Genkai Mincho (https://booth.pm/ja/items/1028548)."
+
+[[fracture.jobs]]
+family = "ShissouFractureSC"
+text = "『知名主播失踪事件』注销甚至安危不明并非单纯的难以解释谜团整条视频被删除做好觉悟自●说浮出水面黑粉评论「前最后一次直」初也是\"点赞随即①周三凌晨2～4空白0:1②断消痕迹齐突然要真相呢又有必账号吗？抹了得违和感③没为牧濑凛子住户反常这个人存在于此他管理员④搅局者现行动共通隐秘欺瞒封闭态重大进展新书发布本月创刊什么对劲预谋想谈笔当可观金额掩盖环心脏吓猛地紧"
+melt = false
+
+[fracture.provenance]
+original_source = "https://booth.pm/ja/items/1028548"
+sc_source = "https://github.com/adobe-fonts/source-han-serif"
+limitation = "Limited caption font. Missing simplified Chinese glyphs use deterministic fractured Source Han Serif outlines; not an identification of the original video font."

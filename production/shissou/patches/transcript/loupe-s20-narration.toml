@@ -1,0 +1,26 @@
+[[operations]]
+op = "edit"
+segment_id = "1-s20"
+end = 56.2
+
+[[operations]]
+op = "insert"
+segment_id = "narr-a-trace"
+start = 56.25
+end = 57.64
+speaker = "speaker_0"
+ja = "完全に消息を絶ち"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s21"
+end = 58.82
+skip_checks = []
+
+[[operations]]
+op = "insert"
+segment_id = "narr-a-stir"
+start = 58.94
+end = 61.52
+speaker = "speaker_0"
+ja = "という一部界隈を騒然とさせている事件です"

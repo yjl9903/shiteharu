@@ -1,0 +1,504 @@
+created_by = "t1a9f2"
+start = 0
+end = 103
+summary = "0-103s 原画字幕完全对齐：还原内嵌日文源字、分行与精确帧 PTS（含开场横滚字幕与卡点切替）；1-s19 为三平台 Logo 演出无画面字幕口播，沿用 ASR。"
+# Evidence inspected:
+# - frames/source/scan-1fps/scan-01.jpg through scan-06.jpg
+# - frames/source/transcript-a/b01-opening.jpg through b15-fullres-details.jpg
+# - .cache/frame-pts.json (verified 0 diffs against full ffprobe best_effort_timestamp_time)
+# Source boundaries use first visible frame PTS for start and next caption/disappearance frame PTS for end.
+# Continuous hard cuts intentionally have 0ms gap.
+
+[[operations]]
+op = "delete"
+segment_id = "1-s30"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s1"
+start = 0.000
+end = 1.335
+ja = "ばんわんこ"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s2"
+start = 1.335
+end = 7.049
+ja = "都市伝説って全然信じないし作り話だと思ってるよ当たり前じゃんって言いながら本当はちょっとだけ信じてる"
+skip_checks = [
+  { code = "subtitle_gap_too_short", reason = "原画1.293/1.335秒で横スクロール開始（連続切替）。" },
+  { code = "ja_line_hard_limit", reason = "原画の一続きの巨大横スクロール字幕全文。静的字幕の字数上限で分割しない。" },
+]
+
+[[operations]]
+op = "edit"
+segment_id = "1-s3"
+start = 7.049
+end = 8.384
+ja = "皆さーん"
+skip_checks = [{ code = "subtitle_gap_too_short", reason = "原画7.007/7.049秒の連続切替。" }]
+
+[[operations]]
+op = "edit"
+segment_id = "1-s4"
+start = 8.384
+end = 9.635
+ja = "なにしてはる～"
+skip_checks = [{ code = "subtitle_gap_too_short", reason = "原画8.342/8.384秒の連続切替。" }]
+
+[[operations]]
+op = "edit"
+segment_id = "1-s5"
+start = 9.635
+end = 12.179
+ja = "どうも時事解説・都市伝説系Vtuberの"
+skip_checks = [{ code = "subtitle_gap_too_short", reason = "原画9.593/9.635秒の連続切替。" }]
+
+[[operations]]
+op = "edit"
+segment_id = "1-s6"
+start = 13.597
+end = 16.225
+ja = "連絡周りが苦手すぎて連絡をもらうとき大体"
+skip_checks = [{ code = "subtitle_gap_too_short", reason = "原画13.556/13.597秒の連続切替。" }]
+
+[[operations]]
+op = "edit"
+segment_id = "1-s7"
+start = 18.060
+end = 20.938
+ja = "死んでも平気で半年くらい\n見つからないんじゃないかな"
+skip_checks = [{ code = "subtitle_gap_too_short", reason = "原画18.018/18.060秒の連続切替。" }]
+
+[[operations]]
+op = "edit"
+segment_id = "1-s8"
+start = 20.938
+end = 22.105
+ja = "孤独死か？"
+skip_checks = [{ code = "subtitle_gap_too_short", reason = "原画20.896/20.938秒の連続切替。" }]
+
+[[operations]]
+op = "edit"
+segment_id = "1-s9"
+start = 22.105
+end = 23.857
+ja = "さて今回解説するのは"
+skip_checks = [{ code = "subtitle_gap_too_short", reason = "原画22.064/22.105秒の連続切替。" }]
+
+[[operations]]
+op = "edit"
+segment_id = "1-s10"
+start = 27.944
+end = 28.612
+ja = "謎多き"
+skip_checks = [{ code = "subtitle_gap_too_short", reason = "原画27.902/27.944秒の連続切替。" }]
+
+[[operations]]
+op = "edit"
+segment_id = "1-s11"
+start = 30.697
+end = 31.406
+ja = "みなさんは"
+skip_checks = [{ code = "subtitle_gap_too_short", reason = "原画30.656/30.697秒の連続切替。" }]
+
+[[operations]]
+op = "edit"
+segment_id = "1-s12"
+start = 34.368
+end = 35.327
+ja = "私はこの件で"
+skip_checks = [{ code = "subtitle_gap_too_short", reason = "原画34.326/34.368秒の連続切替。" }]
+
+[[operations]]
+op = "edit"
+segment_id = "1-s13"
+start = 36.829
+end = 37.913
+ja = "冒頭の挨拶"
+skip_checks = [{ code = "subtitle_gap_too_short", reason = "原画36.787/36.829秒の連続切替。" }]
+
+[[operations]]
+op = "edit"
+segment_id = "1-s14"
+start = 37.913
+end = 40.165
+ja = "「各自の地獄お疲れ様です」"
+skip_checks = [{ code = "subtitle_gap_too_short", reason = "原画37.871/37.913秒の連続切替。" }]
+
+[[operations]]
+op = "edit"
+segment_id = "1-s15"
+start = 40.916
+end = 42.167
+ja = "登録者約17万人"
+skip_checks = [{ code = "subtitle_gap_too_short", reason = "原画40.874/40.916秒の連続切替。" }]
+
+[[operations]]
+op = "edit"
+segment_id = "1-s16"
+start = 42.167
+end = 43.835
+ja = "活動歴約3年"
+skip_checks = [{ code = "subtitle_gap_too_short", reason = "原画42.125/42.167秒の連続切替。" }]
+
+[[operations]]
+op = "edit"
+segment_id = "1-s17"
+start = 43.835
+end = 47.089
+ja = "夜の雑談配信・お悩み相談"
+skip_checks = [{ code = "subtitle_gap_too_short", reason = "原画43.794/43.835秒の連続切替。" }]
+
+[[operations]]
+op = "edit"
+segment_id = "1-s18"
+start = 49.300
+end = 50.884
+ja = "しかしある日の夜"
+skip_checks = [{ code = "subtitle_gap_too_short", reason = "原画49.258/49.300秒の連続切替。" }]
+
+[[operations]]
+op = "edit"
+segment_id = "1-s19"
+start = 52.386
+end = 55.639
+ja = "YouTube・X・Instagram すべてのアカウントを"
+reason = "原画52.386-55.639秒はYouTube/X/Instagramのロゴ演出のみで画面字幕なし。ASR口播をロゴ演出区間に合わせて保持。"
+skip_checks = [{ code = "subtitle_gap_too_short", reason = "原画52.344/52.386秒で前字幕消去と同時にYouTubeロゴ出現。" }]
+
+[[operations]]
+op = "edit"
+segment_id = "1-s20"
+start = 55.639
+end = 57.974
+ja = "削除"
+skip_checks = [{ code = "subtitle_gap_too_short", reason = "原画55.597/55.639秒でロゴ演出から「削除」へ連続切替。" }]
+
+[[operations]]
+op = "edit"
+segment_id = "1-s21"
+start = 57.974
+end = 61.561
+ja = "安否すら不明"
+skip_checks = [{ code = "subtitle_gap_too_short", reason = "原画57.933/57.974秒の連続切替。" }]
+
+[[operations]]
+op = "edit"
+segment_id = "1-s22"
+start = 61.561
+end = 62.688
+ja = "そしてこの件"
+skip_checks = [{ code = "subtitle_gap_too_short", reason = "原画61.520/61.561秒の連続切替。" }]
+
+[[operations]]
+op = "edit"
+segment_id = "1-s23"
+start = 64.940
+end = 66.483
+ja = "追えば追うほど浮き彫りになる"
+skip_checks = [{ code = "subtitle_gap_too_short", reason = "原画64.898/64.940秒の連続切替。" }]
+
+[[operations]]
+op = "edit"
+segment_id = "1-s24"
+start = 68.652
+end = 70.237
+ja = "水曜深夜の空白"
+skip_checks = [{ code = "subtitle_gap_too_short", reason = "原画68.610秒の1フレーム空欄を経て68.652秒に左から出現（実測42ms）。" }]
+
+[[operations]]
+op = "edit"
+segment_id = "1-s25"
+start = 70.237
+end = 72.364
+ja = "消えていく痕跡"
+skip_checks = [{ code = "subtitle_gap_too_short", reason = "原画70.237秒に2枚目のカードとして出現。" }]
+
+[[operations]]
+op = "edit"
+segment_id = "1-s26"
+start = 72.364
+end = 74.116
+ja = "不自然なマンションの張り紙"
+skip_checks = [{ code = "subtitle_gap_too_short", reason = "原画72.364秒に3枚目のカードとして出現、74.116秒に完全消去。" }]
+
+[[operations]]
+op = "edit"
+segment_id = "1-s27"
+start = 74.199
+end = 75.242
+ja = "皆さんご存じ"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s28"
+start = 75.242
+end = 78.662
+ja = "大手某都市伝説チャンネルが\nこの事件を取り上げた後"
+skip_checks = [{ code = "subtitle_gap_too_short", reason = "原画75.200/75.242秒の連続切替。" }]
+
+[[operations]]
+op = "edit"
+segment_id = "1-s29"
+start = 78.662
+end = 82.624
+ja = "動画ごと削除"
+skip_checks = [{ code = "subtitle_gap_too_short", reason = "原画78.620/78.662秒の連続切替。" }]
+
+[[operations]]
+op = "edit"
+segment_id = "1-s31"
+start = 82.624
+end = 87.087
+ja = "まるで「これ以上追うな」という警告"
+skip_checks = [{ code = "subtitle_gap_too_short", reason = "原画82.583/82.624秒の連続切替。" }]
+
+[[operations]]
+op = "edit"
+segment_id = "1-s32"
+start = 87.087
+end = 87.796
+ja = "ということで"
+skip_checks = [{ code = "subtitle_gap_too_short", reason = "原画87.045/87.087秒の連続切替。" }]
+
+[[operations]]
+op = "edit"
+segment_id = "1-s33"
+start = 89.715
+end = 91.967
+ja = "なぜ今取り上げることになったのか"
+skip_checks = [{ code = "subtitle_gap_too_short", reason = "原画89.673/89.715秒の連続切替。" }]
+
+[[operations]]
+op = "edit"
+segment_id = "1-s34"
+start = 91.967
+end = 94.428
+ja = "削除覚悟"
+skip_checks = [{ code = "subtitle_gap_too_short", reason = "原画91.925/91.967秒の連続切替。" }]
+
+[[operations]]
+op = "edit"
+segment_id = "1-s35"
+start = 94.428
+end = 96.805
+ja = "消される前に\nチャンネル登録と通知をONにして"
+skip_checks = [{ code = "subtitle_gap_too_short", reason = "原画94.386/94.428秒の連続切替。" }]
+
+[[operations]]
+op = "edit"
+segment_id = "1-s36"
+start = 99.350
+end = 101.602
+ja = "それでは参りましょう"
+skip_checks = [{ code = "subtitle_gap_too_short", reason = "原画99.308/99.350秒の連続切替。" }]
+
+[[operations]]
+op = "insert"
+segment_id = "a001"
+start = 12.179
+end = 13.597
+speaker = "speaker_0"
+ja = "してはると申します"
+
+[[operations]]
+op = "edit"
+segment_id = "a001"
+skip_checks = [{ code = "subtitle_gap_too_short", reason = "原画12.137/12.179秒の連続切替。" }]
+
+[[operations]]
+op = "insert"
+segment_id = "a002"
+start = 16.225
+end = 17.017
+speaker = "speaker_0"
+ja = "生きてる？"
+
+[[operations]]
+op = "edit"
+segment_id = "a002"
+skip_checks = [{ code = "subtitle_gap_too_short", reason = "原画16.183/16.225秒の連続切替。" }]
+
+[[operations]]
+op = "insert"
+segment_id = "a003"
+start = 17.017
+end = 18.060
+speaker = "speaker_0"
+ja = "から始まりがちなので"
+
+[[operations]]
+op = "edit"
+segment_id = "a003"
+skip_checks = [{ code = "subtitle_gap_too_short", reason = "原画16.975/17.017秒の連続切替。" }]
+
+[[operations]]
+op = "insert"
+segment_id = "a004"
+start = 23.857
+end = 25.817
+speaker = "speaker_0"
+ja = "そんな忽然と姿を消した"
+
+[[operations]]
+op = "edit"
+segment_id = "a004"
+skip_checks = [{ code = "subtitle_gap_too_short", reason = "原画23.815/23.857秒の連続切替。" }]
+
+[[operations]]
+op = "insert"
+segment_id = "a005"
+start = 25.817
+end = 27.944
+speaker = "speaker_0"
+ja = "一人の活動者を巡る事件"
+
+[[operations]]
+op = "edit"
+segment_id = "a005"
+skip_checks = [{ code = "subtitle_gap_too_short", reason = "原画25.775/25.817秒の連続切替。" }]
+
+[[operations]]
+op = "insert"
+segment_id = "a006"
+start = 28.612
+end = 30.697
+speaker = "speaker_0"
+ja = "『有名配信者失踪事件』"
+
+[[operations]]
+op = "edit"
+segment_id = "a006"
+skip_checks = [{ code = "subtitle_gap_too_short", reason = "原画28.570/28.612秒の連続切替。" }]
+
+[[operations]]
+op = "insert"
+segment_id = "a007"
+start = 31.448
+end = 34.368
+speaker = "speaker_0"
+ja = "牧瀬凛々子"
+
+[[operations]]
+op = "edit"
+segment_id = "a007"
+skip_checks = [{ code = "subtitle_gap_too_short", reason = "原画31.406秒の1フレーム空欄を経て31.448秒にフェードイン開始（実測42ms）。" }]
+
+[[operations]]
+op = "insert"
+segment_id = "a008"
+start = 35.327
+end = 36.829
+speaker = "speaker_0"
+ja = "初めて知ったんですけども"
+
+[[operations]]
+op = "edit"
+segment_id = "a008"
+skip_checks = [{ code = "subtitle_gap_too_short", reason = "原画35.285/35.327秒の連続切替。" }]
+
+[[operations]]
+op = "insert"
+segment_id = "a009"
+start = 40.165
+end = 40.916
+speaker = "speaker_0"
+ja = "で知られる"
+
+[[operations]]
+op = "edit"
+segment_id = "a009"
+skip_checks = [{ code = "subtitle_gap_too_short", reason = "原画40.123/40.165秒の連続切替。" }]
+
+[[operations]]
+op = "insert"
+segment_id = "a010"
+start = 47.089
+end = 49.300
+speaker = "speaker_0"
+ja = "ごくごく普通の配信者"
+
+[[operations]]
+op = "edit"
+segment_id = "a010"
+skip_checks = [{ code = "subtitle_gap_too_short", reason = "原画47.047/47.089秒の連続切替。" }]
+
+[[operations]]
+op = "insert"
+segment_id = "a011"
+start = 50.884
+end = 52.386
+speaker = "speaker_0"
+ja = "突如なんの前触れもなく"
+
+[[operations]]
+op = "edit"
+segment_id = "a011"
+skip_checks = [{ code = "subtitle_gap_too_short", reason = "原画50.843/50.884秒の連続切替。" }]
+
+[[operations]]
+op = "insert"
+segment_id = "a012"
+start = 62.688
+end = 64.940
+speaker = "speaker_0"
+ja = "単なる失踪事件ではない"
+
+[[operations]]
+op = "edit"
+segment_id = "a012"
+skip_checks = [{ code = "subtitle_gap_too_short", reason = "原画62.646/62.688秒の連続切替。" }]
+
+[[operations]]
+op = "insert"
+segment_id = "a013"
+start = 66.483
+end = 67.192
+speaker = "speaker_0"
+ja = "いくつもの"
+
+[[operations]]
+op = "edit"
+segment_id = "a013"
+skip_checks = [{ code = "subtitle_gap_too_short", reason = "原画66.442/66.483秒の連続切替。" }]
+
+[[operations]]
+op = "insert"
+segment_id = "a014"
+start = 67.192
+end = 68.610
+speaker = "speaker_0"
+ja = "不可解な謎"
+
+[[operations]]
+op = "edit"
+segment_id = "a014"
+skip_checks = [{ code = "subtitle_gap_too_short", reason = "原画67.151/67.192秒の連続切替。" }]
+
+[[operations]]
+op = "insert"
+segment_id = "a015"
+start = 87.796
+end = 89.715
+speaker = "speaker_0"
+ja = "今回は時系列を追うとともに"
+
+[[operations]]
+op = "edit"
+segment_id = "a015"
+skip_checks = [{ code = "subtitle_gap_too_short", reason = "原画87.754/87.796秒の連続切替。" }]
+
+[[operations]]
+op = "insert"
+segment_id = "a016"
+start = 96.805
+end = 99.350
+speaker = "speaker_0"
+ja = "ご視聴いただくことをお勧めいたします"
+
+[[operations]]
+op = "edit"
+segment_id = "a016"
+skip_checks = [{ code = "subtitle_gap_too_short", reason = "原画96.763/96.805秒の連続切替。" }]

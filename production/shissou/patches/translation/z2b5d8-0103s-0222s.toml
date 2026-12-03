@@ -1,0 +1,239 @@
+created_by = "z2b5d8"
+start = 103
+end = 222
+summary = "翻译103-222秒（1-s37至1-s85，共45段）：自●说浮出水面、逆位女教皇评论、黄瓜与葡萄实验及最初也是最后的点赞。"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s37"
+zh = "自●说浮出水面"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s38"
+zh = "凛凛子失踪后"
+
+[[operations]]
+op = "edit"
+segment_id = "b001"
+zh = "最先被当作有力猜测热议的正是这个"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s39"
+zh = "原因是某条"
+
+[[operations]]
+op = "edit"
+segment_id = "b002"
+zh = "黑粉评论"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s40"
+zh = "事情始于凛凛子失踪后"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s41"
+zh = "在她使用过的话题标签"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s42"
+zh = "#凛凛主义"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s43"
+zh = "下发出的一张截图"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s44"
+zh = "具体内容如下"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s45"
+zh = "凛凛子 你跟葡萄那边的主播一样了呢"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s46"
+zh = "只要被人说过一次「被救赎了」\n就连错都没法改了呀"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s48"
+zh = "这里来解释一下"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s49"
+zh = "凛凛子此前常提到"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s50"
+zh = "黄瓜与葡萄实验"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s51"
+zh = "这是荷兰灵长类学者的研究"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s53"
+zh = "一只卷尾猴把石头递给研究者\n得到黄瓜作为奖励会很开心"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s55"
+zh = "但得知其他猴子做同样的事\n却拿到了爱吃的葡萄后"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s56"
+zh = "它再次把石头拿过去\n结果还是只给了黄瓜"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s57"
+zh = "于是猴子气得拒绝进食\n把黄瓜朝研究者扔过去"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s58"
+zh = "还把笼子摇得哐哐响 显露出不满"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s59"
+zh = "『面对不平等的愤怒与嫉妒』\n相关实验"
+skip_checks = [
+  { code = "subtitle_gap_too_short", reason = "原画156.865/156.906秒で連続切替を確認。" },
+  { code = "ja_line_break_can_merge_soft", reason = "原画はこの位置で二行表示。原画の分行を保持。" },
+  { code = "zh_line_break_can_merge_soft", reason = "匹配原画居中两行标题排版节奏。" },
+]
+
+[[operations]]
+op = "edit"
+segment_id = "1-s60"
+zh = "她把满是这种笼子的世界称为「地狱」"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s62"
+zh = "一直站在黄瓜阵营这边发声"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s63"
+zh = "也就是说这条评论"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s64"
+zh = "『明明一直控诉着不平等\n一跻身令人羡慕的葡萄阵营\n就为了不失去这份支持\n连自己的错误都没法承认了』"
+skip_checks = [
+  { code = "subtitle_gap_too_short", reason = "原画167.084/167.126秒で連続切替を確認。" },
+  { code = "ja_line_break_hard_limit", reason = "原画は中央グレー枠の4行一括表示。原画の4行構成を保持。" },
+  { code = "zh_line_break_hard_limit", reason = "匹配原画中央灰色框4行一括引用排版。" },
+]
+
+[[operations]]
+op = "edit"
+segment_id = "1-s66"
+zh = "是在这样讽刺她呢"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s67"
+zh = "作为黑粉评论来说\n似乎也算不上特别过激吧"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s69"
+zh = "问题就在于"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s70"
+zh = "「失踪前最后一次直播」"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s72"
+zh = "最初也是最后的\"点赞\""
+
+[[operations]]
+op = "edit"
+segment_id = "1-s73"
+zh = "她在3年的活动期间从未点过一次「赞」"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s74"
+zh = "唯独在最后那场直播下"
+
+[[operations]]
+op = "edit"
+segment_id = "b003"
+zh = "只给这条评论点了「赞」"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s75"
+zh = "随即失踪"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s76"
+zh = "对该账号过去的评论也毫无回应"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s77"
+zh = "像是有意只给这条评论\n赋予了特殊含义"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s79"
+zh = "这条评论成了失踪的导火索"
+
+[[operations]]
+op = "edit"
+segment_id = "b004"
+zh = "由此引发热议"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s80"
+zh = "原本以为就要就此成为定论"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s81"
+zh = "然而"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s82"
+zh = "若只是单纯依赖这一说法"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s83"
+zh = "这起事件"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s84"
+zh = "难以解释的疑点太多"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s85"
+zh = "那就逐一为大家介绍吧"

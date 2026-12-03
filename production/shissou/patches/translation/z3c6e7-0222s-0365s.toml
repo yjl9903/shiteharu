@@ -1,0 +1,279 @@
+created_by = "z3c6e7"
+start = 222
+end = 365
+summary = "222-365s（1-s86 至 1-s138，共53条）中文字幕初译：严格对齐 description.md 术语与符号，统一『真相』、四十九天、注销/抹除等核心表达；全屏推文卡片 1-s122/1-s123 保留书面标点及第二句无结尾标点的反差。"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s86"
+zh = "第一个疑点"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s88"
+zh = "①周三凌晨2点～4点的空白"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s89"
+zh = "凛凛子每天的直播时间似乎并不固定"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s90"
+zh = "却有一个三年间从未开播的时间段"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s92"
+zh = "周三凌晨2点～4点"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s93"
+zh = "这是把三年间的直播"
+
+[[operations]]
+op = "edit"
+segment_id = "c001"
+zh = "按星期和时段整理出来的图表"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s94"
+zh = "如大家所见"
+
+[[operations]]
+op = "edit"
+segment_id = "c002"
+zh = "唯独周三凌晨2点到4点之间\n不自然地空了出来"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s95"
+zh = "每周一临近这个时间"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s96"
+zh = "也有人目击到她慌忙结束直播的情形"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s97"
+zh = "由于本人从未提起过这件事"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s98"
+zh = "是在彻底避而不谈？"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s99"
+zh = "更引人注目的是"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s100"
+zh = "注销账号的时间"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s101"
+zh = "周三02:01"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s102"
+zh = "说是巧合也未免太巧了吧"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s103"
+zh = "每周一次 固定两小时的空白时间"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s104"
+zh = "而且就在那个时间点一齐注销"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s105"
+zh = "究竟在进行着什么"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s106"
+zh = "第二个疑点"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s107"
+zh = "②不断消失的痕迹"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s109"
+zh = "一点点搜集起来的"
+
+[[operations]]
+op = "edit"
+segment_id = "c003"
+zh = "关于牧濑凛凛子的资料和信息"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s110"
+zh = "被一齐删除"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s111"
+zh = "在粉丝服务器进行查证直播时"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s112"
+zh = "一手资料和参考图片等"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s113"
+zh = "接连遭到删除"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s114"
+zh = "不仅如此"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s115"
+zh = "删除的范围并不止于证据图片和资料"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s117"
+zh = "连主导发布牧濑凛凛子信息的"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s118"
+zh = "调查账号也"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s120"
+zh = "突然注销"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s121"
+zh = "而这就是她留下的最后一条推文"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s122"
+zh = "距离牧濑凛凛子小姐失踪，今天正好满四十九天。"
+skip_checks = [
+  { code = "ja_common_punctuation", reason = "原画推文卡片原文含顿号与句号，按画面原文保留。" },
+  { code = "ja_terminal_punctuation", reason = "原画推文卡片原文第一句带句号，按画面原文保留。" },
+  { code = "zh_common_punctuation", reason = "原画全屏推文卡片正文保留逗号与句号，还原书面推文语感。" },
+  { code = "zh_terminal_punctuation", reason = "原画推文卡片第一句带句号、第二句刻意无结尾标点，中文保留句号以维持反差。" },
+]
+
+[[operations]]
+op = "edit"
+segment_id = "1-s123"
+zh = "差不多，也该做个了断，何不直面真相呢"
+skip_checks = [
+  { code = "ja_common_punctuation", reason = "原画推文卡片原文含顿号，按画面原文保留。" },
+  { code = "zh_common_punctuation", reason = "原画全屏推文卡片正文三段停顿带顿号，中文保留逗号还原书面推文节奏，并保留无结尾标点的诡异感。" },
+]
+
+[[operations]]
+op = "edit"
+segment_id = "1-s124"
+zh = "此前这个账号"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s125"
+zh = "始终保持中立立场"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s126"
+zh = "但最后这条推文"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s127"
+zh = "『何不直面真相呢』"
+
+[[operations]]
+op = "edit"
+segment_id = "c004"
+zh = "所谓真相究竟是什么"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s128"
+zh = "由于特意提到了四十九天"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s129"
+zh = "乍一看似乎是在指死亡说"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s130"
+zh = "但从以往的风格来看 措辞相当主观"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s131"
+zh = "是在故意回避明说？"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s132"
+zh = "就算真的只是得出了那个结论"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s133"
+zh = "又有必要注销账号吗？"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s134"
+zh = "没错 不是主动注销的"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s135"
+zh = "『被抹除了』"
+
+[[operations]]
+op = "edit"
+segment_id = "c005"
+zh = "『不得不注销』"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s136"
+zh = "她最后留下的违和感"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s137"
+zh = "想说却无法说出口的"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s138"
+zh = "『真相』所指向的究竟是什么"

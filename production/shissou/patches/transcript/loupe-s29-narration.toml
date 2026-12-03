@@ -1,0 +1,28 @@
+[[operations]]
+op = "edit"
+segment_id = "1-s29"
+start = 78.8
+end = 80.72
+ja = "なんとその動画ごと削除される"
+skip_checks = []
+
+[[operations]]
+op = "insert"
+segment_id = "narr-a-unusual-deletion"
+start = 80.72
+end = 82.48
+speaker = "speaker_0"
+ja = "という異例の事態が起こりました"
+
+[[operations]]
+op = "edit"
+segment_id = "narr-a-unusual-deletion"
+
+[[operations.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "「されるという」の連続発話。引用した出来事とそれに対する説明の境界。"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s31"
+skip_checks = []

@@ -1,0 +1,63 @@
+rajio_version = "0.2.1"
+session_id = "20261201T175017-ba795309"
+created_at = "2026-12-01T17:50:17.488Z"
+updated_at = "2026-12-02T05:39:41.257Z"
+current_stage = "done"
+
+[input]
+description = "description.md"
+media = "../../downloads/突然失踪した配信者について【削除覚悟】 [o5EOiarXUoE].mkv"
+media_sha256 = "81e7f12d81600eba561c4f45d4288b6c99a697a10ec2baf67d0eef949c64b608"
+
+[stages.audio]
+status = "done"
+started_at = "2026-12-01T17:50:17.490Z"
+metadata = "audio/metadata.json"
+audio = "audio/extracted.m4a"
+audio_size = 6546552
+audio_sha256 = "1564ca417e11cd9f75f3b9cbec67efc071fa3a628a473b16c0853217af8e0c26"
+duration = 735.261
+media_sha256 = "81e7f12d81600eba561c4f45d4288b6c99a697a10ec2baf67d0eef949c64b608"
+strategy = "single_file"
+completed_at = "2026-12-01T17:50:20.001Z"
+
+[stages.transcript_raw]
+status = "done"
+started_at = "2026-12-01T17:50:20.001Z"
+input_audio = "audio/extracted.m4a"
+checkpoints_dir = "transcript/raw/checkpoints"
+input_count = 1
+segments = "transcript/raw/segments.toml"
+segments_sha256 = "29b3d4c10655bef1d6f61f6c60dc14d2667fffe1c649af44f2408376f4382d8f"
+completed_at = "2026-12-01T17:50:59.670Z"
+
+[stages.transcript_work]
+status = "committed"
+source_segments = "transcript/raw/segments.toml"
+segments = "transcript/work/segments.toml"
+started_at = "2026-12-01T17:50:59.698Z"
+segments_sha256 = "980b0264b823f65f7ea702c239a2ba097ef4f5b99a795c3c135dbd02734d36c6"
+committed_at = "2026-12-02T05:39:05.110Z"
+completed_at = "2026-12-02T05:39:05.110Z"
+
+[stages.translation_work]
+status = "committed"
+source_segments = "transcript/work/segments.toml"
+segments = "translation/work/segments.toml"
+started_at = "2026-12-01T18:51:53.632Z"
+segments_sha256 = "e1270c2c6e9a05d8b74f8b20793a356cc6c6acc1efa8508870b61a1e847ecdc0"
+committed_at = "2026-12-02T05:39:40.616Z"
+completed_at = "2026-12-02T05:39:40.616Z"
+
+[stages.export]
+status = "done"
+started_at = "2026-12-02T05:39:41.242Z"
+ja_srt = "output/突然失踪した配信者について【削除覚悟】.ja.srt"
+zh_srt = "output/突然失踪した配信者について【削除覚悟】.zh.srt"
+bilingual_ass = "output/突然失踪した配信者について【削除覚悟】.ja-zh.ass"
+completed_at = "2026-12-02T05:39:41.257Z"
+
+[transcription]
+provider = "elevenlabs"
+model = "scribe_v2"
+segmenter = "integrated"

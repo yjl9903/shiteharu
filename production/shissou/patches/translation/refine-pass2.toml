@@ -1,0 +1,64 @@
+created_by = "main-refine-2"
+start = 0
+end = 735.261
+summary = "第二轮全片中文润色：打磨口语衔接、替换书面直译（何不→要不要、遭到→被、被当作→作为）、优化跨段断句自然度。"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s7"
+zh = "就算死了 轻轻松松半年都没人发现吧"
+
+[[operations]]
+op = "edit"
+segment_id = "b001"
+zh = "最先作为有力猜测引发热议的正是这一说"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s41"
+zh = "在她常用的话题标签"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s112"
+zh = "一手资料和参考图片"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s113"
+zh = "接连被删除"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s123"
+zh = "差不多，也该做个了断，要不要直面真相呢"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s127"
+zh = "『要不要直面真相呢』"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s184"
+zh = "然而这一连串动向"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s194"
+zh = "『逆位女教皇』中途加了进来"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s242"
+zh = "随后一切准备就绪 便顺势失踪"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s261"
+zh = "原本无缘面世的7张草图"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s262"
+zh = "屋久老师为每张都新写了番外短篇"

@@ -1,0 +1,14 @@
+created_by = "main"
+start = 580
+end = 586
+summary = "跨批次边界修复：1-s216 持续至 583.666s 并在 583.708s 硬切至 1-s217。"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s216"
+end = 583.708
+
+[[operations]]
+op = "edit"
+segment_id = "1-s217"
+skip_checks = [{ code = "subtitle_gap_too_short", reason = "原画583.666/583.708秒の連続切替。" }]

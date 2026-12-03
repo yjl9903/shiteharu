@@ -1,0 +1,394 @@
+created_by = "t5e5b0"
+start = 476
+end = 583.5
+summary = "原画字幕に合わせて476-583.5秒の源字・分行・フレーム単位のPTSを復元。491.908-505.672秒は原画下部字幕なしの口播のため原音聴査のうえ口播字幕を保持。"
+# Evidence actually inspected:
+# - frames/source/scan-1fps/scan-24.jpg through scan-30.jpg
+# - frames/source/transcript-e/boundaries-01.jpg through boundaries-08.jpg (exact decoded frames & PTS matching .cache/frame-pts.json)
+# - frames/source/transcript-e/detail-*.jpg (20 full-res 1920x1080 frames for supplemental text & character verification)
+# - Audio listened directly for uncaptioned speech 491.0-506.5s and boundary 579.0-584.2s.
+# Continuous on-screen hard cuts intentionally keep 0-gap (prev.end == next.start).
+# Boundary note: 1-s216 ("不明瞭な失踪事件を取り上げた？") remains on screen through 583.666s
+# and switches to 1-s217 ("そう") at 583.708s; capped at 583.500s here to respect assigned range [476, 583.5].
+
+[[operations]]
+op = "delete"
+segment_id = "1-s191"
+
+[[operations]]
+op = "delete"
+segment_id = "1-s193"
+
+[[operations]]
+op = "delete"
+segment_id = "1-s204"
+
+[[operations]]
+op = "delete"
+segment_id = "1-s205"
+
+[[operations]]
+op = "delete"
+segment_id = "1-s208"
+
+[[operations]]
+op = "delete"
+segment_id = "1-s209"
+
+[[operations]]
+op = "delete"
+segment_id = "1-s210"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s176"
+start = 479.646
+end = 481.773
+ja = "不可解な点四つ目"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s177"
+start = 481.773
+end = 483.859
+ja = "④攪乱者の出現"
+skip_checks = [{ code = "subtitle_gap_too_short", reason = "原画481.731/481.773秒で連続切替を確認。人工的な空白を挿入しない。" }]
+
+[[operations]]
+op = "edit"
+segment_id = "1-s178"
+start = 483.859
+end = 486.236
+ja = "有志グループの筆頭が消えた後"
+skip_checks = [{ code = "subtitle_gap_too_short", reason = "原画483.817/483.859秒で連続切替を確認。" }]
+
+[[operations]]
+op = "edit"
+segment_id = "1-s179"
+start = 489.448
+end = 491.908
+ja = "インプレッション目的の荒らしが増え初めます"
+skip_checks = [{ code = "subtitle_gap_too_short", reason = "原画489.406/489.448秒で連続切替を確認。原画表記「増え初めます」を保持。" }]
+
+[[operations]]
+op = "edit"
+segment_id = "1-s180"
+start = 492.150
+end = 496.900
+ja = "「凛々子の配信で使われていた文章を\n書いていたのは俺です」という人物まで現れ"
+reason = "原画491.908-505.672秒は下部字幕なしのSNS画面演出。原音聴査に基づき口播を保持。"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s181"
+start = 497.064
+end = 499.450
+ja = "一時ネットはお祭り騒ぎになりました"
+reason = "原画下部字幕なしの口播。原音聴査済み。"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s182"
+start = 499.804
+end = 501.850
+ja = "「自分の記事が全部パクられた」と"
+reason = "原画下部字幕なしの口播。原音聴査によりASR誤認識「パクられた後」を「パクられた」とに修正。"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s183"
+start = 502.004
+end = 505.520
+ja = "大暴れする配信は まあ有名というか伝説ですよね"
+reason = "原画下部字幕なしの口播。原音聴査済み。"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s184"
+start = 505.672
+end = 507.382
+ja = "しかしこの一連の流れ"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s185"
+start = 507.382
+end = 510.051
+ja = "凛々子氏の情報や痕跡を消し去ると同時に"
+skip_checks = [{ code = "subtitle_gap_too_short", reason = "原画507.340/507.382秒で連続切替を確認。" }]
+
+[[operations]]
+op = "edit"
+segment_id = "1-s186"
+start = 510.051
+end = 512.011
+ja = "偽情報を大量に流す"
+skip_checks = [{ code = "subtitle_gap_too_short", reason = "原画510.010/510.051秒で連続切替を確認。" }]
+
+[[operations]]
+op = "edit"
+segment_id = "1-s187"
+start = 514.889
+end = 516.891
+ja = "さてここまでの情報で実は"
+skip_checks = [{ code = "subtitle_gap_too_short", reason = "原画514.847/514.889秒で連続切替を確認。" }]
+
+[[operations]]
+op = "edit"
+segment_id = "1-s188"
+start = 516.891
+end = 519.602
+ja = "共通している点"
+skip_checks = [{ code = "subtitle_gap_too_short", reason = "原画516.849/516.891秒で連続切替を確認。" }]
+
+[[operations]]
+op = "edit"
+segment_id = "1-s189"
+start = 519.602
+end = 523.314
+ja = "失踪の原因とされるアンチコメントの投稿者"
+skip_checks = [{ code = "subtitle_gap_too_short", reason = "原画519.560/519.602秒で連続切替を確認。" }]
+
+[[operations]]
+op = "edit"
+segment_id = "1-s190"
+start = 523.314
+end = 525.400
+ja = "『逆位置の女教皇』"
+skip_checks = [{ code = "subtitle_gap_too_short", reason = "原画523.272/523.314秒で連続切替を確認。" }]
+
+[[operations]]
+op = "edit"
+segment_id = "1-s192"
+start = 525.400
+end = 526.943
+ja = "失踪後ファンサーバーに"
+skip_checks = [{ code = "subtitle_gap_too_short", reason = "原画525.358/525.400秒で連続切替を確認。" }]
+
+[[operations]]
+op = "edit"
+segment_id = "1-s194"
+start = 526.943
+end = 530.530
+ja = "『逆位置の女教皇』が途中加入"
+skip_checks = [{ code = "subtitle_gap_too_short", reason = "原画526.902/526.943秒で連続切替を確認。" }]
+
+[[operations]]
+op = "edit"
+segment_id = "1-s195"
+start = 530.530
+end = 532.907
+ja = "サーバー内の画像証拠の隠滅"
+skip_checks = [{ code = "subtitle_gap_too_short", reason = "原画530.488/530.530秒で連続切替を確認。" }]
+
+[[operations]]
+op = "edit"
+segment_id = "1-s196"
+start = 536.036
+end = 537.955
+ja = "そしてマンションの監視カメラには"
+skip_checks = [{ code = "subtitle_gap_too_short", reason = "原画535.993/536.036秒で連続切替を確認。" }]
+
+[[operations]]
+op = "edit"
+segment_id = "1-s197"
+start = 537.955
+end = 540.290
+ja = "失踪直後建物の周りをウロつく"
+skip_checks = [{ code = "subtitle_gap_too_short", reason = "原画537.913/537.955秒で連続切替を確認。" }]
+
+[[operations]]
+op = "edit"
+segment_id = "1-s198"
+start = 540.290
+end = 542.543
+ja = "怪しげな人物"
+skip_checks = [{ code = "subtitle_gap_too_short", reason = "原画540.249/540.290秒で連続切替を確認。" }]
+
+[[operations]]
+op = "edit"
+segment_id = "1-s199"
+start = 542.543
+end = 546.713
+ja = "これが『逆位置の女教皇』と\n噂される写真と酷似"
+skip_checks = [
+  { code = "subtitle_gap_too_short", reason = "原画542.501/542.543秒で連続切替を確認。" },
+  { code = "ja_line_break_can_merge_soft", reason = "原画はこの位置で二行表示。原画の分行を保持。" },
+]
+
+[[operations]]
+op = "edit"
+segment_id = "1-s200"
+start = 546.713
+end = 548.798
+ja = "さらに攪乱者『カイザー森木』も"
+skip_checks = [{ code = "subtitle_gap_too_short", reason = "原画546.671/546.713秒で連続切替を確認。" }]
+
+[[operations]]
+op = "edit"
+segment_id = "1-s201"
+start = 548.798
+end = 551.634
+ja = "最後に『逆位置の女教皇』\nについて触れており"
+skip_checks = [
+  { code = "subtitle_gap_too_short", reason = "原画548.757/548.798秒で連続切替を確認。" },
+  { code = "ja_line_break_can_merge_soft", reason = "原画はこの位置で二行表示。原画の分行を保持。" },
+]
+
+[[operations]]
+op = "edit"
+segment_id = "1-s202"
+start = 551.634
+end = 555.722
+ja = "自身も彼の配信へ姿を現した"
+skip_checks = [{ code = "subtitle_gap_too_short", reason = "原画551.593/551.634秒で連続切替を確認。" }]
+
+[[operations]]
+op = "edit"
+segment_id = "1-s203"
+start = 555.722
+end = 558.558
+ja = "タロットカード『逆位置の女教皇』"
+skip_checks = [{ code = "subtitle_gap_too_short", reason = "原画555.680/555.722秒で連続切替を確認。" }]
+
+[[operations]]
+op = "edit"
+segment_id = "1-s206"
+start = 558.558
+end = 560.310
+ja = "そのカードの示す意味"
+skip_checks = [{ code = "subtitle_gap_too_short", reason = "原画558.516/558.558秒で連続切替を確認。" }]
+
+[[operations]]
+op = "edit"
+segment_id = "1-s207"
+start = 560.310
+end = 563.230
+ja = "秘匿 欺瞞 閉ざされた直感"
+skip_checks = [{ code = "subtitle_gap_too_short", reason = "原画560.268/560.310秒で連続切替を確認。" }]
+
+[[operations]]
+op = "edit"
+segment_id = "1-s211"
+start = 563.230
+end = 564.106
+ja = "この事件においての"
+skip_checks = [{ code = "subtitle_gap_too_short", reason = "原画563.188/563.230秒で連続切替を確認。" }]
+
+[[operations]]
+op = "edit"
+segment_id = "1-s212"
+start = 565.774
+end = 569.027
+ja = "そして『救い』とは"
+skip_checks = [{ code = "subtitle_gap_too_short", reason = "原画565.732/565.774秒で連続切替を確認。" }]
+
+[[operations]]
+op = "edit"
+segment_id = "1-s213"
+start = 571.988
+end = 575.075
+ja = "さてここまでの考察は\n決定的な証拠もなく"
+skip_checks = [{ code = "ja_line_break_can_merge_soft", reason = "原画はこの位置で二行表示。原画の分行を保持。" }]
+
+[[operations]]
+op = "edit"
+segment_id = "1-s214"
+start = 576.993
+end = 578.787
+ja = "ただの憶測に過ぎません"
+skip_checks = [{ code = "subtitle_gap_too_short", reason = "原画576.952/576.993秒で連続切替を確認。" }]
+
+[[operations]]
+op = "edit"
+segment_id = "1-s215"
+start = 578.787
+end = 580.538
+ja = "では一体なぜわざわざ"
+skip_checks = [{ code = "subtitle_gap_too_short", reason = "原画578.745/578.787秒で連続切替を確認。" }]
+
+[[operations]]
+op = "edit"
+segment_id = "1-s216"
+start = 580.538
+end = 583.500
+ja = "不明瞭な失踪事件を取り上げた？"
+skip_checks = [{ code = "subtitle_gap_too_short", reason = "原画580.497/580.538秒で連続切替を確認。原画は583.708秒で次字幕へ切替（本バッチ上限583.5秒で仮止め）。" }]
+
+[[operations]]
+op = "insert"
+segment_id = "e001"
+start = 486.236
+end = 489.448
+speaker = "speaker_0"
+ja = "凛々子の同級生や親族を騙った釣り動画"
+
+[[operations]]
+op = "edit"
+segment_id = "e001"
+skip_checks = [{ code = "subtitle_gap_too_short", reason = "原画486.194/486.236秒で連続切替を確認。" }]
+
+[[operations]]
+op = "insert"
+segment_id = "e002"
+start = 512.011
+end = 514.889
+speaker = "speaker_0"
+ja = "攪乱工作"
+
+[[operations]]
+op = "edit"
+segment_id = "e002"
+skip_checks = [{ code = "subtitle_gap_too_short", reason = "原画511.969/512.011秒で連続切替を確認。" }]
+
+[[operations]]
+op = "insert"
+segment_id = "e003"
+start = 532.907
+end = 534.867
+speaker = "speaker_0"
+ja = "リーダー格「さおりんご」への干渉"
+
+[[operations]]
+op = "edit"
+segment_id = "e003"
+skip_checks = [{ code = "subtitle_gap_too_short", reason = "原画532.865/532.907秒で連続切替を確認。" }]
+
+[[operations]]
+op = "insert"
+segment_id = "e004"
+start = 534.867
+end = 536.036
+speaker = "speaker_0"
+ja = "容易だった"
+
+[[operations]]
+op = "edit"
+segment_id = "e004"
+skip_checks = [{ code = "subtitle_gap_too_short", reason = "原画534.826/534.867秒で連続切替を確認。" }]
+
+[[operations]]
+op = "insert"
+segment_id = "e005"
+start = 564.106
+end = 565.774
+speaker = "speaker_0"
+ja = "『秘匿』"
+
+[[operations]]
+op = "edit"
+segment_id = "e005"
+skip_checks = [{ code = "subtitle_gap_too_short", reason = "原画564.064/564.106秒で連続切替を確認。" }]
+
+[[operations]]
+op = "insert"
+segment_id = "e006"
+start = 575.075
+end = 576.993
+speaker = "speaker_0"
+ja = "未だ真実は謎のまま"
+
+[[operations]]
+op = "edit"
+segment_id = "e006"
+skip_checks = [{ code = "subtitle_gap_too_short", reason = "原画575.033/575.075秒で連続切替を確認。" }]

@@ -1,0 +1,58 @@
+[sans]
+family = "MiSans"
+file = "../../fonts/local/MiSans-Bold.ttf"
+bold = true
+
+[sans_regular]
+family = "MiSans"
+file = "../../fonts/local/MiSans-Regular.ttf"
+bold = false
+
+[sans_normal]
+family = "MiSans Normal"
+file = "../../fonts/local/MiSans-Normal.ttf"
+weight = 305
+bold = false
+
+[sans_light]
+family = "MiSans Light"
+file = "../../fonts/local/MiSans-Light.ttf"
+weight = 250
+bold = false
+
+[ja]
+family = "Hiragino Sans"
+file = "../../fonts/local/ヒラギノ角ゴシック W6.ttc"
+bold = true
+
+[round]
+family = "Resource Han Rounded CN Heavy"
+file = "../../fonts/round/ResourceHanRoundedCN-Heavy.ttf"
+bold = false
+
+[mincho]
+family = "Source Han Serif SC Heavy"
+file = "../../fonts/mincho/SourceHanSerifSC-Heavy.otf"
+bold = false
+
+[serif_regular]
+family = "Songti SC"
+file = "../../fonts/local/Songti.ttc"
+weight = 400
+bold = false
+
+[brush]
+family = "Ma Shan Zheng"
+file = "../../fonts/mashanzheng/MaShanZheng-Regular.ttf"
+bold = false
+
+[fracture_sc]
+family = "ShissouFractureSC"
+file = "../../fonts/shissou-fracture/ShissouFractureSC.ttf"
+weight = 900
+bold = false
+
+[ripple]
+family = "ShissouRippleSC"
+file = "../../fonts/shissou-ripple/ShissouRippleSC.ttf"
+bold = false

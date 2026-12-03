@@ -1,0 +1,304 @@
+{
+  "event_count": 373,
+  "supplemental_count": 83,
+  "missing_glyphs": [],
+  "timing_not_frame_confirmed": [
+    {
+      "id": "1-s19",
+      "status": "audio-only"
+    },
+    {
+      "id": "1-s20-card",
+      "status": "audio-only"
+    },
+    {
+      "id": "narr-a-trace",
+      "status": "audio-only"
+    },
+    {
+      "id": "1-s21-card",
+      "status": "audio-only"
+    },
+    {
+      "id": "narr-a-stir",
+      "status": "audio-only"
+    },
+    {
+      "id": "1-s29",
+      "status": "audio-only"
+    },
+    {
+      "id": "narr-a-unusual-deletion",
+      "status": "audio-only"
+    },
+    {
+      "id": "ui-b-suihearth-quoted-comment",
+      "status": "source-sampled"
+    },
+    {
+      "id": "ui-b-suihearth-tag",
+      "status": "source-sampled"
+    },
+    {
+      "id": "1-s45",
+      "status": "audio-only"
+    },
+    {
+      "id": "1-s46",
+      "status": "audio-only"
+    },
+    {
+      "id": "ui-b-nature-title",
+      "status": "sampled-scroll"
+    },
+    {
+      "id": "ui-b-nimo-tag",
+      "status": "source-sampled"
+    },
+    {
+      "id": "ui-b-hakkaisan-quoted-comment",
+      "status": "source-sampled"
+    },
+    {
+      "id": "ui-b-hakkaisan-quoted-post",
+      "status": "source-sampled"
+    },
+    {
+      "id": "ui-b-hakkaisan-quoted-post-tag",
+      "status": "source-sampled"
+    },
+    {
+      "id": "ui-b-hakkaisan-tag",
+      "status": "source-sampled"
+    },
+    {
+      "id": "ui-b-pichan-tag",
+      "status": "source-sampled"
+    },
+    {
+      "id": "ui-b-sonota-quoted-comment",
+      "status": "source-sampled"
+    },
+    {
+      "id": "ui-b-sonota-quoted-post",
+      "status": "source-sampled"
+    },
+    {
+      "id": "ui-b-sonota-quoted-post-tag",
+      "status": "source-sampled"
+    },
+    {
+      "id": "ui-c-discord-reaction",
+      "status": "sampled-scroll"
+    },
+    {
+      "id": "ui-c-discord-hearing",
+      "status": "sampled-scroll"
+    },
+    {
+      "id": "ui-c-saoringo-last",
+      "status": "source-sampled"
+    },
+    {
+      "id": "1-s122",
+      "status": "audio-only"
+    },
+    {
+      "id": "1-s123",
+      "status": "audio-only"
+    },
+    {
+      "id": "c004",
+      "status": "audio-only"
+    },
+    {
+      "id": "ui-c-saoringo-truth",
+      "status": "source-sampled"
+    },
+    {
+      "id": "ui-d-field-notice",
+      "status": "sampled-motion"
+    },
+    {
+      "id": "ui-d-field-notice-body",
+      "status": "sampled-motion"
+    },
+    {
+      "id": "1-s160",
+      "status": "audio-only"
+    },
+    {
+      "id": "ui-e-clickbait-thumb",
+      "status": "source-sampled"
+    },
+    {
+      "id": "ui-e-clickbait-mourning",
+      "status": "source-sampled"
+    },
+    {
+      "id": "1-s180",
+      "status": "audio-only"
+    },
+    {
+      "id": "ui-e-kaiser-black-hand",
+      "status": "source-sampled"
+    },
+    {
+      "id": "ui-e-kaiser-sequence",
+      "status": "source-sampled"
+    },
+    {
+      "id": "ui-e-kaiser-writing",
+      "status": "source-sampled"
+    },
+    {
+      "id": "1-s181",
+      "status": "audio-only"
+    },
+    {
+      "id": "ui-e-kaiser-sequence-film",
+      "status": "source-sampled"
+    },
+    {
+      "id": "1-s182",
+      "status": "audio-only"
+    },
+    {
+      "id": "ui-e-kaiser-mark",
+      "status": "source-sampled"
+    },
+    {
+      "id": "1-s183",
+      "status": "audio-only"
+    }
+  ],
+  "missing_source_style": [],
+  "machine_specific_paths": [],
+  "missing_evidence": [],
+  "fonts": [
+    {
+      "role": "sans",
+      "family": "MiSans",
+      "file": "../../fonts/local/MiSans-Bold.ttf",
+      "face_index": 0
+    },
+    {
+      "role": "sans_regular",
+      "family": "MiSans",
+      "file": "../../fonts/local/MiSans-Regular.ttf",
+      "face_index": 0
+    },
+    {
+      "role": "sans_normal",
+      "family": "MiSans Normal",
+      "file": "../../fonts/local/MiSans-Normal.ttf",
+      "face_index": 0
+    },
+    {
+      "role": "sans_light",
+      "family": "MiSans Light",
+      "file": "../../fonts/local/MiSans-Light.ttf",
+      "face_index": 0
+    },
+    {
+      "role": "ja",
+      "family": "Hiragino Sans",
+      "file": "../../fonts/local/ヒラギノ角ゴシック W6.ttc",
+      "face_index": 0
+    },
+    {
+      "role": "round",
+      "family": "Resource Han Rounded CN Heavy",
+      "file": "../../fonts/round/ResourceHanRoundedCN-Heavy.ttf",
+      "face_index": 0
+    },
+    {
+      "role": "mincho",
+      "family": "Source Han Serif SC Heavy",
+      "file": "../../fonts/mincho/SourceHanSerifSC-Heavy.otf",
+      "face_index": 0
+    },
+    {
+      "role": "serif_regular",
+      "family": "Songti SC",
+      "file": "../../fonts/local/Songti.ttc",
+      "face_index": 6
+    },
+    {
+      "role": "brush",
+      "family": "Ma Shan Zheng",
+      "file": "../../fonts/mashanzheng/MaShanZheng-Regular.ttf",
+      "face_index": 0
+    },
+    {
+      "role": "fracture_sc",
+      "family": "ShissouFractureSC",
+      "file": "../../fonts/shissou-fracture/ShissouFractureSC.ttf",
+      "face_index": 0
+    },
+    {
+      "role": "ripple",
+      "family": "ShissouRippleSC",
+      "file": "../../fonts/shissou-ripple/ShissouRippleSC.ttf",
+      "face_index": 0
+    }
+  ],
+  "used_font_faces": [
+    {
+      "role": "ja",
+      "bold": true,
+      "face_index": 0
+    },
+    {
+      "role": "round",
+      "bold": false,
+      "face_index": 0
+    },
+    {
+      "role": "sans",
+      "bold": true,
+      "face_index": 0
+    },
+    {
+      "role": "ripple",
+      "bold": false,
+      "face_index": 0
+    },
+    {
+      "role": "sans_regular",
+      "bold": false,
+      "face_index": 0
+    },
+    {
+      "role": "mincho",
+      "bold": false,
+      "face_index": 0
+    },
+    {
+      "role": "fracture_sc",
+      "bold": false,
+      "face_index": 0
+    },
+    {
+      "role": "serif_regular",
+      "bold": false,
+      "face_index": 6
+    },
+    {
+      "role": "sans_normal",
+      "bold": false,
+      "face_index": 0
+    },
+    {
+      "role": "sans_light",
+      "bold": false,
+      "face_index": 0
+    },
+    {
+      "role": "ripple",
+      "bold": true,
+      "face_index": 0
+    }
+  ],
+  "note": "Technical audit only. Full visual review and comparison clips are separately required."
+}

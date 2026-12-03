@@ -1,0 +1,157 @@
+[[clips]]
+name = "opening"
+start = 0
+end = 9.635
+label = "开场问候和横滚"
+
+[[clips]]
+name = "intro-wobble"
+start = 9.635
+end = 12.179
+label = "自我介绍的歪扭颤字"
+
+[[clips]]
+name = "case-title"
+still_at = 29.45
+start = 23.857
+end = 34.368
+label = "事件标题的电波抖动与姓名渐放"
+
+[[clips]]
+name = "account-deletion"
+start = 52.386
+end = 61.561
+label = "账号注销与后续旁白"
+
+[[clips]]
+name = "three-cards"
+still_at = 73.2
+start = 68.3
+end = 74.5
+label = "线索卡逐项叠留及淡出"
+
+[[clips]]
+name = "deleted-video"
+start = 75.242
+end = 83.6
+still_at = 81.55
+label = "视频被删字卡与补充旁白"
+
+[[clips]]
+name = "subscribe-button"
+start = 94.428
+end = 99.6
+label = "订阅按钮切换和缩小退场"
+
+[[clips]]
+name = "comment"
+start = 120.454
+end = 130.2
+label = "推文转场及评论读白"
+
+[[clips]]
+name = "last-stream"
+start = 182.35
+end = 185.10
+still_at = 183.308
+label = "失踪前最后一次直播的碎纹抖动"
+
+[[clips]]
+name = "chapter-signal"
+start = 225.60
+end = 228.95
+still_at = 227.810
+label = "第一章扉页的红字信号干扰"
+
+[[clips]]
+name = "discord"
+start = 288.705
+end = 306.765
+label = "推文放大与 Discord 版权删除提示"
+
+[[clips]]
+name = "sudden-deletion"
+start = 310.602
+end = 313.230
+still_at = 312
+label = "突然注销的描边与柔影"
+
+[[clips]]
+name = "last-post"
+start = 315.75
+end = 327.66
+still_at = 320.4
+label = "最后一条推文与两张中立发言推文的正文覆盖"
+
+[[clips]]
+name = "last-clue"
+start = 355.4
+end = 364.072
+label = "违和感与真相引语的局部红字"
+
+[[clips]]
+name = "handheld"
+start = 414.2
+end = 423.8
+label = "探访录像与对白"
+
+[[clips]]
+name = "notice"
+start = 427.2
+end = 432.8
+label = "告示标题与读白"
+
+[[clips]]
+name = "window-dialogue"
+start = 465.2
+end = 470.58
+still_at = 469.26
+label = "画中画放大时内嵌对白的跟随"
+
+[[clips]]
+name = "clickbait-results"
+start = 486.236
+end = 491.908
+still_at = 490.4
+label = "滚动搜索结果中的模糊标题覆盖"
+
+[[clips]]
+name = "kaiser"
+start = 491.6
+end = 505.9
+label = "滚屏推文与弹窗"
+
+[[clips]]
+name = "join-prompt"
+start = 525.4
+end = 530.53
+still_at = 526.05
+label = "Discord 入服通知与招呼按钮"
+
+[[clips]]
+name = "kaiser-recap"
+start = 546.713
+end = 551.634
+still_at = 549.25
+label = "两条推文及前景解说切换"
+
+[[clips]]
+name = "tarot"
+still_at = 561.8
+start = 560.1
+end = 569.027
+label = "塔罗牌破损字、间歇撕裂与救赎引语"
+
+[[clips]]
+name = "book"
+still_at = 618.3
+start = 611
+end = 620
+label = "宣传反转与图书资料卡"
+
+[[clips]]
+name = "ending"
+still_at = 719.9
+start = 716
+end = 722
+label = "结尾字幕及渐隐"

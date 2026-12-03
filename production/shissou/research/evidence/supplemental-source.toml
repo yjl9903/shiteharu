@@ -1,0 +1,302 @@
+# 全片并发/补充画面文字与重点演出观察（0–735.261s）
+# 来源：6 个日文逐帧对齐校对批次对 scan-1fps 与 transcript-a..f 1080p 原图的核对结果。
+# 供后续 design/events-*.toml、supplemental 事件与 ShissouFractureSC 破损派生字库设计直接复用。
+
+[summary]
+total_main_segments = 287
+source_only_candidates = ["f004", "f006"] # f004: 新人Vtuber「してはる」; f006: 出版社（中日同形大字）
+fracture_candidates = [
+  "a006", "1-s20", "1-s21", "1-s29", "1-s34", "a014",
+  "1-s37", "b002", "1-s75",
+  "1-s88", "1-s92", "1-s101", "1-s107", "1-s110", "1-s120", "1-s127", "1-s135", "c005",
+  "1-s140", "1-s165", "1-s171", "1-s175",
+  "1-s177", "e002", "1-s188", "1-s190", "1-s207", "e005",
+  "1-s218", "1-s219", "f003", "1-s235", "1-s239", "f006", "f007", "1-s253", "1-s266",
+]
+partial_red_emphasis_candidates = ["1-s136", "1-s138", "1-s212", "1-s225"]
+logo_bumpers = [
+  { start = 101.602, end = 105.898, note = "してはる / SHITEHARU 过场，保留原画不叠译" },
+  { start = 220.595, end = 223.765, note = "してはる / SHITEHARU 过场，保留原画不叠译" },
+  { start = 280.071, end = 283.783, note = "してはる / SHITEHARU 过场，保留原画不叠译" },
+  { start = 364.072, end = 367.200, note = "してはる / SHITEHARU 过场，保留原画不叠译" },
+  { start = 474.557, end = 479.646, note = "してはる / SHITEHARU 过场，保留原画不叠译" },
+  { start = 569.027, end = 571.988, note = "してはる / SHITEHARU 过场，保留原画不叠译" },
+]
+
+# === 独立未口播居中吐槽 / 提示 / 叠层（强烈建议作为 supplemental 事件补译） ===
+
+[[items]]
+id = "sup-a-sumimasen"
+start = 17.017
+end = 18.060
+kind = "floating_gag"
+ja = "本当にすみません"
+suggested_zh = "实在非常抱歉"
+note = "屏幕中央白字黑边大字，与底部 a003 并发。"
+evidence = "frames/source/transcript-a/b15-fullres-details.jpg"
+
+[[items]]
+id = "sup-a-fiction"
+start = 28.612
+end = 30.697
+kind = "disclaimer"
+ja = "※この動画はフィクションです。\n※また軽いネタバレを含みます。"
+suggested_zh = "※本视频纯属虚构\n※且包含轻微剧透"
+note = "居中白字小字，位于『有名配信者失踪事件』下方。"
+evidence = "frames/source/transcript-a/b15-fullres-details.jpg"
+
+[[items]]
+id = "sup-a-internet"
+start = 36.119
+end = 36.829
+kind = "floating_gag"
+ja = "インターネットは広いなあ"
+suggested_zh = "互联网可真大啊"
+note = "屏幕中央白字黑边吐槽，与底部 a008 并发。"
+evidence = "frames/source/transcript-a/b15-fullres-details.jpg"
+
+[[items]]
+id = "sup-a-ou"
+start = 87.087
+end = 87.796
+kind = "floating_gag"
+ja = "追う!!!"
+suggested_zh = "追!!!"
+note = "屏幕中央巨大白字黑边反差吐槽，与底部 1-s32 并发。"
+evidence = "frames/source/transcript-a/b15-fullres-details.jpg"
+
+[[items]]
+id = "sup-a-stack-note"
+start = 68.652
+end = 74.116
+kind = "stacked_cards"
+ja = "水曜深夜の空白 / 消えていく痕跡 / 不自然なマンションの張り紙"
+note = "三条在主轨顺次出现（68.652/70.237/72.364），但原画上三条依次叠留在屏至 73.865–74.116 渐隐；可在 design 中复现叠留效果。"
+
+[[items]]
+id = "sup-d-bang"
+start = 374.291
+end = 375.959
+kind = "floating_symbol"
+ja = "!?"
+note = "人物上方弹出符号，无需额外叠译。"
+
+[[items]]
+id = "sup-d-disclaimer"
+start = 380.630
+end = 382.507
+kind = "disclaimer"
+ja = "※ネットに載っている住所へ行くのは迷惑になるのでやめましょう"
+suggested_zh = "※请勿前往网上流传的地址以免造成困扰"
+note = "顶部居中提醒，与底部 1-s144 后半段并发。"
+evidence = "frames/source/transcript-d/hires-verify.jpg"
+
+[[items]]
+id = "sup-f-october"
+start = 611.319
+end = 612.987
+kind = "floating_gag"
+ja = "10月の話をしています"
+suggested_zh = "说的是10月的事"
+note = "屏幕中央白字黑边吐槽，与底部红字『今月創刊』并发。"
+evidence = "frames/source/transcript-f/bg-612s-press-release.jpg"
+
+[[items]]
+id = "sup-f-misesugi-1"
+start = 687.687
+end = 688.646
+kind = "floating_gag"
+ja = "見せすぎだろ"
+suggested_zh = "给看的也太多了吧"
+note = "屏幕中央白字大吐槽，与底部『200ページ』并发。"
+evidence = "frames/source/transcript-f/boundaries-08.jpg"
+
+[[items]]
+id = "sup-f-misesugi-2"
+start = 701.034
+end = 703.787
+kind = "floating_gag"
+ja = "見せすぎだろ"
+suggested_zh = "给看的也太多了吧"
+note = "屏幕中央白字大吐槽，与底部『4本分はなんと無料で公開されます』并发。"
+evidence = "frames/source/transcript-f/boundaries-10.jpg"
+
+# === 左上角章节常驻角标 ===
+
+[[items]]
+id = "badge-ch1"
+start = 228.645
+end = 280.071
+kind = "chapter_badge"
+ja = "①水曜2〜4時の空白"
+suggested_zh = "①周三2～4点的空白"
+note = "左上角常驻小角标（原画省略第一个「時」）。"
+
+[[items]]
+id = "badge-ch2"
+start = 288.580
+end = 364.072
+kind = "chapter_badge"
+ja = "②消えていく痕跡"
+suggested_zh = "②不断消失的痕迹"
+note = "左上角常驻小角标。"
+
+[[items]]
+id = "badge-ch3"
+start = 372.289
+end = 474.557
+kind = "chapter_badge"
+ja = "③牧瀬凛々子という住人はいません"
+suggested_zh = "③没有名为牧濑凛凛子的住户"
+note = "左上角常驻小角标，贯穿手持影像与告示分析。"
+
+[[items]]
+id = "badge-ch4-a"
+start = 486.236
+end = 505.672
+kind = "chapter_badge"
+ja = "④攪乱者の出現"
+suggested_zh = "④搅局者的出现"
+note = "左上角常驻小角标；后续 530.530–536.036 回切②、536.036–546.713 回切③、546.713–551.634 回切④。"
+
+# === 界面 / SNS 推文 / 评论 / Discord / 告示 / 书籍信息截图（按画面清晰度与叙事必要性择要补译） ===
+
+[[items]]
+id = "ui-b-suihearth"
+start = 120.454
+end = 123.582
+kind = "tweet"
+ja = "S @SuiHearth: 凛々子が消えたの、こいつのせいじゃね？ #凛々シズム"
+note = "X 推文截图（附评论图），需常规无衬线 MiSans-Regular 对齐。"
+evidence = "frames/source/transcript-b/detail-tweet_suihearth.jpg"
+
+[[items]]
+id = "ui-b-deleted-banner"
+start = 196.363
+end = 198.615
+kind = "ui_banner"
+ja = "このアカウントは削除されました。"
+suggested_zh = "此账号已被注销。"
+note = "上方红色 YouTube 横幅，与底部『直後に失踪』并发。"
+evidence = "frames/source/transcript-b/detail-account_deleted.jpg"
+
+[[items]]
+id = "ui-b-past-comment"
+start = 198.615
+end = 201.868
+kind = "comment"
+ja = "@逆位置の女教皇: 前にこの会社のことボロクソに言ってたの忘れたの？ / お金もらったらなんでも肯定できるようになったんだね。"
+note = "过去评论截图，位于底部主字幕上方。"
+evidence = "frames/source/transcript-b/detail-past_comment.jpg"
+
+[[items]]
+id = "ui-b-tweets-1"
+start = 206.164
+end = 209.292
+kind = "tweet_group"
+ja = "八海山: 凛々子、この一文で心折れたんじゃないの / 二毛: これ、普通に自殺じゃない？"
+note = "两条 X 推文截图。"
+evidence = "frames/source/transcript-b/detail-tweets_group1.jpg"
+
+[[items]]
+id = "ui-b-tweets-2"
+start = 209.292
+end = 212.003
+kind = "tweet_group"
+ja = "その太: この人、元からアンチだったの？ / ピちゃん: 最後にいいね押されてたコメント、あれ普通に引き金では"
+note = "两条 X 推文截图。"
+evidence = "frames/source/transcript-b/detail-tweets_group2.jpg"
+
+[[items]]
+id = "ui-c-scatter"
+start = 240.156
+end = 248.832
+kind = "chart"
+ja = "縦軸: 配信開始時刻 (00:00-24:00) / 横軸: 月曜日〜日曜日 / ※架空の配信履歴をもとに作成"
+note = "散点图坐标与右下角免责微字。"
+
+[[items]]
+id = "ui-c-discord-tweet"
+start = 288.705
+end = 295.587
+kind = "tweet"
+ja = "星海月 @Kuuu_nightge: ファンの検証配信の最中に、リアルタイムで削除が入った時の記録です。 #凛々子は消された"
+note = "推文截图，292.501s 起放大。"
+
+[[items]]
+id = "ui-c-discord-chat"
+start = 295.587
+end = 306.765
+kind = "discord"
+ja = "著作権者からの申し立てにより、このメディアは表示できません / m30kjbubg9: すごい・鳥肌 / 星海月: 耳の勝利じゃん… / 六デナシ: そんなことある！！！！？？？？！！？ さすがに特定班が有能すぎる！！"
+note = "Discord 粉丝服务器滚屏与版权删除提示条。"
+
+[[items]]
+id = "ui-c-saoringo-profile"
+start = 306.765
+end = 313.230
+kind = "profile"
+ja = "さおりんご @saoringo_2021: 牧瀬凛々子さんの失踪に関する情報を発信するアカウント / 情報提供はDMまでお願いします；310.602s 切为「このアカウントは存在しません」"
+note = "调查账号主页与注销页。"
+
+[[items]]
+id = "ui-c-saoringo-neutral"
+start = 324.282
+end = 327.660
+kind = "tweet_pair"
+ja = "① A氏の投稿と削除の時期は一致しています。判断は各自にお任せします / ② 凛々子の案件先だったA社は、ファンコミュニティの運営を別会社に委託しています。その委託先が昨年、特商法違反で行政指導を受けていました。判断は各自にお任せします"
+note = "337.755–340.757s 再次出现。"
+
+[[items]]
+id = "ui-d-notice"
+start = 427.594
+end = 432.432
+kind = "notice"
+ja = "【管理室からのお知らせ】 当マンションに、牧瀬凛々子という住人はいません。"
+note = "主轨 1-s160 朗读正文；可仅补译标题【管理室通知】或保持正文对齐。465.340–470.428s 回放小窗自带「なんの用ですか？」。"
+evidence = "frames/source/transcript-d/notice-429s.jpg"
+
+[[items]]
+id = "ui-e-kaiser-tweets"
+start = 491.908
+end = 505.672
+kind = "tweet_scroll"
+ja = "カイザー森木 @Kaiser_Moriki 单条推文与滚屏多条推文 + 501.543s teppei「やばすぎwww」弹窗"
+note = "该段主轨 1-s180..1-s183 为无底字口播，口播本身已概括核心推文，设计时需避免与推文正文互相遮挡。"
+evidence = "frames/source/transcript-e/detail-493-kaiser-tweet1.jpg"
+
+[[items]]
+id = "ui-e-discord-join"
+start = 525.400
+end = 530.530
+kind = "discord"
+ja = "→ 逆位置の女教皇 がサーバーに飛び乗りました。 / 手を振って挨拶しましょう！"
+note = "Discord 加入通知横条。"
+evidence = "frames/source/transcript-e/detail-527-discord.jpg"
+
+[[items]]
+id = "ui-e-kaiser-tweets2"
+start = 546.713
+end = 551.634
+kind = "tweet_pair"
+ja = "カイザー森木: ① まさか逆位置の女教皇が、ここまで俺の計算通りに動いてくれるとは。自分が少し恐ろしいです。 / ② 逆位置の女教皇を調べても、これ以上の答えは出ません。続きを知りたい人は、俺がこれまで書いてきたものを読んでください。"
+note = "两条清晰推文截图，位于底部主字幕上方。"
+evidence = "frames/source/transcript-e/detail-548-kaiser-tweets2.jpg"
+
+[[items]]
+id = "ui-f-book-credits"
+start = 617.408
+end = 619.577
+kind = "book_card"
+ja = "著者：屋久ユウキ / 装画・イラスト：してはる / 出版社：SBクリエイティブ（新"
+note = "书籍制作人员卡片，中行高亮『装画・イラスト：してはる』。"
+evidence = "frames/source/transcript-f/bg-618s-book-info.jpg"
+
+[[items]]
+id = "ui-f-yaku-post"
+start = 692.233
+end = 698.448
+kind = "long_post"
+ja = "屋久ユウキ @Yaku_yuki 长推文（8 版草图与 7 篇番外短篇幕后故事，向上滚屏）"
+note = "按历史惯例（银泽长文章截图），滚屏长推文保留原画不逐句覆盖，底部正常呈现主字幕。"
+evidence = "frames/source/transcript-f/bg-692.4s-post-1.jpg"
