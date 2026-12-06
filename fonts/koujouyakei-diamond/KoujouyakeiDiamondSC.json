@@ -1,0 +1,85 @@
+{
+  "source": "https://github.com/maoken-fonts/fengyasong",
+  "reference_style": "Akano Alice, visual identification only; no proprietary outlines used",
+  "limitation": "Chinese approximation using FengYaSong and diamond terminals, subset to the listed captions.",
+  "family": "KoujouyakeiDiamondSC",
+  "events": [
+    "lock",
+    "1-s211",
+    "1-s276"
+  ],
+  "coverage": "还不是你自己没锁车自行车带来幸福的蓝色芝士蛋糕雪糕",
+  "italic": false,
+  "synthesis": false,
+  "glyphs": {
+    " ": {
+      "decorations": 0
+    },
+    "不": {
+      "decorations": 2
+    },
+    "你": {
+      "decorations": 1
+    },
+    "士": {
+      "decorations": 5
+    },
+    "己": {
+      "decorations": 1
+    },
+    "带": {
+      "decorations": 10
+    },
+    "幸": {
+      "decorations": 9
+    },
+    "是": {
+      "decorations": 5
+    },
+    "来": {
+      "decorations": 5
+    },
+    "没": {
+      "decorations": 1
+    },
+    "的": {
+      "decorations": 2
+    },
+    "福": {
+      "decorations": 8
+    },
+    "糕": {
+      "decorations": 6
+    },
+    "自": {
+      "decorations": 3
+    },
+    "色": {
+      "decorations": 0
+    },
+    "芝": {
+      "decorations": 5
+    },
+    "蓝": {
+      "decorations": 12
+    },
+    "蛋": {
+      "decorations": 4
+    },
+    "行": {
+      "decorations": 4
+    },
+    "车": {
+      "decorations": 6
+    },
+    "还": {
+      "decorations": 3
+    },
+    "锁": {
+      "decorations": 6
+    },
+    "雪": {
+      "decorations": 13
+    }
+  }
+}
