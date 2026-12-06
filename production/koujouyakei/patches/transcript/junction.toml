@@ -1,0 +1,9 @@
+name = "干杯切到火光"
+[[operations]]
+op = "edit"
+segment_id = "1-s107"
+skip_checks = [
+  { code = "ja_punctuation_only_line", reason = "发现火光时，画面只打出惊讶符号。" },
+  { code = "ja_repeated_punctuation", reason = "保持原画 !? 的次序和组合。" },
+  { code = "subtitle_gap_too_short", reason = "244.244 秒从啤酒切到火光，两个镜头的字幕直接相接。" }
+]

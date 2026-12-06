@@ -1,0 +1,6961 @@
+{
+  "note": "Candidate flags only; source boxes and visual results require human review.",
+  "samples": [
+    {
+      "id": "1-s1",
+      "time": 0.467,
+      "ink_bounds": [
+        796,
+        621,
+        1044,
+        813
+      ],
+      "source_ink_intersections": [],
+      "face_ink_intersections": [],
+      "allow_face_overlap": false,
+      "touches_edge": false,
+      "allow_offscreen": false,
+      "mask": ".cache/layout-audit/first/1-s1-0.png"
+    },
+    {
+      "id": "1-s2",
+      "time": 1.785,
+      "ink_bounds": [
+        516,
+        636,
+        1321,
+        818
+      ],
+      "source_ink_intersections": [],
+      "face_ink_intersections": [],
+      "allow_face_overlap": false,
+      "touches_edge": false,
+      "allow_offscreen": false,
+      "mask": ".cache/layout-audit/first/1-s2-0.png"
+    },
+    {
+      "id": "1-s2b",
+      "time": 3.537,
+      "ink_bounds": [
+        508,
+        642,
+        1337,
+        800
+      ],
+      "source_ink_intersections": [],
+      "face_ink_intersections": [],
+      "allow_face_overlap": false,
+      "touches_edge": false,
+      "allow_offscreen": false,
+      "mask": ".cache/layout-audit/first/1-s2b-0.png"
+    },
+    {
+      "id": "1-s3",
+      "time": 5.656,
+      "ink_bounds": [
+        358,
+        856,
+        1599,
+        936
+      ],
+      "source_ink_intersections": [],
+      "face_ink_intersections": [],
+      "allow_face_overlap": false,
+      "touches_edge": false,
+      "allow_offscreen": false,
+      "mask": ".cache/layout-audit/first/1-s3-0.png"
+    },
+    {
+      "id": "1-s3b",
+      "time": 7.675,
+      "ink_bounds": [
+        678,
+        868,
+        1241,
+        941
+      ],
+      "source_ink_intersections": [],
+      "face_ink_intersections": [],
+      "allow_face_overlap": false,
+      "touches_edge": false,
+      "allow_offscreen": false,
+      "mask": ".cache/layout-audit/first/1-s3b-0.png"
+    },
+    {
+      "id": "1-s4",
+      "time": 9.159,
+      "ink_bounds": [
+        502,
+        671,
+        1414,
+        834
+      ],
+      "source_ink_intersections": [],
+      "face_ink_intersections": [],
+      "allow_face_overlap": false,
+      "touches_edge": false,
+      "allow_offscreen": false,
+      "mask": ".cache/layout-audit/first/1-s4-0.png"
+    },
+    {
+      "id": "1-s5",
+      "time": 10.494,
+      "ink_bounds": [
+        285,
+        463,
+        1626,
+        702
+      ],
+      "source_ink_intersections": [],
+      "face_ink_intersections": [],
+      "allow_face_overlap": false,
+      "touches_edge": false,
+      "allow_offscreen": false,
+      "mask": ".cache/layout-audit/first/1-s5-0.png"
+    },
+    {
+      "id": "1-s6",
+      "time": 15.716,
+      "ink_bounds": [
+        824,
+        869,
+        1096,
+        941
+      ],
+      "source_ink_intersections": [],
+      "face_ink_intersections": [],
+      "allow_face_overlap": false,
+      "touches_edge": false,
+      "allow_offscreen": false,
+      "mask": ".cache/layout-audit/first/1-s6-0.png"
+    },
+    {
+      "id": "1-s7",
+      "time": 17.501,
+      "ink_bounds": [
+        402,
+        791,
+        1518,
+        904
+      ],
+      "source_ink_intersections": [],
+      "face_ink_intersections": [],
+      "allow_face_overlap": false,
+      "touches_edge": false,
+      "allow_offscreen": false,
+      "mask": ".cache/layout-audit/first/1-s7-0.png"
+    },
+    {
+      "id": "1-s7b",
+      "time": 19.553,
+      "ink_bounds": [
+        721,
+        868,
+        1197,
+        941
+      ],
+      "source_ink_intersections": [],
+      "face_ink_intersections": [],
+      "allow_face_overlap": false,
+      "touches_edge": false,
+      "allow_offscreen": false,
+      "mask": ".cache/layout-audit/first/1-s7b-0.png"
+    },
+    {
+      "id": "1-s7c",
+      "time": 21.588,
+      "ink_bounds": [
+        436,
+        867,
+        1480,
+        942
+      ],
+      "source_ink_intersections": [],
+      "face_ink_intersections": [],
+      "allow_face_overlap": false,
+      "touches_edge": false,
+      "allow_offscreen": false,
+      "mask": ".cache/layout-audit/first/1-s7c-0.png"
+    },
+    {
+      "id": "1-s8",
+      "time": 24.175,
+      "ink_bounds": [
+        552,
+        868,
+        1368,
+        942
+      ],
+      "source_ink_intersections": [],
+      "face_ink_intersections": [],
+      "allow_face_overlap": false,
+      "touches_edge": false,
+      "allow_offscreen": false,
+      "mask": ".cache/layout-audit/first/1-s8-0.png"
+    },
+    {
+      "id": "1-s9",
+      "time": 27.027,
+      "ink_bounds": [
+        654,
+        868,
+        1267,
+        941
+      ],
+      "source_ink_intersections": [],
+      "face_ink_intersections": [],
+      "allow_face_overlap": false,
+      "touches_edge": false,
+      "allow_offscreen": false,
+      "mask": ".cache/layout-audit/first/1-s9-0.png"
+    },
+    {
+      "id": "1-s10",
+      "time": 29.63,
+      "ink_bounds": [
+        518,
+        868,
+        1400,
+        942
+      ],
+      "source_ink_intersections": [],
+      "face_ink_intersections": [],
+      "allow_face_overlap": false,
+      "touches_edge": false,
+      "allow_offscreen": false,
+      "mask": ".cache/layout-audit/first/1-s10-0.png"
+    },
+    {
+      "id": "1-s10b",
+      "time": 32.016,
+      "ink_bounds": [
+        519,
+        868,
+        1401,
+        941
+      ],
+      "source_ink_intersections": [],
+      "face_ink_intersections": [],
+      "allow_face_overlap": false,
+      "touches_edge": false,
+      "allow_offscreen": false,
+      "mask": ".cache/layout-audit/first/1-s10b-0.png"
+    },
+    {
+      "id": "1-s11",
+      "time": 34.568,
+      "ink_bounds": [
+        578,
+        775,
+        1338,
+        849
+      ],
+      "source_ink_intersections": [],
+      "face_ink_intersections": [],
+      "allow_face_overlap": false,
+      "touches_edge": false,
+      "allow_offscreen": false,
+      "mask": ".cache/layout-audit/first/1-s11-0.png"
+    },
+    {
+      "id": "1-s12",
+      "time": 37.087,
+      "ink_bounds": [
+        626,
+        868,
+        1299,
+        941
+      ],
+      "source_ink_intersections": [],
+      "face_ink_intersections": [],
+      "allow_face_overlap": false,
+      "touches_edge": false,
+      "allow_offscreen": false,
+      "mask": ".cache/layout-audit/first/1-s12-0.png"
+    },
+    {
+      "id": "1-s13",
+      "time": 39.206,
+      "ink_bounds": [
+        200,
+        678,
+        1721,
+        840
+      ],
+      "source_ink_intersections": [],
+      "face_ink_intersections": [],
+      "allow_face_overlap": false,
+      "touches_edge": false,
+      "allow_offscreen": false,
+      "mask": ".cache/layout-audit/first/1-s13-0.png"
+    },
+    {
+      "id": "1-s14",
+      "time": 40.274,
+      "ink_bounds": [
+        926,
+        868,
+        996,
+        941
+      ],
+      "source_ink_intersections": [],
+      "face_ink_intersections": [],
+      "allow_face_overlap": false,
+      "touches_edge": false,
+      "allow_offscreen": false,
+      "mask": ".cache/layout-audit/first/1-s14-0.png"
+    },
+    {
+      "id": "1-s15",
+      "time": 41.659,
+      "ink_bounds": [
+        185,
+        555,
+        1739,
+        735
+      ],
+      "source_ink_intersections": [],
+      "face_ink_intersections": [],
+      "allow_face_overlap": false,
+      "touches_edge": false,
+      "allow_offscreen": false,
+      "mask": ".cache/layout-audit/first/1-s15-0.png"
+    },
+    {
+      "id": "1-s16",
+      "time": 43.46,
+      "ink_bounds": [
+        653,
+        869,
+        1266,
+        942
+      ],
+      "source_ink_intersections": [],
+      "face_ink_intersections": [],
+      "allow_face_overlap": false,
+      "touches_edge": false,
+      "allow_offscreen": false,
+      "mask": ".cache/layout-audit/first/1-s16-0.png"
+    },
+    {
+      "id": "1-s16b",
+      "time": 44.861,
+      "ink_bounds": [
+        612,
+        868,
+        1309,
+        941
+      ],
+      "source_ink_intersections": [],
+      "face_ink_intersections": [],
+      "allow_face_overlap": false,
+      "touches_edge": false,
+      "allow_offscreen": false,
+      "mask": ".cache/layout-audit/first/1-s16b-0.png"
+    },
+    {
+      "id": "1-s17",
+      "time": 46.713,
+      "ink_bounds": [
+        112,
+        676,
+        1807,
+        851
+      ],
+      "source_ink_intersections": [],
+      "face_ink_intersections": [],
+      "allow_face_overlap": false,
+      "touches_edge": false,
+      "allow_offscreen": false,
+      "mask": ".cache/layout-audit/first/1-s17-0.png"
+    },
+    {
+      "id": "jimoty-note",
+      "time": 46.713,
+      "ink_bounds": [
+        42,
+        112,
+        516,
+        140
+      ],
+      "source_ink_intersections": [],
+      "face_ink_intersections": [],
+      "allow_face_overlap": false,
+      "touches_edge": false,
+      "allow_offscreen": false,
+      "mask": ".cache/layout-audit/first/jimoty-note-0.png"
+    },
+    {
+      "id": "1-s18",
+      "time": 48.382,
+      "ink_bounds": [
+        574,
+        547,
+        1351,
+        749
+      ],
+      "source_ink_intersections": [],
+      "face_ink_intersections": [],
+      "allow_face_overlap": false,
+      "touches_edge": false,
+      "allow_offscreen": false,
+      "mask": ".cache/layout-audit/first/1-s18-0.png"
+    },
+    {
+      "id": "1-s19",
+      "time": 48.983,
+      "ink_bounds": [
+        1756,
+        715,
+        1920,
+        838
+      ],
+      "source_ink_intersections": [],
+      "face_ink_intersections": [],
+      "allow_face_overlap": false,
+      "touches_edge": true,
+      "allow_offscreen": true,
+      "mask": ".cache/layout-audit/first/1-s19-0.png"
+    },
+    {
+      "id": "1-s19",
+      "time": 54.087,
+      "ink_bounds": [
+        0,
+        716,
+        1920,
+        838
+      ],
+      "source_ink_intersections": [],
+      "face_ink_intersections": [],
+      "allow_face_overlap": false,
+      "touches_edge": true,
+      "allow_offscreen": true,
+      "mask": ".cache/layout-audit/first/1-s19-1.png"
+    },
+    {
+      "id": "1-s19",
+      "time": 59.192,
+      "ink_bounds": [
+        0,
+        716,
+        117,
+        838
+      ],
+      "source_ink_intersections": [],
+      "face_ink_intersections": [],
+      "allow_face_overlap": false,
+      "touches_edge": true,
+      "allow_offscreen": true,
+      "mask": ".cache/layout-audit/first/1-s19-2.png"
+    },
+    {
+      "id": "1-s22",
+      "time": 59.826,
+      "ink_bounds": [
+        416,
+        688,
+        1498,
+        833
+      ],
+      "source_ink_intersections": [],
+      "face_ink_intersections": [],
+      "allow_face_overlap": false,
+      "touches_edge": false,
+      "allow_offscreen": false,
+      "mask": ".cache/layout-audit/first/1-s22-0.png"
+    },
+    {
+      "id": "1-s23",
+      "time": 61.162,
+      "ink_bounds": [
+        654,
+        868,
+        1266,
+        942
+      ],
+      "source_ink_intersections": [],
+      "face_ink_intersections": [],
+      "allow_face_overlap": false,
+      "touches_edge": false,
+      "allow_offscreen": false,
+      "mask": ".cache/layout-audit/first/1-s23-0.png"
+    },
+    {
+      "id": "1-s23b",
+      "time": 63.03,
+      "ink_bounds": [
+        578,
+        868,
+        1342,
+        941
+      ],
+      "source_ink_intersections": [],
+      "face_ink_intersections": [],
+      "allow_face_overlap": false,
+      "touches_edge": false,
+      "allow_offscreen": false,
+      "mask": ".cache/layout-audit/first/1-s23b-0.png"
+    },
+    {
+      "id": "tax",
+      "time": 62.496,
+      "ink_bounds": [
+        1150,
+        514,
+        1334,
+        616
+      ],
+      "source_ink_intersections": [],
+      "face_ink_intersections": [],
+      "allow_face_overlap": false,
+      "touches_edge": false,
+      "allow_offscreen": false,
+      "mask": ".cache/layout-audit/first/tax-0.png"
+    },
+    {
+      "id": "tax-second",
+      "time": 63.597,
+      "ink_bounds": [
+        1106,
+        502,
+        1260,
+        588
+      ],
+      "source_ink_intersections": [],
+      "face_ink_intersections": [],
+      "allow_face_overlap": false,
+      "touches_edge": false,
+      "allow_offscreen": false,
+      "mask": ".cache/layout-audit/first/tax-second-0.png"
+    },
+    {
+      "id": "1-s24",
+      "time": 64.748,
+      "ink_bounds": [
+        687,
+        868,
+        1228,
+        941
+      ],
+      "source_ink_intersections": [],
+      "face_ink_intersections": [],
+      "allow_face_overlap": false,
+      "touches_edge": false,
+      "allow_offscreen": false,
+      "mask": ".cache/layout-audit/first/1-s24-0.png"
+    },
+    {
+      "id": "bargain",
+      "time": 64.748,
+      "ink_bounds": [
+        573,
+        290,
+        1349,
+        403
+      ],
+      "source_ink_intersections": [],
+      "face_ink_intersections": [],
+      "allow_face_overlap": false,
+      "touches_edge": false,
+      "allow_offscreen": false,
+      "mask": ".cache/layout-audit/first/bargain-0.png"
+    },
+    {
+      "id": "1-s25",
+      "time": 66.2,
+      "ink_bounds": [
+        655,
+        868,
+        1265,
+        942
+      ],
+      "source_ink_intersections": [],
+      "face_ink_intersections": [],
+      "allow_face_overlap": false,
+      "touches_edge": false,
+      "allow_offscreen": false,
+      "mask": ".cache/layout-audit/first/1-s25-0.png"
+    },
+    {
+      "id": "1-s26",
+      "time": 67.985,
+      "ink_bounds": [
+        619,
+        868,
+        1302,
+        942
+      ],
+      "source_ink_intersections": [],
+      "face_ink_intersections": [],
+      "allow_face_overlap": false,
+      "touches_edge": false,
+      "allow_offscreen": false,
+      "mask": ".cache/layout-audit/first/1-s26-0.png"
+    },
+    {
+      "id": "1-s27",
+      "time": 69.67,
+      "ink_bounds": [
+        654,
+        868,
+        1268,
+        942
+      ],
+      "source_ink_intersections": [],
+      "face_ink_intersections": [],
+      "allow_face_overlap": false,
+      "touches_edge": false,
+      "allow_offscreen": false,
+      "mask": ".cache/layout-audit/first/1-s27-0.png"
+    },
+    {
+      "id": "1-s27b",
+      "time": 71.221,
+      "ink_bounds": [
+        534,
+        791,
+        1387,
+        895
+      ],
+      "source_ink_intersections": [],
+      "face_ink_intersections": [],
+      "allow_face_overlap": false,
+      "touches_edge": false,
+      "allow_offscreen": false,
+      "mask": ".cache/layout-audit/first/1-s27b-0.png"
+    },
+    {
+      "id": "1-s28",
+      "time": 73.624,
+      "ink_bounds": [
+        281,
+        572,
+        1635,
+        757
+      ],
+      "source_ink_intersections": [],
+      "face_ink_intersections": [],
+      "allow_face_overlap": false,
+      "touches_edge": false,
+      "allow_offscreen": false,
+      "mask": ".cache/layout-audit/first/1-s28-0.png"
+    },
+    {
+      "id": "1-s29",
+      "time": 76.059,
+      "ink_bounds": [
+        620,
+        868,
+        1301,
+        942
+      ],
+      "source_ink_intersections": [],
+      "face_ink_intersections": [],
+      "allow_face_overlap": false,
+      "touches_edge": false,
+      "allow_offscreen": false,
+      "mask": ".cache/layout-audit/first/1-s29-0.png"
+    },
+    {
+      "id": "1-s29b",
+      "time": 77.578,
+      "ink_bounds": [
+        688,
+        868,
+        1232,
+        942
+      ],
+      "source_ink_intersections": [],
+      "face_ink_intersections": [],
+      "allow_face_overlap": false,
+      "touches_edge": false,
+      "allow_offscreen": false,
+      "mask": ".cache/layout-audit/first/1-s29b-0.png"
+    },
+    {
+      "id": "1-s30",
+      "time": 78.829,
+      "ink_bounds": [
+        723,
+        869,
+        1200,
+        941
+      ],
+      "source_ink_intersections": [],
+      "face_ink_intersections": [],
+      "allow_face_overlap": false,
+      "touches_edge": false,
+      "allow_offscreen": false,
+      "mask": ".cache/layout-audit/first/1-s30-0.png"
+    },
+    {
+      "id": "1-s30b",
+      "time": 80.664,
+      "ink_bounds": [
+        557,
+        876,
+        1363,
+        948
+      ],
+      "source_ink_intersections": [],
+      "face_ink_intersections": [],
+      "allow_face_overlap": false,
+      "touches_edge": false,
+      "allow_offscreen": false,
+      "mask": ".cache/layout-audit/first/1-s30b-0.png"
+    },
+    {
+      "id": "1-s31",
+      "time": 82.916,
+      "ink_bounds": [
+        485,
+        867,
+        1434,
+        942
+      ],
+      "source_ink_intersections": [],
+      "face_ink_intersections": [],
+      "allow_face_overlap": false,
+      "touches_edge": false,
+      "allow_offscreen": false,
+      "mask": ".cache/layout-audit/first/1-s31-0.png"
+    },
+    {
+      "id": "1-s31b",
+      "time": 84.418,
+      "ink_bounds": [
+        629,
+        716,
+        1266,
+        859
+      ],
+      "source_ink_intersections": [],
+      "face_ink_intersections": [],
+      "allow_face_overlap": false,
+      "touches_edge": false,
+      "allow_offscreen": false,
+      "mask": ".cache/layout-audit/first/1-s31b-0.png"
+    },
+    {
+      "id": "1-s32",
+      "time": 86.419,
+      "ink_bounds": [
+        511,
+        868,
+        1410,
+        941
+      ],
+      "source_ink_intersections": [],
+      "face_ink_intersections": [],
+      "allow_face_overlap": false,
+      "touches_edge": false,
+      "allow_offscreen": false,
+      "mask": ".cache/layout-audit/first/1-s32-0.png"
+    },
+    {
+      "id": "1-s33",
+      "time": 88.605,
+      "ink_bounds": [
+        620,
+        868,
+        1300,
+        941
+      ],
+      "source_ink_intersections": [],
+      "face_ink_intersections": [],
+      "allow_face_overlap": false,
+      "touches_edge": false,
+      "allow_offscreen": false,
+      "mask": ".cache/layout-audit/first/1-s33-0.png"
+    },
+    {
+      "id": "1-s33b",
+      "time": 90.29,
+      "ink_bounds": [
+        427,
+        810,
+        1490,
+        915
+      ],
+      "source_ink_intersections": [],
+      "face_ink_intersections": [],
+      "allow_face_overlap": false,
+      "touches_edge": false,
+      "allow_offscreen": false,
+      "mask": ".cache/layout-audit/first/1-s33b-0.png"
+    },
+    {
+      "id": "1-s34",
+      "time": 92.91,
+      "ink_bounds": [
+        487,
+        774,
+        1435,
+        848
+      ],
+      "source_ink_intersections": [],
+      "face_ink_intersections": [],
+      "allow_face_overlap": false,
+      "touches_edge": false,
+      "allow_offscreen": false,
+      "mask": ".cache/layout-audit/first/1-s34-0.png"
+    },
+    {
+      "id": "1-s35",
+      "time": 95.579,
+      "ink_bounds": [
+        687,
+        868,
+        1234,
+        941
+      ],
+      "source_ink_intersections": [],
+      "face_ink_intersections": [],
+      "allow_face_overlap": false,
+      "touches_edge": false,
+      "allow_offscreen": false,
+      "mask": ".cache/layout-audit/first/1-s35-0.png"
+    },
+    {
+      "id": "trace",
+      "time": 95.579,
+      "ink_bounds": [
+        420,
+        276,
+        1491,
+        402
+      ],
+      "source_ink_intersections": [],
+      "face_ink_intersections": [],
+      "allow_face_overlap": false,
+      "touches_edge": false,
+      "allow_offscreen": false,
+      "mask": ".cache/layout-audit/first/trace-0.png"
+    },
+    {
+      "id": "1-s36",
+      "time": 96.963,
+      "ink_bounds": [
+        890,
+        869,
+        1031,
+        941
+      ],
+      "source_ink_intersections": [],
+      "face_ink_intersections": [],
+      "allow_face_overlap": false,
+      "touches_edge": false,
+      "allow_offscreen": false,
+      "mask": ".cache/layout-audit/first/1-s36-0.png"
+    },
+    {
+      "id": "1-s38",
+      "time": 98.749,
+      "ink_bounds": [
+        685,
+        849,
+        1235,
+        931
+      ],
+      "source_ink_intersections": [],
+      "face_ink_intersections": [],
+      "allow_face_overlap": false,
+      "touches_edge": false,
+      "allow_offscreen": false,
+      "mask": ".cache/layout-audit/first/1-s38-0.png"
+    },
+    {
+      "id": "1-s39",
+      "time": 101.251,
+      "ink_bounds": [
+        348,
+        716,
+        1575,
+        861
+      ],
+      "source_ink_intersections": [],
+      "face_ink_intersections": [],
+      "allow_face_overlap": false,
+      "touches_edge": false,
+      "allow_offscreen": false,
+      "mask": ".cache/layout-audit/first/1-s39-0.png"
+    },
+    {
+      "id": "1-s40",
+      "time": 103.62,
+      "ink_bounds": [
+        443,
+        868,
+        1474,
+        942
+      ],
+      "source_ink_intersections": [],
+      "face_ink_intersections": [],
+      "allow_face_overlap": false,
+      "touches_edge": false,
+      "allow_offscreen": false,
+      "mask": ".cache/layout-audit/first/1-s40-0.png"
+    },
+    {
+      "id": "1-s41",
+      "time": 105.773,
+      "ink_bounds": [
+        655,
+        868,
+        1234,
+        942
+      ],
+      "source_ink_intersections": [],
+      "face_ink_intersections": [],
+      "allow_face_overlap": false,
+      "touches_edge": false,
+      "allow_offscreen": false,
+      "mask": ".cache/layout-audit/first/1-s41-0.png"
+    },
+    {
+      "id": "coercion",
+      "time": 105.773,
+      "ink_bounds": [
+        848,
+        274,
+        1072,
+        386
+      ],
+      "source_ink_intersections": [],
+      "face_ink_intersections": [],
+      "allow_face_overlap": false,
+      "touches_edge": false,
+      "allow_offscreen": false,
+      "mask": ".cache/layout-audit/first/coercion-0.png"
+    },
+    {
+      "id": "1-s42",
+      "time": 107.324,
+      "ink_bounds": [
+        754,
+        867,
+        1163,
+        941
+      ],
+      "source_ink_intersections": [],
+      "face_ink_intersections": [],
+      "allow_face_overlap": false,
+      "touches_edge": false,
+      "allow_offscreen": false,
+      "mask": ".cache/layout-audit/first/1-s42-0.png"
+    },
+    {
+      "id": "1-s43",
+      "time": 108.959,
+      "ink_bounds": [
+        525,
+        720,
+        1398,
+        854
+      ],
+      "source_ink_intersections": [],
+      "face_ink_intersections": [],
+      "allow_face_overlap": false,
+      "touches_edge": false,
+      "allow_offscreen": false,
+      "mask": ".cache/layout-audit/first/1-s43-0.png"
+    },
+    {
+      "id": "1-s45",
+      "time": 110.394,
+      "ink_bounds": [
+        823,
+        868,
+        1098,
+        942
+      ],
+      "source_ink_intersections": [],
+      "face_ink_intersections": [],
+      "allow_face_overlap": false,
+      "touches_edge": false,
+      "allow_offscreen": false,
+      "mask": ".cache/layout-audit/first/1-s45-0.png"
+    },
+    {
+      "id": "1-s46",
+      "time": 111.745,
+      "ink_bounds": [
+        437,
+        558,
+        1481,
+        720
+      ],
+      "source_ink_intersections": [],
+      "face_ink_intersections": [],
+      "allow_face_overlap": false,
+      "touches_edge": false,
+      "allow_offscreen": false,
+      "mask": ".cache/layout-audit/first/1-s46-0.png"
+    },
+    {
+      "id": "1-s47",
+      "time": 112.88,
+      "ink_bounds": [
+        891,
+        870,
+        1029,
+        941
+      ],
+      "source_ink_intersections": [],
+      "face_ink_intersections": [],
+      "allow_face_overlap": false,
+      "touches_edge": false,
+      "allow_offscreen": false,
+      "mask": ".cache/layout-audit/first/1-s47-0.png"
+    },
+    {
+      "id": "1-s47b",
+      "time": 113.581,
+      "ink_bounds": [
+        600,
+        678,
+        1234,
+        831
+      ],
+      "source_ink_intersections": [],
+      "face_ink_intersections": [],
+      "allow_face_overlap": false,
+      "touches_edge": false,
+      "allow_offscreen": false,
+      "mask": ".cache/layout-audit/first/1-s47b-0.png"
+    },
+    {
+      "id": "1-s47c",
+      "time": 114.331,
+      "ink_bounds": [
+        856,
+        868,
+        1064,
+        941
+      ],
+      "source_ink_intersections": [],
+      "face_ink_intersections": [],
+      "allow_face_overlap": false,
+      "touches_edge": false,
+      "allow_offscreen": false,
+      "mask": ".cache/layout-audit/first/1-s47c-0.png"
+    },
+    {
+      "id": "1-s48",
+      "time": 115.949,
+      "ink_bounds": [
+        462,
+        875,
+        1458,
+        947
+      ],
+      "source_ink_intersections": [],
+      "face_ink_intersections": [],
+      "allow_face_overlap": false,
+      "touches_edge": false,
+      "allow_offscreen": false,
+      "mask": ".cache/layout-audit/first/1-s48-0.png"
+    },
+    {
+      "id": "1-s48b",
+      "time": 117.751,
+      "ink_bounds": [
+        789,
+        868,
+        1131,
+        942
+      ],
+      "source_ink_intersections": [],
+      "face_ink_intersections": [],
+      "allow_face_overlap": false,
+      "touches_edge": false,
+      "allow_offscreen": false,
+      "mask": ".cache/layout-audit/first/1-s48b-0.png"
+    },
+    {
+      "id": "1-s49",
+      "time": 118.685,
+      "ink_bounds": [
+        719,
+        663,
+        1201,
+        830
+      ],
+      "source_ink_intersections": [],
+      "face_ink_intersections": [],
+      "allow_face_overlap": false,
+      "touches_edge": false,
+      "allow_offscreen": false,
+      "mask": ".cache/layout-audit/first/1-s49-0.png"
+    },
+    {
+      "id": "1-s50",
+      "time": 119.786,
+      "ink_bounds": [
+        511,
+        868,
+        1407,
+        942
+      ],
+      "source_ink_intersections": [],
+      "face_ink_intersections": [],
+      "allow_face_overlap": false,
+      "touches_edge": false,
+      "allow_offscreen": false,
+      "mask": ".cache/layout-audit/first/1-s50-0.png"
+    },
+    {
+      "id": "1-s50b",
+      "time": 121.321,
+      "ink_bounds": [
+        470,
+        804,
+        1449,
+        911
+      ],
+      "source_ink_intersections": [],
+      "face_ink_intersections": [],
+      "allow_face_overlap": false,
+      "touches_edge": false,
+      "allow_offscreen": false,
+      "mask": ".cache/layout-audit/first/1-s50b-0.png"
+    },
+    {
+      "id": "1-s51",
+      "time": 122.972,
+      "ink_bounds": [
+        607,
+        839,
+        1308,
+        927
+      ],
+      "source_ink_intersections": [],
+      "face_ink_intersections": [],
+      "allow_face_overlap": false,
+      "touches_edge": false,
+      "allow_offscreen": false,
+      "mask": ".cache/layout-audit/first/1-s51-0.png"
+    },
+    {
+      "id": "1-s52",
+      "time": 124.858,
+      "ink_bounds": [
+        695,
+        881,
+        1224,
+        950
+      ],
+      "source_ink_intersections": [],
+      "face_ink_intersections": [],
+      "allow_face_overlap": false,
+      "touches_edge": false,
+      "allow_offscreen": false,
+      "mask": ".cache/layout-audit/first/1-s52-0.png"
+    },
+    {
+      "id": "1-s53",
+      "time": 126.727,
+      "ink_bounds": [
+        823,
+        868,
+        1096,
+        941
+      ],
+      "source_ink_intersections": [],
+      "face_ink_intersections": [],
+      "allow_face_overlap": false,
+      "touches_edge": false,
+      "allow_offscreen": false,
+      "mask": ".cache/layout-audit/first/1-s53-0.png"
+    },
+    {
+      "id": "1-s54",
+      "time": 132.549,
+      "ink_bounds": [
+        890,
+        868,
+        1030,
+        941
+      ],
+      "source_ink_intersections": [],
+      "face_ink_intersections": [],
+      "allow_face_overlap": false,
+      "touches_edge": false,
+      "allow_offscreen": false,
+      "mask": ".cache/layout-audit/first/1-s54-0.png"
+    },
+    {
+      "id": "1-s54b",
+      "time": 133.834,
+      "ink_bounds": [
+        721,
+        868,
+        1194,
+        942
+      ],
+      "source_ink_intersections": [],
+      "face_ink_intersections": [],
+      "allow_face_overlap": false,
+      "touches_edge": false,
+      "allow_offscreen": false,
+      "mask": ".cache/layout-audit/first/1-s54b-0.png"
+    },
+    {
+      "id": "1-s55",
+      "time": 135.786,
+      "ink_bounds": [
+        195,
+        777,
+        1729,
+        895
+      ],
+      "source_ink_intersections": [],
+      "face_ink_intersections": [],
+      "allow_face_overlap": false,
+      "touches_edge": false,
+      "allow_offscreen": false,
+      "mask": ".cache/layout-audit/first/1-s55-0.png"
+    },
+    {
+      "id": "1-s55b",
+      "time": 137.637,
+      "ink_bounds": [
+        722,
+        868,
+        1200,
+        941
+      ],
+      "source_ink_intersections": [],
+      "face_ink_intersections": [],
+      "allow_face_overlap": false,
+      "touches_edge": false,
+      "allow_offscreen": false,
+      "mask": ".cache/layout-audit/first/1-s55b-0.png"
+    },
+    {
+      "id": "1-s56",
+      "time": 139.873,
+      "ink_bounds": [
+        578,
+        868,
+        1341,
+        941
+      ],
+      "source_ink_intersections": [],
+      "face_ink_intersections": [],
+      "allow_face_overlap": false,
+      "touches_edge": false,
+      "allow_offscreen": false,
+      "mask": ".cache/layout-audit/first/1-s56-0.png"
+    },
+    {
+      "id": "1-s57",
+      "time": 142.242,
+      "ink_bounds": [
+        755,
+        868,
+        1166,
+        942
+      ],
+      "source_ink_intersections": [],
+      "face_ink_intersections": [],
+      "allow_face_overlap": false,
+      "touches_edge": false,
+      "allow_offscreen": false,
+      "mask": ".cache/layout-audit/first/1-s57-0.png"
+    },
+    {
+      "id": "1-s58",
+      "time": 143.844,
+      "ink_bounds": [
+        621,
+        805,
+        1298,
+        906
+      ],
+      "source_ink_intersections": [],
+      "face_ink_intersections": [],
+      "allow_face_overlap": false,
+      "touches_edge": false,
+      "allow_offscreen": false,
+      "mask": ".cache/layout-audit/first/1-s58-0.png"
+    },
+    {
+      "id": "1-s58b",
+      "time": 145.378,
+      "ink_bounds": [
+        531,
+        748,
+        1389,
+        879
+      ],
+      "source_ink_intersections": [],
+      "face_ink_intersections": [],
+      "allow_face_overlap": false,
+      "touches_edge": false,
+      "allow_offscreen": false,
+      "mask": ".cache/layout-audit/first/1-s58b-0.png"
+    },
+    {
+      "id": "1-s59",
+      "time": 147.631,
+      "ink_bounds": [
+        517,
+        868,
+        1402,
+        941
+      ],
+      "source_ink_intersections": [],
+      "face_ink_intersections": [],
+      "allow_face_overlap": false,
+      "touches_edge": false,
+      "allow_offscreen": false,
+      "mask": ".cache/layout-audit/first/1-s59-0.png"
+    },
+    {
+      "id": "card-kawasaki",
+      "time": 147.631,
+      "ink_bounds": [
+        1010,
+        369,
+        1330,
+        418
+      ],
+      "source_ink_intersections": [],
+      "face_ink_intersections": [],
+      "allow_face_overlap": false,
+      "touches_edge": false,
+      "allow_offscreen": false,
+      "mask": ".cache/layout-audit/first/card-kawasaki-0.png"
+    },
+    {
+      "id": "card-kita",
+      "time": 147.631,
+      "ink_bounds": [
+        248,
+        337,
+        568,
+        386
+      ],
+      "source_ink_intersections": [],
+      "face_ink_intersections": [],
+      "allow_face_overlap": false,
+      "touches_edge": false,
+      "allow_offscreen": false,
+      "mask": ".cache/layout-audit/first/card-kita-0.png"
+    },
+    {
+      "id": "card-muroran",
+      "time": 147.631,
+      "ink_bounds": [
+        1010,
+        145,
+        1330,
+        194
+      ],
+      "source_ink_intersections": [],
+      "face_ink_intersections": [],
+      "allow_face_overlap": false,
+      "touches_edge": false,
+      "allow_offscreen": false,
+      "mask": ".cache/layout-audit/first/card-muroran-0.png"
+    },
+    {
+      "id": "card-shunan",
+      "time": 147.631,
+      "ink_bounds": [
+        248,
+        595,
+        568,
+        644
+      ],
+      "source_ink_intersections": [],
+      "face_ink_intersections": [],
+      "allow_face_overlap": false,
+      "touches_edge": false,
+      "allow_offscreen": false,
+      "mask": ".cache/layout-audit/first/card-shunan-0.png"
+    },
+    {
+      "id": "card-title",
+      "time": 147.631,
+      "ink_bounds": [
+        226,
+        146,
+        826,
+        256
+      ],
+      "source_ink_intersections": [],
+      "face_ink_intersections": [],
+      "allow_face_overlap": false,
+      "touches_edge": false,
+      "allow_offscreen": false,
+      "mask": ".cache/layout-audit/first/card-title-0.png"
+    },
+    {
+      "id": "card-yokkaichi",
+      "time": 147.631,
+      "ink_bounds": [
+        1010,
+        595,
+        1330,
+        644
+      ],
+      "source_ink_intersections": [],
+      "face_ink_intersections": [],
+      "allow_face_overlap": false,
+      "touches_edge": false,
+      "allow_offscreen": false,
+      "mask": ".cache/layout-audit/first/card-yokkaichi-0.png"
+    },
+    {
+      "id": "1-s59b",
+      "time": 149.633,
+      "ink_bounds": [
+        602,
+        870,
+        1318,
+        941
+      ],
+      "source_ink_intersections": [],
+      "face_ink_intersections": [],
+      "allow_face_overlap": false,
+      "touches_edge": false,
+      "allow_offscreen": false,
+      "mask": ".cache/layout-audit/first/1-s59b-0.png"
+    },
+    {
+      "id": "1-s60",
+      "time": 151.585,
+      "ink_bounds": [
+        586,
+        868,
+        1336,
+        942
+      ],
+      "source_ink_intersections": [],
+      "face_ink_intersections": [],
+      "allow_face_overlap": false,
+      "touches_edge": false,
+      "allow_offscreen": false,
+      "mask": ".cache/layout-audit/first/1-s60-0.png"
+    },
+    {
+      "id": "1-s61",
+      "time": 153.654,
+      "ink_bounds": [
+        587,
+        868,
+        1335,
+        941
+      ],
+      "source_ink_intersections": [],
+      "face_ink_intersections": [],
+      "allow_face_overlap": false,
+      "touches_edge": false,
+      "allow_offscreen": false,
+      "mask": ".cache/layout-audit/first/1-s61-0.png"
+    },
+    {
+      "id": "1-s62",
+      "time": 155.022,
+      "ink_bounds": [
+        658,
+        868,
+        1265,
+        942
+      ],
+      "source_ink_intersections": [],
+      "face_ink_intersections": [],
+      "allow_face_overlap": false,
+      "touches_edge": false,
+      "allow_offscreen": false,
+      "mask": ".cache/layout-audit/first/1-s62-0.png"
+    },
+    {
+      "id": "1-s62b",
+      "time": 156.54,
+      "ink_bounds": [
+        419,
+        846,
+        1492,
+        930
+      ],
+      "source_ink_intersections": [],
+      "face_ink_intersections": [],
+      "allow_face_overlap": false,
+      "touches_edge": false,
+      "allow_offscreen": false,
+      "mask": ".cache/layout-audit/first/1-s62b-0.png"
+    },
+    {
+      "id": "tower",
+      "time": 157.507,
+      "ink_bounds": [
+        790,
+        459,
+        1130,
+        505
+      ],
+      "source_ink_intersections": [],
+      "face_ink_intersections": [],
+      "allow_face_overlap": false,
+      "touches_edge": false,
+      "allow_offscreen": false,
+      "mask": ".cache/layout-audit/first/tower-0.png"
+    },
+    {
+      "id": "1-s63",
+      "time": 158.442,
+      "ink_bounds": [
+        462,
+        801,
+        1458,
+        909
+      ],
+      "source_ink_intersections": [],
+      "face_ink_intersections": [],
+      "allow_face_overlap": false,
+      "touches_edge": false,
+      "allow_offscreen": false,
+      "mask": ".cache/layout-audit/first/1-s63-0.png"
+    },
+    {
+      "id": "1-s64",
+      "time": 159.693,
+      "ink_bounds": [
+        855,
+        870,
+        1023,
+        941
+      ],
+      "source_ink_intersections": [],
+      "face_ink_intersections": [],
+      "allow_face_overlap": false,
+      "touches_edge": false,
+      "allow_offscreen": false,
+      "mask": ".cache/layout-audit/first/1-s64-0.png"
+    },
+    {
+      "id": "1-s64b",
+      "time": 160.96,
+      "ink_bounds": [
+        460,
+        864,
+        1417,
+        940
+      ],
+      "source_ink_intersections": [],
+      "face_ink_intersections": [],
+      "allow_face_overlap": false,
+      "touches_edge": false,
+      "allow_offscreen": false,
+      "mask": ".cache/layout-audit/first/1-s64b-0.png"
+    },
+    {
+      "id": "1-s65",
+      "time": 163.146,
+      "ink_bounds": [
+        612,
+        868,
+        1267,
+        942
+      ],
+      "source_ink_intersections": [],
+      "face_ink_intersections": [],
+      "allow_face_overlap": false,
+      "touches_edge": false,
+      "allow_offscreen": false,
+      "mask": ".cache/layout-audit/first/1-s65-0.png"
+    },
+    {
+      "id": "1-s66",
+      "time": 165.599,
+      "ink_bounds": null,
+      "source_ink_intersections": [],
+      "face_ink_intersections": [],
+      "allow_face_overlap": false,
+      "touches_edge": false,
+      "allow_offscreen": false,
+      "mask": ".cache/layout-audit/first/1-s66-0.png"
+    },
+    {
+      "id": "1-s67",
+      "time": 167.901,
+      "ink_bounds": [
+        511,
+        868,
+        1409,
+        941
+      ],
+      "source_ink_intersections": [],
+      "face_ink_intersections": [],
+      "allow_face_overlap": false,
+      "touches_edge": false,
+      "allow_offscreen": false,
+      "mask": ".cache/layout-audit/first/1-s67-0.png"
+    },
+    {
+      "id": "1-s68",
+      "time": 169.803,
+      "ink_bounds": [
+        537,
+        734,
+        1376,
+        863
+      ],
+      "source_ink_intersections": [],
+      "face_ink_intersections": [],
+      "allow_face_overlap": false,
+      "touches_edge": false,
+      "allow_offscreen": false,
+      "mask": ".cache/layout-audit/first/1-s68-0.png"
+    },
+    {
+      "id": "1-s69",
+      "time": 171.471,
+      "ink_bounds": [
+        720,
+        868,
+        1194,
+        941
+      ],
+      "source_ink_intersections": [],
+      "face_ink_intersections": [],
+      "allow_face_overlap": false,
+      "touches_edge": false,
+      "allow_offscreen": false,
+      "mask": ".cache/layout-audit/first/1-s69-0.png"
+    },
+    {
+      "id": "1-s69b",
+      "time": 172.722,
+      "ink_bounds": [
+        754,
+        868,
+        1166,
+        942
+      ],
+      "source_ink_intersections": [],
+      "face_ink_intersections": [],
+      "allow_face_overlap": false,
+      "touches_edge": false,
+      "allow_offscreen": false,
+      "mask": ".cache/layout-audit/first/1-s69b-0.png"
+    },
+    {
+      "id": "1-s70",
+      "time": 174.708,
+      "ink_bounds": [
+        510,
+        775,
+        1411,
+        848
+      ],
+      "source_ink_intersections": [],
+      "face_ink_intersections": [],
+      "allow_face_overlap": false,
+      "touches_edge": false,
+      "allow_offscreen": false,
+      "mask": ".cache/layout-audit/first/1-s70-0.png"
+    },
+    {
+      "id": "1-s71",
+      "time": 177.511,
+      "ink_bounds": [
+        510,
+        868,
+        1409,
+        942
+      ],
+      "source_ink_intersections": [],
+      "face_ink_intersections": [],
+      "allow_face_overlap": false,
+      "touches_edge": false,
+      "allow_offscreen": false,
+      "mask": ".cache/layout-audit/first/1-s71-0.png"
+    },
+    {
+      "id": "1-s71b",
+      "time": 179.463,
+      "ink_bounds": [
+        667,
+        763,
+        1245,
+        887
+      ],
+      "source_ink_intersections": [],
+      "face_ink_intersections": [],
+      "allow_face_overlap": false,
+      "touches_edge": false,
+      "allow_offscreen": false,
+      "mask": ".cache/layout-audit/first/1-s71b-0.png"
+    },
+    {
+      "id": "1-s72",
+      "time": 181.064,
+      "ink_bounds": [
+        647,
+        868,
+        1274,
+        941
+      ],
+      "source_ink_intersections": [],
+      "face_ink_intersections": [],
+      "allow_face_overlap": false,
+      "touches_edge": false,
+      "allow_offscreen": false,
+      "mask": ".cache/layout-audit/first/1-s72-0.png"
+    },
+    {
+      "id": "1-s73",
+      "time": 182.499,
+      "ink_bounds": [
+        788,
+        868,
+        1131,
+        941
+      ],
+      "source_ink_intersections": [],
+      "face_ink_intersections": [],
+      "allow_face_overlap": false,
+      "touches_edge": false,
+      "allow_offscreen": false,
+      "mask": ".cache/layout-audit/first/1-s73-0.png"
+    },
+    {
+      "id": "1-s74",
+      "time": 183.934,
+      "ink_bounds": [
+        320,
+        787,
+        1603,
+        901
+      ],
+      "source_ink_intersections": [],
+      "face_ink_intersections": [],
+      "allow_face_overlap": false,
+      "touches_edge": false,
+      "allow_offscreen": false,
+      "mask": ".cache/layout-audit/first/1-s74-0.png"
+    },
+    {
+      "id": "1-s75",
+      "time": 186.053,
+      "ink_bounds": [
+        463,
+        801,
+        1456,
+        909
+      ],
+      "source_ink_intersections": [],
+      "face_ink_intersections": [],
+      "allow_face_overlap": false,
+      "touches_edge": false,
+      "allow_offscreen": false,
+      "mask": ".cache/layout-audit/first/1-s75-0.png"
+    },
+    {
+      "id": "1-s76",
+      "time": 188.555,
+      "ink_bounds": [
+        612,
+        868,
+        1309,
+        942
+      ],
+      "source_ink_intersections": [],
+      "face_ink_intersections": [],
+      "allow_face_overlap": false,
+      "touches_edge": false,
+      "allow_offscreen": false,
+      "mask": ".cache/layout-audit/first/1-s76-0.png"
+    },
+    {
+      "id": "1-s77",
+      "time": 190.557,
+      "ink_bounds": [
+        858,
+        868,
+        1064,
+        941
+      ],
+      "source_ink_intersections": [],
+      "face_ink_intersections": [],
+      "allow_face_overlap": false,
+      "touches_edge": false,
+      "allow_offscreen": false,
+      "mask": ".cache/layout-audit/first/1-s77-0.png"
+    },
+    {
+      "id": "1-s78",
+      "time": 192.209,
+      "ink_bounds": [
+        790,
+        868,
+        1131,
+        941
+      ],
+      "source_ink_intersections": [],
+      "face_ink_intersections": [],
+      "allow_face_overlap": false,
+      "touches_edge": false,
+      "allow_offscreen": false,
+      "mask": ".cache/layout-audit/first/1-s78-0.png"
+    },
+    {
+      "id": "1-s79",
+      "time": 193.86,
+      "ink_bounds": [
+        721,
+        868,
+        1200,
+        942
+      ],
+      "source_ink_intersections": [],
+      "face_ink_intersections": [],
+      "allow_face_overlap": false,
+      "touches_edge": false,
+      "allow_offscreen": false,
+      "mask": ".cache/layout-audit/first/1-s79-0.png"
+    },
+    {
+      "id": "1-s80",
+      "time": 195.145,
+      "ink_bounds": [
+        524,
+        674,
+        1399,
+        830
+      ],
+      "source_ink_intersections": [],
+      "face_ink_intersections": [],
+      "allow_face_overlap": false,
+      "touches_edge": false,
+      "allow_offscreen": false,
+      "mask": ".cache/layout-audit/first/1-s80-0.png"
+    },
+    {
+      "id": "1-s81",
+      "time": 196.814,
+      "ink_bounds": [
+        687,
+        868,
+        1232,
+        941
+      ],
+      "source_ink_intersections": [],
+      "face_ink_intersections": [],
+      "allow_face_overlap": false,
+      "touches_edge": false,
+      "allow_offscreen": false,
+      "mask": ".cache/layout-audit/first/1-s81-0.png"
+    },
+    {
+      "id": "1-s82",
+      "time": 198.832,
+      "ink_bounds": [
+        551,
+        868,
+        1368,
+        941
+      ],
+      "source_ink_intersections": [],
+      "face_ink_intersections": [],
+      "allow_face_overlap": false,
+      "touches_edge": false,
+      "allow_offscreen": false,
+      "mask": ".cache/layout-audit/first/1-s82-0.png"
+    },
+    {
+      "id": "1-s82b",
+      "time": 200.25,
+      "ink_bounds": [
+        755,
+        868,
+        1161,
+        941
+      ],
+      "source_ink_intersections": [],
+      "face_ink_intersections": [],
+      "allow_face_overlap": false,
+      "touches_edge": false,
+      "allow_offscreen": false,
+      "mask": ".cache/layout-audit/first/1-s82b-0.png"
+    },
+    {
+      "id": "1-s83",
+      "time": 202.219,
+      "ink_bounds": [
+        261,
+        779,
+        1609,
+        898
+      ],
+      "source_ink_intersections": [],
+      "face_ink_intersections": [],
+      "allow_face_overlap": false,
+      "touches_edge": false,
+      "allow_offscreen": false,
+      "mask": ".cache/layout-audit/first/1-s83-0.png"
+    },
+    {
+      "id": "1-s84",
+      "time": 204.471,
+      "ink_bounds": [
+        816,
+        869,
+        1105,
+        941
+      ],
+      "source_ink_intersections": [],
+      "face_ink_intersections": [],
+      "allow_face_overlap": false,
+      "touches_edge": false,
+      "allow_offscreen": false,
+      "mask": ".cache/layout-audit/first/1-s84-0.png"
+    },
+    {
+      "id": "1-s86",
+      "time": 205.989,
+      "ink_bounds": [
+        681,
+        868,
+        1241,
+        941
+      ],
+      "source_ink_intersections": [],
+      "face_ink_intersections": [],
+      "allow_face_overlap": false,
+      "touches_edge": false,
+      "allow_offscreen": false,
+      "mask": ".cache/layout-audit/first/1-s86-0.png"
+    },
+    {
+      "id": "1-s86b",
+      "time": 207.374,
+      "ink_bounds": [
+        568,
+        672,
+        1355,
+        836
+      ],
+      "source_ink_intersections": [],
+      "face_ink_intersections": [],
+      "allow_face_overlap": false,
+      "touches_edge": false,
+      "allow_offscreen": false,
+      "mask": ".cache/layout-audit/first/1-s86b-0.png"
+    },
+    {
+      "id": "1-s87",
+      "time": 210.427,
+      "ink_bounds": [
+        408,
+        867,
+        1511,
+        941
+      ],
+      "source_ink_intersections": [],
+      "face_ink_intersections": [],
+      "allow_face_overlap": false,
+      "touches_edge": false,
+      "allow_offscreen": false,
+      "mask": ".cache/layout-audit/first/1-s87-0.png"
+    },
+    {
+      "id": "lock",
+      "time": 212.062,
+      "ink_bounds": [
+        629,
+        364,
+        1290,
+        440
+      ],
+      "source_ink_intersections": [],
+      "face_ink_intersections": [],
+      "allow_face_overlap": false,
+      "touches_edge": false,
+      "allow_offscreen": false,
+      "mask": ".cache/layout-audit/first/lock-0.png"
+    },
+    {
+      "id": "1-s89",
+      "time": 213.48,
+      "ink_bounds": [
+        755,
+        868,
+        1164,
+        941
+      ],
+      "source_ink_intersections": [],
+      "face_ink_intersections": [],
+      "allow_face_overlap": false,
+      "touches_edge": false,
+      "allow_offscreen": false,
+      "mask": ".cache/layout-audit/first/1-s89-0.png"
+    },
+    {
+      "id": "1-s89b",
+      "time": 215.181,
+      "ink_bounds": [
+        603,
+        864,
+        1318,
+        940
+      ],
+      "source_ink_intersections": [],
+      "face_ink_intersections": [],
+      "allow_face_overlap": false,
+      "touches_edge": false,
+      "allow_offscreen": false,
+      "mask": ".cache/layout-audit/first/1-s89b-0.png"
+    },
+    {
+      "id": "1-s90",
+      "time": 216.934,
+      "ink_bounds": [
+        789,
+        869,
+        1132,
+        941
+      ],
+      "source_ink_intersections": [],
+      "face_ink_intersections": [],
+      "allow_face_overlap": false,
+      "touches_edge": false,
+      "allow_offscreen": false,
+      "mask": ".cache/layout-audit/first/1-s90-0.png"
+    },
+    {
+      "id": "1-s91",
+      "time": 218.719,
+      "ink_bounds": [
+        720,
+        868,
+        1199,
+        942
+      ],
+      "source_ink_intersections": [],
+      "face_ink_intersections": [],
+      "allow_face_overlap": false,
+      "touches_edge": false,
+      "allow_offscreen": false,
+      "mask": ".cache/layout-audit/first/1-s91-0.png"
+    },
+    {
+      "id": "1-s92",
+      "time": 220.17,
+      "ink_bounds": [
+        857,
+        868,
+        1062,
+        941
+      ],
+      "source_ink_intersections": [],
+      "face_ink_intersections": [],
+      "allow_face_overlap": false,
+      "touches_edge": false,
+      "allow_offscreen": false,
+      "mask": ".cache/layout-audit/first/1-s92-0.png"
+    },
+    {
+      "id": "1-s93",
+      "time": 221.088,
+      "ink_bounds": [
+        804,
+        671,
+        1119,
+        836
+      ],
+      "source_ink_intersections": [],
+      "face_ink_intersections": [],
+      "allow_face_overlap": false,
+      "touches_edge": false,
+      "allow_offscreen": false,
+      "mask": ".cache/layout-audit/first/1-s93-0.png"
+    },
+    {
+      "id": "1-s94",
+      "time": 223.24,
+      "ink_bounds": [
+        394,
+        856,
+        1530,
+        935
+      ],
+      "source_ink_intersections": [],
+      "face_ink_intersections": [],
+      "allow_face_overlap": false,
+      "touches_edge": false,
+      "allow_offscreen": false,
+      "mask": ".cache/layout-audit/first/1-s94-0.png"
+    },
+    {
+      "id": "1-s95",
+      "time": 225.558,
+      "ink_bounds": [
+        824,
+        868,
+        1057,
+        941
+      ],
+      "source_ink_intersections": [],
+      "face_ink_intersections": [],
+      "allow_face_overlap": false,
+      "touches_edge": false,
+      "allow_offscreen": false,
+      "mask": ".cache/layout-audit/first/1-s95-0.png"
+    },
+    {
+      "id": "1-s96",
+      "time": 226.91,
+      "ink_bounds": [
+        891,
+        868,
+        1030,
+        941
+      ],
+      "source_ink_intersections": [],
+      "face_ink_intersections": [],
+      "allow_face_overlap": false,
+      "touches_edge": false,
+      "allow_offscreen": false,
+      "mask": ".cache/layout-audit/first/1-s96-0.png"
+    },
+    {
+      "id": "1-s97",
+      "time": 229.846,
+      "ink_bounds": [
+        824,
+        869,
+        1096,
+        940
+      ],
+      "source_ink_intersections": [],
+      "face_ink_intersections": [],
+      "allow_face_overlap": false,
+      "touches_edge": false,
+      "allow_offscreen": false,
+      "mask": ".cache/layout-audit/first/1-s97-0.png"
+    },
+    {
+      "id": "1-s98",
+      "time": 231.181,
+      "ink_bounds": [
+        749,
+        510,
+        1173,
+        723
+      ],
+      "source_ink_intersections": [],
+      "face_ink_intersections": [],
+      "allow_face_overlap": false,
+      "touches_edge": false,
+      "allow_offscreen": false,
+      "mask": ".cache/layout-audit/first/1-s98-0.png"
+    },
+    {
+      "id": "1-s99",
+      "time": 232.449,
+      "ink_bounds": [
+        824,
+        868,
+        1095,
+        941
+      ],
+      "source_ink_intersections": [],
+      "face_ink_intersections": [],
+      "allow_face_overlap": false,
+      "touches_edge": false,
+      "allow_offscreen": false,
+      "mask": ".cache/layout-audit/first/1-s99-0.png"
+    },
+    {
+      "id": "1-s99b",
+      "time": 234.151,
+      "ink_bounds": [
+        790,
+        868,
+        1132,
+        941
+      ],
+      "source_ink_intersections": [],
+      "face_ink_intersections": [],
+      "allow_face_overlap": false,
+      "touches_edge": false,
+      "allow_offscreen": false,
+      "mask": ".cache/layout-audit/first/1-s99b-0.png"
+    },
+    {
+      "id": "1-s100",
+      "time": 235.769,
+      "ink_bounds": [
+        816,
+        869,
+        1105,
+        941
+      ],
+      "source_ink_intersections": [],
+      "face_ink_intersections": [],
+      "allow_face_overlap": false,
+      "touches_edge": false,
+      "allow_offscreen": false,
+      "mask": ".cache/layout-audit/first/1-s100-0.png"
+    },
+    {
+      "id": "1-s101",
+      "time": 237.438,
+      "ink_bounds": [
+        620,
+        868,
+        1302,
+        941
+      ],
+      "source_ink_intersections": [],
+      "face_ink_intersections": [],
+      "allow_face_overlap": false,
+      "touches_edge": false,
+      "allow_offscreen": false,
+      "mask": ".cache/layout-audit/first/1-s101-0.png"
+    },
+    {
+      "id": "1-s102",
+      "time": 239.106,
+      "ink_bounds": [
+        806,
+        679,
+        1118,
+        839
+      ],
+      "source_ink_intersections": [],
+      "face_ink_intersections": [],
+      "allow_face_overlap": false,
+      "touches_edge": false,
+      "allow_offscreen": false,
+      "mask": ".cache/layout-audit/first/1-s102-0.png"
+    },
+    {
+      "id": "1-s103",
+      "time": 240.54,
+      "ink_bounds": [
+        816,
+        869,
+        1105,
+        941
+      ],
+      "source_ink_intersections": [],
+      "face_ink_intersections": [],
+      "allow_face_overlap": false,
+      "touches_edge": false,
+      "allow_offscreen": false,
+      "mask": ".cache/layout-audit/first/1-s103-0.png"
+    },
+    {
+      "id": "1-s104",
+      "time": 241.975,
+      "ink_bounds": [
+        455,
+        796,
+        1470,
+        906
+      ],
+      "source_ink_intersections": [],
+      "face_ink_intersections": [],
+      "allow_face_overlap": false,
+      "touches_edge": false,
+      "allow_offscreen": false,
+      "mask": ".cache/layout-audit/first/1-s104-0.png"
+    },
+    {
+      "id": "1-s106",
+      "time": 243.46,
+      "ink_bounds": [
+        900,
+        481,
+        1021,
+        547
+      ],
+      "source_ink_intersections": [],
+      "face_ink_intersections": [],
+      "allow_face_overlap": false,
+      "touches_edge": false,
+      "allow_offscreen": false,
+      "mask": ".cache/layout-audit/first/1-s106-0.png"
+    },
+    {
+      "id": "enough",
+      "time": 243.46,
+      "ink_bounds": [
+        726,
+        649,
+        1188,
+        767
+      ],
+      "source_ink_intersections": [],
+      "face_ink_intersections": [],
+      "allow_face_overlap": false,
+      "touches_edge": false,
+      "allow_offscreen": false,
+      "mask": ".cache/layout-audit/first/enough-0.png"
+    },
+    {
+      "id": "1-s107",
+      "time": 244.761,
+      "ink_bounds": [
+        898,
+        875,
+        996,
+        936
+      ],
+      "source_ink_intersections": [],
+      "face_ink_intersections": [],
+      "allow_face_overlap": false,
+      "touches_edge": false,
+      "allow_offscreen": false,
+      "mask": ".cache/layout-audit/first/1-s107-0.png"
+    },
+    {
+      "id": "1-s108",
+      "time": 245.979,
+      "ink_bounds": [
+        802,
+        674,
+        1021,
+        834
+      ],
+      "source_ink_intersections": [],
+      "face_ink_intersections": [],
+      "allow_face_overlap": false,
+      "touches_edge": false,
+      "allow_offscreen": false,
+      "mask": ".cache/layout-audit/first/1-s108-0.png"
+    },
+    {
+      "id": "1-s109",
+      "time": 248.215,
+      "ink_bounds": [
+        510,
+        868,
+        1411,
+        942
+      ],
+      "source_ink_intersections": [],
+      "face_ink_intersections": [],
+      "allow_face_overlap": false,
+      "touches_edge": false,
+      "allow_offscreen": false,
+      "mask": ".cache/layout-audit/first/1-s109-0.png"
+    },
+    {
+      "id": "1-s110",
+      "time": 251.218,
+      "ink_bounds": [
+        553,
+        775,
+        1364,
+        848
+      ],
+      "source_ink_intersections": [],
+      "face_ink_intersections": [],
+      "allow_face_overlap": false,
+      "touches_edge": false,
+      "allow_offscreen": false,
+      "mask": ".cache/layout-audit/first/1-s110-0.png"
+    },
+    {
+      "id": "1-s111",
+      "time": 253.637,
+      "ink_bounds": [
+        618,
+        868,
+        1300,
+        941
+      ],
+      "source_ink_intersections": [],
+      "face_ink_intersections": [],
+      "allow_face_overlap": false,
+      "touches_edge": false,
+      "allow_offscreen": false,
+      "mask": ".cache/layout-audit/first/1-s111-0.png"
+    },
+    {
+      "id": "1-s112",
+      "time": 256.289,
+      "ink_bounds": [
+        409,
+        868,
+        1508,
+        941
+      ],
+      "source_ink_intersections": [],
+      "face_ink_intersections": [],
+      "allow_face_overlap": false,
+      "touches_edge": false,
+      "allow_offscreen": false,
+      "mask": ".cache/layout-audit/first/1-s112-0.png"
+    },
+    {
+      "id": "1-s113",
+      "time": 259.493,
+      "ink_bounds": [
+        444,
+        868,
+        1477,
+        941
+      ],
+      "source_ink_intersections": [],
+      "face_ink_intersections": [],
+      "allow_face_overlap": false,
+      "touches_edge": false,
+      "allow_offscreen": false,
+      "mask": ".cache/layout-audit/first/1-s113-0.png"
+    },
+    {
+      "id": "1-s114",
+      "time": 262.178,
+      "ink_bounds": [
+        450,
+        868,
+        1470,
+        942
+      ],
+      "source_ink_intersections": [],
+      "face_ink_intersections": [],
+      "allow_face_overlap": false,
+      "touches_edge": false,
+      "allow_offscreen": false,
+      "mask": ".cache/layout-audit/first/1-s114-0.png"
+    },
+    {
+      "id": "1-s114b",
+      "time": 263.997,
+      "ink_bounds": [
+        822,
+        868,
+        1097,
+        941
+      ],
+      "source_ink_intersections": [],
+      "face_ink_intersections": [],
+      "allow_face_overlap": false,
+      "touches_edge": false,
+      "allow_offscreen": false,
+      "mask": ".cache/layout-audit/first/1-s114b-0.png"
+    },
+    {
+      "id": "1-s115",
+      "time": 265.115,
+      "ink_bounds": [
+        892,
+        869,
+        1028,
+        939
+      ],
+      "source_ink_intersections": [],
+      "face_ink_intersections": [],
+      "allow_face_overlap": false,
+      "touches_edge": false,
+      "allow_offscreen": false,
+      "mask": ".cache/layout-audit/first/1-s115-0.png"
+    },
+    {
+      "id": "1-s116",
+      "time": 266.416,
+      "ink_bounds": [
+        637,
+        783,
+        1283,
+        899
+      ],
+      "source_ink_intersections": [],
+      "face_ink_intersections": [],
+      "allow_face_overlap": false,
+      "touches_edge": false,
+      "allow_offscreen": false,
+      "mask": ".cache/layout-audit/first/1-s116-0.png"
+    },
+    {
+      "id": "1-s117",
+      "time": 268.151,
+      "ink_bounds": [
+        552,
+        868,
+        1368,
+        941
+      ],
+      "source_ink_intersections": [],
+      "face_ink_intersections": [],
+      "allow_face_overlap": false,
+      "touches_edge": false,
+      "allow_offscreen": false,
+      "mask": ".cache/layout-audit/first/1-s117-0.png"
+    },
+    {
+      "id": "1-s117b",
+      "time": 270.32,
+      "ink_bounds": [
+        407,
+        833,
+        1513,
+        922
+      ],
+      "source_ink_intersections": [],
+      "face_ink_intersections": [],
+      "allow_face_overlap": false,
+      "touches_edge": false,
+      "allow_offscreen": false,
+      "mask": ".cache/layout-audit/first/1-s117b-0.png"
+    },
+    {
+      "id": "1-s118",
+      "time": 272.105,
+      "ink_bounds": [
+        564,
+        802,
+        1295,
+        909
+      ],
+      "source_ink_intersections": [],
+      "face_ink_intersections": [],
+      "allow_face_overlap": false,
+      "touches_edge": false,
+      "allow_offscreen": false,
+      "mask": ".cache/layout-audit/first/1-s118-0.png"
+    },
+    {
+      "id": "1-s119",
+      "time": 272.972,
+      "ink_bounds": [
+        594,
+        695,
+        1235,
+        849
+      ],
+      "source_ink_intersections": [],
+      "face_ink_intersections": [],
+      "allow_face_overlap": false,
+      "touches_edge": false,
+      "allow_offscreen": false,
+      "mask": ".cache/layout-audit/first/1-s119-0.png"
+    },
+    {
+      "id": "1-s119b",
+      "time": 273.89,
+      "ink_bounds": [
+        612,
+        632,
+        1199,
+        812
+      ],
+      "source_ink_intersections": [],
+      "face_ink_intersections": [],
+      "allow_face_overlap": false,
+      "touches_edge": false,
+      "allow_offscreen": false,
+      "mask": ".cache/layout-audit/first/1-s119b-0.png"
+    },
+    {
+      "id": "1-s120",
+      "time": 275.425,
+      "ink_bounds": [
+        756,
+        868,
+        1163,
+        941
+      ],
+      "source_ink_intersections": [],
+      "face_ink_intersections": [],
+      "allow_face_overlap": false,
+      "touches_edge": false,
+      "allow_offscreen": false,
+      "mask": ".cache/layout-audit/first/1-s120-0.png"
+    },
+    {
+      "id": "1-s120b",
+      "time": 277.611,
+      "ink_bounds": [
+        522,
+        860,
+        1392,
+        937
+      ],
+      "source_ink_intersections": [],
+      "face_ink_intersections": [],
+      "allow_face_overlap": false,
+      "touches_edge": false,
+      "allow_offscreen": false,
+      "mask": ".cache/layout-audit/first/1-s120b-0.png"
+    },
+    {
+      "id": "1-s121",
+      "time": 280.063,
+      "ink_bounds": [
+        407,
+        831,
+        1514,
+        921
+      ],
+      "source_ink_intersections": [],
+      "face_ink_intersections": [],
+      "allow_face_overlap": false,
+      "touches_edge": false,
+      "allow_offscreen": false,
+      "mask": ".cache/layout-audit/first/1-s121-0.png"
+    },
+    {
+      "id": "1-s122",
+      "time": 282.499,
+      "ink_bounds": [
+        619,
+        868,
+        1268,
+        941
+      ],
+      "source_ink_intersections": [],
+      "face_ink_intersections": [],
+      "allow_face_overlap": false,
+      "touches_edge": false,
+      "allow_offscreen": false,
+      "mask": ".cache/layout-audit/first/1-s122-0.png"
+    },
+    {
+      "id": "1-s123",
+      "time": 284.534,
+      "ink_bounds": [
+        518,
+        867,
+        1401,
+        942
+      ],
+      "source_ink_intersections": [],
+      "face_ink_intersections": [],
+      "allow_face_overlap": false,
+      "touches_edge": false,
+      "allow_offscreen": false,
+      "mask": ".cache/layout-audit/first/1-s123-0.png"
+    },
+    {
+      "id": "1-s123b",
+      "time": 286.286,
+      "ink_bounds": [
+        552,
+        868,
+        1368,
+        941
+      ],
+      "source_ink_intersections": [],
+      "face_ink_intersections": [],
+      "allow_face_overlap": false,
+      "touches_edge": false,
+      "allow_offscreen": false,
+      "mask": ".cache/layout-audit/first/1-s123b-0.png"
+    },
+    {
+      "id": "1-s124",
+      "time": 287.921,
+      "ink_bounds": [
+        686,
+        868,
+        1233,
+        941
+      ],
+      "source_ink_intersections": [],
+      "face_ink_intersections": [],
+      "allow_face_overlap": false,
+      "touches_edge": false,
+      "allow_offscreen": false,
+      "mask": ".cache/layout-audit/first/1-s124-0.png"
+    },
+    {
+      "id": "1-s124b",
+      "time": 290.106,
+      "ink_bounds": [
+        543,
+        868,
+        1377,
+        942
+      ],
+      "source_ink_intersections": [],
+      "face_ink_intersections": [],
+      "allow_face_overlap": false,
+      "touches_edge": false,
+      "allow_offscreen": false,
+      "mask": ".cache/layout-audit/first/1-s124b-0.png"
+    },
+    {
+      "id": "1-s125",
+      "time": 292.692,
+      "ink_bounds": [
+        545,
+        868,
+        1373,
+        941
+      ],
+      "source_ink_intersections": [],
+      "face_ink_intersections": [],
+      "allow_face_overlap": false,
+      "touches_edge": false,
+      "allow_offscreen": false,
+      "mask": ".cache/layout-audit/first/1-s125-0.png"
+    },
+    {
+      "id": "1-s126",
+      "time": 295.679,
+      "ink_bounds": [
+        442,
+        867,
+        1478,
+        941
+      ],
+      "source_ink_intersections": [],
+      "face_ink_intersections": [],
+      "allow_face_overlap": false,
+      "touches_edge": false,
+      "allow_offscreen": false,
+      "mask": ".cache/layout-audit/first/1-s126-0.png"
+    },
+    {
+      "id": "1-s127",
+      "time": 298.832,
+      "ink_bounds": [
+        619,
+        868,
+        1301,
+        941
+      ],
+      "source_ink_intersections": [],
+      "face_ink_intersections": [],
+      "allow_face_overlap": false,
+      "touches_edge": false,
+      "allow_offscreen": false,
+      "mask": ".cache/layout-audit/first/1-s127-0.png"
+    },
+    {
+      "id": "who",
+      "time": 301.184,
+      "ink_bounds": [
+        793,
+        447,
+        1126,
+        493
+      ],
+      "source_ink_intersections": [],
+      "face_ink_intersections": [],
+      "allow_face_overlap": false,
+      "touches_edge": false,
+      "allow_offscreen": false,
+      "mask": ".cache/layout-audit/first/who-0.png"
+    },
+    {
+      "id": "1-s128",
+      "time": 301.201,
+      "ink_bounds": [
+        412,
+        799,
+        1512,
+        908
+      ],
+      "source_ink_intersections": [],
+      "face_ink_intersections": [],
+      "allow_face_overlap": false,
+      "touches_edge": false,
+      "allow_offscreen": false,
+      "mask": ".cache/layout-audit/first/1-s128-0.png"
+    },
+    {
+      "id": "1-s129",
+      "time": 303.503,
+      "ink_bounds": [
+        687,
+        869,
+        1231,
+        941
+      ],
+      "source_ink_intersections": [],
+      "face_ink_intersections": [],
+      "allow_face_overlap": false,
+      "touches_edge": false,
+      "allow_offscreen": false,
+      "mask": ".cache/layout-audit/first/1-s129-0.png"
+    },
+    {
+      "id": "1-s130",
+      "time": 305.322,
+      "ink_bounds": [
+        756,
+        868,
+        1165,
+        941
+      ],
+      "source_ink_intersections": [],
+      "face_ink_intersections": [],
+      "allow_face_overlap": false,
+      "touches_edge": false,
+      "allow_offscreen": false,
+      "mask": ".cache/layout-audit/first/1-s130-0.png"
+    },
+    {
+      "id": "1-s131",
+      "time": 307.04,
+      "ink_bounds": [
+        672,
+        815,
+        1246,
+        913
+      ],
+      "source_ink_intersections": [],
+      "face_ink_intersections": [],
+      "allow_face_overlap": false,
+      "touches_edge": false,
+      "allow_offscreen": false,
+      "mask": ".cache/layout-audit/first/1-s131-0.png"
+    },
+    {
+      "id": "1-s132",
+      "time": 308.425,
+      "ink_bounds": [
+        892,
+        869,
+        1029,
+        941
+      ],
+      "source_ink_intersections": [],
+      "face_ink_intersections": [],
+      "allow_face_overlap": false,
+      "touches_edge": false,
+      "allow_offscreen": false,
+      "mask": ".cache/layout-audit/first/1-s132-0.png"
+    },
+    {
+      "id": "1-s132b",
+      "time": 308.975,
+      "ink_bounds": [
+        747,
+        829,
+        1172,
+        916
+      ],
+      "source_ink_intersections": [],
+      "face_ink_intersections": [],
+      "allow_face_overlap": false,
+      "touches_edge": false,
+      "allow_offscreen": false,
+      "mask": ".cache/layout-audit/first/1-s132b-0.png"
+    },
+    {
+      "id": "1-s132c",
+      "time": 309.71,
+      "ink_bounds": [
+        629,
+        725,
+        1245,
+        860
+      ],
+      "source_ink_intersections": [],
+      "face_ink_intersections": [],
+      "allow_face_overlap": false,
+      "touches_edge": false,
+      "allow_offscreen": false,
+      "mask": ".cache/layout-audit/first/1-s132c-0.png"
+    },
+    {
+      "id": "1-s132d",
+      "time": 310.778,
+      "ink_bounds": [
+        495,
+        674,
+        1331,
+        832
+      ],
+      "source_ink_intersections": [],
+      "face_ink_intersections": [],
+      "allow_face_overlap": false,
+      "touches_edge": false,
+      "allow_offscreen": false,
+      "mask": ".cache/layout-audit/first/1-s132d-0.png"
+    },
+    {
+      "id": "1-s133",
+      "time": 311.995,
+      "ink_bounds": [
+        499,
+        679,
+        1421,
+        839
+      ],
+      "source_ink_intersections": [],
+      "face_ink_intersections": [],
+      "allow_face_overlap": false,
+      "touches_edge": false,
+      "allow_offscreen": false,
+      "mask": ".cache/layout-audit/first/1-s133-0.png"
+    },
+    {
+      "id": "1-s134",
+      "time": 313.23,
+      "ink_bounds": [
+        529,
+        747,
+        1393,
+        878
+      ],
+      "source_ink_intersections": [],
+      "face_ink_intersections": [],
+      "allow_face_overlap": false,
+      "touches_edge": false,
+      "allow_offscreen": false,
+      "mask": ".cache/layout-audit/first/1-s134-0.png"
+    },
+    {
+      "id": "1-s135",
+      "time": 314.615,
+      "ink_bounds": [
+        714,
+        868,
+        1207,
+        941
+      ],
+      "source_ink_intersections": [],
+      "face_ink_intersections": [],
+      "allow_face_overlap": false,
+      "touches_edge": false,
+      "allow_offscreen": false,
+      "mask": ".cache/layout-audit/first/1-s135-0.png"
+    },
+    {
+      "id": "1-s135b",
+      "time": 315.999,
+      "ink_bounds": [
+        738,
+        492,
+        1171,
+        713
+      ],
+      "source_ink_intersections": [],
+      "face_ink_intersections": [],
+      "allow_face_overlap": false,
+      "touches_edge": false,
+      "allow_offscreen": false,
+      "mask": ".cache/layout-audit/first/1-s135b-0.png"
+    },
+    {
+      "id": "1-s136",
+      "time": 317.367,
+      "ink_bounds": [
+        620,
+        868,
+        1301,
+        941
+      ],
+      "source_ink_intersections": [],
+      "face_ink_intersections": [],
+      "allow_face_overlap": false,
+      "touches_edge": false,
+      "allow_offscreen": false,
+      "mask": ".cache/layout-audit/first/1-s136-0.png"
+    },
+    {
+      "id": "1-s136b",
+      "time": 318.802,
+      "ink_bounds": [
+        789,
+        868,
+        1127,
+        942
+      ],
+      "source_ink_intersections": [],
+      "face_ink_intersections": [],
+      "allow_face_overlap": false,
+      "touches_edge": false,
+      "allow_offscreen": false,
+      "mask": ".cache/layout-audit/first/1-s136b-0.png"
+    },
+    {
+      "id": "1-s137",
+      "time": 320.437,
+      "ink_bounds": [
+        655,
+        868,
+        1267,
+        941
+      ],
+      "source_ink_intersections": [],
+      "face_ink_intersections": [],
+      "allow_face_overlap": false,
+      "touches_edge": false,
+      "allow_offscreen": false,
+      "mask": ".cache/layout-audit/first/1-s137-0.png"
+    },
+    {
+      "id": "1-s137b",
+      "time": 321.972,
+      "ink_bounds": [
+        789,
+        868,
+        1131,
+        942
+      ],
+      "source_ink_intersections": [],
+      "face_ink_intersections": [],
+      "allow_face_overlap": false,
+      "touches_edge": false,
+      "allow_offscreen": false,
+      "mask": ".cache/layout-audit/first/1-s137b-0.png"
+    },
+    {
+      "id": "1-s137c",
+      "time": 323.039,
+      "ink_bounds": [
+        520,
+        440,
+        1396,
+        667
+      ],
+      "source_ink_intersections": [],
+      "face_ink_intersections": [],
+      "allow_face_overlap": false,
+      "touches_edge": false,
+      "allow_offscreen": false,
+      "mask": ".cache/layout-audit/first/1-s137c-0.png"
+    },
+    {
+      "id": "1-s138",
+      "time": 325.292,
+      "ink_bounds": [
+        518,
+        868,
+        1398,
+        942
+      ],
+      "source_ink_intersections": [],
+      "face_ink_intersections": [],
+      "allow_face_overlap": false,
+      "touches_edge": false,
+      "allow_offscreen": false,
+      "mask": ".cache/layout-audit/first/1-s138-0.png"
+    },
+    {
+      "id": "1-s139",
+      "time": 328.528,
+      "ink_bounds": [
+        568,
+        672,
+        1353,
+        835
+      ],
+      "source_ink_intersections": [],
+      "face_ink_intersections": [],
+      "allow_face_overlap": false,
+      "touches_edge": false,
+      "allow_offscreen": false,
+      "mask": ".cache/layout-audit/first/1-s139-0.png"
+    },
+    {
+      "id": "1-s141",
+      "time": 330.63,
+      "ink_bounds": [
+        798,
+        868,
+        1121,
+        941
+      ],
+      "source_ink_intersections": [],
+      "face_ink_intersections": [],
+      "allow_face_overlap": false,
+      "touches_edge": false,
+      "allow_offscreen": false,
+      "mask": ".cache/layout-audit/first/1-s141-0.png"
+    },
+    {
+      "id": "1-s142",
+      "time": 331.915,
+      "ink_bounds": [
+        576,
+        868,
+        1342,
+        942
+      ],
+      "source_ink_intersections": [],
+      "face_ink_intersections": [],
+      "allow_face_overlap": false,
+      "touches_edge": false,
+      "allow_offscreen": false,
+      "mask": ".cache/layout-audit/first/1-s142-0.png"
+    },
+    {
+      "id": "1-s142b",
+      "time": 333.35,
+      "ink_bounds": [
+        544,
+        868,
+        1376,
+        941
+      ],
+      "source_ink_intersections": [],
+      "face_ink_intersections": [],
+      "allow_face_overlap": false,
+      "touches_edge": false,
+      "allow_offscreen": false,
+      "mask": ".cache/layout-audit/first/1-s142b-0.png"
+    },
+    {
+      "id": "1-s143",
+      "time": 335.602,
+      "ink_bounds": [
+        397,
+        864,
+        1521,
+        939
+      ],
+      "source_ink_intersections": [],
+      "face_ink_intersections": [],
+      "allow_face_overlap": false,
+      "touches_edge": false,
+      "allow_offscreen": false,
+      "mask": ".cache/layout-audit/first/1-s143-0.png"
+    },
+    {
+      "id": "1-s144",
+      "time": 338.271,
+      "ink_bounds": [
+        544,
+        868,
+        1375,
+        942
+      ],
+      "source_ink_intersections": [],
+      "face_ink_intersections": [],
+      "allow_face_overlap": false,
+      "touches_edge": false,
+      "allow_offscreen": false,
+      "mask": ".cache/layout-audit/first/1-s144-0.png"
+    },
+    {
+      "id": "1-s145",
+      "time": 340.34,
+      "ink_bounds": [
+        754,
+        868,
+        1166,
+        941
+      ],
+      "source_ink_intersections": [],
+      "face_ink_intersections": [],
+      "allow_face_overlap": false,
+      "touches_edge": false,
+      "allow_offscreen": false,
+      "mask": ".cache/layout-audit/first/1-s145-0.png"
+    },
+    {
+      "id": "1-s146",
+      "time": 341.992,
+      "ink_bounds": [
+        587,
+        868,
+        1334,
+        942
+      ],
+      "source_ink_intersections": [],
+      "face_ink_intersections": [],
+      "allow_face_overlap": false,
+      "touches_edge": false,
+      "allow_offscreen": false,
+      "mask": ".cache/layout-audit/first/1-s146-0.png"
+    },
+    {
+      "id": "1-s146b",
+      "time": 343.577,
+      "ink_bounds": [
+        384,
+        731,
+        1533,
+        869
+      ],
+      "source_ink_intersections": [],
+      "face_ink_intersections": [],
+      "allow_face_overlap": false,
+      "touches_edge": false,
+      "allow_offscreen": false,
+      "mask": ".cache/layout-audit/first/1-s146b-0.png"
+    },
+    {
+      "id": "1-s147",
+      "time": 345.645,
+      "ink_bounds": [
+        486,
+        868,
+        1435,
+        941
+      ],
+      "source_ink_intersections": [],
+      "face_ink_intersections": [],
+      "allow_face_overlap": false,
+      "touches_edge": false,
+      "allow_offscreen": false,
+      "mask": ".cache/layout-audit/first/1-s147-0.png"
+    },
+    {
+      "id": "1-s148",
+      "time": 348.365,
+      "ink_bounds": [
+        444,
+        868,
+        1477,
+        941
+      ],
+      "source_ink_intersections": [],
+      "face_ink_intersections": [],
+      "allow_face_overlap": false,
+      "touches_edge": false,
+      "allow_offscreen": false,
+      "mask": ".cache/layout-audit/first/1-s148-0.png"
+    },
+    {
+      "id": "1-s148b",
+      "time": 350.934,
+      "ink_bounds": [
+        552,
+        868,
+        1368,
+        942
+      ],
+      "source_ink_intersections": [],
+      "face_ink_intersections": [],
+      "allow_face_overlap": false,
+      "touches_edge": false,
+      "allow_offscreen": false,
+      "mask": ".cache/layout-audit/first/1-s148b-0.png"
+    },
+    {
+      "id": "1-s149",
+      "time": 353.269,
+      "ink_bounds": [
+        585,
+        868,
+        1334,
+        942
+      ],
+      "source_ink_intersections": [],
+      "face_ink_intersections": [],
+      "allow_face_overlap": false,
+      "touches_edge": false,
+      "allow_offscreen": false,
+      "mask": ".cache/layout-audit/first/1-s149-0.png"
+    },
+    {
+      "id": "surprise",
+      "time": 353.269,
+      "ink_bounds": [
+        775,
+        336,
+        1145,
+        432
+      ],
+      "source_ink_intersections": [],
+      "face_ink_intersections": [],
+      "allow_face_overlap": false,
+      "touches_edge": false,
+      "allow_offscreen": false,
+      "mask": ".cache/layout-audit/first/surprise-0.png"
+    },
+    {
+      "id": "1-s150",
+      "time": 355.071,
+      "ink_bounds": [
+        686,
+        868,
+        1233,
+        941
+      ],
+      "source_ink_intersections": [],
+      "face_ink_intersections": [],
+      "allow_face_overlap": false,
+      "touches_edge": false,
+      "allow_offscreen": false,
+      "mask": ".cache/layout-audit/first/1-s150-0.png"
+    },
+    {
+      "id": "1-s150b",
+      "time": 356.239,
+      "ink_bounds": [
+        755,
+        868,
+        1165,
+        941
+      ],
+      "source_ink_intersections": [],
+      "face_ink_intersections": [],
+      "allow_face_overlap": false,
+      "touches_edge": false,
+      "allow_offscreen": false,
+      "mask": ".cache/layout-audit/first/1-s150b-0.png"
+    },
+    {
+      "id": "1-s150c",
+      "time": 357.24,
+      "ink_bounds": [
+        794,
+        868,
+        1132,
+        941
+      ],
+      "source_ink_intersections": [],
+      "face_ink_intersections": [],
+      "allow_face_overlap": false,
+      "touches_edge": false,
+      "allow_offscreen": false,
+      "mask": ".cache/layout-audit/first/1-s150c-0.png"
+    },
+    {
+      "id": "1-s151",
+      "time": 358.591,
+      "ink_bounds": [
+        722,
+        868,
+        1195,
+        942
+      ],
+      "source_ink_intersections": [],
+      "face_ink_intersections": [],
+      "allow_face_overlap": false,
+      "touches_edge": false,
+      "allow_offscreen": false,
+      "mask": ".cache/layout-audit/first/1-s151-0.png"
+    },
+    {
+      "id": "1-s152",
+      "time": 360.677,
+      "ink_bounds": [
+        484,
+        868,
+        1436,
+        941
+      ],
+      "source_ink_intersections": [],
+      "face_ink_intersections": [],
+      "allow_face_overlap": false,
+      "touches_edge": false,
+      "allow_offscreen": false,
+      "mask": ".cache/layout-audit/first/1-s152-0.png"
+    },
+    {
+      "id": "1-s153",
+      "time": 362.929,
+      "ink_bounds": [
+        655,
+        868,
+        1267,
+        941
+      ],
+      "source_ink_intersections": [],
+      "face_ink_intersections": [],
+      "allow_face_overlap": false,
+      "touches_edge": false,
+      "allow_offscreen": false,
+      "mask": ".cache/layout-audit/first/1-s153-0.png"
+    },
+    {
+      "id": "1-s154",
+      "time": 365.182,
+      "ink_bounds": [
+        620,
+        868,
+        1300,
+        942
+      ],
+      "source_ink_intersections": [],
+      "face_ink_intersections": [],
+      "allow_face_overlap": false,
+      "touches_edge": false,
+      "allow_offscreen": false,
+      "mask": ".cache/layout-audit/first/1-s154-0.png"
+    },
+    {
+      "id": "1-s154b",
+      "time": 367.518,
+      "ink_bounds": [
+        303,
+        811,
+        1622,
+        915
+      ],
+      "source_ink_intersections": [],
+      "face_ink_intersections": [],
+      "allow_face_overlap": false,
+      "touches_edge": false,
+      "allow_offscreen": false,
+      "mask": ".cache/layout-audit/first/1-s154b-0.png"
+    },
+    {
+      "id": "1-s155",
+      "time": 369.336,
+      "ink_bounds": [
+        630,
+        777,
+        1292,
+        895
+      ],
+      "source_ink_intersections": [],
+      "face_ink_intersections": [],
+      "allow_face_overlap": false,
+      "touches_edge": false,
+      "allow_offscreen": false,
+      "mask": ".cache/layout-audit/first/1-s155-0.png"
+    },
+    {
+      "id": "1-s156",
+      "time": 371.788,
+      "ink_bounds": [
+        662,
+        637,
+        1263,
+        804
+      ],
+      "source_ink_intersections": [],
+      "face_ink_intersections": [],
+      "allow_face_overlap": false,
+      "touches_edge": false,
+      "allow_offscreen": false,
+      "mask": ".cache/layout-audit/first/1-s156-0.png"
+    },
+    {
+      "id": "1-s157",
+      "time": 374.858,
+      "ink_bounds": [
+        386,
+        811,
+        1493,
+        909
+      ],
+      "source_ink_intersections": [],
+      "face_ink_intersections": [],
+      "allow_face_overlap": false,
+      "touches_edge": false,
+      "allow_offscreen": false,
+      "mask": ".cache/layout-audit/first/1-s157-0.png"
+    },
+    {
+      "id": "1-s157b",
+      "time": 376.776,
+      "ink_bounds": [
+        389,
+        640,
+        1522,
+        810
+      ],
+      "source_ink_intersections": [],
+      "face_ink_intersections": [],
+      "allow_face_overlap": false,
+      "touches_edge": false,
+      "allow_offscreen": false,
+      "mask": ".cache/layout-audit/first/1-s157b-0.png"
+    },
+    {
+      "id": "1-s158",
+      "time": 378.061,
+      "ink_bounds": [
+        688,
+        868,
+        1233,
+        941
+      ],
+      "source_ink_intersections": [],
+      "face_ink_intersections": [],
+      "allow_face_overlap": false,
+      "touches_edge": false,
+      "allow_offscreen": false,
+      "mask": ".cache/layout-audit/first/1-s158-0.png"
+    },
+    {
+      "id": "1-s159",
+      "time": 380.464,
+      "ink_bounds": [
+        420,
+        852,
+        1503,
+        931
+      ],
+      "source_ink_intersections": [],
+      "face_ink_intersections": [],
+      "allow_face_overlap": false,
+      "touches_edge": false,
+      "allow_offscreen": false,
+      "mask": ".cache/layout-audit/first/1-s159-0.png"
+    },
+    {
+      "id": "nothing",
+      "time": 381.731,
+      "ink_bounds": [
+        583,
+        236,
+        1337,
+        363
+      ],
+      "source_ink_intersections": [],
+      "face_ink_intersections": [],
+      "allow_face_overlap": false,
+      "touches_edge": false,
+      "allow_offscreen": false,
+      "mask": ".cache/layout-audit/first/nothing-0.png"
+    },
+    {
+      "id": "1-s160",
+      "time": 383.534,
+      "ink_bounds": [
+        619,
+        867,
+        1296,
+        942
+      ],
+      "source_ink_intersections": [],
+      "face_ink_intersections": [],
+      "allow_face_overlap": false,
+      "touches_edge": false,
+      "allow_offscreen": false,
+      "mask": ".cache/layout-audit/first/1-s160-0.png"
+    },
+    {
+      "id": "1-s161",
+      "time": 385.852,
+      "ink_bounds": [
+        585,
+        867,
+        1334,
+        941
+      ],
+      "source_ink_intersections": [],
+      "face_ink_intersections": [],
+      "allow_face_overlap": false,
+      "touches_edge": false,
+      "allow_offscreen": false,
+      "mask": ".cache/layout-audit/first/1-s161-0.png"
+    },
+    {
+      "id": "1-s162",
+      "time": 387.871,
+      "ink_bounds": [
+        587,
+        868,
+        1336,
+        941
+      ],
+      "source_ink_intersections": [],
+      "face_ink_intersections": [],
+      "allow_face_overlap": false,
+      "touches_edge": false,
+      "allow_offscreen": false,
+      "mask": ".cache/layout-audit/first/1-s162-0.png"
+    },
+    {
+      "id": "1-s163",
+      "time": 393.092,
+      "ink_bounds": [
+        831,
+        868,
+        1087,
+        941
+      ],
+      "source_ink_intersections": [],
+      "face_ink_intersections": [],
+      "allow_face_overlap": false,
+      "touches_edge": false,
+      "allow_offscreen": false,
+      "mask": ".cache/layout-audit/first/1-s163-0.png"
+    },
+    {
+      "id": "1-s164",
+      "time": 394.177,
+      "ink_bounds": [
+        892,
+        869,
+        1025,
+        941
+      ],
+      "source_ink_intersections": [],
+      "face_ink_intersections": [],
+      "allow_face_overlap": false,
+      "touches_edge": false,
+      "allow_offscreen": false,
+      "mask": ".cache/layout-audit/first/1-s164-0.png"
+    },
+    {
+      "id": "1-s165",
+      "time": 395.178,
+      "ink_bounds": [
+        856,
+        868,
+        1063,
+        941
+      ],
+      "source_ink_intersections": [],
+      "face_ink_intersections": [],
+      "allow_face_overlap": false,
+      "touches_edge": false,
+      "allow_offscreen": false,
+      "mask": ".cache/layout-audit/first/1-s165-0.png"
+    },
+    {
+      "id": "1-s166",
+      "time": 396.913,
+      "ink_bounds": [
+        642,
+        784,
+        1281,
+        900
+      ],
+      "source_ink_intersections": [],
+      "face_ink_intersections": [],
+      "allow_face_overlap": false,
+      "touches_edge": false,
+      "allow_offscreen": false,
+      "mask": ".cache/layout-audit/first/1-s166-0.png"
+    },
+    {
+      "id": "1-s167",
+      "time": 399.165,
+      "ink_bounds": [
+        432,
+        787,
+        1483,
+        901
+      ],
+      "source_ink_intersections": [],
+      "face_ink_intersections": [],
+      "allow_face_overlap": false,
+      "touches_edge": false,
+      "allow_offscreen": false,
+      "mask": ".cache/layout-audit/first/1-s167-0.png"
+    },
+    {
+      "id": "1-s168",
+      "time": 401.635,
+      "ink_bounds": [
+        476,
+        868,
+        1444,
+        942
+      ],
+      "source_ink_intersections": [],
+      "face_ink_intersections": [],
+      "allow_face_overlap": false,
+      "touches_edge": false,
+      "allow_offscreen": false,
+      "mask": ".cache/layout-audit/first/1-s168-0.png"
+    },
+    {
+      "id": "1-s169",
+      "time": 404.037,
+      "ink_bounds": [
+        493,
+        791,
+        1423,
+        904
+      ],
+      "source_ink_intersections": [],
+      "face_ink_intersections": [],
+      "allow_face_overlap": false,
+      "touches_edge": false,
+      "allow_offscreen": false,
+      "mask": ".cache/layout-audit/first/1-s169-0.png"
+    },
+    {
+      "id": "1-s170",
+      "time": 405.672,
+      "ink_bounds": [
+        722,
+        868,
+        1199,
+        941
+      ],
+      "source_ink_intersections": [],
+      "face_ink_intersections": [],
+      "allow_face_overlap": false,
+      "touches_edge": false,
+      "allow_offscreen": false,
+      "mask": ".cache/layout-audit/first/1-s170-0.png"
+    },
+    {
+      "id": "1-s170b",
+      "time": 407.524,
+      "ink_bounds": [
+        687,
+        868,
+        1228,
+        942
+      ],
+      "source_ink_intersections": [],
+      "face_ink_intersections": [],
+      "allow_face_overlap": false,
+      "touches_edge": false,
+      "allow_offscreen": false,
+      "mask": ".cache/layout-audit/first/1-s170b-0.png"
+    },
+    {
+      "id": "1-s171",
+      "time": 409.526,
+      "ink_bounds": [
+        687,
+        868,
+        1233,
+        941
+      ],
+      "source_ink_intersections": [],
+      "face_ink_intersections": [],
+      "allow_face_overlap": false,
+      "touches_edge": false,
+      "allow_offscreen": false,
+      "mask": ".cache/layout-audit/first/1-s171-0.png"
+    },
+    {
+      "id": "1-s171b",
+      "time": 411.411,
+      "ink_bounds": [
+        655,
+        868,
+        1267,
+        941
+      ],
+      "source_ink_intersections": [],
+      "face_ink_intersections": [],
+      "allow_face_overlap": false,
+      "touches_edge": false,
+      "allow_offscreen": false,
+      "mask": ".cache/layout-audit/first/1-s171b-0.png"
+    },
+    {
+      "id": "1-s172",
+      "time": 413.613,
+      "ink_bounds": [
+        645,
+        868,
+        1274,
+        942
+      ],
+      "source_ink_intersections": [],
+      "face_ink_intersections": [],
+      "allow_face_overlap": false,
+      "touches_edge": false,
+      "allow_offscreen": false,
+      "mask": ".cache/layout-audit/first/1-s172-0.png"
+    },
+    {
+      "id": "1-s173",
+      "time": 415.281,
+      "ink_bounds": [
+        891,
+        868,
+        1031,
+        941
+      ],
+      "source_ink_intersections": [],
+      "face_ink_intersections": [],
+      "allow_face_overlap": false,
+      "touches_edge": false,
+      "allow_offscreen": false,
+      "mask": ".cache/layout-audit/first/1-s173-0.png"
+    },
+    {
+      "id": "1-s174",
+      "time": 418.117,
+      "ink_bounds": [
+        689,
+        868,
+        1233,
+        941
+      ],
+      "source_ink_intersections": [],
+      "face_ink_intersections": [],
+      "allow_face_overlap": false,
+      "touches_edge": false,
+      "allow_offscreen": false,
+      "mask": ".cache/layout-audit/first/1-s174-0.png"
+    },
+    {
+      "id": "beer-sigh",
+      "time": 419.23,
+      "ink_bounds": [
+        1246,
+        811,
+        1334,
+        858
+      ],
+      "source_ink_intersections": [],
+      "face_ink_intersections": [],
+      "allow_face_overlap": false,
+      "touches_edge": false,
+      "allow_offscreen": false,
+      "mask": ".cache/layout-audit/first/beer-sigh-0.png"
+    },
+    {
+      "id": "1-s175",
+      "time": 421.371,
+      "ink_bounds": [
+        581,
+        685,
+        1331,
+        843
+      ],
+      "source_ink_intersections": [],
+      "face_ink_intersections": [],
+      "allow_face_overlap": false,
+      "touches_edge": false,
+      "allow_offscreen": false,
+      "mask": ".cache/layout-audit/first/1-s175-0.png"
+    },
+    {
+      "id": "1-s176",
+      "time": 423.307,
+      "ink_bounds": [
+        519,
+        629,
+        1401,
+        811
+      ],
+      "source_ink_intersections": [],
+      "face_ink_intersections": [],
+      "allow_face_overlap": false,
+      "touches_edge": false,
+      "allow_offscreen": false,
+      "mask": ".cache/layout-audit/first/1-s176-0.png"
+    },
+    {
+      "id": "1-s177",
+      "time": 425.692,
+      "ink_bounds": [
+        444,
+        867,
+        1475,
+        941
+      ],
+      "source_ink_intersections": [],
+      "face_ink_intersections": [],
+      "allow_face_overlap": false,
+      "touches_edge": false,
+      "allow_offscreen": false,
+      "mask": ".cache/layout-audit/first/1-s177-0.png"
+    },
+    {
+      "id": "1-s178",
+      "time": 428.345,
+      "ink_bounds": [
+        472,
+        809,
+        1449,
+        914
+      ],
+      "source_ink_intersections": [],
+      "face_ink_intersections": [],
+      "allow_face_overlap": false,
+      "touches_edge": false,
+      "allow_offscreen": false,
+      "mask": ".cache/layout-audit/first/1-s178-0.png"
+    },
+    {
+      "id": "1-s179",
+      "time": 430.297,
+      "ink_bounds": [
+        758,
+        869,
+        1161,
+        942
+      ],
+      "source_ink_intersections": [],
+      "face_ink_intersections": [],
+      "allow_face_overlap": false,
+      "touches_edge": false,
+      "allow_offscreen": false,
+      "mask": ".cache/layout-audit/first/1-s179-0.png"
+    },
+    {
+      "id": "1-s180",
+      "time": 431.848,
+      "ink_bounds": [
+        791,
+        867,
+        1130,
+        942
+      ],
+      "source_ink_intersections": [],
+      "face_ink_intersections": [],
+      "allow_face_overlap": false,
+      "touches_edge": false,
+      "allow_offscreen": false,
+      "mask": ".cache/layout-audit/first/1-s180-0.png"
+    },
+    {
+      "id": "1-s181",
+      "time": 433.5,
+      "ink_bounds": [
+        577,
+        868,
+        1342,
+        942
+      ],
+      "source_ink_intersections": [],
+      "face_ink_intersections": [],
+      "allow_face_overlap": false,
+      "touches_edge": false,
+      "allow_offscreen": false,
+      "mask": ".cache/layout-audit/first/1-s181-0.png"
+    },
+    {
+      "id": "1-s181b",
+      "time": 434.851,
+      "ink_bounds": [
+        796,
+        112,
+        1124,
+        172
+      ],
+      "source_ink_intersections": [],
+      "face_ink_intersections": [],
+      "allow_face_overlap": false,
+      "touches_edge": false,
+      "allow_offscreen": false,
+      "mask": ".cache/layout-audit/first/1-s181b-0.png"
+    },
+    {
+      "id": "map-chidori-bridge",
+      "time": 435.519,
+      "ink_bounds": [
+        513,
+        160,
+        624,
+        201
+      ],
+      "source_ink_intersections": [],
+      "face_ink_intersections": [],
+      "allow_face_overlap": false,
+      "touches_edge": false,
+      "allow_offscreen": false,
+      "mask": ".cache/layout-audit/first/map-chidori-bridge-0.png"
+    },
+    {
+      "id": "map-park",
+      "time": 435.519,
+      "ink_bounds": [
+        671,
+        869,
+        818,
+        910
+      ],
+      "source_ink_intersections": [],
+      "face_ink_intersections": [],
+      "allow_face_overlap": false,
+      "touches_edge": false,
+      "allow_offscreen": false,
+      "mask": ".cache/layout-audit/first/map-park-0.png"
+    },
+    {
+      "id": "map-resin",
+      "time": 435.519,
+      "ink_bounds": [
+        989,
+        559,
+        1242,
+        600
+      ],
+      "source_ink_intersections": [],
+      "face_ink_intersections": [],
+      "allow_face_overlap": false,
+      "touches_edge": false,
+      "allow_offscreen": false,
+      "mask": ".cache/layout-audit/first/map-resin-0.png"
+    },
+    {
+      "id": "map-wharf",
+      "time": 435.519,
+      "ink_bounds": [
+        904,
+        359,
+        1088,
+        400
+      ],
+      "source_ink_intersections": [],
+      "face_ink_intersections": [],
+      "allow_face_overlap": false,
+      "touches_edge": false,
+      "allow_offscreen": false,
+      "mask": ".cache/layout-audit/first/map-wharf-0.png"
+    },
+    {
+      "id": "1-s182",
+      "time": 436.102,
+      "ink_bounds": [
+        742,
+        112,
+        1178,
+        172
+      ],
+      "source_ink_intersections": [],
+      "face_ink_intersections": [],
+      "allow_face_overlap": false,
+      "touches_edge": false,
+      "allow_offscreen": false,
+      "mask": ".cache/layout-audit/first/1-s182-0.png"
+    },
+    {
+      "id": "1-s182b",
+      "time": 437.688,
+      "ink_bounds": [
+        569,
+        731,
+        1348,
+        869
+      ],
+      "source_ink_intersections": [],
+      "face_ink_intersections": [],
+      "allow_face_overlap": false,
+      "touches_edge": false,
+      "allow_offscreen": false,
+      "mask": ".cache/layout-audit/first/1-s182b-0.png"
+    },
+    {
+      "id": "1-s183",
+      "time": 439.489,
+      "ink_bounds": [
+        478,
+        868,
+        1444,
+        942
+      ],
+      "source_ink_intersections": [],
+      "face_ink_intersections": [],
+      "allow_face_overlap": false,
+      "touches_edge": false,
+      "allow_offscreen": false,
+      "mask": ".cache/layout-audit/first/1-s183-0.png"
+    },
+    {
+      "id": "1-s184",
+      "time": 441.607,
+      "ink_bounds": [
+        544,
+        868,
+        1372,
+        941
+      ],
+      "source_ink_intersections": [],
+      "face_ink_intersections": [],
+      "allow_face_overlap": false,
+      "touches_edge": false,
+      "allow_offscreen": false,
+      "mask": ".cache/layout-audit/first/1-s184-0.png"
+    },
+    {
+      "id": "1-s185",
+      "time": 443.593,
+      "ink_bounds": [
+        824,
+        869,
+        1098,
+        941
+      ],
+      "source_ink_intersections": [],
+      "face_ink_intersections": [],
+      "allow_face_overlap": false,
+      "touches_edge": false,
+      "allow_offscreen": false,
+      "mask": ".cache/layout-audit/first/1-s185-0.png"
+    },
+    {
+      "id": "1-s186",
+      "time": 450.083,
+      "ink_bounds": [
+        757,
+        868,
+        1161,
+        941
+      ],
+      "source_ink_intersections": [],
+      "face_ink_intersections": [],
+      "allow_face_overlap": false,
+      "touches_edge": false,
+      "allow_offscreen": false,
+      "mask": ".cache/layout-audit/first/1-s186-0.png"
+    },
+    {
+      "id": "1-s187",
+      "time": 452.202,
+      "ink_bounds": [
+        323,
+        705,
+        1585,
+        850
+      ],
+      "source_ink_intersections": [],
+      "face_ink_intersections": [],
+      "allow_face_overlap": false,
+      "touches_edge": false,
+      "allow_offscreen": false,
+      "mask": ".cache/layout-audit/first/1-s187-0.png"
+    },
+    {
+      "id": "1-s188",
+      "time": 453.57,
+      "ink_bounds": [
+        890,
+        869,
+        1029,
+        939
+      ],
+      "source_ink_intersections": [],
+      "face_ink_intersections": [],
+      "allow_face_overlap": false,
+      "touches_edge": false,
+      "allow_offscreen": false,
+      "mask": ".cache/layout-audit/first/1-s188-0.png"
+    },
+    {
+      "id": "1-s189",
+      "time": 455.071,
+      "ink_bounds": [
+        754,
+        868,
+        1161,
+        941
+      ],
+      "source_ink_intersections": [],
+      "face_ink_intersections": [],
+      "allow_face_overlap": false,
+      "touches_edge": false,
+      "allow_offscreen": false,
+      "mask": ".cache/layout-audit/first/1-s189-0.png"
+    },
+    {
+      "id": "1-s190",
+      "time": 456.106,
+      "ink_bounds": [
+        892,
+        868,
+        1030,
+        941
+      ],
+      "source_ink_intersections": [],
+      "face_ink_intersections": [],
+      "allow_face_overlap": false,
+      "touches_edge": false,
+      "allow_offscreen": false,
+      "mask": ".cache/layout-audit/first/1-s190-0.png"
+    },
+    {
+      "id": "1-s190b",
+      "time": 457.44,
+      "ink_bounds": [
+        397,
+        861,
+        1520,
+        950
+      ],
+      "source_ink_intersections": [],
+      "face_ink_intersections": [],
+      "allow_face_overlap": false,
+      "touches_edge": false,
+      "allow_offscreen": false,
+      "mask": ".cache/layout-audit/first/1-s190b-0.png"
+    },
+    {
+      "id": "1-s191",
+      "time": 460.176,
+      "ink_bounds": [
+        443,
+        775,
+        1476,
+        849
+      ],
+      "source_ink_intersections": [],
+      "face_ink_intersections": [],
+      "allow_face_overlap": false,
+      "touches_edge": false,
+      "allow_offscreen": false,
+      "mask": ".cache/layout-audit/first/1-s191-0.png"
+    },
+    {
+      "id": "1-s192",
+      "time": 462.512,
+      "ink_bounds": [
+        816,
+        869,
+        1105,
+        941
+      ],
+      "source_ink_intersections": [],
+      "face_ink_intersections": [],
+      "allow_face_overlap": false,
+      "touches_edge": false,
+      "allow_offscreen": false,
+      "mask": ".cache/layout-audit/first/1-s192-0.png"
+    },
+    {
+      "id": "1-s193",
+      "time": 463.263,
+      "ink_bounds": [
+        77,
+        816,
+        106,
+        892
+      ],
+      "source_ink_intersections": [],
+      "face_ink_intersections": [],
+      "allow_face_overlap": false,
+      "touches_edge": false,
+      "allow_offscreen": false,
+      "mask": ".cache/layout-audit/first/1-s193-0.png"
+    },
+    {
+      "id": "1-s193",
+      "time": 464.114,
+      "ink_bounds": [
+        77,
+        812,
+        531,
+        915
+      ],
+      "source_ink_intersections": [],
+      "face_ink_intersections": [],
+      "allow_face_overlap": false,
+      "touches_edge": false,
+      "allow_offscreen": false,
+      "mask": ".cache/layout-audit/first/1-s193-1.png"
+    },
+    {
+      "id": "1-s193",
+      "time": 464.964,
+      "ink_bounds": [
+        77,
+        812,
+        971,
+        916
+      ],
+      "source_ink_intersections": [],
+      "face_ink_intersections": [],
+      "allow_face_overlap": false,
+      "touches_edge": false,
+      "allow_offscreen": false,
+      "mask": ".cache/layout-audit/first/1-s193-2.png"
+    },
+    {
+      "id": "1-s193b",
+      "time": 465.332,
+      "ink_bounds": [
+        857,
+        869,
+        1063,
+        941
+      ],
+      "source_ink_intersections": [],
+      "face_ink_intersections": [],
+      "allow_face_overlap": false,
+      "touches_edge": false,
+      "allow_offscreen": false,
+      "mask": ".cache/layout-audit/first/1-s193b-0.png"
+    },
+    {
+      "id": "1-s194",
+      "time": 466.115,
+      "ink_bounds": [
+        619,
+        358,
+        1322,
+        627
+      ],
+      "source_ink_intersections": [],
+      "face_ink_intersections": [],
+      "allow_face_overlap": false,
+      "touches_edge": false,
+      "allow_offscreen": false,
+      "mask": ".cache/layout-audit/first/1-s194-0.png"
+    },
+    {
+      "id": "1-s195",
+      "time": 467.4,
+      "ink_bounds": [
+        105,
+        546,
+        1807,
+        743
+      ],
+      "source_ink_intersections": [],
+      "face_ink_intersections": [],
+      "allow_face_overlap": false,
+      "touches_edge": false,
+      "allow_offscreen": false,
+      "mask": ".cache/layout-audit/first/1-s195-0.png"
+    },
+    {
+      "id": "1-s196",
+      "time": 469.086,
+      "ink_bounds": [
+        569,
+        731,
+        1352,
+        870
+      ],
+      "source_ink_intersections": [],
+      "face_ink_intersections": [],
+      "allow_face_overlap": false,
+      "touches_edge": false,
+      "allow_offscreen": false,
+      "mask": ".cache/layout-audit/first/1-s196-0.png"
+    },
+    {
+      "id": "1-s197",
+      "time": 475.208,
+      "ink_bounds": [
+        554,
+        868,
+        1368,
+        941
+      ],
+      "source_ink_intersections": [],
+      "face_ink_intersections": [],
+      "allow_face_overlap": false,
+      "touches_edge": false,
+      "allow_offscreen": false,
+      "mask": ".cache/layout-audit/first/1-s197-0.png"
+    },
+    {
+      "id": "1-s197b",
+      "time": 476.943,
+      "ink_bounds": [
+        665,
+        760,
+        1249,
+        886
+      ],
+      "source_ink_intersections": [],
+      "face_ink_intersections": [],
+      "allow_face_overlap": false,
+      "touches_edge": false,
+      "allow_offscreen": false,
+      "mask": ".cache/layout-audit/first/1-s197b-0.png"
+    },
+    {
+      "id": "1-s198",
+      "time": 478.645,
+      "ink_bounds": [
+        619,
+        868,
+        1301,
+        941
+      ],
+      "source_ink_intersections": [],
+      "face_ink_intersections": [],
+      "allow_face_overlap": false,
+      "touches_edge": false,
+      "allow_offscreen": false,
+      "mask": ".cache/layout-audit/first/1-s198-0.png"
+    },
+    {
+      "id": "1-s199",
+      "time": 481.164,
+      "ink_bounds": [
+        484,
+        775,
+        1435,
+        849
+      ],
+      "source_ink_intersections": [],
+      "face_ink_intersections": [],
+      "allow_face_overlap": false,
+      "touches_edge": false,
+      "allow_offscreen": false,
+      "mask": ".cache/layout-audit/first/1-s199-0.png"
+    },
+    {
+      "id": "1-s200",
+      "time": 483.75,
+      "ink_bounds": [
+        378,
+        786,
+        1535,
+        902
+      ],
+      "source_ink_intersections": [],
+      "face_ink_intersections": [],
+      "allow_face_overlap": false,
+      "touches_edge": false,
+      "allow_offscreen": false,
+      "mask": ".cache/layout-audit/first/1-s200-0.png"
+    },
+    {
+      "id": "1-s201",
+      "time": 485.535,
+      "ink_bounds": [
+        484,
+        868,
+        1436,
+        942
+      ],
+      "source_ink_intersections": [],
+      "face_ink_intersections": [],
+      "allow_face_overlap": false,
+      "touches_edge": false,
+      "allow_offscreen": false,
+      "mask": ".cache/layout-audit/first/1-s201-0.png"
+    },
+    {
+      "id": "1-s201b",
+      "time": 487.303,
+      "ink_bounds": [
+        687,
+        868,
+        1233,
+        941
+      ],
+      "source_ink_intersections": [],
+      "face_ink_intersections": [],
+      "allow_face_overlap": false,
+      "touches_edge": false,
+      "allow_offscreen": false,
+      "mask": ".cache/layout-audit/first/1-s201b-0.png"
+    },
+    {
+      "id": "1-s202",
+      "time": 489.356,
+      "ink_bounds": [
+        484,
+        868,
+        1436,
+        941
+      ],
+      "source_ink_intersections": [],
+      "face_ink_intersections": [],
+      "allow_face_overlap": false,
+      "touches_edge": false,
+      "allow_offscreen": false,
+      "mask": ".cache/layout-audit/first/1-s202-0.png"
+    },
+    {
+      "id": "crash",
+      "time": 491.841,
+      "ink_bounds": [
+        674,
+        197,
+        1173,
+        340
+      ],
+      "source_ink_intersections": [],
+      "face_ink_intersections": [],
+      "allow_face_overlap": false,
+      "touches_edge": false,
+      "allow_offscreen": false,
+      "mask": ".cache/layout-audit/first/crash-0.png"
+    },
+    {
+      "id": "1-s203",
+      "time": 492.442,
+      "ink_bounds": [
+        856,
+        868,
+        1059,
+        942
+      ],
+      "source_ink_intersections": [],
+      "face_ink_intersections": [],
+      "allow_face_overlap": false,
+      "touches_edge": false,
+      "allow_offscreen": false,
+      "mask": ".cache/layout-audit/first/1-s203-0.png"
+    },
+    {
+      "id": "1-s204",
+      "time": 493.543,
+      "ink_bounds": [
+        892,
+        868,
+        1030,
+        941
+      ],
+      "source_ink_intersections": [],
+      "face_ink_intersections": [],
+      "allow_face_overlap": false,
+      "touches_edge": false,
+      "allow_offscreen": false,
+      "mask": ".cache/layout-audit/first/1-s204-0.png"
+    },
+    {
+      "id": "1-s205",
+      "time": 494.528,
+      "ink_bounds": [
+        721,
+        868,
+        1200,
+        941
+      ],
+      "source_ink_intersections": [],
+      "face_ink_intersections": [],
+      "allow_face_overlap": false,
+      "touches_edge": false,
+      "allow_offscreen": false,
+      "mask": ".cache/layout-audit/first/1-s205-0.png"
+    },
+    {
+      "id": "1-s205b",
+      "time": 496.012,
+      "ink_bounds": [
+        754,
+        868,
+        1164,
+        942
+      ],
+      "source_ink_intersections": [],
+      "face_ink_intersections": [],
+      "allow_face_overlap": false,
+      "touches_edge": false,
+      "allow_offscreen": false,
+      "mask": ".cache/layout-audit/first/1-s205b-0.png"
+    },
+    {
+      "id": "1-s206",
+      "time": 497.63,
+      "ink_bounds": [
+        603,
+        622,
+        1308,
+        807
+      ],
+      "source_ink_intersections": [],
+      "face_ink_intersections": [],
+      "allow_face_overlap": false,
+      "touches_edge": false,
+      "allow_offscreen": false,
+      "mask": ".cache/layout-audit/first/1-s206-0.png"
+    },
+    {
+      "id": "1-s206b",
+      "time": 499.533,
+      "ink_bounds": [
+        548,
+        868,
+        1375,
+        941
+      ],
+      "source_ink_intersections": [],
+      "face_ink_intersections": [],
+      "allow_face_overlap": false,
+      "touches_edge": false,
+      "allow_offscreen": false,
+      "mask": ".cache/layout-audit/first/1-s206b-0.png"
+    },
+    {
+      "id": "1-s207",
+      "time": 501.25,
+      "ink_bounds": [
+        655,
+        868,
+        1269,
+        941
+      ],
+      "source_ink_intersections": [],
+      "face_ink_intersections": [],
+      "allow_face_overlap": false,
+      "touches_edge": false,
+      "allow_offscreen": false,
+      "mask": ".cache/layout-audit/first/1-s207-0.png"
+    },
+    {
+      "id": "1-s208",
+      "time": 502.652,
+      "ink_bounds": [
+        676,
+        836,
+        1251,
+        920
+      ],
+      "source_ink_intersections": [],
+      "face_ink_intersections": [],
+      "allow_face_overlap": false,
+      "touches_edge": false,
+      "allow_offscreen": false,
+      "mask": ".cache/layout-audit/first/1-s208-0.png"
+    },
+    {
+      "id": "1-s208b",
+      "time": 503.937,
+      "ink_bounds": [
+        789,
+        868,
+        1131,
+        941
+      ],
+      "source_ink_intersections": [],
+      "face_ink_intersections": [],
+      "allow_face_overlap": false,
+      "touches_edge": false,
+      "allow_offscreen": false,
+      "mask": ".cache/layout-audit/first/1-s208b-0.png"
+    },
+    {
+      "id": "booze",
+      "time": 503.937,
+      "ink_bounds": [
+        752,
+        376,
+        1169,
+        449
+      ],
+      "source_ink_intersections": [],
+      "face_ink_intersections": [],
+      "allow_face_overlap": false,
+      "touches_edge": false,
+      "allow_offscreen": false,
+      "mask": ".cache/layout-audit/first/booze-0.png"
+    },
+    {
+      "id": "1-s209",
+      "time": 505.706,
+      "ink_bounds": [
+        654,
+        677,
+        1265,
+        848
+      ],
+      "source_ink_intersections": [],
+      "face_ink_intersections": [],
+      "allow_face_overlap": false,
+      "touches_edge": false,
+      "allow_offscreen": false,
+      "mask": ".cache/layout-audit/first/1-s209-0.png"
+    },
+    {
+      "id": "1-s210",
+      "time": 508.007,
+      "ink_bounds": [
+        654,
+        868,
+        1268,
+        941
+      ],
+      "source_ink_intersections": [],
+      "face_ink_intersections": [],
+      "allow_face_overlap": false,
+      "touches_edge": false,
+      "allow_offscreen": false,
+      "mask": ".cache/layout-audit/first/1-s210-0.png"
+    },
+    {
+      "id": "1-s211",
+      "time": 509.142,
+      "ink_bounds": [
+        802,
+        769,
+        1131,
+        891
+      ],
+      "source_ink_intersections": [],
+      "face_ink_intersections": [],
+      "allow_face_overlap": false,
+      "touches_edge": false,
+      "allow_offscreen": false,
+      "mask": ".cache/layout-audit/first/1-s211-0.png"
+    },
+    {
+      "id": "1-s211",
+      "time": 510.043,
+      "ink_bounds": [
+        804,
+        770,
+        1131,
+        889
+      ],
+      "source_ink_intersections": [],
+      "face_ink_intersections": [],
+      "allow_face_overlap": false,
+      "touches_edge": false,
+      "allow_offscreen": false,
+      "mask": ".cache/layout-audit/first/1-s211-1.png"
+    },
+    {
+      "id": "1-s211",
+      "time": 510.944,
+      "ink_bounds": null,
+      "source_ink_intersections": [],
+      "face_ink_intersections": [],
+      "allow_face_overlap": false,
+      "touches_edge": false,
+      "allow_offscreen": false,
+      "mask": ".cache/layout-audit/first/1-s211-2.png"
+    },
+    {
+      "id": "1-s212",
+      "time": 513.113,
+      "ink_bounds": [
+        433,
+        523,
+        1480,
+        738
+      ],
+      "source_ink_intersections": [],
+      "face_ink_intersections": [],
+      "allow_face_overlap": false,
+      "touches_edge": false,
+      "allow_offscreen": false,
+      "mask": ".cache/layout-audit/first/1-s212-0.png"
+    },
+    {
+      "id": "1-s213",
+      "time": 515.165,
+      "ink_bounds": [
+        646,
+        868,
+        1273,
+        941
+      ],
+      "source_ink_intersections": [],
+      "face_ink_intersections": [],
+      "allow_face_overlap": false,
+      "touches_edge": false,
+      "allow_offscreen": false,
+      "mask": ".cache/layout-audit/first/1-s213-0.png"
+    },
+    {
+      "id": "1-s214",
+      "time": 517.601,
+      "ink_bounds": [
+        552,
+        868,
+        1367,
+        941
+      ],
+      "source_ink_intersections": [],
+      "face_ink_intersections": [],
+      "allow_face_overlap": false,
+      "touches_edge": false,
+      "allow_offscreen": false,
+      "mask": ".cache/layout-audit/first/1-s214-0.png"
+    },
+    {
+      "id": "1-s215",
+      "time": 519.702,
+      "ink_bounds": [
+        519,
+        868,
+        1402,
+        942
+      ],
+      "source_ink_intersections": [],
+      "face_ink_intersections": [],
+      "allow_face_overlap": false,
+      "touches_edge": false,
+      "allow_offscreen": false,
+      "mask": ".cache/layout-audit/first/1-s215-0.png"
+    },
+    {
+      "id": "1-s216",
+      "time": 521.304,
+      "ink_bounds": [
+        723,
+        868,
+        1198,
+        941
+      ],
+      "source_ink_intersections": [],
+      "face_ink_intersections": [],
+      "allow_face_overlap": false,
+      "touches_edge": false,
+      "allow_offscreen": false,
+      "mask": ".cache/layout-audit/first/1-s216-0.png"
+    },
+    {
+      "id": "1-s216b",
+      "time": 522.989,
+      "ink_bounds": [
+        621,
+        868,
+        1300,
+        941
+      ],
+      "source_ink_intersections": [],
+      "face_ink_intersections": [],
+      "allow_face_overlap": false,
+      "touches_edge": false,
+      "allow_offscreen": false,
+      "mask": ".cache/layout-audit/first/1-s216b-0.png"
+    },
+    {
+      "id": "1-s217",
+      "time": 524.808,
+      "ink_bounds": [
+        687,
+        868,
+        1232,
+        941
+      ],
+      "source_ink_intersections": [],
+      "face_ink_intersections": [],
+      "allow_face_overlap": false,
+      "touches_edge": false,
+      "allow_offscreen": false,
+      "mask": ".cache/layout-audit/first/1-s217-0.png"
+    },
+    {
+      "id": "1-s218",
+      "time": 526.309,
+      "ink_bounds": [
+        723,
+        868,
+        1198,
+        941
+      ],
+      "source_ink_intersections": [],
+      "face_ink_intersections": [],
+      "allow_face_overlap": false,
+      "touches_edge": false,
+      "allow_offscreen": false,
+      "mask": ".cache/layout-audit/first/1-s218-0.png"
+    },
+    {
+      "id": "1-s219",
+      "time": 528.778,
+      "ink_bounds": [
+        435,
+        868,
+        1485,
+        941
+      ],
+      "source_ink_intersections": [],
+      "face_ink_intersections": [],
+      "allow_face_overlap": false,
+      "touches_edge": false,
+      "allow_offscreen": false,
+      "mask": ".cache/layout-audit/first/1-s219-0.png"
+    },
+    {
+      "id": "1-s220",
+      "time": 531.865,
+      "ink_bounds": [
+        602,
+        795,
+        1318,
+        907
+      ],
+      "source_ink_intersections": [],
+      "face_ink_intersections": [],
+      "allow_face_overlap": false,
+      "touches_edge": false,
+      "allow_offscreen": false,
+      "mask": ".cache/layout-audit/first/1-s220-0.png"
+    },
+    {
+      "id": "1-s221",
+      "time": 534.517,
+      "ink_bounds": [
+        408,
+        868,
+        1510,
+        941
+      ],
+      "source_ink_intersections": [],
+      "face_ink_intersections": [],
+      "allow_face_overlap": false,
+      "touches_edge": false,
+      "allow_offscreen": false,
+      "mask": ".cache/layout-audit/first/1-s221-0.png"
+    },
+    {
+      "id": "1-s222",
+      "time": 537.587,
+      "ink_bounds": [
+        435,
+        868,
+        1485,
+        941
+      ],
+      "source_ink_intersections": [],
+      "face_ink_intersections": [],
+      "allow_face_overlap": false,
+      "touches_edge": false,
+      "allow_offscreen": false,
+      "mask": ".cache/layout-audit/first/1-s222-0.png"
+    },
+    {
+      "id": "1-s223",
+      "time": 540.657,
+      "ink_bounds": [
+        510,
+        868,
+        1409,
+        941
+      ],
+      "source_ink_intersections": [],
+      "face_ink_intersections": [],
+      "allow_face_overlap": false,
+      "touches_edge": false,
+      "allow_offscreen": false,
+      "mask": ".cache/layout-audit/first/1-s223-0.png"
+    },
+    {
+      "id": "1-s224",
+      "time": 542.926,
+      "ink_bounds": [
+        522,
+        833,
+        1398,
+        922
+      ],
+      "source_ink_intersections": [],
+      "face_ink_intersections": [],
+      "allow_face_overlap": false,
+      "touches_edge": false,
+      "allow_offscreen": false,
+      "mask": ".cache/layout-audit/first/1-s224-0.png"
+    },
+    {
+      "id": "1-s225",
+      "time": 544.661,
+      "ink_bounds": [
+        754,
+        868,
+        1158,
+        941
+      ],
+      "source_ink_intersections": [],
+      "face_ink_intersections": [],
+      "allow_face_overlap": false,
+      "touches_edge": false,
+      "allow_offscreen": false,
+      "mask": ".cache/layout-audit/first/1-s225-0.png"
+    },
+    {
+      "id": "1-s225b",
+      "time": 546.146,
+      "ink_bounds": [
+        722,
+        868,
+        1200,
+        941
+      ],
+      "source_ink_intersections": [],
+      "face_ink_intersections": [],
+      "allow_face_overlap": false,
+      "touches_edge": false,
+      "allow_offscreen": false,
+      "mask": ".cache/layout-audit/first/1-s225b-0.png"
+    },
+    {
+      "id": "1-s226",
+      "time": 547.43,
+      "ink_bounds": [
+        721,
+        868,
+        1197,
+        941
+      ],
+      "source_ink_intersections": [],
+      "face_ink_intersections": [],
+      "allow_face_overlap": false,
+      "touches_edge": false,
+      "allow_offscreen": false,
+      "mask": ".cache/layout-audit/first/1-s226-0.png"
+    },
+    {
+      "id": "1-s227",
+      "time": 549.666,
+      "ink_bounds": [
+        485,
+        868,
+        1434,
+        941
+      ],
+      "source_ink_intersections": [],
+      "face_ink_intersections": [],
+      "allow_face_overlap": false,
+      "touches_edge": false,
+      "allow_offscreen": false,
+      "mask": ".cache/layout-audit/first/1-s227-0.png"
+    },
+    {
+      "id": "1-s228",
+      "time": 552.852,
+      "ink_bounds": [
+        476,
+        868,
+        1442,
+        942
+      ],
+      "source_ink_intersections": [],
+      "face_ink_intersections": [],
+      "allow_face_overlap": false,
+      "touches_edge": false,
+      "allow_offscreen": false,
+      "mask": ".cache/layout-audit/first/1-s228-0.png"
+    },
+    {
+      "id": "1-s229",
+      "time": 554.638,
+      "ink_bounds": [
+        799,
+        781,
+        1057,
+        891
+      ],
+      "source_ink_intersections": [],
+      "face_ink_intersections": [],
+      "allow_face_overlap": false,
+      "touches_edge": false,
+      "allow_offscreen": false,
+      "mask": ".cache/layout-audit/first/1-s229-0.png"
+    },
+    {
+      "id": "1-s230",
+      "time": 555.455,
+      "ink_bounds": [
+        416,
+        719,
+        1418,
+        862
+      ],
+      "source_ink_intersections": [],
+      "face_ink_intersections": [],
+      "allow_face_overlap": false,
+      "touches_edge": false,
+      "allow_offscreen": false,
+      "mask": ".cache/layout-audit/first/1-s230-0.png"
+    },
+    {
+      "id": "1-s231",
+      "time": 556.223,
+      "ink_bounds": [
+        579,
+        681,
+        1246,
+        840
+      ],
+      "source_ink_intersections": [],
+      "face_ink_intersections": [],
+      "allow_face_overlap": false,
+      "touches_edge": false,
+      "allow_offscreen": false,
+      "mask": ".cache/layout-audit/first/1-s231-0.png"
+    },
+    {
+      "id": "1-s231b",
+      "time": 556.673,
+      "ink_bounds": [
+        587,
+        604,
+        1216,
+        796
+      ],
+      "source_ink_intersections": [],
+      "face_ink_intersections": [],
+      "allow_face_overlap": false,
+      "touches_edge": false,
+      "allow_offscreen": false,
+      "mask": ".cache/layout-audit/first/1-s231b-0.png"
+    },
+    {
+      "id": "1-s232",
+      "time": 558.842,
+      "ink_bounds": [
+        585,
+        868,
+        1330,
+        941
+      ],
+      "source_ink_intersections": [],
+      "face_ink_intersections": [],
+      "allow_face_overlap": false,
+      "touches_edge": false,
+      "allow_offscreen": false,
+      "mask": ".cache/layout-audit/first/1-s232-0.png"
+    },
+    {
+      "id": "1-s233",
+      "time": 560.861,
+      "ink_bounds": [
+        587,
+        790,
+        1338,
+        896
+      ],
+      "source_ink_intersections": [],
+      "face_ink_intersections": [],
+      "allow_face_overlap": false,
+      "touches_edge": false,
+      "allow_offscreen": false,
+      "mask": ".cache/layout-audit/first/1-s233-0.png"
+    },
+    {
+      "id": "1-s233",
+      "time": 562.129,
+      "ink_bounds": [
+        587,
+        790,
+        1338,
+        896
+      ],
+      "source_ink_intersections": [],
+      "face_ink_intersections": [],
+      "allow_face_overlap": false,
+      "touches_edge": false,
+      "allow_offscreen": false,
+      "mask": ".cache/layout-audit/first/1-s233-1.png"
+    },
+    {
+      "id": "1-s233",
+      "time": 563.396,
+      "ink_bounds": null,
+      "source_ink_intersections": [],
+      "face_ink_intersections": [],
+      "allow_face_overlap": false,
+      "touches_edge": false,
+      "allow_offscreen": false,
+      "mask": ".cache/layout-audit/first/1-s233-2.png"
+    },
+    {
+      "id": "1-s234",
+      "time": 564.497,
+      "ink_bounds": [
+        419,
+        651,
+        1508,
+        815
+      ],
+      "source_ink_intersections": [],
+      "face_ink_intersections": [],
+      "allow_face_overlap": false,
+      "touches_edge": false,
+      "allow_offscreen": false,
+      "mask": ".cache/layout-audit/first/1-s234-0.png"
+    },
+    {
+      "id": "1-s235",
+      "time": 566.516,
+      "ink_bounds": [
+        350,
+        827,
+        1574,
+        925
+      ],
+      "source_ink_intersections": [],
+      "face_ink_intersections": [],
+      "allow_face_overlap": false,
+      "touches_edge": false,
+      "allow_offscreen": false,
+      "mask": ".cache/layout-audit/first/1-s235-0.png"
+    },
+    {
+      "id": "1-s236",
+      "time": 569.252,
+      "ink_bounds": [
+        326,
+        760,
+        1605,
+        876
+      ],
+      "source_ink_intersections": [],
+      "face_ink_intersections": [],
+      "allow_face_overlap": false,
+      "touches_edge": false,
+      "allow_offscreen": false,
+      "mask": ".cache/layout-audit/first/1-s236-0.png"
+    },
+    {
+      "id": "1-s237",
+      "time": 571.871,
+      "ink_bounds": [
+        789,
+        869,
+        1131,
+        941
+      ],
+      "source_ink_intersections": [],
+      "face_ink_intersections": [],
+      "allow_face_overlap": false,
+      "touches_edge": false,
+      "allow_offscreen": false,
+      "mask": ".cache/layout-audit/first/1-s237-0.png"
+    },
+    {
+      "id": "1-s238",
+      "time": 574.39,
+      "ink_bounds": [
+        868,
+        869,
+        1053,
+        940
+      ],
+      "source_ink_intersections": [],
+      "face_ink_intersections": [],
+      "allow_face_overlap": false,
+      "touches_edge": false,
+      "allow_offscreen": false,
+      "mask": ".cache/layout-audit/first/1-s238-0.png"
+    },
+    {
+      "id": "1-s240",
+      "time": 577.127,
+      "ink_bounds": [
+        406,
+        836,
+        1511,
+        924
+      ],
+      "source_ink_intersections": [],
+      "face_ink_intersections": [],
+      "allow_face_overlap": false,
+      "touches_edge": false,
+      "allow_offscreen": false,
+      "mask": ".cache/layout-audit/first/1-s240-0.png"
+    },
+    {
+      "id": "price-from",
+      "time": 577.711,
+      "ink_bounds": [
+        725,
+        295,
+        1199,
+        400
+      ],
+      "source_ink_intersections": [],
+      "face_ink_intersections": [],
+      "allow_face_overlap": false,
+      "touches_edge": false,
+      "allow_offscreen": false,
+      "mask": ".cache/layout-audit/first/price-from-0.png"
+    },
+    {
+      "id": "1-s241",
+      "time": 579.963,
+      "ink_bounds": [
+        645,
+        775,
+        1270,
+        849
+      ],
+      "source_ink_intersections": [],
+      "face_ink_intersections": [],
+      "allow_face_overlap": false,
+      "touches_edge": false,
+      "allow_offscreen": false,
+      "mask": ".cache/layout-audit/first/1-s241-0.png"
+    },
+    {
+      "id": "1-s242",
+      "time": 583.033,
+      "ink_bounds": [
+        586,
+        774,
+        1336,
+        848
+      ],
+      "source_ink_intersections": [],
+      "face_ink_intersections": [],
+      "allow_face_overlap": false,
+      "touches_edge": false,
+      "allow_offscreen": false,
+      "mask": ".cache/layout-audit/first/1-s242-0.png"
+    },
+    {
+      "id": "1-s243",
+      "time": 585.818,
+      "ink_bounds": [
+        596,
+        859,
+        1324,
+        937
+      ],
+      "source_ink_intersections": [],
+      "face_ink_intersections": [],
+      "allow_face_overlap": false,
+      "touches_edge": false,
+      "allow_offscreen": false,
+      "mask": ".cache/layout-audit/first/1-s243-0.png"
+    },
+    {
+      "id": "good-job",
+      "time": 585.818,
+      "ink_bounds": [
+        842,
+        396,
+        1059,
+        457
+      ],
+      "source_ink_intersections": [],
+      "face_ink_intersections": [],
+      "allow_face_overlap": false,
+      "touches_edge": false,
+      "allow_offscreen": false,
+      "mask": ".cache/layout-audit/first/good-job-0.png"
+    },
+    {
+      "id": "1-s244",
+      "time": 588.021,
+      "ink_bounds": [
+        721,
+        868,
+        1199,
+        942
+      ],
+      "source_ink_intersections": [],
+      "face_ink_intersections": [],
+      "allow_face_overlap": false,
+      "touches_edge": false,
+      "allow_offscreen": false,
+      "mask": ".cache/layout-audit/first/1-s244-0.png"
+    },
+    {
+      "id": "1-s245",
+      "time": 589.055,
+      "ink_bounds": [
+        868,
+        868,
+        1053,
+        941
+      ],
+      "source_ink_intersections": [],
+      "face_ink_intersections": [],
+      "allow_face_overlap": false,
+      "touches_edge": false,
+      "allow_offscreen": false,
+      "mask": ".cache/layout-audit/first/1-s245-0.png"
+    },
+    {
+      "id": "1-s245",
+      "time": 589.906,
+      "ink_bounds": [
+        868,
+        868,
+        1053,
+        941
+      ],
+      "source_ink_intersections": [],
+      "face_ink_intersections": [],
+      "allow_face_overlap": false,
+      "touches_edge": false,
+      "allow_offscreen": false,
+      "mask": ".cache/layout-audit/first/1-s245-1.png"
+    },
+    {
+      "id": "1-s245",
+      "time": 590.757,
+      "ink_bounds": null,
+      "source_ink_intersections": [],
+      "face_ink_intersections": [],
+      "allow_face_overlap": false,
+      "touches_edge": false,
+      "allow_offscreen": false,
+      "mask": ".cache/layout-audit/first/1-s245-2.png"
+    },
+    {
+      "id": "1-s245b",
+      "time": 592.091,
+      "ink_bounds": [
+        768,
+        560,
+        1150,
+        757
+      ],
+      "source_ink_intersections": [],
+      "face_ink_intersections": [],
+      "allow_face_overlap": false,
+      "touches_edge": false,
+      "allow_offscreen": false,
+      "mask": ".cache/layout-audit/first/1-s245b-0.png"
+    },
+    {
+      "id": "1-s246",
+      "time": 593.276,
+      "ink_bounds": [
+        739,
+        668,
+        1175,
+        822
+      ],
+      "source_ink_intersections": [],
+      "face_ink_intersections": [],
+      "allow_face_overlap": false,
+      "touches_edge": false,
+      "allow_offscreen": false,
+      "mask": ".cache/layout-audit/first/1-s246-0.png"
+    },
+    {
+      "id": "1-s247",
+      "time": 594.744,
+      "ink_bounds": [
+        492,
+        833,
+        1429,
+        922
+      ],
+      "source_ink_intersections": [],
+      "face_ink_intersections": [],
+      "allow_face_overlap": false,
+      "touches_edge": false,
+      "allow_offscreen": false,
+      "mask": ".cache/layout-audit/first/1-s247-0.png"
+    },
+    {
+      "id": "1-s248",
+      "time": 596.947,
+      "ink_bounds": [
+        432,
+        854,
+        1488,
+        935
+      ],
+      "source_ink_intersections": [],
+      "face_ink_intersections": [],
+      "allow_face_overlap": false,
+      "touches_edge": false,
+      "allow_offscreen": false,
+      "mask": ".cache/layout-audit/first/1-s248-0.png"
+    },
+    {
+      "id": "station-name",
+      "time": 596.947,
+      "ink_bounds": [
+        326,
+        0,
+        1546,
+        211
+      ],
+      "source_ink_intersections": [],
+      "face_ink_intersections": [],
+      "allow_face_overlap": false,
+      "touches_edge": true,
+      "allow_offscreen": false,
+      "mask": ".cache/layout-audit/first/station-name-0.png"
+    },
+    {
+      "id": "bubble-here",
+      "time": 597.63,
+      "ink_bounds": [
+        344,
+        472,
+        724,
+        580
+      ],
+      "source_ink_intersections": [],
+      "face_ink_intersections": [],
+      "allow_face_overlap": false,
+      "touches_edge": false,
+      "allow_offscreen": false,
+      "mask": ".cache/layout-audit/first/bubble-here-0.png"
+    },
+    {
+      "id": "1-s249",
+      "time": 598.698,
+      "ink_bounds": [
+        545,
+        791,
+        1375,
+        903
+      ],
+      "source_ink_intersections": [],
+      "face_ink_intersections": [],
+      "allow_face_overlap": false,
+      "touches_edge": false,
+      "allow_offscreen": false,
+      "mask": ".cache/layout-audit/first/1-s249-0.png"
+    },
+    {
+      "id": "1-s249b",
+      "time": 599.916,
+      "ink_bounds": [
+        461,
+        799,
+        1462,
+        908
+      ],
+      "source_ink_intersections": [],
+      "face_ink_intersections": [],
+      "allow_face_overlap": false,
+      "touches_edge": false,
+      "allow_offscreen": false,
+      "mask": ".cache/layout-audit/first/1-s249b-0.png"
+    },
+    {
+      "id": "1-s249c",
+      "time": 601.501,
+      "ink_bounds": [
+        400,
+        740,
+        1510,
+        874
+      ],
+      "source_ink_intersections": [],
+      "face_ink_intersections": [],
+      "allow_face_overlap": false,
+      "touches_edge": false,
+      "allow_offscreen": false,
+      "mask": ".cache/layout-audit/first/1-s249c-0.png"
+    },
+    {
+      "id": "bubble-many",
+      "time": 600.901,
+      "ink_bounds": [
+        439,
+        488,
+        1020,
+        608
+      ],
+      "source_ink_intersections": [],
+      "face_ink_intersections": [],
+      "allow_face_overlap": false,
+      "touches_edge": false,
+      "allow_offscreen": false,
+      "mask": ".cache/layout-audit/first/bubble-many-0.png"
+    },
+    {
+      "id": "bubble-many",
+      "time": 601.601,
+      "ink_bounds": [
+        439,
+        488,
+        1020,
+        608
+      ],
+      "source_ink_intersections": [],
+      "face_ink_intersections": [],
+      "allow_face_overlap": false,
+      "touches_edge": false,
+      "allow_offscreen": false,
+      "mask": ".cache/layout-audit/first/bubble-many-1.png"
+    },
+    {
+      "id": "bubble-many",
+      "time": 602.301,
+      "ink_bounds": [
+        439,
+        488,
+        1020,
+        608
+      ],
+      "source_ink_intersections": [],
+      "face_ink_intersections": [],
+      "allow_face_overlap": false,
+      "touches_edge": false,
+      "allow_offscreen": false,
+      "mask": ".cache/layout-audit/first/bubble-many-2.png"
+    },
+    {
+      "id": "1-s250",
+      "time": 603.236,
+      "ink_bounds": [
+        721,
+        868,
+        1198,
+        942
+      ],
+      "source_ink_intersections": [],
+      "face_ink_intersections": [],
+      "allow_face_overlap": false,
+      "touches_edge": false,
+      "allow_offscreen": false,
+      "mask": ".cache/layout-audit/first/1-s250-0.png"
+    },
+    {
+      "id": "1-s250b",
+      "time": 604.771,
+      "ink_bounds": [
+        583,
+        868,
+        1297,
+        950
+      ],
+      "source_ink_intersections": [],
+      "face_ink_intersections": [],
+      "allow_face_overlap": false,
+      "touches_edge": false,
+      "allow_offscreen": false,
+      "mask": ".cache/layout-audit/first/1-s250b-0.png"
+    },
+    {
+      "id": "faq-area",
+      "time": 606.706,
+      "ink_bounds": [
+        429,
+        503,
+        1239,
+        555
+      ],
+      "source_ink_intersections": [],
+      "face_ink_intersections": [],
+      "allow_face_overlap": false,
+      "touches_edge": false,
+      "allow_offscreen": false,
+      "mask": ".cache/layout-audit/first/faq-area-0.png"
+    },
+    {
+      "id": "faq-districts",
+      "time": 606.706,
+      "ink_bounds": [
+        429,
+        561,
+        1504,
+        671
+      ],
+      "source_ink_intersections": [],
+      "face_ink_intersections": [],
+      "allow_face_overlap": false,
+      "touches_edge": false,
+      "allow_offscreen": false,
+      "mask": ".cache/layout-audit/first/faq-districts-0.png"
+    },
+    {
+      "id": "faq-local",
+      "time": 606.706,
+      "ink_bounds": [
+        429,
+        720,
+        1404,
+        770
+      ],
+      "source_ink_intersections": [],
+      "face_ink_intersections": [],
+      "allow_face_overlap": false,
+      "touches_edge": false,
+      "allow_offscreen": false,
+      "mask": ".cache/layout-audit/first/faq-local-0.png"
+    },
+    {
+      "id": "faq-local-rule",
+      "time": 606.706,
+      "ink_bounds": [
+        429,
+        785,
+        1504,
+        877
+      ],
+      "source_ink_intersections": [],
+      "face_ink_intersections": [],
+      "allow_face_overlap": false,
+      "touches_edge": false,
+      "allow_offscreen": false,
+      "mask": ".cache/layout-audit/first/faq-local-rule-0.png"
+    },
+    {
+      "id": "faq-question",
+      "time": 606.706,
+      "ink_bounds": [
+        429,
+        75,
+        1509,
+        205
+      ],
+      "source_ink_intersections": [],
+      "face_ink_intersections": [],
+      "allow_face_overlap": false,
+      "touches_edge": false,
+      "allow_offscreen": false,
+      "mask": ".cache/layout-audit/first/faq-question-0.png"
+    },
+    {
+      "id": "faq-terms",
+      "time": 606.706,
+      "ink_bounds": [
+        429,
+        286,
+        1504,
+        444
+      ],
+      "source_ink_intersections": [],
+      "face_ink_intersections": [],
+      "allow_face_overlap": false,
+      "touches_edge": false,
+      "allow_offscreen": false,
+      "mask": ".cache/layout-audit/first/faq-terms-0.png"
+    },
+    {
+      "id": "faq-tokyo",
+      "time": 606.706,
+      "ink_bounds": [
+        429,
+        232,
+        704,
+        282
+      ],
+      "source_ink_intersections": [],
+      "face_ink_intersections": [],
+      "allow_face_overlap": false,
+      "touches_edge": false,
+      "allow_offscreen": false,
+      "mask": ".cache/layout-audit/first/faq-tokyo-0.png"
+    },
+    {
+      "id": "1-s251",
+      "time": 606.706,
+      "ink_bounds": [
+        640,
+        865,
+        1280,
+        924
+      ],
+      "source_ink_intersections": [],
+      "face_ink_intersections": [],
+      "allow_face_overlap": false,
+      "touches_edge": false,
+      "allow_offscreen": false,
+      "mask": ".cache/layout-audit/first/1-s251-0.png"
+    },
+    {
+      "id": "1-s251b",
+      "time": 609.392,
+      "ink_bounds": [
+        437,
+        847,
+        1483,
+        930
+      ],
+      "source_ink_intersections": [],
+      "face_ink_intersections": [],
+      "allow_face_overlap": false,
+      "touches_edge": false,
+      "allow_offscreen": false,
+      "mask": ".cache/layout-audit/first/1-s251b-0.png"
+    },
+    {
+      "id": "1-s252",
+      "time": 611.644,
+      "ink_bounds": [
+        720,
+        868,
+        1199,
+        941
+      ],
+      "source_ink_intersections": [],
+      "face_ink_intersections": [],
+      "allow_face_overlap": false,
+      "touches_edge": false,
+      "allow_offscreen": false,
+      "mask": ".cache/layout-audit/first/1-s252-0.png"
+    },
+    {
+      "id": "1-s253",
+      "time": 613.363,
+      "ink_bounds": [
+        758,
+        840,
+        1159,
+        925
+      ],
+      "source_ink_intersections": [],
+      "face_ink_intersections": [],
+      "allow_face_overlap": false,
+      "touches_edge": false,
+      "allow_offscreen": false,
+      "mask": ".cache/layout-audit/first/1-s253-0.png"
+    },
+    {
+      "id": "1-s255",
+      "time": 615.131,
+      "ink_bounds": [
+        552,
+        868,
+        1369,
+        942
+      ],
+      "source_ink_intersections": [],
+      "face_ink_intersections": [],
+      "allow_face_overlap": false,
+      "touches_edge": false,
+      "allow_offscreen": false,
+      "mask": ".cache/layout-audit/first/1-s255-0.png"
+    },
+    {
+      "id": "1-s255b",
+      "time": 616.816,
+      "ink_bounds": [
+        629,
+        838,
+        1291,
+        926
+      ],
+      "source_ink_intersections": [],
+      "face_ink_intersections": [],
+      "allow_face_overlap": false,
+      "touches_edge": false,
+      "allow_offscreen": false,
+      "mask": ".cache/layout-audit/first/1-s255b-0.png"
+    },
+    {
+      "id": "1-s256",
+      "time": 618.468,
+      "ink_bounds": [
+        754,
+        868,
+        1166,
+        942
+      ],
+      "source_ink_intersections": [],
+      "face_ink_intersections": [],
+      "allow_face_overlap": false,
+      "touches_edge": false,
+      "allow_offscreen": false,
+      "mask": ".cache/layout-audit/first/1-s256-0.png"
+    },
+    {
+      "id": "battery-dead",
+      "time": 618.468,
+      "ink_bounds": [
+        521,
+        304,
+        1399,
+        417
+      ],
+      "source_ink_intersections": [],
+      "face_ink_intersections": [],
+      "allow_face_overlap": false,
+      "touches_edge": false,
+      "allow_offscreen": false,
+      "mask": ".cache/layout-audit/first/battery-dead-0.png"
+    },
+    {
+      "id": "1-s257",
+      "time": 623.99,
+      "ink_bounds": [
+        645,
+        868,
+        1270,
+        942
+      ],
+      "source_ink_intersections": [],
+      "face_ink_intersections": [],
+      "allow_face_overlap": false,
+      "touches_edge": false,
+      "allow_offscreen": false,
+      "mask": ".cache/layout-audit/first/1-s257-0.png"
+    },
+    {
+      "id": "1-s258",
+      "time": 625.909,
+      "ink_bounds": [
+        444,
+        644,
+        1468,
+        823
+      ],
+      "source_ink_intersections": [],
+      "face_ink_intersections": [],
+      "allow_face_overlap": false,
+      "touches_edge": false,
+      "allow_offscreen": false,
+      "mask": ".cache/layout-audit/first/1-s258-0.png"
+    },
+    {
+      "id": "1-s259",
+      "time": 627.51,
+      "ink_bounds": [
+        620,
+        868,
+        1300,
+        941
+      ],
+      "source_ink_intersections": [],
+      "face_ink_intersections": [],
+      "allow_face_overlap": false,
+      "touches_edge": false,
+      "allow_offscreen": false,
+      "mask": ".cache/layout-audit/first/1-s259-0.png"
+    },
+    {
+      "id": "1-s260",
+      "time": 629.262,
+      "ink_bounds": [
+        612,
+        730,
+        1305,
+        817
+      ],
+      "source_ink_intersections": [],
+      "face_ink_intersections": [],
+      "allow_face_overlap": false,
+      "touches_edge": false,
+      "allow_offscreen": false,
+      "mask": ".cache/layout-audit/first/1-s260-0.png"
+    },
+    {
+      "id": "book-one0",
+      "time": 629.262,
+      "ink_bounds": [
+        1280,
+        552,
+        1458,
+        603
+      ],
+      "source_ink_intersections": [],
+      "face_ink_intersections": [],
+      "allow_face_overlap": false,
+      "touches_edge": false,
+      "allow_offscreen": false,
+      "mask": ".cache/layout-audit/first/book-one0-0.png"
+    },
+    {
+      "id": "dock-details",
+      "time": 629.262,
+      "ink_bounds": [
+        440,
+        60,
+        960,
+        142
+      ],
+      "source_ink_intersections": [],
+      "face_ink_intersections": [],
+      "allow_face_overlap": false,
+      "touches_edge": false,
+      "allow_offscreen": false,
+      "mask": ".cache/layout-audit/first/dock-details-0.png"
+    },
+    {
+      "id": "reservable-one",
+      "time": 629.262,
+      "ink_bounds": [
+        440,
+        402,
+        1020,
+        482
+      ],
+      "source_ink_intersections": [],
+      "face_ink_intersections": [],
+      "allow_face_overlap": false,
+      "touches_edge": false,
+      "allow_offscreen": false,
+      "mask": ".cache/layout-audit/first/reservable-one-0.png"
+    },
+    {
+      "id": "shared-one",
+      "time": 629.262,
+      "ink_bounds": [
+        440,
+        192,
+        1080,
+        274
+      ],
+      "source_ink_intersections": [],
+      "face_ink_intersections": [],
+      "allow_face_overlap": false,
+      "touches_edge": false,
+      "allow_offscreen": false,
+      "mask": ".cache/layout-audit/first/shared-one-0.png"
+    },
+    {
+      "id": "1-s261",
+      "time": 630.997,
+      "ink_bounds": [
+        549,
+        868,
+        1370,
+        941
+      ],
+      "source_ink_intersections": [],
+      "face_ink_intersections": [],
+      "allow_face_overlap": false,
+      "touches_edge": false,
+      "allow_offscreen": false,
+      "mask": ".cache/layout-audit/first/1-s261-0.png"
+    },
+    {
+      "id": "1-s261b",
+      "time": 632.549,
+      "ink_bounds": [
+        611,
+        729,
+        1305,
+        817
+      ],
+      "source_ink_intersections": [],
+      "face_ink_intersections": [],
+      "allow_face_overlap": false,
+      "touches_edge": false,
+      "allow_offscreen": false,
+      "mask": ".cache/layout-audit/first/1-s261b-0.png"
+    },
+    {
+      "id": "book-two0",
+      "time": 633.333,
+      "ink_bounds": [
+        1280,
+        360,
+        1458,
+        411
+      ],
+      "source_ink_intersections": [],
+      "face_ink_intersections": [],
+      "allow_face_overlap": false,
+      "touches_edge": false,
+      "allow_offscreen": false,
+      "mask": ".cache/layout-audit/first/book-two0-0.png"
+    },
+    {
+      "id": "book-two1",
+      "time": 633.333,
+      "ink_bounds": [
+        1280,
+        552,
+        1458,
+        603
+      ],
+      "source_ink_intersections": [],
+      "face_ink_intersections": [],
+      "allow_face_overlap": false,
+      "touches_edge": false,
+      "allow_offscreen": false,
+      "mask": ".cache/layout-audit/first/book-two1-0.png"
+    },
+    {
+      "id": "reservable-two",
+      "time": 633.333,
+      "ink_bounds": [
+        440,
+        210,
+        1020,
+        290
+      ],
+      "source_ink_intersections": [],
+      "face_ink_intersections": [],
+      "allow_face_overlap": false,
+      "touches_edge": false,
+      "allow_offscreen": false,
+      "mask": ".cache/layout-audit/first/reservable-two-0.png"
+    },
+    {
+      "id": "shared-two",
+      "time": 633.333,
+      "ink_bounds": [
+        440,
+        0,
+        1080,
+        82
+      ],
+      "source_ink_intersections": [],
+      "face_ink_intersections": [],
+      "allow_face_overlap": false,
+      "touches_edge": true,
+      "allow_offscreen": false,
+      "mask": ".cache/layout-audit/first/shared-two-0.png"
+    },
+    {
+      "id": "1-s262",
+      "time": 634.017,
+      "ink_bounds": [
+        693,
+        129,
+        1223,
+        194
+      ],
+      "source_ink_intersections": [],
+      "face_ink_intersections": [],
+      "allow_face_overlap": false,
+      "touches_edge": false,
+      "allow_offscreen": false,
+      "mask": ".cache/layout-audit/first/1-s262-0.png"
+    },
+    {
+      "id": "go-dock",
+      "time": 634.017,
+      "ink_bounds": [
+        1086,
+        866,
+        1405,
+        945
+      ],
+      "source_ink_intersections": [],
+      "face_ink_intersections": [],
+      "allow_face_overlap": false,
+      "touches_edge": false,
+      "allow_offscreen": false,
+      "mask": ".cache/layout-audit/first/go-dock-0.png"
+    },
+    {
+      "id": "reserve-return",
+      "time": 634.017,
+      "ink_bounds": [
+        505,
+        822,
+        856,
+        946
+      ],
+      "source_ink_intersections": [],
+      "face_ink_intersections": [],
+      "allow_face_overlap": false,
+      "touches_edge": false,
+      "allow_offscreen": false,
+      "mask": ".cache/layout-audit/first/reserve-return-0.png"
+    },
+    {
+      "id": "1-s263",
+      "time": 635.519,
+      "ink_bounds": [
+        586,
+        868,
+        1334,
+        941
+      ],
+      "source_ink_intersections": [],
+      "face_ink_intersections": [],
+      "allow_face_overlap": false,
+      "touches_edge": false,
+      "allow_offscreen": false,
+      "mask": ".cache/layout-audit/first/1-s263-0.png"
+    },
+    {
+      "id": "1-s264",
+      "time": 637.187,
+      "ink_bounds": [
+        788,
+        868,
+        1132,
+        941
+      ],
+      "source_ink_intersections": [],
+      "face_ink_intersections": [],
+      "allow_face_overlap": false,
+      "touches_edge": false,
+      "allow_offscreen": false,
+      "mask": ".cache/layout-audit/first/1-s264-0.png"
+    },
+    {
+      "id": "1-s265",
+      "time": 639.589,
+      "ink_bounds": [
+        585,
+        868,
+        1334,
+        942
+      ],
+      "source_ink_intersections": [],
+      "face_ink_intersections": [],
+      "allow_face_overlap": false,
+      "touches_edge": false,
+      "allow_offscreen": false,
+      "mask": ".cache/layout-audit/first/1-s265-0.png"
+    },
+    {
+      "id": "1-s266",
+      "time": 642.375,
+      "ink_bounds": [
+        435,
+        787,
+        1484,
+        902
+      ],
+      "source_ink_intersections": [],
+      "face_ink_intersections": [],
+      "allow_face_overlap": false,
+      "touches_edge": false,
+      "allow_offscreen": false,
+      "mask": ".cache/layout-audit/first/1-s266-0.png"
+    },
+    {
+      "id": "1-s267",
+      "time": 644.928,
+      "ink_bounds": [
+        586,
+        868,
+        1334,
+        941
+      ],
+      "source_ink_intersections": [],
+      "face_ink_intersections": [],
+      "allow_face_overlap": false,
+      "touches_edge": false,
+      "allow_offscreen": false,
+      "mask": ".cache/layout-audit/first/1-s267-0.png"
+    },
+    {
+      "id": "want-to-go",
+      "time": 644.928,
+      "ink_bounds": [
+        1397,
+        507,
+        1525,
+        543
+      ],
+      "source_ink_intersections": [],
+      "face_ink_intersections": [],
+      "allow_face_overlap": false,
+      "touches_edge": false,
+      "allow_offscreen": false,
+      "mask": ".cache/layout-audit/first/want-to-go-0.png"
+    },
+    {
+      "id": "1-s268",
+      "time": 647.78,
+      "ink_bounds": [
+        509,
+        775,
+        1409,
+        849
+      ],
+      "source_ink_intersections": [],
+      "face_ink_intersections": [],
+      "allow_face_overlap": false,
+      "touches_edge": false,
+      "allow_offscreen": false,
+      "mask": ".cache/layout-audit/first/1-s268-0.png"
+    },
+    {
+      "id": "1-s269",
+      "time": 650.383,
+      "ink_bounds": [
+        722,
+        868,
+        1200,
+        941
+      ],
+      "source_ink_intersections": [],
+      "face_ink_intersections": [],
+      "allow_face_overlap": false,
+      "touches_edge": false,
+      "allow_offscreen": false,
+      "mask": ".cache/layout-audit/first/1-s269-0.png"
+    },
+    {
+      "id": "funeral",
+      "time": 650.383,
+      "ink_bounds": [
+        427,
+        360,
+        1458,
+        441
+      ],
+      "source_ink_intersections": [],
+      "face_ink_intersections": [],
+      "allow_face_overlap": false,
+      "touches_edge": false,
+      "allow_offscreen": false,
+      "mask": ".cache/layout-audit/first/funeral-0.png"
+    },
+    {
+      "id": "1-s271",
+      "time": 653.303,
+      "ink_bounds": [
+        477,
+        868,
+        1443,
+        941
+      ],
+      "source_ink_intersections": [],
+      "face_ink_intersections": [],
+      "allow_face_overlap": false,
+      "touches_edge": false,
+      "allow_offscreen": false,
+      "mask": ".cache/layout-audit/first/1-s271-0.png"
+    },
+    {
+      "id": "saved",
+      "time": 654.52,
+      "ink_bounds": [
+        863,
+        382,
+        1055,
+        450
+      ],
+      "source_ink_intersections": [],
+      "face_ink_intersections": [],
+      "allow_face_overlap": false,
+      "touches_edge": false,
+      "allow_offscreen": false,
+      "mask": ".cache/layout-audit/first/saved-0.png"
+    },
+    {
+      "id": "1-s272",
+      "time": 655.972,
+      "ink_bounds": [
+        619,
+        868,
+        1300,
+        941
+      ],
+      "source_ink_intersections": [],
+      "face_ink_intersections": [],
+      "allow_face_overlap": false,
+      "touches_edge": false,
+      "allow_offscreen": false,
+      "mask": ".cache/layout-audit/first/1-s272-0.png"
+    },
+    {
+      "id": "1-s272b",
+      "time": 657.207,
+      "ink_bounds": [
+        643,
+        639,
+        1279,
+        801
+      ],
+      "source_ink_intersections": [],
+      "face_ink_intersections": [],
+      "allow_face_overlap": false,
+      "touches_edge": false,
+      "allow_offscreen": false,
+      "mask": ".cache/layout-audit/first/1-s272b-0.png"
+    },
+    {
+      "id": "1-s273",
+      "time": 658.358,
+      "ink_bounds": [
+        749,
+        867,
+        1171,
+        942
+      ],
+      "source_ink_intersections": [],
+      "face_ink_intersections": [],
+      "allow_face_overlap": false,
+      "touches_edge": false,
+      "allow_offscreen": false,
+      "mask": ".cache/layout-audit/first/1-s273-0.png"
+    },
+    {
+      "id": "1-s273b",
+      "time": 660.46,
+      "ink_bounds": [
+        621,
+        868,
+        1302,
+        941
+      ],
+      "source_ink_intersections": [],
+      "face_ink_intersections": [],
+      "allow_face_overlap": false,
+      "touches_edge": false,
+      "allow_offscreen": false,
+      "mask": ".cache/layout-audit/first/1-s273b-0.png"
+    },
+    {
+      "id": "1-s274",
+      "time": 661.995,
+      "ink_bounds": [
+        77,
+        742,
+        201,
+        868
+      ],
+      "source_ink_intersections": [],
+      "face_ink_intersections": [],
+      "allow_face_overlap": false,
+      "touches_edge": false,
+      "allow_offscreen": false,
+      "mask": ".cache/layout-audit/first/1-s274-0.png"
+    },
+    {
+      "id": "1-s274",
+      "time": 662.678,
+      "ink_bounds": [
+        77,
+        742,
+        666,
+        870
+      ],
+      "source_ink_intersections": [],
+      "face_ink_intersections": [],
+      "allow_face_overlap": false,
+      "touches_edge": false,
+      "allow_offscreen": false,
+      "mask": ".cache/layout-audit/first/1-s274-1.png"
+    },
+    {
+      "id": "1-s274",
+      "time": 663.362,
+      "ink_bounds": [
+        77,
+        742,
+        1155,
+        870
+      ],
+      "source_ink_intersections": [],
+      "face_ink_intersections": [],
+      "allow_face_overlap": false,
+      "touches_edge": false,
+      "allow_offscreen": false,
+      "mask": ".cache/layout-audit/first/1-s274-2.png"
+    },
+    {
+      "id": "1-s276",
+      "time": 665.131,
+      "ink_bounds": [
+        256,
+        733,
+        1666,
+        851
+      ],
+      "source_ink_intersections": [],
+      "face_ink_intersections": [],
+      "allow_face_overlap": false,
+      "touches_edge": false,
+      "allow_offscreen": false,
+      "mask": ".cache/layout-audit/first/1-s276-0.png"
+    },
+    {
+      "id": "1-s277",
+      "time": 667.601,
+      "ink_bounds": [
+        786,
+        868,
+        1135,
+        942
+      ],
+      "source_ink_intersections": [],
+      "face_ink_intersections": [],
+      "allow_face_overlap": false,
+      "touches_edge": false,
+      "allow_offscreen": false,
+      "mask": ".cache/layout-audit/first/1-s277-0.png"
+    },
+    {
+      "id": "1-s277b",
+      "time": 669.218,
+      "ink_bounds": [
+        554,
+        867,
+        1368,
+        942
+      ],
+      "source_ink_intersections": [],
+      "face_ink_intersections": [],
+      "allow_face_overlap": false,
+      "touches_edge": false,
+      "allow_offscreen": false,
+      "mask": ".cache/layout-audit/first/1-s277b-0.png"
+    },
+    {
+      "id": "1-s277c",
+      "time": 670.553,
+      "ink_bounds": [
+        590,
+        691,
+        1329,
+        847
+      ],
+      "source_ink_intersections": [],
+      "face_ink_intersections": [],
+      "allow_face_overlap": false,
+      "touches_edge": false,
+      "allow_offscreen": false,
+      "mask": ".cache/layout-audit/first/1-s277c-0.png"
+    },
+    {
+      "id": "1-s278",
+      "time": 671.788,
+      "ink_bounds": [
+        687,
+        868,
+        1234,
+        942
+      ],
+      "source_ink_intersections": [],
+      "face_ink_intersections": [],
+      "allow_face_overlap": false,
+      "touches_edge": false,
+      "allow_offscreen": false,
+      "mask": ".cache/layout-audit/first/1-s278-0.png"
+    },
+    {
+      "id": "1-s278b",
+      "time": 673.54,
+      "ink_bounds": [
+        717,
+        843,
+        1205,
+        928
+      ],
+      "source_ink_intersections": [],
+      "face_ink_intersections": [],
+      "allow_face_overlap": false,
+      "touches_edge": false,
+      "allow_offscreen": false,
+      "mask": ".cache/layout-audit/first/1-s278b-0.png"
+    },
+    {
+      "id": "1-s279",
+      "time": 674.958,
+      "ink_bounds": [
+        757,
+        869,
+        1164,
+        941
+      ],
+      "source_ink_intersections": [],
+      "face_ink_intersections": [],
+      "allow_face_overlap": false,
+      "touches_edge": false,
+      "allow_offscreen": false,
+      "mask": ".cache/layout-audit/first/1-s279-0.png"
+    },
+    {
+      "id": "1-s279b",
+      "time": 676.493,
+      "ink_bounds": [
+        559,
+        764,
+        1366,
+        888
+      ],
+      "source_ink_intersections": [],
+      "face_ink_intersections": [],
+      "allow_face_overlap": false,
+      "touches_edge": false,
+      "allow_offscreen": false,
+      "mask": ".cache/layout-audit/first/1-s279b-0.png"
+    },
+    {
+      "id": "1-s280",
+      "time": 678.812,
+      "ink_bounds": [
+        511,
+        868,
+        1405,
+        941
+      ],
+      "source_ink_intersections": [],
+      "face_ink_intersections": [],
+      "allow_face_overlap": false,
+      "touches_edge": false,
+      "allow_offscreen": false,
+      "mask": ".cache/layout-audit/first/1-s280-0.png"
+    },
+    {
+      "id": "1-s282",
+      "time": 681.014,
+      "ink_bounds": [
+        466,
+        826,
+        1462,
+        930
+      ],
+      "source_ink_intersections": [],
+      "face_ink_intersections": [],
+      "allow_face_overlap": false,
+      "touches_edge": false,
+      "allow_offscreen": false,
+      "mask": ".cache/layout-audit/first/1-s282-0.png"
+    },
+    {
+      "id": "1-s283",
+      "time": 683.049,
+      "ink_bounds": [
+        585,
+        868,
+        1334,
+        942
+      ],
+      "source_ink_intersections": [],
+      "face_ink_intersections": [],
+      "allow_face_overlap": false,
+      "touches_edge": false,
+      "allow_offscreen": false,
+      "mask": ".cache/layout-audit/first/1-s283-0.png"
+    },
+    {
+      "id": "1-s284",
+      "time": 684.634,
+      "ink_bounds": [
+        856,
+        868,
+        1064,
+        941
+      ],
+      "source_ink_intersections": [],
+      "face_ink_intersections": [],
+      "allow_face_overlap": false,
+      "touches_edge": false,
+      "allow_offscreen": false,
+      "mask": ".cache/layout-audit/first/1-s284-0.png"
+    },
+    {
+      "id": "1-s285",
+      "time": 686.186,
+      "ink_bounds": [
+        612,
+        473,
+        1272,
+        706
+      ],
+      "source_ink_intersections": [],
+      "face_ink_intersections": [],
+      "allow_face_overlap": false,
+      "touches_edge": false,
+      "allow_offscreen": false,
+      "mask": ".cache/layout-audit/first/1-s285-0.png"
+    },
+    {
+      "id": "1-s287",
+      "time": 687.954,
+      "ink_bounds": [
+        612,
+        868,
+        1308,
+        942
+      ],
+      "source_ink_intersections": [],
+      "face_ink_intersections": [],
+      "allow_face_overlap": false,
+      "touches_edge": false,
+      "allow_offscreen": false,
+      "mask": ".cache/layout-audit/first/1-s287-0.png"
+    },
+    {
+      "id": "1-s287b",
+      "time": 689.64,
+      "ink_bounds": [
+        586,
+        868,
+        1334,
+        941
+      ],
+      "source_ink_intersections": [],
+      "face_ink_intersections": [],
+      "allow_face_overlap": false,
+      "touches_edge": false,
+      "allow_offscreen": false,
+      "mask": ".cache/layout-audit/first/1-s287b-0.png"
+    },
+    {
+      "id": "1-s288",
+      "time": 691.841,
+      "ink_bounds": [
+        275,
+        802,
+        1645,
+        911
+      ],
+      "source_ink_intersections": [],
+      "face_ink_intersections": [],
+      "allow_face_overlap": false,
+      "touches_edge": false,
+      "allow_offscreen": false,
+      "mask": ".cache/layout-audit/first/1-s288-0.png"
+    },
+    {
+      "id": "1-s289",
+      "time": 694.627,
+      "ink_bounds": [
+        450,
+        868,
+        1470,
+        941
+      ],
+      "source_ink_intersections": [],
+      "face_ink_intersections": [],
+      "allow_face_overlap": false,
+      "touches_edge": false,
+      "allow_offscreen": false,
+      "mask": ".cache/layout-audit/first/1-s289-0.png"
+    },
+    {
+      "id": "blink",
+      "time": 694.627,
+      "ink_bounds": [
+        856,
+        446,
+        1063,
+        485
+      ],
+      "source_ink_intersections": [],
+      "face_ink_intersections": [],
+      "allow_face_overlap": false,
+      "touches_edge": false,
+      "allow_offscreen": false,
+      "mask": ".cache/layout-audit/first/blink-0.png"
+    },
+    {
+      "id": "1-s290",
+      "time": 696.713,
+      "ink_bounds": [
+        754,
+        868,
+        1165,
+        941
+      ],
+      "source_ink_intersections": [],
+      "face_ink_intersections": [],
+      "allow_face_overlap": false,
+      "touches_edge": false,
+      "allow_offscreen": false,
+      "mask": ".cache/layout-audit/first/1-s290-0.png"
+    },
+    {
+      "id": "1-s291",
+      "time": 698.148,
+      "ink_bounds": [
+        123,
+        748,
+        1797,
+        870
+      ],
+      "source_ink_intersections": [],
+      "face_ink_intersections": [],
+      "allow_face_overlap": false,
+      "touches_edge": false,
+      "allow_offscreen": false,
+      "mask": ".cache/layout-audit/first/1-s291-0.png"
+    },
+    {
+      "id": "1-s291b",
+      "time": 699.749,
+      "ink_bounds": [
+        509,
+        685,
+        1404,
+        843
+      ],
+      "source_ink_intersections": [],
+      "face_ink_intersections": [],
+      "allow_face_overlap": false,
+      "touches_edge": false,
+      "allow_offscreen": false,
+      "mask": ".cache/layout-audit/first/1-s291b-0.png"
+    },
+    {
+      "id": "soup",
+      "time": 699.749,
+      "ink_bounds": [
+        795,
+        421,
+        1121,
+        472
+      ],
+      "source_ink_intersections": [],
+      "face_ink_intersections": [],
+      "allow_face_overlap": false,
+      "touches_edge": false,
+      "allow_offscreen": false,
+      "mask": ".cache/layout-audit/first/soup-0.png"
+    },
+    {
+      "id": "1-s292",
+      "time": 701.5,
+      "ink_bounds": [
+        259,
+        797,
+        1661,
+        892
+      ],
+      "source_ink_intersections": [],
+      "face_ink_intersections": [],
+      "allow_face_overlap": false,
+      "touches_edge": false,
+      "allow_offscreen": false,
+      "mask": ".cache/layout-audit/first/1-s292-0.png"
+    },
+    {
+      "id": "1-s293",
+      "time": 703.352,
+      "ink_bounds": [
+        722,
+        868,
+        1199,
+        941
+      ],
+      "source_ink_intersections": [],
+      "face_ink_intersections": [],
+      "allow_face_overlap": false,
+      "touches_edge": false,
+      "allow_offscreen": false,
+      "mask": ".cache/layout-audit/first/1-s293-0.png"
+    },
+    {
+      "id": "1-s294",
+      "time": 705.371,
+      "ink_bounds": [
+        450,
+        868,
+        1465,
+        941
+      ],
+      "source_ink_intersections": [],
+      "face_ink_intersections": [],
+      "allow_face_overlap": false,
+      "touches_edge": false,
+      "allow_offscreen": false,
+      "mask": ".cache/layout-audit/first/1-s294-0.png"
+    },
+    {
+      "id": "1-s295",
+      "time": 707.824,
+      "ink_bounds": [
+        510,
+        868,
+        1410,
+        941
+      ],
+      "source_ink_intersections": [],
+      "face_ink_intersections": [],
+      "allow_face_overlap": false,
+      "touches_edge": false,
+      "allow_offscreen": false,
+      "mask": ".cache/layout-audit/first/1-s295-0.png"
+    },
+    {
+      "id": "1-s296",
+      "time": 709.959,
+      "ink_bounds": [
+        652,
+        868,
+        1266,
+        941
+      ],
+      "source_ink_intersections": [],
+      "face_ink_intersections": [],
+      "allow_face_overlap": false,
+      "touches_edge": false,
+      "allow_offscreen": false,
+      "mask": ".cache/layout-audit/first/1-s296-0.png"
+    },
+    {
+      "id": "1-s296b",
+      "time": 711.894,
+      "ink_bounds": [
+        551,
+        868,
+        1366,
+        941
+      ],
+      "source_ink_intersections": [],
+      "face_ink_intersections": [],
+      "allow_face_overlap": false,
+      "touches_edge": false,
+      "allow_offscreen": false,
+      "mask": ".cache/layout-audit/first/1-s296b-0.png"
+    },
+    {
+      "id": "1-s297",
+      "time": 713.746,
+      "ink_bounds": [
+        548,
+        839,
+        1373,
+        926
+      ],
+      "source_ink_intersections": [],
+      "face_ink_intersections": [],
+      "allow_face_overlap": false,
+      "touches_edge": false,
+      "allow_offscreen": false,
+      "mask": ".cache/layout-audit/first/1-s297-0.png"
+    },
+    {
+      "id": "1-s297b",
+      "time": 715.582,
+      "ink_bounds": [
+        198,
+        808,
+        1689,
+        911
+      ],
+      "source_ink_intersections": [],
+      "face_ink_intersections": [],
+      "allow_face_overlap": false,
+      "touches_edge": false,
+      "allow_offscreen": false,
+      "mask": ".cache/layout-audit/first/1-s297b-0.png"
+    },
+    {
+      "id": "1-s298",
+      "time": 717.216,
+      "ink_bounds": [
+        858,
+        868,
+        1064,
+        941
+      ],
+      "source_ink_intersections": [],
+      "face_ink_intersections": [],
+      "allow_face_overlap": false,
+      "touches_edge": false,
+      "allow_offscreen": false,
+      "mask": ".cache/layout-audit/first/1-s298-0.png"
+    },
+    {
+      "id": "1-s298b",
+      "time": 718.317,
+      "ink_bounds": [
+        754,
+        868,
+        1166,
+        941
+      ],
+      "source_ink_intersections": [],
+      "face_ink_intersections": [],
+      "allow_face_overlap": false,
+      "touches_edge": false,
+      "allow_offscreen": false,
+      "mask": ".cache/layout-audit/first/1-s298b-0.png"
+    },
+    {
+      "id": "1-s299",
+      "time": 719.352,
+      "ink_bounds": [
+        626,
+        809,
+        1297,
+        914
+      ],
+      "source_ink_intersections": [],
+      "face_ink_intersections": [],
+      "allow_face_overlap": false,
+      "touches_edge": false,
+      "allow_offscreen": false,
+      "mask": ".cache/layout-audit/first/1-s299-0.png"
+    },
+    {
+      "id": "1-s299b",
+      "time": 720.269,
+      "ink_bounds": [
+        656,
+        679,
+        1267,
+        839
+      ],
+      "source_ink_intersections": [],
+      "face_ink_intersections": [],
+      "allow_face_overlap": false,
+      "touches_edge": false,
+      "allow_offscreen": false,
+      "mask": ".cache/layout-audit/first/1-s299b-0.png"
+    },
+    {
+      "id": "1-s299c",
+      "time": 721.237,
+      "ink_bounds": [
+        287,
+        637,
+        1626,
+        814
+      ],
+      "source_ink_intersections": [],
+      "face_ink_intersections": [],
+      "allow_face_overlap": false,
+      "touches_edge": false,
+      "allow_offscreen": false,
+      "mask": ".cache/layout-audit/first/1-s299c-0.png"
+    },
+    {
+      "id": "1-s300",
+      "time": 722.989,
+      "ink_bounds": [
+        653,
+        868,
+        1268,
+        941
+      ],
+      "source_ink_intersections": [],
+      "face_ink_intersections": [],
+      "allow_face_overlap": false,
+      "touches_edge": false,
+      "allow_offscreen": false,
+      "mask": ".cache/layout-audit/first/1-s300-0.png"
+    },
+    {
+      "id": "1-s301",
+      "time": 725.007,
+      "ink_bounds": [
+        802,
+        868,
+        1114,
+        941
+      ],
+      "source_ink_intersections": [],
+      "face_ink_intersections": [],
+      "allow_face_overlap": false,
+      "touches_edge": false,
+      "allow_offscreen": false,
+      "mask": ".cache/layout-audit/first/1-s301-0.png"
+    }
+  ]
+}

@@ -1,0 +1,53 @@
+{
+  "id": "8K9TGb4DhEo",
+  "title": "盗まれた自転車で走り出したかった工場夜景【自転車返せ】",
+  "channel": "してはる ",
+  "channel_id": "UCm9fknC7ObBFKCtEXN-6Hgg",
+  "channel_url": "https://www.youtube.com/channel/UCm9fknC7ObBFKCtEXN-6Hgg",
+  "webpage_url": "https://www.youtube.com/watch?v=8K9TGb4DhEo",
+  "upload_date": "20261206",
+  "duration": 735,
+  "description": "自転車まだ買ってないので、返しに来るなら今のうちにお願いします。\n\n---------------------------\nグッズ販売してはる屋さん\nhttps://shiteharu.booth.pm\n\nLINEスタンプ屋さん\nhttps://store.line.me/stickershop/pro...\n\nツイッター屋さん\nhttps://x.com/popico_pi\n---------------------------\n一部素材を使用させていただいております\nSE:OtoLogic 様\n\n#Vtuber #Vlog #工場夜景 #川崎 #盗難",
+  "thumbnail": "https://i.ytimg.com/vi/8K9TGb4DhEo/maxresdefault.jpg",
+  "published_at": "2026-12-06T19:00:15+08:00",
+  "download": {
+    "format_id": "399+251",
+    "media": "../../downloads/盗まれた自転車で走り出したかった工場夜景【自転車返せ】 [8K9TGb4DhEo].mkv",
+    "info_file": "../../downloads/盗まれた自転車で走り出したかった工場夜景【自転車返せ】 [8K9TGb4DhEo].info.json",
+    "description_file": "../../downloads/盗まれた自転車で走り出したかった工場夜景【自転車返せ】 [8K9TGb4DhEo].description",
+    "thumbnail_file": "../../downloads/盗まれた自転車で走り出したかった工場夜景【自転車返せ】 [8K9TGb4DhEo].webp",
+    "media_sha256": "7b2482e8ea446b56f54fbc99c195e678191a8e0b807f73c41137bd22812cee66",
+    "media_bytes": 167362214,
+    "probe": {
+      "programs": [],
+      "stream_groups": [],
+      "streams": [
+        {
+          "index": 0,
+          "codec_name": "av1",
+          "codec_type": "video",
+          "width": 1920,
+          "height": 1080,
+          "pix_fmt": "yuv420p",
+          "r_frame_rate": "30000/1001",
+          "avg_frame_rate": "30000/1001",
+          "time_base": "1/1000"
+        },
+        {
+          "index": 1,
+          "codec_name": "opus",
+          "codec_type": "audio",
+          "sample_rate": "48000",
+          "channels": 2,
+          "r_frame_rate": "0/0",
+          "avg_frame_rate": "0/0",
+          "time_base": "1/1000"
+        }
+      ],
+      "format": {
+        "duration": "735.041000",
+        "size": "167362214"
+      }
+    }
+  }
+}

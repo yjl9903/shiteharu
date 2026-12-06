@@ -1,0 +1,45 @@
+[video]
+file = "deliverables/zh.performance.1080p.mp4"
+
+[cover]
+file = "deliverables/cover.jpg"
+
+[info]
+title = "【熟肉】本想骑去看工厂夜景，结果自行车被偷了【把车还我！】 してはる"
+category = "动画"
+tags = ["してはる", "VTuber", "Vlog", "川崎", "工厂夜景", "自行车", "日本旅行", "中文字幕"]
+declaration = "内容无需标注"
+description = '''
+骑去看川崎工厂夜景的路线都想好了，自行车却被偷了。那就先走着去吧。
+
+原视频：してはる 盗まれた自転車で走り出したかった工場夜景【自転車返せ】 https://www.youtube.com/watch?v=8K9TGb4DhEo
+翻译和字幕制作：GPT-6.2 Astra high effort by codex
+制作工作流开源：https://github.com/yjl9903/rajio https://github.com/yjl9903/shiteharu
+
+简介：
+自転車まだ買ってないので、返しに来るなら今のうちにお願いします。
+
+---------------------------
+グッズ販売してはる屋さん
+https://shiteharu.booth.pm
+
+LINEスタンプ屋さん
+https://store.line.me/stickershop/product/34528067/ja
+
+ツイッター屋さん
+https://x.com/popico_pi
+---------------------------
+一部素材を使用させていただいております
+SE:OtoLogic 様
+
+#Vtuber #Vlog #工場夜景 #川崎 #盗難
+'''
+
+[interaction]
+dynamic = "本想骑去看工厂夜景，结果自行车被偷了【把车还我！】"
+comments = true
+danmaku = true
+selected_comments = false
+
+[publish]
+collection = "してはる"

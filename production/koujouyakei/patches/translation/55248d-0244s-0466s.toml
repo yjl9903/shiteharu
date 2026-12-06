@@ -1,0 +1,570 @@
+created_by = "55248d"
+start = 244.244
+end = 465.632
+
+[[operations]]
+op = "edit"
+segment_id = "1-s107"
+zh = "！？"
+skip_checks = [
+  {code="ja_punctuation_only_line",reason="发现火光时，画面只打出惊讶符号。"},
+  {code="ja_repeated_punctuation",reason="保持原画 !? 的次序和组合。"},
+  {code="subtitle_gap_too_short",reason="244.244 秒从啤酒切到火光，两个镜头的字幕直接相接。"},
+  {code="zh_punctuation_only_line",reason="单独的标点是发现火光时的反应。"},
+  {code="zh_repeated_punctuation",reason="保留画面先惊后疑的两枚符号。"},
+]
+
+[[operations]]
+op = "edit"
+segment_id = "1-s108"
+zh = "火！"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s109"
+zh = "一点心理准备都没有 吓我一跳"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s110"
+zh = "不知不觉已经走到这么近了"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s111"
+zh = "镜头里可能看不太出来"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s112"
+zh = "工厂冒出来的烟像一层薄雾 笼着四周"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s113"
+zh = "隐隐有股炉子闷出来的味道 好怀念"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s114"
+zh = "我还以为会有股更重的化学药品味"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s114b"
+zh = "挺意外的"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s115"
+zh = "哇～"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s116"
+zh = "偶遇巨型储罐"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s117"
+zh = "这么大一个简简单单的圆筒"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s117b"
+zh = "衬得那些细密的零件格外漂亮"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s118"
+zh = "这世上有疏有密！"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s119"
+zh = "有张有弛！"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s119b"
+zh = "有对比！"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s120"
+zh = "到处都在冒烟"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s120b"
+zh = "烟囱小镇、战争片、怪兽片"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s121"
+zh = "已经在我脑子里争起第一来了"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s122"
+zh = "也可能是《挽救计划》"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s123"
+zh = "这些建筑明明每一座都那么大"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s123b"
+zh = "搭起来用的却是细细的管子"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s124"
+zh = "还有钢架和小零件"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s124b"
+zh = "灯一照 每一件都显出了轮廓"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s125"
+zh = "看起来那么粗犷 厚重又有力"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s126"
+zh = "形状却处处经过精密计算 恰到好处"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s127"
+zh = "这种无心求美才有的美"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s128"
+zh = "一下就让我见识到了差距"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s129"
+zh = "前面好像有个公园"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s130"
+zh = "从公园望出去"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s131"
+zh = "一定很壮观吧"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s132"
+zh = "不过"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s132b"
+zh = "听好了"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s132c"
+zh = "仅限本次！"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s132d"
+zh = "特别大放送！"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s133"
+zh = "我这就往回走"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s134"
+zh = "大家都猜到了吧"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s135"
+zh = "没错 偏偏这时候"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s135b"
+zh = "尿急"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s136"
+zh = "来时一路上都是便利店"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s136b"
+zh = "我就大意了"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s137"
+zh = "回去路上还三步一停"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s137b"
+zh = "就为了拍照"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s137c"
+zh = "憋不住了"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s138"
+zh = "这些就是我拼命憋着拍的照片"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s139"
+zh = "好有临场感"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s141"
+zh = "赶上啦——"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s142"
+zh = "借了厕所 买包鹌鹑蛋赎罪"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s142b"
+zh = "这么多种蛋里 偏偏是鹌鹑蛋"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s143"
+zh = "这大小 这味道 最让我觉得\n自己在吃一个「生命」"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s144"
+zh = "每咬破一颗 心里就咯噔一下"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s145"
+zh = "换条路走走吧"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s146"
+zh = "刚才在那边待了两个钟头"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s146b"
+zh = "这边好像才是重头戏"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s147"
+zh = "能站在这些庞然大物脚下往上看"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s148"
+zh = "以前看工厂夜景 都是远远地望一眼"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s148b"
+zh = "我以为这次也没法靠得太近"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s149"
+zh = "这气势迎面就给了我一拳"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s150"
+zh = "煞有介事的告示牌"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s150b"
+zh = "数不清的管道"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s150c"
+zh = "巨大的储罐"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s151"
+zh = "全都帅得不得了"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s152"
+zh = "可要是就用一个「帅」字带过去"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s153"
+zh = "又觉得自己有点肤浅"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s154"
+zh = "我们能过上舒服的日子"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s154b"
+zh = "靠的就是这些庞大又精密的设施"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s155"
+zh = "全都聚在这儿"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s156"
+zh = "原以为是自己在过日子\n才发现是它们撑着我的生活"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s157"
+zh = "真让人怀疑 每一根都有用吗？"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s157b"
+zh = "这管道也太密了"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s158"
+zh = "万一大半都是摆设"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s159"
+zh = "真正干活的就一根细管 那怎么办"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s160"
+zh = "这会儿差不多要天亮了"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s161"
+zh = "在工厂等天亮也挺诱人的"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s162"
+zh = "不过咱们还是换个地方吧"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s163"
+zh = "锵锵——"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s164"
+zh = "到了"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s165"
+zh = "在桥上"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s166"
+zh = "多摩川天空桥"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s167"
+zh = "我把日出的方向搞反了"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s168"
+zh = "特地过了趟马路 这下又得过回去"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s169"
+zh = "这个标志跟我没关系"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s170"
+zh = "到了桥的另一边"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s170b"
+zh = "夜色已经快褪尽了"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s171"
+zh = "羽田机场就在那边"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s171b"
+zh = "能看见飞机来来往往"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s172"
+zh = "视野这么开阔 真舒服"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s173"
+zh = "来吧"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s174"
+zh = "为日本的黎明干杯"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s175"
+zh = "袖子湿透了"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s176"
+zh = "栏杆有点脏"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s177"
+zh = "听说运气好 在这儿还能看见富士山"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s178"
+zh = "我可是大吉 当然能看见"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s179"
+zh = "已经是早上了"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s180"
+zh = "天亮了好多"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s181"
+zh = "顺带一提 我这次逛的地方"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s181b"
+zh = "就这么一小块"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s182"
+zh = "可值得一逛的地方"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s182b"
+zh = "好像有这么多"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s183"
+zh = "明明待了好几个小时 可玩得太嗨"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s184"
+zh = "这一趟散步 时间根本不够用"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s185"
+zh = "真不甘心"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s186"
+zh = "回到川崎站了"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s187"
+zh = "收尾果然还得吃碗拉面"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s188"
+zh = "一兰"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s189"
+zh = "连汤都喝光了"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s190"
+zh = "哎呀"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s190b"
+zh = "太有《Starlight Parade》那味了"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s191"
+zh = "下次想骑上自行车 把周边多逛几圈"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s192"
+zh = "啊 自行车"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s193"
+zh = "车放在这儿会被偷——"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s193b"
+zh = "于是乎"

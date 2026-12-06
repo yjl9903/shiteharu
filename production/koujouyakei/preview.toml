@@ -1,0 +1,41 @@
+version = 1
+title = "盗まれた自転車で走り出したかった工場夜景【自転車返せ】"
+fonts = "design/fonts.toml"
+thumbnail_width = 960
+duration_tolerance = 0.25
+
+[stills]
+forge = "forge.toml"
+
+[media]
+original = "../../downloads/盗まれた自転車で走り出したかった工場夜景【自転車返せ】 [8K9TGb4DhEo].mkv"
+rendered = "deliverables/zh.performance.1080p.mp4"
+
+[timeline]
+file = "translation/work/segments.toml"
+collection = "segments"
+source_text = "ja"
+text = "zh"
+defaults = "design/defaults.toml"
+defaults_key = "default"
+overlays = ["design/events-*.toml"]
+overlay_collection = "events"
+supplemental_flag = "supplemental"
+supplemental_source_text = "text_ja"
+supplemental_text = "text_zh"
+
+[labels]
+original = "原片 · 内嵌日文"
+rendered = "中文演出预览"
+source_text = "日文"
+text = "中文"
+
+[content]
+
+[content.video]
+channel = "してはる"
+channel_url = "https://www.youtube.com/channel/UCm9fknC7ObBFKCtEXN-6Hgg"
+published = "2026-12-06"
+url = "https://www.youtube.com/watch?v=8K9TGb4DhEo"
+thumbnail = "https://i.ytimg.com/vi/8K9TGb4DhEo/maxresdefault.jpg"
+description = "自転車まだ買ってないので、返しに来るなら今のうちにお願いします。\n\n---------------------------\nグッズ販売してはる屋さん\nhttps://shiteharu.booth.pm\n\nLINEスタンプ屋さん\nhttps://store.line.me/stickershop/pro...\n\nツイッター屋さん\nhttps://x.com/popico_pi\n---------------------------\n一部素材を使用させていただいております\nSE:OtoLogic 様\n\n#Vtuber #Vlog #工場夜景 #川崎 #盗難"

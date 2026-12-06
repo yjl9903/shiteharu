@@ -1,0 +1,837 @@
+[[events]]
+id = "jimoty-note"
+supplemental = true
+start = 45.579
+end = 47.848
+text_ja = "※ジモティー\n地域密着型の無料広告掲示板（クラシファイドサイト）"
+text_zh = "※ Jimoty 是日本的免费本地分类信息网站"
+font_role = "serif_bold"
+fontsize = 31
+x = 41
+y = 118
+outline = 0.35
+align = 7
+color = "000000"
+evidence = ["frames/cuts/sheet-003.jpg"]
+timing_status = "frame-confirmed"
+source_style = "左上黑色小注，横细竖粗，笔端带角"
+
+[[events]]
+id = "tax"
+supplemental = true
+start = 61.929
+end = 63.063
+text_ja = "税込"
+text_zh = "含税"
+font_role = "sans_regular"
+fontsize = 78
+x = 1150
+y = 514
+outline = 0
+align = 7
+color = "111111"
+max_width = 184
+backplate = {width = 184, height = 102, color = "FFFFFF"}
+evidence = ["frames/cuts/sheet-004.jpg", "frames/cuts/sheet-065.jpg"]
+timing_status = "frame-confirmed"
+source_style = "画内平底信息框"
+
+[[events]]
+id = "tax-second"
+supplemental = true
+start = 63.063
+end = 64.131
+text_ja = "税込"
+text_zh = "含税"
+font_role = "sans_regular"
+fontsize = 70
+x = 1106
+y = 502
+outline = 0
+align = 7
+color = "111111"
+max_width = 154
+backplate = {width = 154, height = 86, color = "FFFFFF"}
+evidence = ["frames/cuts/sheet-004.jpg", "frames/cuts/sheet-065.jpg"]
+timing_status = "frame-confirmed"
+source_style = "画内平底信息框"
+
+[[events]]
+id = "bargain"
+supplemental = true
+start = 64.131
+end = 65.365
+text_ja = "お得でもないのかよ"
+text_zh = "合着也没便宜啊"
+font_role = "mincho"
+fontsize = 270
+scale_x = 105
+max_width = 1985
+spacing = -4
+x = 960
+y = 440
+align = 2
+outline = 1.4
+outline_color = "FFFFFF"
+outer_outline = {width = 11, color = "000000"}
+soft_shadow = {spread = 24, blur = 23, x = 0, y = 2, alpha = "04"}
+evidence = ["frames/cuts/sheet-004.jpg"]
+timing_status = "frame-confirmed"
+source_style = "中央白色粗明朝大字，字距紧，实黑描边外叠柔影"
+
+[[events]]
+id = "trace"
+supplemental = true
+start = 94.528
+end = 96.63
+text_ja = "跡形もあるか…"
+text_zh = "好吧，还留了点痕迹…"
+font_role = "mincho"
+fontsize = 242
+x = 960
+y = 414
+align = 2
+outline = 1.2
+soft_shadow = {spread = 22, blur = 21, x = 0, y = 2, alpha = "04"}
+evidence = ["frames/cuts/sheet-007.jpg"]
+max_width = 2390
+outline_color = "FFFFFF"
+outer_outline = {width = 10, color = "000000"}
+timing_status = "frame-confirmed"
+source_style = "独立于底部口播的强调字或小旁注"
+
+[[events]]
+id = "coercion"
+supplemental = true
+start = 104.938
+end = 106.607
+text_ja = "強要"
+text_zh = "强迫"
+font_role = "mincho"
+fontsize = 267
+x = 960
+y = 440
+align = 2
+outline = 1.3
+soft_shadow = {spread = 24, blur = 23, x = 0, y = 2, alpha = "04"}
+evidence = ["frames/cuts/sheet-008.jpg"]
+outline_color = "FFFFFF"
+outer_outline = {width = 10, color = "000000"}
+timing_status = "frame-confirmed"
+source_style = "独立于底部口播的强调字或小旁注"
+
+[[events]]
+id = "tower"
+supplemental = true
+start = 155.622
+end = 159.393
+text_ja = "これはNOT工場夜景"
+text_zh = "这可不是工厂夜景"
+font_role = "sans_regular"
+fontsize = 56
+x = 960
+y = 498
+align = 2
+outline = 3
+evidence = ["frames/cuts/sheet-013.jpg", "frames/cuts/sheet-065.jpg"]
+timing_status = "frame-confirmed"
+source_style = "独立于底部口播的强调字或小旁注"
+
+[[events]]
+id = "lock"
+supplemental = true
+start = 211.311
+end = 212.813
+text_ja = "鍵かけないからだろ"
+text_zh = "还不是你自己没锁车"
+font_role = "diamond"
+fontsize = 165
+scale_x = 82
+x = 960
+y = 455
+align = 2
+outline = 6
+evidence = ["frames/cuts/sheet-018.jpg"]
+timing_status = "frame-confirmed"
+source_style = "中央吐槽字窄而直立，横画两端呈菱形，白字带实黑边"
+
+[[events]]
+id = "enough"
+supplemental = true
+start = 242.676
+end = 244.244
+text_ja = "もうやめて"
+text_zh = "快别喝了"
+font_role = "mincho"
+fontsize = 239
+x = 960
+y = 838
+align = 2
+outline = 1.2
+soft_shadow = {spread = 22, blur = 24, x = 0, y = 2, alpha = "04"}
+evidence = ["frames/cuts/sheet-021.jpg"]
+outline_color = "FFFFFF"
+outer_outline = {width = 9, color = "000000"}
+timing_status = "frame-confirmed"
+source_style = "独立于底部口播的强调字或小旁注"
+
+[[events]]
+id = "who"
+supplemental = true
+start = 300.066
+end = 302.302
+text_ja = "何と戦っているんだ"
+text_zh = "你到底在跟谁较劲"
+font_role = "sans"
+fontsize = 55
+x = 960
+y = 496
+align = 2
+outline = 3
+evidence = ["frames/cuts/sheet-026.jpg", "frames/cuts/sheet-065.jpg"]
+timing_status = "frame-confirmed"
+source_style = "独立于底部口播的强调字或小旁注"
+
+[[events]]
+id = "surprise"
+supplemental = true
+start = 352.052
+end = 354.487
+text_ja = "嬉しい誤算"
+text_zh = "意外之喜"
+font_role = "mincho"
+fontsize = 198
+x = 960
+y = 473
+align = 2
+outline = 1
+evidence = ["frames/cuts/sheet-031.jpg"]
+outline_color = "FFFFFF"
+outer_outline = {width = 6.5, color = "000000"}
+soft_shadow = {spread = 18, blur = 21, x = 0, y = 2, alpha = "0C"}
+timing_status = "frame-confirmed"
+source_style = "独立于底部口播的强调字或小旁注"
+
+[[events]]
+id = "nothing"
+supplemental = true
+start = 381.214
+end = 382.249
+text_ja = "どうもしない"
+text_zh = "那也不会怎样"
+font_role = "hand"
+fontsize = 270
+x = 960
+y = 368
+align = 2
+outline = 5.5
+soft_shadow = {spread = 24, blur = 25, x = 0, y = 2, alpha = "08"}
+evidence = ["frames/cuts/sheet-033.jpg"]
+max_width = 2010
+outline_color = "FFFFFF"
+outer_outline = {width = 12.5, color = "000000"}
+timing_status = "frame-confirmed"
+source_style = "中央白色大字，弧形笔画有粗细变化，收笔浑圆带尖，实黑边外带柔影"
+
+[[events]]
+id = "beer-sigh"
+supplemental = true
+start = 419.09
+end = 419.37
+text_ja = "くー"
+text_zh = "哈～"
+font_role = "round"
+fontsize = 62
+x = 1290
+y = 863
+align = 2
+outline = 3
+evidence = ["frames/cuts/sheet-036.jpg", "frames/cuts/sheet-037.jpg"]
+timing_status = "audio-asr"
+source_style = "无底字口头感叹"
+
+[[events]]
+id = "crash"
+supplemental = true
+start = 490.423
+end = 493.259
+text_ja = "事故？"
+text_zh = "摔车了？"
+font_role = "mincho"
+fontsize = 331
+x = 960
+y = 405
+align = 2
+outline = 1.7
+evidence = ["frames/cuts/sheet-043.jpg"]
+outline_color = "FFFFFF"
+outer_outline = {width = 6, color = "000000"}
+soft_shadow = {spread = 23, blur = 28, x = 0, y = 2, alpha = "14"}
+timing_status = "frame-confirmed"
+source_style = "独立于底部口播的强调字或小旁注"
+
+[[events]]
+id = "booze"
+supplemental = true
+start = 503.403
+end = 504.471
+text_ja = "かなり効果がある"
+text_zh = "酒还挺管用的"
+font_role = "mincho"
+fontsize = 139
+x = 960
+y = 461
+align = 2
+outline = 4.5
+evidence = ["frames/cuts/sheet-045.jpg"]
+soft_shadow = {spread = 8, blur = 8, x = 0, y = 2, alpha = "1C"}
+timing_status = "frame-confirmed"
+source_style = "独立于底部口播的强调字或小旁注"
+
+[[events]]
+id = "good-job"
+supplemental = true
+start = 584.584
+end = 587.053
+text_ja = "えらい！"
+text_zh = "真能干！"
+font_role = "brush"
+fontsize = 82
+x = 960
+y = 484
+align = 2
+outline = 3
+evidence = ["frames/cuts/sheet-051.jpg"]
+timing_status = "frame-confirmed"
+source_style = "独立于底部口播的强调字或小旁注"
+
+[[events]]
+id = "battery-dead"
+supplemental = true
+start = 617.617
+end = 619.319
+text_ja = "悩んでいるうちに、死"
+text_zh = "纠结的工夫，已阵亡"
+font_role = "mincho"
+fontsize = 218
+x = 960
+y = 426
+align = 2
+outline = 1.1
+soft_shadow = {spread = 20, blur = 23, x = 0, y = 2, alpha = "08"}
+evidence = ["frames/cuts/sheet-055.jpg"]
+max_width = 2060
+outline_color = "FFFFFF"
+outer_outline = {width = 7, color = "000000"}
+timing_status = "frame-confirmed"
+source_style = "独立于底部口播的强调字或小旁注"
+
+[[events]]
+id = "funeral"
+supplemental = true
+start = 649.415
+end = 651.351
+text_ja = "葬式でまた会えると思ったから？"
+text_zh = "因为觉得还能在葬礼上再见面？"
+font_role = "mincho"
+fontsize = 156
+x = 960
+y = 496
+align = 2
+outline = 5.5
+soft_shadow = {spread = 14, blur = 15, x = 0, y = 2, alpha = "08"}
+evidence = ["frames/cuts/sheet-057.jpg"]
+max_width = 2170
+timing_status = "frame-confirmed"
+source_style = "独立于底部口播的强调字或小旁注"
+
+[[events]]
+id = "blink"
+supplemental = true
+start = 693.092
+end = 696.162
+text_ja = "ぴこぴこしてしまう"
+text_zh = "还一闪一闪的"
+font_role = "round"
+fontsize = 65
+x = 955
+y = 511
+align = 2
+outline = 4.5
+evidence = ["frames/cuts/sheet-062.jpg"]
+timing_status = "frame-confirmed"
+source_style = "独立于底部口播的强调字或小旁注"
+
+[[events]]
+id = "soup"
+supplemental = true
+start = 699.032
+end = 700.466
+text_ja = "おしるこもびっくり"
+text_zh = "连红豆汤都惊了"
+font_role = "round"
+fontsize = 67
+x = 960
+y = 495
+align = 2
+outline = 3
+evidence = ["frames/cuts/sheet-062.jpg"]
+timing_status = "frame-confirmed"
+source_style = "独立于底部口播的强调字或小旁注"
+
+[[events]]
+id = "card-title"
+supplemental = true
+start = 146.313
+end = 148.949
+text_ja = "五大工場夜景"
+text_zh = "五大工厂夜景"
+font_role = "sans"
+fontsize = 96
+x = 226
+y = 146
+outline = 0
+align = 7
+color = "111111"
+max_width = 600
+backplate = {width = 600, height = 110, color = "FEFEFE"}
+evidence = ["frames/cuts/sheet-012.jpg"]
+timing_status = "frame-confirmed"
+source_style = "画内平底信息框"
+
+[[events]]
+id = "card-kita"
+supplemental = true
+start = 146.313
+end = 148.949
+text_ja = "福岡県北九州市"
+text_zh = "福冈县北九州市"
+font_role = "sans"
+fontsize = 43
+x = 248
+y = 337
+outline = 0
+align = 7
+color = "111111"
+max_width = 320
+backplate = {width = 320, height = 49, color = "FEFEFE"}
+evidence = ["frames/cuts/sheet-012.jpg"]
+timing_status = "frame-confirmed"
+source_style = "画内平底信息框"
+
+[[events]]
+id = "card-shunan"
+supplemental = true
+start = 146.313
+end = 148.949
+text_ja = "山口県周南市"
+text_zh = "山口县周南市"
+font_role = "sans"
+fontsize = 43
+x = 248
+y = 595
+outline = 0
+align = 7
+color = "111111"
+max_width = 320
+backplate = {width = 320, height = 49, color = "FEFEFE"}
+evidence = ["frames/cuts/sheet-012.jpg"]
+timing_status = "frame-confirmed"
+source_style = "画内平底信息框"
+
+[[events]]
+id = "card-muroran"
+supplemental = true
+start = 146.313
+end = 148.949
+text_ja = "北海道室蘭市"
+text_zh = "北海道室兰市"
+font_role = "sans"
+fontsize = 43
+x = 1010
+y = 145
+outline = 0
+align = 7
+color = "111111"
+max_width = 320
+backplate = {width = 320, height = 49, color = "FEFEFE"}
+evidence = ["frames/cuts/sheet-012.jpg"]
+timing_status = "frame-confirmed"
+source_style = "画内平底信息框"
+
+[[events]]
+id = "card-kawasaki"
+supplemental = true
+start = 146.313
+end = 148.949
+text_ja = "神奈川県川崎市"
+text_zh = "神奈川县川崎市"
+font_role = "sans"
+fontsize = 43
+x = 1010
+y = 369
+outline = 0
+align = 7
+color = "111111"
+max_width = 320
+backplate = {width = 320, height = 49, color = "FEFEFE"}
+evidence = ["frames/cuts/sheet-012.jpg"]
+timing_status = "frame-confirmed"
+source_style = "画内平底信息框"
+
+[[events]]
+id = "card-yokkaichi"
+supplemental = true
+start = 146.313
+end = 148.949
+text_ja = "三重県四日市市"
+text_zh = "三重县四日市市"
+font_role = "sans"
+fontsize = 43
+x = 1010
+y = 595
+outline = 0
+align = 7
+color = "111111"
+max_width = 320
+backplate = {width = 320, height = 49, color = "FEFEFE"}
+evidence = ["frames/cuts/sheet-012.jpg"]
+timing_status = "frame-confirmed"
+source_style = "画内平底信息框"
+
+[[events]]
+id = "station-name"
+supplemental = true
+start = 595.695
+end = 598.198
+text_ja = "Z16.ファミリーマート川崎浜町\n四丁目店"
+text_zh = "Z16. 全家便利店\n川崎滨町四丁目店"
+font_role = "sans"
+fontsize = 79
+x = 326
+y = 0
+outline = 0
+align = 7
+color = "111111"
+max_width = 1220
+backplate = {width = 1220, height = 211, color = "FFFFFF"}
+evidence = ["frames/cuts/sheet-052.jpg", "frames/cuts/sheet-053.jpg"]
+timing_status = "frame-confirmed"
+source_style = "画内平底信息框"
+
+[[events]]
+id = "faq-question"
+supplemental = true
+start = 605.438
+end = 607.974
+text_ja = "利用を開始したエリア以外でも自転車を返却することはできますか？"
+text_zh = "可以在租车区域以外的地方还车吗？"
+font_role = "sans"
+fontsize = 59
+x = 429
+y = 75
+outline = 0
+align = 7
+color = "111111"
+max_width = 1080
+backplate = {width = 1080, height = 130, color = "FEFEFE"}
+evidence = ["frames/cuts/sheet-054.jpg"]
+timing_status = "frame-confirmed"
+source_style = "画内平底信息框"
+
+[[events]]
+id = "faq-tokyo"
+supplemental = true
+start = 605.438
+end = 607.974
+text_ja = "東京エリア"
+text_zh = "东京区域"
+font_role = "sans"
+fontsize = 40
+x = 429
+y = 232
+outline = 0
+align = 7
+color = "111111"
+max_width = 275
+backplate = {width = 275, height = 50, color = "FEFEFE"}
+evidence = ["frames/cuts/sheet-054.jpg"]
+timing_status = "frame-confirmed"
+source_style = "画内平底信息框"
+
+[[events]]
+id = "faq-terms"
+supplemental = true
+start = 605.438
+end = 607.974
+text_ja = "16区が連携しております（東京広域連携エリア）。\n相互乗り入れ可能となっており、貸出・返却は月額料金内でご利用いただけます。\n・例：大田区で貸し出し → 品川区で返却した場合 等"
+text_zh = "东京有 16 个区共用这一服务区域。\n月费内可跨区租还。\n例如在大田区租车，到品川区还车。"
+font_role = "sans_regular"
+fontsize = 39
+x = 429
+y = 286
+outline = 0
+align = 7
+color = "252525"
+max_width = 1075
+backplate = {width = 1075, height = 158, color = "FEFEFE"}
+evidence = ["frames/cuts/sheet-054.jpg"]
+timing_status = "frame-confirmed"
+source_style = "画内平底信息框"
+
+[[events]]
+id = "faq-area"
+supplemental = true
+start = 605.438
+end = 607.974
+text_ja = "※東京広域連携エリア"
+text_zh = "※ 东京跨区服务范围"
+font_role = "sans_regular"
+fontsize = 40
+x = 429
+y = 503
+outline = 0
+align = 7
+color = "252525"
+max_width = 810
+backplate = {width = 810, height = 52, color = "FEFEFE"}
+evidence = ["frames/cuts/sheet-054.jpg"]
+timing_status = "frame-confirmed"
+source_style = "画内平底信息框"
+
+[[events]]
+id = "faq-districts"
+supplemental = true
+start = 605.438
+end = 607.974
+text_ja = "大田区、江東区、品川区、渋谷区、新宿区、杉並区、墨田区、中央区、千代田区、中野区、練馬区、文京区、港区、目黒区、世田谷区、台東区"
+text_zh = "大田、江东、品川、涩谷、新宿、杉并、墨田、中央、千代田、\n中野、练马、文京、港、目黑、世田谷、台东。"
+font_role = "sans_regular"
+fontsize = 39
+x = 429
+y = 561
+outline = 0
+align = 7
+color = "252525"
+max_width = 1075
+backplate = {width = 1075, height = 110, color = "FEFEFE"}
+evidence = ["frames/cuts/sheet-054.jpg"]
+timing_status = "frame-confirmed"
+source_style = "画内平底信息框"
+
+[[events]]
+id = "faq-local"
+supplemental = true
+start = 605.438
+end = 607.974
+text_ja = "川崎エリア・横浜エリア"
+text_zh = "川崎区域、横滨区域"
+font_role = "sans"
+fontsize = 40
+x = 429
+y = 672
+outline = 0
+align = 7
+color = "111111"
+max_width = 975
+backplate = {width = 975, height = 98, color = "FEFEFE"}
+evidence = ["frames/cuts/sheet-054.jpg"]
+timing_status = "frame-confirmed"
+source_style = "画内平底信息框"
+
+[[events]]
+id = "faq-local-rule"
+supplemental = true
+start = 605.438
+end = 607.974
+text_ja = "川崎市と横浜市はエリアが異なり、東京エリアおよび川崎市↔横浜間での相互乗り入れはできません。ご注意ください。"
+text_zh = "川崎和横滨分属不同区域。\n两市之间或与东京区域之间均无法跨区租还。"
+font_role = "sans_regular"
+fontsize = 39
+x = 429
+y = 737
+outline = 0
+align = 7
+color = "941722"
+max_width = 1075
+backplate = {width = 1075, height = 140, color = "FEFEFE"}
+evidence = ["frames/cuts/sheet-054.jpg"]
+timing_status = "frame-confirmed"
+source_style = "画内平底信息框"
+
+[[events]]
+id = "price-from"
+supplemental = true
+start = 576.976
+end = 578.445
+text_ja = "110円～"
+text_zh = "110日元起"
+font_role = "mincho"
+fontsize = 164
+x = 306
+y = 642
+align = 2
+outline = 1
+soft_shadow = {spread = 16, blur = 17, x = 0, y = 2, alpha = "04"}
+evidence = ["frames/cuts/sheet-051.jpg"]
+outline_color = "FFFFFF"
+outer_outline = {width = 6, color = "000000"}
+timing_status = "frame-confirmed"
+source_style = "独立于底部口播的强调字或小旁注"
+
+[[events]]
+id = "bubble-here"
+supplemental = true
+start = 597.063
+end = 598.198
+text_ja = "ここやな‼"
+text_zh = "就是这儿！"
+font_role = "brush"
+fontsize = 80
+x = 454
+y = 472
+outline = 0
+align = 7
+color = "111111"
+max_width = 380
+backplate = {width = 380, height = 108, color = "F6F6F6", x_offset = -110}
+evidence = ["frames/cuts/sheet-053.jpg"]
+timing_status = "frame-confirmed"
+source_style = "画内平底信息框"
+
+[[events]]
+id = "bubble-many"
+supplemental = true
+start = 600.834
+end = 602.368
+text_ja = "いっぱいあるやんけ"
+text_zh = "这不一大堆嘛"
+font_role = "brush"
+fontsize = 86
+x = 539
+y = 488
+outline = 0
+align = 7
+color = "111111"
+max_width = 581
+backplate = {width = 581, height = 120, color = "F6F6F6", x_offset = -100}
+effect = "fade"
+in_ms = 75
+out_ms = 0
+evidence = ["frames/cuts/sheet-053.jpg"]
+timing_status = "frame-confirmed"
+source_style = "画内平底信息框"
+
+[[events]]
+id = "saved"
+supplemental = true
+start = 653.786
+end = 655.255
+text_ja = "タスカル～"
+text_zh = "谢啦～"
+font_role = "sans_regular"
+fontsize = 91
+x = 954
+y = 500
+align = 2
+outline = 5.8
+evidence = ["frames/cuts/sheet-058.jpg"]
+timing_status = "frame-confirmed"
+source_style = "眉前居中的片假名小字，白色笔画较细，带实黑边"
+
+[[events]]
+id = "map-chidori-bridge"
+supplemental = true
+start = 434.267
+end = 436.77
+text_ja = "千鳥橋"
+text_zh = "千鸟桥"
+font_role = "sans"
+fontsize = 48
+x = 568
+y = 183
+outline = 3
+align = 2
+color = "142C32"
+max_width = 600
+outline_color = "FFFFFF"
+evidence = ["frames/cuts/sheet-038.jpg"]
+timing_status = "frame-confirmed"
+source_style = "独立于底部口播的强调字或小旁注"
+
+[[events]]
+id = "map-wharf"
+supplemental = true
+start = 434.267
+end = 436.77
+text_ja = "市営埠頭前"
+text_zh = "市营码头前"
+font_role = "sans"
+fontsize = 48
+x = 996
+y = 380
+outline = 3
+align = 2
+color = "142C32"
+max_width = 600
+outline_color = "FFFFFF"
+evidence = ["frames/cuts/sheet-038.jpg"]
+timing_status = "frame-confirmed"
+source_style = "独立于底部口播的强调字或小旁注"
+
+[[events]]
+id = "map-park"
+supplemental = true
+start = 434.267
+end = 436.77
+text_ja = "ちどり公園"
+text_zh = "千鸟公园"
+font_role = "sans"
+fontsize = 48
+x = 745
+y = 890
+outline = 3
+align = 2
+color = "142C32"
+max_width = 600
+outline_color = "FFFFFF"
+evidence = ["frames/cuts/sheet-038.jpg"]
+timing_status = "frame-confirmed"
+source_style = "独立于底部口播的强调字或小旁注"
+
+[[events]]
+id = "want-to-go"
+supplemental = true
+start = 643.71
+end = 646.146
+text_ja = "行きたい"
+text_zh = "想去这儿"
+font_role = "brush"
+fontsize = 44
+x = 1460
+y = 548
+align = 2
+outline = 3
+evidence = ["frames/cuts/sheet-057.jpg"]
+timing_status = "frame-confirmed"
+source_style = "独立于底部口播的强调字或小旁注"
+
+[[events]]
+id = "map-resin"
+supplemental = true
+start = 434.267
+end = 436.77
+text_ja = "日本合成樹脂前"
+text_zh = "日本合成树脂前"
+font_role = "sans"
+fontsize = 48
+x = 1114
+y = 578
+align = 2
+outline = 3
+max_width = 600
+outline_color = "FFFFFF"
+color = "142C32"
+evidence = ["frames/cuts/sheet-038.jpg"]
+timing_status = "frame-confirmed"
+source_style = "独立于底部口播的强调字或小旁注"

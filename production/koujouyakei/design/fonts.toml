@@ -1,0 +1,63 @@
+[sans]
+family = "MiSans"
+file = "../../fonts/local/MiSans-Bold.ttf"
+bold = true
+
+[sans_regular]
+family = "MiSans"
+file = "../../fonts/local/MiSans-Regular.ttf"
+bold = false
+
+[ja]
+family = "Hiragino Sans"
+file = "../../fonts/local/ヒラギノ角ゴシック W6.ttc"
+bold = true
+
+[round]
+family = "Resource Han Rounded CN Heavy"
+file = "../../fonts/round/ResourceHanRoundedCN-Heavy.ttf"
+bold = false
+
+[mincho]
+family = "Source Han Serif SC Heavy"
+file = "../../fonts/mincho/SourceHanSerifSC-Heavy.otf"
+bold = false
+
+[diamond]
+family = "KoujouyakeiDiamondSC"
+file = "../../fonts/koujouyakei-diamond/KoujouyakeiDiamondSC.ttf"
+weight = 700
+bold = false
+
+[serif_regular]
+family = "Songti SC"
+file = "../../fonts/local/Songti.ttc"
+weight = 400
+bold = false
+
+[serif_bold]
+family = "Songti SC"
+file = "../../fonts/local/Songti.ttc"
+weight = 700
+bold = true
+
+[brush]
+family = "Ma Shan Zheng"
+file = "../../fonts/mashanzheng/MaShanZheng-Regular.ttf"
+bold = false
+
+[hand]
+family = "LXGW WenKai"
+file = "../../fonts/local/LXGWWenKai-Regular.ttf"
+bold = false
+
+[casual]
+family = "Yozai"
+file = "../../fonts/casual/Yozai-Regular.ttf"
+bold = false
+
+[fracture]
+family = "KoujouyakeiFractureSC"
+file = "../../fonts/koujouyakei-fracture/KoujouyakeiFractureSC.ttf"
+weight = 900
+bold = false

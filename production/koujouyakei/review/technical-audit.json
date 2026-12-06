@@ -1,0 +1,154 @@
+{
+  "event_count": 412,
+  "supplemental_count": 43,
+  "missing_glyphs": [],
+  "timing_not_frame_confirmed": [
+    {
+      "id": "beer-sigh",
+      "status": "audio-asr"
+    },
+    {
+      "id": "1-s188",
+      "status": "audio-asr"
+    },
+    {
+      "id": "1-s287b",
+      "status": "audio-asr"
+    }
+  ],
+  "missing_source_style": [],
+  "machine_specific_paths": [],
+  "missing_evidence": [],
+  "fonts": [
+    {
+      "role": "sans",
+      "family": "MiSans",
+      "file": "../../fonts/local/MiSans-Bold.ttf",
+      "face_index": 0
+    },
+    {
+      "role": "sans_regular",
+      "family": "MiSans",
+      "file": "../../fonts/local/MiSans-Regular.ttf",
+      "face_index": 0
+    },
+    {
+      "role": "ja",
+      "family": "Hiragino Sans",
+      "file": "../../fonts/local/ヒラギノ角ゴシック W6.ttc",
+      "face_index": 0
+    },
+    {
+      "role": "round",
+      "family": "Resource Han Rounded CN Heavy",
+      "file": "../../fonts/round/ResourceHanRoundedCN-Heavy.ttf",
+      "face_index": 0
+    },
+    {
+      "role": "mincho",
+      "family": "Source Han Serif SC Heavy",
+      "file": "../../fonts/mincho/SourceHanSerifSC-Heavy.otf",
+      "face_index": 0
+    },
+    {
+      "role": "diamond",
+      "family": "KoujouyakeiDiamondSC",
+      "file": "../../fonts/koujouyakei-diamond/KoujouyakeiDiamondSC.ttf",
+      "face_index": 0
+    },
+    {
+      "role": "serif_regular",
+      "family": "Songti SC",
+      "file": "../../fonts/local/Songti.ttc",
+      "face_index": 6
+    },
+    {
+      "role": "serif_bold",
+      "family": "Songti SC",
+      "file": "../../fonts/local/Songti.ttc",
+      "face_index": 1
+    },
+    {
+      "role": "brush",
+      "family": "Ma Shan Zheng",
+      "file": "../../fonts/mashanzheng/MaShanZheng-Regular.ttf",
+      "face_index": 0
+    },
+    {
+      "role": "hand",
+      "family": "LXGW WenKai",
+      "file": "../../fonts/local/LXGWWenKai-Regular.ttf",
+      "face_index": 0
+    },
+    {
+      "role": "casual",
+      "family": "Yozai",
+      "file": "../../fonts/casual/Yozai-Regular.ttf",
+      "face_index": 0
+    },
+    {
+      "role": "fracture",
+      "family": "KoujouyakeiFractureSC",
+      "file": "../../fonts/koujouyakei-fracture/KoujouyakeiFractureSC.ttf",
+      "face_index": 0
+    }
+  ],
+  "used_font_faces": [
+    {
+      "role": "ja",
+      "bold": true,
+      "face_index": 0
+    },
+    {
+      "role": "mincho",
+      "bold": false,
+      "face_index": 0
+    },
+    {
+      "role": "fracture",
+      "bold": false,
+      "face_index": 0
+    },
+    {
+      "role": "round",
+      "bold": false,
+      "face_index": 0
+    },
+    {
+      "role": "serif_bold",
+      "bold": true,
+      "face_index": 1
+    },
+    {
+      "role": "sans_regular",
+      "bold": false,
+      "face_index": 0
+    },
+    {
+      "role": "brush",
+      "bold": false,
+      "face_index": 0
+    },
+    {
+      "role": "sans",
+      "bold": true,
+      "face_index": 0
+    },
+    {
+      "role": "diamond",
+      "bold": false,
+      "face_index": 0
+    },
+    {
+      "role": "hand",
+      "bold": false,
+      "face_index": 0
+    },
+    {
+      "role": "casual",
+      "bold": false,
+      "face_index": 0
+    }
+  ],
+  "note": "Technical audit only. Full visual review and comparison clips are separately required."
+}

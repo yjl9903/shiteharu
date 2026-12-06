@@ -1,0 +1,639 @@
+created_by = "91b60e"
+start = 0
+end = 244.244
+
+[[operations]]
+op = "edit"
+segment_id = "1-s1"
+zh = "谁？"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s2"
+zh = "是谁偷的？"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s2b"
+zh = "能还给我吗？"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s3"
+zh = "“骑上偷来的摩托就跑” 好个年少轻狂"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s3b"
+zh = "还挺有感觉的 是吧"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s4"
+zh = "是挺好啊——"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s5"
+zh = "对偷车的人来说"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s6"
+zh = "汪上好～"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s7"
+zh = "雨伞老被人偷的各位——"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s7b"
+zh = "都在干嘛哈噜～"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s7c"
+zh = "大家好 我是没被偷过伞的 してはる"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s8"
+zh = "我一直用的都是透明塑料伞"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s9"
+zh = "印象里还真没被偷过"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s10"
+zh = "我这人倒是动不动就丢三落四"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s10b"
+zh = "不过东西最后多半都能找回来"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s11"
+zh = "至于被人偷 那就更少见了"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s12"
+zh = "日本的治安可真好啊～"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s13"
+zh = "我“以前”是这么想的"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s14"
+zh = "对"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s15"
+zh = "直到我的自行车被偷"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s16"
+zh = "说起我和爱车的初遇"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s16b"
+zh = "当时没钱 为了省点"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s17"
+zh = "就上 Jimoty 淘了辆自行车"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s18"
+zh = "隔壁县的"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s19"
+zh = "说好带锁带灯我才买的 到那儿一看要啥没啥 可大老远都来了 空着手回去又不甘心 最后只好举着手机照路 一路把这辆破破烂烂的折叠车骑回了家"
+skip_checks = [{code="subtitle_gap_too_short",reason="绘图与滚字逐帧切入"},{code="ja_line_hard_limit",reason="同一行字幕从右向左连续滚过画面"},{code="duration_too_long",reason="从首字进入至滚字镜头切出共10.343秒"},{code="zh_line_hard_limit",reason="与原画同场连续滚动，整行按运动速度依次进入画面"}]
+
+[[operations]]
+op = "edit"
+segment_id = "1-s22"
+zh = "这辆坑人的自行车"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s23"
+zh = "我花了一万日元买的"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s23b"
+zh = "后来一查才发现 这个价钱"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s24"
+zh = "都快够买辆新的了"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s25"
+zh = "买之前我看了眼地图"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s26"
+zh = "骑车也就四个小时的路"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s27"
+zh = "想着应该骑得回来吧"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s27b"
+zh = "哪想到一路上全是坡"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s28"
+zh = "结果骑了六个多小时才到家"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s29"
+zh = "我背着快七公斤重的包"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s29b"
+zh = "半道上还下起了雨"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s30"
+zh = "刚过县界那会儿"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s30b"
+zh = "“干脆全扔了 坐电车回家吧”"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s31"
+zh = "恶魔在我耳边念叨了不知多少回"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s31b"
+zh = "我都忍住了"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s32"
+zh = "可共过患难 感情总归会深一点"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s33"
+zh = "有这么多回忆的一辆车"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s33b"
+zh = "一觉醒来 连个影子都没了"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s34"
+zh = "只剩百元店买的那罐便携充气剂"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s35"
+zh = "孤零零地留在原地"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s36"
+zh = "好吧"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s38"
+zh = "没锁车是我不对"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s39"
+zh = "可偷车的人更不对吧"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s40"
+zh = "真那么想骑 我也不是不能跟你共用"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s41"
+zh = "咱俩轮着骑怎么样？"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s42"
+zh = "偷车的那位～"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s43"
+zh = "看到了请联系我"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s45"
+zh = "我没生气"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s46"
+zh = "我没生气哦——"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s47"
+zh = "于是"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s47b"
+zh = "阴差阳错！"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s47c"
+zh = "这次呢"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s48"
+zh = "原本想骑那辆被偷的破车去的地方"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s48b"
+zh = "我还是要去"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s49"
+zh = "走着去"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s50"
+zh = "可到了后半段 我实在放不下它"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s50b"
+zh = "最后还是租了辆自行车"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s51"
+zh = "这首安魂曲 献给它"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s52"
+zh = "谁看了能不流泪呢"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s53"
+zh = "那么请看"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s54"
+zh = "好啦"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s54b"
+zh = "我们到川崎站了"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s55"
+zh = "上来就见到一摊处理过的呕吐物"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s55b"
+zh = "真是个好兆头啊"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s56"
+zh = "都这个点了 街上人还挺多"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s57"
+zh = "那我们出发吧"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s58"
+zh = "这次要去看的是"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s58b"
+zh = "川崎的工厂夜景"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s59"
+zh = "据说是日本五大工厂夜景之一"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s59b"
+zh = "SEKAI NO OWARI 的 Fukase"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s60"
+zh = "就在这儿边骑车边写过歌"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s61"
+zh = "听说还是有名的歌迷圣地"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s62"
+zh = "当年我在电视上看到"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s62b"
+zh = "差点把含在嘴里的手指都咬断了"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s63"
+zh = "你说我当时得有多羡慕"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s64"
+zh = "但是！"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s64b"
+zh = "如今我也来到了所谓的大城市！"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s65"
+zh = "想骑车去 随时都能去！"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s66"
+zh = "随时都能来场星光游行！"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s67"
+zh = "就想着“随时都行” 一拖再拖"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s68"
+zh = "结果就成这样了"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s69"
+zh = "现在后悔也晚了"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s69b"
+zh = "换作当年的我"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s70"
+zh = "就算住在附近 肯定也不会去吧"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s71"
+zh = "我看那边街景挺好 就随便走走"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s71b"
+zh = "结果方向全反了"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s72"
+zh = "咦 是什么游戏的卡牌"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s73"
+zh = "撒了一地呢"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s74"
+zh = "看来有人决斗落败 魂断于此"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s75"
+zh = "这好像还是玩家的手套"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s76"
+zh = "这下懂了 决斗真残酷啊"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s77"
+zh = "安息吧"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s78"
+zh = "是行人通道"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s79"
+zh = "我们就走这条吧"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s80"
+zh = "毕竟我是行人"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s81"
+zh = "这两排银杏真好看"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s82"
+zh = "一路上路面都修得平平整整"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s82b"
+zh = "走着可舒服了"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s83"
+zh = "这条路看着特别“适合骑车”"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s84"
+zh = "啊 自行车"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s86"
+zh = "真是的 车放在这儿"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s86b"
+zh = "会被偷的哦"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s87"
+zh = "路边乱停的不偷 偏偷公寓里停好的车"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s89"
+zh = "难得走路过来"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s89b"
+zh = "骑车过来就做不了的事"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s90"
+zh = "总得试试吧"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s91"
+zh = "骑车做不了的事"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s92"
+zh = "没错～"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s93"
+zh = "喝酒"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s94"
+zh = "听说只驾驶自己的身体 就可以酒驾"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s95"
+zh = "太好啦！"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s96"
+zh = "干杯"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s97"
+zh = "嗯～～～"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s98"
+zh = "好冰"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s99"
+zh = "冰得要命"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s99b"
+zh = "拿都拿不住"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s100"
+zh = "啊 自行车"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s101"
+zh = "车放在这儿会被偷的哦"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s102"
+zh = "干杯"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s103"
+zh = "啊 自行车"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s104"
+zh = "车放在这儿会被偷的哦"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s106"
+zh = "干杯"

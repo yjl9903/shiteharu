@@ -1,0 +1,1031 @@
+created_by = "d92cc8"
+start = 244.244
+end = 465.632
+summary = "炎の発見から翌日への切り替わりまで、画面の字幕と切り替えに合わせる"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s107"
+start = 244.244
+end = 245.278
+ja = "!?"
+skip_checks = [{code="ja_punctuation_only_line",reason="炎に気付く瞬間の画面文字。"}, {code="ja_repeated_punctuation",reason="驚きを示す原画の二記号。"}]
+
+[[operations]]
+op = "edit"
+segment_id = "1-s108"
+start = 245.278
+end = 246.680
+ja = "火ッ"
+skip_checks = [{code="subtitle_gap_too_short",reason="!?から火ッへ直切り。"}]
+
+[[operations]]
+op = "edit"
+segment_id = "1-s109"
+start = 246.680
+end = 249.750
+ja = "なんの心構えもしていなかったのでサプライズすぎる"
+skip_checks = [{code="subtitle_gap_too_short",reason="火ッから通常字幕へ直切り。"}]
+
+[[operations]]
+op = "edit"
+segment_id = "1-s110"
+start = 249.750
+end = 252.686
+ja = "気づいたらもうだいぶ\n近くまで来ていたみたいですね"
+skip_checks = [{code="subtitle_gap_too_short",reason="原画の二行に直切り。"}]
+
+[[operations]]
+op = "edit"
+segment_id = "1-s111"
+start = 252.686
+end = 254.588
+ja = "画面では分かりづらいですが"
+skip_checks = [{code="subtitle_gap_too_short",reason="道路のショットで字幕が切り替わる。"}]
+
+[[operations]]
+op = "edit"
+segment_id = "1-s112"
+start = 254.588
+end = 257.991
+ja = "工場の煙で全体が薄い霧のようにくぐもっています"
+skip_checks = [{code="subtitle_gap_too_short",reason="煙の説明へ直切り。"}]
+
+[[operations]]
+op = "edit"
+segment_id = "1-s113"
+start = 257.991
+end = 260.994
+ja = "微かにストーブのようなこもった懐かしい匂いがして"
+skip_checks = [{code="subtitle_gap_too_short",reason="匂いの描写へ直切り。"}]
+
+[[operations]]
+op = "edit"
+segment_id = "1-s114"
+start = 260.994
+end = 263.363
+ja = "もっと化学的な匂いがすると思っていたので"
+skip_checks = [{code="subtitle_gap_too_short",reason="工場のショットで連続表示。"}]
+
+[[operations]]
+op = "edit"
+segment_id = "1-s115"
+start = 264.631
+end = 265.599
+ja = "おお～"
+skip_checks = [{code="subtitle_gap_too_short",reason="タンクに場面転換。"}]
+
+[[operations]]
+op = "edit"
+segment_id = "1-s116"
+start = 265.599
+end = 267.234
+ja = "ドデカタンクとの遭遇"
+skip_checks = [{code="subtitle_gap_too_short",reason="タンクの強調字幕に直切り。"}]
+
+[[operations]]
+op = "edit"
+segment_id = "1-s117"
+start = 267.234
+end = 269.069
+ja = "巨大でシンプルな筒と相対する"
+skip_checks = [{code="subtitle_gap_too_short",reason="筒の説明に直切り。"}]
+
+[[operations]]
+op = "edit"
+segment_id = "1-s118"
+start = 271.571
+end = 272.639
+ja = "この世は粗密！"
+skip_checks = [{code="subtitle_gap_too_short",reason="三連続の強調字幕の一枚目。"}]
+
+[[operations]]
+op = "edit"
+segment_id = "1-s119"
+start = 272.639
+end = 273.306
+ja = "緩急！"
+skip_checks = [{code="subtitle_gap_too_short",reason="三連続の強調字幕の二枚目。"}]
+
+[[operations]]
+op = "edit"
+segment_id = "1-s120"
+start = 274.474
+end = 276.376
+ja = "至るところから煙が上がっていて"
+skip_checks = [{code="subtitle_gap_too_short",reason="夜景のショットに直切り。"}]
+
+[[operations]]
+op = "edit"
+segment_id = "1-s121"
+start = 278.845
+end = 281.281
+ja = "頭の中で順位争いを始めましたね"
+skip_checks = [{code="subtitle_gap_too_short",reason="強調字幕に直切り。"}]
+
+[[operations]]
+op = "edit"
+segment_id = "1-s122"
+start = 281.281
+end = 283.717
+ja = "あるいはプロジェクト・ヘイル・メアリー"
+skip_checks = [{code="subtitle_gap_too_short",reason="作品名の字幕へ直切り。"}]
+
+[[operations]]
+op = "edit"
+segment_id = "1-s123"
+start = 283.717
+end = 285.352
+ja = "建物は軒並み巨大なのに"
+skip_checks = [{code="subtitle_gap_too_short",reason="見上げた工場のショットで字幕切り替え。"}]
+
+[[operations]]
+op = "edit"
+segment_id = "1-s124"
+start = 287.220
+end = 288.622
+ja = "鉄骨や小さいパーツで"
+skip_checks = [{code="subtitle_gap_too_short",reason="パイプに続けて鉄骨を列挙。"}]
+
+[[operations]]
+op = "edit"
+segment_id = "1-s125"
+start = 291.591
+end = 293.794
+ja = "無骨で力強い重厚感があるのに"
+skip_checks = [{code="subtitle_gap_too_short",reason="正門の絵に合わせて直切り。"}]
+
+[[operations]]
+op = "edit"
+segment_id = "1-s126"
+start = 293.794
+end = 297.564
+ja = "それは繊細に緻密に完璧に計算された合理的な形で"
+skip_checks = [{code="subtitle_gap_too_short",reason="形の説明に直切り。"}]
+
+[[operations]]
+op = "edit"
+segment_id = "1-s127"
+start = 297.564
+end = 300.100
+ja = "美しさを追求しないゆえの美しさには"
+skip_checks = [{code="subtitle_gap_too_short",reason="工場の別カットに直切り。"}]
+
+[[operations]]
+op = "edit"
+segment_id = "1-s128"
+start = 300.100
+end = 302.302
+ja = "格の違いを突きつけられます"
+skip_checks = [{code="subtitle_gap_too_short",reason="明朝の結びに直切り。"}]
+
+[[operations]]
+op = "edit"
+segment_id = "1-s129"
+start = 302.302
+end = 304.704
+ja = "この先に公園があるみたいですね"
+skip_checks = [{code="subtitle_gap_too_short",reason="公園を示す標識にカット。"}]
+
+[[operations]]
+op = "edit"
+segment_id = "1-s130"
+start = 304.704
+end = 305.939
+ja = "公園からの景色"
+skip_checks = [{code="subtitle_gap_too_short",reason="原画どおり連続表示。"}]
+
+[[operations]]
+op = "edit"
+segment_id = "1-s131"
+start = 305.939
+end = 308.141
+ja = "きっと壮観なことでしょう"
+skip_checks = [{code="subtitle_gap_too_short",reason="期待を述べる字幕に直切り。"}]
+
+[[operations]]
+op = "edit"
+segment_id = "1-s132"
+start = 308.141
+end = 308.708
+ja = "しかし"
+skip_checks = [{code="subtitle_gap_too_short",reason="立ち絵のアップで直切り。"}]
+
+[[operations]]
+op = "edit"
+segment_id = "1-s133"
+start = 311.378
+end = 312.612
+ja = "引き返します"
+skip_checks = [{code="subtitle_gap_too_short",reason="引き返すオチの大文字に直切り。"}]
+
+[[operations]]
+op = "edit"
+segment_id = "1-s134"
+start = 312.612
+end = 313.847
+ja = "みなさまお察し"
+skip_checks = [{code="subtitle_gap_too_short",reason="立ち絵の大文字を連続表示。"}]
+
+[[operations]]
+op = "edit"
+segment_id = "1-s135"
+start = 313.847
+end = 315.382
+ja = "そう、ここに来て"
+skip_checks = [{code="subtitle_gap_too_short",reason="次の発言に直切り。"}, {code="ja_common_punctuation",reason="原画の読点を保持。"}]
+
+[[operations]]
+op = "edit"
+segment_id = "1-s136"
+start = 316.616
+end = 318.118
+ja = "道中コンビニがたくさんあったので"
+skip_checks = [{code="subtitle_gap_too_short",reason="尿意の大文字から直切り。"}]
+
+[[operations]]
+op = "edit"
+segment_id = "1-s137"
+start = 319.486
+end = 321.388
+ja = "引き返す道もいちいち立ち止まって"
+skip_checks = [{code="subtitle_gap_too_short",reason="帰り道の場面に直切り。"}]
+
+[[operations]]
+op = "edit"
+segment_id = "1-s138"
+start = 323.523
+end = 327.060
+ja = "ちなみに限界と戦いながら撮った写真"
+skip_checks = [{code="subtitle_gap_too_short",reason="写真スライドの冒頭で直切り。"}]
+
+[[operations]]
+op = "merge"
+source_ids = ["1-s139", "1-s140"]
+merged_id = "1-s139"
+ja = "臨場感"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s139"
+start = 327.060
+end = 329.996
+skip_checks = [{code="subtitle_gap_too_short",reason="写真の下に臨場感の大文字が出る。"}]
+
+[[operations]]
+op = "edit"
+segment_id = "1-s141"
+start = 329.996
+end = 331.264
+ja = "間に合いましたー"
+skip_checks = [{code="subtitle_gap_too_short",reason="うずらの袋にショットが切り替わる。"}]
+
+[[operations]]
+op = "edit"
+segment_id = "1-s142"
+start = 331.264
+end = 332.566
+ja = "免罪符のうずらです"
+skip_checks = [{code="subtitle_gap_too_short",reason="同じ包装のショットで字幕直切り。"}]
+
+[[operations]]
+op = "edit"
+segment_id = "1-s143"
+start = 334.134
+end = 337.070
+ja = "一番『命』を食っている実感の湧く大きさと味"
+skip_checks = [{code="subtitle_gap_too_short",reason="命の強調を含む画面文字に直切り。"}]
+
+[[operations]]
+op = "edit"
+segment_id = "1-s144"
+start = 337.070
+end = 339.472
+ja = "プチッとするたびハッとなりますよね"
+skip_checks = [{code="subtitle_gap_too_short",reason="袋から夜景に戻るカット。"}]
+
+[[operations]]
+op = "edit"
+segment_id = "1-s145"
+start = 339.472
+end = 341.208
+ja = "別の道に行ってみましょう"
+skip_checks = [{code="subtitle_gap_too_short",reason="次の道の紹介に直切り。"}]
+
+[[operations]]
+op = "edit"
+segment_id = "1-s146"
+start = 341.208
+end = 342.776
+ja = "さっきまで2時間いましたが"
+skip_checks = [{code="subtitle_gap_too_short",reason="原画の字幕切り替え。"}]
+
+[[operations]]
+op = "edit"
+segment_id = "1-s147"
+start = 344.377
+end = 346.913
+ja = "巨大な施設を根本から見上げられます"
+skip_checks = [{code="subtitle_gap_too_short",reason="強調文字から通常字幕へ直切り。"}]
+
+[[operations]]
+op = "edit"
+segment_id = "1-s148"
+start = 346.913
+end = 349.816
+ja = "工場夜景って今まで遠景しか眺めたことなくて"
+skip_checks = [{code="subtitle_gap_too_short",reason="遠景の話に切り替わる。"}]
+
+[[operations]]
+op = "edit"
+segment_id = "1-s149"
+start = 352.052
+end = 354.487
+ja = "ド迫力でブン殴られた気分です"
+skip_checks = [{code="subtitle_gap_too_short",reason="強い印象と中央の注釈が同時に入る。"}]
+
+[[operations]]
+op = "edit"
+segment_id = "1-s150"
+start = 354.487
+end = 355.655
+ja = "仰々しい看板も"
+skip_checks = [{code="subtitle_gap_too_short",reason="施設を列挙する最初のカット。"}]
+
+[[operations]]
+op = "edit"
+segment_id = "1-s151"
+start = 357.657
+end = 359.526
+ja = "全部あまりにもカッコよくて"
+skip_checks = [{code="subtitle_gap_too_short",reason="タンクから工場全景へ直切り。"}]
+
+[[operations]]
+op = "edit"
+segment_id = "1-s152"
+start = 359.526
+end = 361.828
+ja = "でもこれを一口でかっこいいといってしまうのは"
+skip_checks = [{code="subtitle_gap_too_short",reason="工場全景の字幕直切り。"}]
+
+[[operations]]
+op = "edit"
+segment_id = "1-s153"
+start = 361.828
+end = 364.030
+ja = "なんだか浅はかな気がしてしまいます"
+skip_checks = [{code="subtitle_gap_too_short",reason="感想の後半に直切り。"}]
+
+[[operations]]
+op = "edit"
+segment_id = "1-s154"
+start = 364.030
+end = 366.333
+ja = "私たちが快適に生活をするための"
+skip_checks = [{code="subtitle_gap_too_short",reason="次の工場の見方に直切り。"}]
+
+[[operations]]
+op = "edit"
+segment_id = "1-s155"
+start = 368.702
+end = 369.970
+ja = "その塊"
+skip_checks = [{code="subtitle_gap_too_short",reason="基盤を指す短い強調字幕。"}]
+
+[[operations]]
+op = "edit"
+segment_id = "1-s156"
+start = 369.970
+end = 373.607
+ja = "生きているのではなく\n生かされていると思わされますね"
+skip_checks = [{code="subtitle_gap_too_short",reason="原画の二行に直切り。"}]
+
+[[operations]]
+op = "edit"
+segment_id = "1-s157"
+start = 373.607
+end = 376.109
+ja = "本当に全て必要なのか疑ってしまうほど"
+skip_checks = [{code="subtitle_gap_too_short",reason="配管のアップへ直切り。"}]
+
+[[operations]]
+op = "edit"
+segment_id = "1-s158"
+start = 377.444
+end = 378.678
+ja = "この配管ほとんどフェイクで"
+skip_checks = [{code="subtitle_gap_too_short",reason="配管の大文字から直切り。"}]
+
+[[operations]]
+op = "edit"
+segment_id = "1-s159"
+start = 378.678
+end = 382.249
+ja = "本体は細いパイプ一本とかだったらどうしよう"
+skip_checks = [{code="subtitle_gap_too_short",reason="手書き風の一言に直切り。"}]
+
+[[operations]]
+op = "edit"
+segment_id = "1-s160"
+start = 382.249
+end = 384.818
+ja = "さてそろそろ明るくなり始める頃です"
+skip_checks = [{code="subtitle_gap_too_short",reason="夜明け前の道にカット。"}]
+
+[[operations]]
+op = "edit"
+segment_id = "1-s161"
+start = 384.818
+end = 386.887
+ja = "工場での夜明けも捨てがたいですが"
+skip_checks = [{code="subtitle_gap_too_short",reason="夜明けの説明の直切り。"}]
+
+[[operations]]
+op = "edit"
+segment_id = "1-s162"
+start = 386.887
+end = 388.855
+ja = "少し移動していきましょう"
+skip_checks = [{code="subtitle_gap_too_short",reason="移動を促す字幕に直切り。"}]
+
+[[operations]]
+op = "edit"
+segment_id = "1-s163"
+start = 392.525
+end = 393.660
+ja = "ジャジャーン"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s164"
+start = 393.660
+end = 394.694
+ja = "到着"
+skip_checks = [{code="subtitle_gap_too_short",reason="橋の到着字幕が連続。"}]
+
+[[operations]]
+op = "edit"
+segment_id = "1-s165"
+start = 394.694
+end = 395.662
+ja = "橋の上"
+skip_checks = [{code="subtitle_gap_too_short",reason="橋を示す文字が連続。"}]
+
+[[operations]]
+op = "edit"
+segment_id = "1-s166"
+start = 395.662
+end = 398.164
+ja = "多摩川スカイブリッジ"
+skip_checks = [{code="subtitle_gap_too_short",reason="橋の名称の強調字幕。"}]
+
+[[operations]]
+op = "edit"
+segment_id = "1-s167"
+start = 398.164
+end = 400.166
+ja = "日の出の方向を間違えました"
+skip_checks = [{code="subtitle_gap_too_short",reason="立ち絵の登場と同時に直切り。"}]
+
+[[operations]]
+op = "edit"
+segment_id = "1-s168"
+start = 400.166
+end = 403.103
+ja = "わざわざ渡った横断歩道を渡り直しましょう"
+skip_checks = [{code="subtitle_gap_too_short",reason="横断歩道の話に直切り。"}]
+
+[[operations]]
+op = "edit"
+segment_id = "1-s169"
+start = 403.103
+end = 404.971
+ja = "私には関係ないマーク"
+skip_checks = [{code="subtitle_gap_too_short",reason="自転車の路面表示へのカット。"}]
+
+[[operations]]
+op = "edit"
+segment_id = "1-s170"
+start = 404.971
+end = 406.373
+ja = "端の反対側は"
+skip_checks = [{code="subtitle_gap_too_short",reason="橋の向こう側のショットに直切り。"}]
+
+[[operations]]
+op = "edit"
+segment_id = "1-s171"
+start = 408.675
+end = 410.377
+ja = "羽田空港がすぐそこなので"
+skip_checks = [{code="subtitle_gap_too_short",reason="羽田のショットに直切り。"}]
+
+[[operations]]
+op = "edit"
+segment_id = "1-s172"
+start = 412.445
+end = 414.781
+ja = "視界が広くて気持ちいいですね"
+skip_checks = [{code="subtitle_gap_too_short",reason="パノラマに直切り。"}]
+
+[[operations]]
+op = "edit"
+segment_id = "1-s173"
+start = 414.781
+end = 415.782
+ja = "さーて"
+skip_checks = [{code="subtitle_gap_too_short",reason="乾杯への導入が独立した一枚。"}]
+
+[[operations]]
+op = "edit"
+segment_id = "1-s174"
+start = 415.782
+end = 420.453
+ja = "日本の夜明けに乾杯です"
+skip_checks = [{code="subtitle_gap_too_short",reason="乾杯の字幕を飲み終えるまで維持する原画。"}]
+
+[[operations]]
+op = "edit"
+segment_id = "1-s175"
+start = 420.453
+end = 422.289
+ja = "袖がびしょびしょ"
+skip_checks = [{code="subtitle_gap_too_short",reason="濡れた袖のオチへ直切り。"}]
+
+[[operations]]
+op = "edit"
+segment_id = "1-s176"
+start = 422.289
+end = 424.324
+ja = "手すりが少し汚い"
+skip_checks = [{code="subtitle_gap_too_short",reason="手すりの大文字へ直切り。"}]
+
+[[operations]]
+op = "edit"
+segment_id = "1-s177"
+start = 424.324
+end = 427.060
+ja = "運がいいとここから富士山も見えるみたいです"
+skip_checks = [{code="subtitle_gap_too_short",reason="富士山の遠景に直切り。"}]
+
+[[operations]]
+op = "edit"
+segment_id = "1-s178"
+start = 427.060
+end = 429.629
+ja = "大吉なので当たり前ですね"
+skip_checks = [{code="subtitle_gap_too_short",reason="富士山の拡大に合わせる。"}]
+
+[[operations]]
+op = "edit"
+segment_id = "1-s179"
+start = 429.629
+end = 430.964
+ja = "もうすっかり朝"
+skip_checks = [{code="subtitle_gap_too_short",reason="明るくなった街へ直切り。"}]
+
+[[operations]]
+op = "edit"
+segment_id = "1-s180"
+start = 430.964
+end = 432.732
+ja = "ずいぶん明るくなりましたね"
+skip_checks = [{code="subtitle_gap_too_short",reason="朝の描写を続ける画面字幕。"}]
+
+[[operations]]
+op = "edit"
+segment_id = "1-s181"
+start = 432.732
+end = 434.267
+ja = "ちなみに今回行った場所って"
+skip_checks = [{code="subtitle_gap_too_short",reason="行動範囲の話に直切り。"}]
+
+[[operations]]
+op = "edit"
+segment_id = "1-s182"
+start = 435.435
+end = 436.770
+ja = "どうやら良さげスポット"
+skip_checks = [{code="subtitle_gap_too_short",reason="拡大地図の字幕直切り。"}]
+
+[[operations]]
+op = "edit"
+segment_id = "1-s183"
+start = 438.605
+end = 440.373
+ja = "何時間もいたのにはしゃぎすぎて"
+skip_checks = [{code="subtitle_gap_too_short",reason="全図を残したまま切り替わる。"}]
+
+[[operations]]
+op = "edit"
+segment_id = "1-s184"
+start = 440.373
+end = 442.842
+ja = "全然時間が足りない散歩でしたね"
+skip_checks = [{code="subtitle_gap_too_short",reason="地図が消える瞬間に切り替わる。"}]
+
+[[operations]]
+op = "edit"
+segment_id = "1-s185"
+start = 442.842
+end = 444.344
+ja = "悔しいところです"
+skip_checks = [{code="subtitle_gap_too_short",reason="散歩の感想の結び。"}]
+
+[[operations]]
+op = "edit"
+segment_id = "1-s186"
+start = 449.015
+end = 451.151
+ja = "川崎駅に帰ってきました"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s187"
+start = 451.151
+end = 453.253
+ja = "やっぱり〆はラーメン"
+skip_checks = [{code="subtitle_gap_too_short",reason="一蘭に向かうカットで直切り。"}]
+
+[[operations]]
+op = "edit"
+segment_id = "1-s188"
+start = 453.35
+end = 453.79
+ja = "一蘭"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s189"
+start = 454.287
+end = 455.855
+ja = "完まくです"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s190"
+start = 455.855
+end = 456.356
+ja = "やー"
+skip_checks = [{code="subtitle_gap_too_short",reason="駅前へ戻るカット。"}]
+
+[[operations]]
+op = "edit"
+segment_id = "1-s191"
+start = 458.525
+end = 461.828
+ja = "次は自転車で\nもっと周辺もくるくる回りたいです"
+skip_checks = [{code="subtitle_gap_too_short",reason="原画の二行に直切り。"}]
+
+[[operations]]
+op = "edit"
+segment_id = "1-s192"
+start = 461.828
+end = 463.196
+ja = "あ、自転車"
+skip_checks = [{code="subtitle_gap_too_short",reason="自転車の発見に直切り。"}, {code="ja_common_punctuation",reason="原画の気づきの読点。"}]
+
+[[operations]]
+op = "edit"
+segment_id = "1-s193"
+start = 463.196
+end = 465.031
+ja = "こんなところに置いてたら盗まれ"
+skip_checks = [{code="subtitle_gap_too_short",reason="途切れる自転車の台詞の開始。"}]
+
+[[operations]]
+op = "insert"
+segment_id = "1-s114b"
+start = 263.363
+end = 264.631
+speaker = "speaker_0"
+ja = "かなり意外"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s114b"
+skip_checks = [{code="subtitle_gap_too_short",reason="匂いへの感想は独立して直切り。"}]
+
+[[operations]]
+op = "insert"
+segment_id = "1-s117b"
+start = 269.069
+end = 271.571
+speaker = "speaker_0"
+ja = "細々と組まれたパーツの美しさ"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s117b"
+skip_checks = [{code="subtitle_gap_too_short",reason="パーツの強調へ直切り。"}]
+
+[[operations]]
+op = "insert"
+segment_id = "1-s119b"
+start = 273.306
+end = 274.474
+speaker = "speaker_0"
+ja = "対比！"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s119b"
+skip_checks = [{code="subtitle_gap_too_short",reason="強調三連の最後の一枚。"}]
+
+[[operations]]
+op = "insert"
+segment_id = "1-s120b"
+start = 276.376
+end = 278.845
+speaker = "speaker_0"
+ja = "えんとつ町と戦争映画と怪獣映画が"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s120b"
+skip_checks = [{code="subtitle_gap_too_short",reason="連想を列挙する画面文字。"}]
+
+[[operations]]
+op = "insert"
+segment_id = "1-s123b"
+start = 285.352
+end = 287.220
+speaker = "speaker_0"
+ja = "それを成しているのは細いパイプや"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s123b"
+skip_checks = [{code="subtitle_gap_too_short",reason="建物の細部の説明に直切り。"}]
+
+[[operations]]
+op = "insert"
+segment_id = "1-s124b"
+start = 288.622
+end = 291.591
+speaker = "speaker_0"
+ja = "それぞれが光を受けて形を浮かび上がらせています"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s124b"
+skip_checks = [{code="subtitle_gap_too_short",reason="光が当たるパーツの描写に直切り。"}]
+
+[[operations]]
+op = "insert"
+segment_id = "1-s132b"
+start = 308.708
+end = 309.242
+speaker = "speaker_0"
+ja = "なんと"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s132b"
+skip_checks = [{code="subtitle_gap_too_short",reason="切れ目なく畳み掛ける筆文字。"}]
+
+[[operations]]
+op = "insert"
+segment_id = "1-s132c"
+start = 309.242
+end = 310.177
+speaker = "speaker_0"
+ja = "今回に限り！"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s132c"
+skip_checks = [{code="subtitle_gap_too_short",reason="筆文字を一言ずつ切り替える。"}]
+
+[[operations]]
+op = "insert"
+segment_id = "1-s132d"
+start = 310.177
+end = 311.378
+speaker = "speaker_0"
+ja = "大サービスで！"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s132d"
+skip_checks = [{code="subtitle_gap_too_short",reason="サービスの文字が前の札と直結。"}]
+
+[[operations]]
+op = "insert"
+segment_id = "1-s135b"
+start = 315.382
+end = 316.616
+speaker = "speaker_0"
+ja = "尿意"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s135b"
+skip_checks = [{code="subtitle_gap_too_short",reason="尿意のオチは大文字で直切り。"}]
+
+[[operations]]
+op = "insert"
+segment_id = "1-s136b"
+start = 318.118
+end = 319.486
+speaker = "speaker_0"
+ja = "油断していました"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s136b"
+skip_checks = [{code="subtitle_gap_too_short",reason="同じ説明が二枚に分かれる。"}]
+
+[[operations]]
+op = "insert"
+segment_id = "1-s137b"
+start = 321.388
+end = 322.556
+speaker = "speaker_0"
+ja = "写真を撮っていたため"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s137b"
+skip_checks = [{code="subtitle_gap_too_short",reason="写真の説明が連続表示。"}]
+
+[[operations]]
+op = "insert"
+segment_id = "1-s137c"
+start = 322.556
+end = 323.523
+speaker = "speaker_0"
+ja = "限界"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s137c"
+skip_checks = [{code="subtitle_gap_too_short",reason="限界は単独の大文字。"}]
+
+[[operations]]
+op = "insert"
+segment_id = "1-s142b"
+start = 332.566
+end = 334.134
+speaker = "speaker_0"
+ja = "うずらって卵の中でちょうど"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s142b"
+skip_checks = [{code="subtitle_gap_too_short",reason="うずらの感想への切り替え。"}]
+
+[[operations]]
+op = "insert"
+segment_id = "1-s146b"
+start = 342.776
+end = 344.377
+speaker = "speaker_0"
+ja = "こっちが本番っぽい"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s146b"
+skip_checks = [{code="subtitle_gap_too_short",reason="本番の強調文字に直切り。"}]
+
+[[operations]]
+op = "insert"
+segment_id = "1-s148b"
+start = 349.816
+end = 352.052
+speaker = "speaker_0"
+ja = "今回もそこまで近づけないと思っていたので"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s148b"
+skip_checks = [{code="subtitle_gap_too_short",reason="今回の予想を述べる字幕。"}]
+
+[[operations]]
+op = "insert"
+segment_id = "1-s150b"
+start = 355.655
+end = 356.823
+speaker = "speaker_0"
+ja = "おびただしいパイプも"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s150b"
+skip_checks = [{code="subtitle_gap_too_short",reason="パイプにショットが切り替わる。"}]
+
+[[operations]]
+op = "insert"
+segment_id = "1-s150c"
+start = 356.823
+end = 357.657
+speaker = "speaker_0"
+ja = "巨大なタンクも"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s150c"
+skip_checks = [{code="subtitle_gap_too_short",reason="タンクにショットが切り替わる。"}]
+
+[[operations]]
+op = "insert"
+segment_id = "1-s154b"
+start = 366.333
+end = 368.702
+speaker = "speaker_0"
+ja = "巨大で繊細な人間の基盤"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s154b"
+skip_checks = [{code="subtitle_gap_too_short",reason="重い明朝文字に直切り。"}]
+
+[[operations]]
+op = "insert"
+segment_id = "1-s157b"
+start = 376.109
+end = 377.444
+speaker = "speaker_0"
+ja = "密集した配管"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s157b"
+skip_checks = [{code="subtitle_gap_too_short",reason="配管の大文字へ直切り。"}]
+
+[[operations]]
+op = "insert"
+segment_id = "1-s170b"
+start = 406.373
+end = 408.675
+speaker = "speaker_0"
+ja = "もうかなり夜が終わりかけていますね"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s170b"
+skip_checks = [{code="subtitle_gap_too_short",reason="橋の反対側の空について続ける。"}]
+
+[[operations]]
+op = "insert"
+segment_id = "1-s171b"
+start = 410.377
+end = 412.445
+speaker = "speaker_0"
+ja = "飛行機が行ったり来たりしています"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s171b"
+skip_checks = [{code="subtitle_gap_too_short",reason="飛行機の字幕に直切り。"}]
+
+[[operations]]
+op = "insert"
+segment_id = "1-s181b"
+start = 434.267
+end = 435.435
+speaker = "speaker_0"
+ja = "ここだけなんですけど"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s181b"
+skip_checks = [{code="subtitle_gap_too_short",reason="拡大地図が出る瞬間に切り替え。"}]
+
+[[operations]]
+op = "insert"
+segment_id = "1-s182b"
+start = 436.770
+end = 438.605
+speaker = "speaker_0"
+ja = "これだけあるらしい"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s182b"
+skip_checks = [{code="subtitle_gap_too_short",reason="地図全体を見せるオチに同期。"}]
+
+[[operations]]
+op = "insert"
+segment_id = "1-s190b"
+start = 456.356
+end = 458.525
+speaker = "speaker_0"
+ja = "かなりスターライトパレードでしたね"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s190b"
+skip_checks = [{code="subtitle_gap_too_short",reason="感嘆の後の大文字に直切り。"}]
+
+[[operations]]
+op = "insert"
+segment_id = "1-s193b"
+start = 465.031
+end = 465.632
+speaker = "speaker_0"
+ja = "ということで"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s193b"
+skip_checks = [{code="subtitle_gap_too_short",reason="自転車の台詞を切って翌日へつなぐ。"}]

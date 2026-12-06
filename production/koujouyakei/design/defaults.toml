@@ -1,0 +1,16 @@
+width = 1920
+height = 1080
+
+[default]
+font_role = "round"
+fontsize = 98
+x = 960
+y = 958
+align = 2
+outline = 4
+shadow = 0
+color = "FFFFFF"
+outline_color = "000000"
+effect = "none"
+max_width = 1760
+source_style = "下方白字黑边圆体"

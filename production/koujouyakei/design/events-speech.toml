@@ -1,0 +1,2932 @@
+[[events]]
+id = "1-s1"
+font_role = "mincho"
+fontsize = 240
+y = 845
+outline = 10.3
+soft_shadow = {spread = 28, blur = 29, x = 0, y = 2, alpha = "04"}
+source_style = "粗明朝体强调字"
+max_width = 464
+timing_status = "frame-confirmed"
+evidence = ["frames/cuts/sheet-000.jpg"]
+
+[[events]]
+id = "1-s2"
+font_role = "fracture"
+fontsize = 210
+y = 816
+outline = 7.5
+soft_shadow = {spread = 18, blur = 20, x = 0, y = 2, alpha = "0C"}
+source_style = "大字、破损笔画、黑色外缘"
+max_width = 1140
+timing_status = "frame-confirmed"
+evidence = ["frames/cuts/sheet-000.jpg"]
+
+[[events]]
+id = "1-s2b"
+font_role = "mincho"
+fontsize = 185
+y = 772
+outline = 7.9
+soft_shadow = {spread = 22, blur = 22, x = 0, y = 2, alpha = "04"}
+source_style = "粗明朝体强调字"
+max_width = 1290
+timing_status = "frame-confirmed"
+evidence = ["frames/cuts/sheet-000.jpg"]
+
+[[events]]
+id = "1-s3"
+font_role = "mincho"
+fontsize = 106
+scale_x = 108
+scale_y = 112
+y = 917
+outline = 5.7
+source_style = "直立菱形收笔装饰字"
+max_width = 2061
+timing_status = "frame-confirmed"
+evidence = ["frames/cuts/sheet-000.jpg"]
+
+[[events]]
+id = "1-s3b"
+y = 938
+timing_status = "frame-confirmed"
+evidence = ["frames/cuts/sheet-000.jpg"]
+
+[[events]]
+id = "1-s4"
+font_role = "mincho"
+fontsize = 205
+y = 839
+outline = 8.8
+soft_shadow = {spread = 24, blur = 25, x = 0, y = 2, alpha = "04"}
+source_style = "粗明朝体强调字"
+max_width = 1350
+timing_status = "frame-confirmed"
+evidence = ["frames/cuts/sheet-000.jpg"]
+
+[[events]]
+id = "1-s5"
+font_role = "fracture"
+fontsize = 255
+y = 685
+outline = 9.2
+soft_shadow = {spread = 22, blur = 25, x = 0, y = 2, alpha = "0C"}
+source_style = "大字、破损笔画、黑色外缘"
+max_width = 1740
+timing_status = "frame-confirmed"
+evidence = ["frames/cuts/sheet-000.jpg", "frames/cuts/sheet-001.jpg"]
+
+[[events]]
+id = "1-s6"
+y = 938
+timing_status = "frame-confirmed"
+evidence = ["frames/cuts/sheet-001.jpg"]
+
+[[events]]
+id = "1-s7"
+font_role = "mincho"
+fontsize = 126
+y = 882
+outline = 5.4
+soft_shadow = {spread = 15, blur = 16, x = 0, y = 2, alpha = "04"}
+source_style = "粗明朝体强调字"
+max_width = 1386
+timing_status = "frame-confirmed"
+evidence = ["frames/cuts/sheet-001.jpg"]
+
+[[events]]
+id = "1-s7b"
+y = 938
+timing_status = "frame-confirmed"
+evidence = ["frames/cuts/sheet-001.jpg"]
+
+[[events]]
+id = "1-s7c"
+y = 938
+timing_status = "frame-confirmed"
+evidence = ["frames/cuts/sheet-001.jpg"]
+
+[[events]]
+id = "1-s8"
+y = 938
+timing_status = "frame-confirmed"
+evidence = ["frames/cuts/sheet-001.jpg", "frames/cuts/sheet-002.jpg"]
+
+[[events]]
+id = "1-s9"
+y = 938
+timing_status = "frame-confirmed"
+evidence = ["frames/cuts/sheet-002.jpg"]
+
+[[events]]
+id = "1-s10"
+y = 938
+timing_status = "frame-confirmed"
+evidence = ["frames/cuts/sheet-002.jpg"]
+
+[[events]]
+id = "1-s10b"
+y = 938
+timing_status = "frame-confirmed"
+evidence = ["frames/cuts/sheet-002.jpg"]
+
+[[events]]
+id = "1-s11"
+y = 861
+source_style = "下方双行白字黑边圆体"
+timing_status = "frame-confirmed"
+evidence = ["frames/cuts/sheet-002.jpg"]
+
+[[events]]
+id = "1-s12"
+y = 938
+timing_status = "frame-confirmed"
+evidence = ["frames/cuts/sheet-002.jpg"]
+
+[[events]]
+id = "1-s13"
+font_role = "mincho"
+fontsize = 196
+y = 836
+outline = 8.5
+soft_shadow = {spread = 22, blur = 23, x = 0, y = 2, alpha = "04"}
+source_style = "粗明朝体强调字"
+max_width = 2180
+timing_status = "frame-confirmed"
+evidence = ["frames/cuts/sheet-002.jpg", "frames/cuts/sheet-003.jpg"]
+
+[[events]]
+id = "1-s14"
+y = 938
+timing_status = "frame-confirmed"
+evidence = ["frames/cuts/sheet-003.jpg"]
+
+[[events]]
+id = "1-s15"
+font_role = "mincho"
+fontsize = 223
+y = 740
+outline = 9.6
+soft_shadow = {spread = 26, blur = 26, x = 0, y = 2, alpha = "04"}
+source_style = "粗明朝体强调字"
+max_width = 2232
+timing_status = "frame-confirmed"
+evidence = ["frames/cuts/sheet-003.jpg"]
+
+[[events]]
+id = "1-s16"
+y = 938
+timing_status = "frame-confirmed"
+evidence = ["frames/cuts/sheet-003.jpg"]
+
+[[events]]
+id = "1-s16b"
+y = 938
+timing_status = "frame-confirmed"
+evidence = ["frames/cuts/sheet-003.jpg"]
+
+[[events]]
+id = "1-s17"
+font_role = "mincho"
+fontsize = 163
+y = 805
+outline = 7.0
+soft_shadow = {spread = 20, blur = 21, x = 0, y = 2, alpha = "04"}
+source_style = "粗明朝体强调字"
+max_width = 2894
+timing_status = "frame-confirmed"
+evidence = ["frames/cuts/sheet-003.jpg"]
+
+[[events]]
+id = "1-s18"
+font_role = "mincho"
+fontsize = 244
+y = 763
+outline = 10.4
+soft_shadow = {spread = 28, blur = 29, x = 0, y = 2, alpha = "04"}
+source_style = "粗明朝体强调字"
+max_width = 1120
+timing_status = "frame-confirmed"
+evidence = ["frames/cuts/sheet-003.jpg", "frames/cuts/sheet-004.jpg"]
+
+[[events]]
+id = "1-s19"
+font_role = "mincho"
+fontsize = 252
+scale_x = 98.07
+x = 1847
+y = 597
+align = 7
+max_width = 30000
+allow_offscreen = true
+outline = 8
+soft_shadow = {spread = 25, blur = 27, x = 0, y = 2, alpha = "04"}
+effect = "slide"
+slide_keyframes = [{ms = 0, x = 1847, alpha = 0}, {ms = 10343, x = -17682, alpha = 0}]
+source_style = "明朝体单行从右向左滚动"
+timing_status = "frame-confirmed"
+evidence = ["frames/cuts/sheet-004.jpg"]
+
+[[events]]
+id = "1-s22"
+font_role = "fracture"
+text_runs = [{length = 5}, {length = 1, spacing = -27}, {length = 2}]
+fontsize = 158
+y = 823
+outline = 5.7
+soft_shadow = {spread = 14, blur = 15, x = 0, y = 2, alpha = "0C"}
+source_style = "大字、破损笔画、黑色外缘"
+max_width = 1400
+timing_status = "frame-confirmed"
+evidence = ["frames/cuts/sheet-004.jpg"]
+
+[[events]]
+id = "1-s23"
+y = 938
+timing_status = "frame-confirmed"
+evidence = ["frames/cuts/sheet-004.jpg"]
+
+[[events]]
+id = "1-s23b"
+y = 938
+timing_status = "frame-confirmed"
+evidence = ["frames/cuts/sheet-004.jpg"]
+
+[[events]]
+id = "1-s24"
+y = 938
+timing_status = "frame-confirmed"
+evidence = ["frames/cuts/sheet-004.jpg"]
+
+[[events]]
+id = "1-s25"
+y = 938
+timing_status = "frame-confirmed"
+evidence = ["frames/cuts/sheet-004.jpg", "frames/cuts/sheet-005.jpg"]
+
+[[events]]
+id = "1-s26"
+y = 938
+timing_status = "frame-confirmed"
+evidence = ["frames/cuts/sheet-005.jpg"]
+
+[[events]]
+id = "1-s27"
+y = 938
+timing_status = "frame-confirmed"
+evidence = ["frames/cuts/sheet-005.jpg"]
+
+[[events]]
+id = "1-s27b"
+font_role = "mincho"
+fontsize = 126
+y = 886
+outline = 5.4
+soft_shadow = {spread = 15, blur = 15, x = 0, y = 2, alpha = "04"}
+source_style = "粗明朝体强调字"
+max_width = 1215
+timing_status = "frame-confirmed"
+evidence = ["frames/cuts/sheet-005.jpg"]
+
+[[events]]
+id = "1-s28"
+font_role = "fracture"
+fontsize = 230
+y = 798
+outline = 8.3
+soft_shadow = {spread = 20, blur = 22, x = 0, y = 2, alpha = "0C"}
+source_style = "大字、破损笔画、黑色外缘"
+max_width = 1748
+timing_status = "frame-confirmed"
+evidence = ["frames/cuts/sheet-005.jpg"]
+
+[[events]]
+id = "1-s29"
+y = 938
+timing_status = "frame-confirmed"
+evidence = ["frames/cuts/sheet-005.jpg"]
+
+[[events]]
+id = "1-s29b"
+y = 938
+timing_status = "frame-confirmed"
+evidence = ["frames/cuts/sheet-005.jpg", "frames/cuts/sheet-006.jpg"]
+
+[[events]]
+id = "1-s30"
+y = 938
+timing_status = "frame-confirmed"
+evidence = ["frames/cuts/sheet-006.jpg"]
+
+[[events]]
+id = "1-s30b"
+font_role = "mincho"
+fontsize = 94
+scale_x = 108
+scale_y = 112
+y = 939
+outline = 5.5
+source_style = "直立明朝装饰字，笔端呈菱形，白字带实黑边"
+max_width = 1422
+timing_status = "frame-confirmed"
+evidence = ["frames/cuts/sheet-006.jpg"]
+
+[[events]]
+id = "1-s31"
+y = 938
+timing_status = "frame-confirmed"
+evidence = ["frames/cuts/sheet-006.jpg"]
+
+[[events]]
+id = "1-s31b"
+font_role = "brush"
+fontsize = 173
+y = 898
+outline = 6.2
+soft_shadow = {spread = 15, blur = 17, x = 0, y = 2, alpha = "0C"}
+source_style = "手写笔形强调字"
+max_width = 930
+timing_status = "frame-confirmed"
+evidence = ["frames/cuts/sheet-006.jpg"]
+
+[[events]]
+id = "1-s32"
+y = 938
+timing_status = "frame-confirmed"
+evidence = ["frames/cuts/sheet-006.jpg"]
+
+[[events]]
+id = "1-s33"
+y = 938
+timing_status = "frame-confirmed"
+evidence = ["frames/cuts/sheet-006.jpg", "frames/cuts/sheet-007.jpg"]
+
+[[events]]
+id = "1-s33b"
+font_role = "mincho"
+fontsize = 136
+y = 903
+outline = 5.8
+soft_shadow = {spread = 16, blur = 16, x = 0, y = 2, alpha = "04"}
+source_style = "粗明朝体强调字"
+max_width = 1632
+timing_status = "frame-confirmed"
+evidence = ["frames/cuts/sheet-007.jpg"]
+
+[[events]]
+id = "1-s34"
+y = 863
+source_style = "下方双行白字黑边圆体"
+timing_status = "frame-confirmed"
+evidence = ["frames/cuts/sheet-007.jpg"]
+
+[[events]]
+id = "1-s35"
+y = 938
+timing_status = "frame-confirmed"
+evidence = ["frames/cuts/sheet-007.jpg"]
+
+[[events]]
+id = "1-s36"
+y = 938
+timing_status = "frame-confirmed"
+evidence = ["frames/cuts/sheet-007.jpg"]
+
+[[events]]
+id = "1-s38"
+font_role = "mincho"
+fontsize = 112
+y = 924
+outline = 4.8
+soft_shadow = {spread = 13, blur = 13, x = 0, y = 2, alpha = "04"}
+source_style = "粗明朝体强调字"
+max_width = 784
+timing_status = "frame-confirmed"
+evidence = ["frames/cuts/sheet-007.jpg"]
+
+[[events]]
+id = "1-s39"
+font_role = "mincho"
+fontsize = 176
+y = 838
+outline = 7.6
+soft_shadow = {spread = 21, blur = 21, x = 0, y = 2, alpha = "04"}
+source_style = "粗明朝体强调字"
+max_width = 1755
+timing_status = "frame-confirmed"
+evidence = ["frames/cuts/sheet-007.jpg", "frames/cuts/sheet-008.jpg"]
+
+[[events]]
+id = "1-s40"
+y = 938
+timing_status = "frame-confirmed"
+evidence = ["frames/cuts/sheet-008.jpg"]
+
+[[events]]
+id = "1-s41"
+y = 938
+timing_status = "frame-confirmed"
+evidence = ["frames/cuts/sheet-008.jpg"]
+
+[[events]]
+id = "1-s42"
+y = 938
+timing_status = "frame-confirmed"
+evidence = ["frames/cuts/sheet-008.jpg"]
+
+[[events]]
+id = "1-s43"
+font_role = "mincho"
+fontsize = 164
+y = 874
+outline = 7.1
+soft_shadow = {spread = 19, blur = 19, x = 0, y = 2, alpha = "04"}
+source_style = "粗明朝体强调字"
+max_width = 1246
+timing_status = "frame-confirmed"
+evidence = ["frames/cuts/sheet-008.jpg"]
+
+[[events]]
+id = "1-s45"
+y = 938
+timing_status = "frame-confirmed"
+evidence = ["frames/cuts/sheet-008.jpg"]
+
+[[events]]
+id = "1-s46"
+font_role = "mincho"
+fontsize = 183
+y = 692
+outline = 6.6
+soft_shadow = {spread = 16, blur = 17, x = 0, y = 2, alpha = "0C"}
+source_style = "粗明朝体强调字"
+max_width = 1540
+timing_status = "frame-confirmed"
+evidence = ["frames/cuts/sheet-008.jpg", "frames/cuts/sheet-009.jpg"]
+
+[[events]]
+id = "1-s47"
+y = 950
+timing_status = "frame-confirmed"
+evidence = ["frames/cuts/sheet-009.jpg"]
+
+[[events]]
+id = "1-s47b"
+font_role = "mincho"
+fontsize = 165
+y = 826
+outline = 7.1
+soft_shadow = {spread = 20, blur = 21, x = 0, y = 2, alpha = "04"}
+source_style = "粗明朝体强调字"
+max_width = 895
+timing_status = "frame-confirmed"
+evidence = ["frames/cuts/sheet-009.jpg"]
+
+[[events]]
+id = "1-s47c"
+y = 950
+timing_status = "frame-confirmed"
+evidence = ["frames/cuts/sheet-009.jpg"]
+
+[[events]]
+id = "1-s48"
+font_role = "mincho"
+fontsize = 103
+scale_x = 108
+scale_y = 112
+y = 934
+outline = 5.6
+source_style = "直立菱形收笔装饰字"
+max_width = 1669
+timing_status = "frame-confirmed"
+evidence = ["frames/cuts/sheet-009.jpg"]
+
+[[events]]
+id = "1-s48b"
+y = 938
+timing_status = "frame-confirmed"
+evidence = ["frames/cuts/sheet-009.jpg"]
+
+[[events]]
+id = "1-s49"
+font_role = "mincho"
+fontsize = 209
+y = 832
+outline = 9.0
+soft_shadow = {spread = 25, blur = 25, x = 0, y = 2, alpha = "04"}
+source_style = "粗明朝体强调字"
+max_width = 690
+timing_status = "frame-confirmed"
+evidence = ["frames/cuts/sheet-009.jpg", "frames/cuts/sheet-010.jpg"]
+
+[[events]]
+id = "1-s50"
+y = 938
+timing_status = "frame-confirmed"
+evidence = ["frames/cuts/sheet-010.jpg"]
+
+[[events]]
+id = "1-s50b"
+font_role = "mincho"
+fontsize = 116
+y = 886
+outline = 5.0
+soft_shadow = {spread = 13, blur = 14, x = 0, y = 2, alpha = "04"}
+source_style = "粗明朝体强调字"
+max_width = 1400
+timing_status = "frame-confirmed"
+evidence = ["frames/cuts/sheet-010.jpg"]
+
+[[events]]
+id = "1-s51"
+font_role = "sans_regular"
+fontsize = 113
+y = 923
+outline = 3.6
+source_style = "细黑体强调字"
+max_width = 1017
+timing_status = "frame-confirmed"
+evidence = ["frames/cuts/sheet-010.jpg"]
+
+[[events]]
+id = "1-s52"
+font_role = "sans_regular"
+fontsize = 88
+y = 956
+outline = 3.6
+source_style = "细黑体强调字"
+max_width = 704
+timing_status = "frame-confirmed"
+evidence = ["frames/cuts/sheet-010.jpg"]
+
+[[events]]
+id = "1-s53"
+y = 950
+timing_status = "frame-confirmed"
+evidence = ["frames/cuts/sheet-010.jpg"]
+
+[[events]]
+id = "1-s54"
+y = 950
+timing_status = "frame-confirmed"
+evidence = ["frames/cuts/sheet-011.jpg"]
+
+[[events]]
+id = "1-s54b"
+y = 950
+timing_status = "frame-confirmed"
+evidence = ["frames/cuts/sheet-011.jpg"]
+
+[[events]]
+id = "1-s55"
+font_role = "mincho"
+fontsize = 141
+y = 894
+outline = 6.1
+soft_shadow = {spread = 16, blur = 17, x = 0, y = 2, alpha = "04"}
+source_style = "粗明朝体强调字"
+max_width = 1974
+timing_status = "frame-confirmed"
+evidence = ["frames/cuts/sheet-011.jpg"]
+
+[[events]]
+id = "1-s55b"
+y = 950
+timing_status = "frame-confirmed"
+evidence = ["frames/cuts/sheet-011.jpg"]
+
+[[events]]
+id = "1-s56"
+y = 950
+timing_status = "frame-confirmed"
+evidence = ["frames/cuts/sheet-011.jpg"]
+
+[[events]]
+id = "1-s57"
+y = 950
+timing_status = "frame-confirmed"
+evidence = ["frames/cuts/sheet-011.jpg", "frames/cuts/sheet-012.jpg"]
+
+[[events]]
+id = "1-s58"
+font_role = "round"
+fontsize = 140
+y = 912
+outline = 3.6
+timing_status = "frame-confirmed"
+evidence = ["frames/cuts/sheet-012.jpg"]
+
+[[events]]
+id = "1-s58b"
+font_role = "mincho"
+fontsize = 158
+y = 873
+outline = 5.7
+soft_shadow = {spread = 14, blur = 16, x = 0, y = 2, alpha = "0C"}
+source_style = "粗明朝体强调字"
+max_width = 1106
+timing_status = "frame-confirmed"
+evidence = ["frames/cuts/sheet-012.jpg"]
+
+[[events]]
+id = "1-s59"
+y = 950
+timing_status = "frame-confirmed"
+evidence = ["frames/cuts/sheet-012.jpg"]
+
+[[events]]
+id = "1-s59b"
+y = 950
+timing_status = "frame-confirmed"
+evidence = ["frames/cuts/sheet-012.jpg"]
+
+[[events]]
+id = "1-s60"
+y = 950
+timing_status = "frame-confirmed"
+evidence = ["frames/cuts/sheet-012.jpg"]
+
+[[events]]
+id = "1-s61"
+y = 950
+timing_status = "frame-confirmed"
+evidence = ["frames/cuts/sheet-012.jpg", "frames/cuts/sheet-013.jpg"]
+
+[[events]]
+id = "1-s62"
+y = 950
+timing_status = "frame-confirmed"
+evidence = ["frames/cuts/sheet-013.jpg"]
+
+[[events]]
+id = "1-s62b"
+font_role = "brush"
+fontsize = 108
+y = 937
+outline = 3.6
+source_style = "手写笔形强调字"
+max_width = 1512
+timing_status = "frame-confirmed"
+evidence = ["frames/cuts/sheet-013.jpg"]
+
+[[events]]
+id = "1-s63"
+font_role = "mincho"
+fontsize = 142
+y = 896
+outline = 5.1
+soft_shadow = {spread = 12, blur = 14, x = 0, y = 2, alpha = "0C"}
+source_style = "粗明朝体强调字"
+max_width = 1420
+timing_status = "frame-confirmed"
+evidence = ["frames/cuts/sheet-013.jpg"]
+
+[[events]]
+id = "1-s64"
+y = 950
+timing_status = "frame-confirmed"
+evidence = ["frames/cuts/sheet-013.jpg"]
+
+[[events]]
+id = "1-s64b"
+font_role = "round"
+fontsize = 103
+y = 931
+outline = 3.6
+timing_status = "frame-confirmed"
+evidence = ["frames/cuts/sheet-013.jpg"]
+
+[[events]]
+id = "1-s65"
+y = 950
+timing_status = "frame-confirmed"
+evidence = ["frames/cuts/sheet-013.jpg", "frames/cuts/sheet-014.jpg"]
+
+[[events]]
+id = "1-s66"
+y = 938
+source_only = true
+source_style = "保留原画英文字样"
+timing_status = "frame-confirmed"
+evidence = ["frames/cuts/sheet-014.jpg"]
+
+[[events]]
+id = "1-s67"
+y = 950
+timing_status = "frame-confirmed"
+evidence = ["frames/cuts/sheet-014.jpg"]
+
+[[events]]
+id = "1-s68"
+font_role = "mincho"
+fontsize = 155
+y = 871
+outline = 5.6
+soft_shadow = {spread = 13, blur = 16, x = 0, y = 2, alpha = "0C"}
+source_style = "粗明朝体强调字"
+max_width = 1085
+timing_status = "frame-confirmed"
+evidence = ["frames/cuts/sheet-014.jpg"]
+
+[[events]]
+id = "1-s69"
+y = 950
+timing_status = "frame-confirmed"
+evidence = ["frames/cuts/sheet-014.jpg"]
+
+[[events]]
+id = "1-s69b"
+y = 950
+timing_status = "frame-confirmed"
+evidence = ["frames/cuts/sheet-014.jpg"]
+
+[[events]]
+id = "1-s70"
+y = 875
+source_style = "下方双行白字黑边圆体"
+timing_status = "frame-confirmed"
+evidence = ["frames/cuts/sheet-014.jpg", "frames/cuts/sheet-015.jpg"]
+
+[[events]]
+id = "1-s71"
+y = 950
+timing_status = "frame-confirmed"
+evidence = ["frames/cuts/sheet-015.jpg"]
+
+[[events]]
+id = "1-s71b"
+font_role = "mincho"
+fontsize = 149
+y = 875
+outline = 5.4
+soft_shadow = {spread = 13, blur = 15, x = 0, y = 2, alpha = "0C"}
+source_style = "粗明朝体强调字"
+max_width = 745
+timing_status = "frame-confirmed"
+evidence = ["frames/cuts/sheet-015.jpg"]
+
+[[events]]
+id = "1-s72"
+y = 950
+timing_status = "frame-confirmed"
+evidence = ["frames/cuts/sheet-015.jpg"]
+
+[[events]]
+id = "1-s73"
+y = 950
+timing_status = "frame-confirmed"
+evidence = ["frames/cuts/sheet-015.jpg"]
+
+[[events]]
+id = "1-s74"
+font_role = "mincho"
+fontsize = 135
+y = 890
+outline = 4.9
+soft_shadow = {spread = 12, blur = 14, x = 0, y = 2, alpha = "0C"}
+source_style = "粗明朝体强调字"
+max_width = 1755
+timing_status = "frame-confirmed"
+evidence = ["frames/cuts/sheet-015.jpg"]
+
+[[events]]
+id = "1-s75"
+font_role = "mincho"
+fontsize = 128
+y = 897
+outline = 5.5
+soft_shadow = {spread = 15, blur = 15, x = 0, y = 2, alpha = "04"}
+source_style = "粗明朝体强调字"
+max_width = 1280
+timing_status = "frame-confirmed"
+evidence = ["frames/cuts/sheet-015.jpg", "frames/cuts/sheet-016.jpg"]
+
+[[events]]
+id = "1-s76"
+y = 950
+timing_status = "frame-confirmed"
+evidence = ["frames/cuts/sheet-016.jpg"]
+
+[[events]]
+id = "1-s77"
+y = 950
+timing_status = "frame-confirmed"
+evidence = ["frames/cuts/sheet-016.jpg"]
+
+[[events]]
+id = "1-s78"
+y = 950
+timing_status = "frame-confirmed"
+evidence = ["frames/cuts/sheet-016.jpg"]
+
+[[events]]
+id = "1-s79"
+y = 950
+timing_status = "frame-confirmed"
+evidence = ["frames/cuts/sheet-016.jpg"]
+
+[[events]]
+id = "1-s80"
+font_role = "mincho"
+fontsize = 209
+y = 833
+outline = 7.5
+soft_shadow = {spread = 18, blur = 20, x = 0, y = 2, alpha = "0C"}
+source_style = "粗明朝体强调字"
+max_width = 1254
+timing_status = "frame-confirmed"
+evidence = ["frames/cuts/sheet-016.jpg"]
+
+[[events]]
+id = "1-s81"
+y = 950
+timing_status = "frame-confirmed"
+evidence = ["frames/cuts/sheet-016.jpg", "frames/cuts/sheet-017.jpg"]
+
+[[events]]
+id = "1-s82"
+y = 950
+timing_status = "frame-confirmed"
+evidence = ["frames/cuts/sheet-017.jpg"]
+
+[[events]]
+id = "1-s82b"
+y = 950
+timing_status = "frame-confirmed"
+evidence = ["frames/cuts/sheet-017.jpg"]
+
+[[events]]
+id = "1-s83"
+font_role = "mincho"
+fontsize = 118
+y = 862
+outline = 4.3
+soft_shadow = {spread = 10, blur = 12, x = 0, y = 2, alpha = "0C"}
+source_style = "粗明朝体强调字"
+max_width = 2002
+timing_status = "frame-confirmed"
+evidence = ["frames/cuts/sheet-017.jpg"]
+
+[[events]]
+id = "1-s84"
+y = 950
+timing_status = "frame-confirmed"
+evidence = ["frames/cuts/sheet-017.jpg"]
+
+[[events]]
+id = "1-s86"
+timing_status = "frame-confirmed"
+evidence = ["frames/cuts/sheet-017.jpg"]
+
+[[events]]
+id = "1-s86b"
+font_role = "mincho"
+fontsize = 224
+y = 839
+outline = 8.1
+soft_shadow = {spread = 19, blur = 22, x = 0, y = 2, alpha = "0C"}
+source_style = "粗明朝体强调字"
+max_width = 1120
+timing_status = "frame-confirmed"
+evidence = ["frames/cuts/sheet-017.jpg", "frames/cuts/sheet-018.jpg"]
+
+[[events]]
+id = "1-s87"
+timing_status = "frame-confirmed"
+evidence = ["frames/cuts/sheet-018.jpg"]
+
+[[events]]
+id = "1-s89"
+timing_status = "frame-confirmed"
+evidence = ["frames/cuts/sheet-018.jpg"]
+
+[[events]]
+id = "1-s89b"
+font_role = "mincho"
+fontsize = 103
+scale_x = 108
+scale_y = 112
+y = 930
+outline = 5.5
+source_style = "直立菱形收笔装饰字"
+max_width = 1112
+timing_status = "frame-confirmed"
+evidence = ["frames/cuts/sheet-018.jpg"]
+
+[[events]]
+id = "1-s90"
+timing_status = "frame-confirmed"
+evidence = ["frames/cuts/sheet-018.jpg"]
+
+[[events]]
+id = "1-s91"
+timing_status = "frame-confirmed"
+evidence = ["frames/cuts/sheet-018.jpg", "frames/cuts/sheet-019.jpg"]
+
+[[events]]
+id = "1-s92"
+timing_status = "frame-confirmed"
+evidence = ["frames/cuts/sheet-019.jpg"]
+
+[[events]]
+id = "1-s93"
+font_role = "mincho"
+fontsize = 224
+y = 835
+outline = 8.1
+soft_shadow = {spread = 19, blur = 22, x = 0, y = 2, alpha = "0C"}
+source_style = "粗明朝体强调字"
+max_width = 448
+timing_status = "frame-confirmed"
+evidence = ["frames/cuts/sheet-019.jpg"]
+
+[[events]]
+id = "1-s94"
+font_role = "round"
+fontsize = 108
+y = 931
+outline = 3.6
+timing_status = "frame-confirmed"
+evidence = ["frames/cuts/sheet-019.jpg"]
+
+[[events]]
+id = "1-s95"
+timing_status = "frame-confirmed"
+evidence = ["frames/cuts/sheet-019.jpg"]
+
+[[events]]
+id = "1-s96"
+timing_status = "frame-confirmed"
+evidence = ["frames/cuts/sheet-019.jpg"]
+
+[[events]]
+id = "1-s97"
+timing_status = "frame-confirmed"
+evidence = ["frames/cuts/sheet-020.jpg"]
+
+[[events]]
+id = "1-s98"
+font_role = "mincho"
+fontsize = 270
+y = 736
+outline = 9.7
+soft_shadow = {spread = 23, blur = 26, x = 0, y = 2, alpha = "0C"}
+source_style = "粗明朝体强调字"
+max_width = 600
+timing_status = "frame-confirmed"
+evidence = ["frames/cuts/sheet-020.jpg"]
+
+[[events]]
+id = "1-s99"
+timing_status = "frame-confirmed"
+evidence = ["frames/cuts/sheet-020.jpg"]
+
+[[events]]
+id = "1-s99b"
+timing_status = "frame-confirmed"
+evidence = ["frames/cuts/sheet-020.jpg"]
+
+[[events]]
+id = "1-s100"
+timing_status = "frame-confirmed"
+evidence = ["frames/cuts/sheet-020.jpg"]
+
+[[events]]
+id = "1-s101"
+timing_status = "frame-confirmed"
+evidence = ["frames/cuts/sheet-020.jpg", "frames/cuts/sheet-021.jpg"]
+
+[[events]]
+id = "1-s102"
+font_role = "mincho"
+fontsize = 220
+y = 832
+outline = 7.9
+soft_shadow = {spread = 19, blur = 21, x = 0, y = 2, alpha = "0C"}
+source_style = "粗明朝体强调字"
+max_width = 440
+timing_status = "frame-confirmed"
+evidence = ["frames/cuts/sheet-021.jpg"]
+
+[[events]]
+id = "1-s103"
+timing_status = "frame-confirmed"
+evidence = ["frames/cuts/sheet-021.jpg"]
+
+[[events]]
+id = "1-s104"
+font_role = "mincho"
+fontsize = 145
+y = 887
+outline = 5.2
+soft_shadow = {spread = 13, blur = 14, x = 0, y = 2, alpha = "0C"}
+source_style = "粗明朝体强调字"
+max_width = 1450
+timing_status = "frame-confirmed"
+evidence = ["frames/cuts/sheet-021.jpg"]
+
+[[events]]
+id = "1-s106"
+font_role = "round"
+fontsize = 82
+y = 598
+outline = 4
+soft_shadow = {spread = 4, blur = 8, x = 0, y = 2, alpha = "4A"}
+source_style = "粗明朝体强调字"
+timing_status = "frame-confirmed"
+evidence = ["frames/cuts/sheet-021.jpg"]
+
+[[events]]
+id = "1-s107"
+y = 938
+source_only = true
+source_style = "保留原画反应标点 !?"
+timing_status = "frame-confirmed"
+evidence = ["frames/cuts/sheet-021.jpg"]
+
+[[events]]
+id = "1-s108"
+font_role = "mincho"
+fontsize = 193
+y = 832
+outline = 8.3
+soft_shadow = {spread = 24, blur = 25, x = 0, y = 2, alpha = "04"}
+source_style = "粗明朝体强调字"
+max_width = 386
+timing_status = "frame-confirmed"
+evidence = ["frames/cuts/sheet-021.jpg", "frames/cuts/sheet-022.jpg"]
+
+[[events]]
+id = "1-s109"
+timing_status = "frame-confirmed"
+evidence = ["frames/cuts/sheet-022.jpg"]
+
+[[events]]
+id = "1-s110"
+y = 873
+source_style = "下方双行白字黑边圆体"
+timing_status = "frame-confirmed"
+evidence = ["frames/cuts/sheet-022.jpg"]
+
+[[events]]
+id = "1-s111"
+timing_status = "frame-confirmed"
+evidence = ["frames/cuts/sheet-022.jpg"]
+
+[[events]]
+id = "1-s112"
+timing_status = "frame-confirmed"
+evidence = ["frames/cuts/sheet-022.jpg"]
+
+[[events]]
+id = "1-s113"
+timing_status = "frame-confirmed"
+evidence = ["frames/cuts/sheet-022.jpg"]
+
+[[events]]
+id = "1-s114"
+timing_status = "frame-confirmed"
+evidence = ["frames/cuts/sheet-022.jpg", "frames/cuts/sheet-023.jpg"]
+
+[[events]]
+id = "1-s114b"
+timing_status = "frame-confirmed"
+evidence = ["frames/cuts/sheet-023.jpg"]
+
+[[events]]
+id = "1-s115"
+timing_status = "frame-confirmed"
+evidence = ["frames/cuts/sheet-023.jpg"]
+
+[[events]]
+id = "1-s116"
+font_role = "mincho"
+fontsize = 138
+y = 892
+outline = 5
+soft_shadow = {spread = 12, blur = 14, x = 0, y = 2, alpha = "0C"}
+source_style = "粗明朝体强调字"
+max_width = 828
+timing_status = "frame-confirmed"
+evidence = ["frames/cuts/sheet-023.jpg"]
+
+[[events]]
+id = "1-s117"
+timing_status = "frame-confirmed"
+evidence = ["frames/cuts/sheet-023.jpg"]
+
+[[events]]
+id = "1-s117b"
+font_role = "mincho"
+fontsize = 122
+scale_x = 108
+scale_y = 112
+y = 915
+outline = 4.2
+source_style = "直立菱形收笔装饰字"
+max_width = 1713
+timing_status = "frame-confirmed"
+evidence = ["frames/cuts/sheet-023.jpg"]
+
+[[events]]
+id = "1-s118"
+font_role = "mincho"
+fontsize = 121
+y = 889
+outline = 5.2
+soft_shadow = {spread = 15, blur = 16, x = 0, y = 2, alpha = "04"}
+source_style = "粗明朝体强调字"
+max_width = 968
+timing_status = "frame-confirmed"
+evidence = ["frames/cuts/sheet-023.jpg", "frames/cuts/sheet-024.jpg"]
+
+[[events]]
+id = "1-s119"
+font_role = "mincho"
+fontsize = 180
+y = 862
+outline = 7.7
+soft_shadow = {spread = 22, blur = 23, x = 0, y = 2, alpha = "04"}
+source_style = "粗明朝体强调字"
+max_width = 900
+timing_status = "frame-confirmed"
+evidence = ["frames/cuts/sheet-024.jpg"]
+
+[[events]]
+id = "1-s119b"
+font_role = "mincho"
+fontsize = 214
+y = 812
+outline = 9.2
+soft_shadow = {spread = 26, blur = 28, x = 0, y = 2, alpha = "04"}
+source_style = "粗明朝体强调字"
+max_width = 856
+timing_status = "frame-confirmed"
+evidence = ["frames/cuts/sheet-024.jpg"]
+
+[[events]]
+id = "1-s120"
+timing_status = "frame-confirmed"
+evidence = ["frames/cuts/sheet-024.jpg"]
+
+[[events]]
+id = "1-s120b"
+font_role = "round"
+fontsize = 105
+y = 939
+outline = 3.6
+timing_status = "frame-confirmed"
+evidence = ["frames/cuts/sheet-024.jpg"]
+
+[[events]]
+id = "1-s121"
+font_role = "mincho"
+fontsize = 123
+y = 917
+outline = 4.4
+soft_shadow = {spread = 11, blur = 12, x = 0, y = 2, alpha = "0C"}
+source_style = "粗明朝体强调字"
+max_width = 1599
+timing_status = "frame-confirmed"
+evidence = ["frames/cuts/sheet-024.jpg"]
+
+[[events]]
+id = "1-s122"
+timing_status = "frame-confirmed"
+evidence = ["frames/cuts/sheet-024.jpg", "frames/cuts/sheet-025.jpg"]
+
+[[events]]
+id = "1-s123"
+timing_status = "frame-confirmed"
+evidence = ["frames/cuts/sheet-025.jpg"]
+
+[[events]]
+id = "1-s123b"
+timing_status = "frame-confirmed"
+evidence = ["frames/cuts/sheet-025.jpg"]
+
+[[events]]
+id = "1-s124"
+timing_status = "frame-confirmed"
+evidence = ["frames/cuts/sheet-025.jpg"]
+
+[[events]]
+id = "1-s124b"
+timing_status = "frame-confirmed"
+evidence = ["frames/cuts/sheet-025.jpg"]
+
+[[events]]
+id = "1-s125"
+timing_status = "frame-confirmed"
+evidence = ["frames/cuts/sheet-025.jpg"]
+
+[[events]]
+id = "1-s126"
+timing_status = "frame-confirmed"
+evidence = ["frames/cuts/sheet-025.jpg", "frames/cuts/sheet-026.jpg"]
+
+[[events]]
+id = "1-s127"
+timing_status = "frame-confirmed"
+evidence = ["frames/cuts/sheet-026.jpg"]
+
+[[events]]
+id = "1-s128"
+font_role = "mincho"
+fontsize = 129
+y = 906
+outline = 4.6
+soft_shadow = {spread = 11, blur = 13, x = 0, y = 2, alpha = "0C"}
+source_style = "粗明朝体强调字"
+max_width = 1419
+timing_status = "frame-confirmed"
+evidence = ["frames/cuts/sheet-026.jpg"]
+
+[[events]]
+id = "1-s129"
+timing_status = "frame-confirmed"
+evidence = ["frames/cuts/sheet-026.jpg"]
+
+[[events]]
+id = "1-s130"
+timing_status = "frame-confirmed"
+evidence = ["frames/cuts/sheet-026.jpg"]
+
+[[events]]
+id = "1-s131"
+font_role = "sans_regular"
+fontsize = 128
+y = 899
+outline = 3.6
+source_style = "细黑体强调字"
+max_width = 768
+timing_status = "frame-confirmed"
+evidence = ["frames/cuts/sheet-026.jpg"]
+
+[[events]]
+id = "1-s132"
+timing_status = "frame-confirmed"
+evidence = ["frames/cuts/sheet-026.jpg", "frames/cuts/sheet-027.jpg"]
+
+[[events]]
+id = "1-s132b"
+font_role = "brush"
+fontsize = 120
+y = 914
+outline = 3.6
+source_style = "手写笔形强调字"
+max_width = 600
+timing_status = "frame-confirmed"
+evidence = ["frames/cuts/sheet-027.jpg"]
+
+[[events]]
+id = "1-s132c"
+font_role = "brush"
+fontsize = 182
+y = 875
+outline = 6.6
+soft_shadow = {spread = 16, blur = 18, x = 0, y = 2, alpha = "0C"}
+source_style = "手写笔形强调字"
+max_width = 910
+timing_status = "frame-confirmed"
+evidence = ["frames/cuts/sheet-027.jpg"]
+
+[[events]]
+id = "1-s132d"
+font_role = "round"
+fontsize = 202
+y = 829
+outline = 7.3
+soft_shadow = {spread = 17, blur = 20, x = 0, y = 2, alpha = "0C"}
+timing_status = "frame-confirmed"
+evidence = ["frames/cuts/sheet-027.jpg"]
+
+[[events]]
+id = "1-s133"
+font_role = "mincho"
+fontsize = 198
+y = 831
+outline = 7.1
+soft_shadow = {spread = 17, blur = 20, x = 0, y = 2, alpha = "0C"}
+source_style = "粗明朝体强调字"
+max_width = 1188
+timing_status = "frame-confirmed"
+evidence = ["frames/cuts/sheet-027.jpg"]
+
+[[events]]
+id = "1-s134"
+font_role = "mincho"
+fontsize = 158
+y = 870
+outline = 5.7
+soft_shadow = {spread = 14, blur = 16, x = 0, y = 2, alpha = "0C"}
+source_style = "粗明朝体强调字"
+max_width = 1106
+timing_status = "frame-confirmed"
+evidence = ["frames/cuts/sheet-027.jpg"]
+
+[[events]]
+id = "1-s135"
+timing_status = "frame-confirmed"
+evidence = ["frames/cuts/sheet-027.jpg", "frames/cuts/sheet-028.jpg"]
+
+[[events]]
+id = "1-s135b"
+font_role = "fracture"
+fontsize = 252
+y = 732
+outline = 9.1
+soft_shadow = {spread = 22, blur = 24, x = 0, y = 2, alpha = "0C"}
+source_style = "大字、破损笔画、黑色外缘"
+max_width = 560
+timing_status = "frame-confirmed"
+evidence = ["frames/cuts/sheet-028.jpg"]
+
+[[events]]
+id = "1-s136"
+timing_status = "frame-confirmed"
+evidence = ["frames/cuts/sheet-028.jpg"]
+
+[[events]]
+id = "1-s136b"
+timing_status = "frame-confirmed"
+evidence = ["frames/cuts/sheet-028.jpg"]
+
+[[events]]
+id = "1-s137"
+timing_status = "frame-confirmed"
+evidence = ["frames/cuts/sheet-028.jpg"]
+
+[[events]]
+id = "1-s137b"
+timing_status = "frame-confirmed"
+evidence = ["frames/cuts/sheet-028.jpg"]
+
+[[events]]
+id = "1-s137c"
+font_role = "mincho"
+fontsize = 271
+y = 694
+outline = 9.8
+soft_shadow = {spread = 24, blur = 27, x = 0, y = 2, alpha = "0C"}
+source_style = "粗明朝体强调字"
+max_width = 1152
+timing_status = "frame-confirmed"
+evidence = ["frames/cuts/sheet-028.jpg", "frames/cuts/sheet-029.jpg"]
+
+[[events]]
+id = "1-s138"
+timing_status = "frame-confirmed"
+evidence = ["frames/cuts/sheet-029.jpg"]
+
+[[events]]
+id = "1-s139"
+font_role = "mincho"
+fontsize = 202
+y = 830
+outline = 7.3
+soft_shadow = {spread = 18, blur = 20, x = 0, y = 2, alpha = "0C"}
+source_style = "粗明朝体强调字"
+max_width = 1010
+timing_status = "frame-confirmed"
+evidence = ["frames/cuts/sheet-029.jpg"]
+
+[[events]]
+id = "1-s141"
+timing_status = "frame-confirmed"
+evidence = ["frames/cuts/sheet-029.jpg"]
+
+[[events]]
+id = "1-s142"
+timing_status = "frame-confirmed"
+evidence = ["frames/cuts/sheet-029.jpg"]
+
+[[events]]
+id = "1-s142b"
+timing_status = "frame-confirmed"
+evidence = ["frames/cuts/sheet-029.jpg"]
+
+[[events]]
+id = "1-s143"
+font_role = "round"
+fontsize = 103
+y = 929
+outline = 3.6
+timing_status = "frame-confirmed"
+evidence = ["frames/cuts/sheet-029.jpg", "frames/cuts/sheet-030.jpg"]
+
+[[events]]
+id = "1-s144"
+timing_status = "frame-confirmed"
+evidence = ["frames/cuts/sheet-030.jpg"]
+
+[[events]]
+id = "1-s145"
+timing_status = "frame-confirmed"
+evidence = ["frames/cuts/sheet-030.jpg"]
+
+[[events]]
+id = "1-s146"
+timing_status = "frame-confirmed"
+evidence = ["frames/cuts/sheet-030.jpg"]
+
+[[events]]
+id = "1-s146b"
+font_role = "fracture"
+fontsize = 165
+y = 871
+outline = 5.9
+soft_shadow = {spread = 14, blur = 16, x = 0, y = 2, alpha = "0C"}
+source_style = "大字、破损笔画、黑色外缘"
+max_width = 1485
+timing_status = "frame-confirmed"
+evidence = ["frames/cuts/sheet-030.jpg"]
+
+[[events]]
+id = "1-s147"
+timing_status = "frame-confirmed"
+evidence = ["frames/cuts/sheet-030.jpg"]
+
+[[events]]
+id = "1-s148"
+timing_status = "frame-confirmed"
+evidence = ["frames/cuts/sheet-030.jpg", "frames/cuts/sheet-031.jpg"]
+
+[[events]]
+id = "1-s148b"
+timing_status = "frame-confirmed"
+evidence = ["frames/cuts/sheet-031.jpg"]
+
+[[events]]
+id = "1-s149"
+timing_status = "frame-confirmed"
+evidence = ["frames/cuts/sheet-031.jpg"]
+
+[[events]]
+id = "1-s150"
+timing_status = "frame-confirmed"
+evidence = ["frames/cuts/sheet-031.jpg"]
+
+[[events]]
+id = "1-s150b"
+timing_status = "frame-confirmed"
+evidence = ["frames/cuts/sheet-031.jpg"]
+
+[[events]]
+id = "1-s150c"
+timing_status = "frame-confirmed"
+evidence = ["frames/cuts/sheet-031.jpg"]
+
+[[events]]
+id = "1-s151"
+timing_status = "frame-confirmed"
+evidence = ["frames/cuts/sheet-031.jpg", "frames/cuts/sheet-032.jpg"]
+
+[[events]]
+id = "1-s152"
+timing_status = "frame-confirmed"
+evidence = ["frames/cuts/sheet-032.jpg"]
+
+[[events]]
+id = "1-s153"
+timing_status = "frame-confirmed"
+evidence = ["frames/cuts/sheet-032.jpg"]
+
+[[events]]
+id = "1-s154"
+timing_status = "frame-confirmed"
+evidence = ["frames/cuts/sheet-032.jpg"]
+
+[[events]]
+id = "1-s154b"
+font_role = "mincho"
+fontsize = 122
+y = 908
+outline = 4.4
+soft_shadow = {spread = 11, blur = 12, x = 0, y = 2, alpha = "0C"}
+source_style = "粗明朝体强调字"
+max_width = 1708
+timing_status = "frame-confirmed"
+evidence = ["frames/cuts/sheet-032.jpg"]
+
+[[events]]
+id = "1-s155"
+font_role = "mincho"
+fontsize = 141
+y = 894
+outline = 5.1
+soft_shadow = {spread = 12, blur = 14, x = 0, y = 2, alpha = "0C"}
+source_style = "粗明朝体强调字"
+max_width = 846
+timing_status = "frame-confirmed"
+evidence = ["frames/cuts/sheet-032.jpg"]
+
+[[events]]
+id = "1-s156"
+y = 843
+font_role = "mincho"
+fontsize = 96
+outline = 3.6
+soft_shadow = {spread = 8, blur = 9, x = 0, y = 2, alpha = "0C"}
+source_style = "上下两行明朝字"
+max_width = 864
+timing_status = "frame-confirmed"
+evidence = ["frames/cuts/sheet-032.jpg", "frames/cuts/sheet-033.jpg"]
+
+[[events]]
+id = "1-s157"
+font_role = "round"
+fontsize = 137
+y = 905
+outline = 3.6
+timing_status = "frame-confirmed"
+evidence = ["frames/cuts/sheet-033.jpg"]
+
+[[events]]
+id = "1-s157b"
+font_role = "mincho"
+fontsize = 210
+y = 833
+outline = 7.6
+soft_shadow = {spread = 18, blur = 21, x = 0, y = 2, alpha = "0C"}
+source_style = "粗明朝体强调字"
+max_width = 1470
+timing_status = "frame-confirmed"
+evidence = ["frames/cuts/sheet-033.jpg"]
+
+[[events]]
+id = "1-s158"
+timing_status = "frame-confirmed"
+evidence = ["frames/cuts/sheet-033.jpg"]
+
+[[events]]
+id = "1-s159"
+font_role = "brush"
+fontsize = 105
+y = 945
+outline = 3.6
+source_style = "手写笔形强调字"
+max_width = 1575
+timing_status = "frame-confirmed"
+evidence = ["frames/cuts/sheet-033.jpg"]
+
+[[events]]
+id = "1-s160"
+y = 942
+timing_status = "frame-confirmed"
+evidence = ["frames/cuts/sheet-033.jpg", "frames/cuts/sheet-034.jpg"]
+
+[[events]]
+id = "1-s161"
+y = 942
+timing_status = "frame-confirmed"
+evidence = ["frames/cuts/sheet-034.jpg"]
+
+[[events]]
+id = "1-s162"
+y = 942
+timing_status = "frame-confirmed"
+evidence = ["frames/cuts/sheet-034.jpg"]
+
+[[events]]
+id = "1-s163"
+y = 942
+timing_status = "frame-confirmed"
+evidence = ["frames/cuts/sheet-034.jpg"]
+
+[[events]]
+id = "1-s164"
+y = 942
+timing_status = "frame-confirmed"
+evidence = ["frames/cuts/sheet-034.jpg"]
+
+[[events]]
+id = "1-s165"
+y = 942
+timing_status = "frame-confirmed"
+evidence = ["frames/cuts/sheet-034.jpg", "frames/cuts/sheet-035.jpg"]
+
+[[events]]
+id = "1-s166"
+font_role = "mincho"
+fontsize = 137
+scale_x = 108
+scale_y = 112
+y = 890
+outline = 4.3
+soft_shadow = {spread = 12, blur = 14, x = 0, y = 2, alpha = "16"}
+source_style = "直立菱形收笔装饰字"
+max_width = 888
+timing_status = "frame-confirmed"
+evidence = ["frames/cuts/sheet-035.jpg"]
+
+[[events]]
+id = "1-s167"
+font_role = "mincho"
+fontsize = 136
+y = 892
+outline = 4.9
+soft_shadow = {spread = 12, blur = 14, x = 0, y = 2, alpha = "0C"}
+source_style = "粗明朝体强调字"
+max_width = 1360
+timing_status = "frame-confirmed"
+evidence = ["frames/cuts/sheet-035.jpg"]
+
+[[events]]
+id = "1-s168"
+timing_status = "frame-confirmed"
+evidence = ["frames/cuts/sheet-035.jpg"]
+
+[[events]]
+id = "1-s169"
+font_role = "mincho"
+fontsize = 148
+y = 897
+outline = 5.3
+soft_shadow = {spread = 13, blur = 14, x = 0, y = 2, alpha = "0C"}
+source_style = "粗明朝体强调字"
+max_width = 1332
+timing_status = "frame-confirmed"
+evidence = ["frames/cuts/sheet-035.jpg"]
+
+[[events]]
+id = "1-s170"
+y = 942
+timing_status = "frame-confirmed"
+evidence = ["frames/cuts/sheet-035.jpg"]
+
+[[events]]
+id = "1-s170b"
+y = 942
+timing_status = "frame-confirmed"
+evidence = ["frames/cuts/sheet-035.jpg", "frames/cuts/sheet-036.jpg"]
+
+[[events]]
+id = "1-s171"
+timing_status = "frame-confirmed"
+evidence = ["frames/cuts/sheet-036.jpg"]
+
+[[events]]
+id = "1-s171b"
+timing_status = "frame-confirmed"
+evidence = ["frames/cuts/sheet-036.jpg"]
+
+[[events]]
+id = "1-s172"
+timing_status = "frame-confirmed"
+evidence = ["frames/cuts/sheet-036.jpg"]
+
+[[events]]
+id = "1-s173"
+timing_status = "frame-confirmed"
+evidence = ["frames/cuts/sheet-036.jpg"]
+
+[[events]]
+id = "1-s174"
+timing_status = "frame-confirmed"
+evidence = ["frames/cuts/sheet-036.jpg", "frames/cuts/sheet-037.jpg"]
+
+[[events]]
+id = "1-s175"
+font_role = "mincho"
+fontsize = 186
+y = 830
+outline = 8
+soft_shadow = {spread = 23, blur = 24, x = 0, y = 2, alpha = "04"}
+source_style = "粗明朝体强调字"
+max_width = 930
+timing_status = "frame-confirmed"
+evidence = ["frames/cuts/sheet-037.jpg"]
+
+[[events]]
+id = "1-s176"
+font_role = "mincho"
+fontsize = 216
+y = 803
+outline = 9.3
+soft_shadow = {spread = 27, blur = 28, x = 0, y = 2, alpha = "04"}
+source_style = "粗明朝体强调字"
+max_width = 1080
+timing_status = "frame-confirmed"
+evidence = ["frames/cuts/sheet-037.jpg"]
+
+[[events]]
+id = "1-s177"
+timing_status = "frame-confirmed"
+evidence = ["frames/cuts/sheet-037.jpg"]
+
+[[events]]
+id = "1-s178"
+font_role = "mincho"
+fontsize = 136
+scale_x = 108
+scale_y = 112
+y = 900
+outline = 5.9
+soft_shadow = {spread = 4, blur = 8, x = 0, y = 2, alpha = "4A"}
+source_style = "直立菱形收笔装饰字"
+max_width = 1616
+timing_status = "frame-confirmed"
+evidence = ["frames/cuts/sheet-037.jpg"]
+
+[[events]]
+id = "1-s179"
+timing_status = "frame-confirmed"
+evidence = ["frames/cuts/sheet-037.jpg", "frames/cuts/sheet-038.jpg"]
+
+[[events]]
+id = "1-s180"
+timing_status = "frame-confirmed"
+evidence = ["frames/cuts/sheet-038.jpg"]
+
+[[events]]
+id = "1-s181"
+timing_status = "frame-confirmed"
+evidence = ["frames/cuts/sheet-038.jpg"]
+
+[[events]]
+id = "1-s181b"
+x = 1172
+y = 953
+align = 2
+fontsize = 78
+timing_status = "frame-confirmed"
+evidence = ["frames/cuts/sheet-038.jpg"]
+
+[[events]]
+id = "1-s182"
+x = 1172
+y = 953
+align = 2
+fontsize = 78
+timing_status = "frame-confirmed"
+evidence = ["frames/cuts/sheet-038.jpg"]
+
+[[events]]
+id = "1-s182b"
+font_role = "mincho"
+fontsize = 160
+y = 869
+outline = 6.9
+soft_shadow = {spread = 20, blur = 21, x = 0, y = 2, alpha = "04"}
+source_style = "粗明朝体强调字"
+max_width = 960
+timing_status = "frame-confirmed"
+evidence = ["frames/cuts/sheet-038.jpg"]
+
+[[events]]
+id = "1-s183"
+y = 938
+timing_status = "frame-confirmed"
+evidence = ["frames/cuts/sheet-038.jpg", "frames/cuts/sheet-039.jpg"]
+
+[[events]]
+id = "1-s184"
+timing_status = "frame-confirmed"
+evidence = ["frames/cuts/sheet-039.jpg"]
+
+[[events]]
+id = "1-s185"
+timing_status = "frame-confirmed"
+evidence = ["frames/cuts/sheet-039.jpg"]
+
+[[events]]
+id = "1-s186"
+timing_status = "frame-confirmed"
+evidence = ["frames/cuts/sheet-039.jpg"]
+
+[[events]]
+id = "1-s187"
+font_role = "brush"
+fontsize = 194
+y = 875
+outline = 7
+soft_shadow = {spread = 17, blur = 19, x = 0, y = 2, alpha = "0C"}
+source_style = "手写笔形强调字"
+max_width = 1749
+timing_status = "frame-confirmed"
+evidence = ["frames/cuts/sheet-039.jpg"]
+
+[[events]]
+id = "1-s188"
+y = 938
+timing_status = "audio-asr"
+source_style = "无底字口播，按原声 ASR 词时定位"
+evidence = ["frames/cuts/sheet-040.jpg"]
+
+[[events]]
+id = "1-s189"
+timing_status = "frame-confirmed"
+evidence = ["frames/cuts/sheet-040.jpg"]
+
+[[events]]
+id = "1-s190"
+timing_status = "frame-confirmed"
+evidence = ["frames/cuts/sheet-040.jpg"]
+
+[[events]]
+id = "1-s190b"
+font_role = "mincho"
+fontsize = 104
+scale_x = 108
+scale_y = 112
+y = 920
+outline = 3.8
+source_style = "直立菱形收笔装饰字"
+max_width = 2583
+timing_status = "frame-confirmed"
+evidence = ["frames/cuts/sheet-040.jpg"]
+
+[[events]]
+id = "1-s191"
+y = 883
+source_style = "下方双行白字黑边圆体"
+timing_status = "frame-confirmed"
+evidence = ["frames/cuts/sheet-040.jpg", "frames/cuts/sheet-041.jpg"]
+
+[[events]]
+id = "1-s192"
+timing_status = "frame-confirmed"
+evidence = ["frames/cuts/sheet-041.jpg"]
+
+[[events]]
+id = "1-s193"
+font_role = "mincho"
+fontsize = 135
+y = 902
+outline = 4.9
+soft_shadow = {spread = 12, blur = 13, x = 0, y = 2, alpha = "0C"}
+effect = "wipe"
+reveal_box = [65, 742, 1007, 927]
+in_ms = 1835
+reveal_initial_width = 8
+align = 1
+x = 78
+max_width = 1765
+source_style = "固定字行从左向右逐字揭开"
+timing_status = "frame-confirmed"
+evidence = ["frames/cuts/sheet-041.jpg"]
+
+[[events]]
+id = "1-s193b"
+timing_status = "frame-confirmed"
+evidence = ["frames/cuts/sheet-041.jpg"]
+
+[[events]]
+id = "1-s194"
+font_role = "brush"
+fontsize = 315
+y = 665
+outline = 11.3
+soft_shadow = {spread = 27, blur = 31, x = 0, y = 2, alpha = "0C"}
+source_style = "手写笔形强调字"
+max_width = 1050
+timing_status = "frame-confirmed"
+evidence = ["frames/cuts/sheet-041.jpg"]
+
+[[events]]
+id = "1-s195"
+font_role = "mincho"
+fontsize = 238
+y = 757
+outline = 8.5
+soft_shadow = {spread = 21, blur = 23, x = 0, y = 2, alpha = "0C"}
+source_style = "粗明朝体强调字"
+max_width = 2457
+timing_status = "frame-confirmed"
+evidence = ["frames/cuts/sheet-041.jpg"]
+
+[[events]]
+id = "1-s196"
+font_role = "mincho"
+fontsize = 167
+y = 861
+outline = 6
+soft_shadow = {spread = 15, blur = 17, x = 0, y = 2, alpha = "0C"}
+source_style = "粗明朝体强调字"
+max_width = 1002
+timing_status = "frame-confirmed"
+evidence = ["frames/cuts/sheet-041.jpg", "frames/cuts/sheet-042.jpg"]
+
+[[events]]
+id = "1-s197"
+timing_status = "frame-confirmed"
+evidence = ["frames/cuts/sheet-042.jpg"]
+
+[[events]]
+id = "1-s197b"
+font_role = "mincho"
+fontsize = 151
+y = 871
+outline = 5.4
+soft_shadow = {spread = 13, blur = 15, x = 0, y = 2, alpha = "0C"}
+source_style = "粗明朝体强调字"
+max_width = 755
+timing_status = "frame-confirmed"
+evidence = ["frames/cuts/sheet-042.jpg"]
+
+[[events]]
+id = "1-s198"
+timing_status = "frame-confirmed"
+evidence = ["frames/cuts/sheet-042.jpg"]
+
+[[events]]
+id = "1-s199"
+y = 883
+source_style = "下方双行白字黑边圆体"
+timing_status = "frame-confirmed"
+evidence = ["frames/cuts/sheet-042.jpg"]
+
+[[events]]
+id = "1-s200"
+font_role = "mincho"
+fontsize = 151
+scale_x = 108
+scale_y = 112
+y = 891
+outline = 4.1
+soft_shadow = {spread = 4, blur = 8, x = 0, y = 2, alpha = "4A"}
+source_style = "直立菱形收笔装饰字"
+max_width = 1794
+timing_status = "frame-confirmed"
+evidence = ["frames/cuts/sheet-042.jpg", "frames/cuts/sheet-043.jpg"]
+
+[[events]]
+id = "1-s201"
+timing_status = "frame-confirmed"
+evidence = ["frames/cuts/sheet-043.jpg"]
+
+[[events]]
+id = "1-s201b"
+timing_status = "frame-confirmed"
+evidence = ["frames/cuts/sheet-043.jpg"]
+
+[[events]]
+id = "1-s202"
+timing_status = "frame-confirmed"
+evidence = ["frames/cuts/sheet-043.jpg"]
+
+[[events]]
+id = "1-s203"
+timing_status = "frame-confirmed"
+evidence = ["frames/cuts/sheet-043.jpg"]
+
+[[events]]
+id = "1-s204"
+timing_status = "frame-confirmed"
+evidence = ["frames/cuts/sheet-043.jpg", "frames/cuts/sheet-044.jpg"]
+
+[[events]]
+id = "1-s205"
+timing_status = "frame-confirmed"
+evidence = ["frames/cuts/sheet-044.jpg"]
+
+[[events]]
+id = "1-s205b"
+timing_status = "frame-confirmed"
+evidence = ["frames/cuts/sheet-044.jpg"]
+
+[[events]]
+id = "1-s206"
+font_role = "mincho"
+fontsize = 230
+y = 800
+outline = 8.3
+soft_shadow = {spread = 20, blur = 23, x = 0, y = 2, alpha = "0C"}
+source_style = "粗明朝体强调字"
+max_width = 920
+timing_status = "frame-confirmed"
+evidence = ["frames/cuts/sheet-044.jpg"]
+
+[[events]]
+id = "1-s206b"
+timing_status = "frame-confirmed"
+evidence = ["frames/cuts/sheet-044.jpg"]
+
+[[events]]
+id = "1-s207"
+timing_status = "frame-confirmed"
+evidence = ["frames/cuts/sheet-044.jpg"]
+
+[[events]]
+id = "1-s208"
+font_role = "brush"
+fontsize = 115
+y = 943
+outline = 3.6
+source_style = "手写笔形强调字"
+max_width = 805
+timing_status = "frame-confirmed"
+evidence = ["frames/cuts/sheet-044.jpg", "frames/cuts/sheet-045.jpg"]
+
+[[events]]
+id = "1-s208b"
+timing_status = "frame-confirmed"
+evidence = ["frames/cuts/sheet-045.jpg"]
+
+[[events]]
+id = "1-s209"
+y = 883
+source_style = "下方双行白字黑边圆体"
+timing_status = "frame-confirmed"
+evidence = ["frames/cuts/sheet-045.jpg"]
+
+[[events]]
+id = "1-s210"
+timing_status = "frame-confirmed"
+evidence = ["frames/cuts/sheet-045.jpg"]
+
+[[events]]
+id = "1-s211"
+font_role = "diamond"
+text_runs = [{length = 1, spacing = -34}, {length = 1, spacing = 7}, {length = 1}]
+fontsize = 162
+scale_x = 108
+y = 875
+outline = 3.8
+soft_shadow = {spread = 4, blur = 8, x = 0, y = 2, alpha = "4A"}
+effect = "fade"
+in_ms = 0
+out_ms = 1150
+source_style = "直立菱形收笔装饰字"
+max_width = 525
+timing_status = "frame-confirmed"
+evidence = ["frames/cuts/sheet-045.jpg"]
+
+[[events]]
+id = "1-s212"
+font_role = "mincho"
+fontsize = 245
+y = 745
+outline = 8.8
+soft_shadow = {spread = 22, blur = 24, x = 0, y = 2, alpha = "0C"}
+source_style = "粗明朝体强调字"
+max_width = 1360
+timing_status = "frame-confirmed"
+evidence = ["frames/cuts/sheet-045.jpg", "frames/cuts/sheet-046.jpg"]
+
+[[events]]
+id = "1-s213"
+timing_status = "frame-confirmed"
+evidence = ["frames/cuts/sheet-046.jpg"]
+
+[[events]]
+id = "1-s214"
+timing_status = "frame-confirmed"
+evidence = ["frames/cuts/sheet-046.jpg"]
+
+[[events]]
+id = "1-s215"
+timing_status = "frame-confirmed"
+evidence = ["frames/cuts/sheet-046.jpg"]
+
+[[events]]
+id = "1-s216"
+timing_status = "frame-confirmed"
+evidence = ["frames/cuts/sheet-046.jpg"]
+
+[[events]]
+id = "1-s216b"
+timing_status = "frame-confirmed"
+evidence = ["frames/cuts/sheet-046.jpg"]
+
+[[events]]
+id = "1-s217"
+timing_status = "frame-confirmed"
+evidence = ["frames/cuts/sheet-046.jpg", "frames/cuts/sheet-047.jpg"]
+
+[[events]]
+id = "1-s218"
+timing_status = "frame-confirmed"
+evidence = ["frames/cuts/sheet-047.jpg"]
+
+[[events]]
+id = "1-s219"
+timing_status = "frame-confirmed"
+evidence = ["frames/cuts/sheet-047.jpg"]
+
+[[events]]
+id = "1-s220"
+font_role = "mincho"
+fontsize = 146
+scale_x = 108
+scale_y = 112
+y = 889
+outline = 5.2
+soft_shadow = {spread = 4, blur = 8, x = 0, y = 2, alpha = "4A"}
+source_style = "直立菱形收笔装饰字"
+max_width = 1104
+timing_status = "frame-confirmed"
+evidence = ["frames/cuts/sheet-047.jpg"]
+
+[[events]]
+id = "1-s221"
+timing_status = "frame-confirmed"
+evidence = ["frames/cuts/sheet-047.jpg"]
+
+[[events]]
+id = "1-s222"
+timing_status = "frame-confirmed"
+evidence = ["frames/cuts/sheet-047.jpg"]
+
+[[events]]
+id = "1-s223"
+timing_status = "frame-confirmed"
+evidence = ["frames/cuts/sheet-047.jpg", "frames/cuts/sheet-048.jpg"]
+
+[[events]]
+id = "1-s224"
+font_role = "mincho"
+fontsize = 122
+y = 912
+outline = 4.4
+soft_shadow = {spread = 11, blur = 12, x = 0, y = 2, alpha = "0C"}
+source_style = "粗明朝体强调字"
+max_width = 1342
+timing_status = "frame-confirmed"
+evidence = ["frames/cuts/sheet-048.jpg"]
+
+[[events]]
+id = "1-s225"
+timing_status = "frame-confirmed"
+evidence = ["frames/cuts/sheet-048.jpg"]
+
+[[events]]
+id = "1-s225b"
+timing_status = "frame-confirmed"
+evidence = ["frames/cuts/sheet-048.jpg"]
+
+[[events]]
+id = "1-s226"
+timing_status = "frame-confirmed"
+evidence = ["frames/cuts/sheet-048.jpg"]
+
+[[events]]
+id = "1-s227"
+timing_status = "frame-confirmed"
+evidence = ["frames/cuts/sheet-048.jpg"]
+
+[[events]]
+id = "1-s228"
+timing_status = "frame-confirmed"
+evidence = ["frames/cuts/sheet-048.jpg", "frames/cuts/sheet-049.jpg"]
+
+[[events]]
+id = "1-s229"
+font_role = "round"
+fontsize = 156
+y = 908
+outline = 3.6
+timing_status = "frame-confirmed"
+evidence = ["frames/cuts/sheet-049.jpg"]
+
+[[events]]
+id = "1-s230"
+font_role = "mincho"
+fontsize = 167
+y = 855
+outline = 7.2
+soft_shadow = {spread = 21, blur = 22, x = 0, y = 2, alpha = "04"}
+source_style = "粗明朝体强调字"
+max_width = 1336
+timing_status = "frame-confirmed"
+evidence = ["frames/cuts/sheet-049.jpg"]
+
+[[events]]
+id = "1-s231"
+font_role = "mincho"
+fontsize = 187
+y = 829
+outline = 8
+soft_shadow = {spread = 23, blur = 24, x = 0, y = 2, alpha = "04"}
+source_style = "粗明朝体强调字"
+max_width = 935
+timing_status = "frame-confirmed"
+evidence = ["frames/cuts/sheet-049.jpg"]
+
+[[events]]
+id = "1-s231b"
+font_role = "mincho"
+fontsize = 230
+y = 784
+outline = 9.9
+soft_shadow = {spread = 28, blur = 30, x = 0, y = 2, alpha = "04"}
+source_style = "粗明朝体强调字"
+max_width = 920
+timing_status = "frame-confirmed"
+evidence = ["frames/cuts/sheet-049.jpg"]
+
+[[events]]
+id = "1-s232"
+timing_status = "frame-confirmed"
+evidence = ["frames/cuts/sheet-049.jpg"]
+
+[[events]]
+id = "1-s233"
+font_role = "round"
+fontsize = 150
+y = 906
+outline = 3.6
+effect = "fade"
+in_ms = 0
+out_ms = 340
+timing_status = "frame-confirmed"
+evidence = ["frames/cuts/sheet-049.jpg", "frames/cuts/sheet-050.jpg"]
+
+[[events]]
+id = "1-s234"
+font_role = "mincho"
+fontsize = 202
+y = 815
+outline = 7.3
+soft_shadow = {spread = 18, blur = 20, x = 0, y = 2, alpha = "0C"}
+source_style = "粗明朝体强调字"
+max_width = 1414
+timing_status = "frame-confirmed"
+evidence = ["frames/cuts/sheet-050.jpg"]
+
+[[events]]
+id = "1-s235"
+font_role = "mincho"
+fontsize = 125
+scale_x = 108
+scale_y = 112
+y = 912
+outline = 3.8
+soft_shadow = {spread = 4, blur = 8, x = 0, y = 2, alpha = "4A"}
+source_style = "直立菱形收笔装饰字"
+max_width = 1890
+timing_status = "frame-confirmed"
+evidence = ["frames/cuts/sheet-050.jpg"]
+
+[[events]]
+id = "1-s236"
+font_role = "mincho"
+fontsize = 151
+scale_x = 108
+scale_y = 112
+y = 886
+outline = 5.0
+soft_shadow = {spread = 4, blur = 8, x = 0, y = 2, alpha = "4A"}
+source_style = "直立菱形收笔装饰字"
+max_width = 2446
+timing_status = "frame-confirmed"
+evidence = ["frames/cuts/sheet-050.jpg"]
+
+[[events]]
+id = "1-s237"
+y = 946
+timing_status = "frame-confirmed"
+evidence = ["frames/cuts/sheet-050.jpg"]
+
+[[events]]
+id = "1-s238"
+timing_status = "frame-confirmed"
+evidence = ["frames/cuts/sheet-050.jpg", "frames/cuts/sheet-051.jpg"]
+
+[[events]]
+id = "1-s240"
+font_role = "mincho"
+fontsize = 108
+y = 925
+outline = 3.9
+soft_shadow = {spread = 9, blur = 11, x = 0, y = 2, alpha = "0C"}
+source_style = "粗明朝体强调字"
+max_width = 1512
+timing_status = "frame-confirmed"
+evidence = ["frames/cuts/sheet-051.jpg"]
+
+[[events]]
+id = "1-s241"
+y = 883
+source_style = "下方双行白字黑边圆体"
+timing_status = "frame-confirmed"
+evidence = ["frames/cuts/sheet-051.jpg"]
+
+[[events]]
+id = "1-s242"
+y = 869
+source_style = "下方双行白字黑边圆体"
+timing_status = "frame-confirmed"
+evidence = ["frames/cuts/sheet-051.jpg"]
+
+[[events]]
+id = "1-s243"
+font_role = "round"
+fontsize = 105
+y = 927
+outline = 3.6
+timing_status = "frame-confirmed"
+evidence = ["frames/cuts/sheet-051.jpg"]
+
+[[events]]
+id = "1-s244"
+y = 946
+timing_status = "frame-confirmed"
+evidence = ["frames/cuts/sheet-051.jpg", "frames/cuts/sheet-052.jpg"]
+
+[[events]]
+id = "1-s245"
+y = 938
+effect = "fade"
+in_ms = 0
+out_ms = 450
+timing_status = "frame-confirmed"
+evidence = ["frames/cuts/sheet-052.jpg"]
+
+[[events]]
+id = "1-s245b"
+font_role = "mincho"
+fontsize = 212
+y = 776
+outline = 9.1
+soft_shadow = {spread = 26, blur = 28, x = 0, y = 2, alpha = "04"}
+source_style = "粗明朝体强调字"
+max_width = 472
+timing_status = "frame-confirmed"
+evidence = ["frames/cuts/sheet-052.jpg"]
+
+[[events]]
+id = "1-s246"
+font_role = "mincho"
+fontsize = 163
+y = 835
+outline = 7.0
+soft_shadow = {spread = 20, blur = 22, x = 0, y = 2, alpha = "04"}
+source_style = "粗明朝体强调字"
+max_width = 543
+timing_status = "frame-confirmed"
+evidence = ["frames/cuts/sheet-052.jpg"]
+
+[[events]]
+id = "1-s247"
+font_role = "mincho"
+fontsize = 105
+y = 934
+outline = 4.5
+soft_shadow = {spread = 13, blur = 14, x = 0, y = 2, alpha = "04"}
+source_style = "粗明朝体强调字"
+max_width = 1155
+timing_status = "frame-confirmed"
+evidence = ["frames/cuts/sheet-052.jpg"]
+
+[[events]]
+id = "1-s248"
+font_role = "mincho"
+fontsize = 105
+y = 931
+outline = 4
+soft_shadow = {spread = 11, blur = 12, x = 0, y = 2, alpha = "04"}
+source_style = "粗明朝体强调字"
+timing_status = "frame-confirmed"
+evidence = ["frames/cuts/sheet-052.jpg", "frames/cuts/sheet-053.jpg"]
+
+[[events]]
+id = "1-s249"
+font_role = "mincho"
+fontsize = 132
+y = 896
+outline = 4.2
+soft_shadow = {spread = 10, blur = 12, x = 0, y = 2, alpha = "04"}
+source_style = "粗明朝体强调字"
+timing_status = "frame-confirmed"
+evidence = ["frames/cuts/sheet-053.jpg"]
+
+[[events]]
+id = "1-s249b"
+font_role = "mincho"
+fontsize = 132
+y = 897
+outline = 4.2
+soft_shadow = {spread = 10, blur = 12, x = 0, y = 2, alpha = "04"}
+source_style = "粗明朝体强调字"
+timing_status = "frame-confirmed"
+evidence = ["frames/cuts/sheet-053.jpg"]
+
+[[events]]
+id = "1-s249c"
+font_role = "fracture"
+fontsize = 130
+y = 876
+outline = 4.2
+soft_shadow = {spread = 10, blur = 12, x = 0, y = 2, alpha = "04"}
+source_style = "大字、破损笔画、黑色外缘"
+timing_status = "frame-confirmed"
+evidence = ["frames/cuts/sheet-053.jpg"]
+
+[[events]]
+id = "1-s250"
+timing_status = "frame-confirmed"
+evidence = ["frames/cuts/sheet-053.jpg", "frames/cuts/sheet-054.jpg"]
+
+[[events]]
+id = "1-s250b"
+timing_status = "frame-confirmed"
+evidence = ["frames/cuts/sheet-054.jpg"]
+
+[[events]]
+id = "1-s251"
+font_role = "mincho"
+fontsize = 113
+y = 925
+outline = 4.1
+align = 2
+layer = 3
+soft_shadow = {spread = 10, blur = 11, x = 0, y = 2, alpha = "20"}
+source_style = "粗明朝体强调字"
+timing_status = "frame-confirmed"
+evidence = ["frames/cuts/sheet-054.jpg"]
+
+[[events]]
+id = "1-s251b"
+font_role = "mincho"
+fontsize = 113
+y = 915
+outline = 4.1
+soft_shadow = {spread = 10, blur = 11, x = 0, y = 2, alpha = "0C"}
+source_style = "粗明朝体强调字"
+max_width = 1582
+timing_status = "frame-confirmed"
+evidence = ["frames/cuts/sheet-054.jpg"]
+
+[[events]]
+id = "1-s252"
+timing_status = "frame-confirmed"
+evidence = ["frames/cuts/sheet-054.jpg"]
+
+[[events]]
+id = "1-s253"
+font_role = "round"
+fontsize = 118
+y = 927
+outline = 3.6
+timing_status = "frame-confirmed"
+evidence = ["frames/cuts/sheet-054.jpg"]
+
+[[events]]
+id = "1-s255"
+timing_status = "frame-confirmed"
+evidence = ["frames/cuts/sheet-054.jpg", "frames/cuts/sheet-055.jpg"]
+
+[[events]]
+id = "1-s255b"
+font_role = "mincho"
+fontsize = 118
+y = 915
+outline = 4.2
+soft_shadow = {spread = 10, blur = 11, x = 0, y = 2, alpha = "0C"}
+source_style = "粗明朝体强调字"
+max_width = 944
+timing_status = "frame-confirmed"
+evidence = ["frames/cuts/sheet-055.jpg"]
+
+[[events]]
+id = "1-s256"
+timing_status = "frame-confirmed"
+evidence = ["frames/cuts/sheet-055.jpg"]
+
+[[events]]
+id = "1-s257"
+timing_status = "frame-confirmed"
+evidence = ["frames/cuts/sheet-055.jpg"]
+
+[[events]]
+id = "1-s258"
+font_role = "fracture"
+fontsize = 221
+y = 831
+outline = 8
+soft_shadow = {spread = 19, blur = 21, x = 0, y = 2, alpha = "0C"}
+source_style = "大字、破损笔画、黑色外缘"
+max_width = 1326
+timing_status = "frame-confirmed"
+evidence = ["frames/cuts/sheet-055.jpg"]
+
+[[events]]
+id = "1-s259"
+timing_status = "frame-confirmed"
+evidence = ["frames/cuts/sheet-055.jpg", "frames/cuts/sheet-056.jpg"]
+
+[[events]]
+id = "1-s260"
+font_role = "mincho"
+fontsize = 136
+y = 825
+outline = 5.9
+soft_shadow = {spread = 16, blur = 16, x = 0, y = 2, alpha = "04"}
+align = 2
+source_style = "粗明朝体强调字"
+max_width = 1377
+timing_status = "frame-confirmed"
+evidence = ["frames/cuts/sheet-056.jpg"]
+
+[[events]]
+id = "1-s261"
+y = 942
+timing_status = "frame-confirmed"
+evidence = ["frames/cuts/sheet-056.jpg"]
+
+[[events]]
+id = "1-s261b"
+font_role = "mincho"
+fontsize = 144
+y = 857
+outline = 6.2
+soft_shadow = {spread = 17, blur = 17, x = 0, y = 2, alpha = "04"}
+align = 2
+source_style = "粗明朝体强调字"
+max_width = 1377
+timing_status = "frame-confirmed"
+evidence = ["frames/cuts/sheet-056.jpg"]
+
+[[events]]
+id = "1-s262"
+timing_status = "frame-confirmed"
+evidence = ["frames/cuts/sheet-056.jpg"]
+
+[[events]]
+id = "1-s263"
+timing_status = "frame-confirmed"
+evidence = ["frames/cuts/sheet-056.jpg"]
+
+[[events]]
+id = "1-s264"
+timing_status = "frame-confirmed"
+evidence = ["frames/cuts/sheet-056.jpg", "frames/cuts/sheet-057.jpg"]
+
+[[events]]
+id = "1-s265"
+timing_status = "frame-confirmed"
+evidence = ["frames/cuts/sheet-057.jpg"]
+
+[[events]]
+id = "1-s266"
+font_role = "mincho"
+fontsize = 129
+y = 882
+outline = 5.5
+soft_shadow = {spread = 16, blur = 17, x = 0, y = 2, alpha = "04"}
+source_style = "粗明朝体强调字"
+max_width = 1290
+timing_status = "frame-confirmed"
+evidence = ["frames/cuts/sheet-057.jpg"]
+
+[[events]]
+id = "1-s267"
+timing_status = "frame-confirmed"
+evidence = ["frames/cuts/sheet-057.jpg"]
+
+[[events]]
+id = "1-s268"
+y = 883
+source_style = "下方双行白字黑边圆体"
+timing_status = "frame-confirmed"
+evidence = ["frames/cuts/sheet-057.jpg"]
+
+[[events]]
+id = "1-s269"
+timing_status = "frame-confirmed"
+evidence = ["frames/cuts/sheet-057.jpg"]
+
+[[events]]
+id = "1-s271"
+timing_status = "frame-confirmed"
+evidence = ["frames/cuts/sheet-057.jpg", "frames/cuts/sheet-058.jpg"]
+
+[[events]]
+id = "1-s272"
+timing_status = "frame-confirmed"
+evidence = ["frames/cuts/sheet-058.jpg"]
+
+[[events]]
+id = "1-s272b"
+font_role = "round"
+fontsize = 230
+y = 836
+outline = 5
+timing_status = "frame-confirmed"
+evidence = ["frames/cuts/sheet-058.jpg"]
+
+[[events]]
+id = "1-s273"
+font_role = "brush"
+fontsize = 85
+y = 937
+outline = 2.8
+soft_shadow = {spread = 11, blur = 12, x = 0, y = 2, alpha = "00"}
+extra_tags = '\fax0.035\t(0,400,\fax-0.025)\t(400,850,\fax0.035)\t(850,1268,\fax-0.025)'
+source_style = "微扭手写白字，四周浓黑柔影"
+max_width = 678
+timing_status = "frame-confirmed"
+evidence = ["frames/cuts/sheet-058.jpg"]
+
+[[events]]
+id = "1-s273b"
+timing_status = "frame-confirmed"
+evidence = ["frames/cuts/sheet-058.jpg"]
+
+[[events]]
+id = "1-s274"
+font_role = "round"
+fontsize = 180
+y = 865
+outline = 5
+effect = "wipe"
+reveal_box = [65, 660, 1203, 890]
+in_ms = 1501
+reveal_initial_width = 90
+align = 1
+x = 78
+max_width = 1765
+source_style = "大字从左向右揭开，切镜截断"
+timing_status = "frame-confirmed"
+evidence = ["frames/cuts/sheet-058.jpg", "frames/cuts/sheet-059.jpg"]
+
+[[events]]
+id = "1-s276"
+font_role = "diamond"
+fontsize = 140
+scale_x = 108
+y = 841
+outline = 5.1
+soft_shadow = {spread = 12, blur = 14, x = 0, y = 2, alpha = "16"}
+source_style = "直立菱形收笔装饰字"
+max_width = 1966
+timing_status = "frame-confirmed"
+evidence = ["frames/cuts/sheet-059.jpg"]
+
+[[events]]
+id = "1-s277"
+font_role = "round"
+fontsize = 100
+y = 941
+outline = 3.6
+timing_status = "frame-confirmed"
+evidence = ["frames/cuts/sheet-059.jpg"]
+
+[[events]]
+id = "1-s277b"
+timing_status = "frame-confirmed"
+evidence = ["frames/cuts/sheet-059.jpg"]
+
+[[events]]
+id = "1-s277c"
+font_role = "mincho"
+fontsize = 191
+y = 831
+outline = 6.9
+soft_shadow = {spread = 17, blur = 19, x = 0, y = 2, alpha = "0C"}
+source_style = "粗明朝体强调字"
+max_width = 955
+timing_status = "frame-confirmed"
+evidence = ["frames/cuts/sheet-059.jpg"]
+
+[[events]]
+id = "1-s278"
+timing_status = "frame-confirmed"
+evidence = ["frames/cuts/sheet-059.jpg"]
+
+[[events]]
+id = "1-s278b"
+font_role = "mincho"
+fontsize = 116
+scale_x = 108
+scale_y = 112
+y = 920
+outline = 5.5
+source_style = "直立菱形收笔装饰字"
+max_width = 752
+timing_status = "frame-confirmed"
+evidence = ["frames/cuts/sheet-059.jpg", "frames/cuts/sheet-060.jpg"]
+
+[[events]]
+id = "1-s279"
+timing_status = "frame-confirmed"
+evidence = ["frames/cuts/sheet-060.jpg"]
+
+[[events]]
+id = "1-s279b"
+font_role = "mincho"
+fontsize = 148
+y = 870
+outline = 5.3
+soft_shadow = {spread = 13, blur = 15, x = 0, y = 2, alpha = "0C"}
+source_style = "粗明朝体强调字"
+max_width = 1036
+timing_status = "frame-confirmed"
+evidence = ["frames/cuts/sheet-060.jpg"]
+
+[[events]]
+id = "1-s280"
+timing_status = "frame-confirmed"
+evidence = ["frames/cuts/sheet-060.jpg"]
+
+[[events]]
+id = "1-s282"
+font_role = "hand"
+fontsize = 94
+y = 938
+outline = 5.2
+source_style = "手写楷体白字，实黑描边，整行切入切出"
+max_width = 1000
+timing_status = "frame-confirmed"
+evidence = ["frames/cuts/sheet-060.jpg"]
+
+[[events]]
+id = "1-s283"
+timing_status = "frame-confirmed"
+evidence = ["frames/cuts/sheet-060.jpg"]
+
+[[events]]
+id = "1-s284"
+timing_status = "frame-confirmed"
+evidence = ["frames/cuts/sheet-060.jpg", "frames/cuts/sheet-061.jpg"]
+
+[[events]]
+id = "1-s285"
+font_role = "fracture"
+fontsize = 267
+y = 745
+outline = 9.6
+soft_shadow = {spread = 23, blur = 27, x = 0, y = 2, alpha = "0C"}
+source_style = "大字、破损笔画、黑色外缘"
+max_width = 801
+timing_status = "frame-confirmed"
+evidence = ["frames/cuts/sheet-061.jpg"]
+
+[[events]]
+id = "1-s287"
+timing_status = "frame-confirmed"
+evidence = ["frames/cuts/sheet-061.jpg"]
+
+[[events]]
+id = "1-s287b"
+y = 938
+timing_status = "audio-asr"
+source_style = "无底字口播，按原声 ASR 词时定位"
+evidence = ["frames/cuts/sheet-061.jpg"]
+
+[[events]]
+id = "1-s288"
+font_role = "mincho"
+fontsize = 126
+y = 884
+outline = 4.5
+soft_shadow = {spread = 11, blur = 13, x = 0, y = 2, alpha = "0C"}
+source_style = "粗明朝体强调字"
+max_width = 1764
+timing_status = "frame-confirmed"
+evidence = ["frames/cuts/sheet-061.jpg", "frames/cuts/sheet-062.jpg"]
+
+[[events]]
+id = "1-s289"
+y = 946
+timing_status = "frame-confirmed"
+evidence = ["frames/cuts/sheet-062.jpg"]
+
+[[events]]
+id = "1-s290"
+timing_status = "frame-confirmed"
+evidence = ["frames/cuts/sheet-062.jpg"]
+
+[[events]]
+id = "1-s291"
+font_role = "mincho"
+fontsize = 144
+y = 867
+outline = 5.2
+soft_shadow = {spread = 13, blur = 14, x = 0, y = 2, alpha = "0C"}
+source_style = "粗明朝体强调字"
+max_width = 2160
+timing_status = "frame-confirmed"
+evidence = ["frames/cuts/sheet-062.jpg"]
+
+[[events]]
+id = "1-s291b"
+font_role = "mincho"
+fontsize = 194
+y = 832
+outline = 7
+soft_shadow = {spread = 17, blur = 19, x = 0, y = 2, alpha = "0C"}
+source_style = "粗明朝体强调字"
+max_width = 1164
+timing_status = "frame-confirmed"
+evidence = ["frames/cuts/sheet-062.jpg"]
+
+[[events]]
+id = "1-s292"
+font_role = "casual"
+fontsize = 122
+y = 911
+outline = 5
+source_style = "细线手写字，圆收笔，黑描边"
+max_width = 1952
+timing_status = "frame-confirmed"
+evidence = ["frames/cuts/sheet-062.jpg"]
+
+[[events]]
+id = "1-s293"
+y = 946
+timing_status = "frame-confirmed"
+evidence = ["frames/cuts/sheet-062.jpg", "frames/cuts/sheet-063.jpg"]
+
+[[events]]
+id = "1-s294"
+timing_status = "frame-confirmed"
+evidence = ["frames/cuts/sheet-063.jpg"]
+
+[[events]]
+id = "1-s295"
+timing_status = "frame-confirmed"
+evidence = ["frames/cuts/sheet-063.jpg"]
+
+[[events]]
+id = "1-s296"
+timing_status = "frame-confirmed"
+evidence = ["frames/cuts/sheet-063.jpg"]
+
+[[events]]
+id = "1-s296b"
+timing_status = "frame-confirmed"
+evidence = ["frames/cuts/sheet-063.jpg"]
+
+[[events]]
+id = "1-s297"
+font_role = "mincho"
+fontsize = 118
+y = 917
+outline = 4.2
+soft_shadow = {spread = 10, blur = 11, x = 0, y = 2, alpha = "0C"}
+source_style = "粗明朝体强调字"
+max_width = 1180
+timing_status = "frame-confirmed"
+evidence = ["frames/cuts/sheet-063.jpg"]
+
+[[events]]
+id = "1-s297b"
+font_role = "sans_regular"
+fontsize = 116
+y = 914
+outline = 3.6
+source_style = "细黑体强调字"
+max_width = 3016
+timing_status = "frame-confirmed"
+evidence = ["frames/cuts/sheet-063.jpg", "frames/cuts/sheet-064.jpg"]
+
+[[events]]
+id = "1-s298"
+timing_status = "frame-confirmed"
+evidence = ["frames/cuts/sheet-064.jpg"]
+
+[[events]]
+id = "1-s298b"
+timing_status = "frame-confirmed"
+evidence = ["frames/cuts/sheet-064.jpg"]
+
+[[events]]
+id = "1-s299"
+font_role = "mincho"
+fontsize = 136
+y = 905
+outline = 4.9
+soft_shadow = {spread = 12, blur = 13, x = 0, y = 2, alpha = "0C"}
+source_style = "粗明朝体强调字"
+max_width = 952
+timing_status = "frame-confirmed"
+evidence = ["frames/cuts/sheet-064.jpg"]
+
+[[events]]
+id = "1-s299b"
+font_role = "mincho"
+fontsize = 197
+y = 834
+outline = 7.1
+soft_shadow = {spread = 17, blur = 19, x = 0, y = 2, alpha = "0C"}
+source_style = "粗明朝体强调字"
+max_width = 876
+timing_status = "frame-confirmed"
+evidence = ["frames/cuts/sheet-064.jpg"]
+
+[[events]]
+id = "1-s299c"
+font_role = "fracture"
+text_runs = [{length = 2}, {length = 1, spacing = -37}, {length = 5}]
+fontsize = 217
+y = 827
+outline = 7.8
+soft_shadow = {spread = 19, blur = 21, x = 0, y = 2, alpha = "0C"}
+source_style = "大字、破损笔画、黑色外缘"
+max_width = 1736
+timing_status = "frame-confirmed"
+evidence = ["frames/cuts/sheet-064.jpg"]
+
+[[events]]
+id = "1-s300"
+timing_status = "frame-confirmed"
+evidence = ["frames/cuts/sheet-064.jpg", "frames/cuts/sheet-065.jpg"]
+
+[[events]]
+id = "1-s301"
+timing_status = "frame-confirmed"
+evidence = ["frames/cuts/sheet-065.jpg"]

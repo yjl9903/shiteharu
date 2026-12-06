@@ -1,0 +1,1183 @@
+created_by = "8fdf61"
+start = 0
+end = 244.244
+
+[[operations]]
+op = "edit"
+segment_id = "1-s1"
+start = 0
+end = 0.934
+ja = "誰ですか？"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s2"
+start = 0.934
+end = 2.636
+ja = "盗んだの誰ですか？"
+skip_checks = [{code="subtitle_gap_too_short",reason="原画质问连续切换"}]
+
+[[operations]]
+op = "edit"
+segment_id = "1-s3"
+start = 4.438
+end = 6.874
+ja = "「盗んだバイクで走り出す」って若気の至り"
+skip_checks = [{code="subtitle_gap_too_short",reason="紧接上一屏切至粉色背景"}]
+
+[[operations]]
+op = "edit"
+segment_id = "1-s4"
+start = 8.475
+end = 9.843
+ja = "いいですよねー"
+skip_checks = [{code="subtitle_gap_too_short",reason="黑底反问与前句硬切"}]
+
+[[operations]]
+op = "edit"
+segment_id = "1-s5"
+start = 9.843
+end = 11.144
+ja = "盗んだ側は"
+skip_checks = [{code="subtitle_gap_too_short",reason="讽刺的落点直接切入"}]
+
+[[operations]]
+op = "edit"
+segment_id = "1-s6"
+start = 15.249
+end = 16.183
+ja = "ばんわんこ～"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s7"
+start = 16.183
+end = 18.819
+ja = "傘、盗まれがちな皆さーん"
+skip_checks = [{code="subtitle_gap_too_short",reason="问候直接切换"},{code="ja_common_punctuation",reason="原画以顿号分开称呼"}]
+
+[[operations]]
+op = "edit"
+segment_id = "1-s8"
+start = 22.890
+end = 25.459
+ja = "いつも透明なビニール傘を使用しているんですが"
+skip_checks = [{code="subtitle_gap_too_short",reason="雨伞插画与字幕一同切入"}]
+
+[[operations]]
+op = "edit"
+segment_id = "1-s9"
+start = 25.459
+end = 28.595
+ja = "記憶上まだ傘を盗まれたことないんですよね"
+skip_checks = [{code="subtitle_gap_too_short",reason="伞架画面直接切入"}]
+
+[[operations]]
+op = "edit"
+segment_id = "1-s10"
+start = 28.595
+end = 30.664
+ja = "何かと落としたり無くしたりしがちですが"
+skip_checks = [{code="subtitle_gap_too_short",reason="原字幕逐帧连切"}]
+
+[[operations]]
+op = "edit"
+segment_id = "1-s11"
+start = 33.367
+end = 35.769
+ja = "まして「盗まれる」ことは\nほとんどなかったです"
+skip_checks = [{code="subtitle_gap_too_short",reason="原字幕逐帧连切"},{code="ja_line_break_can_merge_soft",reason="原画分两行，上行强调盗まれる"}]
+
+[[operations]]
+op = "edit"
+segment_id = "1-s12"
+start = 35.769
+end = 38.405
+ja = "日本の治安って素晴らしいなあ～なんて"
+skip_checks = [{code="subtitle_gap_too_short",reason="粉色背景与字幕一同切入"}]
+
+[[operations]]
+op = "edit"
+segment_id = "1-s13"
+start = 38.405
+end = 40.007
+ja = "思って“いました”"
+skip_checks = [{code="subtitle_gap_too_short",reason="黑底转折直接切入"}]
+
+[[operations]]
+op = "edit"
+segment_id = "1-s14"
+start = 40.007
+end = 40.541
+ja = "そう"
+skip_checks = [{code="subtitle_gap_too_short",reason="原字幕逐帧连切"}]
+
+[[operations]]
+op = "edit"
+segment_id = "1-s15"
+start = 40.541
+end = 42.776
+ja = "自転車が盗まれるまでは"
+skip_checks = [{code="subtitle_gap_too_short",reason="揭示丢车直接切入"}]
+
+[[operations]]
+op = "edit"
+segment_id = "1-s16"
+start = 42.776
+end = 44.144
+ja = "愛チャリとの出会いはそう…"
+skip_checks = [{code="subtitle_gap_too_short",reason="原字幕逐帧连切"},{code="ja_terminal_punctuation",reason="原画省略号引出回忆"}]
+
+[[operations]]
+op = "edit"
+segment_id = "1-s17"
+start = 45.579
+end = 47.848
+ja = "ジモティで購入"
+skip_checks = [{code="subtitle_gap_too_short",reason="平台名大字直接切入"}]
+
+[[operations]]
+op = "edit"
+segment_id = "1-s18"
+start = 47.848
+end = 48.916
+ja = "隣県の"
+skip_checks = [{code="subtitle_gap_too_short",reason="黑底补充地点直接切入"}]
+
+[[operations]]
+op = "edit"
+segment_id = "1-s19"
+start = 48.916
+end = 59.259
+ja = "鍵とライト付きって書いてあったから買ったのに実際見たらどっちもついてなくてでもわざわざ遠くまで行ったし手ぶらで帰るのも癪だからって結局スマホのライトをかざしながら漕いで連れて帰ったボロボロの折りたたみ"
+skip_checks = [{code="subtitle_gap_too_short",reason="绘图与滚字逐帧切入"},{code="ja_line_hard_limit",reason="同一行字幕从右向左连续滚过画面"},{code="duration_too_long",reason="从首字进入至滚字镜头切出共10.343秒"}]
+
+[[operations]]
+op = "delete"
+segment_id = "1-s20"
+
+[[operations]]
+op = "delete"
+segment_id = "1-s21"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s22"
+start = 59.259
+end = 60.394
+ja = "詐欺自転車"
+skip_checks = [{code="subtitle_gap_too_short",reason="滚字硬切至静止大字"}]
+
+[[operations]]
+op = "edit"
+segment_id = "1-s23"
+start = 60.394
+end = 61.929
+ja = "1万円で買ったんですけど"
+skip_checks = [{code="subtitle_gap_too_short",reason="报价接黑底大字直接切换"}]
+
+[[operations]]
+op = "edit"
+segment_id = "1-s24"
+start = 64.131
+end = 65.365
+ja = "ギリ買えそう"
+skip_checks = [{code="subtitle_gap_too_short",reason="价签切到脸上的吐槽"}]
+
+[[operations]]
+op = "edit"
+segment_id = "1-s25"
+start = 65.365
+end = 67.034
+ja = "購入するとき地図で確認したら"
+skip_checks = [{code="subtitle_gap_too_short",reason="原字幕逐帧连切"}]
+
+[[operations]]
+op = "edit"
+segment_id = "1-s26"
+start = 67.034
+end = 68.936
+ja = "自転車で4時間くらいの距離だったので"
+skip_checks = [{code="subtitle_gap_too_short",reason="原字幕逐帧连切"}]
+
+[[operations]]
+op = "edit"
+segment_id = "1-s27"
+start = 68.936
+end = 70.404
+ja = "まあいけるだろと思ったら"
+skip_checks = [{code="subtitle_gap_too_short",reason="原字幕逐帧连切"}]
+
+[[operations]]
+op = "edit"
+segment_id = "1-s28"
+start = 72.039
+end = 75.208
+ja = "結果6時間以上"
+skip_checks = [{code="subtitle_gap_too_short",reason="结果与上一屏硬切"}]
+
+[[operations]]
+op = "edit"
+segment_id = "1-s29"
+start = 75.208
+end = 76.910
+ja = "7キロ弱のリュックを背負いながら"
+skip_checks = [{code="subtitle_gap_too_short",reason="原字幕逐帧连切"}]
+
+[[operations]]
+op = "edit"
+segment_id = "1-s30"
+start = 78.245
+end = 79.413
+ja = "県を跨いだあたりで"
+skip_checks = [{code="subtitle_gap_too_short",reason="原字幕逐帧连切"}]
+
+[[operations]]
+op = "edit"
+segment_id = "1-s31"
+start = 81.915
+end = 83.917
+ja = "という悪魔の囁きを幾度となく"
+skip_checks = [{code="subtitle_gap_too_short",reason="从引语直接切回口播"}]
+
+[[operations]]
+op = "edit"
+segment_id = "1-s32"
+start = 84.918
+end = 87.921
+ja = "しかし苦楽を共にすれば絆は深まるもの"
+skip_checks = [{code="subtitle_gap_too_short",reason="从黑底直接切为彩色抒情画面"}]
+
+[[operations]]
+op = "edit"
+segment_id = "1-s33"
+start = 87.921
+end = 89.289
+ja = "そんな思い出のチャリ"
+skip_checks = [{code="subtitle_gap_too_short",reason="原字幕逐帧连切"}]
+
+[[operations]]
+op = "edit"
+segment_id = "1-s34"
+start = 91.291
+end = 94.528
+ja = "あとには100円ショップで買った\nインスタント空気入れの缶だけが"
+skip_checks = [{code="subtitle_gap_too_short",reason="充气罐插画直接切入"}]
+
+[[operations]]
+op = "edit"
+segment_id = "1-s35"
+start = 94.528
+end = 96.630
+ja = "虚しく残っていましたね"
+skip_checks = [{code="subtitle_gap_too_short",reason="画面放大与原字幕直接切换"}]
+
+[[operations]]
+op = "edit"
+segment_id = "1-s36"
+start = 96.630
+end = 97.297
+ja = "まあ私が"
+skip_checks = [{code="subtitle_gap_too_short",reason="白底口播硬切"}]
+
+[[operations]]
+op = "delete"
+segment_id = "1-s37"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s38"
+start = 97.297
+end = 100.200
+ja = "鍵をかけていないのが悪い"
+skip_checks = [{code="subtitle_gap_too_short",reason="切入元凶旁注镜头"}]
+
+[[operations]]
+op = "edit"
+segment_id = "1-s39"
+start = 100.200
+end = 102.302
+ja = "盗む方がもっと悪い"
+skip_checks = [{code="subtitle_gap_too_short",reason="原字幕逐帧连切"}]
+
+[[operations]]
+op = "edit"
+segment_id = "1-s40"
+start = 102.302
+end = 104.938
+ja = "そんなに使いたいなら共用を許容してあげるので"
+skip_checks = [{code="subtitle_gap_too_short",reason="原字幕逐帧连切"}]
+
+[[operations]]
+op = "edit"
+segment_id = "1-s41"
+start = 104.938
+end = 106.607
+ja = "一緒に使いませんか？"
+skip_checks = [{code="subtitle_gap_too_short",reason="切入強要旁注镜头"}]
+
+[[operations]]
+op = "edit"
+segment_id = "1-s42"
+start = 106.607
+end = 108.041
+ja = "盗人の人～"
+skip_checks = [{code="subtitle_gap_too_short",reason="原字幕逐帧连切"}]
+
+[[operations]]
+op = "edit"
+segment_id = "1-s43"
+start = 108.041
+end = 109.876
+ja = "見てたら連絡ください"
+skip_checks = [{code="subtitle_gap_too_short",reason="原字幕逐帧连切"}]
+
+[[operations]]
+op = "delete"
+segment_id = "1-s44"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s45"
+start = 109.876
+end = 110.911
+ja = "怒ってないです"
+skip_checks = [{code="subtitle_gap_too_short",reason="原字幕逐帧连切"}]
+
+[[operations]]
+op = "edit"
+segment_id = "1-s46"
+start = 110.911
+end = 112.579
+ja = "怒ってないですよー"
+skip_checks = [{code="subtitle_gap_too_short",reason="火焰背景直接切为强调大字"}]
+
+[[operations]]
+op = "edit"
+segment_id = "1-s47"
+start = 112.579
+end = 113.180
+ja = "ということで"
+skip_checks = [{code="subtitle_gap_too_short",reason="原字幕逐帧连切"}]
+
+[[operations]]
+op = "edit"
+segment_id = "1-s48"
+start = 114.681
+end = 117.217
+ja = "盗まれオンボロ自転車と行くはずだった場所"
+skip_checks = [{code="subtitle_gap_too_short",reason="粉色自行车插画直接切入"}]
+
+[[operations]]
+op = "edit"
+segment_id = "1-s49"
+start = 118.285
+end = 119.086
+ja = "徒歩で"
+skip_checks = [{code="subtitle_gap_too_short",reason="黑底落点直接切入"}]
+
+[[operations]]
+op = "edit"
+segment_id = "1-s50"
+start = 119.086
+end = 120.487
+ja = "そして後半は未練タラタラで"
+skip_checks = [{code="subtitle_gap_too_short",reason="原字幕逐帧连切"}]
+
+[[operations]]
+op = "edit"
+segment_id = "1-s51"
+start = 122.155
+end = 123.790
+ja = "彼に送るレクイエム"
+skip_checks = [{code="subtitle_gap_too_short",reason="教堂画面直接切入"}]
+
+[[operations]]
+op = "edit"
+segment_id = "1-s52"
+start = 123.790
+end = 125.926
+ja = "涙無しには見られませんね"
+skip_checks = [{code="subtitle_gap_too_short",reason="原字幕逐帧连切"}]
+
+[[operations]]
+op = "edit"
+segment_id = "1-s53"
+start = 125.926
+end = 127.527
+ja = "それではどうぞ"
+skip_checks = [{code="subtitle_gap_too_short",reason="原字幕逐帧连切"}]
+
+[[operations]]
+op = "insert"
+segment_id = "1-s2b"
+start = 2.636
+end = 4.438
+speaker = "speaker_0"
+ja = "返してもらっていいですか？"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s2b"
+skip_checks = [{code="subtitle_gap_too_short",reason="开头第三个质问紧接上屏"}]
+
+[[operations]]
+op = "insert"
+segment_id = "1-s3b"
+start = 6.874
+end = 8.475
+speaker = "speaker_0"
+ja = "エモーショナルでいいですよね"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s3b"
+skip_checks = [{code="subtitle_gap_too_short",reason="从歌词引语直接切回叙述"}]
+
+[[operations]]
+op = "insert"
+segment_id = "1-s7b"
+start = 18.819
+end = 20.287
+speaker = "speaker_0"
+ja = "なにしてはる～"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s7b"
+skip_checks = [{code="subtitle_gap_too_short",reason="招呼语紧接前屏称呼"}]
+
+[[operations]]
+op = "insert"
+segment_id = "1-s7c"
+start = 20.287
+end = 22.890
+speaker = "speaker_0"
+ja = "どうも傘を盗まれたことのないしてはるです"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s7c"
+skip_checks = [{code="subtitle_gap_too_short",reason="原画自我介绍接上招呼语"}]
+
+[[operations]]
+op = "insert"
+segment_id = "1-s10b"
+start = 30.664
+end = 33.367
+speaker = "speaker_0"
+ja = "大体は最終的に手元に帰ってきますし"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s10b"
+skip_checks = [{code="subtitle_gap_too_short",reason="原字幕逐帧连切"}]
+
+[[operations]]
+op = "insert"
+segment_id = "1-s16b"
+start = 44.144
+end = 45.579
+speaker = "speaker_0"
+ja = "お金がなくてケチるあまり"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s16b"
+skip_checks = [{code="subtitle_gap_too_short",reason="原字幕逐帧连切"}]
+
+[[operations]]
+op = "insert"
+segment_id = "1-s23b"
+start = 61.929
+end = 64.131
+speaker = "speaker_0"
+ja = "あとで調べたら普通にその価格帯で"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s23b"
+skip_checks = [{code="subtitle_gap_too_short",reason="标价画面直接切入"}]
+
+[[operations]]
+op = "insert"
+segment_id = "1-s27b"
+start = 70.404
+end = 72.039
+speaker = "speaker_0"
+ja = "道中あまりの坂の多さで"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s27b"
+skip_checks = [{code="subtitle_gap_too_short",reason="黑底转折直接切入"}]
+
+[[operations]]
+op = "insert"
+segment_id = "1-s29b"
+start = 76.910
+end = 78.245
+speaker = "speaker_0"
+ja = "途中で雨も降ってきて"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s29b"
+skip_checks = [{code="subtitle_gap_too_short",reason="雨中特写直接切入"}]
+
+[[operations]]
+op = "insert"
+segment_id = "1-s30b"
+start = 79.413
+end = 81.915
+speaker = "speaker_0"
+ja = "「もう全部投げ捨てて電車で帰っちゃおうよ…」"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s30b"
+skip_checks = [{code="subtitle_gap_too_short",reason="心中低语与粉色背景一同切入"},{code="ja_terminal_punctuation",reason="原画引语中的省略号表现低语"}]
+
+[[operations]]
+op = "insert"
+segment_id = "1-s31b"
+start = 83.917
+end = 84.918
+speaker = "speaker_0"
+ja = "振り切りました"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s31b"
+skip_checks = [{code="subtitle_gap_too_short",reason="黑底笔刷字接前屏"}]
+
+[[operations]]
+op = "insert"
+segment_id = "1-s33b"
+start = 89.289
+end = 91.291
+speaker = "speaker_0"
+ja = "朝起きたら跡形も無くなっていて"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s33b"
+skip_checks = [{code="subtitle_gap_too_short",reason="黑底揭示结果直接切入"}]
+
+[[operations]]
+op = "insert"
+segment_id = "1-s47b"
+start = 113.180
+end = 113.981
+speaker = "speaker_0"
+ja = "図らずも！"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s47b"
+skip_checks = [{code="subtitle_gap_too_short",reason="闪出强调词"}]
+
+[[operations]]
+op = "insert"
+segment_id = "1-s47c"
+start = 113.981
+end = 114.681
+speaker = "speaker_0"
+ja = "今回はそんな"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s47c"
+skip_checks = [{code="subtitle_gap_too_short",reason="前屏强调词立即切回原字幕"}]
+
+[[operations]]
+op = "insert"
+segment_id = "1-s48b"
+start = 117.217
+end = 118.285
+speaker = "speaker_0"
+ja = "行こうと思います"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s48b"
+skip_checks = [{code="subtitle_gap_too_short",reason="原字幕逐帧连切"}]
+
+[[operations]]
+op = "insert"
+segment_id = "1-s50b"
+start = 120.487
+end = 122.155
+speaker = "speaker_0"
+ja = "結局チャリをレンタルします"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s50b"
+skip_checks = [{code="subtitle_gap_too_short",reason="黑底预告直接切入"}]
+
+[[operations]]
+op = "edit"
+segment_id = "1-s54"
+start = 132.232
+end = 132.866
+ja = "ということで"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s55"
+start = 134.801
+end = 136.770
+ja = "初っ端から処理済みの吐瀉物"
+skip_checks = [{code="subtitle_gap_too_short",reason="大字直接切入"}]
+
+[[operations]]
+op = "edit"
+segment_id = "1-s56"
+start = 138.505
+end = 141.241
+ja = "まだこの時間は人がたくさんいるみたいです"
+skip_checks = [{code="subtitle_gap_too_short",reason="站台直接切到商业街"}]
+
+[[operations]]
+op = "edit"
+segment_id = "1-s57"
+start = 141.241
+end = 143.243
+ja = "それでは向かってまいりますよ"
+skip_checks = [{code="subtitle_gap_too_short",reason="原字幕逐帧连切"}]
+
+[[operations]]
+op = "edit"
+segment_id = "1-s58"
+start = 143.243
+end = 144.444
+ja = "今回の目的地は"
+skip_checks = [{code="subtitle_gap_too_short",reason="中央立绘与字幕直接切入"}]
+
+[[operations]]
+op = "edit"
+segment_id = "1-s59"
+start = 146.313
+end = 148.949
+ja = "どうやら日本の五大工場夜景の一つで"
+skip_checks = [{code="subtitle_gap_too_short",reason="资料卡与字幕同时切入"}]
+
+[[operations]]
+op = "edit"
+segment_id = "1-s60"
+start = 150.317
+end = 152.853
+ja = "自転車を漕ぎながら曲を作った場所として"
+skip_checks = [{code="subtitle_gap_too_short",reason="原字幕逐帧连切"}]
+
+[[operations]]
+op = "edit"
+segment_id = "1-s61"
+start = 152.853
+end = 154.454
+ja = "有名な聖地みたいです"
+skip_checks = [{code="subtitle_gap_too_short",reason="原字幕逐帧连切"}]
+
+[[operations]]
+op = "edit"
+segment_id = "1-s62"
+start = 154.454
+end = 155.589
+ja = "あの頃テレビで見て"
+skip_checks = [{code="subtitle_gap_too_short",reason="夜间灯光镜头直接切入"}]
+
+[[operations]]
+op = "edit"
+segment_id = "1-s63"
+start = 157.491
+end = 159.393
+ja = "羨ましかった記憶があります"
+skip_checks = [{code="subtitle_gap_too_short",reason="羡慕的重点以大字直接切入"}]
+
+[[operations]]
+op = "edit"
+segment_id = "1-s64"
+start = 159.393
+end = 159.993
+ja = "しかし！"
+skip_checks = [{code="subtitle_gap_too_short",reason="转折短字直接切入"}]
+
+[[operations]]
+op = "edit"
+segment_id = "1-s65"
+start = 161.928
+end = 164.364
+ja = "これでいつでも自転車を漕いで行けるんだ！"
+skip_checks = [{code="subtitle_gap_too_short",reason="原字幕逐帧连切"}]
+
+[[operations]]
+op = "edit"
+segment_id = "1-s66"
+start = 164.364
+end = 166.833
+ja = "Always Starlight Parade"
+skip_checks = [{code="subtitle_gap_too_short",reason="英文歌名梗大字与上屏连切"}]
+
+[[operations]]
+op = "edit"
+segment_id = "1-s67"
+start = 166.833
+end = 168.969
+ja = "と思って『いつでも』を先延ばしにしていたら"
+skip_checks = [{code="subtitle_gap_too_short",reason="原字幕逐帧连切"}]
+
+[[operations]]
+op = "edit"
+segment_id = "1-s68"
+start = 168.969
+end = 170.637
+ja = "こんなことになってしまいました"
+skip_checks = [{code="subtitle_gap_too_short",reason="吐槽大字直接切入"}]
+
+[[operations]]
+op = "edit"
+segment_id = "1-s69"
+start = 170.637
+end = 172.305
+ja = "後悔先にただず"
+skip_checks = [{code="subtitle_gap_too_short",reason="中央立绘切回右侧时字幕连切"}]
+
+[[operations]]
+op = "edit"
+segment_id = "1-s70"
+start = 173.140
+end = 176.276
+ja = "近くに住んでいたって\nきっと行かなかったことでしょう"
+skip_checks = [{code="subtitle_gap_too_short",reason="保留原画两行连切"}]
+
+[[operations]]
+op = "edit"
+segment_id = "1-s71"
+start = 176.276
+end = 178.745
+ja = "適当に綺麗な街並みの方に歩いていたら"
+skip_checks = [{code="subtitle_gap_too_short",reason="原字幕逐帧连切"}]
+
+[[operations]]
+op = "edit"
+segment_id = "1-s72"
+start = 180.180
+end = 181.948
+ja = "おお、なんかのカードゲーム"
+skip_checks = [{code="subtitle_gap_too_short",reason="到地面卡片镜头的连续口播"},{code="ja_common_punctuation",reason="原画保留感叹后的顿号"}]
+
+[[operations]]
+op = "edit"
+segment_id = "1-s73"
+start = 181.948
+end = 183.050
+ja = "散らばってますね"
+skip_checks = [{code="subtitle_gap_too_short",reason="原字幕逐帧连切"}]
+
+[[operations]]
+op = "edit"
+segment_id = "1-s74"
+start = 183.050
+end = 184.818
+ja = "勝負に負けて散った跡"
+skip_checks = [{code="subtitle_gap_too_short",reason="卡片梗大字直接切入"}]
+
+[[operations]]
+op = "edit"
+segment_id = "1-s75"
+start = 184.818
+end = 187.287
+ja = "プレイヤーの手袋らしきもの"
+skip_checks = [{code="subtitle_gap_too_short",reason="切至手套镜头"}]
+
+[[operations]]
+op = "edit"
+segment_id = "1-s76"
+start = 187.287
+end = 189.823
+ja = "勝負のむごさを痛切に感じますね"
+skip_checks = [{code="subtitle_gap_too_short",reason="原字幕逐帧连切"}]
+
+[[operations]]
+op = "edit"
+segment_id = "1-s77"
+start = 189.823
+end = 191.291
+ja = "安らかに…"
+skip_checks = [{code="subtitle_gap_too_short",reason="原字幕逐帧连切"},{code="ja_terminal_punctuation",reason="原画省略号表现悼念的口吻"}]
+
+[[operations]]
+op = "edit"
+segment_id = "1-s78"
+start = 191.291
+end = 193.126
+ja = "歩行者用通路ですね"
+skip_checks = [{code="subtitle_gap_too_short",reason="切至步行者牌"}]
+
+[[operations]]
+op = "edit"
+segment_id = "1-s79"
+start = 193.126
+end = 194.594
+ja = "ここを歩いていきましょう"
+skip_checks = [{code="subtitle_gap_too_short",reason="原字幕逐帧连切"}]
+
+[[operations]]
+op = "edit"
+segment_id = "1-s80"
+start = 194.594
+end = 195.696
+ja = "歩行者なので"
+skip_checks = [{code="subtitle_gap_too_short",reason="步行者梗大字直接切入"}]
+
+[[operations]]
+op = "edit"
+segment_id = "1-s81"
+start = 195.696
+end = 197.931
+ja = "銀杏並木が綺麗ですね"
+skip_checks = [{code="subtitle_gap_too_short",reason="切至银杏街景"}]
+
+[[operations]]
+op = "edit"
+segment_id = "1-s82"
+start = 197.931
+end = 199.733
+ja = "道中なだらかに整備されていて"
+skip_checks = [{code="subtitle_gap_too_short",reason="原字幕逐帧连切"}]
+
+[[operations]]
+op = "edit"
+segment_id = "1-s83"
+start = 200.767
+end = 203.670
+ja = "非常に『自転車で走りやすそうな道』で"
+skip_checks = [{code="subtitle_gap_too_short",reason="引出自行车梗的强调大字直接切入"}]
+
+[[operations]]
+op = "edit"
+segment_id = "1-s84"
+start = 203.670
+end = 205.272
+ja = "あ、自転車だ"
+skip_checks = [{code="subtitle_gap_too_short",reason="路边的车与字幕同时切入"},{code="ja_common_punctuation",reason="感叹后的顿号来自原画"}]
+
+[[operations]]
+op = "delete"
+segment_id = "1-s85"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s86"
+start = 205.272
+end = 206.707
+ja = "全く、こんなとこに置いてたら"
+skip_checks = [{code="subtitle_gap_too_short",reason="原字幕逐帧连切"},{code="ja_common_punctuation",reason="原画保留叹语后的停顿"}]
+
+[[operations]]
+op = "edit"
+segment_id = "1-s87"
+start = 208.041
+end = 212.813
+ja = "放置自転車は盗まないのにアパートの駐輪場自転車は盗むんですね"
+skip_checks = [{code="subtitle_gap_too_short",reason="中央立绘与原字幕同时切入"},{code="ja_line_hard_limit",reason="原画压窄字形将整句同屏显示"}]
+
+[[operations]]
+op = "delete"
+segment_id = "1-s88"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s89"
+start = 212.813
+end = 214.147
+ja = "せっかく徒歩で来ているので"
+skip_checks = [{code="subtitle_gap_too_short",reason="立绘切回右侧外景"}]
+
+[[operations]]
+op = "edit"
+segment_id = "1-s90"
+start = 216.216
+end = 217.651
+ja = "したいですよね"
+skip_checks = [{code="subtitle_gap_too_short",reason="原字幕逐帧连切"}]
+
+[[operations]]
+op = "edit"
+segment_id = "1-s91"
+start = 217.651
+end = 219.786
+ja = "自転車じゃできないこと…"
+skip_checks = [{code="subtitle_gap_too_short",reason="便利店模糊画面与字幕同时切入"},{code="ja_terminal_punctuation",reason="原画省略号把答案留到下一屏"}]
+
+[[operations]]
+op = "edit"
+segment_id = "1-s92"
+start = 219.786
+end = 220.554
+ja = "So～"
+skip_checks = [{code="subtitle_gap_too_short",reason="原画英文谐音接上前屏"}]
+
+[[operations]]
+op = "edit"
+segment_id = "1-s93"
+start = 220.554
+end = 221.621
+ja = "飲酒"
+skip_checks = [{code="subtitle_gap_too_short",reason="揭晓大字直接切入"}]
+
+[[operations]]
+op = "edit"
+segment_id = "1-s94"
+start = 221.621
+end = 224.858
+ja = "肉体の操縦なら飲酒運転OK"
+skip_checks = [{code="subtitle_gap_too_short",reason="原字幕逐帧连切"}]
+
+[[operations]]
+op = "edit"
+segment_id = "1-s95"
+start = 224.858
+end = 226.259
+ja = "やったー！"
+skip_checks = [{code="subtitle_gap_too_short",reason="原字幕逐帧连切"}]
+
+[[operations]]
+op = "edit"
+segment_id = "1-s96"
+start = 226.259
+end = 227.561
+ja = "乾杯"
+skip_checks = [{code="subtitle_gap_too_short",reason="干杯表情与原字幕直接切换"}]
+
+[[operations]]
+op = "edit"
+segment_id = "1-s97"
+start = 228.995
+end = 230.697
+ja = "ん～～～"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s98"
+start = 230.697
+end = 231.665
+ja = "冷た"
+skip_checks = [{code="subtitle_gap_too_short",reason="突然的大字直接切入"}]
+
+[[operations]]
+op = "edit"
+segment_id = "1-s99"
+start = 231.665
+end = 233.233
+ja = "キンキンに冷えていて"
+skip_checks = [{code="subtitle_gap_too_short",reason="原字幕逐帧连切"}]
+
+[[operations]]
+op = "edit"
+segment_id = "1-s100"
+start = 235.068
+end = 236.470
+ja = "あ、自転車"
+skip_checks = [{code="subtitle_gap_too_short",reason="再次闪出自行车镜头"},{code="ja_common_punctuation",reason="感叹后的顿号来自原画"}]
+
+[[operations]]
+op = "edit"
+segment_id = "1-s101"
+start = 236.470
+end = 238.405
+ja = "こんなところに置いてたら盗まれますよ"
+skip_checks = [{code="subtitle_gap_too_short",reason="原字幕逐帧连切"}]
+
+[[operations]]
+op = "edit"
+segment_id = "1-s102"
+start = 238.405
+end = 239.806
+ja = "乾杯"
+skip_checks = [{code="subtitle_gap_too_short",reason="突然切回酒罐大字"}]
+
+[[operations]]
+op = "edit"
+segment_id = "1-s103"
+start = 239.806
+end = 241.274
+ja = "あ、自転車"
+skip_checks = [{code="subtitle_gap_too_short",reason="又一次闪出自行车镜头"},{code="ja_common_punctuation",reason="感叹后的顿号来自原画"}]
+
+[[operations]]
+op = "edit"
+segment_id = "1-s104"
+start = 241.274
+end = 242.676
+ja = "こんなところに置いてたら盗まれますよ"
+skip_checks = [{code="subtitle_gap_too_short",reason="快切重复梗以原画大字定时"}]
+
+[[operations]]
+op = "delete"
+segment_id = "1-s105"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s106"
+start = 242.676
+end = 244.244
+ja = "乾杯"
+skip_checks = [{code="subtitle_gap_too_short",reason="干杯小字和同屏的もうやめて一起切入"}]
+
+[[operations]]
+op = "insert"
+segment_id = "1-s54b"
+start = 132.866
+end = 134.801
+speaker = "speaker_0"
+ja = "川崎駅にやって参りました"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s54b"
+skip_checks = [{code="subtitle_gap_too_short",reason="辅以站台画面的报站句直接切入"}]
+
+[[operations]]
+op = "insert"
+segment_id = "1-s55b"
+start = 136.770
+end = 138.505
+speaker = "speaker_0"
+ja = "かなり幸先が良いですね"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s55b"
+skip_checks = [{code="subtitle_gap_too_short",reason="吐槽反话接在上一屏"}]
+
+[[operations]]
+op = "insert"
+segment_id = "1-s58b"
+start = 144.444
+end = 146.313
+speaker = "speaker_0"
+ja = "川崎にある工場夜景"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s58b"
+skip_checks = [{code="subtitle_gap_too_short",reason="目的地大字紧接前面的铺垫"}]
+
+[[operations]]
+op = "insert"
+segment_id = "1-s59b"
+start = 148.949
+end = 150.317
+speaker = "speaker_0"
+ja = "SEKAI NO OWARIのFukaseさんが"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s59b"
+skip_checks = [{code="subtitle_gap_too_short",reason="资料卡结束即切回街景字幕"}]
+
+[[operations]]
+op = "insert"
+segment_id = "1-s62b"
+start = 155.589
+end = 157.491
+speaker = "speaker_0"
+ja = "咥えた指をほとんど噛みちぎるくらい"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s62b"
+skip_checks = [{code="subtitle_gap_too_short",reason="笔刷字紧接上屏"}]
+
+[[operations]]
+op = "insert"
+segment_id = "1-s64b"
+start = 159.993
+end = 161.928
+speaker = "speaker_0"
+ja = "いわゆる都会にやってきた今！"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s64b"
+skip_checks = [{code="subtitle_gap_too_short",reason="原画感叹句连续切换"}]
+
+[[operations]]
+op = "insert"
+segment_id = "1-s69b"
+start = 172.305
+end = 173.140
+speaker = "speaker_0"
+ja = "あの頃の私も"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s69b"
+skip_checks = [{code="subtitle_gap_too_short",reason="原字幕逐帧连切"}]
+
+[[operations]]
+op = "insert"
+segment_id = "1-s71b"
+start = 178.745
+end = 180.180
+speaker = "speaker_0"
+ja = "全然逆方向でした"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s71b"
+skip_checks = [{code="subtitle_gap_too_short",reason="走反方向的结论以大字切入"}]
+
+[[operations]]
+op = "insert"
+segment_id = "1-s82b"
+start = 199.733
+end = 200.767
+speaker = "speaker_0"
+ja = "素晴らしかったです"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s82b"
+skip_checks = [{code="subtitle_gap_too_short",reason="原字幕逐帧连切"}]
+
+[[operations]]
+op = "insert"
+segment_id = "1-s86b"
+start = 206.707
+end = 208.041
+speaker = "speaker_0"
+ja = "盗まれますよ"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s86b"
+skip_checks = [{code="subtitle_gap_too_short",reason="会被偷的提醒以大字直接切换"}]
+
+[[operations]]
+op = "insert"
+segment_id = "1-s89b"
+start = 214.147
+end = 216.216
+speaker = "speaker_0"
+ja = "やっぱり自転車で来ていたらできないこと"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s89b"
+skip_checks = [{code="subtitle_gap_too_short",reason="明朝体强调词组直接切入"}]
+
+[[operations]]
+op = "insert"
+segment_id = "1-s99b"
+start = 233.233
+end = 235.068
+speaker = "speaker_0"
+ja = "持ってらんないですね"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s99b"
+skip_checks = [{code="subtitle_gap_too_short",reason="原字幕逐帧连切"}]

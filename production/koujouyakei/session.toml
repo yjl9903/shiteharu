@@ -1,0 +1,63 @@
+rajio_version = "0.2.1"
+session_id = "20261206T111641-52cd3211"
+created_at = "2026-12-06T11:16:41.196Z"
+updated_at = "2026-12-06T12:45:29.869Z"
+current_stage = "done"
+
+[input]
+description = "description.md"
+media = "../../downloads/盗まれた自転車で走り出したかった工場夜景【自転車返せ】 [8K9TGb4DhEo].mkv"
+media_sha256 = "7b2482e8ea446b56f54fbc99c195e678191a8e0b807f73c41137bd22812cee66"
+
+[stages.audio]
+status = "done"
+started_at = "2026-12-06T11:16:41.200Z"
+metadata = "audio/metadata.json"
+audio = "audio/extracted.m4a"
+audio_size = 6540761
+audio_sha256 = "f63e722b796ed8f75f4035dff74cecaf7d4aef6e474d5ae58cda576da248cdf2"
+duration = 735.041
+media_sha256 = "7b2482e8ea446b56f54fbc99c195e678191a8e0b807f73c41137bd22812cee66"
+strategy = "single_file"
+completed_at = "2026-12-06T11:16:43.853Z"
+
+[stages.transcript_raw]
+status = "done"
+started_at = "2026-12-06T11:17:05.033Z"
+input_audio = "audio/extracted.m4a"
+checkpoints_dir = "transcript/raw/checkpoints"
+input_count = 1
+segments = "transcript/raw/segments.toml"
+segments_sha256 = "0054f051fe260f8394950d6738abaa8a7f37fd52d963e6befecb2560019a2eca"
+completed_at = "2026-12-06T11:17:27.536Z"
+
+[stages.transcript_work]
+status = "committed"
+source_segments = "transcript/raw/segments.toml"
+segments = "transcript/work/segments.toml"
+started_at = "2026-12-06T11:17:27.563Z"
+segments_sha256 = "43d2583d7101441960a73cf728ce3a3bc67412654b3cfef59d7faa4b9c5da8c4"
+committed_at = "2026-12-06T11:31:09.284Z"
+completed_at = "2026-12-06T11:31:09.284Z"
+
+[stages.translation_work]
+status = "committed"
+source_segments = "transcript/work/segments.toml"
+segments = "translation/work/segments.toml"
+started_at = "2026-12-06T11:31:09.287Z"
+segments_sha256 = "43aec063c7c232aa1c124bab3491a1985143bc750b055548550e4ff41214f5c9"
+committed_at = "2026-12-06T12:45:29.861Z"
+completed_at = "2026-12-06T12:45:29.861Z"
+
+[stages.export]
+status = "done"
+started_at = "2026-12-06T12:45:29.863Z"
+ja_srt = "output/盗まれた自転車で走り出したかった工場夜景【自転車返せ】.ja.srt"
+zh_srt = "output/盗まれた自転車で走り出したかった工場夜景【自転車返せ】.zh.srt"
+bilingual_ass = "output/盗まれた自転車で走り出したかった工場夜景【自転車返せ】.ja-zh.ass"
+completed_at = "2026-12-06T12:45:29.869Z"
+
+[transcription]
+provider = "elevenlabs"
+model = "scribe_v2"
+segmenter = "integrated"

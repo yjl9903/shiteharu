@@ -1,0 +1,4481 @@
+version = 1
+
+[source]
+kind = "translation"
+generated_at = "2026-12-06T11:31:09.286Z"
+
+[[segments]]
+id = "1-s1"
+start = 0
+end = 0.934
+speaker = "speaker_0"
+ja = "誰ですか？"
+zh = "谁？"
+
+[[segments]]
+id = "1-s2"
+start = 0.934
+end = 2.636
+speaker = "speaker_0"
+ja = "盗んだの誰ですか？"
+zh = "是谁偷的？"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "原画质问连续切换"
+
+[[segments]]
+id = "1-s2b"
+start = 2.636
+end = 4.438
+speaker = "speaker_0"
+ja = "返してもらっていいですか？"
+zh = "能还给我吗？"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "开头第三个质问紧接上屏"
+
+[[segments]]
+id = "1-s3"
+start = 4.438
+end = 6.874
+speaker = "speaker_0"
+ja = "「盗んだバイクで走り出す」って若気の至り"
+zh = "「骑上偷来的摩托就跑」 好个年少轻狂"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "紧接上一屏切至粉色背景"
+
+[[segments]]
+id = "1-s3b"
+start = 6.874
+end = 8.475
+speaker = "speaker_0"
+ja = "エモーショナルでいいですよね"
+zh = "还挺有感觉的 是吧"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "从歌词引语直接切回叙述"
+
+[[segments]]
+id = "1-s4"
+start = 8.475
+end = 9.843
+speaker = "speaker_0"
+ja = "いいですよねー"
+zh = "是挺好啊——"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "黑底反问与前句硬切"
+
+[[segments]]
+id = "1-s5"
+start = 9.843
+end = 11.144
+speaker = "speaker_0"
+ja = "盗んだ側は"
+zh = "对偷车的人来说"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "讽刺的落点直接切入"
+
+[[segments]]
+id = "1-s6"
+start = 15.249
+end = 16.183
+speaker = "speaker_0"
+ja = "ばんわんこ～"
+zh = "汪上好～"
+
+[[segments]]
+id = "1-s7"
+start = 16.183
+end = 18.819
+speaker = "speaker_0"
+ja = "傘、盗まれがちな皆さーん"
+zh = "雨伞老被人偷的各位——"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "问候直接切换"
+
+[[segments.skip_checks]]
+code = "ja_common_punctuation"
+reason = "原画以顿号分开称呼"
+
+[[segments]]
+id = "1-s7b"
+start = 18.819
+end = 20.287
+speaker = "speaker_0"
+ja = "なにしてはる～"
+zh = "都在干嘛哈噜～"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "招呼语紧接前屏称呼"
+
+[[segments]]
+id = "1-s7c"
+start = 20.287
+end = 22.89
+speaker = "speaker_0"
+ja = "どうも傘を盗まれたことのないしてはるです"
+zh = "大家好 我是没被偷过伞的 してはる"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "原画自我介绍接上招呼语"
+
+[[segments]]
+id = "1-s8"
+start = 22.89
+end = 25.459
+speaker = "speaker_0"
+ja = "いつも透明なビニール傘を使用しているんですが"
+zh = "我一直用的都是透明塑料伞"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "雨伞插画与字幕一同切入"
+
+[[segments]]
+id = "1-s9"
+start = 25.459
+end = 28.595
+speaker = "speaker_0"
+ja = "記憶上まだ傘を盗まれたことないんですよね"
+zh = "印象里还真没被偷过"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "伞架画面直接切入"
+
+[[segments]]
+id = "1-s10"
+start = 28.595
+end = 30.664
+speaker = "speaker_0"
+ja = "何かと落としたり無くしたりしがちですが"
+zh = "我这人倒是动不动就丢三落四"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "原字幕逐帧连切"
+
+[[segments]]
+id = "1-s10b"
+start = 30.664
+end = 33.367
+speaker = "speaker_0"
+ja = "大体は最終的に手元に帰ってきますし"
+zh = "不过东西最后多半都能找回来"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "原字幕逐帧连切"
+
+[[segments]]
+id = "1-s11"
+start = 33.367
+end = 35.769
+speaker = "speaker_0"
+ja = "まして「盗まれる」ことは\nほとんどなかったです"
+zh = "至于「被人偷」 那就更少见了"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "原字幕逐帧连切"
+
+[[segments.skip_checks]]
+code = "ja_line_break_can_merge_soft"
+reason = "原画分两行，上行强调盗まれる"
+
+[[segments]]
+id = "1-s12"
+start = 35.769
+end = 38.405
+speaker = "speaker_0"
+ja = "日本の治安って素晴らしいなあ～なんて"
+zh = "日本的治安可真好啊～"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "粉色背景与字幕一同切入"
+
+[[segments]]
+id = "1-s13"
+start = 38.405
+end = 40.007
+speaker = "speaker_0"
+ja = "思って“いました”"
+zh = "我“以前”是这么想的"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "黑底转折直接切入"
+
+[[segments]]
+id = "1-s14"
+start = 40.007
+end = 40.541
+speaker = "speaker_0"
+ja = "そう"
+zh = "对"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "原字幕逐帧连切"
+
+[[segments]]
+id = "1-s15"
+start = 40.541
+end = 42.776
+speaker = "speaker_0"
+ja = "自転車が盗まれるまでは"
+zh = "直到我的自行车被偷"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "揭示丢车直接切入"
+
+[[segments]]
+id = "1-s16"
+start = 42.776
+end = 44.144
+speaker = "speaker_0"
+ja = "愛チャリとの出会いはそう…"
+zh = "说起我和爱车的初遇"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "原字幕逐帧连切"
+
+[[segments.skip_checks]]
+code = "ja_terminal_punctuation"
+reason = "原画省略号引出回忆"
+
+[[segments]]
+id = "1-s16b"
+start = 44.144
+end = 45.579
+speaker = "speaker_0"
+ja = "お金がなくてケチるあまり"
+zh = "那会儿没钱 一心想省钱"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "原字幕逐帧连切"
+
+[[segments]]
+id = "1-s17"
+start = 45.579
+end = 47.848
+speaker = "speaker_0"
+ja = "ジモティで購入"
+zh = "就上 Jimoty 淘了辆自行车"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "平台名大字直接切入"
+
+[[segments]]
+id = "1-s18"
+start = 47.848
+end = 48.916
+speaker = "speaker_0"
+ja = "隣県の"
+zh = "隔壁县的"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "黑底补充地点直接切入"
+
+[[segments]]
+id = "1-s19"
+start = 48.916
+end = 59.259
+speaker = "speaker_0"
+ja = "鍵とライト付きって書いてあったから買ったのに実際見たらどっちもついてなくてでもわざわざ遠くまで行ったし手ぶらで帰るのも癪だからって結局スマホのライトをかざしながら漕いで連れて帰ったボロボロの折りたたみ"
+zh = "车锁和车灯都配好了 卖家写得清清楚楚 我这才买的 结果到那儿一看 锁也没有 灯也没有 可我都特地跑这么远来买车了 就这么空手回去 想想又实在不甘心 最后只好把手机举起来 靠那点光照着路 就这么一路蹬着骑回了家 骑的还是辆破破烂烂的折叠车"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "绘图与滚字逐帧切入"
+
+[[segments.skip_checks]]
+code = "ja_line_hard_limit"
+reason = "同一行字幕从右向左连续滚过画面"
+
+[[segments.skip_checks]]
+code = "duration_too_long"
+reason = "从首字进入至滚字镜头切出共10.343秒"
+
+[[segments.skip_checks]]
+code = "zh_line_hard_limit"
+reason = "与原画同场连续滚动，整行按运动速度依次进入画面"
+
+[[segments]]
+id = "1-s22"
+start = 59.259
+end = 60.394
+speaker = "speaker_0"
+ja = "詐欺自転車"
+zh = "这辆坑人的自行车"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "滚字硬切至静止大字"
+
+[[segments]]
+id = "1-s23"
+start = 60.394
+end = 61.929
+speaker = "speaker_0"
+ja = "1万円で買ったんですけど"
+zh = "我花了一万日元买的"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "报价接黑底大字直接切换"
+
+[[segments]]
+id = "1-s23b"
+start = 61.929
+end = 64.131
+speaker = "speaker_0"
+ja = "あとで調べたら普通にその価格帯で"
+zh = "后来一查才发现 这个价钱"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "标价画面直接切入"
+
+[[segments]]
+id = "1-s24"
+start = 64.131
+end = 65.365
+speaker = "speaker_0"
+ja = "ギリ買えそう"
+zh = "都快够买辆新的了"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "价签切到脸上的吐槽"
+
+[[segments]]
+id = "1-s25"
+start = 65.365
+end = 67.034
+speaker = "speaker_0"
+ja = "購入するとき地図で確認したら"
+zh = "买之前我看了眼地图"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "原字幕逐帧连切"
+
+[[segments]]
+id = "1-s26"
+start = 67.034
+end = 68.936
+speaker = "speaker_0"
+ja = "自転車で4時間くらいの距離だったので"
+zh = "骑车也就四个小时的路"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "原字幕逐帧连切"
+
+[[segments]]
+id = "1-s27"
+start = 68.936
+end = 70.404
+speaker = "speaker_0"
+ja = "まあいけるだろと思ったら"
+zh = "想着应该骑得回来吧"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "原字幕逐帧连切"
+
+[[segments]]
+id = "1-s27b"
+start = 70.404
+end = 72.039
+speaker = "speaker_0"
+ja = "道中あまりの坂の多さで"
+zh = "哪想到一路上全是坡"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "黑底转折直接切入"
+
+[[segments]]
+id = "1-s28"
+start = 72.039
+end = 75.208
+speaker = "speaker_0"
+ja = "結果6時間以上"
+zh = "结果骑了六个多小时才到家"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "结果与上一屏硬切"
+
+[[segments]]
+id = "1-s29"
+start = 75.208
+end = 76.91
+speaker = "speaker_0"
+ja = "7キロ弱のリュックを背負いながら"
+zh = "我背着快七公斤重的包"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "原字幕逐帧连切"
+
+[[segments]]
+id = "1-s29b"
+start = 76.91
+end = 78.245
+speaker = "speaker_0"
+ja = "途中で雨も降ってきて"
+zh = "半道上还下起了雨"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "雨中特写直接切入"
+
+[[segments]]
+id = "1-s30"
+start = 78.245
+end = 79.413
+speaker = "speaker_0"
+ja = "県を跨いだあたりで"
+zh = "刚过县界那会儿"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "原字幕逐帧连切"
+
+[[segments]]
+id = "1-s30b"
+start = 79.413
+end = 81.915
+speaker = "speaker_0"
+ja = "「もう全部投げ捨てて電車で帰っちゃおうよ…」"
+zh = "「干脆全扔了 坐电车回家吧」"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "心中低语与粉色背景一同切入"
+
+[[segments.skip_checks]]
+code = "ja_terminal_punctuation"
+reason = "原画引语中的省略号表现低语"
+
+[[segments]]
+id = "1-s31"
+start = 81.915
+end = 83.917
+speaker = "speaker_0"
+ja = "という悪魔の囁きを幾度となく"
+zh = "恶魔在我耳边念叨了不知多少回"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "从引语直接切回口播"
+
+[[segments]]
+id = "1-s31b"
+start = 83.917
+end = 84.918
+speaker = "speaker_0"
+ja = "振り切りました"
+zh = "我都忍住了"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "黑底笔刷字接前屏"
+
+[[segments]]
+id = "1-s32"
+start = 84.918
+end = 87.921
+speaker = "speaker_0"
+ja = "しかし苦楽を共にすれば絆は深まるもの"
+zh = "可共过患难 感情总归会深一点"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "从黑底直接切为彩色抒情画面"
+
+[[segments]]
+id = "1-s33"
+start = 87.921
+end = 89.289
+speaker = "speaker_0"
+ja = "そんな思い出のチャリ"
+zh = "有这么多回忆的一辆车"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "原字幕逐帧连切"
+
+[[segments]]
+id = "1-s33b"
+start = 89.289
+end = 91.291
+speaker = "speaker_0"
+ja = "朝起きたら跡形も無くなっていて"
+zh = "一觉醒来 连个影子都没了"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "黑底揭示结果直接切入"
+
+[[segments]]
+id = "1-s34"
+start = 91.291
+end = 94.528
+speaker = "speaker_0"
+ja = "あとには100円ショップで買った\nインスタント空気入れの缶だけが"
+zh = "只剩百元店买的那罐便携充气剂"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "充气罐插画直接切入"
+
+[[segments]]
+id = "1-s35"
+start = 94.528
+end = 96.63
+speaker = "speaker_0"
+ja = "虚しく残っていましたね"
+zh = "孤零零地留在原地"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "画面放大与原字幕直接切换"
+
+[[segments]]
+id = "1-s36"
+start = 96.63
+end = 97.297
+speaker = "speaker_0"
+ja = "まあ私が"
+zh = "好吧"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "白底口播硬切"
+
+[[segments]]
+id = "1-s38"
+start = 97.297
+end = 100.2
+speaker = "speaker_0"
+ja = "鍵をかけていないのが悪い"
+zh = "没锁车是我不对"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "切入元凶旁注镜头"
+
+[[segments]]
+id = "1-s39"
+start = 100.2
+end = 102.302
+speaker = "speaker_0"
+ja = "盗む方がもっと悪い"
+zh = "可偷车的人更不对吧"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "原字幕逐帧连切"
+
+[[segments]]
+id = "1-s40"
+start = 102.302
+end = 104.938
+speaker = "speaker_0"
+ja = "そんなに使いたいなら共用を許容してあげるので"
+zh = "真那么想骑 我也不是不能跟你共用"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "原字幕逐帧连切"
+
+[[segments]]
+id = "1-s41"
+start = 104.938
+end = 106.607
+speaker = "speaker_0"
+ja = "一緒に使いませんか？"
+zh = "咱俩轮着骑怎么样？"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "切入強要旁注镜头"
+
+[[segments]]
+id = "1-s42"
+start = 106.607
+end = 108.041
+speaker = "speaker_0"
+ja = "盗人の人～"
+zh = "偷车的那位～"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "原字幕逐帧连切"
+
+[[segments]]
+id = "1-s43"
+start = 108.041
+end = 109.876
+speaker = "speaker_0"
+ja = "見てたら連絡ください"
+zh = "看到了请联系我"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "原字幕逐帧连切"
+
+[[segments]]
+id = "1-s45"
+start = 109.876
+end = 110.911
+speaker = "speaker_0"
+ja = "怒ってないです"
+zh = "我没生气"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "原字幕逐帧连切"
+
+[[segments]]
+id = "1-s46"
+start = 110.911
+end = 112.579
+speaker = "speaker_0"
+ja = "怒ってないですよー"
+zh = "我没生气哦——"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "火焰背景直接切为强调大字"
+
+[[segments]]
+id = "1-s47"
+start = 112.579
+end = 113.18
+speaker = "speaker_0"
+ja = "ということで"
+zh = "于是"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "原字幕逐帧连切"
+
+[[segments]]
+id = "1-s47b"
+start = 113.18
+end = 113.981
+speaker = "speaker_0"
+ja = "図らずも！"
+zh = "阴差阳错！"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "闪出强调词"
+
+[[segments]]
+id = "1-s47c"
+start = 113.981
+end = 114.681
+speaker = "speaker_0"
+ja = "今回はそんな"
+zh = "这次呢"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "前屏强调词立即切回原字幕"
+
+[[segments]]
+id = "1-s48"
+start = 114.681
+end = 117.217
+speaker = "speaker_0"
+ja = "盗まれオンボロ自転車と行くはずだった場所"
+zh = "原本想骑那辆被偷的破车去的地方"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "粉色自行车插画直接切入"
+
+[[segments]]
+id = "1-s48b"
+start = 117.217
+end = 118.285
+speaker = "speaker_0"
+ja = "行こうと思います"
+zh = "我还是要去"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "原字幕逐帧连切"
+
+[[segments]]
+id = "1-s49"
+start = 118.285
+end = 119.086
+speaker = "speaker_0"
+ja = "徒歩で"
+zh = "走着去"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "黑底落点直接切入"
+
+[[segments]]
+id = "1-s50"
+start = 119.086
+end = 120.487
+speaker = "speaker_0"
+ja = "そして後半は未練タラタラで"
+zh = "可到了后半段 我实在放不下它"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "原字幕逐帧连切"
+
+[[segments]]
+id = "1-s50b"
+start = 120.487
+end = 122.155
+speaker = "speaker_0"
+ja = "結局チャリをレンタルします"
+zh = "最后还是租了辆自行车"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "黑底预告直接切入"
+
+[[segments]]
+id = "1-s51"
+start = 122.155
+end = 123.79
+speaker = "speaker_0"
+ja = "彼に送るレクイエム"
+zh = "这首安魂曲 献给它"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "教堂画面直接切入"
+
+[[segments]]
+id = "1-s52"
+start = 123.79
+end = 125.926
+speaker = "speaker_0"
+ja = "涙無しには見られませんね"
+zh = "谁看了能不流泪呢"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "原字幕逐帧连切"
+
+[[segments]]
+id = "1-s53"
+start = 125.926
+end = 127.527
+speaker = "speaker_0"
+ja = "それではどうぞ"
+zh = "那么请看"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "原字幕逐帧连切"
+
+[[segments]]
+id = "1-s54"
+start = 132.232
+end = 132.866
+speaker = "speaker_0"
+ja = "ということで"
+zh = "好啦"
+
+[[segments]]
+id = "1-s54b"
+start = 132.866
+end = 134.801
+speaker = "speaker_0"
+ja = "川崎駅にやって参りました"
+zh = "我们到川崎站了"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "辅以站台画面的报站句直接切入"
+
+[[segments]]
+id = "1-s55"
+start = 134.801
+end = 136.77
+speaker = "speaker_0"
+ja = "初っ端から処理済みの吐瀉物"
+zh = "上来就见到一摊处理过的呕吐物"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "大字直接切入"
+
+[[segments]]
+id = "1-s55b"
+start = 136.77
+end = 138.505
+speaker = "speaker_0"
+ja = "かなり幸先が良いですね"
+zh = "真是个好兆头啊"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "吐槽反话接在上一屏"
+
+[[segments]]
+id = "1-s56"
+start = 138.505
+end = 141.241
+speaker = "speaker_0"
+ja = "まだこの時間は人がたくさんいるみたいです"
+zh = "都这个点了 街上人还挺多"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "站台直接切到商业街"
+
+[[segments]]
+id = "1-s57"
+start = 141.241
+end = 143.243
+speaker = "speaker_0"
+ja = "それでは向かってまいりますよ"
+zh = "那我们出发吧"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "原字幕逐帧连切"
+
+[[segments]]
+id = "1-s58"
+start = 143.243
+end = 144.444
+speaker = "speaker_0"
+ja = "今回の目的地は"
+zh = "这次要去看的是"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "中央立绘与字幕直接切入"
+
+[[segments]]
+id = "1-s58b"
+start = 144.444
+end = 146.313
+speaker = "speaker_0"
+ja = "川崎にある工場夜景"
+zh = "川崎的工厂夜景"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "目的地大字紧接前面的铺垫"
+
+[[segments]]
+id = "1-s59"
+start = 146.313
+end = 148.949
+speaker = "speaker_0"
+ja = "どうやら日本の五大工場夜景の一つで"
+zh = "据说是日本五大工厂夜景之一"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "资料卡与字幕同时切入"
+
+[[segments]]
+id = "1-s59b"
+start = 148.949
+end = 150.317
+speaker = "speaker_0"
+ja = "SEKAI NO OWARIのFukaseさんが"
+zh = "SEKAI NO OWARI 的 Fukase"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "资料卡结束即切回街景字幕"
+
+[[segments]]
+id = "1-s60"
+start = 150.317
+end = 152.853
+speaker = "speaker_0"
+ja = "自転車を漕ぎながら曲を作った場所として"
+zh = "就在这儿边骑车边写过歌"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "原字幕逐帧连切"
+
+[[segments]]
+id = "1-s61"
+start = 152.853
+end = 154.454
+speaker = "speaker_0"
+ja = "有名な聖地みたいです"
+zh = "听说还是有名的歌迷圣地"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "原字幕逐帧连切"
+
+[[segments]]
+id = "1-s62"
+start = 154.454
+end = 155.589
+speaker = "speaker_0"
+ja = "あの頃テレビで見て"
+zh = "当年我在电视上看到"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "夜间灯光镜头直接切入"
+
+[[segments]]
+id = "1-s62b"
+start = 155.589
+end = 157.491
+speaker = "speaker_0"
+ja = "咥えた指をほとんど噛みちぎるくらい"
+zh = "差点把含在嘴里的手指都咬断了"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "笔刷字紧接上屏"
+
+[[segments]]
+id = "1-s63"
+start = 157.491
+end = 159.393
+speaker = "speaker_0"
+ja = "羨ましかった記憶があります"
+zh = "你说我当时得有多羡慕"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "羡慕的重点以大字直接切入"
+
+[[segments]]
+id = "1-s64"
+start = 159.393
+end = 159.993
+speaker = "speaker_0"
+ja = "しかし！"
+zh = "但是！"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "转折短字直接切入"
+
+[[segments]]
+id = "1-s64b"
+start = 159.993
+end = 161.928
+speaker = "speaker_0"
+ja = "いわゆる都会にやってきた今！"
+zh = "如今我也来到了所谓的大城市！"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "原画感叹句连续切换"
+
+[[segments]]
+id = "1-s65"
+start = 161.928
+end = 164.364
+speaker = "speaker_0"
+ja = "これでいつでも自転車を漕いで行けるんだ！"
+zh = "想骑车去 随时都能去！"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "原字幕逐帧连切"
+
+[[segments]]
+id = "1-s66"
+start = 164.364
+end = 166.833
+speaker = "speaker_0"
+ja = "Always Starlight Parade"
+zh = "随时都能来场星光游行！"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "英文歌名梗大字与上屏连切"
+
+[[segments]]
+id = "1-s67"
+start = 166.833
+end = 168.969
+speaker = "speaker_0"
+ja = "と思って『いつでも』を先延ばしにしていたら"
+zh = "就想着『随时都行』 一拖再拖"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "原字幕逐帧连切"
+
+[[segments]]
+id = "1-s68"
+start = 168.969
+end = 170.637
+speaker = "speaker_0"
+ja = "こんなことになってしまいました"
+zh = "结果就成这样了"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "吐槽大字直接切入"
+
+[[segments]]
+id = "1-s69"
+start = 170.637
+end = 172.305
+speaker = "speaker_0"
+ja = "後悔先にただず"
+zh = "现在后悔也晚了"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "中央立绘切回右侧时字幕连切"
+
+[[segments]]
+id = "1-s69b"
+start = 172.305
+end = 173.14
+speaker = "speaker_0"
+ja = "あの頃の私も"
+zh = "换作当年的我"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "原字幕逐帧连切"
+
+[[segments]]
+id = "1-s70"
+start = 173.14
+end = 176.276
+speaker = "speaker_0"
+ja = "近くに住んでいたって\nきっと行かなかったことでしょう"
+zh = "就算住在附近 肯定也不会去吧"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "保留原画两行连切"
+
+[[segments]]
+id = "1-s71"
+start = 176.276
+end = 178.745
+speaker = "speaker_0"
+ja = "適当に綺麗な街並みの方に歩いていたら"
+zh = "我看那边街景挺好 就随便走走"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "原字幕逐帧连切"
+
+[[segments]]
+id = "1-s71b"
+start = 178.745
+end = 180.18
+speaker = "speaker_0"
+ja = "全然逆方向でした"
+zh = "结果走反了"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "走反方向的结论以大字切入"
+
+[[segments]]
+id = "1-s72"
+start = 180.18
+end = 181.948
+speaker = "speaker_0"
+ja = "おお、なんかのカードゲーム"
+zh = "咦 是什么游戏的卡牌"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "到地面卡片镜头的连续口播"
+
+[[segments.skip_checks]]
+code = "ja_common_punctuation"
+reason = "原画保留感叹后的顿号"
+
+[[segments]]
+id = "1-s73"
+start = 181.948
+end = 183.05
+speaker = "speaker_0"
+ja = "散らばってますね"
+zh = "撒了一地呢"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "原字幕逐帧连切"
+
+[[segments]]
+id = "1-s74"
+start = 183.05
+end = 184.818
+speaker = "speaker_0"
+ja = "勝負に負けて散った跡"
+zh = "看来有人决斗落败 魂断于此"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "卡片梗大字直接切入"
+
+[[segments]]
+id = "1-s75"
+start = 184.818
+end = 187.287
+speaker = "speaker_0"
+ja = "プレイヤーの手袋らしきもの"
+zh = "这好像还是玩家的手套"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "切至手套镜头"
+
+[[segments]]
+id = "1-s76"
+start = 187.287
+end = 189.823
+speaker = "speaker_0"
+ja = "勝負のむごさを痛切に感じますね"
+zh = "这下懂了 决斗真残酷啊"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "原字幕逐帧连切"
+
+[[segments]]
+id = "1-s77"
+start = 189.823
+end = 191.291
+speaker = "speaker_0"
+ja = "安らかに…"
+zh = "安息吧"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "原字幕逐帧连切"
+
+[[segments.skip_checks]]
+code = "ja_terminal_punctuation"
+reason = "原画省略号表现悼念的口吻"
+
+[[segments]]
+id = "1-s78"
+start = 191.291
+end = 193.126
+speaker = "speaker_0"
+ja = "歩行者用通路ですね"
+zh = "是行人通道"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "切至步行者牌"
+
+[[segments]]
+id = "1-s79"
+start = 193.126
+end = 194.594
+speaker = "speaker_0"
+ja = "ここを歩いていきましょう"
+zh = "我们就走这条吧"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "原字幕逐帧连切"
+
+[[segments]]
+id = "1-s80"
+start = 194.594
+end = 195.696
+speaker = "speaker_0"
+ja = "歩行者なので"
+zh = "毕竟我是行人"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "步行者梗大字直接切入"
+
+[[segments]]
+id = "1-s81"
+start = 195.696
+end = 197.931
+speaker = "speaker_0"
+ja = "銀杏並木が綺麗ですね"
+zh = "这两排银杏真好看"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "切至银杏街景"
+
+[[segments]]
+id = "1-s82"
+start = 197.931
+end = 199.733
+speaker = "speaker_0"
+ja = "道中なだらかに整備されていて"
+zh = "一路上路面都修得平平整整"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "原字幕逐帧连切"
+
+[[segments]]
+id = "1-s82b"
+start = 199.733
+end = 200.767
+speaker = "speaker_0"
+ja = "素晴らしかったです"
+zh = "走着可舒服了"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "原字幕逐帧连切"
+
+[[segments]]
+id = "1-s83"
+start = 200.767
+end = 203.67
+speaker = "speaker_0"
+ja = "非常に『自転車で走りやすそうな道』で"
+zh = "这条路看着特别『适合骑车』"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "引出自行车梗的强调大字直接切入"
+
+[[segments]]
+id = "1-s84"
+start = 203.67
+end = 205.272
+speaker = "speaker_0"
+ja = "あ、自転車だ"
+zh = "啊 自行车"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "路边的车与字幕同时切入"
+
+[[segments.skip_checks]]
+code = "ja_common_punctuation"
+reason = "感叹后的顿号来自原画"
+
+[[segments]]
+id = "1-s86"
+start = 205.272
+end = 206.707
+speaker = "speaker_0"
+ja = "全く、こんなとこに置いてたら"
+zh = "真是的 车放在这儿"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "原字幕逐帧连切"
+
+[[segments.skip_checks]]
+code = "ja_common_punctuation"
+reason = "原画保留叹语后的停顿"
+
+[[segments]]
+id = "1-s86b"
+start = 206.707
+end = 208.041
+speaker = "speaker_0"
+ja = "盗まれますよ"
+zh = "会被偷的哦"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "会被偷的提醒以大字直接切换"
+
+[[segments]]
+id = "1-s87"
+start = 208.041
+end = 212.813
+speaker = "speaker_0"
+ja = "放置自転車は盗まないのにアパートの駐輪場自転車は盗むんですね"
+zh = "路边乱停的不偷 偏偷公寓里停好的车"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "中央立绘与原字幕同时切入"
+
+[[segments.skip_checks]]
+code = "ja_line_hard_limit"
+reason = "原画压窄字形将整句同屏显示"
+
+[[segments]]
+id = "1-s89"
+start = 212.813
+end = 214.147
+speaker = "speaker_0"
+ja = "せっかく徒歩で来ているので"
+zh = "难得走路过来"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "立绘切回右侧外景"
+
+[[segments]]
+id = "1-s89b"
+start = 214.147
+end = 216.216
+speaker = "speaker_0"
+ja = "やっぱり自転車で来ていたらできないこと"
+zh = "骑车过来就做不了的事"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "明朝体强调词组直接切入"
+
+[[segments]]
+id = "1-s90"
+start = 216.216
+end = 217.651
+speaker = "speaker_0"
+ja = "したいですよね"
+zh = "总得试试吧"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "原字幕逐帧连切"
+
+[[segments]]
+id = "1-s91"
+start = 217.651
+end = 219.786
+speaker = "speaker_0"
+ja = "自転車じゃできないこと…"
+zh = "骑车做不了的事"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "便利店模糊画面与字幕同时切入"
+
+[[segments.skip_checks]]
+code = "ja_terminal_punctuation"
+reason = "原画省略号把答案留到下一屏"
+
+[[segments]]
+id = "1-s92"
+start = 219.786
+end = 220.554
+speaker = "speaker_0"
+ja = "So～"
+zh = "没错～"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "原画英文谐音接上前屏"
+
+[[segments]]
+id = "1-s93"
+start = 220.554
+end = 221.621
+speaker = "speaker_0"
+ja = "飲酒"
+zh = "喝酒"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "揭晓大字直接切入"
+
+[[segments]]
+id = "1-s94"
+start = 221.621
+end = 224.858
+speaker = "speaker_0"
+ja = "肉体の操縦なら飲酒運転OK"
+zh = "只要驾驶的是自己的身体 酒驾也行"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "原字幕逐帧连切"
+
+[[segments]]
+id = "1-s95"
+start = 224.858
+end = 226.259
+speaker = "speaker_0"
+ja = "やったー！"
+zh = "太好啦！"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "原字幕逐帧连切"
+
+[[segments]]
+id = "1-s96"
+start = 226.259
+end = 227.561
+speaker = "speaker_0"
+ja = "乾杯"
+zh = "干杯"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "干杯表情与原字幕直接切换"
+
+[[segments]]
+id = "1-s97"
+start = 228.995
+end = 230.697
+speaker = "speaker_0"
+ja = "ん～～～"
+zh = "嗯～～～"
+
+[[segments]]
+id = "1-s98"
+start = 230.697
+end = 231.665
+speaker = "speaker_0"
+ja = "冷た"
+zh = "好冰"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "突然的大字直接切入"
+
+[[segments]]
+id = "1-s99"
+start = 231.665
+end = 233.233
+speaker = "speaker_0"
+ja = "キンキンに冷えていて"
+zh = "冰得要命"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "原字幕逐帧连切"
+
+[[segments]]
+id = "1-s99b"
+start = 233.233
+end = 235.068
+speaker = "speaker_0"
+ja = "持ってらんないですね"
+zh = "拿都拿不住"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "原字幕逐帧连切"
+
+[[segments]]
+id = "1-s100"
+start = 235.068
+end = 236.47
+speaker = "speaker_0"
+ja = "あ、自転車"
+zh = "啊 自行车"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "再次闪出自行车镜头"
+
+[[segments.skip_checks]]
+code = "ja_common_punctuation"
+reason = "感叹后的顿号来自原画"
+
+[[segments]]
+id = "1-s101"
+start = 236.47
+end = 238.405
+speaker = "speaker_0"
+ja = "こんなところに置いてたら盗まれますよ"
+zh = "车放在这儿会被偷的哦"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "原字幕逐帧连切"
+
+[[segments]]
+id = "1-s102"
+start = 238.405
+end = 239.806
+speaker = "speaker_0"
+ja = "乾杯"
+zh = "干杯"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "突然切回酒罐大字"
+
+[[segments]]
+id = "1-s103"
+start = 239.806
+end = 241.274
+speaker = "speaker_0"
+ja = "あ、自転車"
+zh = "啊 自行车"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "又一次闪出自行车镜头"
+
+[[segments.skip_checks]]
+code = "ja_common_punctuation"
+reason = "感叹后的顿号来自原画"
+
+[[segments]]
+id = "1-s104"
+start = 241.274
+end = 242.676
+speaker = "speaker_0"
+ja = "こんなところに置いてたら盗まれますよ"
+zh = "车放在这儿会被偷的哦"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "快切重复梗以原画大字定时"
+
+[[segments]]
+id = "1-s106"
+start = 242.676
+end = 244.244
+speaker = "speaker_0"
+ja = "乾杯"
+zh = "干杯"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "干杯小字和同屏的もうやめて一起切入"
+
+[[segments]]
+id = "1-s107"
+start = 244.244
+end = 245.278
+speaker = "speaker_0"
+ja = "!?"
+zh = "！？"
+
+[[segments.skip_checks]]
+code = "ja_punctuation_only_line"
+reason = "发现火光时，画面只打出惊讶符号。"
+
+[[segments.skip_checks]]
+code = "ja_repeated_punctuation"
+reason = "保持原画 !? 的次序和组合。"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "244.244 秒从啤酒切到火光，两个镜头的字幕直接相接。"
+
+[[segments.skip_checks]]
+code = "zh_punctuation_only_line"
+reason = "单独的标点是发现火光时的反应。"
+
+[[segments.skip_checks]]
+code = "zh_repeated_punctuation"
+reason = "保留画面先惊后疑的两枚符号。"
+
+[[segments]]
+id = "1-s108"
+start = 245.278
+end = 246.68
+speaker = "speaker_0"
+ja = "火ッ"
+zh = "火！"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "!?から火ッへ直切り。"
+
+[[segments]]
+id = "1-s109"
+start = 246.68
+end = 249.75
+speaker = "speaker_0"
+ja = "なんの心構えもしていなかったのでサプライズすぎる"
+zh = "一点心理准备都没有 吓我一跳"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "火ッから通常字幕へ直切り。"
+
+[[segments]]
+id = "1-s110"
+start = 249.75
+end = 252.686
+speaker = "speaker_0"
+ja = "気づいたらもうだいぶ\n近くまで来ていたみたいですね"
+zh = "不知不觉已经走到这么近了"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "原画の二行に直切り。"
+
+[[segments]]
+id = "1-s111"
+start = 252.686
+end = 254.588
+speaker = "speaker_0"
+ja = "画面では分かりづらいですが"
+zh = "镜头里可能看不太出来"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "道路のショットで字幕が切り替わる。"
+
+[[segments]]
+id = "1-s112"
+start = 254.588
+end = 257.991
+speaker = "speaker_0"
+ja = "工場の煙で全体が薄い霧のようにくぐもっています"
+zh = "工厂冒出来的烟像一层薄雾 笼着四周"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "煙の説明へ直切り。"
+
+[[segments]]
+id = "1-s113"
+start = 257.991
+end = 260.994
+speaker = "speaker_0"
+ja = "微かにストーブのようなこもった懐かしい匂いがして"
+zh = "隐约闻到一股炉火的味道 怪怀念的"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "匂いの描写へ直切り。"
+
+[[segments]]
+id = "1-s114"
+start = 260.994
+end = 263.363
+speaker = "speaker_0"
+ja = "もっと化学的な匂いがすると思っていたので"
+zh = "我还以为会有股更重的化学药品味"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "工場のショットで連続表示。"
+
+[[segments]]
+id = "1-s114b"
+start = 263.363
+end = 264.631
+speaker = "speaker_0"
+ja = "かなり意外"
+zh = "挺意外的"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "匂いへの感想は独立して直切り。"
+
+[[segments]]
+id = "1-s115"
+start = 264.631
+end = 265.599
+speaker = "speaker_0"
+ja = "おお～"
+zh = "哇～"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "タンクに場面転換。"
+
+[[segments]]
+id = "1-s116"
+start = 265.599
+end = 267.234
+speaker = "speaker_0"
+ja = "ドデカタンクとの遭遇"
+zh = "偶遇巨型储罐"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "タンクの強調字幕に直切り。"
+
+[[segments]]
+id = "1-s117"
+start = 267.234
+end = 269.069
+speaker = "speaker_0"
+ja = "巨大でシンプルな筒と相対する"
+zh = "这么大一个简简单单的圆筒"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "筒の説明に直切り。"
+
+[[segments]]
+id = "1-s117b"
+start = 269.069
+end = 271.571
+speaker = "speaker_0"
+ja = "細々と組まれたパーツの美しさ"
+zh = "衬得那些细密的零件格外漂亮"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "パーツの強調へ直切り。"
+
+[[segments]]
+id = "1-s118"
+start = 271.571
+end = 272.639
+speaker = "speaker_0"
+ja = "この世は粗密！"
+zh = "这世上有疏有密！"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "三連続の強調字幕の一枚目。"
+
+[[segments]]
+id = "1-s119"
+start = 272.639
+end = 273.306
+speaker = "speaker_0"
+ja = "緩急！"
+zh = "有张有弛！"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "三連続の強調字幕の二枚目。"
+
+[[segments]]
+id = "1-s119b"
+start = 273.306
+end = 274.474
+speaker = "speaker_0"
+ja = "対比！"
+zh = "有对比！"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "強調三連の最後の一枚。"
+
+[[segments]]
+id = "1-s120"
+start = 274.474
+end = 276.376
+speaker = "speaker_0"
+ja = "至るところから煙が上がっていて"
+zh = "到处都在冒烟"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "夜景のショットに直切り。"
+
+[[segments]]
+id = "1-s120b"
+start = 276.376
+end = 278.845
+speaker = "speaker_0"
+ja = "えんとつ町と戦争映画と怪獣映画が"
+zh = "烟囱小镇、战争片、怪兽片"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "連想を列挙する画面文字。"
+
+[[segments]]
+id = "1-s121"
+start = 278.845
+end = 281.281
+speaker = "speaker_0"
+ja = "頭の中で順位争いを始めましたね"
+zh = "已经在我脑子里争起第一来了"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "強調字幕に直切り。"
+
+[[segments]]
+id = "1-s122"
+start = 281.281
+end = 283.717
+speaker = "speaker_0"
+ja = "あるいはプロジェクト・ヘイル・メアリー"
+zh = "也有点像挽救计划"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "作品名の字幕へ直切り。"
+
+[[segments]]
+id = "1-s123"
+start = 283.717
+end = 285.352
+speaker = "speaker_0"
+ja = "建物は軒並み巨大なのに"
+zh = "这些建筑明明每一座都那么大"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "見上げた工場のショットで字幕切り替え。"
+
+[[segments]]
+id = "1-s123b"
+start = 285.352
+end = 287.22
+speaker = "speaker_0"
+ja = "それを成しているのは細いパイプや"
+zh = "搭起来用的却是细细的管子"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "建物の細部の説明に直切り。"
+
+[[segments]]
+id = "1-s124"
+start = 287.22
+end = 288.622
+speaker = "speaker_0"
+ja = "鉄骨や小さいパーツで"
+zh = "还有钢架和小零件"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "パイプに続けて鉄骨を列挙。"
+
+[[segments]]
+id = "1-s124b"
+start = 288.622
+end = 291.591
+speaker = "speaker_0"
+ja = "それぞれが光を受けて形を浮かび上がらせています"
+zh = "灯一照 每一件都显出了轮廓"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "光が当たるパーツの描写に直切り。"
+
+[[segments]]
+id = "1-s125"
+start = 291.591
+end = 293.794
+speaker = "speaker_0"
+ja = "無骨で力強い重厚感があるのに"
+zh = "看起来那么粗犷 厚重又有力"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "正門の絵に合わせて直切り。"
+
+[[segments]]
+id = "1-s126"
+start = 293.794
+end = 297.564
+speaker = "speaker_0"
+ja = "それは繊細に緻密に完璧に計算された合理的な形で"
+zh = "形状却处处经过精密计算 恰到好处"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "形の説明に直切り。"
+
+[[segments]]
+id = "1-s127"
+start = 297.564
+end = 300.1
+speaker = "speaker_0"
+ja = "美しさを追求しないゆえの美しさには"
+zh = "这种无心求美才有的美"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "工場の別カットに直切り。"
+
+[[segments]]
+id = "1-s128"
+start = 300.1
+end = 302.302
+speaker = "speaker_0"
+ja = "格の違いを突きつけられます"
+zh = "一下就让我见识到了差距"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "明朝の結びに直切り。"
+
+[[segments]]
+id = "1-s129"
+start = 302.302
+end = 304.704
+speaker = "speaker_0"
+ja = "この先に公園があるみたいですね"
+zh = "前面好像有个公园"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "公園を示す標識にカット。"
+
+[[segments]]
+id = "1-s130"
+start = 304.704
+end = 305.939
+speaker = "speaker_0"
+ja = "公園からの景色"
+zh = "从公园望出去"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "原画どおり連続表示。"
+
+[[segments]]
+id = "1-s131"
+start = 305.939
+end = 308.141
+speaker = "speaker_0"
+ja = "きっと壮観なことでしょう"
+zh = "一定很壮观吧"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "期待を述べる字幕に直切り。"
+
+[[segments]]
+id = "1-s132"
+start = 308.141
+end = 308.708
+speaker = "speaker_0"
+ja = "しかし"
+zh = "不过"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "立ち絵のアップで直切り。"
+
+[[segments]]
+id = "1-s132b"
+start = 308.708
+end = 309.242
+speaker = "speaker_0"
+ja = "なんと"
+zh = "万万没想到"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "切れ目なく畳み掛ける筆文字。"
+
+[[segments]]
+id = "1-s132c"
+start = 309.242
+end = 310.177
+speaker = "speaker_0"
+ja = "今回に限り！"
+zh = "仅限本次！"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "筆文字を一言ずつ切り替える。"
+
+[[segments]]
+id = "1-s132d"
+start = 310.177
+end = 311.378
+speaker = "speaker_0"
+ja = "大サービスで！"
+zh = "特别大放送！"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "サービスの文字が前の札と直結。"
+
+[[segments]]
+id = "1-s133"
+start = 311.378
+end = 312.612
+speaker = "speaker_0"
+ja = "引き返します"
+zh = "我这就往回走"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "引き返すオチの大文字に直切り。"
+
+[[segments]]
+id = "1-s134"
+start = 312.612
+end = 313.847
+speaker = "speaker_0"
+ja = "みなさまお察し"
+zh = "大家都猜到了吧"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "立ち絵の大文字を連続表示。"
+
+[[segments]]
+id = "1-s135"
+start = 313.847
+end = 315.382
+speaker = "speaker_0"
+ja = "そう、ここに来て"
+zh = "没错 偏偏这时候"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "次の発言に直切り。"
+
+[[segments.skip_checks]]
+code = "ja_common_punctuation"
+reason = "原画の読点を保持。"
+
+[[segments]]
+id = "1-s135b"
+start = 315.382
+end = 316.616
+speaker = "speaker_0"
+ja = "尿意"
+zh = "尿急"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "尿意のオチは大文字で直切り。"
+
+[[segments]]
+id = "1-s136"
+start = 316.616
+end = 318.118
+speaker = "speaker_0"
+ja = "道中コンビニがたくさんあったので"
+zh = "来时一路上都是便利店"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "尿意の大文字から直切り。"
+
+[[segments]]
+id = "1-s136b"
+start = 318.118
+end = 319.486
+speaker = "speaker_0"
+ja = "油断していました"
+zh = "我就大意了"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "同じ説明が二枚に分かれる。"
+
+[[segments]]
+id = "1-s137"
+start = 319.486
+end = 321.388
+speaker = "speaker_0"
+ja = "引き返す道もいちいち立ち止まって"
+zh = "回去路上还三步一停"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "帰り道の場面に直切り。"
+
+[[segments]]
+id = "1-s137b"
+start = 321.388
+end = 322.556
+speaker = "speaker_0"
+ja = "写真を撮っていたため"
+zh = "就为了拍照"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "写真の説明が連続表示。"
+
+[[segments]]
+id = "1-s137c"
+start = 322.556
+end = 323.523
+speaker = "speaker_0"
+ja = "限界"
+zh = "憋不住了"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "限界は単独の大文字。"
+
+[[segments]]
+id = "1-s138"
+start = 323.523
+end = 327.06
+speaker = "speaker_0"
+ja = "ちなみに限界と戦いながら撮った写真"
+zh = "这些就是我拼命憋着拍的照片"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "写真スライドの冒頭で直切り。"
+
+[[segments]]
+id = "1-s139"
+start = 327.06
+end = 329.996
+speaker = "speaker_0"
+ja = "臨場感"
+zh = "好有临场感"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "写真の下に臨場感の大文字が出る。"
+
+[[segments]]
+id = "1-s141"
+start = 329.996
+end = 331.264
+speaker = "speaker_0"
+ja = "間に合いましたー"
+zh = "赶上啦——"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "うずらの袋にショットが切り替わる。"
+
+[[segments]]
+id = "1-s142"
+start = 331.264
+end = 332.566
+speaker = "speaker_0"
+ja = "免罪符のうずらです"
+zh = "借了厕所 买包鹌鹑蛋赎罪"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "同じ包装のショットで字幕直切り。"
+
+[[segments]]
+id = "1-s142b"
+start = 332.566
+end = 334.134
+speaker = "speaker_0"
+ja = "うずらって卵の中でちょうど"
+zh = "这么多种蛋里 偏偏是鹌鹑蛋"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "うずらの感想への切り替え。"
+
+[[segments]]
+id = "1-s143"
+start = 334.134
+end = 337.07
+speaker = "speaker_0"
+ja = "一番『命』を食っている実感の湧く大きさと味"
+zh = "这大小 这味道 真觉得自己在吃一个『小生命』"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "命の強調を含む画面文字に直切り。"
+
+[[segments]]
+id = "1-s144"
+start = 337.07
+end = 339.472
+speaker = "speaker_0"
+ja = "プチッとするたびハッとなりますよね"
+zh = "每咬破一颗 心里就咯噔一下"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "袋から夜景に戻るカット。"
+
+[[segments]]
+id = "1-s145"
+start = 339.472
+end = 341.208
+speaker = "speaker_0"
+ja = "別の道に行ってみましょう"
+zh = "换条路走走吧"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "次の道の紹介に直切り。"
+
+[[segments]]
+id = "1-s146"
+start = 341.208
+end = 342.776
+speaker = "speaker_0"
+ja = "さっきまで2時間いましたが"
+zh = "刚才在那边待了两个钟头"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "原画の字幕切り替え。"
+
+[[segments]]
+id = "1-s146b"
+start = 342.776
+end = 344.377
+speaker = "speaker_0"
+ja = "こっちが本番っぽい"
+zh = "这边好像才是重头戏"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "本番の強調文字に直切り。"
+
+[[segments]]
+id = "1-s147"
+start = 344.377
+end = 346.913
+speaker = "speaker_0"
+ja = "巨大な施設を根本から見上げられます"
+zh = "能站在这些庞然大物脚下往上看"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "強調文字から通常字幕へ直切り。"
+
+[[segments]]
+id = "1-s148"
+start = 346.913
+end = 349.816
+speaker = "speaker_0"
+ja = "工場夜景って今まで遠景しか眺めたことなくて"
+zh = "以前看工厂夜景 都是远远地望一眼"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "遠景の話に切り替わる。"
+
+[[segments]]
+id = "1-s148b"
+start = 349.816
+end = 352.052
+speaker = "speaker_0"
+ja = "今回もそこまで近づけないと思っていたので"
+zh = "我以为这次也没法靠得太近"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "今回の予想を述べる字幕。"
+
+[[segments]]
+id = "1-s149"
+start = 352.052
+end = 354.487
+speaker = "speaker_0"
+ja = "ド迫力でブン殴られた気分です"
+zh = "这气势迎面就给了我一拳"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "強い印象と中央の注釈が同時に入る。"
+
+[[segments]]
+id = "1-s150"
+start = 354.487
+end = 355.655
+speaker = "speaker_0"
+ja = "仰々しい看板も"
+zh = "煞有介事的告示牌"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "施設を列挙する最初のカット。"
+
+[[segments]]
+id = "1-s150b"
+start = 355.655
+end = 356.823
+speaker = "speaker_0"
+ja = "おびただしいパイプも"
+zh = "数不清的管道"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "パイプにショットが切り替わる。"
+
+[[segments]]
+id = "1-s150c"
+start = 356.823
+end = 357.657
+speaker = "speaker_0"
+ja = "巨大なタンクも"
+zh = "巨大的储罐"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "タンクにショットが切り替わる。"
+
+[[segments]]
+id = "1-s151"
+start = 357.657
+end = 359.526
+speaker = "speaker_0"
+ja = "全部あまりにもカッコよくて"
+zh = "全都帅得不得了"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "タンクから工場全景へ直切り。"
+
+[[segments]]
+id = "1-s152"
+start = 359.526
+end = 361.828
+speaker = "speaker_0"
+ja = "でもこれを一口でかっこいいといってしまうのは"
+zh = "可要是就用一个帅字带过去"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "工場全景の字幕直切り。"
+
+[[segments]]
+id = "1-s153"
+start = 361.828
+end = 364.03
+speaker = "speaker_0"
+ja = "なんだか浅はかな気がしてしまいます"
+zh = "又觉得自己有点肤浅"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "感想の後半に直切り。"
+
+[[segments]]
+id = "1-s154"
+start = 364.03
+end = 366.333
+speaker = "speaker_0"
+ja = "私たちが快適に生活をするための"
+zh = "我们能过上舒服的日子"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "次の工場の見方に直切り。"
+
+[[segments]]
+id = "1-s154b"
+start = 366.333
+end = 368.702
+speaker = "speaker_0"
+ja = "巨大で繊細な人間の基盤"
+zh = "靠的就是这些庞大又精密的设施"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "重い明朝文字に直切り。"
+
+[[segments]]
+id = "1-s155"
+start = 368.702
+end = 369.97
+speaker = "speaker_0"
+ja = "その塊"
+zh = "全都聚在这儿"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "基盤を指す短い強調字幕。"
+
+[[segments]]
+id = "1-s156"
+start = 369.97
+end = 373.607
+speaker = "speaker_0"
+ja = "生きているのではなく\n生かされていると思わされますね"
+zh = "以为日子是自己过的\n其实全靠它们撑着"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "原画の二行に直切り。"
+
+[[segments]]
+id = "1-s157"
+start = 373.607
+end = 376.109
+speaker = "speaker_0"
+ja = "本当に全て必要なのか疑ってしまうほど"
+zh = "真让人怀疑 每一根都有用吗？"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "配管のアップへ直切り。"
+
+[[segments]]
+id = "1-s157b"
+start = 376.109
+end = 377.444
+speaker = "speaker_0"
+ja = "密集した配管"
+zh = "这管道也太密了"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "配管の大文字へ直切り。"
+
+[[segments]]
+id = "1-s158"
+start = 377.444
+end = 378.678
+speaker = "speaker_0"
+ja = "この配管ほとんどフェイクで"
+zh = "万一大半都是摆设"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "配管の大文字から直切り。"
+
+[[segments]]
+id = "1-s159"
+start = 378.678
+end = 382.249
+speaker = "speaker_0"
+ja = "本体は細いパイプ一本とかだったらどうしよう"
+zh = "真正干活的就一根细管 那怎么办"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "手書き風の一言に直切り。"
+
+[[segments]]
+id = "1-s160"
+start = 382.249
+end = 384.818
+speaker = "speaker_0"
+ja = "さてそろそろ明るくなり始める頃です"
+zh = "这会儿差不多要天亮了"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "夜明け前の道にカット。"
+
+[[segments]]
+id = "1-s161"
+start = 384.818
+end = 386.887
+speaker = "speaker_0"
+ja = "工場での夜明けも捨てがたいですが"
+zh = "在工厂等天亮也挺诱人的"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "夜明けの説明の直切り。"
+
+[[segments]]
+id = "1-s162"
+start = 386.887
+end = 388.855
+speaker = "speaker_0"
+ja = "少し移動していきましょう"
+zh = "不过咱们还是换个地方吧"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "移動を促す字幕に直切り。"
+
+[[segments]]
+id = "1-s163"
+start = 392.525
+end = 393.66
+speaker = "speaker_0"
+ja = "ジャジャーン"
+zh = "锵锵——"
+
+[[segments]]
+id = "1-s164"
+start = 393.66
+end = 394.694
+speaker = "speaker_0"
+ja = "到着"
+zh = "到了"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "橋の到着字幕が連続。"
+
+[[segments]]
+id = "1-s165"
+start = 394.694
+end = 395.662
+speaker = "speaker_0"
+ja = "橋の上"
+zh = "在桥上"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "橋を示す文字が連続。"
+
+[[segments]]
+id = "1-s166"
+start = 395.662
+end = 398.164
+speaker = "speaker_0"
+ja = "多摩川スカイブリッジ"
+zh = "多摩川天空桥"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "橋の名称の強調字幕。"
+
+[[segments]]
+id = "1-s167"
+start = 398.164
+end = 400.166
+speaker = "speaker_0"
+ja = "日の出の方向を間違えました"
+zh = "我把日出的方向搞反了"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "立ち絵の登場と同時に直切り。"
+
+[[segments]]
+id = "1-s168"
+start = 400.166
+end = 403.103
+speaker = "speaker_0"
+ja = "わざわざ渡った横断歩道を渡り直しましょう"
+zh = "特地过了趟马路 这下又得过回去"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "横断歩道の話に直切り。"
+
+[[segments]]
+id = "1-s169"
+start = 403.103
+end = 404.971
+speaker = "speaker_0"
+ja = "私には関係ないマーク"
+zh = "这个标志跟我没关系"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "自転車の路面表示へのカット。"
+
+[[segments]]
+id = "1-s170"
+start = 404.971
+end = 406.373
+speaker = "speaker_0"
+ja = "端の反対側は"
+zh = "到了桥的另一边"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "橋の向こう側のショットに直切り。"
+
+[[segments]]
+id = "1-s170b"
+start = 406.373
+end = 408.675
+speaker = "speaker_0"
+ja = "もうかなり夜が終わりかけていますね"
+zh = "夜色已经快褪尽了"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "橋の反対側の空について続ける。"
+
+[[segments]]
+id = "1-s171"
+start = 408.675
+end = 410.377
+speaker = "speaker_0"
+ja = "羽田空港がすぐそこなので"
+zh = "羽田机场就在那边"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "羽田のショットに直切り。"
+
+[[segments]]
+id = "1-s171b"
+start = 410.377
+end = 412.445
+speaker = "speaker_0"
+ja = "飛行機が行ったり来たりしています"
+zh = "能看见飞机来来往往"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "飛行機の字幕に直切り。"
+
+[[segments]]
+id = "1-s172"
+start = 412.445
+end = 414.781
+speaker = "speaker_0"
+ja = "視界が広くて気持ちいいですね"
+zh = "视野这么开阔 真舒服"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "パノラマに直切り。"
+
+[[segments]]
+id = "1-s173"
+start = 414.781
+end = 415.782
+speaker = "speaker_0"
+ja = "さーて"
+zh = "来吧"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "乾杯への導入が独立した一枚。"
+
+[[segments]]
+id = "1-s174"
+start = 415.782
+end = 420.453
+speaker = "speaker_0"
+ja = "日本の夜明けに乾杯です"
+zh = "为日本的黎明干杯"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "乾杯の字幕を飲み終えるまで維持する原画。"
+
+[[segments]]
+id = "1-s175"
+start = 420.453
+end = 422.289
+speaker = "speaker_0"
+ja = "袖がびしょびしょ"
+zh = "袖子湿透了"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "濡れた袖のオチへ直切り。"
+
+[[segments]]
+id = "1-s176"
+start = 422.289
+end = 424.324
+speaker = "speaker_0"
+ja = "手すりが少し汚い"
+zh = "栏杆有点脏"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "手すりの大文字へ直切り。"
+
+[[segments]]
+id = "1-s177"
+start = 424.324
+end = 427.06
+speaker = "speaker_0"
+ja = "運がいいとここから富士山も見えるみたいです"
+zh = "听说运气好 在这儿还能看见富士山"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "富士山の遠景に直切り。"
+
+[[segments]]
+id = "1-s178"
+start = 427.06
+end = 429.629
+speaker = "speaker_0"
+ja = "大吉なので当たり前ですね"
+zh = "我可是大吉 当然能看见"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "富士山の拡大に合わせる。"
+
+[[segments]]
+id = "1-s179"
+start = 429.629
+end = 430.964
+speaker = "speaker_0"
+ja = "もうすっかり朝"
+zh = "已经是早上了"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "明るくなった街へ直切り。"
+
+[[segments]]
+id = "1-s180"
+start = 430.964
+end = 432.732
+speaker = "speaker_0"
+ja = "ずいぶん明るくなりましたね"
+zh = "天亮了好多"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "朝の描写を続ける画面字幕。"
+
+[[segments]]
+id = "1-s181"
+start = 432.732
+end = 434.267
+speaker = "speaker_0"
+ja = "ちなみに今回行った場所って"
+zh = "顺带一提 我这次逛的地方"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "行動範囲の話に直切り。"
+
+[[segments]]
+id = "1-s181b"
+start = 434.267
+end = 435.435
+speaker = "speaker_0"
+ja = "ここだけなんですけど"
+zh = "就这么一小块"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "拡大地図が出る瞬間に切り替え。"
+
+[[segments]]
+id = "1-s182"
+start = 435.435
+end = 436.77
+speaker = "speaker_0"
+ja = "どうやら良さげスポット"
+zh = "可值得一逛的地方"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "拡大地図の字幕直切り。"
+
+[[segments]]
+id = "1-s182b"
+start = 436.77
+end = 438.605
+speaker = "speaker_0"
+ja = "これだけあるらしい"
+zh = "好像有这么多"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "地図全体を見せるオチに同期。"
+
+[[segments]]
+id = "1-s183"
+start = 438.605
+end = 440.373
+speaker = "speaker_0"
+ja = "何時間もいたのにはしゃぎすぎて"
+zh = "明明待了好几个小时 可玩得太嗨"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "全図を残したまま切り替わる。"
+
+[[segments]]
+id = "1-s184"
+start = 440.373
+end = 442.842
+speaker = "speaker_0"
+ja = "全然時間が足りない散歩でしたね"
+zh = "这一趟散步 时间根本不够用"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "地図が消える瞬間に切り替わる。"
+
+[[segments]]
+id = "1-s185"
+start = 442.842
+end = 444.344
+speaker = "speaker_0"
+ja = "悔しいところです"
+zh = "真不甘心"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "散歩の感想の結び。"
+
+[[segments]]
+id = "1-s186"
+start = 449.015
+end = 451.151
+speaker = "speaker_0"
+ja = "川崎駅に帰ってきました"
+zh = "回到川崎站了"
+
+[[segments]]
+id = "1-s187"
+start = 451.151
+end = 453.253
+speaker = "speaker_0"
+ja = "やっぱり〆はラーメン"
+zh = "收尾果然还得吃碗拉面"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "一蘭に向かうカットで直切り。"
+
+[[segments]]
+id = "1-s188"
+start = 453.35
+end = 453.79
+speaker = "speaker_0"
+ja = "一蘭"
+zh = "一兰"
+
+[[segments]]
+id = "1-s189"
+start = 454.287
+end = 455.855
+speaker = "speaker_0"
+ja = "完まくです"
+zh = "连汤都喝光了"
+
+[[segments]]
+id = "1-s190"
+start = 455.855
+end = 456.356
+speaker = "speaker_0"
+ja = "やー"
+zh = "哎呀"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "駅前へ戻るカット。"
+
+[[segments]]
+id = "1-s190b"
+start = 456.356
+end = 458.525
+speaker = "speaker_0"
+ja = "かなりスターライトパレードでしたね"
+zh = "太有 Starlight Parade 那味了"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "感嘆の後の大文字に直切り。"
+
+[[segments]]
+id = "1-s191"
+start = 458.525
+end = 461.828
+speaker = "speaker_0"
+ja = "次は自転車で\nもっと周辺もくるくる回りたいです"
+zh = "下次想骑上自行车 把周边多逛几圈"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "原画の二行に直切り。"
+
+[[segments]]
+id = "1-s192"
+start = 461.828
+end = 463.196
+speaker = "speaker_0"
+ja = "あ、自転車"
+zh = "啊 自行车"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "自転車の発見に直切り。"
+
+[[segments.skip_checks]]
+code = "ja_common_punctuation"
+reason = "原画の気づきの読点。"
+
+[[segments]]
+id = "1-s193"
+start = 463.196
+end = 465.031
+speaker = "speaker_0"
+ja = "こんなところに置いてたら盗まれ"
+zh = "车放在这儿会被偷——"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "途切れる自転車の台詞の開始。"
+
+[[segments]]
+id = "1-s193b"
+start = 465.031
+end = 465.632
+speaker = "speaker_0"
+ja = "ということで"
+zh = "于是乎"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "自転車の台詞を切って翌日へつなぐ。"
+
+[[segments]]
+id = "1-s194"
+start = 465.632
+end = 466.599
+speaker = "speaker_0"
+ja = "翌日"
+zh = "第二天"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "「ということで」から大字へ直切。"
+
+[[segments]]
+id = "1-s195"
+start = 466.599
+end = 468.201
+speaker = "speaker_0"
+ja = "まさかのリベンジ"
+zh = "没想到我又来挑战了"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "承接「翌日」大字直切。"
+
+[[segments]]
+id = "1-s196"
+start = 468.201
+end = 469.97
+speaker = "speaker_0"
+ja = "そして、大敗です"
+zh = "然后一败涂地"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "電池残量のカットで直切。"
+
+[[segments.skip_checks]]
+code = "ja_common_punctuation"
+reason = "原画の読点を保持。"
+
+[[segments]]
+id = "1-s197"
+start = 474.24
+end = 476.176
+speaker = "speaker_0"
+ja = "どうしても他のスポットも回りたくて"
+zh = "实在想把别的景点也逛一逛"
+
+[[segments]]
+id = "1-s197b"
+start = 476.176
+end = 477.711
+speaker = "speaker_0"
+ja = "また来てしまいました"
+zh = "我就又来了"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "再訪のオチを大字に直切。"
+
+[[segments]]
+id = "1-s198"
+start = 477.711
+end = 479.579
+speaker = "speaker_0"
+ja = "同じ道を辿るのも味気ないので"
+zh = "原路再走一遍也没意思"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "大字から通常字幕に直切。"
+
+[[segments]]
+id = "1-s199"
+start = 479.579
+end = 482.749
+speaker = "speaker_0"
+ja = "横浜駅から\n今回はレンタルチャリでの発車です"
+zh = "这次在横滨站租了辆自行车出发"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "原画の改表示。"
+
+[[segments]]
+id = "1-s200"
+start = 482.749
+end = 484.751
+speaker = "speaker_0"
+ja = "念願の自転車工場夜景"
+zh = "终于能骑车看工厂夜景了"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "直前の通常字幕から見出しへ直切。"
+
+[[segments]]
+id = "1-s201"
+start = 484.751
+end = 486.319
+speaker = "speaker_0"
+ja = "ただの私的未練消化試合で"
+zh = "这趟本来就为了圆我自己的念想"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "原字直切。"
+
+[[segments]]
+id = "1-s201b"
+start = 486.319
+end = 488.288
+speaker = "speaker_0"
+ja = "動画にするつもりも特になかったため"
+zh = "也没打算拍成视频"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "原字直切。"
+
+[[segments]]
+id = "1-s202"
+start = 488.288
+end = 490.423
+speaker = "speaker_0"
+ja = "自転車にスマホを固定させるものがかなく"
+zh = "手头没东西能把手机固定在车上"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "手持ち映像へ直切。"
+
+[[segments]]
+id = "1-s203"
+start = 491.624
+end = 493.259
+speaker = "speaker_0"
+ja = "諦めました"
+zh = "放弃了"
+
+[[segments]]
+id = "1-s204"
+start = 493.259
+end = 493.827
+speaker = "speaker_0"
+ja = "いやー"
+zh = "哎呀"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "原字直切。"
+
+[[segments]]
+id = "1-s205"
+start = 493.827
+end = 495.228
+speaker = "speaker_0"
+ja = "それにしても自転車"
+zh = "话说这自行车啊"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "原字直切。"
+
+[[segments]]
+id = "1-s205b"
+start = 495.228
+end = 496.796
+speaker = "speaker_0"
+ja = "スイスイ進めて"
+zh = "骑起来嗖嗖的"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "二文に見せる原画の切替。"
+
+[[segments]]
+id = "1-s206"
+start = 496.796
+end = 498.465
+speaker = "speaker_0"
+ja = "めちゃくちゃ寒い"
+zh = "冷死我了"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "直前の期待を切る大字。"
+
+[[segments]]
+id = "1-s206b"
+start = 498.465
+end = 500.6
+speaker = "speaker_0"
+ja = "ラクラク電動なので身体が温まらず"
+zh = "电助力太省劲 身上热不起来"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "大字から通常字幕に直切。"
+
+[[segments]]
+id = "1-s207"
+start = 500.6
+end = 501.901
+speaker = "speaker_0"
+ja = "手は風晒し"
+zh = "两只手一路吹着冷风"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "原字直切。"
+
+[[segments]]
+id = "1-s208"
+start = 501.901
+end = 503.403
+speaker = "speaker_0"
+ja = "あとアルコールが飲めない"
+zh = "而且还不能喝酒"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "手書き調の原字に直切。"
+
+[[segments]]
+id = "1-s208b"
+start = 503.403
+end = 504.471
+speaker = "speaker_0"
+ja = "ですからね"
+zh = "可不就冷嘛"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "中央のコメントと同時に下段も切替。"
+
+[[segments]]
+id = "1-s209"
+start = 504.471
+end = 506.94
+speaker = "speaker_0"
+ja = "いやでもやっぱり\n行きたいところにすぐ移動できて"
+zh = "不过骑车确实方便\n想去哪儿一会儿就到"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "原画の切替。"
+
+[[segments]]
+id = "1-s210"
+start = 506.94
+end = 509.075
+speaker = "speaker_0"
+ja = "止まりたい時はすぐ停められるし"
+zh = "想停下来随时都能停"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "連続する利点を一画面ずつ出す。"
+
+[[segments]]
+id = "1-s211"
+start = 509.075
+end = 511.011
+speaker = "speaker_0"
+ja = "自転車"
+zh = "自行车"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "単語を単独で出して消す原演出。"
+
+[[segments]]
+id = "1-s212"
+start = 512.379
+end = 513.847
+speaker = "speaker_0"
+ja = "邪魔～"
+zh = "好碍事啊～"
+
+[[segments]]
+id = "1-s213"
+start = 513.847
+end = 516.483
+speaker = "speaker_0"
+ja = "車体が重くて制御しづらいですね"
+zh = "车身太重 不太好控制"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "大字から通常字幕に直切。"
+
+[[segments]]
+id = "1-s214"
+start = 516.483
+end = 518.718
+speaker = "speaker_0"
+ja = "パッと撮りたい時モタモタ～になるので"
+zh = "想随手拍一下都得磨蹭半天"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "原字直切。"
+
+[[segments]]
+id = "1-s215"
+start = 518.718
+end = 520.687
+speaker = "speaker_0"
+ja = "撮影には相性が悪そうです"
+zh = "看来骑它出来拍视频不太方便"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "原字直切。"
+
+[[segments]]
+id = "1-s216"
+start = 520.687
+end = 521.921
+speaker = "speaker_0"
+ja = "いやいやでもやっぱり"
+zh = "不过话又说回来"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "原字直切。"
+
+[[segments]]
+id = "1-s216b"
+start = 521.921
+end = 524.057
+speaker = "speaker_0"
+ja = "サッと覗いて戻るみたいなことができるのは"
+zh = "能拐过去瞄一眼再回来"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "原字直切。"
+
+[[segments]]
+id = "1-s217"
+start = 524.057
+end = 525.558
+speaker = "speaker_0"
+ja = "嬉しいですよね"
+zh = "这点还是挺开心的"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "原字直切。"
+
+[[segments]]
+id = "1-s218"
+start = 525.558
+end = 527.06
+speaker = "speaker_0"
+ja = "昨日はお目にかかれなった"
+zh = "昨天没能见着的"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "タンクのカットに直切。"
+
+[[segments]]
+id = "1-s219"
+start = 527.06
+end = 530.497
+speaker = "speaker_0"
+ja = "この球型のタンクの圧倒的存在感とアイコニックさ"
+zh = "就是这球形储罐 多抢眼 一看就认得"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "タンクを説明する原字の切替。"
+
+[[segments]]
+id = "1-s220"
+start = 530.497
+end = 533.233
+speaker = "speaker_0"
+ja = "ロマンの形をしている"
+zh = "浪漫原来长这样"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "タンクの寄りへ直切。"
+
+[[segments]]
+id = "1-s221"
+start = 533.233
+end = 535.802
+speaker = "speaker_0"
+ja = "明確な質量をもった煙たちの手触り"
+zh = "这些烟看着有分量 仿佛伸手就能摸到"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "煙のカットへ直切。"
+
+[[segments]]
+id = "1-s222"
+start = 535.802
+end = 539.372
+speaker = "speaker_0"
+ja = "ひんやりミルキーな感じがたまらないですよね"
+zh = "凉丝丝的 又像牛奶一样柔滑 真喜欢"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "原字直切。"
+
+[[segments]]
+id = "1-s223"
+start = 539.372
+end = 541.941
+speaker = "speaker_0"
+ja = "厳重なセキュリティまでもかっこいい入り口"
+zh = "这大门 连森严的安保都这么帅"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "入口のカットへ直切。"
+
+[[segments]]
+id = "1-s224"
+start = 541.941
+end = 543.91
+speaker = "speaker_0"
+ja = "浴びたらなんかやばそうな排煙"
+zh = "被这烟一熏 感觉要出事"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "排煙のカットへ直切。"
+
+[[segments]]
+id = "1-s225"
+start = 543.91
+end = 545.412
+speaker = "speaker_0"
+ja = "こんなに有名な場所かつ"
+zh = "地方这么有名"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "原字直切。"
+
+[[segments]]
+id = "1-s225b"
+start = 545.412
+end = 546.88
+speaker = "speaker_0"
+ja = "こんなに圧巻の景色なのに"
+zh = "景色又这么壮观"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "「こんなに」の反復を画面ごとに出す。"
+
+[[segments]]
+id = "1-s226"
+start = 546.88
+end = 547.981
+speaker = "speaker_0"
+ja = "ほとんど人がいなくて"
+zh = "却几乎看不到人"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "原字直切。"
+
+[[segments]]
+id = "1-s227"
+start = 547.981
+end = 551.351
+speaker = "speaker_0"
+ja = "それがまた非日常を助長させているような気がします"
+zh = "反倒更让人觉得进了另一个世界"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "原字直切。"
+
+[[segments]]
+id = "1-s228"
+start = 551.351
+end = 554.354
+speaker = "speaker_0"
+ja = "巨大な工場と小さな人間一人の対比"
+zh = "这么大的工厂 衬着小小的一个人"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "原字直切。"
+
+[[segments]]
+id = "1-s229"
+start = 554.354
+end = 554.921
+speaker = "speaker_0"
+ja = "そう！"
+zh = "没错！"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "対比を受けた強調の直切。"
+
+[[segments]]
+id = "1-s230"
+start = 554.921
+end = 555.989
+speaker = "speaker_0"
+ja = "この世は粗密！"
+zh = "这世上有疏有密！"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "三連の原字を順番に直切。"
+
+[[segments]]
+id = "1-s231"
+start = 555.989
+end = 556.456
+speaker = "speaker_0"
+ja = "緩急！"
+zh = "有张有弛！"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "三連の二語目に直切。"
+
+[[segments]]
+id = "1-s231b"
+start = 556.456
+end = 556.89
+speaker = "speaker_0"
+ja = "対比！"
+zh = "有对比！"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "三連の三語目に直切。"
+
+[[segments]]
+id = "1-s232"
+start = 556.89
+end = 560.794
+speaker = "speaker_0"
+ja = "そろそろなにか温まる飲み物でも欲しいところ"
+zh = "也该找点热饮暖暖身子了"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "連呼から移動シーンに直切。"
+
+[[segments]]
+id = "1-s233"
+start = 560.794
+end = 563.463
+speaker = "speaker_0"
+ja = "お、自販機がありました"
+zh = "哦 有自动售货机"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "自販機のカットへ直切。"
+
+[[segments.skip_checks]]
+code = "ja_common_punctuation"
+reason = "原画にある読点。"
+
+[[segments]]
+id = "1-s234"
+start = 563.696
+end = 565.298
+speaker = "speaker_0"
+ja = "ま、財布がないんですけど"
+zh = "虽然我没带钱包"
+
+[[segments.skip_checks]]
+code = "ja_common_punctuation"
+reason = "原画にある読点。"
+
+[[segments]]
+id = "1-s235"
+start = 565.298
+end = 567.734
+speaker = "speaker_0"
+ja = "しかし神は大吉を見放しません"
+zh = "不过神明不会抛弃抽到大吉的我"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "次の大字に直切。"
+
+[[segments]]
+id = "1-s236"
+start = 567.734
+end = 570.77
+speaker = "speaker_0"
+ja = "ポケットから奇跡的に100円"
+zh = "口袋里竟然摸出了 100 日元"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "硬貨のカットに直切。"
+
+[[segments]]
+id = "1-s237"
+start = 570.77
+end = 572.972
+speaker = "speaker_0"
+ja = "どれにしようかな"
+zh = "选哪个好呢"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "自販機のカットに直切。"
+
+[[segments]]
+id = "1-s238"
+start = 572.972
+end = 575.809
+speaker = "speaker_0"
+ja = "うーーん"
+zh = "嗯——"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "売値を眺める間に原字直切。"
+
+[[segments]]
+id = "1-s240"
+start = 575.809
+end = 578.445
+speaker = "speaker_0"
+ja = "物価高は大吉を見放すみたいですね"
+zh = "看来物价一涨 大吉也不管用了"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "大吉のオチを直切。"
+
+[[segments]]
+id = "1-s241"
+start = 578.445
+end = 581.481
+speaker = "speaker_0"
+ja = "さてそろそろ自転車の充電が\n無くなりつつあるので"
+zh = "好了 自行车快没电了"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "バッテリー残量のカットへ直切。"
+
+[[segments]]
+id = "1-s242"
+start = 581.481
+end = 584.584
+speaker = "speaker_0"
+ja = "ポートで充電されている個体と\n交換しに行きましょう"
+zh = "去还车点换辆充好电的吧"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "地図への画面切替。"
+
+[[segments]]
+id = "1-s243"
+start = 584.584
+end = 587.053
+speaker = "speaker_0"
+ja = "ちゃんと場所調べてきてあるんですよね"
+zh = "我可是提前查好了位置"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "大型文字へ直切。"
+
+[[segments]]
+id = "1-s244"
+start = 587.053
+end = 588.988
+speaker = "speaker_0"
+ja = "確かすぐ近くに"
+zh = "我记得就在附近"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "地図上の字幕切替。"
+
+[[segments]]
+id = "1-s245"
+start = 588.988
+end = 590.824
+speaker = "speaker_0"
+ja = "えーー"
+zh = "咦——"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "地図上の字幕切替。"
+
+[[segments]]
+id = "1-s245b"
+start = 591.424
+end = 592.759
+speaker = "speaker_0"
+ja = "無い"
+zh = "没有"
+
+[[segments]]
+id = "1-s246"
+start = 592.759
+end = 593.793
+speaker = "speaker_0"
+ja = "おかしい…"
+zh = "奇怪了"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "「無い」から原字直切。"
+
+[[segments.skip_checks]]
+code = "ja_terminal_punctuation"
+reason = "原画で戸惑いを示す三点リーダー。"
+
+[[segments]]
+id = "1-s247"
+start = 593.793
+end = 595.695
+speaker = "speaker_0"
+ja = "私は確実にここを目指して"
+zh = "我明明就是冲着这儿来的"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "地図のカットで直切。"
+
+[[segments]]
+id = "1-s248"
+start = 595.695
+end = 598.198
+speaker = "speaker_0"
+ja = "息継ぎスポットを確認して来てたんですよ"
+zh = "特意查过在哪儿能歇口气换辆车"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "ポートの地図に直切。"
+
+[[segments]]
+id = "1-s249"
+start = 598.198
+end = 599.199
+speaker = "speaker_0"
+ja = "直前にいくつもの"
+zh = "我来之前才刚看过"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "予約画面に直切。"
+
+[[segments]]
+id = "1-s249b"
+start = 599.199
+end = 600.633
+speaker = "speaker_0"
+ja = "満充電の子がいることを"
+zh = "明明有好几辆都满着电"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "スクロール中の原字直切。"
+
+[[segments]]
+id = "1-s249c"
+start = 600.633
+end = 602.368
+speaker = "speaker_0"
+ja = "確認して来てたんですよ"
+zh = "我可是确认过才来的"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "書体と立ち絵の切替に同期。"
+
+[[segments]]
+id = "1-s250"
+start = 602.368
+end = 604.104
+speaker = "speaker_0"
+ja = "これ後で調べたんですけど"
+zh = "我后来查了一下"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "水辺のカットに直切。"
+
+[[segments]]
+id = "1-s250b"
+start = 604.104
+end = 605.438
+speaker = "speaker_0"
+ja = "今回借りた『beybike』は"
+zh = "我这次租的『beybike』"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "原画で借りたサービス名を出す。"
+
+[[segments]]
+id = "1-s251"
+start = 605.438
+end = 607.974
+speaker = "speaker_0"
+ja = "横浜市と川崎市で連携しておらず"
+zh = "在横滨和川崎两市并不互通"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "利用案内の引用へ直切。"
+
+[[segments]]
+id = "1-s251b"
+start = 607.974
+end = 610.81
+speaker = "speaker_0"
+ja = "市内で借りたものは市内で返さないとダメ"
+zh = "在哪个市借的 就得在哪个市还"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "引用部分の拡大に同期。"
+
+[[segments]]
+id = "1-s252"
+start = 610.81
+end = 612.479
+speaker = "speaker_0"
+ja = "てことみたいですね"
+zh = "好像是这么回事"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "原字直切。"
+
+[[segments]]
+id = "1-s253"
+start = 612.479
+end = 614.247
+speaker = "speaker_0"
+ja = "また一つ賢くなりました"
+zh = "又长知识了"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "原字直切。"
+
+[[segments]]
+id = "1-s255"
+start = 614.247
+end = 616.015
+speaker = "speaker_0"
+ja = "充電が切れた電動自転車って"
+zh = "这电助力自行车要是没了电"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "バッテリーのカットに直切。"
+
+[[segments]]
+id = "1-s255b"
+start = 616.015
+end = 617.617
+speaker = "speaker_0"
+ja = "本当に目も当てられないので"
+zh = "那可真是惨不忍睹"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "原字直切。"
+
+[[segments]]
+id = "1-s256"
+start = 617.617
+end = 619.319
+speaker = "speaker_0"
+ja = "急いで引き返しましょう"
+zh = "赶紧往回骑吧"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "上部コメントと通常字幕が同時に入る。"
+
+[[segments]]
+id = "1-s257"
+start = 622.789
+end = 625.191
+speaker = "speaker_0"
+ja = "命からがらなんとか辿り着きました"
+zh = "拼了老命 总算赶到了"
+
+[[segments]]
+id = "1-s258"
+start = 625.191
+end = 626.626
+speaker = "speaker_0"
+ja = "本当にギリギリ"
+zh = "真的就差一点"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "残量に寄るカットへ直切。"
+
+[[segments]]
+id = "1-s259"
+start = 626.626
+end = 628.394
+speaker = "speaker_0"
+ja = "ここで乗り換えようかと思ったんですが"
+zh = "本来打算在这儿换辆车"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "原字直切。"
+
+[[segments]]
+id = "1-s260"
+start = 628.394
+end = 630.13
+speaker = "speaker_0"
+ja = "隣の子も瀕死"
+zh = "旁边这位也快不行了"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "予約画面へ直切。"
+
+[[segments]]
+id = "1-s261"
+start = 630.13
+end = 631.865
+speaker = "speaker_0"
+ja = "1%個体を返却し"
+zh = "把只剩 1% 电的这位还回去"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "返却映像へ直切。"
+
+[[segments]]
+id = "1-s261b"
+start = 631.865
+end = 633.233
+speaker = "speaker_0"
+ja = "瀕死が2体に…"
+zh = "这下两辆都快咽气了"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "二台表示の画面へ直切。"
+
+[[segments.skip_checks]]
+code = "ja_terminal_punctuation"
+reason = "二台とも瀕死という原画の余韻を残す。"
+
+[[segments]]
+id = "1-s262"
+start = 633.233
+end = 634.801
+speaker = "speaker_0"
+ja = "ブラックポートすぎる"
+zh = "这还车点也太黑心了"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "同じ予約画面上で原字直切。"
+
+[[segments]]
+id = "1-s263"
+start = 634.801
+end = 636.236
+speaker = "speaker_0"
+ja = "ということで別のポートから"
+zh = "于是去别的还车点换了车"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "場面に合わせて直切。"
+
+[[segments]]
+id = "1-s264"
+start = 636.236
+end = 638.138
+speaker = "speaker_0"
+ja = "横浜駅へ帰還です"
+zh = "骑回横滨站"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "原字直切。"
+
+[[segments]]
+id = "1-s265"
+start = 638.138
+end = 641.04
+speaker = "speaker_0"
+ja = "結局今回も一つの島しか回れず"
+zh = "结果这次也只逛了一个岛"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "原字直切。"
+
+[[segments]]
+id = "1-s266"
+start = 641.04
+end = 643.71
+speaker = "speaker_0"
+ja = "2日かけて2つの島しか回れていない"
+zh = "整整两天才逛了两个岛"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "地図と大字の表示に同期。"
+
+[[segments]]
+id = "1-s267"
+start = 643.71
+end = 646.146
+speaker = "speaker_0"
+ja = "本当はここメインで回るはずだったんですが"
+zh = "本来打算重点逛这一片的"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "目的の範囲に地図が切り替わる。"
+
+[[segments]]
+id = "1-s268"
+start = 646.146
+end = 649.415
+speaker = "speaker_0"
+ja = "一度に全部回らせないことで\nまた次も来させるという"
+zh = "偏不让我一次逛完 好让我再来"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "地図から移動カットへ直切。"
+
+[[segments]]
+id = "1-s269"
+start = 649.415
+end = 651.351
+speaker = "speaker_0"
+ja = "熱烈オファーを感じます"
+zh = "真是盛情难却啊"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "原字直切。"
+
+[[segments]]
+id = "1-s271"
+start = 651.351
+end = 655.255
+speaker = "speaker_0"
+ja = "また次行っても新鮮な景色の余地があってお得ですね"
+zh = "下回来了还有新景色可看 挺赚的"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "原字直切。"
+
+[[segments]]
+id = "1-s272"
+start = 655.255
+end = 656.689
+speaker = "speaker_0"
+ja = "こんな時間でもやっている"
+zh = "都这个点了还在营业的"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "店頭のカットへ直切。"
+
+[[segments]]
+id = "1-s272b"
+start = 656.689
+end = 657.724
+speaker = "speaker_0"
+ja = "すしざんまい"
+zh = "寿司三昧"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "店の名前を単独で出す原画。"
+
+[[segments]]
+id = "1-s273"
+start = 657.724
+end = 658.992
+speaker = "speaker_0"
+ja = "一体何者"
+zh = "究竟何方神圣"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "店名大字から直切。"
+
+[[segments]]
+id = "1-s273b"
+start = 658.992
+end = 661.928
+speaker = "speaker_0"
+ja = "鳥あえず一旦温かい物でも食べたいですね"
+zh = "咕且先找点热乎的吃吧"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "鳩へのカットに合わせた言葉遊び。"
+
+[[segments]]
+id = "1-s274"
+start = 661.928
+end = 663.429
+speaker = "speaker_0"
+ja = "やっぱりここは肉"
+zh = "这时候果然得吃个肉"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "肉の字で止まるタイプ表示の開始。"
+
+[[segments]]
+id = "1-s276"
+start = 663.429
+end = 666.833
+speaker = "speaker_0"
+ja = "幸せを運ぶ青いチーズケーキアイス"
+zh = "带来幸福的蓝色芝士蛋糕雪糕"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "肉で中断した直後に商品名を出す。"
+
+[[segments]]
+id = "1-s277"
+start = 666.833
+end = 668.368
+speaker = "speaker_0"
+ja = "に限りますよね"
+zh = "就得是它呀"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "商品名から通常字幕へ直切。"
+
+[[segments]]
+id = "1-s277b"
+start = 668.368
+end = 670.069
+speaker = "speaker_0"
+ja = "肉まんはコンビニ7軒回って"
+zh = "为了个肉包跑了七家便利店"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "肉まんについての説明に直切。"
+
+[[segments]]
+id = "1-s277c"
+start = 670.069
+end = 671.037
+speaker = "speaker_0"
+ja = "一軒もなく"
+zh = "一家都没有"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "大字で結末を出す。"
+
+[[segments]]
+id = "1-s278"
+start = 671.037
+end = 672.539
+speaker = "speaker_0"
+ja = "このアイス意外にもなめらかで"
+zh = "这雪糕意外地细腻"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "原字直切。"
+
+[[segments]]
+id = "1-s278b"
+start = 672.539
+end = 674.541
+speaker = "speaker_0"
+ja = "めちゃめちゃ美味しかったです"
+zh = "真的特别好吃"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "大字に直切。"
+
+[[segments]]
+id = "1-s279"
+start = 674.541
+end = 675.375
+speaker = "speaker_0"
+ja = "でも寒くなかったら"
+zh = "不过要是不冷"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "原字直切。"
+
+[[segments]]
+id = "1-s279b"
+start = 675.375
+end = 677.61
+speaker = "speaker_0"
+ja = "もっと美味しかったことと思います"
+zh = "肯定还要更好吃"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "大字に直切。"
+
+[[segments]]
+id = "1-s280"
+start = 677.61
+end = 680.013
+speaker = "speaker_0"
+ja = "ウロウロしていたらもう始発の時間です"
+zh = "晃悠着晃悠着 首班车都快来了"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "駅のカットへ直切。"
+
+[[segments]]
+id = "1-s282"
+start = 680.013
+end = 682.015
+speaker = "speaker_0"
+ja = "最後にそろそろ温かいもの…"
+zh = "临走总该喝点热的了吧"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "自販機へ直切。"
+
+[[segments.skip_checks]]
+code = "ja_terminal_punctuation"
+reason = "温かいものへの期待を引っ張る原画の三点リーダー。"
+
+[[segments]]
+id = "1-s283"
+start = 682.015
+end = 684.083
+speaker = "speaker_0"
+ja = "と思っておしるこ買ったんですけど"
+zh = "这么想着就买了罐红豆汤"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "原字直切。"
+
+[[segments]]
+id = "1-s284"
+start = 684.083
+end = 685.185
+speaker = "speaker_0"
+ja = "これあの…"
+zh = "这个嘛"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "缶のカットへ直切。"
+
+[[segments.skip_checks]]
+code = "ja_terminal_punctuation"
+reason = "「激冷え」まで溜める原画の三点リーダー。"
+
+[[segments]]
+id = "1-s285"
+start = 685.185
+end = 687.187
+speaker = "speaker_0"
+ja = "激冷え"
+zh = "冰透了"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "大字を直切。"
+
+[[segments]]
+id = "1-s287"
+start = 687.187
+end = 688.721
+speaker = "speaker_0"
+ja = "不良品かと思ったらちゃんと"
+zh = "我还以为机器坏了 结果"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "通常字幕へ直切。"
+
+[[segments]]
+id = "1-s287b"
+start = 688.83
+end = 690.45
+speaker = "speaker_0"
+ja = "コールドって書いてありました"
+zh = "上面清清楚楚写着 COLD"
+
+[[segments]]
+id = "1-s288"
+start = 690.59
+end = 693.092
+speaker = "speaker_0"
+ja = "この時期のおしるこが冷えているわけない"
+zh = "这季节的红豆汤怎么可能是凉的"
+
+[[segments]]
+id = "1-s289"
+start = 693.092
+end = 696.162
+speaker = "speaker_0"
+ja = "常識という名の慢心が招いた結果ですね"
+zh = "这就是把自以为是当成常识的下场"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "液晶の寄りに合わせて直切。"
+
+[[segments]]
+id = "1-s290"
+start = 696.162
+end = 697.263
+speaker = "speaker_0"
+ja = "缶が冷たすぎて"
+zh = "罐子实在冰手"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "缶の映像に直切。"
+
+[[segments]]
+id = "1-s291"
+start = 697.263
+end = 699.032
+speaker = "speaker_0"
+ja = "おしるこ史上最速で飲み干して"
+zh = "我以红豆汤史上最快速度喝光了它"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "大字へ直切。"
+
+[[segments]]
+id = "1-s291b"
+start = 699.032
+end = 700.466
+speaker = "speaker_0"
+ja = "すぐ手放しました"
+zh = "立刻就松手了"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "手放すオチで大字切替。"
+
+[[segments]]
+id = "1-s292"
+start = 700.466
+end = 702.535
+speaker = "speaker_0"
+ja = "早朝の月が見える始発電車"
+zh = "坐着首班电车 还能看见清晨的月亮"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "月のカットへ直切。"
+
+[[segments]]
+id = "1-s293"
+start = 702.535
+end = 704.17
+speaker = "speaker_0"
+ja = "冬を感じますね"
+zh = "真有冬天的感觉"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "原字直切。"
+
+[[segments]]
+id = "1-s294"
+start = 704.17
+end = 706.573
+speaker = "speaker_0"
+ja = "工場夜景って映像にすると変わり映えしなくて"
+zh = "工厂夜景一拍成视频就都差不多了"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "原字直切。"
+
+[[segments]]
+id = "1-s295"
+start = 706.573
+end = 709.075
+speaker = "speaker_0"
+ja = "興奮が伝わらないのが残念なところです"
+zh = "拍不出当时的兴奋劲 有点可惜"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "原字直切。"
+
+[[segments]]
+id = "1-s296"
+start = 709.075
+end = 710.843
+speaker = "speaker_0"
+ja = "横浜からクルーズが出ていたり"
+zh = "横滨有观光船开过来"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "原字直切。"
+
+[[segments]]
+id = "1-s296b"
+start = 710.843
+end = 712.946
+speaker = "speaker_0"
+ja = "電車やバスツアーもあるみたいなので"
+zh = "好像也有电车和巴士观光团"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "原字直切。"
+
+[[segments]]
+id = "1-s297"
+start = 712.946
+end = 714.547
+speaker = "speaker_0"
+ja = "みなさんも歌詞に行き詰まったら"
+zh = "大家写歌词卡壳的时候"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "歌詞への言及で書体を切替。"
+
+[[segments]]
+id = "1-s297b"
+start = 714.547
+end = 716.616
+speaker = "speaker_0"
+ja = "スターライトパレードしにきてみては"
+zh = "也来这儿体验一下 Starlight Parade"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "曲名に合わせて原字の書体と画面を切替。"
+
+[[segments]]
+id = "1-s298"
+start = 716.616
+end = 717.817
+speaker = "speaker_0"
+ja = "いかがでしょうか"
+zh = "怎么样"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "曲名の書体から戻る。"
+
+[[segments]]
+id = "1-s298b"
+start = 717.817
+end = 718.818
+speaker = "speaker_0"
+ja = "覗きに来る際は"
+zh = "过来逛的时候"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "原字直切。"
+
+[[segments]]
+id = "1-s299"
+start = 718.818
+end = 719.886
+speaker = "speaker_0"
+ja = "立入禁止区域と"
+zh = "禁止入内的区域"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "注意点を一つずつ大字にする。"
+
+[[segments]]
+id = "1-s299b"
+start = 719.886
+end = 720.653
+speaker = "speaker_0"
+ja = "時間配分と"
+zh = "时间安排"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "三つの注意点を画面ごとに強調。"
+
+[[segments]]
+id = "1-s299c"
+start = 720.653
+end = 721.821
+speaker = "speaker_0"
+ja = "自転車ポートには"
+zh = "还有自行车还车点"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "三つ目の注意点を荒れた文字に直切。"
+
+[[segments]]
+id = "1-s300"
+start = 721.821
+end = 724.157
+speaker = "speaker_0"
+ja = "十分お気をつけくださいね"
+zh = "这几样一定要留心哦"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "三つの注意点のあと通常字幕に直切。"
+
+[[segments]]
+id = "1-s301"
+start = 724.157
+end = 725.858
+speaker = "speaker_0"
+ja = "ｿﾘﾃﾞﾜ^"
+zh = "那就拜啦^"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "締めの挨拶に直切。"
