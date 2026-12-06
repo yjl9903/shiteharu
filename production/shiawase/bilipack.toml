@@ -44,3 +44,6 @@ dynamic = "听说有『能让人幸福的药』"
 comments = true
 danmaku = true
 selected_comments = false
+
+[publish]
+collection = "してはる"

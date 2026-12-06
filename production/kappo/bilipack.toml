@@ -33,3 +33,6 @@ dynamic = "KAPPO feat. してはる"
 comments = true
 danmaku = true
 selected_comments = false
+
+[publish]
+collection = "してはる"

@@ -45,3 +45,6 @@ dynamic = "关于那位突然失踪的主播【已做好视频被删的准备】
 comments = true
 danmaku = true
 selected_comments = false
+
+[publish]
+collection = "してはる"
