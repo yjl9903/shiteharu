@@ -21,7 +21,7 @@
 | `pyproject.toml`、`uv.lock`、`.python-version` | 全仓库 Python 依赖、锁定版本和解释器版本；统一通过 uv 管理根目录 `.venv/`。 |
 | `production/<工程>/` | 单个视频的独立制作工程；工程清单与状态见仓库 README。保存该片的内容、配置、研究数据和交付结果。 |
 | `downloads/` | 原片及下载素材，通常不入库；来源与准备方法保存在对应工程中，不修改原片。 |
-| `fonts/` | 正式使用的共享字体、许可、来源及派生字形记录；来源索引为 `fonts/SOURCES.md`。 |
+| `fonts/` | [字样与选型](../fonts/README.md)、[来源与许可](../fonts/SOURCES.md)。基础字库按字体存放，`derived/` 按效果收录派生字库及同名字形记录。 |
 | `fonts/local-fonts.toml` | 不分发的实际制作字体清单与准备来源。 |
 | `fonts/local/` | 不随仓库分发的本机字体副本；必须有准备说明，不作为隐藏依赖。 |
 | `tools/<工具>/` | 跨工程使用的制作辅助工具，各自维护实现、说明与测试；Python 依赖由仓库根目录统一管理。 |
