@@ -21,6 +21,9 @@
 | 字体 | 本地文件 | 基础字体与处理 | 来源记录与许可 |
 | --- | --- | --- | --- |
 | ShissouRippleSC | [ShissouRippleSC.ttf](shissou-ripple/ShissouRippleSC.ttf) | 基于悠哉体，对片中使用波形字的字幕笔画做连续曲线变形 | [悠哉体原字库](casual/Yozai-Regular.ttf) · [悠哉体 OFL](shissou-ripple/OFL.txt) |
+| MomijigariRippleSC | [MomijigariRippleSC.ttf](momijigari-ripple/MomijigariRippleSC.ttf) | 赏枫片水价镜头，基于[风雅宋](fengyasong/MaoKenWangFengYaSong.ttf)收圆笔端并弯曲笔画 | [字形记录](momijigari-ripple/MomijigariRippleSC.json) · [风雅宋 OFL](momijigari-ripple/OFL.txt) |
+| MomijigariBrushSC | [MomijigariBrushSC.ttf](momijigari-brush/MomijigariBrushSC.ttf) | 赏枫片介绍「奇葩队员」时的粗笔字，基于[悠哉体](casual/Yozai-Regular.ttf)逐字改绘 | [字形记录](momijigari-brush/MomijigariBrushSC.json) · [悠哉体 OFL](momijigari-brush/OFL.txt) |
+| MomijigariSpeedSC | [MomijigariSpeedSC.ttf](momijigari-speed/MomijigariSpeedSC.ttf) | 赏枫片的粗圆字，汉字基于资源圆体 Heavy，另绘「JAPAN」及笔画排线 | [字形记录](momijigari-speed/MomijigariSpeedSC.json) · [资源圆体 OFL](momijigari-speed/OFL-License.txt) |
 | ShingoukiFractureSC | [ShingoukiFractureSC.ttf](fracture/ShingoukiFractureSC.ttf) | [源界明朝](https://booth.pm/ja/items/1028548)字形，使用思源宋体补充简体字并添加裂纹效果 | [逐字来源与覆盖范围](fracture/ShingoukiFractureSC.json) · [源界明朝 OFL](fracture/OFL-Genkai.txt) · [思源宋体 OFL](fracture/OFL-SourceHanSerif.txt) |
 | ShingoukiMeltSC | [ShingoukiMeltSC.ttf](melt/ShingoukiMeltSC.ttf) | 基于思源宋体的变形字形，仅含「烫」及空格 | [逐字来源与覆盖范围](melt/ShingoukiMeltSC.json) · [思源宋体 OFL](melt/OFL-SourceHanSerif.txt) |
 | ShingoukiDiamondSC | [ShingoukiDiamondSC.ttf](diamond/ShingoukiDiamondSC.ttf) | 基于[风雅宋](https://github.com/maoken-fonts/fengyasong)的菱形装饰字形；视觉参考赤のアリス，未使用其字体轮廓 | [字形记录与覆盖范围](diamond/ShingoukiDiamondSC.json) · [风雅宋 OFL](diamond/OFL-FengYaSong.txt) |

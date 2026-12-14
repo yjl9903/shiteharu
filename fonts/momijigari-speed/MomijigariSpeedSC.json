@@ -1,0 +1,12 @@
+{
+  "family": "MomijigariSpeedSC",
+  "source": "../round/ResourceHanRoundedCN-Heavy.ttf",
+  "license": "OFL-License.txt",
+  "events": ["1-s89", "1-s139", "1-s166b"],
+  "coverage": "不愧是JAPAN的地标\n真舒坦\n果然 鲜度就是生命",
+  "glyphs": {
+    "不愧是的地标真舒坦果然鲜度就生命": "资源圆体 Heavy，按笔画密度调整粗细，逐字加内弧线和收笔排线。",
+    "JAPN": "按富士山远景原字的视觉特征绘制粗圆轮廓、弧线和排线。"
+  },
+  "limitation": "仅覆盖这三句，原字体未确认。"
+}

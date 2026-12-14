@@ -1,0 +1,354 @@
+[[events]]
+id = "1-s214"
+font_role = "mincho"
+fontsize = 190
+y = 821
+outline = 7
+soft_shadow = {spread=19,blur=21,x=0,y=2,alpha="04"}
+source_boxes = [[0,848,1920,1060]]
+source_style = "面汁滴落时明朝字"
+
+[[events]]
+id = "1-s215"
+font_role = "mincho"
+fontsize = 113
+outline = 5
+y = 840
+source_boxes = [[0,851,1920,1060]]
+source_style = "画纸双行细明朝体"
+
+[[events]]
+id = "1-s216"
+font_role = "display"
+fontsize = 148
+outline = 5
+y = 884
+source_boxes = [[0,889,1920,1060]]
+source_style = "重新来过细黑边"
+
+[[events]]
+id = "1-s216b"
+fontsize = 111
+scale_x = 106
+spacing = 1
+outline = 0.65
+outline_color = "FFFFFF"
+outer_outline = {width=6.65, color="000000"}
+y = 914
+text_runs = [{length=7,font_role="round"},{length=4,font_role="members",fontsize=120}]
+source_boxes = [[210,928,1700,1050]]
+source_style = "「イカれたメンバー」整段比「を紹介しながら」大，中文按语序把「奇葩队员」四字一起放大，底部对齐"
+limitations = "原字体未确认，用悠哉体改绘「奇葩队员」的粗笔和弧形收笔。"
+
+[[events]]
+id = "1-s218b"
+font_role = "mincho"
+fontsize = 202
+y = 811
+outline = 8
+soft_shadow = {spread=19,blur=21,x=0,y=2,alpha="04"}
+source_boxes = [[0,839,1920,1060]]
+source_style = "明朝体报菜名"
+
+[[events]]
+id = "1-s220c"
+scale_x = 77
+source_style = "窄圆字试吃反应"
+
+[[events]]
+id = "1-s221"
+font_role = "mincho"
+fontsize = 220
+y = 798
+outline = 8
+soft_shadow = {spread=20,blur=22,x=0,y=2,alpha="04"}
+source_boxes = [[0,824,1920,1060]]
+source_style = "压暗背景上的明朝字"
+
+[[events]]
+id = "1-s222b"
+font_role = "fracture"
+fontsize = 231
+outline = 7
+y = 778
+soft_shadow = {spread=21,blur=24,x=0,y=2,alpha="04"}
+source_boxes = [[0,807,1920,1060]]
+source_style = "黑底破裂明朝体"
+
+[[events]]
+id = "1-s227"
+font_role = "mincho"
+fontsize = 207
+y = 804
+outline = 8
+soft_shadow = {spread=19,blur=21,x=0,y=2,alpha="04"}
+source_boxes = [[0,832,1920,1060]]
+source_style = "明朝体报菜名"
+
+[[events]]
+id = "1-s229"
+font_role = "display"
+fontsize = 150
+outline = 6
+y = 886
+source_boxes = [[0,894,1920,1060]]
+source_style = "白底黑边手写明朝体"
+
+[[events]]
+id = "1-s231c"
+scale_x = 75
+source_style = "窄圆字试吃反应"
+
+[[events]]
+id = "1-s232"
+font_role = "mincho"
+fontsize = 180
+scale_x = 86
+y = 839
+outline = 7
+soft_shadow = {spread=17,blur=20,x=0,y=2,alpha="04"}
+source_boxes = [[0,864,1920,1060]]
+source_style = "狭长明朝体"
+
+[[events]]
+id = "1-s235"
+font_role = "display"
+fontsize = 140
+outline = 5
+y = 900
+source_boxes = [[0,908,1920,1060]]
+source_style = "手写明朝体"
+
+[[events]]
+id = "1-s237"
+font_role = "mincho"
+fontsize = 207
+outline = 8
+y = 822
+soft_shadow = {spread=19,blur=21,x=0,y=2,alpha="04"}
+effect = "slide"
+slide_keyframes = [
+  {ms=0,x=960,alpha=0},
+  {ms=467,x=960,alpha=0},
+  {ms=734,x=960,alpha=89},
+  {ms=868,x=960,alpha=255},
+  {ms=2402,x=960,alpha=255},
+]
+source_boxes = [[550,830,1370,1068]]
+source_style = "明朝体菜名，被拼盘回放逐渐盖住"
+
+[[events]]
+id = "1-s238"
+font_role = "mincho"
+fontsize = 125
+outline = 5
+y = 653
+max_width = 1810
+soft_shadow = {spread=15,blur=18,x=0,y=2,alpha="04"}
+source_boxes = [[0,681,1920,1060]]
+source_style = "双行大字解释同形异读"
+
+[[events]]
+id = "1-s239"
+font_role = "mincho"
+fontsize = 232
+y = 778
+outline = 8
+soft_shadow = {spread=21,blur=23,x=0,y=2,alpha="04"}
+source_boxes = [[0,806,1920,1060]]
+source_style = "银杏叶结论大字"
+
+[[events]]
+id = "1-s241"
+font_role = "display"
+fontsize = 130
+outline = 5
+y = 906
+source_boxes = [[0,918,1920,1060]]
+source_style = "手写明朝体"
+
+[[events]]
+id = "1-s243"
+scale_x = 76
+source_style = "窄圆字试吃反应"
+
+[[events]]
+id = "1-s244"
+fontsize = 162
+scale_x = 79
+text_runs = [{length=1}, {length=1, spacing=-52}, {length=1}]
+x = 986
+outline = 7
+y = 875
+source_boxes = [[0,885,1920,1060]]
+source_style = "放大窄圆字感叹"
+
+[[events]]
+id = "1-s246"
+fontsize = 127
+y = 918
+outline = 5
+source_boxes = [[0,924,1920,1060]]
+source_style = "回味粗圆体"
+
+[[events]]
+id = "1-s248"
+font_role = "mincho"
+fontsize = 135
+outline = 5
+y = 916
+source_boxes = [[0,928,1920,1060]]
+source_style = "细黑边明朝体"
+
+[[events]]
+id = "1-s249b"
+fontsize = 122
+outline = 6
+y = 925
+source_boxes = [[0,931,1920,1060]]
+source_style = "苦味排序粗圆字"
+
+[[events]]
+id = "1-s252"
+font_role = "mincho"
+fontsize = 201
+y = 813
+outline = 8
+soft_shadow = {spread=19,blur=21,x=0,y=2,alpha="04"}
+source_boxes = [[0,841,1920,1060]]
+source_style = "明朝体报菜名"
+
+[[events]]
+id = "1-s257b"
+font_role = "display"
+fontsize = 184
+outline = 7
+y = 846
+source_boxes = [[0,855,1920,1060]]
+source_style = "软米果手写明朝体"
+
+[[events]]
+id = "1-s261"
+y = 848
+source_boxes = [[0,853,1920,1060]]
+source_style = "双行圆字"
+
+[[events]]
+id = "1-s262"
+fontsize = 174
+outline = 7
+y = 863
+source_boxes = [[0,870,1920,1060]]
+source_style = "黑马放大圆字"
+
+[[events]]
+id = "1-s266"
+scale_x = 72
+source_style = "窄圆字音效"
+
+[[events]]
+id = "1-s268"
+font_role = "mincho"
+fontsize = 210
+y = 801
+outline = 8
+soft_shadow = {spread=19,blur=21,x=0,y=2,alpha="04"}
+source_boxes = [[0,829,1920,1060]]
+source_style = "明朝字带半角括号价格"
+
+[[events]]
+id = "1-s272"
+font_role = "mincho"
+fontsize = 280
+y = 712
+outline = 10
+soft_shadow = {spread=26,blur=28,x=0,y=2,alpha="04"}
+source_boxes = [[0,748,1920,1060]]
+source_style = "压暗后的特大明朝体"
+
+[[events]]
+id = "1-s273b"
+font_role = "mincho"
+fontsize = 270
+y = 723
+outline = 10
+soft_shadow = {spread=25,blur=27,x=0,y=2,alpha="04"}
+source_boxes = [[0,759,1920,1060]]
+source_style = "面碗特写大字"
+
+[[events]]
+id = "1-s277"
+fontsize = 177
+outline = 7
+y = 861
+source_boxes = [[0,870,1920,1060]]
+source_style = "好吃放大圆字"
+
+[[events]]
+id = "1-s278"
+font_role = "mincho"
+fontsize = 245
+y = 739
+outline = 9
+soft_shadow = {spread=23,blur=25,x=0,y=2,alpha="04"}
+source_boxes = [[0,773,1920,1060]]
+source_style = "下一拍才揭晓面汁的大明朝体"
+
+[[events]]
+id = "1-s279"
+font_role = "mincho"
+fontsize = 147
+outline = 5
+y = 896
+source_boxes = [[0,910,1920,1060]]
+source_style = "风雅细黑边明朝体"
+
+[[events]]
+id = "1-s282"
+font_role = "mincho"
+fontsize = 200
+y = 813
+outline = 8
+soft_shadow = {spread=19,blur=21,x=0,y=2,alpha="04"}
+source_boxes = [[0,841,1920,1060]]
+source_style = "结论明朝大字"
+
+[[events]]
+id = "1-s292b"
+fontsize = 135
+outline = 5
+y = 913
+source_boxes = [[0,920,1920,1060]]
+source_style = "粉底放大圆字"
+
+[[events]]
+id = "1-s294"
+y = 850
+source_boxes = [[0,853,1920,1060]]
+source_style = "双行圆字"
+
+[[events]]
+id = "1-s295"
+font_role = "mincho"
+fontsize = 170
+y = 874
+outline = 7
+soft_shadow = {spread=16,blur=18,x=0,y=2,alpha="04"}
+source_boxes = [[0,874,1920,1060]]
+source_style = "黑底劝告明朝体"
+
+[[events]]
+id = "1-s295b"
+font_role = "mincho"
+fontsize = 206
+scale_x = 88
+y = 798
+outline = 8
+soft_shadow = {spread=19,blur=21,x=0,y=2,alpha="04"}
+source_boxes = [[0,826,1920,1060]]
+source_style = "黑底劝告第二句再放大"
+
+[[events]]
+id = "1-s299"
+scale_x = 75
+source_style = "挥手告别窄圆体"

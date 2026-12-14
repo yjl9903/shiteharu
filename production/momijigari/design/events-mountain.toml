@@ -1,0 +1,537 @@
+[[events]]
+id = "1-s2"
+font_role = "marker"
+fontsize = 246
+scale_x = 106
+x = -5150
+from_x = 1640
+align = 1
+y = 818
+max_width = 8200
+outline = 6
+effect = "slide"
+in_ms = 4137
+allow_offscreen = true
+limitations = "长句随原字每帧左移约55像素，末尾随镜头切断"
+source_boxes = [[0,834,1920,1060]]
+source_style = "竖长手写体跑马灯"
+
+[[events]]
+id = "1-s3"
+font_role = "casual"
+fontsize = 209
+text_runs = [{length=2,font_role="casual",bold=true,spacing=12},{length=2,font_role="round"}]
+y = 889
+outline = 8
+source_style = "集中线上的圆头手写字，长音横画两端圆润"
+source_boxes = [[480,882,1440,1050]]
+
+[[events]]
+id = "1-s4a"
+font_role = "casual"
+fontsize = 144
+bold = true
+outline = 6
+y = 907
+source_style = "黑底手写体"
+source_boxes = [[0,912,1920,1060]]
+
+[[events]]
+id = "1-s4b"
+font_role = "ja"
+fontsize = 83
+source_style = "黑底细字自报姓名"
+
+[[events]]
+id = "1-s5"
+y = 850
+source_boxes = [[0,853,1920,1060]]
+source_style = "双行白色圆体"
+
+[[events]]
+id = "1-s6a"
+font_role = "mincho"
+fontsize = 125
+y = 911
+soft_shadow = {spread=14,blur=15,x=0,y=2,alpha="04"}
+source_boxes = [[0,931,1920,1060]]
+source_style = "明朝体逐句放大"
+
+[[events]]
+id = "1-s6b"
+font_role = "mincho"
+fontsize = 177
+outline = 6
+y = 855
+soft_shadow = {spread=18,blur=21,x=0,y=2,alpha="04"}
+source_boxes = [[0,876,1920,1060]]
+source_style = "明朝体逐句放大"
+
+[[events]]
+id = "1-s7"
+font_role = "mincho"
+fontsize = 206
+outline = 8
+y = 831
+soft_shadow = {spread=22,blur=24,x=0,y=2,alpha="04"}
+source_boxes = [[0,853,1920,1060]]
+source_style = "明朝体逐句放大"
+
+[[events]]
+id = "1-s7a"
+font_role = "mincho"
+fontsize = 270
+max_width = 1900
+outline = 9
+y = 750
+soft_shadow = {spread=25,blur=26,x=0,y=2,alpha="04"}
+source_boxes = [[0,773,1920,1070]]
+source_style = "吐白气时最大一行明朝体"
+
+[[events]]
+id = "1-s9"
+font_role = "mincho"
+fontsize = 137
+y = 907
+soft_shadow = {spread=12,blur=14,x=0,y=1,alpha="04"}
+source_boxes = [[0,922,1920,1060]]
+source_style = "粗明朝体带柔影"
+
+[[events]]
+id = "1-s9a"
+font_role = "mincho"
+fontsize = 198
+outline = 7
+y = 820
+soft_shadow = {spread=20,blur=22,x=0,y=2,alpha="04"}
+source_boxes = [[0,843,1920,1060]]
+source_style = "放大明朝体"
+
+[[events]]
+id = "1-s11"
+fontsize = 125
+y = 934
+outline = 6
+source_boxes = [[0,935,1920,1060]]
+
+[[events]]
+id = "1-s13"
+source_only = true
+source_style = "保留原画毛笔单字秋"
+
+[[events]]
+id = "1-s14"
+font_role = "mincho"
+align = 8
+y = 15
+fontsize = 194
+outline = 8
+soft_shadow = {spread=19,blur=20,x=0,y=2,alpha="04"}
+source_boxes = [[0,317,1920,1080]]
+source_style = "白色资料卡和大字之间空间不足，译文居顶"
+
+[[events]]
+id = "1-s16"
+font_role = "display"
+fontsize = 159
+outline = 6
+y = 894
+source_boxes = [[0,900,1920,1060]]
+source_style = "红叶背景装饰明朝体"
+
+[[events]]
+id = "1-s21"
+fontsize = 136
+outline = 6
+y = 907
+source_boxes = [[0,920,1920,1060]]
+
+[[events]]
+id = "1-s22"
+font_role = "brush"
+fontsize = 267
+bold = true
+outline = 7
+y = 793
+soft_shadow = {spread=22,blur=25,x=0,y=2,alpha="04"}
+source_boxes = [[0,802,1920,1060]]
+source_style = "毛笔大字"
+
+[[events]]
+id = "1-s24"
+font_role = "casual"
+fontsize = 88
+source_style = "黑底瘦手写字"
+
+[[events]]
+id = "1-s24a"
+font_role = "casual"
+fontsize = 149
+outline = 6
+y = 912
+source_boxes = [[0,915,1920,1060]]
+source_style = "黑底放大手写字"
+
+[[events]]
+id = "1-s25"
+font_role = "brush"
+fontsize = 152
+outline = 5
+bold = true
+y = 914
+source_boxes = [[0,917,1920,1060]]
+source_style = "毛笔转场"
+
+[[events]]
+id = "1-s28"
+fontsize = 143
+y = 907
+outline = 6
+source_boxes = [[0,918,1920,1060]]
+
+[[events]]
+id = "1-s29"
+font_role = "brush"
+fontsize = 221
+bold = true
+max_width = 2070
+outline = 7
+y = 817
+soft_shadow = {spread=21,blur=22,x=0,y=2,alpha="04"}
+source_boxes = [[0,826,1920,1060]]
+source_style = "红叶背景毛笔标题"
+
+[[events]]
+id = "1-s31"
+font_role = "mincho"
+fontsize = 314
+y = 741
+outline = 10
+soft_shadow = {spread=29,blur=31,x=0,y=2,alpha="04"}
+source_boxes = [[0,766,1920,1060]]
+source_style = "黑底明朝大字"
+
+[[events]]
+id = "1-s32b"
+source_only = true
+source_style = "站名原字高尾山"
+
+[[events]]
+id = "1-s35a"
+font_role = "mincho"
+fontsize = 132
+outline = 5
+y = 902
+soft_shadow = {spread=13,blur=15,x=0,y=2,alpha="04"}
+source_boxes = [[0,918,1920,1060]]
+source_style = "人群下方粗明朝体"
+
+[[events]]
+id = "1-s37"
+y = 854
+source_boxes = [[0,857,1920,1060]]
+source_style = "双行圆体"
+
+[[events]]
+id = "1-s38"
+fontsize = 112
+y = 945
+source_boxes = [[0,946,1920,1060]]
+
+[[events]]
+id = "1-s40a"
+font_role = "display"
+fontsize = 181
+outline = 7
+y = 874
+source_boxes = [[0,878,1920,1060]]
+source_style = "装饰体祝语"
+
+[[events]]
+id = "1-s41a"
+font_role = "brush"
+bold = true
+fontsize = 143
+y = 902
+outline = 6
+source_boxes = [[0,917,1920,1060]]
+source_style = "树梢下方毛笔字"
+
+[[events]]
+id = "1-s44"
+font_role = "mincho"
+fontsize = 190
+y = 808
+outline = 7
+soft_shadow = {spread=19,blur=23,x=0,y=2,alpha="04"}
+source_boxes = [[0,830,1920,1060]]
+source_style = "售货机特写粗明朝体"
+
+[[events]]
+id = "1-s46"
+fontsize = 80
+effect = "fade"
+in_ms = 300
+out_ms = 0
+y = 909
+source_boxes = [[0,912,1920,990]]
+source_style = "上集回放淡入小圆字"
+
+[[events]]
+id = "1-s47"
+fontsize = 80
+y = 909
+source_boxes = [[0,912,1920,990]]
+source_style = "上集回放小圆字"
+
+[[events]]
+id = "1-s48"
+font_role = "fracture"
+fontsize = 245
+y = 715
+outline = 9
+soft_shadow = {spread=22,blur=25,x=0,y=2,alpha="0C"}
+source_boxes = [[0,726,1920,1040]]
+source_style = "上集罐口特写的破损字"
+
+[[events]]
+id = "1-s48a"
+fontsize = 80
+y = 909
+source_boxes = [[0,912,1920,990]]
+source_style = "上集回放小圆字"
+
+[[events]]
+id = "1-s50"
+font_role = "mincho"
+fontsize = 163
+outline = 6
+y = 859
+soft_shadow = {spread=16,blur=19,x=0,y=2,alpha="04"}
+source_boxes = [[0,881,1920,1060]]
+source_style = "冷饮特写粗明朝体"
+
+[[events]]
+id = "1-s51"
+font_role = "display"
+fontsize = 186
+outline = 7
+y = 867
+source_boxes = [[0,872,1920,1060]]
+source_style = "圆润装饰大字"
+
+[[events]]
+id = "1-s54"
+font_role = "mincho"
+fontsize = 160
+outline = 6
+y = 872
+soft_shadow = {spread=17,blur=18,x=0,y=2,alpha="04"}
+source_boxes = [[0,893,1920,1060]]
+source_style = "粗明朝体"
+
+[[events]]
+id = "1-s54a"
+font_role = "sans"
+align = 8
+y = 13
+fontsize = 113
+outline = 6
+source_boxes = [[0,213,1920,1080]]
+source_style = "小窗下方已满，主句居顶"
+
+[[events]]
+id = "1-s55"
+font_role = "mincho"
+fontsize = 174
+outline = 7
+y = 801
+effect = "slide"
+slide_keyframes = [{ms=0,x=960,y=790,scale=96,alpha=0},{ms=1101,x=960,y=810,scale=104,alpha=0}]
+soft_shadow = {spread=17,blur=18,x=0,y=2,alpha="04"}
+source_boxes = [[0,806,1920,1060]]
+source_style = "切入近景后底部明朝字随画面放大并下移"
+
+[[events]]
+id = "1-s57"
+y = 850
+source_boxes = [[0,853,1920,1060]]
+source_style = "地图前双行圆体"
+
+[[events]]
+id = "1-s58"
+font_role = "display"
+fontsize = 223
+outline = 10
+y = 819
+source_boxes = [[0,826,1920,1060]]
+source_style = "地图前粗边装饰字"
+
+[[events]]
+id = "1-s60"
+fontsize = 116
+y = 934
+source_boxes = [[0,936,1920,1060]]
+
+[[events]]
+id = "1-s62"
+y = 852
+source_boxes = [[0,855,1920,1060]]
+source_style = "双行圆体"
+
+[[events]]
+id = "1-s63"
+font_role = "display"
+fontsize = 139
+y = 921
+outline = 5
+source_boxes = [[0,925,1920,1060]]
+source_style = "细边装饰字"
+
+[[events]]
+id = "1-s65"
+fontsize = 162
+outline = 7
+y = 892
+source_boxes = [[0,896,1920,1060]]
+
+[[events]]
+id = "1-s66"
+font_role = "mincho"
+fontsize = 157
+y = 872
+outline = 6
+soft_shadow = {spread=15,blur=17,x=0,y=2,alpha="04"}
+source_boxes = [[0,894,1920,1060]]
+source_style = "落叶特写的明朝体"
+
+[[events]]
+id = "1-s68a"
+y = 850
+source_boxes = [[0,853,1920,1060]]
+source_style = "双行圆体"
+
+[[events]]
+id = "1-s69"
+font_role = "brush"
+bold = true
+fontsize = 237
+y = 805
+outline = 7
+soft_shadow = {spread=21,blur=23,x=0,y=2,alpha="04"}
+source_boxes = [[0,813,1920,1060]]
+source_style = "毛笔大字"
+
+[[events]]
+id = "1-s71"
+font_role = "mincho"
+fontsize = 169
+y = 872
+outline = 6
+soft_shadow = {spread=18,blur=20,x=0,y=2,alpha="04"}
+source_boxes = [[0,894,1920,1060]]
+source_style = "明朝强调字"
+
+[[events]]
+id = "1-s71a"
+font_role = "mincho"
+fontsize = 231
+y = 783
+outline = 8
+soft_shadow = {spread=22,blur=24,x=0,y=2,alpha="04"}
+source_boxes = [[0,806,1920,1060]]
+source_style = "明朝大字"
+
+[[events]]
+id = "1-s73"
+font_role = "mincho"
+fontsize = 152
+y = 883
+outline = 6
+soft_shadow = {spread=15,blur=17,x=0,y=2,alpha="04"}
+source_boxes = [[0,902,1920,1060]]
+source_style = "明朝强调字"
+
+[[events]]
+id = "1-s75"
+font_role = "mincho"
+fontsize = 132
+outline = 5
+y = 907
+soft_shadow = {spread=12,blur=15,x=0,y=2,alpha="04"}
+source_boxes = [[0,922,1920,1060]]
+source_style = "涉水段明朝字"
+
+[[events]]
+id = "1-s75a"
+font_role = "mincho"
+fontsize = 175
+outline = 7
+y = 818
+soft_shadow = {spread=17,blur=19,x=0,y=2,alpha="04"}
+source_boxes = [[0,840,1920,1060]]
+source_style = "旁注下方明朝大字"
+
+[[events]]
+id = "1-s77"
+font_role = "display"
+fontsize = 195
+scale_x = 118
+spacing = 6
+y = 867
+outline = 3.2
+source_boxes = [[550,856,1370,1060]]
+source_style = "红叶背景上的宽体装饰字，细黑边"
+
+[[events]]
+id = "1-s79b"
+font_role = "mincho"
+fontsize = 222
+y = 730
+outline = 8
+soft_shadow = {spread=24,blur=23,x=0,y=2,alpha="04"}
+source_boxes = [[0,755,1920,1060]]
+source_style = "价格大字上方补口播"
+
+[[events]]
+id = "1-s81"
+font_role = "display"
+fontsize = 147
+y = 903
+outline = 6
+source_boxes = [[0,908,1920,1060]]
+source_style = "圆润装饰字"
+
+[[events]]
+id = "1-s86"
+font_role = "mincho"
+fontsize = 112
+y = 939
+source_boxes = [[0,941,1920,1060]]
+source_style = "明朝体"
+
+[[events]]
+id = "1-s87"
+font_role = "mincho"
+fontsize = 163
+outline = 6
+y = 859
+soft_shadow = {spread=15,blur=17,x=0,y=1,alpha="04"}
+effect = "wipe"
+reveal_box = [315,660,1605,894]
+reveal_initial_width = 10
+in_ms = 1602
+source_boxes = [[0,878,1920,1060]]
+source_style = "富士山前由左向右揭字"
+
+[[events]]
+id = "1-s89"
+font_role = "speed"
+fontsize = 157
+scale_x = 103
+spacing = 1
+outline = 5
+y = 886
+source_boxes = [[50,890,1870,1060]]
+source_style = "静止的粗圆白字，笔画内有细弧线，收笔带短排线"
+limitations = "原字体未确认。汉字改绘自资源圆体，JAPAN 单独绘制。"

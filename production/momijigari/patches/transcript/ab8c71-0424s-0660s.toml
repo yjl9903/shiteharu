@@ -1,0 +1,1193 @@
+created_by = "ab8c71"
+start = 424.024
+end = 660.041
+
+[[operations]]
+op = "edit"
+segment_id = "1-s200"
+start = 424.024
+end = 425.425
+ja = "じゃじゃーん"
+
+[[operations]]
+op = "delete"
+segment_id = "1-s202"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s201"
+start = 425.425
+end = 427.027
+ja = "もみじの盛り合わせ"
+skip_checks = [{code="subtitle_gap_too_short", reason="拼盘大字直接接上揭晓音效"}]
+
+[[operations]]
+op = "delete"
+segment_id = "1-s204"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s203"
+start = 427.027
+end = 428.862
+ja = "WABISABIですね"
+skip_checks = [{code="subtitle_gap_too_short", reason="原片直接换成拉丁字母吐槽"}]
+
+[[operations]]
+op = "edit"
+segment_id = "1-s205"
+start = 428.862
+end = 430.997
+ja = "さて、もう一手間加えていきます"
+skip_checks = [{code="subtitle_gap_too_short", reason="出镜时底字直接换句"}, {code="ja_common_punctuation", reason="保留画面上的顿号"}]
+
+[[operations]]
+op = "edit"
+segment_id = "1-s206"
+start = 430.997
+end = 432.833
+ja = "手のひらサイズのすり鉢とすりこぎ"
+skip_checks = [{code="subtitle_gap_too_short", reason="研钵镜头直接换字"}]
+
+[[operations]]
+op = "edit"
+segment_id = "1-s207"
+start = 434.468
+end = 436.002
+ja = "ここにモミジを加えて"
+skip_checks = [{code="subtitle_gap_too_short", reason="放入红叶时换字"}]
+
+[[operations]]
+op = "insert"
+segment_id = "1-s206b"
+speaker = "speaker_0"
+start = 432.833
+end = 434.468
+ja = "可愛らしいですね～"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s206b"
+skip_checks = [{code="subtitle_gap_too_short", reason="原片紧接研钵介绍"}]
+
+[[operations]]
+op = "edit"
+segment_id = "1-s208"
+start = 436.903
+end = 437.570
+ja = "はい"
+skip_checks = [{code="subtitle_gap_too_short", reason="跟随原片短促过渡"}]
+
+[[operations]]
+op = "insert"
+segment_id = "1-s207b"
+speaker = "speaker_0"
+start = 436.002
+end = 436.903
+ja = "こうです"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s207b"
+skip_checks = [{code="subtitle_gap_too_short", reason="研磨动作起始帧直接换字"}]
+
+[[operations]]
+op = "edit"
+segment_id = "1-s209"
+start = 437.570
+end = 438.672
+ja = "完成"
+skip_checks = [{code="subtitle_gap_too_short", reason="完成大字随镜头切入"}]
+
+[[operations]]
+op = "edit"
+segment_id = "1-s210"
+start = 438.672
+end = 440.507
+ja = "もみじ料理として無視できない"
+skip_checks = [{code="subtitle_gap_too_short", reason="完成大字直接切口播"}]
+
+[[operations]]
+op = "edit"
+segment_id = "1-s211"
+start = 442.075
+end = 443.577
+ja = "うーん、かなり"
+skip_checks = [{code="subtitle_gap_too_short", reason="按研钵特写切换"}, {code="ja_common_punctuation", reason="保留原画顿号"}]
+
+[[operations]]
+op = "insert"
+segment_id = "1-s210b"
+speaker = "speaker_0"
+start = 440.507
+end = 442.075
+ja = "もみじおろし"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s210b"
+skip_checks = [{code="subtitle_gap_too_short", reason="菜名书法字直接替换前句"}]
+
+[[operations]]
+op = "edit"
+segment_id = "1-s212"
+start = 444.210
+end = 445.712
+ja = "といったところでしょうか"
+skip_checks = [{code="subtitle_gap_too_short", reason="紧接粉字特写"}]
+
+[[operations]]
+op = "insert"
+segment_id = "1-s211b"
+speaker = "speaker_0"
+start = 443.577
+end = 444.210
+ja = "粉"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s211b"
+skip_checks = [{code="subtitle_gap_too_short", reason="原片单独闪出粉字"}]
+
+[[operations]]
+op = "edit"
+segment_id = "1-s213"
+start = 445.712
+end = 448.548
+ja = "それでは麺つゆにつけていただき"
+skip_checks = [{code="subtitle_gap_too_short", reason="跟随蘸汁镜头切换"}]
+
+[[operations]]
+op = "edit"
+segment_id = "1-s214"
+start = 448.548
+end = 449.483
+ja = "ああ…"
+skip_checks = [{code="subtitle_gap_too_short", reason="看到洒出的蘸汁时直接打断上句"}, {code="ja_terminal_punctuation", reason="保留画面省略号表现语塞"}]
+
+[[operations]]
+op = "edit"
+segment_id = "1-s215"
+start = 449.483
+end = 452.886
+ja = "下に敷いているのが\n画用紙なのがバレてしまいますね"
+skip_checks = [{code="subtitle_gap_too_short", reason="切近景即出现两行吐槽"}]
+
+[[operations]]
+op = "edit"
+segment_id = "1-s216"
+start = 452.886
+end = 453.987
+ja = "気を取り直して"
+skip_checks = [{code="subtitle_gap_too_short", reason="原片回到全景即换字"}]
+
+[[operations]]
+op = "edit"
+segment_id = "1-s217"
+start = 455.922
+end = 457.824
+ja = "実食と洒落込みましょう"
+skip_checks = [{code="subtitle_gap_too_short", reason="紧跟成员介绍"}]
+
+[[operations]]
+op = "insert"
+segment_id = "1-s216b"
+speaker = "speaker_0"
+start = 453.987
+end = 455.922
+ja = "イカれたメンバーを紹介しながら"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s216b"
+skip_checks = [{code="subtitle_gap_too_short", reason="原片紧接上句换强调字"}]
+
+[[operations]]
+op = "edit"
+segment_id = "1-s218"
+start = 457.824
+end = 459.058
+ja = "まずはトップバッター"
+skip_checks = [{code="subtitle_gap_too_short", reason="原画直接切换介绍词"}]
+
+[[operations]]
+op = "edit"
+segment_id = "1-s219"
+start = 460.327
+end = 463.163
+ja = "よくあがっていて衣がカリカリしていますね"
+skip_checks = [{code="subtitle_gap_too_short", reason="原画直接切回口播"}]
+
+[[operations]]
+op = "insert"
+segment_id = "1-s218b"
+speaker = "speaker_0"
+start = 459.058
+end = 460.327
+ja = "ノーマルモミジ"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s218b"
+skip_checks = [{code="subtitle_gap_too_short", reason="原片揭晓大字无空拍"}]
+
+[[operations]]
+op = "edit"
+segment_id = "1-s220"
+start = 463.163
+end = 464.832
+ja = "今度こそつゆにつけて"
+skip_checks = [{code="subtitle_gap_too_short", reason="蘸汁近景直接换句"}]
+
+[[operations]]
+op = "insert"
+segment_id = "1-s220b"
+speaker = "speaker_0"
+start = 464.832
+end = 466.499
+ja = "いただきます"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s220b"
+skip_checks = [{code="subtitle_gap_too_short", reason="举起红叶时原字连切"}]
+
+[[operations]]
+op = "edit"
+segment_id = "1-s221"
+start = 469.802
+end = 471.471
+ja = "麺つゆの味"
+skip_checks = [{code="subtitle_gap_too_short", reason="画面变暗时换大字"}]
+
+[[operations]]
+op = "insert"
+segment_id = "1-s220c"
+speaker = "speaker_0"
+start = 468.201
+end = 469.802
+ja = "ﾝｰ"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s222"
+start = 471.471
+end = 472.472
+ja = "つまり"
+skip_checks = [{code="subtitle_gap_too_short", reason="接上画面恢复时的转折"}]
+
+[[operations]]
+op = "edit"
+segment_id = "1-s223"
+start = 473.173
+end = 475.208
+ja = "麺つゆっておいしいですね"
+skip_checks = [{code="subtitle_gap_too_short", reason="破损字后直接恢复口播"}]
+
+[[operations]]
+op = "insert"
+segment_id = "1-s222b"
+speaker = "speaker_0"
+start = 472.472
+end = 473.173
+ja = "無味"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s222b"
+skip_checks = [{code="subtitle_gap_too_short", reason="保留破损大字揭晓时机"}]
+
+[[operations]]
+op = "edit"
+segment_id = "1-s224"
+start = 475.208
+end = 477.177
+ja = "食感も軽くて変な味もしないし"
+skip_checks = [{code="subtitle_gap_too_short", reason="原片连说口感"}]
+
+[[operations]]
+op = "edit"
+segment_id = "1-s225"
+start = 479.046
+end = 480.881
+ja = "かなり食べやすいですねえ"
+skip_checks = [{code="subtitle_gap_too_short", reason="原片点评直接接续"}]
+
+[[operations]]
+op = "insert"
+segment_id = "1-s224b"
+speaker = "speaker_0"
+start = 477.177
+end = 479.046
+ja = "筋が口に残ったりもしない"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s224b"
+skip_checks = [{code="subtitle_gap_too_short", reason="保留原片分句和连切"}]
+
+[[operations]]
+op = "edit"
+segment_id = "1-s226"
+start = 480.881
+end = 482.482
+ja = "続きましてこちら"
+skip_checks = [{code="subtitle_gap_too_short", reason="切至下道菜时换字"}]
+
+[[operations]]
+op = "edit"
+segment_id = "1-s227"
+start = 482.482
+end = 483.717
+ja = "もみじ饅頭"
+skip_checks = [{code="subtitle_gap_too_short", reason="原片菜名大字连切"}]
+
+[[operations]]
+op = "edit"
+segment_id = "1-s228"
+start = 483.717
+end = 485.785
+ja = "揚げたもみじ饅頭って普通に売っていて"
+skip_checks = [{code="subtitle_gap_too_short", reason="原片菜名后直接介绍"}]
+
+[[operations]]
+op = "edit"
+segment_id = "1-s229"
+start = 485.785
+end = 488.088
+ja = "美味しいのが確定"
+skip_checks = [{code="subtitle_gap_too_short", reason="原片直接换强调字"}]
+
+[[operations]]
+op = "edit"
+segment_id = "1-s230"
+start = 488.088
+end = 489.556
+ja = "一旦麺つゆにつけて"
+skip_checks = [{code="subtitle_gap_too_short", reason="跟随蘸汁画面切换"}]
+
+[[operations]]
+op = "edit"
+segment_id = "1-s231"
+start = 490.591
+end = 492.291
+ja = "料理とは意外な組み合わせにこそ"
+skip_checks = [{code="subtitle_gap_too_short", reason="原片直接开启旁白"}]
+
+[[operations]]
+op = "insert"
+segment_id = "1-s230b"
+speaker = "speaker_0"
+start = 489.556
+end = 490.591
+ja = "いただきます"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s230b"
+skip_checks = [{code="subtitle_gap_too_short", reason="夹起时换开动用语"}]
+
+[[operations]]
+op = "insert"
+segment_id = "1-s231b"
+speaker = "speaker_0"
+start = 492.291
+end = 494.127
+ja = "マジックが起こるものですから"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s231b"
+skip_checks = [{code="subtitle_gap_too_short", reason="连切完成原片后半句"}]
+
+[[operations]]
+op = "edit"
+segment_id = "1-s232"
+start = 496.863
+end = 498.932
+ja = "麺つゆにはつけない方がいい"
+skip_checks = [{code="subtitle_gap_too_short", reason="画面变暗直接打出结论"}]
+
+[[operations]]
+op = "insert"
+segment_id = "1-s231c"
+speaker = "speaker_0"
+start = 495.295
+end = 496.863
+ja = "ｳｰﾝ"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s233"
+start = 498.932
+end = 501.435
+ja = "でも甘くてサクサクで美味しいですね"
+skip_checks = [{code="subtitle_gap_too_short", reason="暗场切回点心特写即换字"}]
+
+[[operations]]
+op = "edit"
+segment_id = "1-s234"
+start = 501.435
+end = 504.171
+ja = "油で揚げてる分特有のパサパサがなくなって"
+skip_checks = [{code="subtitle_gap_too_short", reason="原片口感评价接续"}]
+
+[[operations]]
+op = "edit"
+segment_id = "1-s235"
+start = 504.171
+end = 505.905
+ja = "絶品ですね"
+skip_checks = [{code="subtitle_gap_too_short", reason="原片直接换强调字"}]
+
+[[operations]]
+op = "edit"
+segment_id = "1-s236"
+start = 505.905
+end = 507.240
+ja = "お次はこちら"
+skip_checks = [{code="subtitle_gap_too_short", reason="银杏镜头起始直接换字"}]
+
+[[operations]]
+op = "edit"
+segment_id = "1-s237"
+start = 507.240
+end = 509.642
+ja = "イチョウ"
+skip_checks = [{code="subtitle_gap_too_short", reason="菜名揭晓后被叠入画面挡住，至回放放大帧切走"}]
+
+[[operations]]
+op = "edit"
+segment_id = "1-s238"
+start = 511.745
+end = 514.248
+ja = "「もみじ」も「こうよう」も\n漢字で書けば同じなので"
+skip_checks = [{code="ja_line_break_can_merge_soft", reason="原画两行分别列出读法并说明汉字相同"}]
+
+[[operations]]
+op = "edit"
+segment_id = "1-s239"
+start = 514.248
+end = 515.515
+ja = "これもモミジです"
+skip_checks = [{code="subtitle_gap_too_short", reason="原片直接打出结论大字"}]
+
+[[operations]]
+op = "edit"
+segment_id = "1-s240"
+start = 515.515
+end = 517.317
+ja = "若干衣が剥がれかけていますが"
+skip_checks = [{code="subtitle_gap_too_short", reason="切回银杏特写即换字"}]
+
+[[operations]]
+op = "edit"
+segment_id = "1-s241"
+start = 517.317
+end = 519.086
+ja = "差し支えございません"
+skip_checks = [{code="subtitle_gap_too_short", reason="原片紧接转折换字"}]
+
+[[operations]]
+op = "edit"
+segment_id = "1-s242"
+start = 519.086
+end = 520.053
+ja = "いただきます"
+skip_checks = [{code="subtitle_gap_too_short", reason="紧接上句开动"}]
+
+[[operations]]
+op = "edit"
+segment_id = "1-s243"
+start = 523.257
+end = 524.924
+ja = "ﾝﾝｰ"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s244"
+start = 524.924
+end = 525.959
+ja = "ﾝ!!"
+skip_checks = [{code="subtitle_gap_too_short", reason="原片语气突变时切大字"}, {code="ja_repeated_punctuation", reason="保留突然放大的原画双叹号"}]
+
+[[operations]]
+op = "edit"
+segment_id = "1-s245"
+start = 525.959
+end = 526.593
+ja = "おお！"
+skip_checks = [{code="subtitle_gap_too_short", reason="原片紧接惊讶反应"}]
+
+[[operations]]
+op = "edit"
+segment_id = "1-s246"
+start = 526.593
+end = 528.694
+ja = "後味が少し苦いですね"
+skip_checks = [{code="subtitle_gap_too_short", reason="原片立刻解释惊讶原因"}]
+
+[[operations]]
+op = "edit"
+segment_id = "1-s247"
+start = 528.694
+end = 530.897
+ja = "でも生で食べた方がもっと苦かったので"
+skip_checks = [{code="subtitle_gap_too_short", reason="原片连续比较苦味"}]
+
+[[operations]]
+op = "edit"
+segment_id = "1-s248"
+start = 530.897
+end = 532.866
+ja = "だいぶ食べやすくなっていると思います"
+skip_checks = [{code="subtitle_gap_too_short", reason="原片直接换大字下半句"}]
+
+[[operations]]
+op = "edit"
+segment_id = "1-s249"
+start = 532.866
+end = 533.967
+ja = "苦野菜で言えば"
+skip_checks = [{code="subtitle_gap_too_short", reason="按原片比较式引子换字"}]
+
+[[operations]]
+op = "edit"
+segment_id = "1-s250"
+start = 536.936
+end = 538.438
+ja = "といったところでしょうか"
+skip_checks = [{code="subtitle_gap_too_short", reason="跟随比较式退场"}]
+
+[[operations]]
+op = "insert"
+segment_id = "1-s249b"
+start = 533.967
+end = 536.936
+speaker = "speaker_0"
+ja = "ピーマン≦イチョウ＜春菊"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s249b"
+skip_checks = [{code="subtitle_gap_too_short", reason="按原画显示完整苦味比较式"}]
+
+[[operations]]
+op = "edit"
+segment_id = "1-s251"
+start = 538.438
+end = 539.939
+ja = "さて最後"
+skip_checks = [{code="subtitle_gap_too_short", reason="原字提前一帧引出最后一道"}]
+
+[[operations]]
+op = "edit"
+segment_id = "1-s252"
+start = 539.939
+end = 541.073
+ja = "もみじせんべい"
+skip_checks = [{code="subtitle_gap_too_short", reason="菜名大字直接替换过渡语"}]
+
+[[operations]]
+op = "edit"
+segment_id = "1-s253"
+start = 541.073
+end = 542.508
+ja = "高尾山せんべいという名前で"
+skip_checks = [{code="subtitle_gap_too_short", reason="直接接上商品名介绍"}]
+
+[[operations]]
+op = "edit"
+segment_id = "1-s254"
+start = 544.310
+end = 547.180
+ja = "いかにも水分を大量に吸いそうな体質だったので"
+skip_checks = [{code="subtitle_gap_too_short", reason="原片介绍后紧接特写"}]
+
+[[operations]]
+op = "insert"
+segment_id = "1-s253b"
+start = 542.508
+end = 544.310
+speaker = "speaker_0"
+ja = "お土産やさんに売っていました"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s253b"
+skip_checks = [{code="subtitle_gap_too_short", reason="原片商品介绍分句连切"}]
+
+[[operations]]
+op = "edit"
+segment_id = "1-s255"
+start = 547.180
+end = 549.683
+ja = "油で重さが増した気がしますね"
+skip_checks = [{code="subtitle_gap_too_short", reason="紧接原因说明换字"}]
+
+[[operations]]
+op = "edit"
+segment_id = "1-s256"
+start = 549.683
+end = 551.151
+ja = "いただきます"
+skip_checks = [{code="subtitle_gap_too_short", reason="原片接上开动用语"}]
+
+[[operations]]
+op = "edit"
+segment_id = "1-s257"
+start = 553.887
+end = 554.654
+ja = "これは！"
+skip_checks = [{code="subtitle_gap_too_short", reason="原片感叹声后直接过渡"}]
+
+[[operations]]
+op = "insert"
+segment_id = "1-s256b"
+start = 552.619
+end = 553.887
+speaker = "speaker_0"
+ja = "おお～"
+
+[[operations]]
+op = "delete"
+segment_id = "1-s259"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s258"
+start = 556.456
+end = 560.894
+ja = "密度があるので食べ応え十分"
+reason = "原片整段只有这一行。口播前半还有衣はサクサクだけど中はもっちりして。"
+skip_checks = [{code="subtitle_gap_too_short", reason="切仙贝特写即换字"}]
+
+[[operations]]
+op = "insert"
+segment_id = "1-s257b"
+start = 554.654
+end = 556.456
+speaker = "speaker_0"
+ja = "甘いぬれおかき"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s257b"
+skip_checks = [{code="subtitle_gap_too_short", reason="紧接惊叹换比喻大字"}]
+
+[[operations]]
+op = "edit"
+segment_id = "1-s260"
+start = 560.894
+end = 562.629
+ja = "お腹に溜まりますね"
+skip_checks = [{code="subtitle_gap_too_short", reason="人物出镜即换字"}]
+
+[[operations]]
+op = "edit"
+segment_id = "1-s261"
+start = 562.629
+end = 565.599
+ja = "元々のほのかな甘味も\nちょうどよくって美味しい"
+skip_checks = [{code="subtitle_gap_too_short", reason="继续点评时连切"}]
+
+[[operations]]
+op = "edit"
+segment_id = "1-s262"
+start = 565.599
+end = 567.467
+ja = "ダークホースですね"
+skip_checks = [{code="subtitle_gap_too_short", reason="按原片黑马大字换句"}]
+
+[[operations]]
+op = "edit"
+segment_id = "1-s263"
+start = 567.467
+end = 569.169
+ja = "あ、もみじおろし"
+skip_checks = [{code="subtitle_gap_too_short", reason="突然想起还有一味时换字"}, {code="ja_common_punctuation", reason="保留原画停顿"}]
+
+[[operations]]
+op = "edit"
+segment_id = "1-s264"
+start = 569.169
+end = 570.003
+ja = "忘れていました"
+skip_checks = [{code="subtitle_gap_too_short", reason="按原画停顿分句"}]
+
+[[operations]]
+op = "edit"
+segment_id = "1-s265"
+start = 570.003
+end = 570.804
+ja = "ということで"
+skip_checks = [{code="subtitle_gap_too_short", reason="连续过渡至荞麦面"}]
+
+[[operations]]
+op = "delete"
+segment_id = "1-s267"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s266"
+start = 570.804
+end = 571.738
+ja = "ｼﾞｬｰﾝ"
+skip_checks = [{code="subtitle_gap_too_short", reason="镜头一切就出现揭晓音效字"}]
+
+[[operations]]
+op = "edit"
+segment_id = "1-s268"
+start = 571.738
+end = 572.406
+ja = "そば(￥29)"
+skip_checks = [{code="subtitle_gap_too_short", reason="原片直接亮出品名及价格"}]
+
+[[operations]]
+op = "edit"
+segment_id = "1-s269"
+start = 572.406
+end = 574.975
+ja = "薬味としてめんつゆに入れてみましょう"
+skip_checks = [{code="subtitle_gap_too_short", reason="荞麦面标价直接切到蘸汁镜头"}]
+
+[[operations]]
+op = "edit"
+segment_id = "1-s270"
+start = 574.975
+end = 575.976
+ja = "いただきます"
+skip_checks = [{code="subtitle_gap_too_short", reason="原片接续开动用语"}]
+
+[[operations]]
+op = "edit"
+segment_id = "1-s271"
+start = 577.444
+end = 579.179
+ja = "んー…まぁ"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s272"
+start = 579.179
+end = 580.781
+ja = "いらない"
+skip_checks = [{code="subtitle_gap_too_short", reason="画面变暗时直接出结论"}]
+
+[[operations]]
+op = "edit"
+segment_id = "1-s273"
+start = 580.781
+end = 582.916
+ja = "無味の粉が足された感じで"
+skip_checks = [{code="subtitle_gap_too_short", reason="切回蘸汁近景直接换字"}]
+
+[[operations]]
+op = "edit"
+segment_id = "1-s274"
+start = 583.650
+end = 585.251
+ja = "残りは温か蕎麦にして"
+skip_checks = [{code="subtitle_gap_too_short", reason="热荞麦面镜头直接换句"}]
+
+[[operations]]
+op = "insert"
+segment_id = "1-s273b"
+start = 582.916
+end = 583.650
+speaker = "speaker_0"
+ja = "邪魔"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s273b"
+skip_checks = [{code="subtitle_gap_too_short", reason="原片短促强调大字连切"}]
+
+[[operations]]
+op = "delete"
+segment_id = "1-s276"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s275"
+start = 587.153
+end = 588.421
+ja = "んー"
+
+[[operations]]
+op = "insert"
+segment_id = "1-s274b"
+start = 585.251
+end = 586.819
+speaker = "speaker_0"
+ja = "平らげていきましょう"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s274b"
+skip_checks = [{code="subtitle_gap_too_short", reason="切到空盘时接下半句"}]
+
+[[operations]]
+op = "edit"
+segment_id = "1-s277"
+start = 588.421
+end = 589.422
+ja = "うまい！"
+skip_checks = [{code="subtitle_gap_too_short", reason="原片直接换感叹大字"}]
+
+[[operations]]
+op = "edit"
+segment_id = "1-s278"
+start = 589.422
+end = 590.423
+ja = "麺つゆが！"
+skip_checks = [{code="subtitle_gap_too_short", reason="暗场揭晓主语与上句无缝衔接"}]
+
+[[operations]]
+op = "edit"
+segment_id = "1-s279"
+start = 593.860
+end = 596.696
+ja = "非常に雅で豊かな食事ですね"
+skip_checks = [{code="subtitle_gap_too_short", reason="原片直接换强调字总结"}]
+
+[[operations]]
+op = "insert"
+segment_id = "1-s278b"
+start = 590.423
+end = 591.257
+speaker = "speaker_0"
+ja = "ほぼ無味とはいえ"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s278b"
+skip_checks = [{code="subtitle_gap_too_short", reason="切回荞麦面即换字"}]
+
+[[operations]]
+op = "insert"
+segment_id = "1-s278c"
+start = 591.257
+end = 593.860
+speaker = "speaker_0"
+ja = "ぱりぱりサクサクに揚がっていて食感が楽しく"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s278c"
+skip_checks = [{code="subtitle_gap_too_short", reason="原片口感描述直接换句"}]
+
+[[operations]]
+op = "edit"
+segment_id = "1-s280"
+start = 596.696
+end = 598.364
+ja = "ごちそうさまでした"
+skip_checks = [{code="subtitle_gap_too_short", reason="空碗出现时换字"}]
+
+[[operations]]
+op = "edit"
+segment_id = "1-s281"
+start = 598.364
+end = 599.232
+ja = "結果"
+skip_checks = [{code="subtitle_gap_too_short", reason="人物出现即换字"}]
+
+[[operations]]
+op = "edit"
+segment_id = "1-s282"
+start = 599.232
+end = 600.867
+ja = "麺つゆはおいしい！"
+skip_checks = [{code="subtitle_gap_too_short", reason="跟随放大和集中线切入大字"}]
+
+[[operations]]
+op = "edit"
+segment_id = "1-s283"
+start = 602.569
+end = 603.269
+ja = "お腹いっぱい"
+skip_checks = [{code="subtitle_gap_too_short", reason="原片连切饭后感想"}]
+
+[[operations]]
+op = "insert"
+segment_id = "1-s282b"
+start = 600.867
+end = 602.569
+speaker = "speaker_0"
+ja = "ということが分かりましたね"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s282b"
+skip_checks = [{code="subtitle_gap_too_short", reason="集中线消失时换回口播"}]
+
+[[operations]]
+op = "insert"
+segment_id = "1-s283b"
+start = 603.269
+end = 604.371
+speaker = "speaker_0"
+ja = "満足です"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s283b"
+skip_checks = [{code="subtitle_gap_too_short", reason="原片饭后感想后半句紧接上句"}]
+
+[[operations]]
+op = "edit"
+segment_id = "1-s284"
+start = 609.375
+end = 609.909
+ja = "やー"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s285"
+start = 609.909
+end = 610.910
+ja = "致死量の紅葉"
+skip_checks = [{code="subtitle_gap_too_short", reason="原片直接换夸张说法"}]
+
+[[operations]]
+op = "edit"
+segment_id = "1-s286"
+start = 614.881
+end = 616.316
+ja = "ちなみに「もみじの天ぷら」って"
+skip_checks = [{code="subtitle_gap_too_short", reason="举手补充时直接换句"}]
+
+[[operations]]
+op = "insert"
+segment_id = "1-s285b"
+start = 610.910
+end = 612.645
+speaker = "speaker_0"
+ja = "見て楽しい食べて美味しい"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s285b"
+skip_checks = [{code="subtitle_gap_too_short", reason="原片直接接上两句并列感想"}]
+
+[[operations]]
+op = "insert"
+segment_id = "1-s285c"
+start = 612.645
+end = 614.881
+speaker = "speaker_0"
+ja = "今年の秋も堪能できてハッピーです"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s285c"
+skip_checks = [{code="subtitle_gap_too_short", reason="原片紧接赏秋感想"}]
+
+[[operations]]
+op = "edit"
+segment_id = "1-s287"
+start = 616.316
+end = 619.018
+ja = "大阪では名物として売っているらしいんですけど"
+skip_checks = [{code="subtitle_gap_too_short", reason="原片紧接大阪特产介绍"}]
+
+[[operations]]
+op = "edit"
+segment_id = "1-s288"
+start = 619.018
+end = 619.853
+ja = "どうやらそちらは"
+skip_checks = [{code="subtitle_gap_too_short", reason="原画直接换过渡语"}]
+
+[[operations]]
+op = "edit"
+segment_id = "1-s289"
+start = 622.222
+end = 625.125
+ja = "今度は大阪のモミジも食べにいきたいですね"
+skip_checks = [{code="subtitle_gap_too_short", reason="紧跟甜点例子"}]
+
+[[operations]]
+op = "insert"
+segment_id = "1-s288b"
+start = 619.853
+end = 622.222
+speaker = "speaker_0"
+ja = "かりんとう的な甘いお菓子なんだとか"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s288b"
+skip_checks = [{code="subtitle_gap_too_short", reason="原画直接换甜点说明"}]
+
+[[operations]]
+op = "edit"
+segment_id = "1-s290"
+start = 625.125
+end = 625.725
+ja = "他にも"
+skip_checks = [{code="subtitle_gap_too_short", reason="原片举例引子紧接上句"}]
+
+[[operations]]
+op = "edit"
+segment_id = "1-s291"
+start = 627.928
+end = 628.962
+ja = "金魚のモミジ"
+skip_checks = [{code="subtitle_gap_too_short", reason="图片切到金鱼时换字"}]
+
+[[operations]]
+op = "insert"
+segment_id = "1-s290b"
+start = 625.725
+end = 626.960
+speaker = "speaker_0"
+ja = "鹿肉のモミジ"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s290b"
+skip_checks = [{code="subtitle_gap_too_short", reason="鹿肉图出现时换字"}]
+
+[[operations]]
+op = "insert"
+segment_id = "1-s290c"
+start = 626.960
+end = 627.928
+speaker = "speaker_0"
+ja = "真鯛のモミジ"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s290c"
+skip_checks = [{code="subtitle_gap_too_short", reason="图片切到真鲷时换字"}]
+
+[[operations]]
+op = "edit"
+segment_id = "1-s292"
+start = 631.932
+end = 634.167
+ja = "世の中には様々なモミジがあって"
+skip_checks = [{code="subtitle_gap_too_short", reason="举例后连切总括语"}]
+
+[[operations]]
+op = "insert"
+segment_id = "1-s291b"
+start = 628.962
+end = 631.064
+speaker = "speaker_0"
+ja = "鮭とイクラの醤油漬けのモミジ"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s291b"
+skip_checks = [{code="subtitle_gap_too_short", reason="图片切到鲑鱼和鲑鱼籽时换字"}]
+
+[[operations]]
+op = "insert"
+segment_id = "1-s291c"
+start = 631.064
+end = 631.932
+speaker = "speaker_0"
+ja = "などなど"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s291c"
+skip_checks = [{code="subtitle_gap_too_short", reason="图片消失时直接换字"}]
+
+[[operations]]
+op = "edit"
+segment_id = "1-s293"
+start = 635.468
+end = 636.069
+ja = "ただし！"
+skip_checks = [{code="subtitle_gap_too_short", reason="粉色背景消失时打断前句"}]
+
+[[operations]]
+op = "insert"
+segment_id = "1-s292b"
+start = 634.167
+end = 635.468
+speaker = "speaker_0"
+ja = "面白いですね"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s292b"
+skip_checks = [{code="subtitle_gap_too_short", reason="切粉色背景直接出强调语"}]
+
+[[operations]]
+op = "edit"
+segment_id = "1-s294"
+start = 636.069
+end = 639.239
+ja = "特殊な訓練を受けていない\nよい子の皆さんにおかれましては"
+skip_checks = [{code="subtitle_gap_too_short", reason="紧接转折提示换两行字"}]
+
+[[operations]]
+op = "edit"
+segment_id = "1-s295"
+start = 639.239
+end = 640.607
+ja = "野生のモミジはなるべく"
+skip_checks = [{code="subtitle_gap_too_short", reason="切黑底同步换大字"}]
+
+[[operations]]
+op = "edit"
+segment_id = "1-s296"
+start = 642.275
+end = 642.742
+ja = "みなさんも"
+skip_checks = [{code="subtitle_gap_too_short", reason="黑底结束即恢复口播"}]
+
+[[operations]]
+op = "insert"
+segment_id = "1-s295b"
+start = 640.607
+end = 642.275
+speaker = "speaker_0"
+ja = "食べないようにしましょう"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s295b"
+skip_checks = [{code="subtitle_gap_too_short", reason="警示后半句大字直接连切"}]
+
+[[operations]]
+op = "edit"
+segment_id = "1-s297"
+start = 644.677
+end = 645.979
+ja = "短い秋を堪能し"
+skip_checks = [{code="subtitle_gap_too_short", reason="原片直接换下一分句"}]
+
+[[operations]]
+op = "insert"
+segment_id = "1-s296b"
+start = 642.742
+end = 644.677
+speaker = "speaker_0"
+ja = "「ちゃんとした方のモミジ」でも食べて"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s296b"
+skip_checks = [{code="subtitle_gap_too_short", reason="原片短促称呼后直接换引号句"}]
+
+[[operations]]
+op = "edit"
+segment_id = "1-s298"
+start = 645.979
+end = 648.281
+ja = "冬眠の準備に入りましょう"
+skip_checks = [{code="subtitle_gap_too_short", reason="紧接上句完成冬眠笑点"}]
+
+[[operations]]
+op = "edit"
+segment_id = "1-s299"
+start = 648.281
+end = 650.016
+ja = "ｿｲﾃﾞﾜ"
+skip_checks = [{code="subtitle_gap_too_short", reason="挥手时直接切换片尾道别"}]

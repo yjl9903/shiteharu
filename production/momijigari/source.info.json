@@ -1,0 +1,53 @@
+{
+  "id": "Zo09-4Pyahw",
+  "title": "紅葉を狩猟して食おう【もみじ狩り】",
+  "channel": "してはる ",
+  "channel_id": "UCm9fknC7ObBFKCtEXN-6Hgg",
+  "channel_url": "https://www.youtube.com/channel/UCm9fknC7ObBFKCtEXN-6Hgg",
+  "webpage_url": "https://www.youtube.com/watch?v=Zo09-4Pyahw",
+  "upload_date": "20261214",
+  "duration": 660,
+  "description": "煮沸殺菌のためか、非常に強靭な身体のためか、おなかは壊さなかったです。peace\n------------------------------------------\nグッズ販売してはる屋さん\nhttps://shiteharu.booth.pm\n\nLINEスタンプ屋さん\nhttps://store.line.me/stickershop/pro...\n\nツイッター屋さん\nhttps://x.com/popico_pi\n------------------------------------------\n一部素材を使用させていただいております\nSE:OtoLogic 様\n\n#vtuber #vlog #紅葉狩り #高尾山",
+  "thumbnail": "https://i.ytimg.com/vi/Zo09-4Pyahw/maxresdefault.jpg",
+  "published_at": "2026-12-14T19:00:23+08:00",
+  "download": {
+    "format_id": "616+251",
+    "media": "../../downloads/紅葉を狩猟して食おう【もみじ狩り】 [Zo09-4Pyahw].mkv",
+    "info_file": "../../downloads/紅葉を狩猟して食おう【もみじ狩り】 [Zo09-4Pyahw].info.json",
+    "description_file": "../../downloads/紅葉を狩猟して食おう【もみじ狩り】 [Zo09-4Pyahw].description",
+    "thumbnail_file": "../../downloads/紅葉を狩猟して食おう【もみじ狩り】 [Zo09-4Pyahw].webp",
+    "media_sha256": "c27a531c4eaca217e8774e98ac97648430ac6923973fbb7f2632d806a179ad66",
+    "media_bytes": 267935942,
+    "probe": {
+      "programs": [],
+      "stream_groups": [],
+      "streams": [
+        {
+          "index": 0,
+          "codec_name": "vp9",
+          "codec_type": "video",
+          "width": 1920,
+          "height": 1080,
+          "pix_fmt": "yuv420p",
+          "r_frame_rate": "4286/143",
+          "avg_frame_rate": "4286/143",
+          "time_base": "1/1000"
+        },
+        {
+          "index": 1,
+          "codec_name": "opus",
+          "codec_type": "audio",
+          "sample_rate": "48000",
+          "channels": 2,
+          "r_frame_rate": "0/0",
+          "avg_frame_rate": "0/0",
+          "time_base": "1/1000"
+        }
+      ],
+      "format": {
+        "duration": "660.041000",
+        "size": "267935942"
+      }
+    }
+  }
+}

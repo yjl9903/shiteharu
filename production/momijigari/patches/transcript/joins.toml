@@ -1,0 +1,9 @@
+name = "跨段直切"
+[[operations]]
+op = "edit"
+segment_id = "1-s93"
+skip_checks = [{code="subtitle_gap_too_short", reason="狩场镜头在到达时原字直接切换"}]
+[[operations]]
+op = "edit"
+segment_id = "1-s200"
+skip_checks = [{code="subtitle_gap_too_short", reason="沥油镜头切换到装盘揭晓时不留空帧"}]

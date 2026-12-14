@@ -1,0 +1,337 @@
+[[events]]
+id = "1-s96"
+fontsize = 75
+y = 975
+source_boxes = [[0,978,1920,1060]]
+
+[[events]]
+id = "1-s97"
+font_role = "mincho"
+fontsize = 140
+y = 891
+outline = 5
+soft_shadow = {spread=12,blur=14,x=0,y=2,alpha="04"}
+source_boxes = [[0,913,1920,1060]]
+source_style = "明朝体强调正式开猎"
+
+[[events]]
+id = "1-s98c"
+font_role = "brush"
+bold = true
+fontsize = 241
+spacing = 20
+outline = 8
+y = 804
+source_boxes = [[0,826,1920,1060]]
+source_style = "毛笔大字"
+
+[[events]]
+id = "1-s100"
+font_role = "mincho"
+fontsize = 123
+y = 910
+outline = 5
+soft_shadow = {spread=13,blur=14,x=0,y=2,alpha="04"}
+source_boxes = [[0,929,1920,1060]]
+source_style = "明朝字"
+
+[[events]]
+id = "1-s100b"
+font_role = "mincho"
+fontsize = 181
+y = 850
+outline = 7
+soft_shadow = {spread=17,blur=19,x=0,y=2,alpha="04"}
+source_boxes = [[0,870,1920,1060]]
+source_style = "放大明朝体"
+
+[[events]]
+id = "1-s109"
+font_role = "round"
+fontsize = 86
+scale_x = 106
+outline = 0.9
+outline_color = "FFFFFF"
+outer_outline = {width=7.2, color="000000"}
+text_runs = [{length=2}, {length=1, spacing=-11}, {length=2}, {length=1, spacing=-11}, {length=3}]
+y = 969
+source_boxes = [[728,973,1192,1046]]
+source_style = "小号宽圆白字，粗黑边，三组「我慢」紧排"
+
+[[events]]
+id = "1-s111"
+font_role = "brush"
+fontsize = 166
+scale_x = 65
+outline = 7
+y = 884
+source_boxes = [[0,893,1920,1060]]
+source_style = "窄长笔字"
+
+[[events]]
+id = "1-s112"
+font_role = "brush"
+fontsize = 217
+scale_x = 67
+outline = 8
+y = 831
+source_boxes = [[0,845,1920,1060]]
+source_style = "窄长笔字"
+
+[[events]]
+id = "1-s113"
+font_role = "mincho"
+fontsize = 269
+y = 749
+outline = 10
+soft_shadow = {spread=24,blur=26,x=0,y=2,alpha="04"}
+source_boxes = [[0,772,1920,1060]]
+source_style = "捕获瞬间的粗明朝大字"
+
+[[events]]
+id = "1-s115"
+font_role = "mincho"
+fontsize = 122
+y = 913
+outline = 5
+soft_shadow = {spread=12,blur=14,x=0,y=2,alpha="04"}
+source_boxes = [[0,930,1920,1060]]
+source_style = "明朝小字"
+
+[[events]]
+id = "1-s116"
+fontsize = 88
+scale_x = 74
+y = 966
+source_boxes = [[0,970,1920,1060]]
+source_style = "紧凑半角圆字"
+
+[[events]]
+id = "1-s117"
+font_role = "brush"
+fontsize = 188
+outline = 7
+y = 847
+source_boxes = [[0,865,1920,1060]]
+source_style = "七帧发力字"
+
+[[events]]
+id = "1-s118"
+fontsize = 71
+y = 975
+source_boxes = [[0,978,1920,1060]]
+
+[[events]]
+id = "1-s119"
+font_role = "brush"
+fontsize = 216
+outline = 8
+y = 816
+scale_x = 77
+source_boxes = [[0,830,1920,1060]]
+source_style = "短促发力笔字"
+
+[[events]]
+id = "1-s120"
+font_role = "brush"
+fontsize = 168
+scale_x = 71
+outline = 6
+y = 881
+source_boxes = [[0,890,1920,1060]]
+source_style = "短促发力笔字"
+
+[[events]]
+id = "1-s121"
+font_role = "brush"
+fontsize = 198
+outline = 8
+scale_x = 68
+y = 831
+source_boxes = [[0,842,1920,1060]]
+source_style = "短促发力笔字"
+
+[[events]]
+id = "1-s122"
+font_role = "brush"
+fontsize = 166
+scale_x = 65
+outline = 7
+y = 884
+source_boxes = [[0,893,1920,1060]]
+source_style = "窄长笔字"
+
+[[events]]
+id = "1-s123"
+font_role = "mincho"
+fontsize = 185
+y = 836
+outline = 7
+soft_shadow = {spread=18,blur=19,x=0,y=2,alpha="04"}
+source_boxes = [[0,861,1920,1060]]
+source_style = "丰收的明朝大字"
+
+[[events]]
+id = "1-s129"
+font_role = "mincho"
+fontsize = 208
+y = 807
+outline = 7
+soft_shadow = {spread=19,blur=22,x=0,y=2,alpha="04"}
+source_boxes = [[0,831,1920,1060]]
+source_style = "酒瓶前的明朝标题"
+
+[[events]]
+id = "1-s133"
+font_role = "brush"
+fontsize = 184
+y = 932
+outline = 3.3
+outline_color = "FFFFFF"
+outer_outline = {width=9.3, color="000000"}
+source_boxes = [[774,915,1146,1050]]
+source_style = "酒杯前的「もみじ」是圆润的手写字，笔画有粗细变化，收笔饱满"
+
+[[events]]
+id = "1-s134"
+font_role = "mincho"
+fontsize = 165
+y = 876
+outline = 6
+soft_shadow = {spread=15,blur=18,x=0,y=2,alpha="04"}
+effect = "wipe"
+reveal_box = [549,690,1371,912]
+reveal_initial_width = 9
+in_ms = 1468
+source_boxes = [[0,900,1920,1060]]
+source_style = "酒杯前逐渐向右擦出"
+
+[[events]]
+id = "1-s134b"
+font_role = "mincho"
+fontsize = 200
+y = 805
+outline = 7
+soft_shadow = {spread=18,blur=22,x=0,y=2,alpha="04"}
+source_boxes = [[0,829,1920,1060]]
+source_style = "洗过了旁注下的明朝体"
+
+[[events]]
+id = "1-s135b"
+font_role = "display"
+fontsize = 130
+y = 912
+outline = 5
+source_boxes = [[0,921,1920,1060]]
+source_style = "装饰明朝体"
+
+[[events]]
+id = "1-s139"
+font_role = "speed"
+fontsize = 229
+scale_x = 102
+spacing = 2
+outline = 7
+y = 826
+source_boxes = [[415,838,1505,1060]]
+source_style = "酒瓶前的粗圆大字，笔画内有弧线，收笔带短排线"
+
+[[events]]
+id = "1-s141"
+fontsize = 136
+outline = 6
+y = 915
+source_boxes = [[0,923,1920,1060]]
+
+[[events]]
+id = "1-s142"
+font_role = "mincho"
+fontsize = 206
+y = 812
+outline = 7
+soft_shadow = {spread=18,blur=21,x=0,y=2,alpha="04"}
+source_boxes = [[0,831,1920,1060]]
+source_style = "揭晓时的粗明朝体"
+
+[[events]]
+id = "1-s144"
+font_role = "mincho"
+fontsize = 136
+y = 896
+outline = 5
+effect = "fade"
+in_ms = 0
+out_ms = 567
+soft_shadow = {spread=13,blur=16,x=0,y=2,alpha="04"}
+source_boxes = [[0,918,1920,1060]]
+source_style = "鸡爪特写明朝体淡出"
+
+[[events]]
+id = "1-s145"
+fontsize = 78
+y = 966
+source_boxes = [[0,970,1920,1060]]
+
+[[events]]
+id = "1-s147"
+font_role = "mincho"
+fontsize = 242
+y = 767
+outline = 9
+soft_shadow = {spread=24,blur=25,x=0,y=2,alpha="04"}
+source_boxes = [[0,792,1920,1060]]
+source_style = "咬下后定格大字"
+
+[[events]]
+id = "1-s148b"
+font_role = "casual"
+fontsize = 104
+spacing = 2
+y = 950
+outline = 0.55
+outline_color = "FFFFFF"
+outer_outline = {width=6, color="000000"}
+source_boxes = [[445,956,1475,1044]]
+source_style = "店主引语用细圆笔手写字，笔画略有起伏"
+
+[[events]]
+id = "1-s149"
+font_role = "casual"
+fontsize = 104
+spacing = 2
+y = 950
+outline = 0.55
+outline_color = "FFFFFF"
+outer_outline = {width=6, color="000000"}
+source_boxes = [[490,958,1430,1044]]
+source_style = "延续上一句店主引语的细圆笔手写字"
+
+[[events]]
+id = "1-s155"
+font_role = "mincho"
+fontsize = 151
+y = 869
+outline = 6
+soft_shadow = {spread=15,blur=18,x=0,y=2,alpha="04"}
+source_boxes = [[0,896,1920,1060]]
+source_style = "下山明朝大字"
+
+[[events]]
+id = "1-s158"
+font_role = "mincho"
+fontsize = 175
+y = 844
+outline = 6
+soft_shadow = {spread=16,blur=19,x=0,y=2,alpha="04"}
+source_boxes = [[0,869,1920,1060]]
+source_style = "价格明朝体"
+
+[[events]]
+id = "1-s158b"
+font_role = "ripple"
+fontsize = 124
+scale_x = 107
+y = 919
+outline = 5.7
+source_boxes = [[410,932,1510,1050]]
+source_style = "水价镜头的横竖笔画呈波形弯曲，字形和整行位置固定"

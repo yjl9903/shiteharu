@@ -1,0 +1,44 @@
+[video]
+file = "deliverables/zh.performance.1080p.mp4"
+
+[cover]
+file = "deliverables/cover.jpg"
+
+[info]
+title = "【熟肉】去狩猎几只红叶来吃吧【红叶狩】 してはる"
+category = "动画"
+tags = ["してはる", "VTuber", "Vlog", "高尾山", "红叶狩", "赏红叶", "天妇罗", "日本旅行", "中文字幕", "虚拟偶像"]
+declaration = "内容无需标注"
+description = '''
+不知道是因为煮沸杀菌了，还是因为我的身体特别强健，总之没吃坏肚子。peace
+
+原视频：してはる 紅葉を狩猟して食おう【もみじ狩り】 https://www.youtube.com/watch?v=Zo09-4Pyahw
+翻译和字幕制作：GPT-6.3 Astra high effort by codex
+制作工作流开源：https://github.com/yjl9903/rajio https://github.com/yjl9903/shiteharu
+
+简介：
+煮沸殺菌のためか、非常に強靭な身体のためか、おなかは壊さなかったです。peace
+------------------------------------------
+グッズ販売してはる屋さん
+https://shiteharu.booth.pm
+
+LINEスタンプ屋さん
+https://store.line.me/stickershop/product/34528067/ja
+
+ツイッター屋さん
+https://x.com/popico_pi
+------------------------------------------
+一部素材を使用させていただいております
+SE:OtoLogic 様
+
+#vtuber #vlog #紅葉狩り #高尾山
+'''
+
+[interaction]
+dynamic = "去狩猎几只红叶来吃吧【红叶狩】"
+comments = true
+danmaku = true
+selected_comments = false
+
+[publish]
+collection = "してはる"

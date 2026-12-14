@@ -1,0 +1,19 @@
+width = 1920
+height = 1080
+
+[default]
+font_role = "round"
+fontsize = 105
+x = 960
+y = 958
+align = 2
+outline = 5
+shadow = 0
+color = "FFFFFF"
+outline_color = "000000"
+effect = "none"
+max_width = 1760
+source_style = "下方白字黑边圆体"
+source_boxes = [[0, 954, 1920, 1080]]
+timing_status = "frame-confirmed"
+evidence = ["frames/cuts/index.json"]

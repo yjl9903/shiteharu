@@ -1,0 +1,478 @@
+[Script Info]
+Title: 紅葉を狩猟して食おう【もみじ狩り】
+ScriptType: v4.00+
+PlayResX: 1920
+PlayResY: 1080
+WrapStyle: 2
+ScaledBorderAndShadow: yes
+YCbCr Matrix: TV.709
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Resource Han Rounded CN Heavy,58,&H00FFFFFF,&H00FFFFFF,&H00000000,&H90000000,-1,0,0,0,100,100,0,0,1,3.5,1,2,60,60,265,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.00,0:00:01.23,Default,1-s1,0,0,0,,{\an2\fnResource Han Rounded CN Heavy\fs105\b0\fscx100.00\fscy100\fsp0\bord5\shad0\1c&HFFFFFF&\3c&H000000&\frz0\pos(960,958)}汪上好～
+Dialogue: 0,0:00:01.23,0:00:05.37,Default,1-s2,0,0,0,,{\an1\fnLongZhuTi\fs246\b0\fscx106.00\fscy100\fsp0\bord6\shad0\1c&HFFFFFF&\3c&H000000&\frz0\move(1640,818,-5150,818,0,4137)}明明开个暖气就好了却偏要扛了又扛每天都把自己冻个半死的
+Dialogue: 0,0:00:05.37,0:00:07.04,Default,1-s3,0,0,0,,{\an2\fnYozai\fs209\b0\fscx100.00\fscy100\fsp0\bord8\shad0\1c&HFFFFFF&\3c&H000000&\frz0\pos(960,889)}{\fnYozai\b1\fsp12}大家{\fnResource Han Rounded CN Heavy\b0\fsp0}——
+Dialogue: 0,0:00:07.04,0:00:08.67,Default,1-s4,0,0,0,,{\an2\fnResource Han Rounded CN Heavy\fs105\b0\fscx100.00\fscy100\fsp0\bord5\shad0\1c&HFFFFFF&\3c&H000000&\frz0\pos(960,958)}都在干嘛哈噜～
+Dialogue: 0,0:00:08.67,0:00:09.77,Default,1-s4a,0,0,0,,{\an2\fnYozai\fs144\b1\fscx100.00\fscy100\fsp0\bord6\shad0\1c&HFFFFFF&\3c&H000000&\frz0\pos(960,907)}大家好 我是手脚冰凉的
+Dialogue: 0,0:00:09.77,0:00:11.21,Default,1-s4b,0,0,0,,{\an2\fnHiragino Sans\fs83\b1\fscx100.00\fscy100\fsp0\bord5\shad0\1c&HFFFFFF&\3c&H000000&\frz0\pos(960,958)}してはる
+Dialogue: 0,0:00:11.21,0:00:14.28,Default,1-s5,0,0,0,,{\an2\fnResource Han Rounded CN Heavy\fs105\b0\fscx100.00\fscy100\fsp0\bord5\shad0\1c&HFFFFFF&\3c&H000000&\frz0\pos(960,850)}我每年也是 扛不住了才开空调制热
+Dialogue: 0,0:00:14.28,0:00:15.21,Default,1-s6,0,0,0,,{\an2\fnResource Han Rounded CN Heavy\fs105\b0\fscx100.00\fscy100\fsp0\bord5\shad0\1c&HFFFFFF&\3c&H000000&\frz0\pos(960,958)}有阵子我在家
+Dialogue: -1,0:00:15.21,0:00:16.15,Default,1-s6a,0,0,0,,{\an2\fnSource Han Serif SC Heavy\fs125\b0\fscx100.00\fscy100\fsp0\bord14\shad0\1c&H000000&\3c&H000000&\frz0\pos(960,913)\blur15\alpha&H04&}穿着羽绒服
+Dialogue: 0,0:00:15.21,0:00:16.15,Default,1-s6a,0,0,0,,{\an2\fnSource Han Serif SC Heavy\fs125\b0\fscx100.00\fscy100\fsp0\bord5\shad0\1c&HFFFFFF&\3c&H000000&\frz0\pos(960,911)\blur0}穿着羽绒服
+Dialogue: -1,0:00:16.15,0:00:17.11,Default,1-s6b,0,0,0,,{\an2\fnSource Han Serif SC Heavy\fs177\b0\fscx100.00\fscy100\fsp0\bord18\shad0\1c&H000000&\3c&H000000&\frz0\pos(960,857)\blur21\alpha&H04&}戴着毛线帽
+Dialogue: 0,0:00:16.15,0:00:17.11,Default,1-s6b,0,0,0,,{\an2\fnSource Han Serif SC Heavy\fs177\b0\fscx100.00\fscy100\fsp0\bord6\shad0\1c&HFFFFFF&\3c&H000000&\frz0\pos(960,855)\blur0}戴着毛线帽
+Dialogue: -1,0:00:17.11,0:00:18.38,Default,1-s7,0,0,0,,{\an2\fnSource Han Serif SC Heavy\fs206\b0\fscx100.00\fscy100\fsp0\bord22\shad0\1c&H000000&\3c&H000000&\frz0\pos(960,833)\blur24\alpha&H04&}窝在暖桌底下
+Dialogue: 0,0:00:17.11,0:00:18.38,Default,1-s7,0,0,0,,{\an2\fnSource Han Serif SC Heavy\fs206\b0\fscx100.00\fscy100\fsp0\bord8\shad0\1c&HFFFFFF&\3c&H000000&\frz0\pos(960,831)\blur0}窝在暖桌底下
+Dialogue: -1,0:00:18.38,0:00:20.45,Default,1-s7a,0,0,0,,{\an2\fnSource Han Serif SC Heavy\fs270\b0\fscx100.00\fscy100\fsp0\bord25\shad0\1c&H000000&\3c&H000000&\frz0\pos(960,752)\blur26\alpha&H04&}哈着白气过日子
+Dialogue: 0,0:00:18.38,0:00:20.45,Default,1-s7a,0,0,0,,{\an2\fnSource Han Serif SC Heavy\fs270\b0\fscx100.00\fscy100\fsp0\bord9\shad0\1c&HFFFFFF&\3c&H000000&\frz0\pos(960,750)\blur0}哈着白气过日子
+Dialogue: 0,0:00:20.45,0:00:22.22,Default,1-s8,0,0,0,,{\an2\fnResource Han Rounded CN Heavy\fs105\b0\fscx100.00\fscy100\fsp0\bord5\shad0\1c&HFFFFFF&\3c&H000000&\frz0\pos(960,958)}冬天钻进被窝也没用
+Dialogue: 0,0:00:22.22,0:00:23.99,Default,1-s8a,0,0,0,,{\an2\fnResource Han Rounded CN Heavy\fs105\b0\fscx100.00\fscy100\fsp0\bord5\shad0\1c&HFFFFFF&\3c&H000000&\frz0\pos(960,958)}毕竟我这体温已经没救了
+Dialogue: -1,0:00:23.99,0:00:25.89,Default,1-s9,0,0,0,,{\an2\fnSource Han Serif SC Heavy\fs137\b0\fscx100.00\fscy100\fsp0\bord12\shad0\1c&H000000&\3c&H000000&\frz0\pos(960,908)\blur14\alpha&H04&}不靠点人工供暖
+Dialogue: 0,0:00:23.99,0:00:25.89,Default,1-s9,0,0,0,,{\an2\fnSource Han Serif SC Heavy\fs137\b0\fscx100.00\fscy100\fsp0\bord5\shad0\1c&HFFFFFF&\3c&H000000&\frz0\pos(960,907)\blur0}不靠点人工供暖
+Dialogue: -1,0:00:25.89,0:00:27.56,Default,1-s9a,0,0,0,,{\an2\fnSource Han Serif SC Heavy\fs198\b0\fscx100.00\fscy100\fsp0\bord20\shad0\1c&H000000&\3c&H000000&\frz0\pos(960,822)\blur22\alpha&H04&}根本暖和不起来
+Dialogue: 0,0:00:25.89,0:00:27.56,Default,1-s9a,0,0,0,,{\an2\fnSource Han Serif SC Heavy\fs198\b0\fscx100.00\fscy100\fsp0\bord7\shad0\1c&HFFFFFF&\3c&H000000&\frz0\pos(960,820)\blur0}根本暖和不起来
+Dialogue: 0,0:00:27.56,0:00:29.36,Default,1-s10,0,0,0,,{\an2\fnResource Han Rounded CN Heavy\fs105\b0\fscx100.00\fscy100\fsp0\bord5\shad0\1c&HFFFFFF&\3c&H000000&\frz0\pos(960,958)}冬天真麻烦啊
+Dialogue: 0,0:00:29.36,0:00:31.73,Default,1-s11,0,0,0,,{\an2\fnResource Han Rounded CN Heavy\fs125\b0\fscx100.00\fscy100\fsp0\bord6\shad0\1c&HFFFFFF&\3c&H000000&\frz0\pos(960,934)}而眼下这个马上就要入冬的季节
+Dialogue: 0,0:00:31.73,0:00:32.29,Default,1-s12,0,0,0,,{\an2\fnResource Han Rounded CN Heavy\fs105\b0\fscx100.00\fscy100\fsp0\bord5\shad0\1c&HFFFFFF&\3c&H000000&\frz0\pos(960,958)}没错
+Dialogue: -1,0:00:33.10,0:00:34.53,Default,1-s14,0,0,0,,{\an8\fnSource Han Serif SC Heavy\fs194\b0\fscx90.72\fscy100\fsp0\bord19\shad0\1c&H000000&\3c&H000000&\frz0\pos(960,17)\blur20\alpha&H04&}（按天文学算）是秋天
+Dialogue: 0,0:00:33.10,0:00:34.53,Default,1-s14,0,0,0,,{\an8\fnSource Han Serif SC Heavy\fs194\b0\fscx90.72\fscy100\fsp0\bord8\shad0\1c&HFFFFFF&\3c&H000000&\frz0\pos(960,15)\blur0}（按天文学算）是秋天
+Dialogue: 1,0:00:33.10,0:00:34.53,Default,autumn-calendar,0,0,0,,{\an7\pos(74,365)\bord0\shad0\1c&HFFFFFF&\1a&H00&\p1}m 0 0 l 1490 0 1490 90 0 90
+Dialogue: 1,0:00:33.10,0:00:34.53,Default,autumn-calendar,0,0,0,,{\an7\fnMiSans\fs59\b1\fscx109.00\fscy100\fsp0\bord0\shad0\1c&H070707&\3c&H000000&\frz0\pos(98,379)\blur0.8}{\fnMiSans\b1\fsp2.5}气象厅（天气预报及气候）　9月至11月{\fnMiSans\b0\fsp1}（9月1日至11月30日）
+Dialogue: 1,0:00:33.10,0:00:34.53,Default,autumn-calendar-astronomy,0,0,0,,{\an7\pos(74,591)\bord0\shad0\1c&HFFFFFF&\1a&H00&\p1}m 0 0 l 1358 0 1358 90 0 90
+Dialogue: 1,0:00:33.10,0:00:34.53,Default,autumn-calendar-astronomy,0,0,0,,{\an7\fnMiSans\fs59\b1\fscx100.00\fscy100\fsp0.6\bord0\shad0\1c&H070707&\3c&H000000&\frz0\pos(98,605)\blur0.8}天文学　秋分（9月23日前后）至冬至（12月22日前后）的前一天
+Dialogue: 1,0:00:33.10,0:00:34.53,Default,autumn-calendar-terms,0,0,0,,{\an7\pos(74,477)\bord0\shad0\1c&HFFFFFF&\1a&H00&\p1}m 0 0 l 1490 0 1490 90 0 90
+Dialogue: 1,0:00:33.10,0:00:34.53,Default,autumn-calendar-terms,0,0,0,,{\an7\fnMiSans\fs59\b1\fscx106.00\fscy100\fsp0.8\bord0\shad0\1c&H070707&\3c&H000000&\frz0\pos(98,491)\blur0.8}二十四节气　立秋（8月7日前后）至立冬（11月7日前后）的前一天
+Dialogue: 0,0:00:34.53,0:00:36.60,Default,1-s15,0,0,0,,{\an2\fnResource Han Rounded CN Heavy\fs105\b0\fscx100.00\fscy100\fsp0\bord5\shad0\1c&HFFFFFF&\3c&H000000&\frz0\pos(960,958)}一到秋天 路边的树就有了颜色
+Dialogue: 0,0:00:36.60,0:00:38.53,Default,1-s16,0,0,0,,{\an2\fnMaoKenWangFengYaSong\fs159\b0\fscx100.00\fscy100\fsp0\bord6\shad0\1c&HFFFFFF&\3c&H000000&\frz0\pos(960,894)}果然还得是红叶啊
+Dialogue: 0,0:00:38.53,0:00:38.93,Default,1-s17,0,0,0,,{\an2\fnResource Han Rounded CN Heavy\fs105\b0\fscx100.00\fscy100\fsp0\bord5\shad0\1c&HFFFFFF&\3c&H000000&\frz0\pos(960,958)}不过
+Dialogue: 0,0:00:38.93,0:00:40.84,Default,1-s17a,0,0,0,,{\an2\fnResource Han Rounded CN Heavy\fs105\b0\fscx98.60\fscy100\fsp0\bord5\shad0\1c&HFFFFFF&\3c&H000000&\frz0\pos(960,958)}本来就有颜色 还说什么「有了颜色」
+Dialogue: 0,0:00:40.84,0:00:42.24,Default,1-s17b,0,0,0,,{\an2\fnResource Han Rounded CN Heavy\fs105\b0\fscx100.00\fscy100\fsp0\bord5\shad0\1c&HFFFFFF&\3c&H000000&\frz0\pos(960,958)}也太失礼了吧
+Dialogue: 0,0:00:40.84,0:00:42.24,Default,green,0,0,0,,{\an2\fnSource Han Serif SC Heavy\fs172\b0\fscx100.00\fscy100\fsp0\bord21\shad0\1c&H000000&\3c&H000000&\frz0\pos(960,453)\blur23\alpha&H04&}绿色视角
+Dialogue: 1,0:00:40.84,0:00:42.24,Default,green,0,0,0,,{\an2\fnSource Han Serif SC Heavy\fs172\b0\fscx100.00\fscy100\fsp0\bord7\shad0\1c&HFFFFFF&\3c&H000000&\frz0\pos(960,451)\blur0}绿色视角
+Dialogue: 0,0:00:42.24,0:00:44.17,Default,1-s18,0,0,0,,{\an2\fnResource Han Rounded CN Heavy\fs105\b0\fscx100.00\fscy100\fsp0\bord5\shad0\1c&HFFFFFF&\3c&H000000&\frz0\pos(960,958)}话虽如此 有个这么明显的标志
+Dialogue: 0,0:00:44.17,0:00:46.68,Default,1-s19,0,0,0,,{\an2\fnResource Han Rounded CN Heavy\fs105\b0\fscx100.00\fscy100\fsp0\bord5\shad0\1c&HFFFFFF&\3c&H000000&\frz0\pos(960,958)}一看就知道换季了 倒是挺方便
+Dialogue: 0,0:00:46.68,0:00:47.38,Default,1-s21,0,0,0,,{\an2\fnResource Han Rounded CN Heavy\fs136\b0\fscx100.00\fscy100\fsp0\bord6\shad0\1c&HFFFFFF&\3c&H000000&\frz0\pos(960,907)}然而
+Dialogue: -1,0:00:47.38,0:00:48.81,Default,1-s22,0,0,0,,{\an2\fnMa Shan Zheng\fs267\b1\fscx100.00\fscy100\fsp0\bord22\shad0\1c&H000000&\3c&H000000&\frz0\pos(960,795)\blur25\alpha&H04&}秋天很短
+Dialogue: 0,0:00:47.38,0:00:48.81,Default,1-s22,0,0,0,,{\an2\fnMa Shan Zheng\fs267\b1\fscx100.00\fscy100\fsp0\bord7\shad0\1c&HFFFFFF&\3c&H000000&\frz0\pos(960,793)\blur0}秋天很短
+Dialogue: 0,0:00:48.81,0:00:51.91,Default,1-s23,0,0,0,,{\an2\fnResource Han Rounded CN Heavy\fs105\b0\fscx100.00\fscy100\fsp0\bord5\shad0\1c&HFFFFFF&\3c&H000000&\frz0\pos(960,958)}转眼树叶一掉 冬天就上线了
+Dialogue: 0,0:00:51.91,0:00:53.68,Default,1-s24,0,0,0,,{\an2\fnYozai\fs88\b0\fscx100.00\fscy100\fsp0\bord5\shad0\1c&HFFFFFF&\3c&H000000&\frz0\pos(960,958)}明明冬天才更该披着叶子
+Dialogue: 0,0:00:53.68,0:00:55.05,Default,1-s24a,0,0,0,,{\an2\fnYozai\fs149\b0\fscx100.00\fscy100\fsp0\bord6\shad0\1c&HFFFFFF&\3c&H000000&\frz0\pos(960,912)}那样多暖和啊…
+Dialogue: 0,0:00:55.05,0:00:56.32,Default,1-s25,0,0,0,,{\an2\fnMa Shan Zheng\fs152\b1\fscx100.00\fscy100\fsp0\bord5\shad0\1c&HFFFFFF&\3c&H000000&\frz0\pos(960,914)}所以说！
+Dialogue: 0,0:00:56.32,0:00:59.19,Default,1-s26,0,0,0,,{\an2\fnResource Han Rounded CN Heavy\fs105\b0\fscx100.00\fscy100\fsp0\bord5\shad0\1c&HFFFFFF&\3c&H000000&\frz0\pos(960,958)}为了好好享受这个急性子的秋天
+Dialogue: 0,0:00:59.19,0:01:00.36,Default,1-s28,0,0,0,,{\an2\fnResource Han Rounded CN Heavy\fs143\b0\fscx100.00\fscy100\fsp0\bord6\shad0\1c&HFFFFFF&\3c&H000000&\frz0\pos(960,907)}咱们去体验秋日限定的
+Dialogue: -1,0:01:00.36,0:01:03.56,Default,1-s29,0,0,0,,{\an2\fnMa Shan Zheng\fs221\b1\fscx85.15\fscy100\fsp0\bord21\shad0\1c&H000000&\3c&H000000&\frz0\pos(960,819)\blur22\alpha&H04&}「红叶狩」也就是赏红叶
+Dialogue: 0,0:01:00.36,0:01:03.56,Default,1-s29,0,0,0,,{\an2\fnMa Shan Zheng\fs221\b1\fscx85.15\fscy100\fsp0\bord7\shad0\1c&HFFFFFF&\3c&H000000&\frz0\pos(960,817)\blur0}「红叶狩」也就是赏红叶
+Dialogue: 0,0:01:03.56,0:01:05.23,Default,1-s30,0,0,0,,{\an2\fnResource Han Rounded CN Heavy\fs105\b0\fscx100.00\fscy100\fsp0\bord5\shad0\1c&HFFFFFF&\3c&H000000&\frz0\pos(960,958)}好期待啊
+Dialogue: -1,0:01:05.23,0:01:06.33,Default,1-s31,0,0,0,,{\an2\fnSource Han Serif SC Heavy\fs314\b0\fscx100.00\fscy100\fsp0\bord29\shad0\1c&H000000&\3c&H000000&\frz0\pos(960,743)\blur31\alpha&H04&}狩猎
+Dialogue: 0,0:01:05.23,0:01:06.33,Default,1-s31,0,0,0,,{\an2\fnSource Han Serif SC Heavy\fs314\b0\fscx100.00\fscy100\fsp0\bord10\shad0\1c&HFFFFFF&\3c&H000000&\frz0\pos(960,741)\blur0}狩猎
+Dialogue: 0,0:01:12.20,0:01:13.54,Default,1-s32,0,0,0,,{\an2\fnResource Han Rounded CN Heavy\fs105\b0\fscx100.00\fscy100\fsp0\bord5\shad0\1c&HFFFFFF&\3c&H000000&\frz0\pos(960,958)}这次的猎场就是
+Dialogue: 0,0:01:13.54,0:01:15.74,Default,1-s32a,0,0,0,,{\an2\fnResource Han Rounded CN Heavy\fs105\b0\fscx100.00\fscy100\fsp0\bord5\shad0\1c&HFFFFFF&\3c&H000000&\frz0\pos(960,958)}每年都有大批红叶猎人造访的
+Dialogue: 0,0:01:16.81,0:01:19.54,Default,1-s33,0,0,0,,{\an2\fnResource Han Rounded CN Heavy\fs105\b0\fscx100.00\fscy100\fsp0\bord5\shad0\1c&HFFFFFF&\3c&H000000&\frz0\pos(960,958)}好像正赶上这儿办「红叶祭」
+Dialogue: 0,0:01:19.54,0:01:20.78,Default,1-s35,0,0,0,,{\an2\fnResource Han Rounded CN Heavy\fs105\b0\fscx100.00\fscy100\fsp0\bord5\shad0\1c&HFFFFFF&\3c&H000000&\frz0\pos(960,958)}眼下正是旺季
+Dialogue: -1,0:01:20.78,0:01:23.45,Default,1-s35a,0,0,0,,{\an2\fnSource Han Serif SC Heavy\fs132\b0\fscx95.24\fscy100\fsp0\bord13\shad0\1c&H000000&\3c&H000000&\frz0\pos(960,904)\blur15\alpha&H04&}今年一到周末 人还是多得吓人
+Dialogue: 0,0:01:20.78,0:01:23.45,Default,1-s35a,0,0,0,,{\an2\fnSource Han Serif SC Heavy\fs132\b0\fscx95.24\fscy100\fsp0\bord5\shad0\1c&HFFFFFF&\3c&H000000&\frz0\pos(960,902)\blur0}今年一到周末 人还是多得吓人
+Dialogue: 0,0:01:22.41,0:01:23.45,Default,crowd,0,0,0,,{\an2\fnMiSans\fs181\b1\fscx100.00\fscy100\fsp0\bord17\shad0\1c&H000000&\3c&H000000&\frz0\pos(960,425)\blur19\alpha&H04&}跟红叶比谁多
+Dialogue: 1,0:01:22.41,0:01:23.45,Default,crowd,0,0,0,,{\an2\fnMiSans\fs181\b1\fscx100.00\fscy100\fsp0\bord9\shad0\1c&HFFFFFF&\3c&H000000&\frz0\pos(960,423)\blur0}跟红叶比谁多
+Dialogue: 0,0:01:23.45,0:01:26.75,Default,1-s36,0,0,0,,{\an2\fnResource Han Rounded CN Heavy\fs105\b0\fscx100.00\fscy100\fsp0\bord5\shad0\1c&HFFFFFF&\3c&H000000&\frz0\pos(960,958)}看样子就连工作日也有高峰期
+Dialogue: 0,0:01:26.75,0:01:29.99,Default,1-s37,0,0,0,,{\an2\fnResource Han Rounded CN Heavy\fs105\b0\fscx100.00\fscy100\fsp0\bord5\shad0\1c&HFFFFFF&\3c&H000000&\frz0\pos(960,854)}所以我挑了个天刚蒙蒙亮的时候
+Dialogue: 0,0:01:29.99,0:01:31.85,Default,1-s38,0,0,0,,{\an2\fnResource Han Rounded CN Heavy\fs112\b0\fscx100.00\fscy100\fsp0\bord5\shad0\1c&HFFFFFF&\3c&H000000&\frz0\pos(960,945)}早上6点就来了
+Dialogue: 0,0:01:31.85,0:01:34.06,Default,1-s39,0,0,0,,{\an2\fnResource Han Rounded CN Heavy\fs105\b0\fscx100.00\fscy100\fsp0\bord5\shad0\1c&HFFFFFF&\3c&H000000&\frz0\pos(960,958)}人倒是稀稀拉拉的
+Dialogue: 0,0:01:34.06,0:01:35.52,Default,1-s40,0,0,0,,{\an2\fnResource Han Rounded CN Heavy\fs105\b0\fscx100.00\fscy100\fsp0\bord5\shad0\1c&HFFFFFF&\3c&H000000&\frz0\pos(960,958)}这驱熊铃一响 简直就是
+Dialogue: 0,0:01:35.52,0:01:36.89,Default,1-s40a,0,0,0,,{\an2\fnMaoKenWangFengYaSong\fs181\b0\fscx100.00\fscy100\fsp0\bord7\shad0\1c&HFFFFFF&\3c&H000000&\frz0\pos(960,874)}圣诞快乐
+Dialogue: 0,0:01:36.89,0:01:38.33,Default,1-s40b,0,0,0,,{\an2\fnResource Han Rounded CN Heavy\fs105\b0\fscx100.00\fscy100\fsp0\bord5\shad0\1c&HFFFFFF&\3c&H000000&\frz0\pos(960,958)}听着就开心
+Dialogue: 0,0:01:38.33,0:01:39.36,Default,1-s41,0,0,0,,{\an2\fnResource Han Rounded CN Heavy\fs105\b0\fscx100.00\fscy100\fsp0\bord5\shad0\1c&HFFFFFF&\3c&H000000&\frz0\pos(960,958)}才刚出站
+Dialogue: 0,0:01:39.36,0:01:41.63,Default,1-s41a,0,0,0,,{\an2\fnMa Shan Zheng\fs143\b1\fscx100.00\fscy100\fsp0\bord6\shad0\1c&HFFFFFF&\3c&H000000&\frz0\pos(960,902)}一大片枫树就已经有了颜色
+Dialogue: 0,0:01:41.63,0:01:43.23,Default,1-s42,0,0,0,,{\an2\fnResource Han Rounded CN Heavy\fs105\b0\fscx100.00\fscy100\fsp0\bord5\shad0\1c&HFFFFFF&\3c&H000000&\frz0\pos(960,958)}看来有戏
+Dialogue: 0,0:01:43.23,0:01:43.70,Default,1-s43,0,0,0,,{\an2\fnResource Han Rounded CN Heavy\fs105\b0\fscx100.00\fscy100\fsp0\bord5\shad0\1c&HFFFFFF&\3c&H000000&\frz0\pos(960,958)}啊！
+Dialogue: -1,0:01:43.70,0:01:45.83,Default,1-s44,0,0,0,,{\an2\fnSource Han Serif SC Heavy\fs190\b0\fscx84.21\fscy100\fsp0\bord19\shad0\1c&H000000&\3c&H000000&\frz0\pos(960,810)\blur23\alpha&H04&}冤家路窄 又是这红豆汤
+Dialogue: 0,0:01:43.70,0:01:45.83,Default,1-s44,0,0,0,,{\an2\fnSource Han Serif SC Heavy\fs190\b0\fscx84.21\fscy100\fsp0\bord7\shad0\1c&HFFFFFF&\3c&H000000&\frz0\pos(960,808)\blur0}冤家路窄 又是这红豆汤
+Dialogue: 0,0:01:45.83,0:01:48.00,Default,1-s45,0,0,0,,{\an2\fnResource Han Rounded CN Heavy\fs105\b0\fscx100.00\fscy100\fsp0\bord5\shad0\1c&HFFFFFF&\3c&H000000&\frz0\pos(960,958)}上回买它是想暖暖身子
+Dialogue: 1,0:01:48.00,0:01:53.64,Default,flashback-title,0,0,0,,{\an7\pos(392,39)\bord0\shad0\1c&H090909&\1a&H00&\p1}m 0 0 l 1136 0 1136 68 0 68
+Dialogue: 1,0:01:48.00,0:01:53.64,Default,flashback-title,0,0,0,,{\an8\fnMiSans\fs62\b0\fscx105.14\fscy100\fsp0\bord0\shad0\1c&HFFFFFF&\3c&H000000&\frz0\pos(960,41)}▼ 2026/12/6「自行车被偷 走着去看工厂夜景」
+Dialogue: 0,0:01:48.04,0:01:49.90,Default,1-s46,0,0,0,,{\an2\fnResource Han Rounded CN Heavy\fs80\b0\fscx100.00\fscy100\fsp0\bord5\shad0\1c&HFFFFFF&\3c&H000000&\frz0\pos(960,909)\fad(300,0)}这么想着就买了罐红豆汤
+Dialogue: 0,0:01:49.90,0:01:50.84,Default,1-s47,0,0,0,,{\an2\fnResource Han Rounded CN Heavy\fs80\b0\fscx100.00\fscy100\fsp0\bord5\shad0\1c&HFFFFFF&\3c&H000000&\frz0\pos(960,909)}这个嘛…
+Dialogue: -1,0:01:50.84,0:01:52.74,Default,1-s48,0,0,0,,{\an2\fnGenkaimincho\fs245\b0\fscx100.00\fscy100\fsp0\bord22\shad0\1c&H000000&\3c&H000000&\frz0\pos(960,717)\blur25\alpha&H0C&}冰透了
+Dialogue: 0,0:01:50.84,0:01:52.74,Default,1-s48,0,0,0,,{\an2\fnGenkaimincho\fs245\b0\fscx100.00\fscy100\fsp0\bord9\shad0\1c&HFFFFFF&\3c&H000000&\frz0\pos(960,715)\blur0}冰透了
+Dialogue: 0,0:01:52.74,0:01:53.64,Default,1-s48a,0,0,0,,{\an2\fnResource Han Rounded CN Heavy\fs80\b0\fscx100.00\fscy100\fsp0\bord5\shad0\1c&HFFFFFF&\3c&H000000&\frz0\pos(960,909)}我还以为机器坏了 结果
+Dialogue: -1,0:01:53.64,0:01:56.41,Default,1-s50,0,0,0,,{\an2\fnSource Han Serif SC Heavy\fs163\b0\fscx89.98\fscy100\fsp0\bord16\shad0\1c&H000000&\3c&H000000&\frz0\pos(960,861)\blur19\alpha&H04&}还真是冰得透透的cold
+Dialogue: 0,0:01:53.64,0:01:56.41,Default,1-s50,0,0,0,,{\an2\fnSource Han Serif SC Heavy\fs163\b0\fscx89.98\fscy100\fsp0\bord6\shad0\1c&HFFFFFF&\3c&H000000&\frz0\pos(960,859)\blur0}还真是冰得透透的cold
+Dialogue: 0,0:01:56.41,0:01:57.51,Default,1-s51,0,0,0,,{\an2\fnMaoKenWangFengYaSong\fs186\b0\fscx100.00\fscy100\fsp0\bord7\shad0\1c&HFFFFFF&\3c&H000000&\frz0\pos(960,867)}再战红豆汤
+Dialogue: 0,0:01:57.51,0:01:59.35,Default,1-s53,0,0,0,,{\an2\fnResource Han Rounded CN Heavy\fs105\b0\fscx100.00\fscy100\fsp0\bord5\shad0\1c&HFFFFFF&\3c&H000000&\frz0\pos(960,958)}这回是热～的
+Dialogue: 0,0:01:59.35,0:02:00.92,Default,1-s53a,0,0,0,,{\an2\fnResource Han Rounded CN Heavy\fs105\b0\fscx100.00\fscy100\fsp0\bord5\shad0\1c&HFFFFFF&\3c&H000000&\frz0\pos(960,958)}我可是仔细确认过了
+Dialogue: -1,0:02:00.92,0:02:02.25,Default,1-s54,0,0,0,,{\an2\fnSource Han Serif SC Heavy\fs160\b0\fscx100.00\fscy100\fsp0\bord17\shad0\1c&H000000&\3c&H000000&\frz0\pos(960,874)\blur18\alpha&H04&}可拿着碍事 结果
+Dialogue: 0,0:02:00.92,0:02:02.25,Default,1-s54,0,0,0,,{\an2\fnSource Han Serif SC Heavy\fs160\b0\fscx100.00\fscy100\fsp0\bord6\shad0\1c&HFFFFFF&\3c&H000000&\frz0\pos(960,872)\blur0}可拿着碍事 结果
+Dialogue: 0,0:02:02.25,0:02:03.92,Default,1-s54a,0,0,0,,{\an8\fnMiSans\fs113\b1\fscx100.00\fscy100\fsp0\bord6\shad0\1c&HFFFFFF&\3c&H000000&\frz0\pos(960,13)}还是跟上回一样一口气喝光
+Dialogue: 0,0:02:02.25,0:02:03.92,Default,record,0,0,0,,{\an2\fnSource Han Serif SC Heavy\fs83\b0\fscx85.94\fscy100\fsp0\bord9\shad0\1c&H000000&\3c&H000000&\frz0\move(960,676,960,689,0,1668)\blur10\fade(0,0,0,0,1668,1668,1668)\alpha&H08&\fscx82.0763\fscy95.5\t(0,1668,\fscx89.8112\fscy104.5)}我以红豆汤史上最快速度喝光了它
+Dialogue: 1,0:02:02.25,0:02:03.92,Default,record,0,0,0,,{\an2\fnSource Han Serif SC Heavy\fs83\b0\fscx85.94\fscy100\fsp0\bord4\shad0\1c&HFFFFFF&\3c&H000000&\frz0\move(960,675,960,688,0,1668)\blur0\fade(0,0,0,0,1668,1668,1668)\fscx82.0763\fscy95.5\t(0,1668,\fscx89.8112\fscy104.5)}我以红豆汤史上最快速度喝光了它
+Dialogue: -1,0:02:03.92,0:02:05.02,Default,1-s55,0,0,0,,{\an2\fnSource Han Serif SC Heavy\fs174\b0\fscx100.00\fscy100\fsp0\bord17\shad0\1c&H000000&\3c&H000000&\frz0\move(960,792,960,812,0,1101)\blur18\fade(0,0,0,0,1101,1101,1101)\alpha&H04&\fscx96\fscy96\t(0,1101,\fscx104\fscy104)}转眼就脱手了
+Dialogue: 0,0:02:03.92,0:02:05.02,Default,1-s55,0,0,0,,{\an2\fnSource Han Serif SC Heavy\fs174\b0\fscx100.00\fscy100\fsp0\bord7\shad0\1c&HFFFFFF&\3c&H000000&\frz0\move(960,790,960,810,0,1101)\blur0\fade(0,0,0,0,1101,1101,1101)\fscx96\fscy96\t(0,1101,\fscx104\fscy104)}转眼就脱手了
+Dialogue: 1,0:02:03.92,0:02:05.02,Default,soup,0,0,0,,{\an2\fnResource Han Rounded CN Heavy\fs72\b0\fscx100.00\fscy100\fsp0\bord5\shad0\1c&HFFFFFF&\3c&H000000&\frz0\move(960,499,960,495.5,0,1101)\fade(0,0,0,0,1101,1101,1101)\fscx96\fscy96\t(0,1101,\fscx104\fscy104)}红豆汤都惊了
+Dialogue: 0,0:02:05.02,0:02:06.32,Default,1-s56,0,0,0,,{\an2\fnResource Han Rounded CN Heavy\fs105\b0\fscx100.00\fscy100\fsp0\bord5\shad0\1c&HFFFFFF&\3c&H000000&\frz0\pos(960,958)}这儿有张地图
+Dialogue: 0,0:02:06.32,0:02:09.22,Default,1-s57,0,0,0,,{\an2\fnResource Han Rounded CN Heavy\fs105\b0\fscx100.00\fscy100\fsp0\bord5\shad0\1c&HFFFFFF&\3c&H000000&\frz0\pos(960,850)}爬高尾山路线多 能换换口味
+Dialogue: 0,0:02:09.22,0:02:11.03,Default,1-s58,0,0,0,,{\an2\fnMaoKenWangFengYaSong\fs223\b0\fscx100.00\fscy100\fsp0\bord10\shad0\1c&HFFFFFF&\3c&H000000&\frz0\pos(960,819)}多巴胺小鬼狂喜
+Dialogue: 0,0:02:11.03,0:02:13.16,Default,1-s59,0,0,0,,{\an2\fnResource Han Rounded CN Heavy\fs105\b0\fscx100.00\fscy100\fsp0\bord5\shad0\1c&HFFFFFF&\3c&H000000&\frz0\pos(960,958)}看这条路上标了好多枫叶
+Dialogue: 0,0:02:13.16,0:02:15.03,Default,1-s60,0,0,0,,{\an2\fnResource Han Rounded CN Heavy\fs116\b0\fscx100.00\fscy100\fsp0\bord5\shad0\1c&HFFFFFF&\3c&H000000&\frz0\pos(960,934)}就走6号线吧
+Dialogue: 0,0:02:15.03,0:02:16.93,Default,1-s61,0,0,0,,{\an2\fnResource Han Rounded CN Heavy\fs105\b0\fscx100.00\fscy100\fsp0\bord5\shad0\1c&HFFFFFF&\3c&H000000&\frz0\pos(960,958)}人造物一长满青苔
+Dialogue: 0,0:02:16.93,0:02:20.04,Default,1-s62,0,0,0,,{\an2\fnResource Han Rounded CN Heavy\fs105\b0\fscx100.00\fscy100\fsp0\bord5\shad0\1c&HFFFFFF&\3c&H000000&\frz0\pos(960,852)}就像终于迈出了与自然共存的第一步
+Dialogue: 0,0:02:20.04,0:02:21.67,Default,1-s62a,0,0,0,,{\an2\fnResource Han Rounded CN Heavy\fs105\b0\fscx100.00\fscy100\fsp0\bord5\shad0\1c&HFFFFFF&\3c&H000000&\frz0\pos(960,958)}浸透了颓败的气息
+Dialogue: 0,0:02:21.67,0:02:23.31,Default,1-s63,0,0,0,,{\an2\fnMaoKenWangFengYaSong\fs139\b0\fscx100.00\fscy100\fsp0\bord5\shad0\1c&HFFFFFF&\3c&H000000&\frz0\pos(960,921)}真是太美好了
+Dialogue: 0,0:02:23.31,0:02:24.04,Default,1-s64,0,0,0,,{\an2\fnResource Han Rounded CN Heavy\fs105\b0\fscx100.00\fscy100\fsp0\bord5\shad0\1c&HFFFFFF&\3c&H000000&\frz0\pos(960,958)}哇～
+Dialogue: 0,0:02:24.04,0:02:25.64,Default,1-s65,0,0,0,,{\an2\fnResource Han Rounded CN Heavy\fs162\b0\fscx100.00\fscy100\fsp0\bord7\shad0\1c&HFFFFFF&\3c&H000000&\frz0\pos(960,892)}红叶地毯
+Dialogue: -1,0:02:25.64,0:02:27.78,Default,1-s66,0,0,0,,{\an2\fnSource Han Serif SC Heavy\fs157\b0\fscx100.00\fscy100\fsp0\bord15\shad0\1c&H000000&\3c&H000000&\frz0\pos(960,874)\blur17\alpha&H04&}这边倒是被水浸透了
+Dialogue: 0,0:02:25.64,0:02:27.78,Default,1-s66,0,0,0,,{\an2\fnSource Han Serif SC Heavy\fs157\b0\fscx100.00\fscy100\fsp0\bord6\shad0\1c&HFFFFFF&\3c&H000000&\frz0\pos(960,872)\blur0}这边倒是被水浸透了
+Dialogue: 0,0:02:27.78,0:02:30.61,Default,1-s67,0,0,0,,{\an2\fnResource Han Rounded CN Heavy\fs105\b0\fscx100.00\fscy100\fsp0\bord5\shad0\1c&HFFFFFF&\3c&H000000&\frz0\pos(960,958)}一路到山顶 跟三四拨人擦肩而过
+Dialogue: 0,0:02:30.61,0:02:32.68,Default,1-s68,0,0,0,,{\an2\fnResource Han Rounded CN Heavy\fs105\b0\fscx100.00\fscy100\fsp0\bord5\shad0\1c&HFFFFFF&\3c&H000000&\frz0\pos(960,958)}明明按自己的节奏慢慢爬就好
+Dialogue: 0,0:02:32.68,0:02:35.75,Default,1-s68a,0,0,0,,{\an2\fnResource Han Rounded CN Heavy\fs105\b0\fscx98.60\fscy100\fsp0\bord5\shad0\1c&HFFFFFF&\3c&H000000&\frz0\pos(960,850)}可一看前面有人 我这好胜心就上来了
+Dialogue: -1,0:02:35.75,0:02:37.62,Default,1-s69,0,0,0,,{\an2\fnMa Shan Zheng\fs237\b1\fscx100.00\fscy100\fsp0\bord21\shad0\1c&H000000&\3c&H000000&\frz0\pos(960,807)\blur23\alpha&H04&}我非超你不可
+Dialogue: 0,0:02:35.75,0:02:37.62,Default,1-s69,0,0,0,,{\an2\fnMa Shan Zheng\fs237\b1\fscx100.00\fscy100\fsp0\bord7\shad0\1c&HFFFFFF&\3c&H000000&\frz0\pos(960,805)\blur0}我非超你不可
+Dialogue: 0,0:02:37.62,0:02:39.52,Default,1-s70,0,0,0,,{\an2\fnResource Han Rounded CN Heavy\fs105\b0\fscx100.00\fscy100\fsp0\bord5\shad0\1c&HFFFFFF&\3c&H000000&\frz0\pos(960,958)}每次都单方面跟人家比起赛来
+Dialogue: -1,0:02:39.52,0:02:40.09,Default,1-s71,0,0,0,,{\an2\fnSource Han Serif SC Heavy\fs169\b0\fscx100.00\fscy100\fsp0\bord18\shad0\1c&H000000&\3c&H000000&\frz0\pos(960,874)\blur20\alpha&H04&}爬山
+Dialogue: 0,0:02:39.52,0:02:40.09,Default,1-s71,0,0,0,,{\an2\fnSource Han Serif SC Heavy\fs169\b0\fscx100.00\fscy100\fsp0\bord6\shad0\1c&HFFFFFF&\3c&H000000&\frz0\pos(960,872)\blur0}爬山
+Dialogue: -1,0:02:40.09,0:02:41.36,Default,1-s71a,0,0,0,,{\an2\fnSource Han Serif SC Heavy\fs231\b0\fscx100.00\fscy100\fsp0\bord22\shad0\1c&H000000&\3c&H000000&\frz0\pos(960,785)\blur24\alpha&H04&}可能不适合我
+Dialogue: 0,0:02:40.09,0:02:41.36,Default,1-s71a,0,0,0,,{\an2\fnSource Han Serif SC Heavy\fs231\b0\fscx100.00\fscy100\fsp0\bord8\shad0\1c&HFFFFFF&\3c&H000000&\frz0\pos(960,783)\blur0}可能不适合我
+Dialogue: 0,0:02:41.36,0:02:43.46,Default,1-s72,0,0,0,,{\an2\fnResource Han Rounded CN Heavy\fs105\b0\fscx100.00\fscy100\fsp0\bord5\shad0\1c&HFFFFFF&\3c&H000000&\frz0\pos(960,958)}回头一看 照片里几乎全是绿的
+Dialogue: -1,0:02:43.46,0:02:45.46,Default,1-s73,0,0,0,,{\an2\fnSource Han Serif SC Heavy\fs152\b0\fscx100.00\fscy100\fsp0\bord15\shad0\1c&H000000&\3c&H000000&\frz0\pos(960,885)\blur17\alpha&H04&}看来赏红叶也不适合我
+Dialogue: 0,0:02:43.46,0:02:45.46,Default,1-s73,0,0,0,,{\an2\fnSource Han Serif SC Heavy\fs152\b0\fscx100.00\fscy100\fsp0\bord6\shad0\1c&HFFFFFF&\3c&H000000&\frz0\pos(960,883)\blur0}看来赏红叶也不适合我
+Dialogue: 0,0:02:49.93,0:02:52.17,Default,1-s74,0,0,0,,{\an2\fnResource Han Rounded CN Heavy\fs105\b0\fscx100.00\fscy100\fsp0\bord5\shad0\1c&HFFFFFF&\3c&H000000&\frz0\pos(960,958)}好 马上就到山顶了
+Dialogue: -1,0:02:52.17,0:02:53.94,Default,1-s75,0,0,0,,{\an2\fnSource Han Serif SC Heavy\fs132\b0\fscx100.00\fscy100\fsp0\bord12\shad0\1c&H000000&\3c&H000000&\frz0\pos(960,909)\blur15\alpha&H04&}半路上还得蹚过小溪
+Dialogue: 0,0:02:52.17,0:02:53.94,Default,1-s75,0,0,0,,{\an2\fnSource Han Serif SC Heavy\fs132\b0\fscx100.00\fscy100\fsp0\bord5\shad0\1c&HFFFFFF&\3c&H000000&\frz0\pos(960,907)\blur0}半路上还得蹚过小溪
+Dialogue: -1,0:02:53.94,0:02:55.37,Default,1-s75a,0,0,0,,{\an2\fnSource Han Serif SC Heavy\fs175\b0\fscx100.00\fscy100\fsp0\bord17\shad0\1c&H000000&\3c&H000000&\frz0\pos(960,820)\blur19\alpha&H04&}鞋都湿透了
+Dialogue: 0,0:02:53.94,0:02:55.37,Default,1-s75a,0,0,0,,{\an2\fnSource Han Serif SC Heavy\fs175\b0\fscx100.00\fscy100\fsp0\bord7\shad0\1c&HFFFFFF&\3c&H000000&\frz0\pos(960,818)\blur0}鞋都湿透了
+Dialogue: 1,0:02:53.94,0:02:55.37,Default,route,0,0,0,,{\an2\fnMiSans\fs90\b1\fscx94.00\fscy100\fsp0\bord1.2\shad0\1c&HFFFFFF&\3c&H000000&\frz0\pos(960,510)\blur0.6}原来这条路是这么走的
+Dialogue: 0,0:02:55.37,0:02:56.07,Default,1-s76,0,0,0,,{\an2\fnResource Han Rounded CN Heavy\fs105\b0\fscx100.00\fscy100\fsp0\bord5\shad0\1c&HFFFFFF&\3c&H000000&\frz0\pos(960,958)}哇
+Dialogue: 0,0:02:56.07,0:02:59.41,Default,1-s76a,0,0,0,,{\an2\fnResource Han Rounded CN Heavy\fs105\b0\fscx100.00\fscy100\fsp0\bord5\shad0\1c&HFFFFFF&\3c&H000000&\frz0\pos(960,958)}一群小小的秋天 聚成了大大的秋天
+Dialogue: 0,0:02:59.41,0:03:00.61,Default,1-s77,0,0,0,,{\an2\fnMaoKenWangFengYaSong\fs195\b0\fscx118.00\fscy100\fsp6\bord3.2\shad0\1c&HFFFFFF&\3c&H000000&\frz0\pos(960,867)}真壮观
+Dialogue: 0,0:03:00.61,0:03:01.81,Default,1-s78,0,0,0,,{\an2\fnResource Han Rounded CN Heavy\fs105\b0\fscx100.00\fscy100\fsp0\bord5\shad0\1c&HFFFFFF&\3c&H000000&\frz0\pos(960,958)}光喝了罐红豆汤
+Dialogue: 0,0:03:01.81,0:03:04.15,Default,1-s78a,0,0,0,,{\an2\fnResource Han Rounded CN Heavy\fs105\b0\fscx100.00\fscy100\fsp0\bord5\shad0\1c&HFFFFFF&\3c&H000000&\frz0\pos(960,958)}这会儿还真有点渴了
+Dialogue: 0,0:03:04.15,0:03:05.75,Default,1-s79,0,0,0,,{\an2\fnResource Han Rounded CN Heavy\fs105\b0\fscx100.00\fscy100\fsp0\bord5\shad0\1c&HFFFFFF&\3c&H000000&\frz0\pos(960,958)}忍了这么久才喝的水
+Dialogue: 0,0:03:05.75,0:03:07.35,Default,1-s79a,0,0,0,,{\an2\fnResource Han Rounded CN Heavy\fs105\b0\fscx100.00\fscy100\fsp0\bord5\shad0\1c&HFFFFFF&\3c&H000000&\frz0\pos(960,958)}那得多好喝啊
+Dialogue: -1,0:03:07.35,0:03:08.38,Default,1-s79b,0,0,0,,{\an2\fnSource Han Serif SC Heavy\fs222\b0\fscx100.00\fscy100\fsp0\bord24\shad0\1c&H000000&\3c&H000000&\frz0\pos(960,732)\blur23\alpha&H04&}好贵
+Dialogue: 0,0:03:07.35,0:03:08.38,Default,1-s79b,0,0,0,,{\an2\fnSource Han Serif SC Heavy\fs222\b0\fscx100.00\fscy100\fsp0\bord8\shad0\1c&HFFFFFF&\3c&H000000&\frz0\pos(960,730)\blur0}好贵
+Dialogue: 0,0:03:08.38,0:03:09.95,Default,1-s80,0,0,0,,{\an2\fnResource Han Rounded CN Heavy\fs105\b0\fscx100.00\fscy100\fsp0\bord5\shad0\1c&HFFFFFF&\3c&H000000&\frz0\pos(960,958)}换个地方 身价就不一样了
+Dialogue: 0,0:03:09.95,0:03:12.52,Default,1-s80a,0,0,0,,{\an2\fnResource Han Rounded CN Heavy\fs105\b0\fscx100.00\fscy100\fsp0\bord5\shad0\1c&HFFFFFF&\3c&H000000&\frz0\pos(960,958)}这下可算见识到什么叫供需关系了
+Dialogue: 0,0:03:12.52,0:03:13.72,Default,1-s81,0,0,0,,{\an2\fnMaoKenWangFengYaSong\fs147\b0\fscx100.00\fscy100\fsp0\bord6\shad0\1c&HFFFFFF&\3c&H000000&\frz0\pos(960,903)}这也没办法
+Dialogue: 0,0:03:13.72,0:03:14.99,Default,1-s81a,0,0,0,,{\an2\fnResource Han Rounded CN Heavy\fs105\b0\fscx100.00\fscy100\fsp0\bord5\shad0\1c&HFFFFFF&\3c&H000000&\frz0\pos(960,958)}是吧
+Dialogue: 0,0:03:14.99,0:03:18.06,Default,1-s82,0,0,0,,{\an2\fnResource Han Rounded CN Heavy\fs105\b0\fscx100.00\fscy100\fsp0\bord5\shad0\1c&HFFFFFF&\3c&H000000&\frz0\pos(960,958)}来都来了 也看看山顶的风景吧
+Dialogue: 0,0:03:18.06,0:03:19.46,Default,1-s83,0,0,0,,{\an2\fnResource Han Rounded CN Heavy\fs105\b0\fscx100.00\fscy100\fsp0\bord5\shad0\1c&HFFFFFF&\3c&H000000&\frz0\pos(960,958)}哇——
+Dialogue: 0,0:03:19.46,0:03:21.90,Default,1-s85,0,0,0,,{\an2\fnResource Han Rounded CN Heavy\fs105\b0\fscx100.00\fscy100\fsp0\bord5\shad0\1c&HFFFFFF&\3c&H000000&\frz0\pos(960,958)}富士山看得一清二楚
+Dialogue: 0,0:03:21.90,0:03:23.10,Default,1-s86,0,0,0,,{\an2\fnSource Han Serif SC Heavy\fs112\b0\fscx100.00\fscy100\fsp0\bord5\shad0\1c&HFFFFFF&\3c&H000000&\frz0\pos(960,939)}话说这富士山…
+Dialogue: -1,0:03:23.10,0:03:25.10,Default,1-s87,0,0,0,,{\an2\fnSource Han Serif SC Heavy\fs163\b0\fscx89.98\fscy100\fsp0\bord15\shad0\1c&H000000&\3c&H000000&\frz0\pos(960,860)\clip(315,660,325,894)\t(0,1602,\clip(315,660,1605,894))\blur17\alpha&H04&}怎么好像到哪儿都能看见啊
+Dialogue: 0,0:03:23.10,0:03:25.10,Default,1-s87,0,0,0,,{\an2\fnSource Han Serif SC Heavy\fs163\b0\fscx89.98\fscy100\fsp0\bord6\shad0\1c&HFFFFFF&\3c&H000000&\frz0\pos(960,859)\clip(315,660,325,894)\t(0,1602,\clip(315,660,1605,894))\blur0}怎么好像到哪儿都能看见啊
+Dialogue: 1,0:03:23.90,0:03:25.10,Default,fuji,0,0,0,,{\an2\fnMiSans\fs61\b1\fscx100.00\fscy100\fsp1.5\bord0\shad0\1c&HFFFFFF&\3c&H000000&\frz0\pos(960,528)\blur0.4}妙就妙在这儿啊
+Dialogue: 0,0:03:25.10,0:03:27.54,Default,1-s88,0,0,0,,{\an2\fnResource Han Rounded CN Heavy\fs105\b0\fscx100.00\fscy100\fsp0\bord5\shad0\1c&HFFFFFF&\3c&H000000&\frz0\pos(960,958)}不过能让人一眼就认出是富士山
+Dialogue: 0,0:03:27.54,0:03:29.40,Default,1-s89,0,0,0,,{\an2\fnMomijigariSpeedSC\fs157\b0\fscx101.91\fscy100\fsp1\bord5\shad0\1c&HFFFFFF&\3c&H000000&\frz0\pos(960,886)}不愧是JAPAN的地标
+Dialogue: 0,0:03:29.40,0:03:30.91,Default,1-s89a,0,0,0,,{\an2\fnResource Han Rounded CN Heavy\fs105\b0\fscx100.00\fscy100\fsp0\bord5\shad0\1c&HFFFFFF&\3c&H000000&\frz0\pos(960,958)}接下来再往前走一段
+Dialogue: 0,0:03:30.91,0:03:33.54,Default,1-s92,0,0,0,,{\an2\fnResource Han Rounded CN Heavy\fs105\b0\fscx100.00\fscy100\fsp0\bord5\shad0\1c&HFFFFFF&\3c&H000000&\frz0\pos(960,958)}去最后一站 咱们的猎场
+Dialogue: 0,0:03:33.54,0:03:34.58,Default,1-s93,0,0,0,,{\an2\fnResource Han Rounded CN Heavy\fs105\b0\fscx100.00\fscy100\fsp0\bord5\shad0\1c&HFFFFFF&\3c&H000000&\frz0\pos(960,958)}到了
+Dialogue: 0,0:03:34.58,0:03:36.98,Default,1-s94,0,0,0,,{\an2\fnResource Han Rounded CN Heavy\fs105\b0\fscx100.00\fscy100\fsp0\bord5\shad0\1c&HFFFFFF&\3c&H000000&\frz0\pos(960,958)}我就是奔着这「红叶台」来的
+Dialogue: 0,0:03:36.98,0:03:37.85,Default,1-s96,0,0,0,,{\an2\fnResource Han Rounded CN Heavy\fs75\b0\fscx100.00\fscy100\fsp0\bord5\shad0\1c&HFFFFFF&\3c&H000000&\frz0\pos(960,975)}哇～
+Dialogue: 0,0:03:37.85,0:03:39.25,Default,1-s96b,0,0,0,,{\an2\fnResource Han Rounded CN Heavy\fs105\b0\fscx100.00\fscy100\fsp0\bord5\shad0\1c&HFFFFFF&\3c&H000000&\frz0\pos(960,958)}好多只啊
+Dialogue: -1,0:03:39.25,0:03:41.58,Default,1-s97,0,0,0,,{\an2\fnSource Han Serif SC Heavy\fs140\b0\fscx96.70\fscy100\fsp0\bord12\shad0\1c&H000000&\3c&H000000&\frz0\pos(960,893)\blur14\alpha&H04&}这下总算能来场“红叶狩”了
+Dialogue: 0,0:03:39.25,0:03:41.58,Default,1-s97,0,0,0,,{\an2\fnSource Han Serif SC Heavy\fs140\b0\fscx96.70\fscy100\fsp0\bord5\shad0\1c&HFFFFFF&\3c&H000000&\frz0\pos(960,891)\blur0}这下总算能来场“红叶狩”了
+Dialogue: 0,0:03:41.58,0:03:42.08,Default,1-s98,0,0,0,,{\an2\fnResource Han Rounded CN Heavy\fs105\b0\fscx100.00\fscy100\fsp0\bord5\shad0\1c&HFFFFFF&\3c&H000000&\frz0\pos(960,958)}没错
+Dialogue: 0,0:03:42.08,0:03:44.19,Default,1-s98b,0,0,0,,{\an2\fnResource Han Rounded CN Heavy\fs105\b0\fscx100.00\fscy100\fsp0\bord5\shad0\1c&HFFFFFF&\3c&H000000&\frz0\pos(960,958)}我盯上的可不是嫩叶
+Dialogue: 0,0:03:44.19,0:03:45.15,Default,1-s98c,0,0,0,,{\an2\fnMa Shan Zheng\fs241\b1\fscx100.00\fscy100\fsp20\bord8\shad0\1c&HFFFFFF&\3c&H000000&\frz0\pos(960,804)}是落叶
+Dialogue: 0,0:03:45.15,0:03:46.22,Default,1-s99,0,0,0,,{\an2\fnResource Han Rounded CN Heavy\fs105\b0\fscx100.00\fscy100\fsp0\bord5\shad0\1c&HFFFFFF&\3c&H000000&\frz0\pos(960,958)}跟水果一样
+Dialogue: -1,0:03:46.22,0:03:47.49,Default,1-s100,0,0,0,,{\an2\fnSource Han Serif SC Heavy\fs123\b0\fscx100.00\fscy100\fsp0\bord13\shad0\1c&H000000&\3c&H000000&\frz0\pos(960,912)\blur14\alpha&H04&}熟到正好吃的时候
+Dialogue: 0,0:03:46.22,0:03:47.49,Default,1-s100,0,0,0,,{\an2\fnSource Han Serif SC Heavy\fs123\b0\fscx100.00\fscy100\fsp0\bord5\shad0\1c&HFFFFFF&\3c&H000000&\frz0\pos(960,910)\blur0}熟到正好吃的时候
+Dialogue: -1,0:03:47.49,0:03:48.89,Default,1-s100b,0,0,0,,{\an2\fnSource Han Serif SC Heavy\fs181\b0\fscx100.00\fscy100\fsp0\bord17\shad0\1c&H000000&\3c&H000000&\frz0\pos(960,852)\blur19\alpha&H04&}就自己掉下来了
+Dialogue: 0,0:03:47.49,0:03:48.89,Default,1-s100b,0,0,0,,{\an2\fnSource Han Serif SC Heavy\fs181\b0\fscx100.00\fscy100\fsp0\bord7\shad0\1c&HFFFFFF&\3c&H000000&\frz0\pos(960,850)\blur0}就自己掉下来了
+Dialogue: 0,0:03:48.89,0:03:50.76,Default,1-s101,0,0,0,,{\an2\fnResource Han Rounded CN Heavy\fs105\b0\fscx100.00\fscy100\fsp0\bord5\shad0\1c&HFFFFFF&\3c&H000000&\frz0\pos(960,958)}那就开始准备吧
+Dialogue: 0,0:03:50.76,0:03:52.59,Default,1-s102,0,0,0,,{\an2\fnResource Han Rounded CN Heavy\fs105\b0\fscx100.00\fscy100\fsp0\bord5\shad0\1c&HFFFFFF&\3c&H000000&\frz0\pos(960,958)}发现一根趁手的木棍
+Dialogue: 0,0:03:52.59,0:03:53.40,Default,1-s104,0,0,0,,{\an2\fnResource Han Rounded CN Heavy\fs105\b0\fscx100.00\fscy100\fsp0\bord5\shad0\1c&HFFFFFF&\3c&H000000&\frz0\pos(960,958)}锵——
+Dialogue: 0,0:03:53.40,0:03:55.30,Default,1-s105,0,0,0,,{\an2\fnResource Han Rounded CN Heavy\fs105\b0\fscx100.00\fscy100\fsp0\bord5\shad0\1c&HFFFFFF&\3c&H000000&\frz0\pos(960,958)}陷阱布置好了
+Dialogue: 0,0:03:55.30,0:03:57.73,Default,1-s106,0,0,0,,{\an2\fnResource Han Rounded CN Heavy\fs105\b0\fscx100.00\fscy100\fsp0\bord5\shad0\1c&HFFFFFF&\3c&H000000&\frz0\pos(960,958)}趁着正当季 咱们多猎几只吧
+Dialogue: 0,0:03:57.73,0:04:00.74,Default,1-s107,0,0,0,,{\an2\fnResource Han Rounded CN Heavy\fs105\b0\fscx100.00\fscy100\fsp0\bord5\shad0\1c&HFFFFFF&\3c&H000000&\frz0\pos(960,958)}哦 有一只走过来了
+Dialogue: -1,0:04:00.74,0:04:03.27,Default,1-s109,0,0,0,,{\an2\fnResource Han Rounded CN Heavy\fs86\b0\fscx106.00\fscy100\fsp0\bord7.2\shad0\1c&HFFFFFF&\3c&H000000&\frz0\pos(960,969)\blur0}{\fnResource Han Rounded CN Heavy\b0}忍住{\fnResource Han Rounded CN Heavy\b0\fsp-11} {\fnResource Han Rounded CN Heavy\b0\fsp0}忍住{\fnResource Han Rounded CN Heavy\b0\fsp-11} {\fnResource Han Rounded CN Heavy\b0\fsp0}忍住…
+Dialogue: 0,0:04:00.74,0:04:03.27,Default,1-s109,0,0,0,,{\an2\fnResource Han Rounded CN Heavy\fs86\b0\fscx106.00\fscy100\fsp0\bord0.9\shad0\1c&HFFFFFF&\3c&HFFFFFF&\frz0\pos(960,969)}{\fnResource Han Rounded CN Heavy\b0}忍住{\fnResource Han Rounded CN Heavy\b0\fsp-11} {\fnResource Han Rounded CN Heavy\b0\fsp0}忍住{\fnResource Han Rounded CN Heavy\b0\fsp-11} {\fnResource Han Rounded CN Heavy\b0\fsp0}忍住…
+Dialogue: 0,0:04:03.27,0:04:04.91,Default,1-s111,0,0,0,,{\an2\fnMa Shan Zheng\fs166\b0\fscx65.00\fscy100\fsp0\bord7\shad0\1c&HFFFFFF&\3c&H000000&\frz0\pos(960,884)}就是现在
+Dialogue: 0,0:04:04.91,0:04:05.97,Default,1-s112,0,0,0,,{\an2\fnMa Shan Zheng\fs217\b0\fscx67.00\fscy100\fsp0\bord8\shad0\1c&HFFFFFF&\3c&H000000&\frz0\pos(960,831)}好耶
+Dialogue: -1,0:04:05.97,0:04:07.44,Default,1-s113,0,0,0,,{\an2\fnSource Han Serif SC Heavy\fs269\b0\fscx100.00\fscy100\fsp0\bord24\shad0\1c&H000000&\3c&H000000&\frz0\pos(960,751)\blur26\alpha&H04&}捕获成功
+Dialogue: 0,0:04:05.97,0:04:07.44,Default,1-s113,0,0,0,,{\an2\fnSource Han Serif SC Heavy\fs269\b0\fscx100.00\fscy100\fsp0\bord10\shad0\1c&HFFFFFF&\3c&H000000&\frz0\pos(960,749)\blur0}捕获成功
+Dialogue: -1,0:04:07.44,0:04:09.98,Default,1-s115,0,0,0,,{\an2\fnSource Han Serif SC Heavy\fs122\b0\fscx100.00\fscy100\fsp0\bord12\shad0\1c&H000000&\3c&H000000&\frz0\pos(960,915)\blur14\alpha&H04&}就照这势头 再多猎几只吧
+Dialogue: 0,0:04:07.44,0:04:09.98,Default,1-s115,0,0,0,,{\an2\fnSource Han Serif SC Heavy\fs122\b0\fscx100.00\fscy100\fsp0\bord5\shad0\1c&HFFFFFF&\3c&H000000&\frz0\pos(960,913)\blur0}就照这势头 再多猎几只吧
+Dialogue: 0,0:04:09.98,0:04:13.22,Default,1-s116,0,0,0,,{\an2\fnResource Han Rounded CN Heavy\fs88\b0\fscx74.00\fscy100\fsp0\bord5\shad0\1c&HFFFFFF&\3c&H000000&\frz0\pos(960,966)}来了来了来了来了
+Dialogue: 0,0:04:13.22,0:04:13.45,Default,1-s117,0,0,0,,{\an2\fnMa Shan Zheng\fs188\b0\fscx100.00\fscy100\fsp0\bord7\shad0\1c&HFFFFFF&\3c&H000000&\frz0\pos(960,847)}嘿
+Dialogue: 0,0:04:13.45,0:04:17.92,Default,1-s118,0,0,0,,{\an2\fnResource Han Rounded CN Heavy\fs71\b0\fscx100.00\fscy100\fsp0\bord5\shad0\1c&HFFFFFF&\3c&H000000&\frz0\pos(960,975)}等等 等等 等等…
+Dialogue: 0,0:04:17.92,0:04:18.49,Default,1-s119,0,0,0,,{\an2\fnMa Shan Zheng\fs216\b0\fscx77.00\fscy100\fsp0\bord8\shad0\1c&HFFFFFF&\3c&H000000&\frz0\pos(960,816)}嘿
+Dialogue: 0,0:04:18.92,0:04:19.62,Default,1-s120,0,0,0,,{\an2\fnMa Shan Zheng\fs168\b0\fscx71.00\fscy100\fsp0\bord6\shad0\1c&HFFFFFF&\3c&H000000&\frz0\pos(960,881)}嘿呀
+Dialogue: 0,0:04:20.09,0:04:20.52,Default,1-s121,0,0,0,,{\an2\fnMa Shan Zheng\fs198\b0\fscx68.00\fscy100\fsp0\bord8\shad0\1c&HFFFFFF&\3c&H000000&\frz0\pos(960,831)}嚯
+Dialogue: 0,0:04:21.09,0:04:21.59,Default,1-s122,0,0,0,,{\an2\fnMa Shan Zheng\fs166\b0\fscx65.00\fscy100\fsp0\bord7\shad0\1c&HFFFFFF&\3c&H000000&\frz0\pos(960,884)}就是现在
+Dialogue: -1,0:04:21.59,0:04:23.66,Default,1-s123,0,0,0,,{\an2\fnSource Han Serif SC Heavy\fs185\b0\fscx95.14\fscy100\fsp0\bord18\shad0\1c&H000000&\3c&H000000&\frz0\pos(960,838)\blur19\alpha&H04&}哎呀～大丰收啊大丰收
+Dialogue: 0,0:04:21.59,0:04:23.66,Default,1-s123,0,0,0,,{\an2\fnSource Han Serif SC Heavy\fs185\b0\fscx95.14\fscy100\fsp0\bord7\shad0\1c&HFFFFFF&\3c&H000000&\frz0\pos(960,836)\blur0}哎呀～大丰收啊大丰收
+Dialogue: 0,0:04:23.66,0:04:25.46,Default,1-s124,0,0,0,,{\an2\fnResource Han Rounded CN Heavy\fs105\b0\fscx100.00\fscy100\fsp0\bord5\shad0\1c&HFFFFFF&\3c&H000000&\frz0\pos(960,958)}可不能把它们抓到灭绝
+Dialogue: 0,0:04:25.46,0:04:26.53,Default,1-s126,0,0,0,,{\an2\fnResource Han Rounded CN Heavy\fs105\b0\fscx100.00\fscy100\fsp0\bord5\shad0\1c&HFFFFFF&\3c&H000000&\frz0\pos(960,958)}精挑细选留几只
+Dialogue: 0,0:04:26.53,0:04:28.53,Default,1-s126b,0,0,0,,{\an2\fnResource Han Rounded CN Heavy\fs105\b0\fscx100.00\fscy100\fsp0\bord5\shad0\1c&HFFFFFF&\3c&H000000&\frz0\pos(960,958)}剩下的就放生吧
+Dialogue: 0,0:04:28.53,0:04:30.30,Default,1-s127,0,0,0,,{\an2\fnResource Han Rounded CN Heavy\fs105\b0\fscx100.00\fscy100\fsp0\bord5\shad0\1c&HFFFFFF&\3c&H000000&\frz0\pos(960,958)}等明年长大一圈
+Dialogue: 0,0:04:30.30,0:04:31.57,Default,1-s127b,0,0,0,,{\an2\fnResource Han Rounded CN Heavy\fs105\b0\fscx100.00\fscy100\fsp0\bord5\shad0\1c&HFFFFFF&\3c&H000000&\frz0\pos(960,958)}再回来哦
+Dialogue: 0,0:04:31.57,0:04:33.20,Default,1-s128,0,0,0,,{\an2\fnResource Han Rounded CN Heavy\fs105\b0\fscx100.00\fscy100\fsp0\bord5\shad0\1c&HFFFFFF&\3c&H000000&\frz0\pos(960,958)}说到赏红叶
+Dialogue: 0,0:04:33.20,0:04:35.07,Default,1-s128b,0,0,0,,{\an2\fnResource Han Rounded CN Heavy\fs105\b0\fscx100.00\fscy100\fsp0\bord5\shad0\1c&HFFFFFF&\3c&H000000&\frz0\pos(960,958)}果然还是少不了这个
+Dialogue: -1,0:04:35.07,0:04:37.91,Default,1-s129,0,0,0,,{\an2\fnSource Han Serif SC Heavy\fs208\b0\fscx100.00\fscy100\fsp0\bord19\shad0\1c&H000000&\3c&H000000&\frz0\pos(960,809)\blur22\alpha&H04&}「红叶酒」
+Dialogue: 0,0:04:35.07,0:04:37.91,Default,1-s129,0,0,0,,{\an2\fnSource Han Serif SC Heavy\fs208\b0\fscx100.00\fscy100\fsp0\bord7\shad0\1c&HFFFFFF&\3c&H000000&\frz0\pos(960,807)\blur0}「红叶酒」
+Dialogue: 0,0:04:37.91,0:04:39.07,Default,1-s132,0,0,0,,{\an2\fnResource Han Rounded CN Heavy\fs105\b0\fscx100.00\fscy100\fsp0\bord5\shad0\1c&HFFFFFF&\3c&H000000&\frz0\pos(960,958)}让它漂在酒面上吧
+Dialogue: -1,0:04:39.07,0:04:40.18,Default,1-s133,0,0,0,,{\an2\fnMa Shan Zheng\fs184\b0\fscx100.00\fscy100\fsp0\bord9.3\shad0\1c&HFFFFFF&\3c&H000000&\frz0\pos(960,932)\blur0}红叶
+Dialogue: 0,0:04:39.07,0:04:40.18,Default,1-s133,0,0,0,,{\an2\fnMa Shan Zheng\fs184\b0\fscx100.00\fscy100\fsp0\bord3.3\shad0\1c&HFFFFFF&\3c&HFFFFFF&\frz0\pos(960,932)}红叶
+Dialogue: -1,0:04:40.18,0:04:41.94,Default,1-s134,0,0,0,,{\an2\fnSource Han Serif SC Heavy\fs165\b0\fscx100.00\fscy100\fsp0\bord15\shad0\1c&H000000&\3c&H000000&\frz0\pos(960,878)\clip(549,690,558,912)\t(0,1468,\clip(549,690,1371,912))\blur18\alpha&H04&}既然漂不起来
+Dialogue: 0,0:04:40.18,0:04:41.94,Default,1-s134,0,0,0,,{\an2\fnSource Han Serif SC Heavy\fs165\b0\fscx100.00\fscy100\fsp0\bord6\shad0\1c&HFFFFFF&\3c&H000000&\frz0\pos(960,876)\clip(549,690,558,912)\t(0,1468,\clip(549,690,1371,912))\blur0}既然漂不起来
+Dialogue: -1,0:04:41.94,0:04:43.11,Default,1-s134b,0,0,0,,{\an2\fnSource Han Serif SC Heavy\fs200\b0\fscx100.00\fscy100\fsp0\bord18\shad0\1c&H000000&\3c&H000000&\frz0\pos(960,807)\blur22\alpha&H04&}干脆塞进去
+Dialogue: 0,0:04:41.94,0:04:43.11,Default,1-s134b,0,0,0,,{\an2\fnSource Han Serif SC Heavy\fs200\b0\fscx100.00\fscy100\fsp0\bord7\shad0\1c&HFFFFFF&\3c&H000000&\frz0\pos(960,805)\blur0}干脆塞进去
+Dialogue: 1,0:04:41.94,0:04:43.11,Default,washed,0,0,0,,{\an2\fnSource Han Serif SC Heavy\fs84\b0\fscx100.00\fscy100\fsp0\bord5\shad0\1c&HFFFFFF&\3c&H000000&\frz0\pos(960,494)}洗过了
+Dialogue: 0,0:04:43.11,0:04:44.81,Default,1-s135,0,0,0,,{\an2\fnResource Han Rounded CN Heavy\fs105\b0\fscx100.00\fscy100\fsp0\bord5\shad0\1c&HFFFFFF&\3c&H000000&\frz0\pos(960,958)}光透过红叶 一闪一闪的
+Dialogue: 0,0:04:44.81,0:04:46.38,Default,1-s135b,0,0,0,,{\an2\fnMaoKenWangFengYaSong\fs130\b0\fscx100.00\fscy100\fsp0\bord5\shad0\1c&HFFFFFF&\3c&H000000&\frz0\pos(960,912)}真漂亮啊
+Dialogue: 0,0:04:46.38,0:04:48.22,Default,1-s136,0,0,0,,{\an2\fnResource Han Rounded CN Heavy\fs105\b0\fscx100.00\fscy100\fsp0\bord5\shad0\1c&HFFFFFF&\3c&H000000&\frz0\pos(960,958)}干杯——
+Dialogue: 0,0:04:48.22,0:04:50.12,Default,1-s137,0,0,0,,{\an2\fnResource Han Rounded CN Heavy\fs105\b0\fscx100.00\fscy100\fsp0\bord5\shad0\1c&HFFFFFF&\3c&H000000&\frz0\pos(960,958)}嗯——
+Dialogue: 0,0:04:50.12,0:04:51.52,Default,1-s139,0,0,0,,{\an2\fnMomijigariSpeedSC\fs229\b0\fscx102.00\fscy100\fsp2\bord7\shad0\1c&HFFFFFF&\3c&H000000&\frz0\pos(960,826)}真舒坦
+Dialogue: 0,0:04:51.52,0:04:53.29,Default,1-s140,0,0,0,,{\an2\fnResource Han Rounded CN Heavy\fs105\b0\fscx100.00\fscy100\fsp0\bord5\shad0\1c&HFFFFFF&\3c&H000000&\frz0\pos(960,958)}那就来点下酒菜吧
+Dialogue: 0,0:04:53.29,0:04:54.32,Default,1-s141,0,0,0,,{\an2\fnResource Han Rounded CN Heavy\fs136\b0\fscx100.00\fscy100\fsp0\bord6\shad0\1c&HFFFFFF&\3c&H000000&\frz0\pos(960,915)}红叶
+Dialogue: -1,0:04:54.32,0:04:55.99,Default,1-s142,0,0,0,,{\an2\fnSource Han Serif SC Heavy\fs206\b0\fscx100.00\fscy100\fsp0\bord18\shad0\1c&H000000&\3c&H000000&\frz0\pos(960,814)\blur21\alpha&H04&}锵——
+Dialogue: 0,0:04:54.32,0:04:55.99,Default,1-s142,0,0,0,,{\an2\fnSource Han Serif SC Heavy\fs206\b0\fscx100.00\fscy100\fsp0\bord7\shad0\1c&HFFFFFF&\3c&H000000&\frz0\pos(960,812)\blur0}锵——
+Dialogue: 0,0:04:55.99,0:04:56.59,Default,1-s143,0,0,0,,{\an2\fnResource Han Rounded CN Heavy\fs105\b0\fscx100.00\fscy100\fsp0\bord5\shad0\1c&HFFFFFF&\3c&H000000&\frz0\pos(960,958)}这不
+Dialogue: -1,0:04:56.59,0:04:59.46,Default,1-s144,0,0,0,,{\an2\fnSource Han Serif SC Heavy\fs136\b0\fscx100.00\fscy100\fsp0\bord13\shad0\1c&H000000&\3c&H000000&\frz0\pos(960,898)\fad(0,567)\blur16\alpha&H04&}就是另一种红叶（鸡爪）嘛
+Dialogue: 0,0:04:56.59,0:04:59.46,Default,1-s144,0,0,0,,{\an2\fnSource Han Serif SC Heavy\fs136\b0\fscx100.00\fscy100\fsp0\bord5\shad0\1c&HFFFFFF&\3c&H000000&\frz0\pos(960,896)\fad(0,567)\blur0}就是另一种红叶（鸡爪）嘛
+Dialogue: 0,0:05:00.23,0:05:01.66,Default,1-s145,0,0,0,,{\an2\fnResource Han Rounded CN Heavy\fs78\b0\fscx100.00\fscy100\fsp0\bord5\shad0\1c&HFFFFFF&\3c&H000000&\frz0\pos(960,966)}我开动了
+Dialogue: 0,0:05:04.00,0:05:05.83,Default,1-s146,0,0,0,,{\an2\fnResource Han Rounded CN Heavy\fs105\b0\fscx100.00\fscy100\fsp0\bord5\shad0\1c&HFFFFFF&\3c&H000000&\frz0\pos(960,958)}嗯——
+Dialogue: -1,0:05:05.83,0:05:06.70,Default,1-s147,0,0,0,,{\an2\fnSource Han Serif SC Heavy\fs242\b0\fscx100.00\fscy100\fsp0\bord24\shad0\1c&H000000&\3c&H000000&\frz0\pos(960,769)\blur25\alpha&H04&}好硬
+Dialogue: 0,0:05:05.83,0:05:06.70,Default,1-s147,0,0,0,,{\an2\fnSource Han Serif SC Heavy\fs242\b0\fscx100.00\fscy100\fsp0\bord9\shad0\1c&HFFFFFF&\3c&H000000&\frz0\pos(960,767)\blur0}好硬
+Dialogue: 0,0:05:06.70,0:05:07.74,Default,1-s148,0,0,0,,{\an2\fnResource Han Rounded CN Heavy\fs105\b0\fscx100.00\fscy100\fsp0\bord5\shad0\1c&HFFFFFF&\3c&H000000&\frz0\pos(960,958)}店里的大叔说
+Dialogue: -1,0:05:07.74,0:05:10.11,Default,1-s148b,0,0,0,,{\an2\fnYozai\fs104\b0\fscx100.00\fscy100\fsp2\bord6\shad0\1c&HFFFFFF&\3c&H000000&\frz0\pos(960,950)\blur0}「这个软软弹弹的 好吃哟～」
+Dialogue: 0,0:05:07.74,0:05:10.11,Default,1-s148b,0,0,0,,{\an2\fnYozai\fs104\b0\fscx100.00\fscy100\fsp2\bord0.55\shad0\1c&HFFFFFF&\3c&HFFFFFF&\frz0\pos(960,950)}「这个软软弹弹的 好吃哟～」
+Dialogue: -1,0:05:10.11,0:05:12.41,Default,1-s149,0,0,0,,{\an2\fnYozai\fs104\b0\fscx100.00\fscy100\fsp2\bord6\shad0\1c&HFFFFFF&\3c&H000000&\frz0\pos(960,950)\blur0}再配点酒 保准一口接一口
+Dialogue: 0,0:05:10.11,0:05:12.41,Default,1-s149,0,0,0,,{\an2\fnYozai\fs104\b0\fscx100.00\fscy100\fsp2\bord0.55\shad0\1c&HFFFFFF&\3c&HFFFFFF&\frz0\pos(960,950)}再配点酒 保准一口接一口
+Dialogue: 0,0:05:12.41,0:05:13.24,Default,1-s150,0,0,0,,{\an2\fnResource Han Rounded CN Heavy\fs105\b0\fscx100.00\fscy100\fsp0\bord5\shad0\1c&HFFFFFF&\3c&H000000&\frz0\pos(960,958)}话是这么说
+Dialogue: 0,0:05:13.24,0:05:15.94,Default,1-s151,0,0,0,,{\an2\fnResource Han Rounded CN Heavy\fs105\b0\fscx100.00\fscy100\fsp0\bord5\shad0\1c&HFFFFFF&\3c&H000000&\frz0\pos(960,958)}该不会骨头不用吃吧
+Dialogue: 0,0:05:15.94,0:05:17.91,Default,1-s152,0,0,0,,{\an2\fnResource Han Rounded CN Heavy\fs105\b0\fscx100.00\fscy100\fsp0\bord5\shad0\1c&HFFFFFF&\3c&H000000&\frz0\pos(960,958)}剩下的我就打包回去吃了
+Dialogue: 0,0:05:17.91,0:05:20.35,Default,1-s153,0,0,0,,{\an2\fnResource Han Rounded CN Heavy\fs105\b0\fscx100.00\fscy100\fsp0\bord5\shad0\1c&HFFFFFF&\3c&H000000&\frz0\pos(960,958)}毕竟还有件事非做不可
+Dialogue: 0,0:05:20.35,0:05:21.98,Default,1-s154,0,0,0,,{\an2\fnResource Han Rounded CN Heavy\fs105\b0\fscx100.00\fscy100\fsp0\bord5\shad0\1c&HFFFFFF&\3c&H000000&\frz0\pos(960,958)}走吧 咱们下山
+Dialogue: 0,0:05:21.98,0:05:24.09,Default,1-s154b,0,0,0,,{\an2\fnResource Han Rounded CN Heavy\fs105\b0\fscx100.00\fscy100\fsp0\bord5\shad0\1c&HFFFFFF&\3c&H000000&\frz0\pos(960,958)}顺带一提 我下山走的是1号线
+Dialogue: -1,0:05:24.09,0:05:27.19,Default,1-s155,0,0,0,,{\an2\fnSource Han Serif SC Heavy\fs151\b0\fscx89.66\fscy100\fsp0\bord15\shad0\1c&H000000&\3c&H000000&\frz0\pos(960,871)\blur18\alpha&H04&}怎么看都是1号线的红叶更多
+Dialogue: 0,0:05:24.09,0:05:27.19,Default,1-s155,0,0,0,,{\an2\fnSource Han Serif SC Heavy\fs151\b0\fscx89.66\fscy100\fsp0\bord6\shad0\1c&HFFFFFF&\3c&H000000&\frz0\pos(960,869)\blur0}怎么看都是1号线的红叶更多
+Dialogue: 0,0:05:27.19,0:05:28.92,Default,1-s156,0,0,0,,{\an2\fnResource Han Rounded CN Heavy\fs105\b0\fscx100.00\fscy100\fsp0\bord5\shad0\1c&HFFFFFF&\3c&H000000&\frz0\pos(960,958)}各位要是也想来猎红叶
+Dialogue: 0,0:05:28.92,0:05:30.86,Default,1-s156b,0,0,0,,{\an2\fnResource Han Rounded CN Heavy\fs105\b0\fscx100.00\fscy100\fsp0\bord5\shad0\1c&HFFFFFF&\3c&H000000&\frz0\pos(960,958)}推荐走1号线
+Dialogue: 0,0:05:30.86,0:05:32.03,Default,1-s157,0,0,0,,{\an2\fnResource Han Rounded CN Heavy\fs105\b0\fscx100.00\fscy100\fsp0\bord5\shad0\1c&HFFFFFF&\3c&H000000&\frz0\pos(960,958)}还有自动售货机
+Dialogue: -1,0:05:32.03,0:05:34.10,Default,1-s158,0,0,0,,{\an2\fnSource Han Serif SC Heavy\fs175\b0\fscx100.00\fscy100\fsp0\bord16\shad0\1c&H000000&\3c&H000000&\frz0\pos(960,846)\blur19\alpha&H04&}半山腰的水190日元
+Dialogue: 0,0:05:32.03,0:05:34.10,Default,1-s158,0,0,0,,{\an2\fnSource Han Serif SC Heavy\fs175\b0\fscx100.00\fscy100\fsp0\bord6\shad0\1c&HFFFFFF&\3c&H000000&\frz0\pos(960,844)\blur0}半山腰的水190日元
+Dialogue: 0,0:05:34.10,0:05:36.30,Default,1-s158b,0,0,0,,{\an2\fnMomijigariRippleSC\fs124\b0\fscx107.00\fscy100\fsp0\bord5.7\shad0\1c&HFFFFFF&\3c&H000000&\frz0\pos(960,919)}海拔有多高 价格就有多高
+Dialogue: 0,0:05:41.34,0:05:42.64,Default,1-s159,0,0,0,,{\an2\fnResource Han Rounded CN Heavy\fs105\b0\fscx100.00\fscy100\fsp0\bord5\shad0\1c&HFFFFFF&\3c&H000000&\frz0\pos(960,958)}我回来啦——
+Dialogue: 0,0:05:42.64,0:05:43.97,Default,1-s160,0,0,0,,{\an2\fnResource Han Rounded CN Heavy\fs105\b0\fscx100.00\fscy100\fsp0\bord5\shad0\1c&HFFFFFF&\3c&H000000&\frz0\pos(960,958)}好 事不宜迟
+Dialogue: -1,0:05:43.97,0:05:45.64,Default,1-s160b,0,0,0,,{\an2\fnSource Han Serif SC Heavy\fs210\b0\fscx100.00\fscy100\fsp0\bord19\shad0\1c&H000000&\3c&H000000&\frz0\pos(960,796)\blur21\alpha&H04&}这就下厨吧
+Dialogue: 0,0:05:43.97,0:05:45.64,Default,1-s160b,0,0,0,,{\an2\fnSource Han Serif SC Heavy\fs210\b0\fscx100.00\fscy100\fsp0\bord8\shad0\1c&HFFFFFF&\3c&H000000&\frz0\pos(960,794)\blur0}这就下厨吧
+Dialogue: 0,0:05:45.64,0:05:47.41,Default,1-s161,0,0,0,,{\an2\fnResource Han Rounded CN Heavy\fs105\b0\fscx100.00\fscy100\fsp0\bord5\shad0\1c&HFFFFFF&\3c&H000000&\frz0\pos(960,958)}我可喜欢吃了～
+Dialogue: -1,0:05:47.41,0:05:48.18,Default,1-s162,0,0,0,,{\an2\fnSource Han Serif SC Heavy\fs245\b0\fscx100.00\fscy100\fsp0\bord23\shad0\1c&H000000&\3c&H000000&\frz0\pos(960,767)\blur24\alpha&H04&}野味
+Dialogue: 0,0:05:47.41,0:05:48.18,Default,1-s162,0,0,0,,{\an2\fnSource Han Serif SC Heavy\fs245\b0\fscx100.00\fscy100\fsp0\bord9\shad0\1c&HFFFFFF&\3c&H000000&\frz0\pos(960,765)\blur0}野味
+Dialogue: 0,0:05:48.18,0:05:49.78,Default,1-s163,0,0,0,,{\an2\fnResource Han Rounded CN Heavy\fs105\b0\fscx100.00\fscy100\fsp0\bord5\shad0\1c&HFFFFFF&\3c&H000000&\frz0\pos(960,958)}有点腥膻 味道挺特别
+Dialogue: 0,0:05:49.78,0:05:52.85,Default,1-s164,0,0,0,,{\an2\fnResource Han Rounded CN Heavy\fs105\b0\fscx100.00\fscy100\fsp0\bord5\shad0\1c&HFFFFFF&\3c&H000000&\frz0\pos(960,958)}大口啃着兽肉 就能感受到生命
+Dialogue: 0,0:05:52.85,0:05:54.62,Default,1-s165,0,0,0,,{\an2\fnResource Han Rounded CN Heavy\fs105\b0\fscx100.00\fscy100\fsp0\bord5\shad0\1c&HFFFFFF&\3c&H000000&\frz0\pos(960,958)}抓来的红叶才放了一夜
+Dialogue: 0,0:05:54.62,0:05:57.19,Default,1-s166,0,0,0,,{\an2\fnResource Han Rounded CN Heavy\fs105\b0\fscx100.00\fscy100\fsp0\bord5\shad0\1c&HFFFFFF&\3c&H000000&\frz0\pos(960,958)}就从鲜血的颜色变成了淤血的颜色
+Dialogue: 0,0:05:57.19,0:05:59.05,Default,1-s166b,0,0,0,,{\an2\fnMomijigariSpeedSC\fs163\b0\fscx96.00\fscy100\fsp1\bord5.7\shad0\1c&HFFFFFF&\3c&H000000&\frz0\pos(960,872)}果然 鲜度就是生命
+Dialogue: 0,0:05:59.05,0:06:00.59,Default,1-s167,0,0,0,,{\an2\fnResource Han Rounded CN Heavy\fs105\b0\fscx100.00\fscy100\fsp0\bord5\shad0\1c&HFFFFFF&\3c&H000000&\frz0\pos(960,958)}看来是这么回事啊
+Dialogue: 0,0:06:00.59,0:06:02.09,Default,1-s168,0,0,0,,{\an2\fnResource Han Rounded CN Heavy\fs105\b0\fscx100.00\fscy100\fsp0\bord5\shad0\1c&HFFFFFF&\3c&H000000&\frz0\pos(960,958)}野生红叶跟养殖的不一样
+Dialogue: 0,0:06:02.09,0:06:04.06,Default,1-s168b,0,0,0,,{\an2\fnResource Han Rounded CN Heavy\fs105\b0\fscx100.00\fscy100\fsp0\bord5\shad0\1c&HFFFFFF&\3c&H000000&\frz0\pos(960,958)}在野外求生 难免弄得一身脏
+Dialogue: 0,0:06:04.06,0:06:04.93,Default,1-s169,0,0,0,,{\an2\fnResource Han Rounded CN Heavy\fs105\b0\fscx100.00\fscy100\fsp0\bord5\shad0\1c&HFFFFFF&\3c&H000000&\frz0\pos(960,958)}仔细洗干净
+Dialogue: 0,0:06:05.73,0:06:07.73,Default,1-s170,0,0,0,,{\an2\fnResource Han Rounded CN Heavy\fs105\b0\fscx100.00\fscy100\fsp0\bord5\shad0\1c&HFFFFFF&\3c&H000000&\frz0\pos(960,958)}污渍是顽强求生的勋章
+Dialogue: 0,0:06:07.73,0:06:09.20,Default,1-s171,0,0,0,,{\an2\fnResource Han Rounded CN Heavy\fs105\b0\fscx100.00\fscy100\fsp0\bord5\shad0\1c&HFFFFFF&\3c&H000000&\frz0\pos(960,958)}真叫人感慨啊
+Dialogue: 0,0:06:09.20,0:06:10.03,Default,1-s172,0,0,0,,{\an2\fnResource Han Rounded CN Heavy\fs105\b0\fscx100.00\fscy100\fsp0\bord5\shad0\1c&HFFFFFF&\3c&H000000&\frz0\pos(960,958)}煮着煮着
+Dialogue: -1,0:06:10.03,0:06:11.37,Default,1-s172b,0,0,0,,{\an2\fnSource Han Serif SC Heavy\fs150\b0\fscx100.00\fscy100\fsp0\bord16\shad0\1c&H000000&\3c&H000000&\frz0\pos(960,872)\blur18\alpha&H04&}怎么还一个劲儿地掉色
+Dialogue: 0,0:06:10.03,0:06:11.37,Default,1-s172b,0,0,0,,{\an2\fnSource Han Serif SC Heavy\fs150\b0\fscx100.00\fscy100\fsp0\bord6\shad0\1c&HFFFFFF&\3c&H000000&\frz0\pos(960,870)\blur0}怎么还一个劲儿地掉色
+Dialogue: -1,0:06:11.37,0:06:12.90,Default,1-s172c,0,0,0,,{\an2\fnSource Han Serif SC Heavy\fs185\b0\fscx100.00\fscy100\fsp0\bord18\shad0\1c&H000000&\3c&H000000&\frz0\pos(960,833)\blur20\alpha&H04&}水都开始上色了
+Dialogue: 0,0:06:11.37,0:06:12.90,Default,1-s172c,0,0,0,,{\an2\fnSource Han Serif SC Heavy\fs185\b0\fscx100.00\fscy100\fsp0\bord7\shad0\1c&HFFFFFF&\3c&H000000&\frz0\pos(960,831)\blur0}水都开始上色了
+Dialogue: 0,0:06:12.90,0:06:14.47,Default,1-s173,0,0,0,,{\an2\fnResource Han Rounded CN Heavy\fs105\b0\fscx100.00\fscy100\fsp0\bord5\shad0\1c&HFFFFFF&\3c&H000000&\frz0\pos(960,958)}还是赶紧捞出来吧
+Dialogue: -1,0:06:14.47,0:06:16.57,Default,1-s174,0,0,0,,{\an2\fnSource Han Serif SC Heavy\fs167\b0\fscx100.00\fscy100\fsp0\bord16\shad0\1c&H000000&\3c&H000000&\frz0\pos(960,854)\blur18\alpha&H04&}就相信高温能杀菌吧
+Dialogue: 0,0:06:14.47,0:06:16.57,Default,1-s174,0,0,0,,{\an2\fnSource Han Serif SC Heavy\fs167\b0\fscx100.00\fscy100\fsp0\bord6\shad0\1c&HFFFFFF&\3c&H000000&\frz0\pos(960,852)\blur0}就相信高温能杀菌吧
+Dialogue: 1,0:06:14.47,0:06:16.57,Default,warning,0,0,0,,{\an2\fnSource Han Serif SC Heavy\fs101\b0\fscx100.00\fscy100\fsp0\bord8\shad0\1c&HFFFFFF&\3c&H000000&\frz0\pos(960,489)}※请勿模仿
+Dialogue: 0,0:06:16.57,0:06:18.54,Default,1-s174b,0,0,0,,{\an2\fnResource Han Rounded CN Heavy\fs105\b0\fscx100.00\fscy100\fsp0\bord5\shad0\1c&HFFFFFF&\3c&H000000&\frz0\pos(960,958)}把水分仔细擦干
+Dialogue: 0,0:06:18.54,0:06:19.04,Default,1-s175,0,0,0,,{\an2\fnResource Han Rounded CN Heavy\fs105\b0\fscx100.00\fscy100\fsp0\bord5\shad0\1c&HFFFFFF&\3c&H000000&\frz0\pos(960,958)}接着
+Dialogue: 0,0:06:19.04,0:06:20.61,Default,1-s175b,0,0,0,,{\an2\fnResource Han Rounded CN Heavy\fs105\b0\fscx100.00\fscy100\fsp0\bord5\shad0\1c&HFFFFFF&\3c&H000000&\frz0\pos(960,958)}裹上调好的天妇罗面糊
+Dialogue: 0,0:06:20.61,0:06:22.11,Default,1-s176,0,0,0,,{\an2\fnMa Shan Zheng\fs267\b1\fscx88.00\fscy100\fsp0\bord11\shad0\1c&HFFFFFF&\3c&H000000&\frz0\pos(960,745)}下油锅
+Dialogue: 0,0:06:22.11,0:06:24.18,Default,1-s177,0,0,0,,{\an2\fnResource Han Rounded CN Heavy\fs105\b0\fscx100.00\fscy100\fsp0\bord5\shad0\1c&HFFFFFF&\3c&H000000&\frz0\pos(960,958)}一路顺风——
+Dialogue: 0,0:06:24.18,0:06:25.25,Default,1-s179,0,0,0,,{\an2\fnResource Han Rounded CN Heavy\fs105\b0\fscx100.00\fscy100\fsp0\bord5\shad0\1c&HFFFFFF&\3c&H000000&\frz0\pos(960,958)}哦哦～
+Dialogue: 0,0:06:25.25,0:06:26.75,Default,1-s180,0,0,0,,{\an2\fnResource Han Rounded CN Heavy\fs140\b0\fscx100.00\fscy100\fsp0\bord6\shad0\1c&HFFFFFF&\3c&H000000&\frz0\pos(960,905)}真好听♪
+Dialogue: 0,0:06:26.75,0:06:27.32,Default,1-s181,0,0,0,,{\an2\fnResource Han Rounded CN Heavy\fs105\b0\fscx100.00\fscy100\fsp0\bord5\shad0\1c&HFFFFFF&\3c&H000000&\frz0\pos(960,958)}咦…
+Dialogue: -1,0:06:27.32,0:06:29.15,Default,1-s182,0,0,0,,{\an2\fnSource Han Serif SC Heavy\fs190\b0\fscx100.00\fscy100\fsp0\bord19\shad0\1c&H000000&\3c&H000000&\frz0\pos(960,824)\blur21\alpha&H04&}狂欢时间结束了？
+Dialogue: 0,0:06:27.32,0:06:29.15,Default,1-s182,0,0,0,,{\an2\fnSource Han Serif SC Heavy\fs190\b0\fscx100.00\fscy100\fsp0\bord7\shad0\1c&HFFFFFF&\3c&H000000&\frz0\pos(960,822)\blur0}狂欢时间结束了？
+Dialogue: 0,0:06:29.15,0:06:32.12,Default,1-s183,0,0,0,,{\an2\fnResource Han Rounded CN Heavy\fs105\b0\fscx100.00\fscy100\fsp0\bord5\shad0\1c&HFFFFFF&\3c&H000000&\frz0\pos(960,958)}也不知道得炸到什么时候
+Dialogue: 0,0:06:32.12,0:06:33.92,Default,1-s184,0,0,0,,{\an2\fnResource Han Rounded CN Heavy\fs105\b0\fscx100.00\fscy100\fsp0\bord5\shad0\1c&HFFFFFF&\3c&H000000&\frz0\pos(960,958)}总之先捞起来看看
+Dialogue: 0,0:06:33.92,0:06:35.96,Default,1-s185,0,0,0,,{\an2\fnResource Han Rounded CN Heavy\fs105\b0\fscx100.00\fscy100\fsp0\bord5\shad0\1c&HFFFFFF&\3c&H000000&\frz0\pos(960,958)}看着像是炸好了
+Dialogue: 0,0:06:35.96,0:06:36.69,Default,1-s186,0,0,0,,{\an2\fnSource Han Serif SC Heavy\fs230\b0\fscx100.00\fscy100\fsp0\bord9\shad0\1c&HFFFFFF&\3c&H000000&\frz0\pos(960,783)}大概吧！
+Dialogue: 0,0:06:36.69,0:06:38.43,Default,1-s187,0,0,0,,{\an2\fnResource Han Rounded CN Heavy\fs105\b0\fscx100.00\fscy100\fsp0\bord5\shad0\1c&HFFFFFF&\3c&H000000&\frz0\pos(960,958)}我也嗨起来了
+Dialogue: 0,0:06:38.43,0:06:40.33,Default,1-s188,0,0,0,,{\an2\fnResource Han Rounded CN Heavy\fs115\b0\fscx100.00\fscy100\fsp0\bord6\shad0\1c&HFFFFFF&\3c&H000000&\frz0\pos(960,941)}接着炸起来↑
+Dialogue: 0,0:06:40.33,0:06:42.10,Default,1-s189,0,0,0,,{\an2\fnLXGW WenKai\fs112\b0\fscx100.00\fscy100\fsp0\bord5\shad0\1c&HFFFFFF&\3c&H000000&\frz0\pos(960,932)}锅里的面渣是挺扎眼的
+Dialogue: -1,0:06:42.10,0:06:44.63,Default,1-s190,0,0,0,,{\an2\fnSource Han Serif SC Heavy\fs124\b0\fscx100.00\fscy100\fsp0\bord12\shad0\1c&H000000&\3c&H000000&\frz0\pos(960,755)\blur14\alpha&H04&}可してはる小店连把漏勺都没有
+Dialogue: 0,0:06:42.10,0:06:44.63,Default,1-s190,0,0,0,,{\an2\fnSource Han Serif SC Heavy\fs124\b0\fscx100.00\fscy100\fsp0\bord5\shad0\1c&HFFFFFF&\3c&H000000&\frz0\pos(960,753)\blur0}可してはる小店连把漏勺都没有
+Dialogue: 0,0:06:44.63,0:06:45.90,Default,1-s190b,0,0,0,,{\an2\fnMaoKenWangFengYaSong\fs130\b0\fscx100.00\fscy100\fsp0\bord6\shad0\1c&HFFFFFF&\3c&H000000&\frz0\pos(960,903)}不管了 继续炸
+Dialogue: 0,0:06:45.90,0:06:47.70,Default,1-s191,0,0,0,,{\an2\fnResource Han Rounded CN Heavy\fs105\b0\fscx100.00\fscy100\fsp0\bord5\shad0\1c&HFFFFFF&\3c&H000000&\frz0\pos(960,958)}顺手把这个也炸了吧
+Dialogue: -1,0:06:47.70,0:06:48.97,Default,1-s192,0,0,0,,{\an2\fnSource Han Serif SC Heavy\fs210\b0\fscx100.00\fscy100\fsp0\bord19\shad0\1c&H000000&\3c&H000000&\frz0\pos(960,803)\blur21\alpha&H04&}红叶馒头
+Dialogue: 0,0:06:47.70,0:06:48.97,Default,1-s192,0,0,0,,{\an2\fnSource Han Serif SC Heavy\fs210\b0\fscx100.00\fscy100\fsp0\bord8\shad0\1c&HFFFFFF&\3c&H000000&\frz0\pos(960,801)\blur0}红叶馒头
+Dialogue: 0,0:06:48.97,0:06:51.01,Default,1-s194,0,0,0,,{\an2\fnResource Han Rounded CN Heavy\fs105\b0\fscx100.00\fscy100\fsp0\bord5\shad0\1c&HFFFFFF&\3c&H000000&\frz0\pos(960,958)}再顺手炸一个吧
+Dialogue: -1,0:06:51.01,0:06:52.27,Default,1-s194b,0,0,0,,{\an2\fnSource Han Serif SC Heavy\fs210\b0\fscx100.00\fscy100\fsp0\bord19\shad0\1c&H000000&\3c&H000000&\frz0\pos(960,803)\blur21\alpha&H04&}红叶仙贝
+Dialogue: 0,0:06:51.01,0:06:52.27,Default,1-s194b,0,0,0,,{\an2\fnSource Han Serif SC Heavy\fs210\b0\fscx100.00\fscy100\fsp0\bord8\shad0\1c&HFFFFFF&\3c&H000000&\frz0\pos(960,801)\blur0}红叶仙贝
+Dialogue: 0,0:06:52.27,0:06:54.48,Default,1-s195,0,0,0,,{\an2\fnResource Han Rounded CN Heavy\fs105\b0\fscx100.00\fscy100\fsp0\bord5\shad0\1c&HFFFFFF&\3c&H000000&\frz0\pos(960,958)}再来一片 顺手也炸了吧
+Dialogue: -1,0:06:54.48,0:06:55.61,Default,1-s195b,0,0,0,,{\an2\fnSource Han Serif SC Heavy\fs210\b0\fscx100.00\fscy100\fsp0\bord19\shad0\1c&H000000&\3c&H000000&\frz0\pos(960,803)\blur21\alpha&H04&}银杏叶
+Dialogue: 0,0:06:54.48,0:06:55.61,Default,1-s195b,0,0,0,,{\an2\fnSource Han Serif SC Heavy\fs210\b0\fscx100.00\fscy100\fsp0\bord8\shad0\1c&HFFFFFF&\3c&H000000&\frz0\pos(960,801)\blur0}银杏叶
+Dialogue: 0,0:06:55.61,0:06:57.25,Default,1-s196,0,0,0,,{\an2\fnResource Han Rounded CN Heavy\fs105\b0\fscx100.00\fscy100\fsp0\bord5\shad0\1c&HFFFFFF&\3c&H000000&\frz0\pos(960,958)}噼里啪啦接着炸
+Dialogue: -1,0:06:57.25,0:07:01.08,Default,1-s197,0,0,0,,{\an2\fnSource Han Serif SC Heavy\fs130\b0\fscx96.70\fscy100\fsp0\bord14\shad0\1c&H000000&\3c&H000000&\frz0\pos(960,902)\blur15\alpha&H04&}都说什么东西下油锅一炸就好吃
+Dialogue: 0,0:06:57.25,0:07:01.08,Default,1-s197,0,0,0,,{\an2\fnSource Han Serif SC Heavy\fs130\b0\fscx96.70\fscy100\fsp0\bord5\shad0\1c&HFFFFFF&\3c&H000000&\frz0\pos(960,900)\blur0}都说什么东西下油锅一炸就好吃
+Dialogue: 0,0:07:01.08,0:07:01.78,Default,1-s198,0,0,0,,{\an2\fnResource Han Rounded CN Heavy\fs105\b0\fscx100.00\fscy100\fsp0\bord5\shad0\1c&HFFFFFF&\3c&H000000&\frz0\pos(960,958)}好嘞
+Dialogue: 0,0:07:01.78,0:07:04.02,Default,1-s199,0,0,0,,{\an2\fnMaoKenWangFengYaSong\fs158\b0\fscx100.00\fscy100\fsp0\bord6\shad0\1c&HFFFFFF&\3c&H000000&\frz0\pos(960,872)}沥干油就大功告成啦——
+Dialogue: 0,0:07:04.02,0:07:05.42,Default,1-s200,0,0,0,,{\an2\fnResource Han Rounded CN Heavy\fs105\b0\fscx100.00\fscy100\fsp0\bord5\shad0\1c&HFFFFFF&\3c&H000000&\frz0\pos(960,958)}锵锵——
+Dialogue: 0,0:07:05.42,0:07:07.02,Default,1-s201,0,0,0,,{\an2\fnMaoKenWangFengYaSong\fs162\b0\fscx100.00\fscy100\fsp0\bord8\shad0\1c&HFFFFFF&\3c&H000000&\frz0\pos(960,869)}红叶拼盘
+Dialogue: 0,0:07:07.02,0:07:08.86,Default,1-s203,0,0,0,,{\an2\fnResource Han Rounded CN Heavy\fs105\b0\fscx100.00\fscy100\fsp0\bord5\shad0\1c&HFFFFFF&\3c&H000000&\frz0\pos(960,958)}颇有几分侘寂之美
+Dialogue: 0,0:07:08.86,0:07:10.99,Default,1-s205,0,0,0,,{\an2\fnResource Han Rounded CN Heavy\fs105\b0\fscx100.00\fscy100\fsp0\bord5\shad0\1c&HFFFFFF&\3c&H000000&\frz0\pos(960,958)}好 咱们再多花点心思
+Dialogue: 0,0:07:10.99,0:07:12.83,Default,1-s206,0,0,0,,{\an2\fnResource Han Rounded CN Heavy\fs105\b0\fscx100.00\fscy100\fsp0\bord5\shad0\1c&HFFFFFF&\3c&H000000&\frz0\pos(960,958)}巴掌大的研钵和研杵
+Dialogue: 0,0:07:12.83,0:07:14.46,Default,1-s206b,0,0,0,,{\an2\fnResource Han Rounded CN Heavy\fs105\b0\fscx100.00\fscy100\fsp0\bord5\shad0\1c&HFFFFFF&\3c&H000000&\frz0\pos(960,958)}真可爱呀～
+Dialogue: 0,0:07:14.46,0:07:16.00,Default,1-s207,0,0,0,,{\an2\fnResource Han Rounded CN Heavy\fs105\b0\fscx100.00\fscy100\fsp0\bord5\shad0\1c&HFFFFFF&\3c&H000000&\frz0\pos(960,958)}往里放点红叶
+Dialogue: 0,0:07:16.00,0:07:16.90,Default,1-s207b,0,0,0,,{\an2\fnResource Han Rounded CN Heavy\fs105\b0\fscx100.00\fscy100\fsp0\bord5\shad0\1c&HFFFFFF&\3c&H000000&\frz0\pos(960,958)}然后这样
+Dialogue: 0,0:07:16.90,0:07:17.57,Default,1-s208,0,0,0,,{\an2\fnResource Han Rounded CN Heavy\fs105\b0\fscx100.00\fscy100\fsp0\bord5\shad0\1c&HFFFFFF&\3c&H000000&\frz0\pos(960,958)}好
+Dialogue: -1,0:07:17.57,0:07:18.67,Default,1-s209,0,0,0,,{\an2\fnSource Han Serif SC Heavy\fs210\b0\fscx100.00\fscy100\fsp0\bord19\shad0\1c&H000000&\3c&H000000&\frz0\pos(960,803)\blur21\alpha&H04&}大功告成
+Dialogue: 0,0:07:17.57,0:07:18.67,Default,1-s209,0,0,0,,{\an2\fnSource Han Serif SC Heavy\fs210\b0\fscx100.00\fscy100\fsp0\bord8\shad0\1c&HFFFFFF&\3c&H000000&\frz0\pos(960,801)\blur0}大功告成
+Dialogue: 0,0:07:18.67,0:07:20.50,Default,1-s210,0,0,0,,{\an2\fnResource Han Rounded CN Heavy\fs105\b0\fscx100.00\fscy100\fsp0\bord5\shad0\1c&HFFFFFF&\3c&H000000&\frz0\pos(960,958)}说到红叶料理 怎么能少了它
+Dialogue: -1,0:07:20.50,0:07:22.07,Default,1-s210b,0,0,0,,{\an2\fnMa Shan Zheng\fs260\b1\fscx100.00\fscy100\fsp0\bord20\shad0\1c&H000000&\3c&H000000&\frz0\pos(960,770)\blur22\alpha&H04&}红叶泥
+Dialogue: 0,0:07:20.50,0:07:22.07,Default,1-s210b,0,0,0,,{\an2\fnMa Shan Zheng\fs260\b1\fscx100.00\fscy100\fsp0\bord9\shad0\1c&HFFFFFF&\3c&H000000&\frz0\pos(960,768)\blur0}红叶泥
+Dialogue: 0,0:07:22.07,0:07:23.57,Default,1-s211,0,0,0,,{\an2\fnResource Han Rounded CN Heavy\fs105\b0\fscx100.00\fscy100\fsp0\bord5\shad0\1c&HFFFFFF&\3c&H000000&\frz0\pos(960,958)}嗯 这更像是
+Dialogue: 0,0:07:24.21,0:07:25.71,Default,1-s212,0,0,0,,{\an2\fnResource Han Rounded CN Heavy\fs105\b0\fscx100.00\fscy100\fsp0\bord5\shad0\1c&HFFFFFF&\3c&H000000&\frz0\pos(960,958)}这么形容比较贴切吧
+Dialogue: 0,0:07:25.71,0:07:28.54,Default,1-s213,0,0,0,,{\an2\fnResource Han Rounded CN Heavy\fs105\b0\fscx100.00\fscy100\fsp0\bord5\shad0\1c&HFFFFFF&\3c&H000000&\frz0\pos(960,958)}那就蘸点面汁 我开动
+Dialogue: -1,0:07:28.54,0:07:29.48,Default,1-s214,0,0,0,,{\an2\fnSource Han Serif SC Heavy\fs190\b0\fscx100.00\fscy100\fsp0\bord19\shad0\1c&H000000&\3c&H000000&\frz0\pos(960,823)\blur21\alpha&H04&}啊…
+Dialogue: 0,0:07:28.54,0:07:29.48,Default,1-s214,0,0,0,,{\an2\fnSource Han Serif SC Heavy\fs190\b0\fscx100.00\fscy100\fsp0\bord7\shad0\1c&HFFFFFF&\3c&H000000&\frz0\pos(960,821)\blur0}啊…
+Dialogue: 0,0:07:29.48,0:07:32.88,Default,1-s215,0,0,0,,{\an2\fnSource Han Serif SC Heavy\fs113\b0\fscx100.00\fscy100\fsp0\bord5\shad0\1c&HFFFFFF&\3c&H000000&\frz0\pos(960,840)}这下暴露了 我底下垫的是画纸
+Dialogue: 0,0:07:32.88,0:07:33.98,Default,1-s216,0,0,0,,{\an2\fnMaoKenWangFengYaSong\fs148\b0\fscx100.00\fscy100\fsp0\bord5\shad0\1c&HFFFFFF&\3c&H000000&\frz0\pos(960,884)}好了 重新来过
+Dialogue: -1,0:07:33.98,0:07:35.92,Default,1-s216b,0,0,0,,{\an2\fnResource Han Rounded CN Heavy\fs111\b0\fscx106.00\fscy100\fsp1\bord6.65\shad0\1c&HFFFFFF&\3c&H000000&\frz0\pos(960,914)\blur0}{\fnResource Han Rounded CN Heavy\b0}咱们边介绍这帮{\fnMomijigariBrushSC\b0\fs120}奇葩队员
+Dialogue: 0,0:07:33.98,0:07:35.92,Default,1-s216b,0,0,0,,{\an2\fnResource Han Rounded CN Heavy\fs111\b0\fscx106.00\fscy100\fsp1\bord0.65\shad0\1c&HFFFFFF&\3c&HFFFFFF&\frz0\pos(960,914)}{\fnResource Han Rounded CN Heavy\b0}咱们边介绍这帮{\fnMomijigariBrushSC\b0\fs120}奇葩队员
+Dialogue: 0,0:07:35.92,0:07:37.82,Default,1-s217,0,0,0,,{\an2\fnResource Han Rounded CN Heavy\fs105\b0\fscx100.00\fscy100\fsp0\bord5\shad0\1c&HFFFFFF&\3c&H000000&\frz0\pos(960,958)}边把他们挨个尝一遍吧
+Dialogue: 0,0:07:37.82,0:07:39.05,Default,1-s218,0,0,0,,{\an2\fnResource Han Rounded CN Heavy\fs105\b0\fscx100.00\fscy100\fsp0\bord5\shad0\1c&HFFFFFF&\3c&H000000&\frz0\pos(960,958)}打头阵的是
+Dialogue: -1,0:07:39.05,0:07:40.32,Default,1-s218b,0,0,0,,{\an2\fnSource Han Serif SC Heavy\fs202\b0\fscx100.00\fscy100\fsp0\bord19\shad0\1c&H000000&\3c&H000000&\frz0\pos(960,813)\blur21\alpha&H04&}普通红叶
+Dialogue: 0,0:07:39.05,0:07:40.32,Default,1-s218b,0,0,0,,{\an2\fnSource Han Serif SC Heavy\fs202\b0\fscx100.00\fscy100\fsp0\bord8\shad0\1c&HFFFFFF&\3c&H000000&\frz0\pos(960,811)\blur0}普通红叶
+Dialogue: 0,0:07:40.32,0:07:43.16,Default,1-s219,0,0,0,,{\an2\fnResource Han Rounded CN Heavy\fs105\b0\fscx100.00\fscy100\fsp0\bord5\shad0\1c&HFFFFFF&\3c&H000000&\frz0\pos(960,958)}炸得很透 外皮脆得咔嚓响
+Dialogue: 0,0:07:43.16,0:07:44.83,Default,1-s220,0,0,0,,{\an2\fnResource Han Rounded CN Heavy\fs105\b0\fscx100.00\fscy100\fsp0\bord5\shad0\1c&HFFFFFF&\3c&H000000&\frz0\pos(960,958)}这次可得蘸上面汁
+Dialogue: 0,0:07:44.83,0:07:46.49,Default,1-s220b,0,0,0,,{\an2\fnResource Han Rounded CN Heavy\fs105\b0\fscx100.00\fscy100\fsp0\bord5\shad0\1c&HFFFFFF&\3c&H000000&\frz0\pos(960,958)}我开动了
+Dialogue: 0,0:07:48.20,0:07:49.80,Default,1-s220c,0,0,0,,{\an2\fnResource Han Rounded CN Heavy\fs105\b0\fscx77.00\fscy100\fsp0\bord5\shad0\1c&HFFFFFF&\3c&H000000&\frz0\pos(960,958)}嗯～
+Dialogue: -1,0:07:49.80,0:07:51.47,Default,1-s221,0,0,0,,{\an2\fnSource Han Serif SC Heavy\fs220\b0\fscx100.00\fscy100\fsp0\bord20\shad0\1c&H000000&\3c&H000000&\frz0\pos(960,800)\blur22\alpha&H04&}面汁的味道
+Dialogue: 0,0:07:49.80,0:07:51.47,Default,1-s221,0,0,0,,{\an2\fnSource Han Serif SC Heavy\fs220\b0\fscx100.00\fscy100\fsp0\bord8\shad0\1c&HFFFFFF&\3c&H000000&\frz0\pos(960,798)\blur0}面汁的味道
+Dialogue: 0,0:07:51.47,0:07:52.47,Default,1-s222,0,0,0,,{\an2\fnResource Han Rounded CN Heavy\fs105\b0\fscx100.00\fscy100\fsp0\bord5\shad0\1c&HFFFFFF&\3c&H000000&\frz0\pos(960,958)}也就是说
+Dialogue: -1,0:07:52.47,0:07:53.17,Default,1-s222b,0,0,0,,{\an2\fnGenkaimincho\fs231\b0\fscx100.00\fscy100\fsp0\bord21\shad0\1c&H000000&\3c&H000000&\frz0\pos(960,780)\blur24\alpha&H04&}无味
+Dialogue: 0,0:07:52.47,0:07:53.17,Default,1-s222b,0,0,0,,{\an2\fnGenkaimincho\fs231\b0\fscx100.00\fscy100\fsp0\bord7\shad0\1c&HFFFFFF&\3c&H000000&\frz0\pos(960,778)\blur0}无味
+Dialogue: 0,0:07:53.17,0:07:55.20,Default,1-s223,0,0,0,,{\an2\fnResource Han Rounded CN Heavy\fs105\b0\fscx100.00\fscy100\fsp0\bord5\shad0\1c&HFFFFFF&\3c&H000000&\frz0\pos(960,958)}面汁真好吃啊
+Dialogue: 0,0:07:55.20,0:07:57.17,Default,1-s224,0,0,0,,{\an2\fnResource Han Rounded CN Heavy\fs105\b0\fscx100.00\fscy100\fsp0\bord5\shad0\1c&HFFFFFF&\3c&H000000&\frz0\pos(960,958)}口感很轻盈 也没什么怪味
+Dialogue: 0,0:07:57.17,0:07:59.04,Default,1-s224b,0,0,0,,{\an2\fnResource Han Rounded CN Heavy\fs105\b0\fscx100.00\fscy100\fsp0\bord5\shad0\1c&HFFFFFF&\3c&H000000&\frz0\pos(960,958)}嚼完嘴里也不留筋
+Dialogue: 0,0:07:59.04,0:08:00.88,Default,1-s225,0,0,0,,{\an2\fnResource Han Rounded CN Heavy\fs105\b0\fscx100.00\fscy100\fsp0\bord5\shad0\1c&HFFFFFF&\3c&H000000&\frz0\pos(960,958)}吃起来还挺顺口的
+Dialogue: 0,0:08:00.88,0:08:02.48,Default,1-s226,0,0,0,,{\an2\fnResource Han Rounded CN Heavy\fs105\b0\fscx100.00\fscy100\fsp0\bord5\shad0\1c&HFFFFFF&\3c&H000000&\frz0\pos(960,958)}接下来是这位
+Dialogue: -1,0:08:02.48,0:08:03.71,Default,1-s227,0,0,0,,{\an2\fnSource Han Serif SC Heavy\fs207\b0\fscx100.00\fscy100\fsp0\bord19\shad0\1c&H000000&\3c&H000000&\frz0\pos(960,806)\blur21\alpha&H04&}红叶馒头
+Dialogue: 0,0:08:02.48,0:08:03.71,Default,1-s227,0,0,0,,{\an2\fnSource Han Serif SC Heavy\fs207\b0\fscx100.00\fscy100\fsp0\bord8\shad0\1c&HFFFFFF&\3c&H000000&\frz0\pos(960,804)\blur0}红叶馒头
+Dialogue: 0,0:08:03.71,0:08:05.78,Default,1-s228,0,0,0,,{\an2\fnResource Han Rounded CN Heavy\fs105\b0\fscx100.00\fscy100\fsp0\bord5\shad0\1c&HFFFFFF&\3c&H000000&\frz0\pos(960,958)}油炸红叶馒头本来就有卖的
+Dialogue: 0,0:08:05.78,0:08:08.08,Default,1-s229,0,0,0,,{\an2\fnMaoKenWangFengYaSong\fs150\b0\fscx100.00\fscy100\fsp0\bord6\shad0\1c&HFFFFFF&\3c&H000000&\frz0\pos(960,886)}好吃是板上钉钉的
+Dialogue: 0,0:08:08.08,0:08:09.55,Default,1-s230,0,0,0,,{\an2\fnResource Han Rounded CN Heavy\fs105\b0\fscx100.00\fscy100\fsp0\bord5\shad0\1c&HFFFFFF&\3c&H000000&\frz0\pos(960,958)}总之先蘸点面汁
+Dialogue: 0,0:08:09.55,0:08:10.59,Default,1-s230b,0,0,0,,{\an2\fnResource Han Rounded CN Heavy\fs105\b0\fscx100.00\fscy100\fsp0\bord5\shad0\1c&HFFFFFF&\3c&H000000&\frz0\pos(960,958)}我开动了
+Dialogue: 0,0:08:10.59,0:08:12.29,Default,1-s231,0,0,0,,{\an2\fnResource Han Rounded CN Heavy\fs105\b0\fscx100.00\fscy100\fsp0\bord5\shad0\1c&HFFFFFF&\3c&H000000&\frz0\pos(960,958)}做菜嘛 越是意想不到的搭配
+Dialogue: 0,0:08:12.29,0:08:14.12,Default,1-s231b,0,0,0,,{\an2\fnResource Han Rounded CN Heavy\fs105\b0\fscx100.00\fscy100\fsp0\bord5\shad0\1c&HFFFFFF&\3c&H000000&\frz0\pos(960,958)}就越容易变出魔法来
+Dialogue: 0,0:08:15.29,0:08:16.86,Default,1-s231c,0,0,0,,{\an2\fnResource Han Rounded CN Heavy\fs105\b0\fscx75.00\fscy100\fsp0\bord5\shad0\1c&HFFFFFF&\3c&H000000&\frz0\pos(960,958)}嗯——
+Dialogue: -1,0:08:16.86,0:08:18.93,Default,1-s232,0,0,0,,{\an2\fnSource Han Serif SC Heavy\fs180\b0\fscx86.00\fscy100\fsp0\bord17\shad0\1c&H000000&\3c&H000000&\frz0\pos(960,841)\blur20\alpha&H04&}还是别蘸面汁了
+Dialogue: 0,0:08:16.86,0:08:18.93,Default,1-s232,0,0,0,,{\an2\fnSource Han Serif SC Heavy\fs180\b0\fscx86.00\fscy100\fsp0\bord7\shad0\1c&HFFFFFF&\3c&H000000&\frz0\pos(960,839)\blur0}还是别蘸面汁了
+Dialogue: 0,0:08:18.93,0:08:21.43,Default,1-s233,0,0,0,,{\an2\fnResource Han Rounded CN Heavy\fs105\b0\fscx100.00\fscy100\fsp0\bord5\shad0\1c&HFFFFFF&\3c&H000000&\frz0\pos(960,958)}不过又甜又酥 挺好吃的
+Dialogue: 0,0:08:21.43,0:08:24.17,Default,1-s234,0,0,0,,{\an2\fnResource Han Rounded CN Heavy\fs105\b0\fscx100.00\fscy100\fsp0\bord5\shad0\1c&HFFFFFF&\3c&H000000&\frz0\pos(960,958)}油一炸 那股子干巴劲儿就没了
+Dialogue: 0,0:08:24.17,0:08:25.90,Default,1-s235,0,0,0,,{\an2\fnMaoKenWangFengYaSong\fs140\b0\fscx100.00\fscy100\fsp0\bord5\shad0\1c&HFFFFFF&\3c&H000000&\frz0\pos(960,900)}真是一绝
+Dialogue: 0,0:08:25.90,0:08:27.24,Default,1-s236,0,0,0,,{\an2\fnResource Han Rounded CN Heavy\fs105\b0\fscx100.00\fscy100\fsp0\bord5\shad0\1c&HFFFFFF&\3c&H000000&\frz0\pos(960,958)}下一位是
+Dialogue: -1,0:08:27.24,0:08:27.70,Default,1-s237,0,0,0,,{\an2\fnSource Han Serif SC Heavy\fs207\b0\fscx100.00\fscy100\fsp0\bord19\shad0\1c&H000000&\3c&H000000&\frz0\move(960,824,960,824,0,467)\blur21\fade(0,0,0,0,467,467,467)\alpha&H04&}银杏叶
+Dialogue: 0,0:08:27.24,0:08:27.70,Default,1-s237,0,0,0,,{\an2\fnSource Han Serif SC Heavy\fs207\b0\fscx100.00\fscy100\fsp0\bord8\shad0\1c&HFFFFFF&\3c&H000000&\frz0\move(960,822,960,822,0,467)\blur0\fade(0,0,0,0,467,467,467)}银杏叶
+Dialogue: -1,0:08:27.70,0:08:27.97,Default,1-s237,0,0,0,,{\an2\fnSource Han Serif SC Heavy\fs207\b0\fscx100.00\fscy100\fsp0\bord19\shad0\1c&H000000&\3c&H000000&\frz0\move(960,824,960,824,0,267)\blur21\fade(0,89,89,0,267,267,267)\alpha&H04&}银杏叶
+Dialogue: 0,0:08:27.70,0:08:27.97,Default,1-s237,0,0,0,,{\an2\fnSource Han Serif SC Heavy\fs207\b0\fscx100.00\fscy100\fsp0\bord8\shad0\1c&HFFFFFF&\3c&H000000&\frz0\move(960,822,960,822,0,267)\blur0\fade(0,89,89,0,267,267,267)}银杏叶
+Dialogue: -1,0:08:27.97,0:08:28.10,Default,1-s237,0,0,0,,{\an2\fnSource Han Serif SC Heavy\fs207\b0\fscx100.00\fscy100\fsp0\bord19\shad0\1c&H000000&\3c&H000000&\frz0\move(960,824,960,824,0,134)\blur21\fade(89,255,255,0,134,134,134)\alpha&H04&}银杏叶
+Dialogue: 0,0:08:27.97,0:08:28.10,Default,1-s237,0,0,0,,{\an2\fnSource Han Serif SC Heavy\fs207\b0\fscx100.00\fscy100\fsp0\bord8\shad0\1c&HFFFFFF&\3c&H000000&\frz0\move(960,822,960,822,0,134)\blur0\fade(89,255,255,0,134,134,134)}银杏叶
+Dialogue: -1,0:08:28.10,0:08:29.64,Default,1-s237,0,0,0,,{\an2\fnSource Han Serif SC Heavy\fs207\b0\fscx100.00\fscy100\fsp0\bord19\shad0\1c&H000000&\3c&H000000&\frz0\move(960,824,960,824,0,1534)\blur21\fade(255,255,255,0,1534,1534,1534)\alpha&H04&}银杏叶
+Dialogue: 0,0:08:28.10,0:08:29.64,Default,1-s237,0,0,0,,{\an2\fnSource Han Serif SC Heavy\fs207\b0\fscx100.00\fscy100\fsp0\bord8\shad0\1c&HFFFFFF&\3c&H000000&\frz0\move(960,822,960,822,0,1534)\blur0\fade(255,255,255,0,1534,1534,1534)}银杏叶
+Dialogue: 1,0:08:27.70,0:08:28.07,Default,plate-replay,0,0,0,,{\an2\fnMaoKenWangFengYaSong\fs162\b0\fscx100.00\fscy100\fsp0\bord8\shad0\1c&HFFFFFF&\3c&H000000&\frz0\move(960,820,960,828,0,367)\fade(255,255,255,0,367,367,367)\fscx85.5\fscy85.5\t(0,367,\fscx87.9\fscy87.9)}红叶拼盘
+Dialogue: 1,0:08:28.07,0:08:28.20,Default,plate-replay,0,0,0,,{\an2\fnMaoKenWangFengYaSong\fs162\b0\fscx100.00\fscy100\fsp0\bord8\shad0\1c&HFFFFFF&\3c&H000000&\frz0\move(960,828,960,831,0,133)\fade(255,126,126,0,133,133,133)\fscx87.9\fscy87.9\t(0,133,\fscx88.7\fscy88.7)}红叶拼盘
+Dialogue: 1,0:08:28.20,0:08:28.64,Default,plate-replay,0,0,0,,{\an2\fnMaoKenWangFengYaSong\fs162\b0\fscx100.00\fscy100\fsp0\bord8\shad0\1c&HFFFFFF&\3c&H000000&\frz0\move(960,831,960,840,0,434)\fade(126,0,0,0,434,434,434)\fscx88.7\fscy88.7\t(0,434,\fscx91.5\fscy91.5)}红叶拼盘
+Dialogue: 1,0:08:28.64,0:08:29.64,Default,plate-replay,0,0,0,,{\an2\fnMaoKenWangFengYaSong\fs162\b0\fscx100.00\fscy100\fsp0\bord8\shad0\1c&HFFFFFF&\3c&H000000&\frz0\move(960,840,960,862,0,1001)\fade(0,0,0,0,1001,1001,1001)\fscx91.5\fscy91.5\t(0,1001,\fscx98\fscy98)}红叶拼盘
+Dialogue: 1,0:08:29.64,0:08:29.67,Default,plate-close,0,0,0,,{\an1\fnMaoKenWangFengYaSong\fs362\b0\fscx100.00\fscy100\fsp0\bord19\shad0\1c&HFFFFFF&\3c&H000000&\frz0\move(78,658,78,658,0,33)\fade(0,0,0,0,33,33,33)\fscx100\fscy100\t(0,33,\fscx100\fscy100)}红叶拼盘
+Dialogue: 1,0:08:29.67,0:08:31.74,Default,plate-close,0,0,0,,{\an1\fnMaoKenWangFengYaSong\fs362\b0\fscx100.00\fscy100\fsp0\bord19\shad0\1c&HFFFFFF&\3c&H000000&\frz0\move(78,658,253,560,0,2070)\fade(0,0,0,0,2070,2070,2070)\fscx100\fscy100\t(0,2070,\fscx124.5\fscy124.5)}红叶拼盘
+Dialogue: -1,0:08:31.74,0:08:34.24,Default,1-s238,0,0,0,,{\an2\fnSource Han Serif SC Heavy\fs125\b0\fscx85.18\fscy100\fsp0\bord15\shad0\1c&H000000&\3c&H000000&\frz0\pos(960,655)\blur18\alpha&H04&}日语里「枫叶」和「秋叶」都写作紅葉
+Dialogue: 0,0:08:31.74,0:08:34.24,Default,1-s238,0,0,0,,{\an2\fnSource Han Serif SC Heavy\fs125\b0\fscx85.18\fscy100\fsp0\bord5\shad0\1c&HFFFFFF&\3c&H000000&\frz0\pos(960,653)\blur0}日语里「枫叶」和「秋叶」都写作紅葉
+Dialogue: -1,0:08:34.24,0:08:35.51,Default,1-s239,0,0,0,,{\an2\fnSource Han Serif SC Heavy\fs232\b0\fscx100.00\fscy100\fsp0\bord21\shad0\1c&H000000&\3c&H000000&\frz0\pos(960,780)\blur23\alpha&H04&}所以这也算红叶
+Dialogue: 0,0:08:34.24,0:08:35.51,Default,1-s239,0,0,0,,{\an2\fnSource Han Serif SC Heavy\fs232\b0\fscx100.00\fscy100\fsp0\bord8\shad0\1c&HFFFFFF&\3c&H000000&\frz0\pos(960,778)\blur0}所以这也算红叶
+Dialogue: 0,0:08:35.51,0:08:37.31,Default,1-s240,0,0,0,,{\an2\fnResource Han Rounded CN Heavy\fs105\b0\fscx100.00\fscy100\fsp0\bord5\shad0\1c&HFFFFFF&\3c&H000000&\frz0\pos(960,958)}外面那层脆皮快掉了
+Dialogue: 0,0:08:37.31,0:08:39.08,Default,1-s241,0,0,0,,{\an2\fnMaoKenWangFengYaSong\fs130\b0\fscx100.00\fscy100\fsp0\bord5\shad0\1c&HFFFFFF&\3c&H000000&\frz0\pos(960,906)}但并无大碍
+Dialogue: 0,0:08:39.08,0:08:40.05,Default,1-s242,0,0,0,,{\an2\fnResource Han Rounded CN Heavy\fs105\b0\fscx100.00\fscy100\fsp0\bord5\shad0\1c&HFFFFFF&\3c&H000000&\frz0\pos(960,958)}我开动了
+Dialogue: 0,0:08:43.25,0:08:44.92,Default,1-s243,0,0,0,,{\an2\fnResource Han Rounded CN Heavy\fs105\b0\fscx76.00\fscy100\fsp0\bord5\shad0\1c&HFFFFFF&\3c&H000000&\frz0\pos(960,958)}嗯嗯～
+Dialogue: 0,0:08:44.92,0:08:45.95,Default,1-s244,0,0,0,,{\an2\fnResource Han Rounded CN Heavy\fs162\b0\fscx79.00\fscy100\fsp0\bord7\shad0\1c&HFFFFFF&\3c&H000000&\frz0\pos(986,875)}{\fnResource Han Rounded CN Heavy\b0}嗯{\fnResource Han Rounded CN Heavy\b0\fsp-52}！{\fnResource Han Rounded CN Heavy\b0\fsp0}！
+Dialogue: 0,0:08:45.95,0:08:46.59,Default,1-s245,0,0,0,,{\an2\fnResource Han Rounded CN Heavy\fs105\b0\fscx100.00\fscy100\fsp0\bord5\shad0\1c&HFFFFFF&\3c&H000000&\frz0\pos(960,958)}哦！
+Dialogue: 0,0:08:46.59,0:08:48.69,Default,1-s246,0,0,0,,{\an2\fnResource Han Rounded CN Heavy\fs127\b0\fscx100.00\fscy100\fsp0\bord5\shad0\1c&HFFFFFF&\3c&H000000&\frz0\pos(960,918)}回味有点苦啊
+Dialogue: 0,0:08:48.69,0:08:50.89,Default,1-s247,0,0,0,,{\an2\fnResource Han Rounded CN Heavy\fs105\b0\fscx100.00\fscy100\fsp0\bord5\shad0\1c&HFFFFFF&\3c&H000000&\frz0\pos(960,958)}不过我生吃的时候更苦
+Dialogue: 0,0:08:50.89,0:08:52.86,Default,1-s248,0,0,0,,{\an2\fnSource Han Serif SC Heavy\fs135\b0\fscx100.00\fscy100\fsp0\bord5\shad0\1c&HFFFFFF&\3c&H000000&\frz0\pos(960,916)}这么一炸 好入口多了
+Dialogue: 0,0:08:52.86,0:08:53.96,Default,1-s249,0,0,0,,{\an2\fnResource Han Rounded CN Heavy\fs105\b0\fscx100.00\fscy100\fsp0\bord5\shad0\1c&HFFFFFF&\3c&H000000&\frz0\pos(960,958)}跟几种苦味蔬菜比一比
+Dialogue: 0,0:08:53.96,0:08:56.93,Default,1-s249b,0,0,0,,{\an2\fnResource Han Rounded CN Heavy\fs122\b0\fscx100.00\fscy100\fsp0\bord6\shad0\1c&HFFFFFF&\3c&H000000&\frz0\pos(960,925)}青椒≤银杏叶＜茼蒿
+Dialogue: 0,0:08:56.93,0:08:58.43,Default,1-s250,0,0,0,,{\an2\fnResource Han Rounded CN Heavy\fs105\b0\fscx100.00\fscy100\fsp0\bord5\shad0\1c&HFFFFFF&\3c&H000000&\frz0\pos(960,958)}大概就是这么个水平吧
+Dialogue: 0,0:08:58.43,0:08:59.93,Default,1-s251,0,0,0,,{\an2\fnResource Han Rounded CN Heavy\fs105\b0\fscx100.00\fscy100\fsp0\bord5\shad0\1c&HFFFFFF&\3c&H000000&\frz0\pos(960,958)}好了 最后一位
+Dialogue: -1,0:08:59.93,0:09:01.07,Default,1-s252,0,0,0,,{\an2\fnSource Han Serif SC Heavy\fs201\b0\fscx100.00\fscy100\fsp0\bord19\shad0\1c&H000000&\3c&H000000&\frz0\pos(960,815)\blur21\alpha&H04&}红叶仙贝
+Dialogue: 0,0:08:59.93,0:09:01.07,Default,1-s252,0,0,0,,{\an2\fnSource Han Serif SC Heavy\fs201\b0\fscx100.00\fscy100\fsp0\bord8\shad0\1c&HFFFFFF&\3c&H000000&\frz0\pos(960,813)\blur0}红叶仙贝
+Dialogue: 0,0:09:01.07,0:09:02.50,Default,1-s253,0,0,0,,{\an2\fnResource Han Rounded CN Heavy\fs105\b0\fscx100.00\fscy100\fsp0\bord5\shad0\1c&HFFFFFF&\3c&H000000&\frz0\pos(960,958)}它叫高尾山仙贝
+Dialogue: 0,0:09:02.50,0:09:04.31,Default,1-s253b,0,0,0,,{\an2\fnResource Han Rounded CN Heavy\fs105\b0\fscx100.00\fscy100\fsp0\bord5\shad0\1c&HFFFFFF&\3c&H000000&\frz0\pos(960,958)}在特产店里有卖
+Dialogue: 0,0:09:04.31,0:09:07.18,Default,1-s254,0,0,0,,{\an2\fnResource Han Rounded CN Heavy\fs105\b0\fscx100.00\fscy100\fsp0\bord5\shad0\1c&HFFFFFF&\3c&H000000&\frz0\pos(960,958)}一看就是特别能吸水的体质
+Dialogue: 0,0:09:07.18,0:09:09.68,Default,1-s255,0,0,0,,{\an2\fnResource Han Rounded CN Heavy\fs105\b0\fscx100.00\fscy100\fsp0\bord5\shad0\1c&HFFFFFF&\3c&H000000&\frz0\pos(960,958)}感觉吸饱了油都变沉了
+Dialogue: 0,0:09:09.68,0:09:11.15,Default,1-s256,0,0,0,,{\an2\fnResource Han Rounded CN Heavy\fs105\b0\fscx100.00\fscy100\fsp0\bord5\shad0\1c&HFFFFFF&\3c&H000000&\frz0\pos(960,958)}我开动了
+Dialogue: 0,0:09:12.61,0:09:13.88,Default,1-s256b,0,0,0,,{\an2\fnResource Han Rounded CN Heavy\fs105\b0\fscx100.00\fscy100\fsp0\bord5\shad0\1c&HFFFFFF&\3c&H000000&\frz0\pos(960,958)}哦～
+Dialogue: 0,0:09:13.88,0:09:14.65,Default,1-s257,0,0,0,,{\an2\fnResource Han Rounded CN Heavy\fs105\b0\fscx100.00\fscy100\fsp0\bord5\shad0\1c&HFFFFFF&\3c&H000000&\frz0\pos(960,958)}这是！
+Dialogue: 0,0:09:14.65,0:09:16.45,Default,1-s257b,0,0,0,,{\an2\fnMaoKenWangFengYaSong\fs184\b0\fscx100.00\fscy100\fsp0\bord7\shad0\1c&HFFFFFF&\3c&H000000&\frz0\pos(960,846)}甜版的软米果
+Dialogue: 0,0:09:16.45,0:09:20.89,Default,1-s258,0,0,0,,{\an2\fnResource Han Rounded CN Heavy\fs105\b0\fscx100.00\fscy100\fsp0\bord5\shad0\1c&HFFFFFF&\3c&H000000&\frz0\pos(960,958)}外酥里糯 又扎实又有嚼头
+Dialogue: 0,0:09:20.89,0:09:22.62,Default,1-s260,0,0,0,,{\an2\fnResource Han Rounded CN Heavy\fs105\b0\fscx100.00\fscy100\fsp0\bord5\shad0\1c&HFFFFFF&\3c&H000000&\frz0\pos(960,958)}还挺顶饱的
+Dialogue: 0,0:09:22.62,0:09:25.59,Default,1-s261,0,0,0,,{\an2\fnResource Han Rounded CN Heavy\fs105\b0\fscx100.00\fscy100\fsp0\bord5\shad0\1c&HFFFFFF&\3c&H000000&\frz0\pos(960,848)}自带的那点甜味也刚刚好 好吃
+Dialogue: 0,0:09:25.59,0:09:27.46,Default,1-s262,0,0,0,,{\an2\fnResource Han Rounded CN Heavy\fs174\b0\fscx100.00\fscy100\fsp0\bord7\shad0\1c&HFFFFFF&\3c&H000000&\frz0\pos(960,863)}还真是匹黑马啊
+Dialogue: 0,0:09:27.46,0:09:29.16,Default,1-s263,0,0,0,,{\an2\fnResource Han Rounded CN Heavy\fs105\b0\fscx100.00\fscy100\fsp0\bord5\shad0\1c&HFFFFFF&\3c&H000000&\frz0\pos(960,958)}啊 还有红叶泥
+Dialogue: 0,0:09:29.16,0:09:30.00,Default,1-s264,0,0,0,,{\an2\fnResource Han Rounded CN Heavy\fs105\b0\fscx100.00\fscy100\fsp0\bord5\shad0\1c&HFFFFFF&\3c&H000000&\frz0\pos(960,958)}我给忘了
+Dialogue: 0,0:09:30.00,0:09:30.80,Default,1-s265,0,0,0,,{\an2\fnResource Han Rounded CN Heavy\fs105\b0\fscx100.00\fscy100\fsp0\bord5\shad0\1c&HFFFFFF&\3c&H000000&\frz0\pos(960,958)}那就有请
+Dialogue: 0,0:09:30.80,0:09:31.73,Default,1-s266,0,0,0,,{\an2\fnResource Han Rounded CN Heavy\fs105\b0\fscx72.00\fscy100\fsp0\bord5\shad0\1c&HFFFFFF&\3c&H000000&\frz0\pos(960,958)}锵——
+Dialogue: -1,0:09:31.73,0:09:32.40,Default,1-s268,0,0,0,,{\an2\fnSource Han Serif SC Heavy\fs210\b0\fscx100.00\fscy100\fsp0\bord19\shad0\1c&H000000&\3c&H000000&\frz0\pos(960,803)\blur21\alpha&H04&}荞麦面(￥29)
+Dialogue: 0,0:09:31.73,0:09:32.40,Default,1-s268,0,0,0,,{\an2\fnSource Han Serif SC Heavy\fs210\b0\fscx100.00\fscy100\fsp0\bord8\shad0\1c&HFFFFFF&\3c&H000000&\frz0\pos(960,801)\blur0}荞麦面(￥29)
+Dialogue: 0,0:09:32.40,0:09:34.97,Default,1-s269,0,0,0,,{\an2\fnResource Han Rounded CN Heavy\fs105\b0\fscx100.00\fscy100\fsp0\bord5\shad0\1c&HFFFFFF&\3c&H000000&\frz0\pos(960,958)}试试把红叶泥放进面汁里当佐料
+Dialogue: 0,0:09:34.97,0:09:35.97,Default,1-s270,0,0,0,,{\an2\fnResource Han Rounded CN Heavy\fs105\b0\fscx100.00\fscy100\fsp0\bord5\shad0\1c&HFFFFFF&\3c&H000000&\frz0\pos(960,958)}我开动了
+Dialogue: 0,0:09:37.44,0:09:39.17,Default,1-s271,0,0,0,,{\an2\fnResource Han Rounded CN Heavy\fs105\b0\fscx100.00\fscy100\fsp0\bord5\shad0\1c&HFFFFFF&\3c&H000000&\frz0\pos(960,958)}嗯…怎么说呢
+Dialogue: -1,0:09:39.17,0:09:40.78,Default,1-s272,0,0,0,,{\an2\fnSource Han Serif SC Heavy\fs280\b0\fscx100.00\fscy100\fsp0\bord26\shad0\1c&H000000&\3c&H000000&\frz0\pos(960,714)\blur28\alpha&H04&}多此一举
+Dialogue: 0,0:09:39.17,0:09:40.78,Default,1-s272,0,0,0,,{\an2\fnSource Han Serif SC Heavy\fs280\b0\fscx100.00\fscy100\fsp0\bord10\shad0\1c&HFFFFFF&\3c&H000000&\frz0\pos(960,712)\blur0}多此一举
+Dialogue: 0,0:09:40.78,0:09:42.91,Default,1-s273,0,0,0,,{\an2\fnResource Han Rounded CN Heavy\fs105\b0\fscx100.00\fscy100\fsp0\bord5\shad0\1c&HFFFFFF&\3c&H000000&\frz0\pos(960,958)}就像往里撒了把没味儿的粉
+Dialogue: -1,0:09:42.91,0:09:43.65,Default,1-s273b,0,0,0,,{\an2\fnSource Han Serif SC Heavy\fs270\b0\fscx100.00\fscy100\fsp0\bord25\shad0\1c&H000000&\3c&H000000&\frz0\pos(960,725)\blur27\alpha&H04&}碍事
+Dialogue: 0,0:09:42.91,0:09:43.65,Default,1-s273b,0,0,0,,{\an2\fnSource Han Serif SC Heavy\fs270\b0\fscx100.00\fscy100\fsp0\bord10\shad0\1c&HFFFFFF&\3c&H000000&\frz0\pos(960,723)\blur0}碍事
+Dialogue: 0,0:09:43.65,0:09:45.25,Default,1-s274,0,0,0,,{\an2\fnResource Han Rounded CN Heavy\fs105\b0\fscx100.00\fscy100\fsp0\bord5\shad0\1c&HFFFFFF&\3c&H000000&\frz0\pos(960,958)}剩下的就做成热汤荞麦面
+Dialogue: 0,0:09:45.25,0:09:46.81,Default,1-s274b,0,0,0,,{\an2\fnResource Han Rounded CN Heavy\fs105\b0\fscx100.00\fscy100\fsp0\bord5\shad0\1c&HFFFFFF&\3c&H000000&\frz0\pos(960,958)}一口气吃光吧
+Dialogue: 0,0:09:47.15,0:09:48.42,Default,1-s275,0,0,0,,{\an2\fnResource Han Rounded CN Heavy\fs105\b0\fscx100.00\fscy100\fsp0\bord5\shad0\1c&HFFFFFF&\3c&H000000&\frz0\pos(960,958)}嗯～
+Dialogue: 0,0:09:48.42,0:09:49.42,Default,1-s277,0,0,0,,{\an2\fnResource Han Rounded CN Heavy\fs177\b0\fscx100.00\fscy100\fsp0\bord7\shad0\1c&HFFFFFF&\3c&H000000&\frz0\pos(960,861)}好吃！
+Dialogue: -1,0:09:49.42,0:09:50.42,Default,1-s278,0,0,0,,{\an2\fnSource Han Serif SC Heavy\fs245\b0\fscx100.00\fscy100\fsp0\bord23\shad0\1c&H000000&\3c&H000000&\frz0\pos(960,741)\blur25\alpha&H04&}我说的是面汁！
+Dialogue: 0,0:09:49.42,0:09:50.42,Default,1-s278,0,0,0,,{\an2\fnSource Han Serif SC Heavy\fs245\b0\fscx100.00\fscy100\fsp0\bord9\shad0\1c&HFFFFFF&\3c&H000000&\frz0\pos(960,739)\blur0}我说的是面汁！
+Dialogue: 0,0:09:50.42,0:09:51.25,Default,1-s278b,0,0,0,,{\an2\fnResource Han Rounded CN Heavy\fs105\b0\fscx100.00\fscy100\fsp0\bord5\shad0\1c&HFFFFFF&\3c&H000000&\frz0\pos(960,958)}红叶虽说没啥味儿
+Dialogue: 0,0:09:51.25,0:09:53.86,Default,1-s278c,0,0,0,,{\an2\fnResource Han Rounded CN Heavy\fs105\b0\fscx100.00\fscy100\fsp0\bord5\shad0\1c&HFFFFFF&\3c&H000000&\frz0\pos(960,958)}但炸得又酥又脆 嚼起来很有意思
+Dialogue: 0,0:09:53.86,0:09:56.69,Default,1-s279,0,0,0,,{\an2\fnSource Han Serif SC Heavy\fs147\b0\fscx92.10\fscy100\fsp0\bord5\shad0\1c&HFFFFFF&\3c&H000000&\frz0\pos(960,896)}这顿饭吃得真是又风雅又丰盛
+Dialogue: 0,0:09:56.69,0:09:58.36,Default,1-s280,0,0,0,,{\an2\fnResource Han Rounded CN Heavy\fs105\b0\fscx100.00\fscy100\fsp0\bord5\shad0\1c&HFFFFFF&\3c&H000000&\frz0\pos(960,958)}多谢款待
+Dialogue: 0,0:09:58.36,0:09:59.23,Default,1-s281,0,0,0,,{\an2\fnResource Han Rounded CN Heavy\fs105\b0\fscx100.00\fscy100\fsp0\bord5\shad0\1c&HFFFFFF&\3c&H000000&\frz0\pos(960,958)}结论
+Dialogue: -1,0:09:59.23,0:10:00.86,Default,1-s282,0,0,0,,{\an2\fnSource Han Serif SC Heavy\fs200\b0\fscx100.00\fscy100\fsp0\bord19\shad0\1c&H000000&\3c&H000000&\frz0\pos(960,815)\blur21\alpha&H04&}面汁真好吃！
+Dialogue: 0,0:09:59.23,0:10:00.86,Default,1-s282,0,0,0,,{\an2\fnSource Han Serif SC Heavy\fs200\b0\fscx100.00\fscy100\fsp0\bord8\shad0\1c&HFFFFFF&\3c&H000000&\frz0\pos(960,813)\blur0}面汁真好吃！
+Dialogue: 0,0:10:00.86,0:10:02.56,Default,1-s282b,0,0,0,,{\an2\fnResource Han Rounded CN Heavy\fs105\b0\fscx100.00\fscy100\fsp0\bord5\shad0\1c&HFFFFFF&\3c&H000000&\frz0\pos(960,958)}这下算是搞清楚了
+Dialogue: 0,0:10:02.56,0:10:03.26,Default,1-s283,0,0,0,,{\an2\fnResource Han Rounded CN Heavy\fs105\b0\fscx100.00\fscy100\fsp0\bord5\shad0\1c&HFFFFFF&\3c&H000000&\frz0\pos(960,958)}吃饱了
+Dialogue: 0,0:10:03.26,0:10:04.37,Default,1-s283b,0,0,0,,{\an2\fnResource Han Rounded CN Heavy\fs105\b0\fscx100.00\fscy100\fsp0\bord5\shad0\1c&HFFFFFF&\3c&H000000&\frz0\pos(960,958)}心满意足
+Dialogue: 0,0:10:09.37,0:10:09.90,Default,1-s284,0,0,0,,{\an2\fnResource Han Rounded CN Heavy\fs105\b0\fscx100.00\fscy100\fsp0\bord5\shad0\1c&HFFFFFF&\3c&H000000&\frz0\pos(960,958)}哎呀
+Dialogue: 0,0:10:09.90,0:10:10.91,Default,1-s285,0,0,0,,{\an2\fnResource Han Rounded CN Heavy\fs105\b0\fscx100.00\fscy100\fsp0\bord5\shad0\1c&HFFFFFF&\3c&H000000&\frz0\pos(960,958)}这致死量的红叶
+Dialogue: 0,0:10:10.91,0:10:12.64,Default,1-s285b,0,0,0,,{\an2\fnResource Han Rounded CN Heavy\fs105\b0\fscx100.00\fscy100\fsp0\bord5\shad0\1c&HFFFFFF&\3c&H000000&\frz0\pos(960,958)}看着赏心悦目 吃着也香
+Dialogue: 0,0:10:12.64,0:10:14.88,Default,1-s285c,0,0,0,,{\an2\fnResource Han Rounded CN Heavy\fs105\b0\fscx100.00\fscy100\fsp0\bord5\shad0\1c&HFFFFFF&\3c&H000000&\frz0\pos(960,958)}今年秋天也过足了瘾 真开心
+Dialogue: 0,0:10:14.88,0:10:16.31,Default,1-s286,0,0,0,,{\an2\fnResource Han Rounded CN Heavy\fs105\b0\fscx100.00\fscy100\fsp0\bord5\shad0\1c&HFFFFFF&\3c&H000000&\frz0\pos(960,958)}对了 说起「红叶天妇罗」
+Dialogue: 0,0:10:16.31,0:10:19.01,Default,1-s287,0,0,0,,{\an2\fnResource Han Rounded CN Heavy\fs105\b0\fscx100.00\fscy100\fsp0\bord5\shad0\1c&HFFFFFF&\3c&H000000&\frz0\pos(960,958)}听说在大阪是当特产卖的
+Dialogue: 0,0:10:19.01,0:10:19.85,Default,1-s288,0,0,0,,{\an2\fnResource Han Rounded CN Heavy\fs105\b0\fscx100.00\fscy100\fsp0\bord5\shad0\1c&HFFFFFF&\3c&H000000&\frz0\pos(960,958)}不过那边的
+Dialogue: 0,0:10:19.85,0:10:22.22,Default,1-s288b,0,0,0,,{\an2\fnResource Han Rounded CN Heavy\fs105\b0\fscx100.00\fscy100\fsp0\bord5\shad0\1c&HFFFFFF&\3c&H000000&\frz0\pos(960,958)}好像是花林糖那样的甜点心
+Dialogue: 0,0:10:22.22,0:10:25.12,Default,1-s289,0,0,0,,{\an2\fnResource Han Rounded CN Heavy\fs105\b0\fscx100.00\fscy100\fsp0\bord5\shad0\1c&HFFFFFF&\3c&H000000&\frz0\pos(960,958)}下次也想去大阪尝尝那儿的红叶
+Dialogue: 0,0:10:25.12,0:10:25.72,Default,1-s290,0,0,0,,{\an2\fnResource Han Rounded CN Heavy\fs105\b0\fscx100.00\fscy100\fsp0\bord5\shad0\1c&HFFFFFF&\3c&H000000&\frz0\pos(960,958)}还有
+Dialogue: 0,0:10:25.72,0:10:26.96,Default,1-s290b,0,0,0,,{\an2\fnResource Han Rounded CN Heavy\fs105\b0\fscx100.00\fscy100\fsp0\bord5\shad0\1c&HFFFFFF&\3c&H000000&\frz0\pos(960,958)}鹿肉版红叶
+Dialogue: 0,0:10:26.96,0:10:27.92,Default,1-s290c,0,0,0,,{\an2\fnResource Han Rounded CN Heavy\fs105\b0\fscx100.00\fscy100\fsp0\bord5\shad0\1c&HFFFFFF&\3c&H000000&\frz0\pos(960,958)}真鲷版红叶
+Dialogue: 0,0:10:27.92,0:10:28.96,Default,1-s291,0,0,0,,{\an2\fnResource Han Rounded CN Heavy\fs105\b0\fscx100.00\fscy100\fsp0\bord5\shad0\1c&HFFFFFF&\3c&H000000&\frz0\pos(960,958)}金鱼版红叶
+Dialogue: 0,0:10:28.96,0:10:31.06,Default,1-s291b,0,0,0,,{\an2\fnResource Han Rounded CN Heavy\fs105\b0\fscx100.00\fscy100\fsp0\bord5\shad0\1c&HFFFFFF&\3c&H000000&\frz0\pos(960,958)}酱油渍鲑鱼和鲑鱼籽版红叶
+Dialogue: 0,0:10:31.06,0:10:31.93,Default,1-s291c,0,0,0,,{\an2\fnResource Han Rounded CN Heavy\fs105\b0\fscx100.00\fscy100\fsp0\bord5\shad0\1c&HFFFFFF&\3c&H000000&\frz0\pos(960,958)}等等等等
+Dialogue: 0,0:10:31.93,0:10:34.16,Default,1-s292,0,0,0,,{\an2\fnResource Han Rounded CN Heavy\fs105\b0\fscx100.00\fscy100\fsp0\bord5\shad0\1c&HFFFFFF&\3c&H000000&\frz0\pos(960,958)}世上居然有这么多种红叶
+Dialogue: 0,0:10:34.16,0:10:35.46,Default,1-s292b,0,0,0,,{\an2\fnResource Han Rounded CN Heavy\fs135\b0\fscx100.00\fscy100\fsp0\bord5\shad0\1c&HFFFFFF&\3c&H000000&\frz0\pos(960,913)}真有意思啊
+Dialogue: 0,0:10:35.46,0:10:36.06,Default,1-s293,0,0,0,,{\an2\fnResource Han Rounded CN Heavy\fs105\b0\fscx100.00\fscy100\fsp0\bord5\shad0\1c&HFFFFFF&\3c&H000000&\frz0\pos(960,958)}不过！
+Dialogue: 0,0:10:36.06,0:10:39.23,Default,1-s294,0,0,0,,{\an2\fnResource Han Rounded CN Heavy\fs105\b0\fscx100.00\fscy100\fsp0\bord5\shad0\1c&HFFFFFF&\3c&H000000&\frz0\pos(960,850)}各位没受过特殊训练的乖孩子
+Dialogue: -1,0:10:39.23,0:10:40.60,Default,1-s295,0,0,0,,{\an2\fnSource Han Serif SC Heavy\fs170\b0\fscx100.00\fscy100\fsp0\bord16\shad0\1c&H000000&\3c&H000000&\frz0\pos(960,876)\blur18\alpha&H04&}野生的红叶
+Dialogue: 0,0:10:39.23,0:10:40.60,Default,1-s295,0,0,0,,{\an2\fnSource Han Serif SC Heavy\fs170\b0\fscx100.00\fscy100\fsp0\bord7\shad0\1c&HFFFFFF&\3c&H000000&\frz0\pos(960,874)\blur0}野生的红叶
+Dialogue: -1,0:10:40.60,0:10:42.27,Default,1-s295b,0,0,0,,{\an2\fnSource Han Serif SC Heavy\fs206\b0\fscx88.00\fscy100\fsp0\bord19\shad0\1c&H000000&\3c&H000000&\frz0\pos(960,800)\blur21\alpha&H04&}还是尽量别吃哦
+Dialogue: 0,0:10:40.60,0:10:42.27,Default,1-s295b,0,0,0,,{\an2\fnSource Han Serif SC Heavy\fs206\b0\fscx88.00\fscy100\fsp0\bord8\shad0\1c&HFFFFFF&\3c&H000000&\frz0\pos(960,798)\blur0}还是尽量别吃哦
+Dialogue: 0,0:10:42.27,0:10:42.74,Default,1-s296,0,0,0,,{\an2\fnResource Han Rounded CN Heavy\fs105\b0\fscx100.00\fscy100\fsp0\bord5\shad0\1c&HFFFFFF&\3c&H000000&\frz0\pos(960,958)}大家也
+Dialogue: 0,0:10:42.74,0:10:44.67,Default,1-s296b,0,0,0,,{\an2\fnResource Han Rounded CN Heavy\fs105\b0\fscx100.00\fscy100\fsp0\bord5\shad0\1c&HFFFFFF&\3c&H000000&\frz0\pos(960,958)}吃点「正经的红叶」
+Dialogue: 0,0:10:44.67,0:10:45.97,Default,1-s297,0,0,0,,{\an2\fnResource Han Rounded CN Heavy\fs105\b0\fscx100.00\fscy100\fsp0\bord5\shad0\1c&HFFFFFF&\3c&H000000&\frz0\pos(960,958)}尽情享受这短短的秋天
+Dialogue: 0,0:10:45.97,0:10:48.28,Default,1-s298,0,0,0,,{\an2\fnResource Han Rounded CN Heavy\fs105\b0\fscx100.00\fscy100\fsp0\bord5\shad0\1c&HFFFFFF&\3c&H000000&\frz0\pos(960,958)}然后就准备冬眠吧
+Dialogue: 0,0:10:48.28,0:10:50.01,Default,1-s299,0,0,0,,{\an2\fnResource Han Rounded CN Heavy\fs105\b0\fscx75.00\fscy100\fsp0\bord5\shad0\1c&HFFFFFF&\3c&H000000&\frz0\pos(960,958)}那就拜拜啦

@@ -1,0 +1,1126 @@
+created_by = "2656d3"
+start = 213.546
+end = 424.024
+
+[[operations]]
+op = "edit"
+segment_id = "1-s93"
+start = 213.546
+end = 214.581
+ja = "到着"
+
+[[operations]]
+op = "merge"
+source_ids = ["1-s94", "1-s95"]
+merged_id = "1-s94"
+ja = "こちらが本命の「もみじ台」"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s94"
+start = 214.581
+end = 216.983
+skip_checks = [{code="subtitle_gap_too_short",reason="原片紧接到着换字"}]
+
+[[operations]]
+op = "edit"
+segment_id = "1-s96"
+start = 216.983
+end = 217.851
+ja = "ｵｵ〜"
+skip_checks = [{code="subtitle_gap_too_short",reason="原片直接切入感叹"}]
+
+[[operations]]
+op = "insert"
+segment_id = "1-s96b"
+start = 217.851
+end = 219.252
+speaker = "speaker_0"
+ja = "いっぱいいますね"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s96b"
+skip_checks = [{code="subtitle_gap_too_short",reason="原片感叹后连续换字"}]
+
+[[operations]]
+op = "edit"
+segment_id = "1-s97"
+start = 219.252
+end = 221.588
+ja = "やっと“紅葉狩り”ができそうです"
+skip_checks = [{code="subtitle_gap_too_short",reason="特写大字直接接上前句"}]
+
+[[operations]]
+op = "edit"
+segment_id = "1-s98"
+start = 221.588
+end = 222.088
+ja = "そう"
+skip_checks = [{code="subtitle_gap_too_short",reason="原画单独强调そう"}]
+
+[[operations]]
+op = "insert"
+segment_id = "1-s98b"
+start = 222.088
+end = 224.191
+speaker = "speaker_0"
+ja = "狙っていたのは若い葉ではなく"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s98b"
+skip_checks = [{code="subtitle_gap_too_short",reason="原片紧接そう换字"}]
+
+[[operations]]
+op = "insert"
+segment_id = "1-s98c"
+start = 224.191
+end = 225.159
+speaker = "speaker_0"
+ja = "落ち葉"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s98c"
+skip_checks = [{code="subtitle_gap_too_short",reason="保留落ち葉大字切入时机"}]
+
+[[operations]]
+op = "edit"
+segment_id = "1-s99"
+start = 225.159
+end = 226.226
+ja = "果物同様"
+skip_checks = [{code="subtitle_gap_too_short",reason="原画大字后直接换字"}]
+
+[[operations]]
+op = "edit"
+segment_id = "1-s100"
+start = 226.226
+end = 227.494
+ja = "熟れて食べ頃になったら"
+skip_checks = [{code="subtitle_gap_too_short",reason="原片同句连续换字"}]
+
+[[operations]]
+op = "insert"
+segment_id = "1-s100b"
+start = 227.494
+end = 228.896
+speaker = "speaker_0"
+ja = "落ちてきますからね"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s100b"
+skip_checks = [{code="subtitle_gap_too_short",reason="原片直接切到大字结论"}]
+
+[[operations]]
+op = "edit"
+segment_id = "1-s101"
+start = 228.896
+end = 230.764
+ja = "それでは準備していきましょう"
+skip_checks = [{code="subtitle_gap_too_short",reason="原片随切镜连续换字"}]
+
+[[operations]]
+op = "merge"
+source_ids = ["1-s102","1-s103"]
+merged_id = "1-s102"
+ja = "いい感じの棒、発見"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s102"
+start = 230.764
+end = 232.599
+skip_checks = [{code="subtitle_gap_too_short",reason="原片直接换字"},{code="ja_common_punctuation",reason="原画以顿号隔开发现的对象与动作"}]
+
+[[operations]]
+op = "edit"
+segment_id = "1-s104"
+start = 232.599
+end = 233.400
+ja = "ジャーン"
+skip_checks = [{code="subtitle_gap_too_short",reason="随原片揭晓镜头切入"}]
+
+[[operations]]
+op = "edit"
+segment_id = "1-s105"
+start = 233.400
+end = 235.302
+ja = "仕掛け、完成です"
+skip_checks = [{code="subtitle_gap_too_short",reason="原片紧接音效换字"},{code="ja_common_punctuation",reason="按原画保留停顿"}]
+
+[[operations]]
+op = "edit"
+segment_id = "1-s106"
+start = 235.302
+end = 237.737
+ja = "旬のうちにじゃんじゃん狩猟していきましょう"
+skip_checks = [{code="subtitle_gap_too_short",reason="原片直接换字"}]
+
+[[operations]]
+op = "merge"
+source_ids = ["1-s107","1-s108"]
+merged_id = "1-s107"
+ja = "お、一匹近づいてきましたよ"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s107"
+start = 237.737
+end = 240.740
+skip_checks = [{code="subtitle_gap_too_short",reason="原画同镜直接换字"},{code="ja_common_punctuation",reason="保留原画感叹后的顿号"}]
+
+[[operations]]
+op = "merge"
+source_ids = ["1-s109","1-s110"]
+merged_id = "1-s109"
+ja = "我慢我慢我慢…"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s109"
+start = 240.740
+end = 243.276
+skip_checks = [{code="subtitle_gap_too_short",reason="原画缩小字紧接前句"},{code="ja_terminal_punctuation",reason="原片省略号表现等待"}]
+
+[[operations]]
+op = "edit"
+segment_id = "1-s111"
+start = 243.276
+end = 244.911
+ja = "イマダッ"
+skip_checks = [{code="subtitle_gap_too_short",reason="原画突然切大字"}]
+
+[[operations]]
+op = "edit"
+segment_id = "1-s112"
+start = 244.911
+end = 245.979
+ja = "ヤター"
+skip_checks = [{code="subtitle_gap_too_short",reason="原片直接换字"}]
+
+[[operations]]
+op = "merge"
+source_ids = ["1-s113","1-s114"]
+merged_id = "1-s113"
+ja = "捕獲成功です"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s113"
+start = 245.979
+end = 247.447
+skip_checks = [{code="subtitle_gap_too_short",reason="原画放大时换字"}]
+
+[[operations]]
+op = "edit"
+segment_id = "1-s115"
+start = 247.447
+end = 249.983
+ja = "この調子でじゃんじゃん狩っていきましょう"
+skip_checks = [{code="subtitle_gap_too_short",reason="原片连续换字"}]
+
+[[operations]]
+op = "edit"
+segment_id = "1-s116"
+start = 249.983
+end = 253.220
+ja = "ｷﾀｷﾀｷﾀｷﾀ"
+skip_checks = [{code="subtitle_gap_too_short",reason="原画转为小字连呼"}]
+
+[[operations]]
+op = "edit"
+segment_id = "1-s117"
+start = 253.220
+end = 253.453
+ja = "ヨ"
+skip_checks = [{code="subtitle_gap_too_short",reason="随原片收网瞬间换字"},{code="duration_too_short",reason="原画发力声只闪七帧"}]
+
+[[operations]]
+op = "edit"
+segment_id = "1-s118"
+start = 253.453
+end = 257.925
+ja = "待って待って待って...."
+skip_checks = [{code="subtitle_gap_too_short",reason="原画紧接发力声换字"},{code="ja_common_punctuation",reason="照录原片四点"},{code="ja_terminal_punctuation",reason="四点表示拖长的等待"}]
+
+[[operations]]
+op = "edit"
+segment_id = "1-s119"
+start = 257.925
+end = 258.492
+ja = "ソイ"
+skip_checks = [{code="subtitle_gap_too_short",reason="原片再度收网时换字"}]
+
+[[operations]]
+op = "edit"
+segment_id = "1-s120"
+start = 258.925
+end = 259.626
+ja = "ソイヤ"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s121"
+start = 260.093
+end = 260.527
+ja = "ホイ"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s122"
+start = 261.094
+end = 261.595
+ja = "イマダッ"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s123"
+start = 261.595
+end = 263.664
+ja = "や〜大漁大漁ですね"
+skip_checks = [{code="subtitle_gap_too_short",reason="原画切入战果特写"}]
+
+[[operations]]
+op = "merge"
+source_ids = ["1-s124","1-s125"]
+merged_id = "1-s124"
+ja = "狩り尽くして絶滅させないように"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s124"
+start = 263.664
+end = 265.465
+skip_checks = [{code="subtitle_gap_too_short",reason="原片大字直接切解说"}]
+
+[[operations]]
+op = "edit"
+segment_id = "1-s126"
+start = 265.465
+end = 266.533
+ja = "適量を厳選して"
+skip_checks = [{code="subtitle_gap_too_short",reason="原片同句连续换字"}]
+
+[[operations]]
+op = "insert"
+segment_id = "1-s126b"
+start = 266.533
+end = 268.535
+speaker = "speaker_0"
+ja = "あとはリリースしておきましょう"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s126b"
+skip_checks = [{code="subtitle_gap_too_short",reason="原片同句连续换字"}]
+
+[[operations]]
+op = "edit"
+segment_id = "1-s127"
+start = 268.535
+end = 270.304
+ja = "また来年ひと回り大きくなって"
+skip_checks = [{code="subtitle_gap_too_short",reason="原片直接切到落叶堆"}]
+
+[[operations]]
+op = "insert"
+segment_id = "1-s127b"
+start = 270.304
+end = 271.571
+speaker = "speaker_0"
+ja = "帰っておいで"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s127b"
+skip_checks = [{code="subtitle_gap_too_short",reason="原画后半句独立切入"}]
+
+[[operations]]
+op = "edit"
+segment_id = "1-s128"
+start = 271.571
+end = 273.206
+ja = "さて、紅葉狩りといったら"
+skip_checks = [{code="subtitle_gap_too_short",reason="原片切镜换字"},{code="ja_common_punctuation",reason="原片保留转场词后的顿号"}]
+
+[[operations]]
+op = "insert"
+segment_id = "1-s128b"
+start = 273.206
+end = 275.075
+speaker = "speaker_0"
+ja = "やっぱり外せないもの"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s128b"
+skip_checks = [{code="subtitle_gap_too_short",reason="原画同句直接换字"}]
+
+[[operations]]
+op = "merge"
+source_ids = ["1-s129","1-s130","1-s131"]
+merged_id = "1-s129"
+ja = "「もみじ酒」"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s129"
+start = 275.075
+end = 277.911
+skip_checks = [{code="subtitle_gap_too_short",reason="原画大字揭晓酒名"}]
+
+[[operations]]
+op = "edit"
+segment_id = "1-s132"
+start = 277.911
+end = 279.079
+ja = "浮かべちゃいましょう"
+skip_checks = [{code="subtitle_gap_too_short",reason="原片连续换字"}]
+
+[[operations]]
+op = "edit"
+segment_id = "1-s133"
+start = 279.079
+end = 280.180
+ja = "もみじ"
+skip_checks = [{code="subtitle_gap_too_short",reason="原片单独切入もみじ"}]
+
+[[operations]]
+op = "edit"
+segment_id = "1-s134"
+start = 280.180
+end = 281.948
+ja = "浮かべられないので"
+skip_checks = [{code="subtitle_gap_too_short",reason="原画擦入首笔即开始"}]
+
+[[operations]]
+op = "insert"
+segment_id = "1-s134b"
+start = 281.948
+end = 283.116
+speaker = "speaker_0"
+ja = "入れちゃえ"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s134b"
+skip_checks = [{code="subtitle_gap_too_short",reason="原画突然切大字"}]
+
+[[operations]]
+op = "edit"
+segment_id = "1-s135"
+start = 283.116
+end = 284.818
+ja = "キラキラと反射が赤に透けて"
+skip_checks = [{code="subtitle_gap_too_short",reason="原片切镜换字"}]
+
+[[operations]]
+op = "insert"
+segment_id = "1-s135b"
+start = 284.818
+end = 286.386
+speaker = "speaker_0"
+ja = "非常に綺麗ですね"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s135b"
+skip_checks = [{code="subtitle_gap_too_short",reason="原片放大后半句"}]
+
+[[operations]]
+op = "edit"
+segment_id = "1-s136"
+start = 286.386
+end = 288.221
+ja = "かんぱーい"
+skip_checks = [{code="subtitle_gap_too_short",reason="随举杯镜头换字"}]
+
+[[operations]]
+op = "merge"
+source_ids = ["1-s137","1-s138"]
+merged_id = "1-s137"
+ja = "うーん"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s137"
+start = 288.221
+end = 290.123
+skip_checks = [{code="subtitle_gap_too_short",reason="原片紧接干杯声"}]
+
+[[operations]]
+op = "edit"
+segment_id = "1-s139"
+start = 290.123
+end = 291.525
+ja = "気分がいい"
+skip_checks = [{code="subtitle_gap_too_short",reason="原片直接切入特效大字"}]
+
+[[operations]]
+op = "edit"
+segment_id = "1-s140"
+start = 291.525
+end = 293.293
+ja = "じゃあちょっとつまんじゃいましょうか"
+skip_checks = [{code="subtitle_gap_too_short",reason="原片切镜换字"}]
+
+[[operations]]
+op = "edit"
+segment_id = "1-s141"
+start = 293.293
+end = 294.328
+ja = "モミジ"
+skip_checks = [{code="subtitle_gap_too_short",reason="按原片单独亮出双关词"}]
+
+[[operations]]
+op = "edit"
+segment_id = "1-s142"
+start = 294.328
+end = 295.996
+ja = "ジャーン"
+skip_checks = [{code="subtitle_gap_too_short",reason="食物亮相时切大字"}]
+
+[[operations]]
+op = "edit"
+segment_id = "1-s143"
+start = 295.996
+end = 296.596
+ja = "てこれ"
+skip_checks = [{code="subtitle_gap_too_short",reason="原片吐槽前半拍单独出现"}]
+
+[[operations]]
+op = "edit"
+segment_id = "1-s144"
+start = 296.596
+end = 299.466
+ja = "モミジ(鶏の足)やないかーい"
+skip_checks = [{code="subtitle_gap_too_short",reason="原片随特写揭晓双关"}]
+
+[[operations]]
+op = "edit"
+segment_id = "1-s145"
+start = 300.233
+end = 301.668
+ja = "いただきます"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s146"
+start = 304.004
+end = 305.839
+ja = "うーん"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s147"
+start = 305.839
+end = 306.707
+ja = "硬い"
+skip_checks = [{code="subtitle_gap_too_short",reason="原片突然切入大字评价"}]
+
+[[operations]]
+op = "edit"
+segment_id = "1-s148"
+start = 306.707
+end = 307.741
+ja = "お店のおじさんが"
+skip_checks = [{code="subtitle_gap_too_short",reason="原片切镜换字"}]
+
+[[operations]]
+op = "insert"
+segment_id = "1-s148b"
+start = 307.741
+end = 310.110
+speaker = "speaker_0"
+ja = "「コレ柔らかいプルプル、オイシヨ〜」"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s148b"
+skip_checks = [{code="subtitle_gap_too_short",reason="原片引语与叙述分别定时"},{code="ja_common_punctuation",reason="保留原片引语中的顿号"}]
+
+[[operations]]
+op = "edit"
+segment_id = "1-s149"
+start = 310.110
+end = 312.412
+ja = "お酒あったらもドンドン進んじゃう"
+skip_checks = [{code="subtitle_gap_too_short",reason="原片店主引语连续换字"}]
+
+[[operations]]
+op = "edit"
+segment_id = "1-s150"
+start = 312.412
+end = 313.246
+ja = "って言ってたんですが"
+skip_checks = [{code="subtitle_gap_too_short",reason="紧接引语恢复旁白字形"}]
+
+[[operations]]
+op = "edit"
+segment_id = "1-s151"
+start = 313.246
+end = 315.949
+ja = "これもしかして骨は食べないんですかね"
+skip_checks = [{code="subtitle_gap_too_short",reason="原片直接切入自问"}]
+
+[[operations]]
+op = "edit"
+segment_id = "1-s152"
+start = 315.949
+end = 317.918
+ja = "残りはお持ち帰りでいただきます"
+skip_checks = [{code="subtitle_gap_too_short",reason="原片直接换字"}]
+
+[[operations]]
+op = "edit"
+segment_id = "1-s153"
+start = 317.918
+end = 320.353
+ja = "まだやらねばならんことがありますからね"
+skip_checks = [{code="subtitle_gap_too_short",reason="随原画切至山顶换字"}]
+
+[[operations]]
+op = "edit"
+segment_id = "1-s154"
+start = 320.353
+end = 321.988
+ja = "下山して移動していきましょう"
+skip_checks = [{code="subtitle_gap_too_short",reason="原片连续换字"}]
+
+[[operations]]
+op = "edit"
+segment_id = "1-s155"
+start = 324.090
+end = 327.194
+ja = "どう考えても1号路の方がモミジだらけ"
+skip_checks = [{code="subtitle_gap_too_short",reason="原片切入整行大字"}]
+
+[[operations]]
+op = "insert"
+segment_id = "1-s154b"
+start = 321.988
+end = 324.090
+speaker = "speaker_0"
+ja = "ちなみに下りは1号路で帰ったんですが"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s154b"
+skip_checks = [{code="subtitle_gap_too_short",reason="原画随下山镜头换字"}]
+
+[[operations]]
+op = "edit"
+segment_id = "1-s156"
+start = 327.194
+end = 328.929
+ja = "これからモミジの狩猟へ向かう方は"
+skip_checks = [{code="subtitle_gap_too_short",reason="原片大字后切回常规字"}]
+
+[[operations]]
+op = "insert"
+segment_id = "1-s156b"
+start = 328.929
+end = 330.864
+speaker = "speaker_0"
+ja = "1号路がおすすめです"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s156b"
+skip_checks = [{code="subtitle_gap_too_short",reason="原片单独给出路线结论"}]
+
+[[operations]]
+op = "edit"
+segment_id = "1-s157"
+start = 330.864
+end = 332.032
+ja = "自販機もありました"
+skip_checks = [{code="subtitle_gap_too_short",reason="随原片切到自贩机"}]
+
+[[operations]]
+op = "edit"
+segment_id = "1-s158"
+start = 332.032
+end = 334.101
+ja = "中腹の水は190yen"
+skip_checks = [{code="subtitle_gap_too_short",reason="价格大字紧接前句"}]
+
+[[operations]]
+op = "insert"
+segment_id = "1-s158b"
+start = 334.101
+end = 336.303
+speaker = "speaker_0"
+ja = "値段は高度と共にあり"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s158b"
+skip_checks = [{code="subtitle_gap_too_short",reason="原画直接切入感想"}]
+
+[[operations]]
+op = "edit"
+segment_id = "1-s159"
+start = 341.341
+end = 342.642
+ja = "ただいまー"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s160"
+start = 342.642
+end = 343.977
+ja = "さて、それでは早速"
+skip_checks = [{code="subtitle_gap_too_short",reason="原片连续换字"},{code="ja_common_punctuation",reason="保留开场转折处的原画停顿"}]
+
+[[operations]]
+op = "insert"
+segment_id = "1-s160b"
+start = 343.977
+end = 345.645
+speaker = "speaker_0"
+ja = "調理していきましょう"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s160b"
+skip_checks = [{code="subtitle_gap_too_short",reason="紧接前句切到黑底大字"}]
+
+[[operations]]
+op = "edit"
+segment_id = "1-s161"
+start = 345.645
+end = 347.414
+ja = "好きなんですよね〜"
+skip_checks = [{code="subtitle_gap_too_short",reason="随原片切回白底"}]
+
+[[operations]]
+op = "edit"
+segment_id = "1-s162"
+start = 347.414
+end = 348.181
+ja = "ジビエ"
+skip_checks = [{code="subtitle_gap_too_short",reason="原片单独亮出黑底大字"}]
+
+[[operations]]
+op = "edit"
+segment_id = "1-s163"
+start = 348.181
+end = 349.783
+ja = "ちょっとしたクサみとクセがあって"
+skip_checks = [{code="subtitle_gap_too_short",reason="原片切回白底解说"}]
+
+[[operations]]
+op = "edit"
+segment_id = "1-s164"
+start = 349.783
+end = 352.853
+ja = "獣肉を喰らっているところに生命を感じます"
+skip_checks = [{code="subtitle_gap_too_short",reason="随原片背景变化换字"}]
+
+[[operations]]
+op = "edit"
+segment_id = "1-s165"
+start = 352.853
+end = 354.621
+ja = "一晩経ったら捕獲したもみじも"
+skip_checks = [{code="subtitle_gap_too_short",reason="原画直接切入下一句"}]
+
+[[operations]]
+op = "edit"
+segment_id = "1-s166"
+start = 354.621
+end = 357.190
+ja = "鮮血から鬱血までの色変化を成していたので"
+skip_checks = [{code="subtitle_gap_too_short",reason="随两色红叶图示换字"}]
+
+[[operations]]
+op = "edit"
+segment_id = "1-s167"
+start = 359.059
+end = 360.594
+ja = "といったところみたいですね"
+skip_checks = [{code="subtitle_gap_too_short",reason="原片黑底后立即切回白底"}]
+
+[[operations]]
+op = "insert"
+segment_id = "1-s166b"
+start = 357.190
+end = 359.059
+speaker = "speaker_0"
+ja = "やはり鮮度が命"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s166b"
+skip_checks = [{code="subtitle_gap_too_short",reason="原画单独强调鲜度"}]
+
+[[operations]]
+op = "edit"
+segment_id = "1-s168"
+start = 360.594
+end = 362.095
+ja = "養殖と違って野生のモミジは"
+skip_checks = [{code="subtitle_gap_too_short",reason="随切入锅中画面换字"}]
+
+[[operations]]
+op = "insert"
+segment_id = "1-s168b"
+start = 362.095
+end = 364.064
+speaker = "speaker_0"
+ja = "サバイバルな分汚れがちなので"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s168b"
+skip_checks = [{code="subtitle_gap_too_short",reason="原片同句连续换字"}]
+
+[[operations]]
+op = "edit"
+segment_id = "1-s169"
+start = 364.064
+end = 364.932
+ja = "よく洗って"
+skip_checks = [{code="subtitle_gap_too_short",reason="原片连续换字"}]
+
+[[operations]]
+op = "insert"
+segment_id = "1-s169b"
+start = 364.932
+end = 365.732
+speaker = "speaker_0"
+ja = "煮沸"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s169b"
+skip_checks = [{code="subtitle_gap_too_short",reason="原画单独切入书法大字"}]
+
+[[operations]]
+op = "edit"
+segment_id = "1-s170"
+start = 365.732
+end = 367.734
+ja = "汚れは強く生き抜いた称号"
+skip_checks = [{code="subtitle_gap_too_short",reason="原画大字后切回解说"}]
+
+[[operations]]
+op = "edit"
+segment_id = "1-s171"
+start = 367.734
+end = 369.202
+ja = "感慨深いですね"
+skip_checks = [{code="subtitle_gap_too_short",reason="原片连续换字"}]
+
+[[operations]]
+op = "edit"
+segment_id = "1-s172"
+start = 369.202
+end = 370.036
+ja = "煮ていたら"
+skip_checks = [{code="subtitle_gap_too_short",reason="随原片切镜换字"}]
+
+[[operations]]
+op = "insert"
+segment_id = "1-s172b"
+start = 370.036
+end = 371.371
+speaker = "speaker_0"
+ja = "なんかどんどん色が落ちて"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s172b"
+skip_checks = [{code="subtitle_gap_too_short",reason="原片切入第一档大字"}]
+
+[[operations]]
+op = "insert"
+segment_id = "1-s172c"
+start = 371.371
+end = 372.906
+speaker = "speaker_0"
+ja = "水が色づき始めたので"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s172c"
+skip_checks = [{code="subtitle_gap_too_short",reason="原画再次放大换字"}]
+
+[[operations]]
+op = "edit"
+segment_id = "1-s173"
+start = 372.906
+end = 374.474
+ja = "早めに取り出します"
+skip_checks = [{code="subtitle_gap_too_short",reason="原画切回常规字"}]
+
+[[operations]]
+op = "edit"
+segment_id = "1-s174"
+start = 374.474
+end = 376.576
+ja = "高熱による殺菌を信頼して"
+skip_checks = [{code="subtitle_gap_too_short",reason="原画大字与提示同时切入"}]
+
+[[operations]]
+op = "insert"
+segment_id = "1-s174b"
+start = 376.576
+end = 378.545
+speaker = "speaker_0"
+ja = "よく水気を拭き取っていきます"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s174b"
+skip_checks = [{code="subtitle_gap_too_short",reason="随原画取出叶子换字"}]
+
+[[operations]]
+op = "edit"
+segment_id = "1-s175"
+start = 378.545
+end = 379.046
+ja = "それでは"
+skip_checks = [{code="subtitle_gap_too_short",reason="原片单独切出转折"}]
+
+[[operations]]
+op = "insert"
+segment_id = "1-s175b"
+start = 379.046
+end = 380.614
+speaker = "speaker_0"
+ja = "溶いた天ぷら粉に潜らせて"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s175b"
+skip_checks = [{code="subtitle_gap_too_short",reason="原画紧接转折换字"}]
+
+[[operations]]
+op = "edit"
+segment_id = "1-s176"
+start = 380.614
+end = 382.115
+ja = "油へGO"
+skip_checks = [{code="subtitle_gap_too_short",reason="原片独立切入书法字"}]
+
+[[operations]]
+op = "merge"
+source_ids = ["1-s177","1-s178"]
+merged_id = "1-s177"
+ja = "いってらっしゃーい"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s177"
+start = 382.115
+end = 384.184
+skip_checks = [{code="subtitle_gap_too_short",reason="随原片入锅镜头换字"}]
+
+[[operations]]
+op = "edit"
+segment_id = "1-s179"
+start = 384.184
+end = 385.252
+ja = "おお〜"
+skip_checks = [{code="subtitle_gap_too_short",reason="原画单独切入感叹"}]
+
+[[operations]]
+op = "edit"
+segment_id = "1-s180"
+start = 385.252
+end = 386.753
+ja = "いい音♪"
+skip_checks = [{code="subtitle_gap_too_short",reason="原画放大换字加音符"}]
+
+[[operations]]
+op = "edit"
+segment_id = "1-s181"
+start = 386.753
+end = 387.320
+ja = "あれ…"
+skip_checks = [{code="subtitle_gap_too_short",reason="原画突然切镜"},{code="ja_terminal_punctuation",reason="保留原片惊疑停顿"}]
+
+[[operations]]
+op = "edit"
+segment_id = "1-s182"
+start = 387.320
+end = 389.155
+ja = "フィーバータイム終了？"
+skip_checks = [{code="subtitle_gap_too_short",reason="原片另起大字问句"}]
+
+[[operations]]
+op = "edit"
+segment_id = "1-s183"
+start = 389.155
+end = 392.125
+ja = "いつまで揚げればいいんだか分かりませんが"
+skip_checks = [{code="subtitle_gap_too_short",reason="原片紧接问句换字"}]
+
+[[operations]]
+op = "edit"
+segment_id = "1-s184"
+start = 392.125
+end = 393.927
+ja = "とりあえず上げてみます"
+skip_checks = [{code="subtitle_gap_too_short",reason="原片以换字区别上げ与揚げ"}]
+
+[[operations]]
+op = "edit"
+segment_id = "1-s185"
+start = 393.927
+end = 395.963
+ja = "揚がっているっぽい"
+skip_checks = [{code="subtitle_gap_too_short",reason="原片同镜连续换字"}]
+
+[[operations]]
+op = "edit"
+segment_id = "1-s186"
+start = 395.963
+end = 396.697
+ja = "多分！"
+skip_checks = [{code="subtitle_gap_too_short",reason="原画突然放大强调多分"}]
+
+[[operations]]
+op = "edit"
+segment_id = "1-s187"
+start = 396.697
+end = 398.432
+ja = "気分もアゲですね"
+skip_checks = [{code="subtitle_gap_too_short",reason="随原片切回油锅换字"}]
+
+[[operations]]
+op = "edit"
+segment_id = "1-s188"
+start = 398.432
+end = 400.333
+ja = "じゃんじゃん↑ていきましょう"
+skip_checks = [{code="subtitle_gap_too_short",reason="原画连续换字保留箭头谐音"}]
+
+[[operations]]
+op = "edit"
+segment_id = "1-s189"
+start = 400.333
+end = 402.101
+ja = "天かすが目立ちますが"
+skip_checks = [{code="subtitle_gap_too_short",reason="原片换字形转折"}]
+
+[[operations]]
+op = "edit"
+segment_id = "1-s190"
+start = 402.101
+end = 404.637
+ja = "してはる屋さんに\n網杓子など存在しないので"
+skip_checks = [{code="subtitle_gap_too_short",reason="原画大字两行紧接上句"},{code="ja_line_break_can_merge_soft",reason="按原画两行在屋さんに后断开"}]
+
+[[operations]]
+op = "insert"
+segment_id = "1-s190b"
+start = 404.637
+end = 405.906
+speaker = "speaker_0"
+ja = "突っ走っていきます"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s190b"
+skip_checks = [{code="subtitle_gap_too_short",reason="原片另起字形切入结论"}]
+
+[[operations]]
+op = "edit"
+segment_id = "1-s191"
+start = 405.906
+end = 407.708
+ja = "これもついでに揚げていきましょう"
+skip_checks = [{code="subtitle_gap_too_short",reason="原片紧接前句换字"}]
+
+[[operations]]
+op = "merge"
+source_ids = ["1-s192","1-s193"]
+merged_id = "1-s192"
+ja = "もみじ饅頭"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s192"
+start = 407.708
+end = 408.976
+skip_checks = [{code="subtitle_gap_too_short",reason="原片单独亮出品名"}]
+
+[[operations]]
+op = "edit"
+segment_id = "1-s194"
+start = 408.976
+end = 411.011
+ja = "さらについでで揚げていきましょうか"
+skip_checks = [{code="subtitle_gap_too_short",reason="原画切入下一种食物"}]
+
+[[operations]]
+op = "insert"
+segment_id = "1-s194b"
+start = 411.011
+end = 412.279
+speaker = "speaker_0"
+ja = "もみじせんべい"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s194b"
+skip_checks = [{code="subtitle_gap_too_short",reason="原片单独亮出品名"}]
+
+[[operations]]
+op = "edit"
+segment_id = "1-s195"
+start = 412.279
+end = 414.481
+ja = "もいっちょついでに揚げていきましょうね"
+skip_checks = [{code="subtitle_gap_too_short",reason="原画切入下一种食物"}]
+
+[[operations]]
+op = "insert"
+segment_id = "1-s195b"
+start = 414.481
+end = 415.616
+speaker = "speaker_0"
+ja = "イチョウ"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s195b"
+skip_checks = [{code="subtitle_gap_too_short",reason="原片单独亮出银杏"}]
+
+[[operations]]
+op = "edit"
+segment_id = "1-s196"
+start = 415.616
+end = 417.251
+ja = "じゃんじゃかアゲてまいります"
+skip_checks = [{code="subtitle_gap_too_short",reason="原画切回常规字"}]
+
+[[operations]]
+op = "edit"
+segment_id = "1-s197"
+start = 417.251
+end = 421.087
+ja = "油で揚げたらなんでもおいしい"
+skip_checks = [{code="subtitle_gap_too_short",reason="随原片大字总结连续切入"}]
+
+[[operations]]
+op = "edit"
+segment_id = "1-s198"
+start = 421.087
+end = 421.788
+ja = "さー"
+skip_checks = [{code="subtitle_gap_too_short",reason="原画切镜单独亮出感叹"}]
+
+[[operations]]
+op = "edit"
+segment_id = "1-s199"
+start = 421.788
+end = 424.024
+ja = "油を切ったらかんせーい"
+skip_checks = [{code="subtitle_gap_too_short",reason="原片切入完成大字"}]

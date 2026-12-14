@@ -1,0 +1,4417 @@
+version = 1
+
+[source]
+kind = "translation"
+generated_at = "2026-12-14T12:36:58.374Z"
+
+[[segments]]
+id = "1-s1"
+start = 0
+end = 1.235
+speaker = "speaker_0"
+ja = "ばんわんこ～"
+zh = "汪上好～"
+
+[[segments]]
+id = "1-s2"
+start = 1.235
+end = 5.372
+speaker = "speaker_0"
+ja = "素直に暖房付ければいいものを粘って粘って限界まで凍えた生活を送っている"
+zh = "明明开个暖气就好了却偏要扛了又扛每天都把自己冻个半死的"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "问候直接切跑马灯"
+
+[[segments.skip_checks]]
+code = "ja_line_hard_limit"
+reason = "整行连续滚动"
+
+[[segments.skip_checks]]
+code = "zh_line_hard_limit"
+reason = "开场长定语随原字连续滚动"
+
+[[segments]]
+id = "1-s3"
+start = 5.372
+end = 7.04
+speaker = "speaker_0"
+ja = "みなさーん"
+zh = "大家——"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "跑马灯直接切呼喊"
+
+[[segments]]
+id = "1-s4"
+start = 7.04
+end = 8.675
+speaker = "speaker_0"
+ja = "なにしてはる～"
+zh = "都在干嘛哈噜～"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "原字直接切换"
+
+[[segments]]
+id = "1-s4a"
+start = 8.675
+end = 9.776
+speaker = "speaker_0"
+ja = "どうも末端冷え性の"
+zh = "大家好 我是手脚冰凉的"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "原字直接切换"
+
+[[segments]]
+id = "1-s4b"
+start = 9.776
+end = 11.211
+speaker = "speaker_0"
+ja = "してはると申します"
+zh = "してはる"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "原字直接切换"
+
+[[segments]]
+id = "1-s5"
+start = 11.211
+end = 14.281
+speaker = "speaker_0"
+ja = "私も毎年エアコンの暖房を\nギリギリまで入れられなくて"
+zh = "我每年也是 扛不住了才开空调制热"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "原字直接切换"
+
+[[segments]]
+id = "1-s6"
+start = 14.281
+end = 15.215
+speaker = "speaker_0"
+ja = "しばらく家の中で"
+zh = "有阵子我在家"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "原字直接切换"
+
+[[segments]]
+id = "1-s6a"
+start = 15.215
+end = 16.15
+speaker = "speaker_0"
+ja = "ダウンジャケットを着て"
+zh = "穿着羽绒服"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "原字逐级放大"
+
+[[segments]]
+id = "1-s6b"
+start = 16.15
+end = 17.117
+speaker = "speaker_0"
+ja = "ニット帽を被り"
+zh = "戴着毛线帽"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "原字逐级放大"
+
+[[segments]]
+id = "1-s7"
+start = 17.117
+end = 18.385
+speaker = "speaker_0"
+ja = "こたつに入りながら"
+zh = "窝在暖桌底下"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "原字逐级放大"
+
+[[segments]]
+id = "1-s7a"
+start = 18.385
+end = 20.454
+speaker = "speaker_0"
+ja = "白い息を出して生活"
+zh = "哈着白气过日子"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "原字逐级放大"
+
+[[segments]]
+id = "1-s8"
+start = 20.454
+end = 22.222
+speaker = "speaker_0"
+ja = "冬はお布団の中に入っていても"
+zh = "冬天钻进被窝也没用"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "原字直接切换"
+
+[[segments]]
+id = "1-s8a"
+start = 22.222
+end = 23.991
+speaker = "speaker_0"
+ja = "元々の体温が終わっているので"
+zh = "毕竟我这体温已经没救了"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "原字直接切换"
+
+[[segments]]
+id = "1-s9"
+start = 23.991
+end = 25.893
+speaker = "speaker_0"
+ja = "外部の人工的な熱でも借りないと"
+zh = "不靠点人工供暖"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "原字直接切换"
+
+[[segments]]
+id = "1-s9a"
+start = 25.893
+end = 27.561
+speaker = "speaker_0"
+ja = "全く暖まらない"
+zh = "根本暖和不起来"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "原字直接切换"
+
+[[segments]]
+id = "1-s10"
+start = 27.561
+end = 29.363
+speaker = "speaker_0"
+ja = "厄介な季節ですね"
+zh = "冬天真麻烦啊"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "原字直接切换"
+
+[[segments]]
+id = "1-s11"
+start = 29.363
+end = 31.732
+speaker = "speaker_0"
+ja = "そんな冬に変遷する今の時期"
+zh = "而眼下这个马上就要入冬的季节"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "原字直接切换"
+
+[[segments]]
+id = "1-s12"
+start = 31.732
+end = 32.299
+speaker = "speaker_0"
+ja = "そう"
+zh = "没错"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "原字直接切换"
+
+[[segments]]
+id = "1-s13"
+start = 32.299
+end = 33.1
+speaker = "speaker_0"
+ja = "秋"
+zh = "秋"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "单字随镜头切入"
+
+[[segments]]
+id = "1-s14"
+start = 33.1
+end = 34.535
+speaker = "speaker_0"
+ja = "(天文学では)秋です"
+zh = "（按天文学算）是秋天"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "紧接秋字显示补充说明"
+
+[[segments]]
+id = "1-s15"
+start = 34.535
+end = 36.604
+speaker = "speaker_0"
+ja = "秋といえば街路樹が色づく季節"
+zh = "一到秋天 路边的树就有了颜色"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "原字直接切换"
+
+[[segments]]
+id = "1-s16"
+start = 36.604
+end = 38.539
+speaker = "speaker_0"
+ja = "やっぱり紅葉ですよね"
+zh = "果然还得是红叶啊"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "原字直接切换"
+
+[[segments]]
+id = "1-s17"
+start = 38.539
+end = 38.939
+speaker = "speaker_0"
+ja = "まあ"
+zh = "不过"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "原字直接切换"
+
+[[segments]]
+id = "1-s17a"
+start = 38.939
+end = 40.841
+speaker = "speaker_0"
+ja = "もともと色はあるのに「色づく」なんて"
+zh = "本来就有颜色 还说什么「有了颜色」"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "原字直接切换"
+
+[[segments]]
+id = "1-s17b"
+start = 40.841
+end = 42.242
+speaker = "speaker_0"
+ja = "失礼しちゃいますが"
+zh = "也太失礼了吧"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "与绿视角同时切入"
+
+[[segments]]
+id = "1-s18"
+start = 42.242
+end = 44.177
+speaker = "speaker_0"
+ja = "とはいえ季節の変わり目を実感する"
+zh = "话虽如此 有个这么明显的标志"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "原字直接切换"
+
+[[segments]]
+id = "1-s19"
+start = 44.177
+end = 46.68
+speaker = "speaker_0"
+ja = "分かりやすい指標があるのは助かります"
+zh = "一看就知道换季了 倒是挺方便"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "原字直接切换"
+
+[[segments]]
+id = "1-s21"
+start = 46.68
+end = 47.38
+speaker = "speaker_0"
+ja = "しかし"
+zh = "然而"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "原字直接切换"
+
+[[segments]]
+id = "1-s22"
+start = 47.38
+end = 48.815
+speaker = "speaker_0"
+ja = "秋は短い"
+zh = "秋天很短"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "原字直接切换"
+
+[[segments]]
+id = "1-s23"
+start = 48.815
+end = 51.918
+speaker = "speaker_0"
+ja = "すぐに葉が落ちて冬が実装されてしまいます"
+zh = "转眼树叶一掉 冬天就上线了"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "原字直接切换"
+
+[[segments]]
+id = "1-s24"
+start = 51.918
+end = 53.687
+speaker = "speaker_0"
+ja = "冬こそ葉っぱをつけたほうが"
+zh = "明明冬天才更该披着叶子"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "原字直接切换"
+
+[[segments]]
+id = "1-s24a"
+start = 53.687
+end = 55.055
+speaker = "speaker_0"
+ja = "あたたかいだろうに..."
+zh = "那样多暖和啊…"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "原字直接切换"
+
+[[segments.skip_checks]]
+code = "ja_common_punctuation"
+reason = "原画用三点表示停顿"
+
+[[segments.skip_checks]]
+code = "ja_terminal_punctuation"
+reason = "保留句尾三点"
+
+[[segments.skip_checks]]
+code = "zh_terminal_punctuation"
+reason = "保留原片三点所示的停顿"
+
+[[segments]]
+id = "1-s25"
+start = 55.055
+end = 56.323
+speaker = "speaker_0"
+ja = "ということで！"
+zh = "所以说！"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "原字直接切换"
+
+[[segments]]
+id = "1-s26"
+start = 56.323
+end = 59.192
+speaker = "speaker_0"
+ja = "今回はそんなせっかちな秋を堪能すべく"
+zh = "为了好好享受这个急性子的秋天"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "原字直接切换"
+
+[[segments]]
+id = "1-s28"
+start = 59.192
+end = 60.36
+speaker = "speaker_0"
+ja = "秋の名物"
+zh = "咱们去体验秋日限定的"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "原字直接切换"
+
+[[segments]]
+id = "1-s29"
+start = 60.36
+end = 63.563
+speaker = "speaker_0"
+ja = "「もみじ狩り」"
+zh = "「红叶狩」也就是赏红叶"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "原字直接切换"
+
+[[segments]]
+id = "1-s30"
+start = 63.563
+end = 65.232
+speaker = "speaker_0"
+ja = "楽しみだな"
+zh = "好期待啊"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "原字直接切换"
+
+[[segments]]
+id = "1-s31"
+start = 65.232
+end = 66.333
+speaker = "speaker_0"
+ja = "狩猟"
+zh = "狩猎"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "狩猎笑点直接切入"
+
+[[segments]]
+id = "1-s32"
+start = 72.205
+end = 73.54
+speaker = "speaker_0"
+ja = "さて今回の狩場は"
+zh = "这次的猎场就是"
+
+[[segments]]
+id = "1-s32a"
+start = 73.54
+end = 75.742
+speaker = "speaker_0"
+ja = "毎年多くのもみじ狩猟者が訪れる"
+zh = "每年都有大批红叶猎人造访的"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "原字直接切换"
+
+[[segments]]
+id = "1-s32b"
+start = 75.742
+end = 76.81
+speaker = "speaker_0"
+ja = "高尾山"
+zh = "高尾山"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "地名随镜头切入"
+
+[[segments]]
+id = "1-s33"
+start = 76.81
+end = 79.546
+speaker = "speaker_0"
+ja = "ちょうど「もみじ祭り」がやっているみたいですね"
+zh = "好像正赶上这儿办「红叶祭」"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "原字直接切换"
+
+[[segments]]
+id = "1-s35"
+start = 79.546
+end = 80.781
+speaker = "speaker_0"
+ja = "シーズン真っ盛り"
+zh = "眼下正是旺季"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "原字直接切换"
+
+[[segments]]
+id = "1-s35a"
+start = 80.781
+end = 83.45
+speaker = "speaker_0"
+ja = "今年も土日はとんでもない人の量"
+zh = "今年一到周末 人还是多得吓人"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "原字直接切换"
+
+[[segments]]
+id = "1-s36"
+start = 83.45
+end = 86.753
+speaker = "speaker_0"
+ja = "平日でも時間帯によってかなり混み合う様子です"
+zh = "看样子就连工作日也有高峰期"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "原字直接切换"
+
+[[segments]]
+id = "1-s37"
+start = 86.753
+end = 89.99
+speaker = "speaker_0"
+ja = "ということでお外が少しずつ\n明るくなり始める時間帯"
+zh = "所以我挑了个天刚蒙蒙亮的时候"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "原字直接切换"
+
+[[segments]]
+id = "1-s38"
+start = 89.99
+end = 91.858
+speaker = "speaker_0"
+ja = "朝6時に来てみました"
+zh = "早上6点就来了"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "原字直接切换"
+
+[[segments]]
+id = "1-s39"
+start = 91.858
+end = 94.061
+speaker = "speaker_0"
+ja = "まばらに人がいる感じでしょうか"
+zh = "人倒是稀稀拉拉的"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "原字直接切换"
+
+[[segments]]
+id = "1-s40"
+start = 94.061
+end = 95.528
+speaker = "speaker_0"
+ja = "熊よけの鈴の音がかなり"
+zh = "这驱熊铃一响 简直就是"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "原字直接切换"
+
+[[segments]]
+id = "1-s40a"
+start = 95.528
+end = 96.897
+speaker = "speaker_0"
+ja = "メリークリスマス"
+zh = "圣诞快乐"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "原字直接切换"
+
+[[segments]]
+id = "1-s40b"
+start = 96.897
+end = 98.331
+speaker = "speaker_0"
+ja = "で嬉しいですね"
+zh = "听着就开心"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "原字直接切换"
+
+[[segments]]
+id = "1-s41"
+start = 98.331
+end = 99.365
+speaker = "speaker_0"
+ja = "駅を降りてすぐ"
+zh = "才刚出站"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "原字直接切换"
+
+[[segments]]
+id = "1-s41a"
+start = 99.365
+end = 101.634
+speaker = "speaker_0"
+ja = "すでにモミジ畑が色づいている"
+zh = "一大片枫树就已经有了颜色"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "原字直接切换"
+
+[[segments]]
+id = "1-s42"
+start = 101.634
+end = 103.236
+speaker = "speaker_0"
+ja = "期待できそうです"
+zh = "看来有戏"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "原字直接切换"
+
+[[segments]]
+id = "1-s43"
+start = 103.236
+end = 103.703
+speaker = "speaker_0"
+ja = "あ！"
+zh = "啊！"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "原字直接切换"
+
+[[segments]]
+id = "1-s44"
+start = 103.703
+end = 105.839
+speaker = "speaker_0"
+ja = "因縁のおしるこ"
+zh = "冤家路窄 又是这红豆汤"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "原字直接切换"
+
+[[segments]]
+id = "1-s45"
+start = 105.839
+end = 108.007
+speaker = "speaker_0"
+ja = "前回温まるために買ったんですが"
+zh = "上回买它是想暖暖身子"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "原字直接切换"
+
+[[segments]]
+id = "1-s46"
+start = 108.041
+end = 109.909
+speaker = "speaker_0"
+ja = "と思っておしるこ買ったんですけど"
+zh = "这么想着就买了罐红豆汤"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "回放第一帧空拍，第二帧底字淡入"
+
+[[segments]]
+id = "1-s47"
+start = 109.909
+end = 110.844
+speaker = "speaker_0"
+ja = "これあの..."
+zh = "这个嘛…"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "原字直接切换"
+
+[[segments.skip_checks]]
+code = "ja_common_punctuation"
+reason = "原画用三点表示停顿"
+
+[[segments.skip_checks]]
+code = "ja_terminal_punctuation"
+reason = "保留句尾三点"
+
+[[segments.skip_checks]]
+code = "zh_terminal_punctuation"
+reason = "保留原片三点所示的停顿"
+
+[[segments]]
+id = "1-s48"
+start = 110.844
+end = 112.746
+speaker = "speaker_0"
+ja = "激冷え"
+zh = "冰透了"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "回放特写随字幕切入"
+
+[[segments]]
+id = "1-s48a"
+start = 112.746
+end = 113.646
+speaker = "speaker_0"
+ja = "不良品かと思ったらちゃんと"
+zh = "我还以为机器坏了 结果"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "原字直接切换"
+
+[[segments]]
+id = "1-s50"
+start = 113.646
+end = 116.416
+speaker = "speaker_0"
+ja = "キンキンに冷えたcoldだった"
+zh = "还真是冰得透透的cold"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "回放底字直接切旁白"
+
+[[segments]]
+id = "1-s51"
+start = 116.416
+end = 117.518
+speaker = "speaker_0"
+ja = "リベンジしるこ"
+zh = "再战红豆汤"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "原字直接切换"
+
+[[segments]]
+id = "1-s53"
+start = 117.518
+end = 119.353
+speaker = "speaker_0"
+ja = "今回はしっかりとあたたか～いを"
+zh = "这回是热～的"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "原字直接切换"
+
+[[segments]]
+id = "1-s53a"
+start = 119.353
+end = 120.921
+speaker = "speaker_0"
+ja = "確認させていただきました"
+zh = "我可是仔细确认过了"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "原字直接切换"
+
+[[segments]]
+id = "1-s54"
+start = 120.921
+end = 122.256
+speaker = "speaker_0"
+ja = "でも邪魔なので結局"
+zh = "可拿着碍事 结果"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "原字直接切换"
+
+[[segments]]
+id = "1-s54a"
+start = 122.256
+end = 123.924
+speaker = "speaker_0"
+ja = "同じくらいのスピードで飲み干して"
+zh = "还是跟上回一样一口气喝光"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "与画中画同时切入"
+
+[[segments]]
+id = "1-s55"
+start = 123.924
+end = 125.025
+speaker = "speaker_0"
+ja = "すぐ手放しました"
+zh = "转眼就脱手了"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "回放特写与字幕同切"
+
+[[segments]]
+id = "1-s56"
+start = 125.025
+end = 126.326
+speaker = "speaker_0"
+ja = "地図がありますね"
+zh = "这儿有张地图"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "原字直接切换"
+
+[[segments]]
+id = "1-s57"
+start = 126.326
+end = 129.229
+speaker = "speaker_0"
+ja = "高尾山はいろんなコースから\n登れるので味変ができて"
+zh = "爬高尾山路线多 能换换口味"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "原字直接切换"
+
+[[segments]]
+id = "1-s58"
+start = 129.229
+end = 131.031
+speaker = "speaker_0"
+ja = "ドパガキ大歓喜"
+zh = "多巴胺小鬼狂喜"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "原字直接切换"
+
+[[segments]]
+id = "1-s59"
+start = 131.031
+end = 133.166
+speaker = "speaker_0"
+ja = "なんだかもみじマークがいっぱい付いているので"
+zh = "看这条路上标了好多枫叶"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "原字直接切换"
+
+[[segments]]
+id = "1-s60"
+start = 133.166
+end = 135.035
+speaker = "speaker_0"
+ja = "6号路で行ってみましょう"
+zh = "就走6号线吧"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "原字直接切换"
+
+[[segments]]
+id = "1-s61"
+start = 135.035
+end = 136.937
+speaker = "speaker_0"
+ja = "人工物が苔むしている様って"
+zh = "人造物一长满青苔"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "原字直接切换"
+
+[[segments]]
+id = "1-s62"
+start = 136.937
+end = 140.04
+speaker = "speaker_0"
+ja = "人間の産物がやっと共存の\nスタートラインに立ったような"
+zh = "就像终于迈出了与自然共存的第一步"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "原字直接切换"
+
+[[segments]]
+id = "1-s62a"
+start = 140.04
+end = 141.675
+speaker = "speaker_0"
+ja = "退廃的な雰囲気がヒタヒタで"
+zh = "浸透了颓败的气息"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "原字直接切换"
+
+[[segments]]
+id = "1-s63"
+start = 141.675
+end = 143.31
+speaker = "speaker_0"
+ja = "ありがたいですよね"
+zh = "真是太美好了"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "原字直接切换"
+
+[[segments]]
+id = "1-s64"
+start = 143.31
+end = 144.044
+speaker = "speaker_0"
+ja = "おお～"
+zh = "哇～"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "原字直接切换"
+
+[[segments]]
+id = "1-s65"
+start = 144.044
+end = 145.646
+speaker = "speaker_0"
+ja = "紅葉の絨毯"
+zh = "红叶地毯"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "原字直接切换"
+
+[[segments]]
+id = "1-s66"
+start = 145.646
+end = 147.781
+speaker = "speaker_0"
+ja = "こちらは水でヒタヒタ"
+zh = "这边倒是被水浸透了"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "原字直接切换"
+
+[[segments]]
+id = "1-s67"
+start = 147.781
+end = 150.617
+speaker = "speaker_0"
+ja = "結局頂上までに3-4組とすれ違ったんですが"
+zh = "一路到山顶 跟三四拨人擦肩而过"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "原字直接切换"
+
+[[segments]]
+id = "1-s68"
+start = 150.617
+end = 152.686
+speaker = "speaker_0"
+ja = "のんびり自分のペースで登ればいいのに"
+zh = "明明按自己的节奏慢慢爬就好"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "原字直接切换"
+
+[[segments]]
+id = "1-s68a"
+start = 152.686
+end = 155.756
+speaker = "speaker_0"
+ja = "前に人がいるとどうしても\n負けず嫌いが自己主張してきて"
+zh = "可一看前面有人 我这好胜心就上来了"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "原字直接切换"
+
+[[segments]]
+id = "1-s69"
+start = 155.756
+end = 157.625
+speaker = "speaker_0"
+ja = "絶対に追い越す"
+zh = "我非超你不可"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "书法字特写直接切入"
+
+[[segments]]
+id = "1-s70"
+start = 157.625
+end = 159.526
+speaker = "speaker_0"
+ja = "毎回レースを始めてしまいます"
+zh = "每次都单方面跟人家比起赛来"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "原字直接切换"
+
+[[segments]]
+id = "1-s71"
+start = 159.526
+end = 160.093
+speaker = "speaker_0"
+ja = "登山"
+zh = "爬山"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "登山单独短显后接大字"
+
+[[segments]]
+id = "1-s71a"
+start = 160.093
+end = 161.361
+speaker = "speaker_0"
+ja = "向いていないかも"
+zh = "可能不适合我"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "原字直接切换"
+
+[[segments]]
+id = "1-s72"
+start = 161.361
+end = 163.463
+speaker = "speaker_0"
+ja = "写真を見返していたらほとんど緑で"
+zh = "回头一看 照片里几乎全是绿的"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "原字直接切换"
+
+[[segments]]
+id = "1-s73"
+start = 163.463
+end = 165.465
+speaker = "speaker_0"
+ja = "紅葉狩りにも向いてなさそう"
+zh = "看来赏红叶也不适合我"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "原字直接切换"
+
+[[segments]]
+id = "1-s74"
+start = 169.936
+end = 172.172
+speaker = "speaker_0"
+ja = "さて、そろそろ頂上に到着です"
+zh = "好 马上就到山顶了"
+
+[[segments.skip_checks]]
+code = "ja_common_punctuation"
+reason = "保留原画さて后的顿号"
+
+[[segments]]
+id = "1-s75"
+start = 172.172
+end = 173.94
+speaker = "speaker_0"
+ja = "そして途中沢渡りさせられて"
+zh = "半路上还得蹚过小溪"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "原字直接切换"
+
+[[segments]]
+id = "1-s75a"
+start = 173.94
+end = 175.375
+speaker = "speaker_0"
+ja = "靴がびしょびしょです"
+zh = "鞋都湿透了"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "与画内旁注同时出现"
+
+[[segments]]
+id = "1-s76"
+start = 175.375
+end = 176.076
+speaker = "speaker_0"
+ja = "おお"
+zh = "哇"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "原字直接切换"
+
+[[segments]]
+id = "1-s76a"
+start = 176.076
+end = 179.412
+speaker = "speaker_0"
+ja = "小さい秋が群れをなして大きい秋になっている様"
+zh = "一群小小的秋天 聚成了大大的秋天"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "原字直接切换"
+
+[[segments]]
+id = "1-s77"
+start = 179.412
+end = 180.614
+speaker = "speaker_0"
+ja = "壮観です"
+zh = "真壮观"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "原字直接切换"
+
+[[segments]]
+id = "1-s78"
+start = 180.614
+end = 181.815
+speaker = "speaker_0"
+ja = "おしるこしか飲んでいないので"
+zh = "光喝了罐红豆汤"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "原字直接切换"
+
+[[segments]]
+id = "1-s78a"
+start = 181.815
+end = 184.151
+speaker = "speaker_0"
+ja = "さすがに喉が乾きましたね"
+zh = "这会儿还真有点渴了"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "原字直接切换"
+
+[[segments]]
+id = "1-s79"
+start = 184.151
+end = 185.753
+speaker = "speaker_0"
+ja = "ここまで引っ張った水分"
+zh = "忍了这么久才喝的水"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "原字直接切换"
+
+[[segments]]
+id = "1-s79a"
+start = 185.753
+end = 187.354
+speaker = "speaker_0"
+ja = "さぞ美味しいことで"
+zh = "那得多好喝啊"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "原字直接切换"
+
+[[segments]]
+id = "1-s79b"
+start = 187.354
+end = 188.388
+speaker = "speaker_0"
+ja = "￥260"
+zh = "好贵"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "原价大字打断上句"
+
+[[segments]]
+id = "1-s80"
+start = 188.388
+end = 189.956
+speaker = "speaker_0"
+ja = "場所によってレートが変わる"
+zh = "换个地方 身价就不一样了"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "原字直接切换"
+
+[[segments]]
+id = "1-s80a"
+start = 189.956
+end = 192.525
+speaker = "speaker_0"
+ja = "需要と供給を思い知らされますね"
+zh = "这下可算见识到什么叫供需关系了"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "原字直接切换"
+
+[[segments]]
+id = "1-s81"
+start = 192.525
+end = 193.727
+speaker = "speaker_0"
+ja = "致し方なし"
+zh = "这也没办法"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "原字直接切换"
+
+[[segments]]
+id = "1-s81a"
+start = 193.727
+end = 194.995
+speaker = "speaker_0"
+ja = "ですよねえ"
+zh = "是吧"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "原字直接切换"
+
+[[segments]]
+id = "1-s82"
+start = 194.995
+end = 198.065
+speaker = "speaker_0"
+ja = "せっかくなので山頂の景色も覗いてみましょう"
+zh = "来都来了 也看看山顶的风景吧"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "原字直接切换"
+
+[[segments]]
+id = "1-s83"
+start = 198.065
+end = 199.466
+speaker = "speaker_0"
+ja = "オー"
+zh = "哇——"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "原字直接切换"
+
+[[segments]]
+id = "1-s85"
+start = 199.466
+end = 201.902
+speaker = "speaker_0"
+ja = "富士山が綺麗に見えます"
+zh = "富士山看得一清二楚"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "原字直接切换"
+
+[[segments]]
+id = "1-s86"
+start = 201.902
+end = 203.102
+speaker = "speaker_0"
+ja = "富士山...って"
+zh = "话说这富士山…"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "原字直接切换"
+
+[[segments.skip_checks]]
+code = "ja_common_punctuation"
+reason = "原画三点停顿"
+
+[[segments.skip_checks]]
+code = "zh_terminal_punctuation"
+reason = "保留原片三点所示的停顿"
+
+[[segments]]
+id = "1-s87"
+start = 203.102
+end = 205.105
+speaker = "speaker_0"
+ja = "なんか意外とどこでも見えるな"
+zh = "怎么好像到哪儿都能看见啊"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "原字从左到右揭示"
+
+[[segments]]
+id = "1-s88"
+start = 205.105
+end = 207.541
+speaker = "speaker_0"
+ja = "それでもやっぱりパッとみて富士山ってわかるのは"
+zh = "不过能让人一眼就认出是富士山"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "原字直接切换"
+
+[[segments]]
+id = "1-s89"
+start = 207.541
+end = 209.409
+speaker = "speaker_0"
+ja = "さすがのJAPANランドマーク"
+zh = "不愧是JAPAN的地标"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "原字直接切换"
+
+[[segments]]
+id = "1-s89a"
+start = 209.409
+end = 210.911
+speaker = "speaker_0"
+ja = "さてここから少し進んで"
+zh = "接下来再往前走一段"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "原字直接切换"
+
+[[segments]]
+id = "1-s92"
+start = 210.911
+end = 213.546
+speaker = "speaker_0"
+ja = "最終目的地の狩場へ移動していきます"
+zh = "去最后一站 咱们的猎场"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "原字直接切换"
+
+[[segments]]
+id = "1-s93"
+start = 213.546
+end = 214.581
+speaker = "speaker_0"
+ja = "到着"
+zh = "到了"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "狩场镜头在到达时原字直接切换"
+
+[[segments]]
+id = "1-s94"
+start = 214.581
+end = 216.983
+speaker = "speaker_0"
+ja = "こちらが本命の「もみじ台」"
+zh = "我就是奔着这「红叶台」来的"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "原片紧接到着换字"
+
+[[segments]]
+id = "1-s96"
+start = 216.983
+end = 217.851
+speaker = "speaker_0"
+ja = "ｵｵ〜"
+zh = "哇～"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "原片直接切入感叹"
+
+[[segments]]
+id = "1-s96b"
+start = 217.851
+end = 219.252
+speaker = "speaker_0"
+ja = "いっぱいいますね"
+zh = "好多只啊"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "原片感叹后连续换字"
+
+[[segments]]
+id = "1-s97"
+start = 219.252
+end = 221.588
+speaker = "speaker_0"
+ja = "やっと“紅葉狩り”ができそうです"
+zh = "这下总算能来场“红叶狩”了"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "特写大字直接接上前句"
+
+[[segments]]
+id = "1-s98"
+start = 221.588
+end = 222.088
+speaker = "speaker_0"
+ja = "そう"
+zh = "没错"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "原画单独强调そう"
+
+[[segments]]
+id = "1-s98b"
+start = 222.088
+end = 224.191
+speaker = "speaker_0"
+ja = "狙っていたのは若い葉ではなく"
+zh = "我盯上的可不是嫩叶"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "原片紧接そう换字"
+
+[[segments]]
+id = "1-s98c"
+start = 224.191
+end = 225.159
+speaker = "speaker_0"
+ja = "落ち葉"
+zh = "是落叶"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "保留落ち葉大字切入时机"
+
+[[segments]]
+id = "1-s99"
+start = 225.159
+end = 226.226
+speaker = "speaker_0"
+ja = "果物同様"
+zh = "跟水果一样"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "原画大字后直接换字"
+
+[[segments]]
+id = "1-s100"
+start = 226.226
+end = 227.494
+speaker = "speaker_0"
+ja = "熟れて食べ頃になったら"
+zh = "熟到正好吃的时候"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "原片同句连续换字"
+
+[[segments]]
+id = "1-s100b"
+start = 227.494
+end = 228.896
+speaker = "speaker_0"
+ja = "落ちてきますからね"
+zh = "就自己掉下来了"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "原片直接切到大字结论"
+
+[[segments]]
+id = "1-s101"
+start = 228.896
+end = 230.764
+speaker = "speaker_0"
+ja = "それでは準備していきましょう"
+zh = "那就开始准备吧"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "原片随切镜连续换字"
+
+[[segments]]
+id = "1-s102"
+start = 230.764
+end = 232.599
+speaker = "speaker_0"
+ja = "いい感じの棒、発見"
+zh = "发现一根趁手的木棍"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "原片直接换字"
+
+[[segments.skip_checks]]
+code = "ja_common_punctuation"
+reason = "原画以顿号隔开发现的对象与动作"
+
+[[segments]]
+id = "1-s104"
+start = 232.599
+end = 233.4
+speaker = "speaker_0"
+ja = "ジャーン"
+zh = "锵——"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "随原片揭晓镜头切入"
+
+[[segments]]
+id = "1-s105"
+start = 233.4
+end = 235.302
+speaker = "speaker_0"
+ja = "仕掛け、完成です"
+zh = "陷阱布置好了"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "原片紧接音效换字"
+
+[[segments.skip_checks]]
+code = "ja_common_punctuation"
+reason = "按原画保留停顿"
+
+[[segments]]
+id = "1-s106"
+start = 235.302
+end = 237.737
+speaker = "speaker_0"
+ja = "旬のうちにじゃんじゃん狩猟していきましょう"
+zh = "趁着正当季 咱们多猎几只吧"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "原片直接换字"
+
+[[segments]]
+id = "1-s107"
+start = 237.737
+end = 240.74
+speaker = "speaker_0"
+ja = "お、一匹近づいてきましたよ"
+zh = "哦 有一只走过来了"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "原画同镜直接换字"
+
+[[segments.skip_checks]]
+code = "ja_common_punctuation"
+reason = "保留原画感叹后的顿号"
+
+[[segments]]
+id = "1-s109"
+start = 240.74
+end = 243.276
+speaker = "speaker_0"
+ja = "我慢我慢我慢…"
+zh = "忍住 忍住 忍住…"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "原画缩小字紧接前句"
+
+[[segments.skip_checks]]
+code = "ja_terminal_punctuation"
+reason = "原片省略号表现等待"
+
+[[segments.skip_checks]]
+code = "zh_terminal_punctuation"
+reason = "跟着原画屏息等待猎物靠近"
+
+[[segments]]
+id = "1-s111"
+start = 243.276
+end = 244.911
+speaker = "speaker_0"
+ja = "イマダッ"
+zh = "就是现在"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "原画突然切大字"
+
+[[segments]]
+id = "1-s112"
+start = 244.911
+end = 245.979
+speaker = "speaker_0"
+ja = "ヤター"
+zh = "好耶"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "原片直接换字"
+
+[[segments]]
+id = "1-s113"
+start = 245.979
+end = 247.447
+speaker = "speaker_0"
+ja = "捕獲成功です"
+zh = "捕获成功"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "原画放大时换字"
+
+[[segments]]
+id = "1-s115"
+start = 247.447
+end = 249.983
+speaker = "speaker_0"
+ja = "この調子でじゃんじゃん狩っていきましょう"
+zh = "就照这势头 再多猎几只吧"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "原片连续换字"
+
+[[segments]]
+id = "1-s116"
+start = 249.983
+end = 253.22
+speaker = "speaker_0"
+ja = "ｷﾀｷﾀｷﾀｷﾀ"
+zh = "来了来了来了来了"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "原画转为小字连呼"
+
+[[segments]]
+id = "1-s117"
+start = 253.22
+end = 253.453
+speaker = "speaker_0"
+ja = "ヨ"
+zh = "嘿"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "随原片收网瞬间换字"
+
+[[segments.skip_checks]]
+code = "duration_too_short"
+reason = "原画发力声只闪七帧"
+
+[[segments]]
+id = "1-s118"
+start = 253.453
+end = 257.925
+speaker = "speaker_0"
+ja = "待って待って待って...."
+zh = "等等 等等 等等…"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "原画紧接发力声换字"
+
+[[segments.skip_checks]]
+code = "ja_common_punctuation"
+reason = "照录原片四点"
+
+[[segments.skip_checks]]
+code = "ja_terminal_punctuation"
+reason = "四点表示拖长的等待"
+
+[[segments.skip_checks]]
+code = "zh_terminal_punctuation"
+reason = "保留原片延长等待的停顿"
+
+[[segments]]
+id = "1-s119"
+start = 257.925
+end = 258.492
+speaker = "speaker_0"
+ja = "ソイ"
+zh = "嘿"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "原片再度收网时换字"
+
+[[segments]]
+id = "1-s120"
+start = 258.925
+end = 259.626
+speaker = "speaker_0"
+ja = "ソイヤ"
+zh = "嘿呀"
+
+[[segments]]
+id = "1-s121"
+start = 260.093
+end = 260.527
+speaker = "speaker_0"
+ja = "ホイ"
+zh = "嚯"
+
+[[segments]]
+id = "1-s122"
+start = 261.094
+end = 261.595
+speaker = "speaker_0"
+ja = "イマダッ"
+zh = "就是现在"
+
+[[segments]]
+id = "1-s123"
+start = 261.595
+end = 263.664
+speaker = "speaker_0"
+ja = "や〜大漁大漁ですね"
+zh = "哎呀～大丰收啊大丰收"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "原画切入战果特写"
+
+[[segments]]
+id = "1-s124"
+start = 263.664
+end = 265.465
+speaker = "speaker_0"
+ja = "狩り尽くして絶滅させないように"
+zh = "可不能把它们抓到灭绝"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "原片大字直接切解说"
+
+[[segments]]
+id = "1-s126"
+start = 265.465
+end = 266.533
+speaker = "speaker_0"
+ja = "適量を厳選して"
+zh = "精挑细选留几只"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "原片同句连续换字"
+
+[[segments]]
+id = "1-s126b"
+start = 266.533
+end = 268.535
+speaker = "speaker_0"
+ja = "あとはリリースしておきましょう"
+zh = "剩下的就放生吧"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "原片同句连续换字"
+
+[[segments]]
+id = "1-s127"
+start = 268.535
+end = 270.304
+speaker = "speaker_0"
+ja = "また来年ひと回り大きくなって"
+zh = "等明年长大一圈"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "原片直接切到落叶堆"
+
+[[segments]]
+id = "1-s127b"
+start = 270.304
+end = 271.571
+speaker = "speaker_0"
+ja = "帰っておいで"
+zh = "再回来哦"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "原画后半句独立切入"
+
+[[segments]]
+id = "1-s128"
+start = 271.571
+end = 273.206
+speaker = "speaker_0"
+ja = "さて、紅葉狩りといったら"
+zh = "说到赏红叶"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "原片切镜换字"
+
+[[segments.skip_checks]]
+code = "ja_common_punctuation"
+reason = "原片保留转场词后的顿号"
+
+[[segments]]
+id = "1-s128b"
+start = 273.206
+end = 275.075
+speaker = "speaker_0"
+ja = "やっぱり外せないもの"
+zh = "果然还是少不了这个"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "原画同句直接换字"
+
+[[segments]]
+id = "1-s129"
+start = 275.075
+end = 277.911
+speaker = "speaker_0"
+ja = "「もみじ酒」"
+zh = "「红叶酒」"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "原画大字揭晓酒名"
+
+[[segments]]
+id = "1-s132"
+start = 277.911
+end = 279.079
+speaker = "speaker_0"
+ja = "浮かべちゃいましょう"
+zh = "让它漂在酒面上吧"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "原片连续换字"
+
+[[segments]]
+id = "1-s133"
+start = 279.079
+end = 280.18
+speaker = "speaker_0"
+ja = "もみじ"
+zh = "红叶"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "原片单独切入もみじ"
+
+[[segments]]
+id = "1-s134"
+start = 280.18
+end = 281.948
+speaker = "speaker_0"
+ja = "浮かべられないので"
+zh = "既然漂不起来"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "原画擦入首笔即开始"
+
+[[segments]]
+id = "1-s134b"
+start = 281.948
+end = 283.116
+speaker = "speaker_0"
+ja = "入れちゃえ"
+zh = "干脆塞进去"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "原画突然切大字"
+
+[[segments]]
+id = "1-s135"
+start = 283.116
+end = 284.818
+speaker = "speaker_0"
+ja = "キラキラと反射が赤に透けて"
+zh = "光透过红叶 一闪一闪的"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "原片切镜换字"
+
+[[segments]]
+id = "1-s135b"
+start = 284.818
+end = 286.386
+speaker = "speaker_0"
+ja = "非常に綺麗ですね"
+zh = "真漂亮啊"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "原片放大后半句"
+
+[[segments]]
+id = "1-s136"
+start = 286.386
+end = 288.221
+speaker = "speaker_0"
+ja = "かんぱーい"
+zh = "干杯——"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "随举杯镜头换字"
+
+[[segments]]
+id = "1-s137"
+start = 288.221
+end = 290.123
+speaker = "speaker_0"
+ja = "うーん"
+zh = "嗯——"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "原片紧接干杯声"
+
+[[segments]]
+id = "1-s139"
+start = 290.123
+end = 291.525
+speaker = "speaker_0"
+ja = "気分がいい"
+zh = "真舒坦"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "原片直接切入特效大字"
+
+[[segments]]
+id = "1-s140"
+start = 291.525
+end = 293.293
+speaker = "speaker_0"
+ja = "じゃあちょっとつまんじゃいましょうか"
+zh = "那就来点下酒菜吧"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "原片切镜换字"
+
+[[segments]]
+id = "1-s141"
+start = 293.293
+end = 294.328
+speaker = "speaker_0"
+ja = "モミジ"
+zh = "红叶"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "按原片单独亮出双关词"
+
+[[segments]]
+id = "1-s142"
+start = 294.328
+end = 295.996
+speaker = "speaker_0"
+ja = "ジャーン"
+zh = "锵——"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "食物亮相时切大字"
+
+[[segments]]
+id = "1-s143"
+start = 295.996
+end = 296.596
+speaker = "speaker_0"
+ja = "てこれ"
+zh = "这不"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "原片吐槽前半拍单独出现"
+
+[[segments]]
+id = "1-s144"
+start = 296.596
+end = 299.466
+speaker = "speaker_0"
+ja = "モミジ(鶏の足)やないかーい"
+zh = "就是另一种红叶（鸡爪）嘛"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "原片随特写揭晓双关"
+
+[[segments]]
+id = "1-s145"
+start = 300.233
+end = 301.668
+speaker = "speaker_0"
+ja = "いただきます"
+zh = "我开动了"
+
+[[segments]]
+id = "1-s146"
+start = 304.004
+end = 305.839
+speaker = "speaker_0"
+ja = "うーん"
+zh = "嗯——"
+
+[[segments]]
+id = "1-s147"
+start = 305.839
+end = 306.707
+speaker = "speaker_0"
+ja = "硬い"
+zh = "好硬"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "原片突然切入大字评价"
+
+[[segments]]
+id = "1-s148"
+start = 306.707
+end = 307.741
+speaker = "speaker_0"
+ja = "お店のおじさんが"
+zh = "店里的大叔说"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "原片切镜换字"
+
+[[segments]]
+id = "1-s148b"
+start = 307.741
+end = 310.11
+speaker = "speaker_0"
+ja = "「コレ柔らかいプルプル、オイシヨ〜」"
+zh = "「这个软软弹弹的 好吃哟～」"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "原片引语与叙述分别定时"
+
+[[segments.skip_checks]]
+code = "ja_common_punctuation"
+reason = "保留原片引语中的顿号"
+
+[[segments]]
+id = "1-s149"
+start = 310.11
+end = 312.412
+speaker = "speaker_0"
+ja = "お酒あったらもドンドン進んじゃう"
+zh = "再配点酒 保准一口接一口"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "原片店主引语连续换字"
+
+[[segments]]
+id = "1-s150"
+start = 312.412
+end = 313.246
+speaker = "speaker_0"
+ja = "って言ってたんですが"
+zh = "话是这么说"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "紧接引语恢复旁白字形"
+
+[[segments]]
+id = "1-s151"
+start = 313.246
+end = 315.949
+speaker = "speaker_0"
+ja = "これもしかして骨は食べないんですかね"
+zh = "该不会骨头不用吃吧"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "原片直接切入自问"
+
+[[segments]]
+id = "1-s152"
+start = 315.949
+end = 317.918
+speaker = "speaker_0"
+ja = "残りはお持ち帰りでいただきます"
+zh = "剩下的我就打包回去吃了"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "原片直接换字"
+
+[[segments]]
+id = "1-s153"
+start = 317.918
+end = 320.353
+speaker = "speaker_0"
+ja = "まだやらねばならんことがありますからね"
+zh = "毕竟还有件事非做不可"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "随原画切至山顶换字"
+
+[[segments]]
+id = "1-s154"
+start = 320.353
+end = 321.988
+speaker = "speaker_0"
+ja = "下山して移動していきましょう"
+zh = "走吧 咱们下山"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "原片连续换字"
+
+[[segments]]
+id = "1-s154b"
+start = 321.988
+end = 324.09
+speaker = "speaker_0"
+ja = "ちなみに下りは1号路で帰ったんですが"
+zh = "顺带一提 我下山走的是1号线"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "原画随下山镜头换字"
+
+[[segments]]
+id = "1-s155"
+start = 324.09
+end = 327.194
+speaker = "speaker_0"
+ja = "どう考えても1号路の方がモミジだらけ"
+zh = "怎么看都是1号线的红叶更多"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "原片切入整行大字"
+
+[[segments]]
+id = "1-s156"
+start = 327.194
+end = 328.929
+speaker = "speaker_0"
+ja = "これからモミジの狩猟へ向かう方は"
+zh = "各位要是也想来猎红叶"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "原片大字后切回常规字"
+
+[[segments]]
+id = "1-s156b"
+start = 328.929
+end = 330.864
+speaker = "speaker_0"
+ja = "1号路がおすすめです"
+zh = "推荐走1号线"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "原片单独给出路线结论"
+
+[[segments]]
+id = "1-s157"
+start = 330.864
+end = 332.032
+speaker = "speaker_0"
+ja = "自販機もありました"
+zh = "还有自动售货机"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "随原片切到自贩机"
+
+[[segments]]
+id = "1-s158"
+start = 332.032
+end = 334.101
+speaker = "speaker_0"
+ja = "中腹の水は190yen"
+zh = "半山腰的水190日元"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "价格大字紧接前句"
+
+[[segments]]
+id = "1-s158b"
+start = 334.101
+end = 336.303
+speaker = "speaker_0"
+ja = "値段は高度と共にあり"
+zh = "海拔有多高 价格就有多高"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "原画直接切入感想"
+
+[[segments]]
+id = "1-s159"
+start = 341.341
+end = 342.642
+speaker = "speaker_0"
+ja = "ただいまー"
+zh = "我回来啦——"
+
+[[segments]]
+id = "1-s160"
+start = 342.642
+end = 343.977
+speaker = "speaker_0"
+ja = "さて、それでは早速"
+zh = "好 事不宜迟"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "原片连续换字"
+
+[[segments.skip_checks]]
+code = "ja_common_punctuation"
+reason = "保留开场转折处的原画停顿"
+
+[[segments]]
+id = "1-s160b"
+start = 343.977
+end = 345.645
+speaker = "speaker_0"
+ja = "調理していきましょう"
+zh = "这就下厨吧"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "紧接前句切到黑底大字"
+
+[[segments]]
+id = "1-s161"
+start = 345.645
+end = 347.414
+speaker = "speaker_0"
+ja = "好きなんですよね〜"
+zh = "我可喜欢吃了～"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "随原片切回白底"
+
+[[segments]]
+id = "1-s162"
+start = 347.414
+end = 348.181
+speaker = "speaker_0"
+ja = "ジビエ"
+zh = "野味"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "原片单独亮出黑底大字"
+
+[[segments]]
+id = "1-s163"
+start = 348.181
+end = 349.783
+speaker = "speaker_0"
+ja = "ちょっとしたクサみとクセがあって"
+zh = "有点腥膻 味道挺特别"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "原片切回白底解说"
+
+[[segments]]
+id = "1-s164"
+start = 349.783
+end = 352.853
+speaker = "speaker_0"
+ja = "獣肉を喰らっているところに生命を感じます"
+zh = "大口啃着兽肉 就能感受到生命"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "随原片背景变化换字"
+
+[[segments]]
+id = "1-s165"
+start = 352.853
+end = 354.621
+speaker = "speaker_0"
+ja = "一晩経ったら捕獲したもみじも"
+zh = "抓来的红叶才放了一夜"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "原画直接切入下一句"
+
+[[segments]]
+id = "1-s166"
+start = 354.621
+end = 357.191
+speaker = "speaker_0"
+ja = "鮮血から鬱血までの色変化を成していたので"
+zh = "就从鲜血的颜色变成了淤血的颜色"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "随两色红叶图示换字"
+
+[[segments]]
+id = "1-s166b"
+start = 357.191
+end = 359.059
+speaker = "speaker_0"
+ja = "やはり鮮度が命"
+zh = "果然 鲜度就是生命"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "原画单独强调鲜度"
+
+[[segments]]
+id = "1-s167"
+start = 359.059
+end = 360.594
+speaker = "speaker_0"
+ja = "といったところみたいですね"
+zh = "看来是这么回事啊"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "原片黑底后立即切回白底"
+
+[[segments]]
+id = "1-s168"
+start = 360.594
+end = 362.095
+speaker = "speaker_0"
+ja = "養殖と違って野生のモミジは"
+zh = "野生红叶跟养殖的不一样"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "随切入锅中画面换字"
+
+[[segments]]
+id = "1-s168b"
+start = 362.095
+end = 364.064
+speaker = "speaker_0"
+ja = "サバイバルな分汚れがちなので"
+zh = "在野外求生 难免弄得一身脏"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "原片同句连续换字"
+
+[[segments]]
+id = "1-s169"
+start = 364.064
+end = 364.932
+speaker = "speaker_0"
+ja = "よく洗って"
+zh = "仔细洗干净"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "原片连续换字"
+
+[[segments]]
+id = "1-s169b"
+start = 364.932
+end = 365.732
+speaker = "speaker_0"
+ja = "煮沸"
+zh = "煮沸"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "原画单独切入书法大字"
+
+[[segments]]
+id = "1-s170"
+start = 365.732
+end = 367.734
+speaker = "speaker_0"
+ja = "汚れは強く生き抜いた称号"
+zh = "污渍是顽强求生的勋章"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "原画大字后切回解说"
+
+[[segments]]
+id = "1-s171"
+start = 367.734
+end = 369.202
+speaker = "speaker_0"
+ja = "感慨深いですね"
+zh = "真叫人感慨啊"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "原片连续换字"
+
+[[segments]]
+id = "1-s172"
+start = 369.202
+end = 370.036
+speaker = "speaker_0"
+ja = "煮ていたら"
+zh = "煮着煮着"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "随原片切镜换字"
+
+[[segments]]
+id = "1-s172b"
+start = 370.036
+end = 371.371
+speaker = "speaker_0"
+ja = "なんかどんどん色が落ちて"
+zh = "怎么还一个劲儿地掉色"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "原片切入第一档大字"
+
+[[segments]]
+id = "1-s172c"
+start = 371.371
+end = 372.906
+speaker = "speaker_0"
+ja = "水が色づき始めたので"
+zh = "水都开始上色了"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "原画再次放大换字"
+
+[[segments]]
+id = "1-s173"
+start = 372.906
+end = 374.474
+speaker = "speaker_0"
+ja = "早めに取り出します"
+zh = "还是赶紧捞出来吧"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "原画切回常规字"
+
+[[segments]]
+id = "1-s174"
+start = 374.474
+end = 376.576
+speaker = "speaker_0"
+ja = "高熱による殺菌を信頼して"
+zh = "就相信高温能杀菌吧"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "原画大字与提示同时切入"
+
+[[segments]]
+id = "1-s174b"
+start = 376.576
+end = 378.545
+speaker = "speaker_0"
+ja = "よく水気を拭き取っていきます"
+zh = "把水分仔细擦干"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "随原画取出叶子换字"
+
+[[segments]]
+id = "1-s175"
+start = 378.545
+end = 379.046
+speaker = "speaker_0"
+ja = "それでは"
+zh = "接着"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "原片单独切出转折"
+
+[[segments]]
+id = "1-s175b"
+start = 379.046
+end = 380.614
+speaker = "speaker_0"
+ja = "溶いた天ぷら粉に潜らせて"
+zh = "裹上调好的天妇罗面糊"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "原画紧接转折换字"
+
+[[segments]]
+id = "1-s176"
+start = 380.614
+end = 382.115
+speaker = "speaker_0"
+ja = "油へGO"
+zh = "下油锅"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "原片独立切入书法字"
+
+[[segments]]
+id = "1-s177"
+start = 382.115
+end = 384.184
+speaker = "speaker_0"
+ja = "いってらっしゃーい"
+zh = "一路顺风——"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "随原片入锅镜头换字"
+
+[[segments]]
+id = "1-s179"
+start = 384.184
+end = 385.252
+speaker = "speaker_0"
+ja = "おお〜"
+zh = "哦哦～"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "原画单独切入感叹"
+
+[[segments]]
+id = "1-s180"
+start = 385.252
+end = 386.753
+speaker = "speaker_0"
+ja = "いい音♪"
+zh = "真好听♪"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "原画放大换字加音符"
+
+[[segments]]
+id = "1-s181"
+start = 386.753
+end = 387.32
+speaker = "speaker_0"
+ja = "あれ…"
+zh = "咦…"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "原画突然切镜"
+
+[[segments.skip_checks]]
+code = "ja_terminal_punctuation"
+reason = "保留原片惊疑停顿"
+
+[[segments.skip_checks]]
+code = "zh_terminal_punctuation"
+reason = "与原画「あれ…」的停顿一致"
+
+[[segments]]
+id = "1-s182"
+start = 387.32
+end = 389.155
+speaker = "speaker_0"
+ja = "フィーバータイム終了？"
+zh = "狂欢时间结束了？"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "原片另起大字问句"
+
+[[segments]]
+id = "1-s183"
+start = 389.155
+end = 392.125
+speaker = "speaker_0"
+ja = "いつまで揚げればいいんだか分かりませんが"
+zh = "也不知道得炸到什么时候"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "原片紧接问句换字"
+
+[[segments]]
+id = "1-s184"
+start = 392.125
+end = 393.927
+speaker = "speaker_0"
+ja = "とりあえず上げてみます"
+zh = "总之先捞起来看看"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "原片以换字区别上げ与揚げ"
+
+[[segments]]
+id = "1-s185"
+start = 393.927
+end = 395.963
+speaker = "speaker_0"
+ja = "揚がっているっぽい"
+zh = "看着像是炸好了"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "原片同镜连续换字"
+
+[[segments]]
+id = "1-s186"
+start = 395.963
+end = 396.697
+speaker = "speaker_0"
+ja = "多分！"
+zh = "大概吧！"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "原画突然放大强调多分"
+
+[[segments]]
+id = "1-s187"
+start = 396.697
+end = 398.432
+speaker = "speaker_0"
+ja = "気分もアゲですね"
+zh = "我也嗨起来了"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "随原片切回油锅换字"
+
+[[segments]]
+id = "1-s188"
+start = 398.432
+end = 400.333
+speaker = "speaker_0"
+ja = "じゃんじゃん↑ていきましょう"
+zh = "接着炸起来↑"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "原画连续换字保留箭头谐音"
+
+[[segments]]
+id = "1-s189"
+start = 400.333
+end = 402.101
+speaker = "speaker_0"
+ja = "天かすが目立ちますが"
+zh = "锅里的面渣是挺扎眼的"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "原片换字形转折"
+
+[[segments]]
+id = "1-s190"
+start = 402.101
+end = 404.637
+speaker = "speaker_0"
+ja = "してはる屋さんに\n網杓子など存在しないので"
+zh = "可してはる小店连把漏勺都没有"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "原画大字两行紧接上句"
+
+[[segments.skip_checks]]
+code = "ja_line_break_can_merge_soft"
+reason = "按原画两行在屋さんに后断开"
+
+[[segments]]
+id = "1-s190b"
+start = 404.637
+end = 405.906
+speaker = "speaker_0"
+ja = "突っ走っていきます"
+zh = "不管了 继续炸"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "原片另起字形切入结论"
+
+[[segments]]
+id = "1-s191"
+start = 405.906
+end = 407.708
+speaker = "speaker_0"
+ja = "これもついでに揚げていきましょう"
+zh = "顺手把这个也炸了吧"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "原片紧接前句换字"
+
+[[segments]]
+id = "1-s192"
+start = 407.708
+end = 408.976
+speaker = "speaker_0"
+ja = "もみじ饅頭"
+zh = "红叶馒头"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "原片单独亮出品名"
+
+[[segments]]
+id = "1-s194"
+start = 408.976
+end = 411.011
+speaker = "speaker_0"
+ja = "さらについでで揚げていきましょうか"
+zh = "再顺手炸一个吧"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "原画切入下一种食物"
+
+[[segments]]
+id = "1-s194b"
+start = 411.011
+end = 412.279
+speaker = "speaker_0"
+ja = "もみじせんべい"
+zh = "红叶仙贝"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "原片单独亮出品名"
+
+[[segments]]
+id = "1-s195"
+start = 412.279
+end = 414.481
+speaker = "speaker_0"
+ja = "もいっちょついでに揚げていきましょうね"
+zh = "再来一片 顺手也炸了吧"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "原画切入下一种食物"
+
+[[segments]]
+id = "1-s195b"
+start = 414.481
+end = 415.616
+speaker = "speaker_0"
+ja = "イチョウ"
+zh = "银杏叶"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "原片单独亮出银杏"
+
+[[segments]]
+id = "1-s196"
+start = 415.616
+end = 417.251
+speaker = "speaker_0"
+ja = "じゃんじゃかアゲてまいります"
+zh = "噼里啪啦接着炸"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "原画切回常规字"
+
+[[segments]]
+id = "1-s197"
+start = 417.251
+end = 421.087
+speaker = "speaker_0"
+ja = "油で揚げたらなんでもおいしい"
+zh = "都说什么东西下油锅一炸就好吃"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "随原片大字总结连续切入"
+
+[[segments]]
+id = "1-s198"
+start = 421.087
+end = 421.788
+speaker = "speaker_0"
+ja = "さー"
+zh = "好嘞"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "原画切镜单独亮出感叹"
+
+[[segments]]
+id = "1-s199"
+start = 421.788
+end = 424.024
+speaker = "speaker_0"
+ja = "油を切ったらかんせーい"
+zh = "沥干油就大功告成啦——"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "原片切入完成大字"
+
+[[segments]]
+id = "1-s200"
+start = 424.024
+end = 425.425
+speaker = "speaker_0"
+ja = "じゃじゃーん"
+zh = "锵锵——"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "沥油镜头切换到装盘揭晓时不留空帧"
+
+[[segments]]
+id = "1-s201"
+start = 425.425
+end = 427.027
+speaker = "speaker_0"
+ja = "もみじの盛り合わせ"
+zh = "红叶拼盘"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "拼盘大字直接接上揭晓音效"
+
+[[segments]]
+id = "1-s203"
+start = 427.027
+end = 428.862
+speaker = "speaker_0"
+ja = "WABISABIですね"
+zh = "颇有几分侘寂之美"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "原片直接换成拉丁字母吐槽"
+
+[[segments]]
+id = "1-s205"
+start = 428.862
+end = 430.997
+speaker = "speaker_0"
+ja = "さて、もう一手間加えていきます"
+zh = "好 咱们再多花点心思"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "出镜时底字直接换句"
+
+[[segments.skip_checks]]
+code = "ja_common_punctuation"
+reason = "保留画面上的顿号"
+
+[[segments]]
+id = "1-s206"
+start = 430.997
+end = 432.833
+speaker = "speaker_0"
+ja = "手のひらサイズのすり鉢とすりこぎ"
+zh = "巴掌大的研钵和研杵"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "研钵镜头直接换字"
+
+[[segments]]
+id = "1-s206b"
+start = 432.833
+end = 434.468
+speaker = "speaker_0"
+ja = "可愛らしいですね～"
+zh = "真可爱呀～"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "原片紧接研钵介绍"
+
+[[segments]]
+id = "1-s207"
+start = 434.468
+end = 436.002
+speaker = "speaker_0"
+ja = "ここにモミジを加えて"
+zh = "往里放点红叶"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "放入红叶时换字"
+
+[[segments]]
+id = "1-s207b"
+start = 436.002
+end = 436.903
+speaker = "speaker_0"
+ja = "こうです"
+zh = "然后这样"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "研磨动作起始帧直接换字"
+
+[[segments]]
+id = "1-s208"
+start = 436.903
+end = 437.57
+speaker = "speaker_0"
+ja = "はい"
+zh = "好"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "跟随原片短促过渡"
+
+[[segments]]
+id = "1-s209"
+start = 437.57
+end = 438.672
+speaker = "speaker_0"
+ja = "完成"
+zh = "大功告成"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "完成大字随镜头切入"
+
+[[segments]]
+id = "1-s210"
+start = 438.672
+end = 440.507
+speaker = "speaker_0"
+ja = "もみじ料理として無視できない"
+zh = "说到红叶料理 怎么能少了它"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "完成大字直接切口播"
+
+[[segments]]
+id = "1-s210b"
+start = 440.507
+end = 442.075
+speaker = "speaker_0"
+ja = "もみじおろし"
+zh = "红叶泥"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "菜名书法字直接替换前句"
+
+[[segments]]
+id = "1-s211"
+start = 442.075
+end = 443.577
+speaker = "speaker_0"
+ja = "うーん、かなり"
+zh = "嗯 这更像是"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "按研钵特写切换"
+
+[[segments.skip_checks]]
+code = "ja_common_punctuation"
+reason = "保留原画顿号"
+
+[[segments]]
+id = "1-s211b"
+start = 443.577
+end = 444.21
+speaker = "speaker_0"
+ja = "粉"
+zh = "粉"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "原片单独闪出粉字"
+
+[[segments]]
+id = "1-s212"
+start = 444.21
+end = 445.712
+speaker = "speaker_0"
+ja = "といったところでしょうか"
+zh = "这么形容比较贴切吧"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "紧接粉字特写"
+
+[[segments]]
+id = "1-s213"
+start = 445.712
+end = 448.548
+speaker = "speaker_0"
+ja = "それでは麺つゆにつけていただき"
+zh = "那就蘸点面汁 我开动"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "跟随蘸汁镜头切换"
+
+[[segments]]
+id = "1-s214"
+start = 448.548
+end = 449.483
+speaker = "speaker_0"
+ja = "ああ…"
+zh = "啊…"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "看见洒出的面汁时打断前句"
+
+[[segments.skip_checks]]
+code = "ja_terminal_punctuation"
+reason = "保留原画省略号表现语塞"
+
+[[segments.skip_checks]]
+code = "zh_terminal_punctuation"
+reason = "按原画停顿保留发现洒了面汁时的语塞"
+
+[[segments]]
+id = "1-s215"
+start = 449.483
+end = 452.886
+speaker = "speaker_0"
+ja = "下に敷いているのが\n画用紙なのがバレてしまいますね"
+zh = "这下暴露了 我底下垫的是画纸"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "切近景即出现两行吐槽"
+
+[[segments]]
+id = "1-s216"
+start = 452.886
+end = 453.987
+speaker = "speaker_0"
+ja = "気を取り直して"
+zh = "好了 重新来过"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "原片回到全景即换字"
+
+[[segments]]
+id = "1-s216b"
+start = 453.987
+end = 455.922
+speaker = "speaker_0"
+ja = "イカれたメンバーを紹介しながら"
+zh = "咱们边介绍这帮奇葩队员"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "原片紧接上句换强调字"
+
+[[segments]]
+id = "1-s217"
+start = 455.922
+end = 457.824
+speaker = "speaker_0"
+ja = "実食と洒落込みましょう"
+zh = "边把他们挨个尝一遍吧"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "紧跟成员介绍"
+
+[[segments]]
+id = "1-s218"
+start = 457.824
+end = 459.058
+speaker = "speaker_0"
+ja = "まずはトップバッター"
+zh = "打头阵的是"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "原画直接切换介绍词"
+
+[[segments]]
+id = "1-s218b"
+start = 459.058
+end = 460.327
+speaker = "speaker_0"
+ja = "ノーマルモミジ"
+zh = "普通红叶"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "原片揭晓大字无空拍"
+
+[[segments]]
+id = "1-s219"
+start = 460.327
+end = 463.163
+speaker = "speaker_0"
+ja = "よくあがっていて衣がカリカリしていますね"
+zh = "炸得很透 外皮脆得咔嚓响"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "原画直接切回口播"
+
+[[segments]]
+id = "1-s220"
+start = 463.163
+end = 464.832
+speaker = "speaker_0"
+ja = "今度こそつゆにつけて"
+zh = "这次可得蘸上面汁"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "蘸汁近景直接换句"
+
+[[segments]]
+id = "1-s220b"
+start = 464.832
+end = 466.499
+speaker = "speaker_0"
+ja = "いただきます"
+zh = "我开动了"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "举起红叶时原字连切"
+
+[[segments]]
+id = "1-s220c"
+start = 468.201
+end = 469.802
+speaker = "speaker_0"
+ja = "ﾝｰ"
+zh = "嗯～"
+
+[[segments]]
+id = "1-s221"
+start = 469.802
+end = 471.471
+speaker = "speaker_0"
+ja = "麺つゆの味"
+zh = "面汁的味道"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "画面变暗时换大字"
+
+[[segments]]
+id = "1-s222"
+start = 471.471
+end = 472.472
+speaker = "speaker_0"
+ja = "つまり"
+zh = "也就是说"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "接上画面恢复时的转折"
+
+[[segments]]
+id = "1-s222b"
+start = 472.472
+end = 473.173
+speaker = "speaker_0"
+ja = "無味"
+zh = "无味"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "保留破损大字揭晓时机"
+
+[[segments]]
+id = "1-s223"
+start = 473.173
+end = 475.208
+speaker = "speaker_0"
+ja = "麺つゆっておいしいですね"
+zh = "面汁真好吃啊"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "破损字后直接恢复口播"
+
+[[segments]]
+id = "1-s224"
+start = 475.208
+end = 477.177
+speaker = "speaker_0"
+ja = "食感も軽くて変な味もしないし"
+zh = "口感很轻盈 也没什么怪味"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "原片连说口感"
+
+[[segments]]
+id = "1-s224b"
+start = 477.177
+end = 479.046
+speaker = "speaker_0"
+ja = "筋が口に残ったりもしない"
+zh = "嚼完嘴里也不留筋"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "保留原片分句和连切"
+
+[[segments]]
+id = "1-s225"
+start = 479.046
+end = 480.881
+speaker = "speaker_0"
+ja = "かなり食べやすいですねえ"
+zh = "吃起来还挺顺口的"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "原片点评直接接续"
+
+[[segments]]
+id = "1-s226"
+start = 480.881
+end = 482.482
+speaker = "speaker_0"
+ja = "続きましてこちら"
+zh = "接下来是这位"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "切至下道菜时换字"
+
+[[segments]]
+id = "1-s227"
+start = 482.482
+end = 483.717
+speaker = "speaker_0"
+ja = "もみじ饅頭"
+zh = "红叶馒头"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "原片菜名大字连切"
+
+[[segments]]
+id = "1-s228"
+start = 483.717
+end = 485.785
+speaker = "speaker_0"
+ja = "揚げたもみじ饅頭って普通に売っていて"
+zh = "油炸红叶馒头本来就有卖的"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "原片菜名后直接介绍"
+
+[[segments]]
+id = "1-s229"
+start = 485.785
+end = 488.088
+speaker = "speaker_0"
+ja = "美味しいのが確定"
+zh = "好吃是板上钉钉的"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "原片直接换强调字"
+
+[[segments]]
+id = "1-s230"
+start = 488.088
+end = 489.556
+speaker = "speaker_0"
+ja = "一旦麺つゆにつけて"
+zh = "总之先蘸点面汁"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "跟随蘸汁画面切换"
+
+[[segments]]
+id = "1-s230b"
+start = 489.556
+end = 490.591
+speaker = "speaker_0"
+ja = "いただきます"
+zh = "我开动了"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "夹起时换开动用语"
+
+[[segments]]
+id = "1-s231"
+start = 490.591
+end = 492.291
+speaker = "speaker_0"
+ja = "料理とは意外な組み合わせにこそ"
+zh = "做菜嘛 越是意想不到的搭配"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "原片直接开启旁白"
+
+[[segments]]
+id = "1-s231b"
+start = 492.291
+end = 494.127
+speaker = "speaker_0"
+ja = "マジックが起こるものですから"
+zh = "就越容易变出魔法来"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "连切完成原片后半句"
+
+[[segments]]
+id = "1-s231c"
+start = 495.295
+end = 496.863
+speaker = "speaker_0"
+ja = "ｳｰﾝ"
+zh = "嗯——"
+
+[[segments]]
+id = "1-s232"
+start = 496.863
+end = 498.932
+speaker = "speaker_0"
+ja = "麺つゆにはつけない方がいい"
+zh = "还是别蘸面汁了"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "画面变暗直接打出结论"
+
+[[segments]]
+id = "1-s233"
+start = 498.932
+end = 501.435
+speaker = "speaker_0"
+ja = "でも甘くてサクサクで美味しいですね"
+zh = "不过又甜又酥 挺好吃的"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "暗场切回点心特写即换字"
+
+[[segments]]
+id = "1-s234"
+start = 501.435
+end = 504.171
+speaker = "speaker_0"
+ja = "油で揚げてる分特有のパサパサがなくなって"
+zh = "油一炸 那股子干巴劲儿就没了"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "原片口感评价接续"
+
+[[segments]]
+id = "1-s235"
+start = 504.171
+end = 505.905
+speaker = "speaker_0"
+ja = "絶品ですね"
+zh = "真是一绝"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "原片直接换强调字"
+
+[[segments]]
+id = "1-s236"
+start = 505.905
+end = 507.24
+speaker = "speaker_0"
+ja = "お次はこちら"
+zh = "下一位是"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "银杏镜头起始直接换字"
+
+[[segments]]
+id = "1-s237"
+start = 507.24
+end = 509.642
+speaker = "speaker_0"
+ja = "イチョウ"
+zh = "银杏叶"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "菜名揭晓后被叠入画面挡住，至回放放大帧切走"
+
+[[segments]]
+id = "1-s238"
+start = 511.745
+end = 514.248
+speaker = "speaker_0"
+ja = "「もみじ」も「こうよう」も\n漢字で書けば同じなので"
+zh = "日语里「枫叶」和「秋叶」都写作紅葉"
+
+[[segments.skip_checks]]
+code = "ja_line_break_can_merge_soft"
+reason = "原画两行分别列出读法并说明汉字相同"
+
+[[segments]]
+id = "1-s239"
+start = 514.248
+end = 515.515
+speaker = "speaker_0"
+ja = "これもモミジです"
+zh = "所以这也算红叶"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "原片直接打出结论大字"
+
+[[segments]]
+id = "1-s240"
+start = 515.515
+end = 517.317
+speaker = "speaker_0"
+ja = "若干衣が剥がれかけていますが"
+zh = "外面那层脆皮快掉了"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "切回银杏特写即换字"
+
+[[segments]]
+id = "1-s241"
+start = 517.317
+end = 519.086
+speaker = "speaker_0"
+ja = "差し支えございません"
+zh = "但并无大碍"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "原片紧接转折换字"
+
+[[segments]]
+id = "1-s242"
+start = 519.086
+end = 520.053
+speaker = "speaker_0"
+ja = "いただきます"
+zh = "我开动了"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "紧接上句开动"
+
+[[segments]]
+id = "1-s243"
+start = 523.257
+end = 524.924
+speaker = "speaker_0"
+ja = "ﾝﾝｰ"
+zh = "嗯嗯～"
+
+[[segments]]
+id = "1-s244"
+start = 524.924
+end = 525.959
+speaker = "speaker_0"
+ja = "ﾝ!!"
+zh = "嗯！！"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "原片语气突变时切大字"
+
+[[segments.skip_checks]]
+code = "ja_repeated_punctuation"
+reason = "保留突然放大的原画双叹号"
+
+[[segments.skip_checks]]
+code = "zh_repeated_punctuation"
+reason = "与原画「ﾝ!!」的双叹号一致"
+
+[[segments]]
+id = "1-s245"
+start = 525.959
+end = 526.593
+speaker = "speaker_0"
+ja = "おお！"
+zh = "哦！"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "原片紧接惊讶反应"
+
+[[segments]]
+id = "1-s246"
+start = 526.593
+end = 528.694
+speaker = "speaker_0"
+ja = "後味が少し苦いですね"
+zh = "回味有点苦啊"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "原片立刻解释惊讶原因"
+
+[[segments]]
+id = "1-s247"
+start = 528.694
+end = 530.897
+speaker = "speaker_0"
+ja = "でも生で食べた方がもっと苦かったので"
+zh = "不过我生吃的时候更苦"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "原片连续比较苦味"
+
+[[segments]]
+id = "1-s248"
+start = 530.897
+end = 532.866
+speaker = "speaker_0"
+ja = "だいぶ食べやすくなっていると思います"
+zh = "这么一炸 好入口多了"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "原片直接换大字下半句"
+
+[[segments]]
+id = "1-s249"
+start = 532.866
+end = 533.967
+speaker = "speaker_0"
+ja = "苦野菜で言えば"
+zh = "跟几种苦味蔬菜比一比"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "按原片比较式引子换字"
+
+[[segments]]
+id = "1-s249b"
+start = 533.967
+end = 536.936
+speaker = "speaker_0"
+ja = "ピーマン≦イチョウ＜春菊"
+zh = "青椒≤银杏叶＜茼蒿"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "按原画显示完整苦味比较式"
+
+[[segments]]
+id = "1-s250"
+start = 536.936
+end = 538.438
+speaker = "speaker_0"
+ja = "といったところでしょうか"
+zh = "大概就是这么个水平吧"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "跟随比较式退场"
+
+[[segments]]
+id = "1-s251"
+start = 538.438
+end = 539.939
+speaker = "speaker_0"
+ja = "さて最後"
+zh = "好了 最后一位"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "原字提前一帧引出最后一道"
+
+[[segments]]
+id = "1-s252"
+start = 539.939
+end = 541.073
+speaker = "speaker_0"
+ja = "もみじせんべい"
+zh = "红叶仙贝"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "菜名大字直接替换过渡语"
+
+[[segments]]
+id = "1-s253"
+start = 541.073
+end = 542.508
+speaker = "speaker_0"
+ja = "高尾山せんべいという名前で"
+zh = "它叫高尾山仙贝"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "直接接上商品名介绍"
+
+[[segments]]
+id = "1-s253b"
+start = 542.508
+end = 544.31
+speaker = "speaker_0"
+ja = "お土産やさんに売っていました"
+zh = "在特产店里有卖"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "原片商品介绍分句连切"
+
+[[segments]]
+id = "1-s254"
+start = 544.31
+end = 547.18
+speaker = "speaker_0"
+ja = "いかにも水分を大量に吸いそうな体質だったので"
+zh = "一看就是特别能吸水的体质"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "原片介绍后紧接特写"
+
+[[segments]]
+id = "1-s255"
+start = 547.18
+end = 549.683
+speaker = "speaker_0"
+ja = "油で重さが増した気がしますね"
+zh = "感觉吸饱了油都变沉了"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "紧接原因说明换字"
+
+[[segments]]
+id = "1-s256"
+start = 549.683
+end = 551.151
+speaker = "speaker_0"
+ja = "いただきます"
+zh = "我开动了"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "原片接上开动用语"
+
+[[segments]]
+id = "1-s256b"
+start = 552.619
+end = 553.887
+speaker = "speaker_0"
+ja = "おお～"
+zh = "哦～"
+
+[[segments]]
+id = "1-s257"
+start = 553.887
+end = 554.654
+speaker = "speaker_0"
+ja = "これは！"
+zh = "这是！"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "原片感叹声后直接过渡"
+
+[[segments]]
+id = "1-s257b"
+start = 554.654
+end = 556.456
+speaker = "speaker_0"
+ja = "甘いぬれおかき"
+zh = "甜版的软米果"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "紧接惊叹换比喻大字"
+
+[[segments]]
+id = "1-s258"
+start = 556.456
+end = 560.894
+speaker = "speaker_0"
+ja = "密度があるので食べ応え十分"
+zh = "外酥里糯 又扎实又有嚼头"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "切仙贝特写即换字"
+
+[[segments]]
+id = "1-s260"
+start = 560.894
+end = 562.629
+speaker = "speaker_0"
+ja = "お腹に溜まりますね"
+zh = "还挺顶饱的"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "人物出镜即换字"
+
+[[segments]]
+id = "1-s261"
+start = 562.629
+end = 565.599
+speaker = "speaker_0"
+ja = "元々のほのかな甘味も\nちょうどよくって美味しい"
+zh = "自带的那点甜味也刚刚好 好吃"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "继续点评时连切"
+
+[[segments]]
+id = "1-s262"
+start = 565.599
+end = 567.467
+speaker = "speaker_0"
+ja = "ダークホースですね"
+zh = "还真是匹黑马啊"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "按原片黑马大字换句"
+
+[[segments]]
+id = "1-s263"
+start = 567.467
+end = 569.169
+speaker = "speaker_0"
+ja = "あ、もみじおろし"
+zh = "啊 还有红叶泥"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "突然想起还有一味时换字"
+
+[[segments.skip_checks]]
+code = "ja_common_punctuation"
+reason = "保留原画停顿"
+
+[[segments]]
+id = "1-s264"
+start = 569.169
+end = 570.003
+speaker = "speaker_0"
+ja = "忘れていました"
+zh = "我给忘了"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "按原画停顿分句"
+
+[[segments]]
+id = "1-s265"
+start = 570.003
+end = 570.804
+speaker = "speaker_0"
+ja = "ということで"
+zh = "那就有请"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "连续过渡至荞麦面"
+
+[[segments]]
+id = "1-s266"
+start = 570.804
+end = 571.738
+speaker = "speaker_0"
+ja = "ｼﾞｬｰﾝ"
+zh = "锵——"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "镜头一切就出现揭晓音效字"
+
+[[segments]]
+id = "1-s268"
+start = 571.738
+end = 572.406
+speaker = "speaker_0"
+ja = "そば(￥29)"
+zh = "荞麦面(￥29)"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "原片直接亮出品名及价格"
+
+[[segments]]
+id = "1-s269"
+start = 572.406
+end = 574.975
+speaker = "speaker_0"
+ja = "薬味としてめんつゆに入れてみましょう"
+zh = "试试把红叶泥放进面汁里当佐料"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "荞麦面标价直接切到蘸汁镜头"
+
+[[segments]]
+id = "1-s270"
+start = 574.975
+end = 575.976
+speaker = "speaker_0"
+ja = "いただきます"
+zh = "我开动了"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "原片接续开动用语"
+
+[[segments]]
+id = "1-s271"
+start = 577.444
+end = 579.179
+speaker = "speaker_0"
+ja = "んー…まぁ"
+zh = "嗯…怎么说呢"
+
+[[segments]]
+id = "1-s272"
+start = 579.179
+end = 580.781
+speaker = "speaker_0"
+ja = "いらない"
+zh = "多此一举"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "画面变暗时直接出结论"
+
+[[segments]]
+id = "1-s273"
+start = 580.781
+end = 582.916
+speaker = "speaker_0"
+ja = "無味の粉が足された感じで"
+zh = "就像往里撒了把没味儿的粉"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "切回蘸汁近景直接换字"
+
+[[segments]]
+id = "1-s273b"
+start = 582.916
+end = 583.65
+speaker = "speaker_0"
+ja = "邪魔"
+zh = "碍事"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "原片短促强调大字连切"
+
+[[segments]]
+id = "1-s274"
+start = 583.65
+end = 585.251
+speaker = "speaker_0"
+ja = "残りは温か蕎麦にして"
+zh = "剩下的就做成热汤荞麦面"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "热荞麦面镜头直接换句"
+
+[[segments]]
+id = "1-s274b"
+start = 585.251
+end = 586.819
+speaker = "speaker_0"
+ja = "平らげていきましょう"
+zh = "一口气吃光吧"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "切到空盘时接下半句"
+
+[[segments]]
+id = "1-s275"
+start = 587.153
+end = 588.421
+speaker = "speaker_0"
+ja = "んー"
+zh = "嗯～"
+
+[[segments]]
+id = "1-s277"
+start = 588.421
+end = 589.422
+speaker = "speaker_0"
+ja = "うまい！"
+zh = "好吃！"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "原片直接换感叹大字"
+
+[[segments]]
+id = "1-s278"
+start = 589.422
+end = 590.423
+speaker = "speaker_0"
+ja = "麺つゆが！"
+zh = "我说的是面汁！"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "暗场揭晓主语与上句无缝衔接"
+
+[[segments]]
+id = "1-s278b"
+start = 590.423
+end = 591.257
+speaker = "speaker_0"
+ja = "ほぼ無味とはいえ"
+zh = "红叶虽说没啥味儿"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "切回荞麦面即换字"
+
+[[segments]]
+id = "1-s278c"
+start = 591.257
+end = 593.86
+speaker = "speaker_0"
+ja = "ぱりぱりサクサクに揚がっていて食感が楽しく"
+zh = "但炸得又酥又脆 嚼起来很有意思"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "原片口感描述直接换句"
+
+[[segments]]
+id = "1-s279"
+start = 593.86
+end = 596.696
+speaker = "speaker_0"
+ja = "非常に雅で豊かな食事ですね"
+zh = "这顿饭吃得真是又风雅又丰盛"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "原片直接换强调字总结"
+
+[[segments]]
+id = "1-s280"
+start = 596.696
+end = 598.364
+speaker = "speaker_0"
+ja = "ごちそうさまでした"
+zh = "多谢款待"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "空碗出现时换字"
+
+[[segments]]
+id = "1-s281"
+start = 598.364
+end = 599.232
+speaker = "speaker_0"
+ja = "結果"
+zh = "结论"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "人物出现即换字"
+
+[[segments]]
+id = "1-s282"
+start = 599.232
+end = 600.867
+speaker = "speaker_0"
+ja = "麺つゆはおいしい！"
+zh = "面汁真好吃！"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "跟随放大和集中线切入大字"
+
+[[segments]]
+id = "1-s282b"
+start = 600.867
+end = 602.569
+speaker = "speaker_0"
+ja = "ということが分かりましたね"
+zh = "这下算是搞清楚了"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "集中线消失时换回口播"
+
+[[segments]]
+id = "1-s283"
+start = 602.569
+end = 603.269
+speaker = "speaker_0"
+ja = "お腹いっぱい"
+zh = "吃饱了"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "原片连切饭后感想"
+
+[[segments]]
+id = "1-s283b"
+start = 603.269
+end = 604.371
+speaker = "speaker_0"
+ja = "満足です"
+zh = "心满意足"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "原片饭后感想后半句紧接上句"
+
+[[segments]]
+id = "1-s284"
+start = 609.375
+end = 609.909
+speaker = "speaker_0"
+ja = "やー"
+zh = "哎呀"
+
+[[segments]]
+id = "1-s285"
+start = 609.909
+end = 610.91
+speaker = "speaker_0"
+ja = "致死量の紅葉"
+zh = "这致死量的红叶"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "原片直接换夸张说法"
+
+[[segments]]
+id = "1-s285b"
+start = 610.91
+end = 612.645
+speaker = "speaker_0"
+ja = "見て楽しい食べて美味しい"
+zh = "看着赏心悦目 吃着也香"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "原片直接接上两句并列感想"
+
+[[segments]]
+id = "1-s285c"
+start = 612.645
+end = 614.881
+speaker = "speaker_0"
+ja = "今年の秋も堪能できてハッピーです"
+zh = "今年秋天也过足了瘾 真开心"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "原片紧接赏秋感想"
+
+[[segments]]
+id = "1-s286"
+start = 614.881
+end = 616.316
+speaker = "speaker_0"
+ja = "ちなみに「もみじの天ぷら」って"
+zh = "对了 说起「红叶天妇罗」"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "举手补充时直接换句"
+
+[[segments]]
+id = "1-s287"
+start = 616.316
+end = 619.018
+speaker = "speaker_0"
+ja = "大阪では名物として売っているらしいんですけど"
+zh = "听说在大阪是当特产卖的"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "原片紧接大阪特产介绍"
+
+[[segments]]
+id = "1-s288"
+start = 619.018
+end = 619.853
+speaker = "speaker_0"
+ja = "どうやらそちらは"
+zh = "不过那边的"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "原画直接换过渡语"
+
+[[segments]]
+id = "1-s288b"
+start = 619.853
+end = 622.222
+speaker = "speaker_0"
+ja = "かりんとう的な甘いお菓子なんだとか"
+zh = "好像是花林糖那样的甜点心"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "原画直接换甜点说明"
+
+[[segments]]
+id = "1-s289"
+start = 622.222
+end = 625.125
+speaker = "speaker_0"
+ja = "今度は大阪のモミジも食べにいきたいですね"
+zh = "下次也想去大阪尝尝那儿的红叶"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "紧跟甜点例子"
+
+[[segments]]
+id = "1-s290"
+start = 625.125
+end = 625.725
+speaker = "speaker_0"
+ja = "他にも"
+zh = "还有"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "原片举例引子紧接上句"
+
+[[segments]]
+id = "1-s290b"
+start = 625.725
+end = 626.96
+speaker = "speaker_0"
+ja = "鹿肉のモミジ"
+zh = "鹿肉版红叶"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "鹿肉图出现时换字"
+
+[[segments]]
+id = "1-s290c"
+start = 626.96
+end = 627.928
+speaker = "speaker_0"
+ja = "真鯛のモミジ"
+zh = "真鲷版红叶"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "图片切到真鲷时换字"
+
+[[segments]]
+id = "1-s291"
+start = 627.928
+end = 628.962
+speaker = "speaker_0"
+ja = "金魚のモミジ"
+zh = "金鱼版红叶"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "图片切到金鱼时换字"
+
+[[segments]]
+id = "1-s291b"
+start = 628.962
+end = 631.064
+speaker = "speaker_0"
+ja = "鮭とイクラの醤油漬けのモミジ"
+zh = "酱油渍鲑鱼和鲑鱼籽版红叶"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "图片切到鲑鱼和鲑鱼籽时换字"
+
+[[segments]]
+id = "1-s291c"
+start = 631.064
+end = 631.932
+speaker = "speaker_0"
+ja = "などなど"
+zh = "等等等等"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "图片消失时直接换字"
+
+[[segments]]
+id = "1-s292"
+start = 631.932
+end = 634.167
+speaker = "speaker_0"
+ja = "世の中には様々なモミジがあって"
+zh = "世上居然有这么多种红叶"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "举例后连切总括语"
+
+[[segments]]
+id = "1-s292b"
+start = 634.167
+end = 635.468
+speaker = "speaker_0"
+ja = "面白いですね"
+zh = "真有意思啊"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "切粉色背景直接出强调语"
+
+[[segments]]
+id = "1-s293"
+start = 635.468
+end = 636.069
+speaker = "speaker_0"
+ja = "ただし！"
+zh = "不过！"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "粉色背景消失时打断前句"
+
+[[segments]]
+id = "1-s294"
+start = 636.069
+end = 639.239
+speaker = "speaker_0"
+ja = "特殊な訓練を受けていない\nよい子の皆さんにおかれましては"
+zh = "各位没受过特殊训练的乖孩子"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "紧接转折提示换两行字"
+
+[[segments]]
+id = "1-s295"
+start = 639.239
+end = 640.607
+speaker = "speaker_0"
+ja = "野生のモミジはなるべく"
+zh = "野生的红叶"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "切黑底同步换大字"
+
+[[segments]]
+id = "1-s295b"
+start = 640.607
+end = 642.275
+speaker = "speaker_0"
+ja = "食べないようにしましょう"
+zh = "还是尽量别吃哦"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "警示后半句大字直接连切"
+
+[[segments]]
+id = "1-s296"
+start = 642.275
+end = 642.742
+speaker = "speaker_0"
+ja = "みなさんも"
+zh = "大家也"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "黑底结束即恢复口播"
+
+[[segments]]
+id = "1-s296b"
+start = 642.742
+end = 644.677
+speaker = "speaker_0"
+ja = "「ちゃんとした方のモミジ」でも食べて"
+zh = "吃点「正经的红叶」"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "原片短促称呼后直接换引号句"
+
+[[segments]]
+id = "1-s297"
+start = 644.677
+end = 645.979
+speaker = "speaker_0"
+ja = "短い秋を堪能し"
+zh = "尽情享受这短短的秋天"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "原片直接换下一分句"
+
+[[segments]]
+id = "1-s298"
+start = 645.979
+end = 648.281
+speaker = "speaker_0"
+ja = "冬眠の準備に入りましょう"
+zh = "然后就准备冬眠吧"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "紧接上句完成冬眠笑点"
+
+[[segments]]
+id = "1-s299"
+start = 648.281
+end = 650.016
+speaker = "speaker_0"
+ja = "ｿｲﾃﾞﾜ"
+zh = "那就拜拜啦"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "挥手时直接切换片尾道别"

@@ -1,0 +1,224 @@
+[[events]]
+id = "1-s160b"
+font_role = "mincho"
+fontsize = 210
+y = 794
+outline = 8
+soft_shadow = {spread=19,blur=21,x=0,y=2,alpha="04"}
+source_boxes = [[0,822,1920,1060]]
+source_style = "切黑底餐具时放大明朝字"
+
+[[events]]
+id = "1-s162"
+font_role = "mincho"
+fontsize = 245
+y = 765
+outline = 9
+soft_shadow = {spread=23,blur=24,x=0,y=2,alpha="04"}
+source_boxes = [[0,795,1920,1060]]
+source_style = "黑底野味大字"
+
+[[events]]
+id = "1-s166b"
+font_role = "speed"
+fontsize = 163
+scale_x = 96
+spacing = 1
+y = 872
+outline = 5.7
+source_boxes = [[425,890,1490,1052]]
+source_style = "黑底人物特写，粗圆白字带内弧线和收笔排线"
+
+[[events]]
+id = "1-s169b"
+source_only = true
+source_style = "保留原画毛笔字煮沸"
+
+[[events]]
+id = "1-s172b"
+font_role = "mincho"
+fontsize = 150
+y = 870
+outline = 6
+soft_shadow = {spread=16,blur=18,x=0,y=2,alpha="04"}
+source_boxes = [[0,893,1920,1060]]
+source_style = "掉色明朝体"
+
+[[events]]
+id = "1-s172c"
+font_role = "mincho"
+fontsize = 185
+y = 831
+outline = 7
+soft_shadow = {spread=18,blur=20,x=0,y=2,alpha="04"}
+source_boxes = [[0,854,1920,1060]]
+source_style = "水上色时字再放大"
+
+[[events]]
+id = "1-s174"
+font_role = "mincho"
+fontsize = 167
+y = 852
+outline = 6
+soft_shadow = {spread=16,blur=18,x=0,y=2,alpha="04"}
+source_boxes = [[0,875,1920,1060]]
+source_style = "锅下方大明朝字，中央另有警示"
+
+[[events]]
+id = "1-s176"
+font_role = "brush"
+bold = true
+fontsize = 267
+scale_x = 88
+outline = 11
+y = 745
+source_boxes = [[0,762,1920,1080]]
+source_style = "入油时竖长毛笔字"
+
+[[events]]
+id = "1-s180"
+font_role = "round"
+fontsize = 140
+y = 905
+outline = 6
+source_boxes = [[0,914,1920,1060]]
+source_style = "黑体音符"
+
+[[events]]
+id = "1-s182"
+font_role = "mincho"
+fontsize = 190
+y = 822
+outline = 7
+soft_shadow = {spread=19,blur=21,x=0,y=2,alpha="04"}
+source_boxes = [[0,848,1920,1060]]
+source_style = "疑问明朝体"
+
+[[events]]
+id = "1-s186"
+font_role = "mincho"
+fontsize = 230
+y = 783
+outline = 9
+source_boxes = [[0,800,1920,1060]]
+source_style = "大概二字硬黑边"
+
+[[events]]
+id = "1-s188"
+fontsize = 115
+y = 941
+outline = 6
+source_boxes = [[0,945,1920,1060]]
+source_style = "粗圆字中夹上箭头"
+
+[[events]]
+id = "1-s189"
+font_role = "hand"
+fontsize = 112
+outline = 5
+y = 932
+source_boxes = [[0,937,1920,1060]]
+source_style = "手写白字"
+
+[[events]]
+id = "1-s190"
+font_role = "mincho"
+fontsize = 124
+y = 753
+outline = 5
+soft_shadow = {spread=12,blur=14,x=0,y=2,alpha="04"}
+source_boxes = [[0,774,1920,1060]]
+source_style = "漏勺双行明朝字"
+
+[[events]]
+id = "1-s190b"
+font_role = "display"
+fontsize = 130
+outline = 6
+y = 903
+source_boxes = [[0,913,1920,1060]]
+source_style = "手写粗字继续炸"
+
+[[events]]
+id = "1-s192"
+font_role = "mincho"
+fontsize = 210
+y = 801
+outline = 8
+soft_shadow = {spread=19,blur=21,x=0,y=2,alpha="04"}
+source_boxes = [[0,829,1920,1060]]
+source_style = "红叶馒头明朝体菜名"
+
+[[events]]
+id = "1-s194b"
+font_role = "mincho"
+fontsize = 210
+y = 801
+outline = 8
+soft_shadow = {spread=19,blur=21,x=0,y=2,alpha="04"}
+source_boxes = [[0,829,1920,1060]]
+source_style = "仙贝明朝体菜名"
+
+[[events]]
+id = "1-s195b"
+font_role = "mincho"
+fontsize = 210
+y = 801
+outline = 8
+soft_shadow = {spread=19,blur=21,x=0,y=2,alpha="04"}
+source_boxes = [[0,829,1920,1060]]
+source_style = "银杏叶明朝体菜名"
+
+[[events]]
+id = "1-s197"
+font_role = "mincho"
+fontsize = 130
+y = 900
+outline = 5
+soft_shadow = {spread=14,blur=15,x=0,y=2,alpha="04"}
+source_boxes = [[0,920,1920,1060]]
+source_style = "连切油锅特写，明朝字固定"
+
+[[events]]
+id = "1-s199"
+font_role = "display"
+fontsize = 158
+outline = 6
+y = 872
+source_boxes = [[0,882,1920,1060]]
+source_style = "完成时的手写明朝字"
+
+[[events]]
+id = "1-s201"
+font_role = "display"
+fontsize = 162
+outline = 8
+y = 869
+source_boxes = [[0,881,1920,1060]]
+source_style = "红叶拼盘菜名，与银杏段回放同字形"
+
+[[events]]
+id = "1-s209"
+font_role = "mincho"
+fontsize = 210
+y = 801
+outline = 8
+soft_shadow = {spread=19,blur=21,x=0,y=2,alpha="04"}
+source_boxes = [[0,829,1920,1060]]
+source_style = "研钵特写明朝体"
+
+[[events]]
+id = "1-s210b"
+font_role = "brush"
+bold = true
+fontsize = 260
+outline = 9
+y = 768
+soft_shadow = {spread=20,blur=22,x=0,y=2,alpha="04"}
+source_boxes = [[0,800,1920,1080]]
+source_style = "红叶泥毛笔字"
+
+[[events]]
+id = "1-s211b"
+source_only = true
+source_style = "保留大明朝单字粉"

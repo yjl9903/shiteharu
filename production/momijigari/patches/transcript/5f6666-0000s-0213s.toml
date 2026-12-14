@@ -1,0 +1,1061 @@
+created_by = "5f6666"
+start = 0
+end = 213.546
+
+[[operations]]
+op = "edit"
+segment_id = "1-s1"
+start = 0
+end = 1.235
+ja = "ばんわんこ～"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s2"
+start = 1.235
+end = 5.372
+ja = "素直に暖房付ければいいものを粘って粘って限界まで凍えた生活を送っている"
+skip_checks = [{code="subtitle_gap_too_short",reason="问候直接切跑马灯"},{code="ja_line_hard_limit",reason="整行连续滚动"}]
+
+[[operations]]
+op = "edit"
+segment_id = "1-s3"
+start = 5.372
+end = 7.040
+ja = "みなさーん"
+skip_checks = [{code="subtitle_gap_too_short",reason="跑马灯直接切呼喊"}]
+
+[[operations]]
+op = "edit"
+segment_id = "1-s4"
+start = 7.040
+end = 8.675
+ja = "なにしてはる～"
+skip_checks = [{code="subtitle_gap_too_short",reason="原字直接切换"}]
+
+[[operations]]
+op = "edit"
+segment_id = "1-s5"
+start = 11.211
+end = 14.281
+ja = "私も毎年エアコンの暖房を\nギリギリまで入れられなくて"
+skip_checks = [{code="subtitle_gap_too_short",reason="原字直接切换"}]
+
+[[operations]]
+op = "insert"
+segment_id = "1-s4a"
+speaker = "speaker_0"
+start = 8.675
+end = 9.776
+ja = "どうも末端冷え性の"
+[[operations]]
+op = "edit"
+segment_id = "1-s4a"
+skip_checks = [{code="subtitle_gap_too_short",reason="原字直接切换"}]
+
+[[operations]]
+op = "insert"
+segment_id = "1-s4b"
+speaker = "speaker_0"
+start = 9.776
+end = 11.211
+ja = "してはると申します"
+[[operations]]
+op = "edit"
+segment_id = "1-s4b"
+skip_checks = [{code="subtitle_gap_too_short",reason="原字直接切换"}]
+
+[[operations]]
+op = "edit"
+segment_id = "1-s6"
+start = 14.281
+end = 15.215
+ja = "しばらく家の中で"
+skip_checks = [{code="subtitle_gap_too_short",reason="原字直接切换"}]
+
+[[operations]]
+op = "edit"
+segment_id = "1-s7"
+start = 17.117
+end = 18.385
+ja = "こたつに入りながら"
+skip_checks = [{code="subtitle_gap_too_short",reason="原字逐级放大"}]
+
+[[operations]]
+op = "insert"
+segment_id = "1-s6a"
+speaker = "speaker_0"
+start = 15.215
+end = 16.150
+ja = "ダウンジャケットを着て"
+[[operations]]
+op = "edit"
+segment_id = "1-s6a"
+skip_checks = [{code="subtitle_gap_too_short",reason="原字逐级放大"}]
+
+[[operations]]
+op = "insert"
+segment_id = "1-s6b"
+speaker = "speaker_0"
+start = 16.150
+end = 17.117
+ja = "ニット帽を被り"
+[[operations]]
+op = "edit"
+segment_id = "1-s6b"
+skip_checks = [{code="subtitle_gap_too_short",reason="原字逐级放大"}]
+
+[[operations]]
+op = "insert"
+segment_id = "1-s7a"
+speaker = "speaker_0"
+start = 18.385
+end = 20.454
+ja = "白い息を出して生活"
+[[operations]]
+op = "edit"
+segment_id = "1-s7a"
+skip_checks = [{code="subtitle_gap_too_short",reason="原字逐级放大"}]
+
+[[operations]]
+op = "edit"
+segment_id = "1-s8"
+start = 20.454
+end = 22.222
+ja = "冬はお布団の中に入っていても"
+skip_checks = [{code="subtitle_gap_too_short",reason="原字直接切换"}]
+
+[[operations]]
+op = "edit"
+segment_id = "1-s9"
+start = 23.991
+end = 25.893
+ja = "外部の人工的な熱でも借りないと"
+skip_checks = [{code="subtitle_gap_too_short",reason="原字直接切换"}]
+
+[[operations]]
+op = "insert"
+segment_id = "1-s8a"
+speaker = "speaker_0"
+start = 22.222
+end = 23.991
+ja = "元々の体温が終わっているので"
+[[operations]]
+op = "edit"
+segment_id = "1-s8a"
+skip_checks = [{code="subtitle_gap_too_short",reason="原字直接切换"}]
+
+[[operations]]
+op = "edit"
+segment_id = "1-s10"
+start = 27.561
+end = 29.363
+ja = "厄介な季節ですね"
+skip_checks = [{code="subtitle_gap_too_short",reason="原字直接切换"}]
+
+[[operations]]
+op = "insert"
+segment_id = "1-s9a"
+speaker = "speaker_0"
+start = 25.893
+end = 27.561
+ja = "全く暖まらない"
+[[operations]]
+op = "edit"
+segment_id = "1-s9a"
+skip_checks = [{code="subtitle_gap_too_short",reason="原字直接切换"}]
+
+[[operations]]
+op = "edit"
+segment_id = "1-s11"
+start = 29.363
+end = 31.732
+ja = "そんな冬に変遷する今の時期"
+skip_checks = [{code="subtitle_gap_too_short",reason="原字直接切换"}]
+
+[[operations]]
+op = "edit"
+segment_id = "1-s12"
+start = 31.732
+end = 32.299
+ja = "そう"
+skip_checks = [{code="subtitle_gap_too_short",reason="原字直接切换"}]
+
+[[operations]]
+op = "edit"
+segment_id = "1-s13"
+start = 32.299
+end = 33.100
+ja = "秋"
+skip_checks = [{code="subtitle_gap_too_short",reason="单字随镜头切入"}]
+
+[[operations]]
+op = "edit"
+segment_id = "1-s14"
+start = 33.100
+end = 34.535
+ja = "(天文学では)秋です"
+skip_checks = [{code="subtitle_gap_too_short",reason="紧接秋字显示补充说明"}]
+
+[[operations]]
+op = "edit"
+segment_id = "1-s15"
+start = 34.535
+end = 36.604
+ja = "秋といえば街路樹が色づく季節"
+skip_checks = [{code="subtitle_gap_too_short",reason="原字直接切换"}]
+
+[[operations]]
+op = "edit"
+segment_id = "1-s16"
+start = 36.604
+end = 38.539
+ja = "やっぱり紅葉ですよね"
+skip_checks = [{code="subtitle_gap_too_short",reason="原字直接切换"}]
+
+[[operations]]
+op="edit"
+segment_id="1-s17"
+start=38.539
+end=38.939
+ja="まあ"
+skip_checks=[{code="subtitle_gap_too_short",reason="原字直接切换"}]
+
+[[operations]]
+op="edit"
+segment_id="1-s18"
+start=42.242
+end=44.177
+ja="とはいえ季節の変わり目を実感する"
+skip_checks=[{code="subtitle_gap_too_short",reason="原字直接切换"}]
+
+[[operations]]
+op="insert"
+segment_id="1-s17a"
+speaker="speaker_0"
+start=38.939
+end=40.841
+ja="もともと色はあるのに「色づく」なんて"
+[[operations]]
+op="edit"
+segment_id="1-s17a"
+skip_checks=[{code="subtitle_gap_too_short",reason="原字直接切换"}]
+
+[[operations]]
+op="insert"
+segment_id="1-s17b"
+speaker="speaker_0"
+start=40.841
+end=42.242
+ja="失礼しちゃいますが"
+[[operations]]
+op="edit"
+segment_id="1-s17b"
+skip_checks=[{code="subtitle_gap_too_short",reason="与绿视角同时切入"}]
+
+[[operations]]
+op="merge"
+source_ids=["1-s19","1-s20"]
+merged_id="1-s19"
+ja="分かりやすい指標があるのは助かります"
+[[operations]]
+op="edit"
+segment_id="1-s19"
+start=44.177
+end=46.680
+skip_checks=[{code="subtitle_gap_too_short",reason="原字直接切换"}]
+
+[[operations]]
+op="edit"
+segment_id="1-s21"
+start=46.680
+end=47.380
+ja="しかし"
+skip_checks=[{code="subtitle_gap_too_short",reason="原字直接切换"}]
+
+[[operations]]
+op="edit"
+segment_id="1-s22"
+start=47.380
+end=48.815
+ja="秋は短い"
+skip_checks=[{code="subtitle_gap_too_short",reason="原字直接切换"}]
+
+[[operations]]
+op="edit"
+segment_id="1-s23"
+start=48.815
+end=51.918
+ja="すぐに葉が落ちて冬が実装されてしまいます"
+skip_checks=[{code="subtitle_gap_too_short",reason="原字直接切换"}]
+
+[[operations]]
+op="edit"
+segment_id="1-s24"
+start=51.918
+end=53.687
+ja="冬こそ葉っぱをつけたほうが"
+skip_checks=[{code="subtitle_gap_too_short",reason="原字直接切换"}]
+
+[[operations]]
+op="insert"
+segment_id="1-s24a"
+start=53.687
+end=55.055
+speaker="speaker_0"
+ja="あたたかいだろうに..."
+[[operations]]
+op="edit"
+segment_id="1-s24a"
+skip_checks=[{code="subtitle_gap_too_short",reason="原字直接切换"},{code="ja_common_punctuation",reason="原画用三点表示停顿"},{code="ja_terminal_punctuation",reason="保留句尾三点"}]
+
+[[operations]]
+op="edit"
+segment_id="1-s25"
+start=55.055
+end=56.323
+ja="ということで！"
+skip_checks=[{code="subtitle_gap_too_short",reason="原字直接切换"}]
+
+[[operations]]
+op="merge"
+source_ids=["1-s26","1-s27"]
+merged_id="1-s26"
+ja="今回はそんなせっかちな秋を堪能すべく"
+[[operations]]
+op="edit"
+segment_id="1-s26"
+start=56.323
+end=59.192
+skip_checks=[{code="subtitle_gap_too_short",reason="原字直接切换"}]
+
+[[operations]]
+op="edit"
+segment_id="1-s28"
+start=59.192
+end=60.360
+ja="秋の名物"
+skip_checks=[{code="subtitle_gap_too_short",reason="原字直接切换"}]
+
+[[operations]]
+op="edit"
+segment_id="1-s29"
+start=60.360
+end=63.563
+ja="「もみじ狩り」"
+skip_checks=[{code="subtitle_gap_too_short",reason="原字直接切换"}]
+
+[[operations]]
+op="edit"
+segment_id="1-s30"
+start=63.563
+end=65.232
+ja="楽しみだな"
+skip_checks=[{code="subtitle_gap_too_short",reason="原字直接切换"}]
+
+[[operations]]
+op="edit"
+segment_id="1-s31"
+start=65.232
+end=66.333
+ja="狩猟"
+skip_checks=[{code="subtitle_gap_too_short",reason="狩猎笑点直接切入"}]
+
+[[operations]]
+op="edit"
+segment_id="1-s32"
+start=72.205
+end=73.540
+ja="さて今回の狩場は"
+
+[[operations]]
+op="insert"
+segment_id="1-s32a"
+start=73.540
+end=75.742
+speaker="speaker_0"
+ja="毎年多くのもみじ狩猟者が訪れる"
+[[operations]]
+op="edit"
+segment_id="1-s32a"
+skip_checks=[{code="subtitle_gap_too_short",reason="原字直接切换"}]
+
+[[operations]]
+op="insert"
+segment_id="1-s32b"
+start=75.742
+end=76.810
+speaker="speaker_0"
+ja="高尾山"
+[[operations]]
+op="edit"
+segment_id="1-s32b"
+skip_checks=[{code="subtitle_gap_too_short",reason="地名随镜头切入"}]
+
+[[operations]]
+op="merge"
+source_ids=["1-s33","1-s34"]
+merged_id="1-s33"
+ja="ちょうど「もみじ祭り」がやっているみたいですね"
+[[operations]]
+op="edit"
+segment_id="1-s33"
+start=76.810
+end=79.546
+skip_checks=[{code="subtitle_gap_too_short",reason="原字直接切换"}]
+
+[[operations]]
+op="edit"
+segment_id="1-s35"
+start=79.546
+end=80.781
+ja="シーズン真っ盛り"
+skip_checks=[{code="subtitle_gap_too_short",reason="原字直接切换"}]
+
+[[operations]]
+op="insert"
+segment_id="1-s35a"
+start=80.781
+end=83.450
+speaker="speaker_0"
+ja="今年も土日はとんでもない人の量"
+[[operations]]
+op="edit"
+segment_id="1-s35a"
+skip_checks=[{code="subtitle_gap_too_short",reason="原字直接切换"}]
+
+[[operations]]
+op="edit"
+segment_id="1-s36"
+start=83.450
+end=86.753
+ja="平日でも時間帯によってかなり混み合う様子です"
+skip_checks=[{code="subtitle_gap_too_short",reason="原字直接切换"}]
+
+[[operations]]
+op="edit"
+segment_id="1-s37"
+start=86.753
+end=89.990
+ja="ということでお外が少しずつ\n明るくなり始める時間帯"
+skip_checks=[{code="subtitle_gap_too_short",reason="原字直接切换"}]
+
+[[operations]]
+op="edit"
+segment_id="1-s38"
+start=89.990
+end=91.858
+ja="朝6時に来てみました"
+skip_checks=[{code="subtitle_gap_too_short",reason="原字直接切换"}]
+
+[[operations]]
+op="edit"
+segment_id="1-s39"
+start=91.858
+end=94.061
+ja="まばらに人がいる感じでしょうか"
+skip_checks=[{code="subtitle_gap_too_short",reason="原字直接切换"}]
+
+[[operations]]
+op="edit"
+segment_id="1-s40"
+start=94.061
+end=95.528
+ja="熊よけの鈴の音がかなり"
+skip_checks=[{code="subtitle_gap_too_short",reason="原字直接切换"}]
+
+[[operations]]
+op="insert"
+segment_id="1-s40a"
+start=95.528
+end=96.897
+speaker="speaker_0"
+ja="メリークリスマス"
+[[operations]]
+op="edit"
+segment_id="1-s40a"
+skip_checks=[{code="subtitle_gap_too_short",reason="原字直接切换"}]
+
+[[operations]]
+op="insert"
+segment_id="1-s40b"
+start=96.897
+end=98.331
+speaker="speaker_0"
+ja="で嬉しいですね"
+[[operations]]
+op="edit"
+segment_id="1-s40b"
+skip_checks=[{code="subtitle_gap_too_short",reason="原字直接切换"}]
+
+[[operations]]
+op="edit"
+segment_id="1-s41"
+start=98.331
+end=99.365
+ja="駅を降りてすぐ"
+skip_checks=[{code="subtitle_gap_too_short",reason="原字直接切换"}]
+
+[[operations]]
+op="insert"
+segment_id="1-s41a"
+start=99.365
+end=101.634
+speaker="speaker_0"
+ja="すでにモミジ畑が色づいている"
+[[operations]]
+op="edit"
+segment_id="1-s41a"
+skip_checks=[{code="subtitle_gap_too_short",reason="原字直接切换"}]
+
+[[operations]]
+op="edit"
+segment_id="1-s42"
+start=101.634
+end=103.236
+ja="期待できそうです"
+skip_checks=[{code="subtitle_gap_too_short",reason="原字直接切换"}]
+
+[[operations]]
+op="edit"
+segment_id="1-s43"
+start=103.236
+end=103.703
+ja="あ！"
+skip_checks=[{code="subtitle_gap_too_short",reason="原字直接切换"}]
+
+[[operations]]
+op="edit"
+segment_id="1-s44"
+start=103.703
+end=105.839
+ja="因縁のおしるこ"
+skip_checks=[{code="subtitle_gap_too_short",reason="原字直接切换"}]
+
+[[operations]]
+op="edit"
+segment_id="1-s45"
+start=105.839
+end=108.007
+ja="前回温まるために買ったんですが"
+skip_checks=[{code="subtitle_gap_too_short",reason="原字直接切换"}]
+
+[[operations]]
+op="edit"
+segment_id="1-s46"
+start=108.041
+end=109.909
+ja="と思っておしるこ買ったんですけど"
+skip_checks=[{code="subtitle_gap_too_short",reason="回放第一帧空拍，第二帧底字淡入"}]
+
+[[operations]]
+op="edit"
+segment_id="1-s47"
+start=109.909
+end=110.844
+ja="これあの..."
+skip_checks=[{code="subtitle_gap_too_short",reason="原字直接切换"},{code="ja_common_punctuation",reason="原画用三点表示停顿"},{code="ja_terminal_punctuation",reason="保留句尾三点"}]
+
+[[operations]]
+op="merge"
+source_ids=["1-s48","1-s49"]
+merged_id="1-s48"
+ja="激冷え"
+[[operations]]
+op="edit"
+segment_id="1-s48"
+start=110.844
+end=112.746
+skip_checks=[{code="subtitle_gap_too_short",reason="回放特写随字幕切入"}]
+
+[[operations]]
+op="edit"
+segment_id="1-s50"
+start=113.646
+end=116.416
+ja="キンキンに冷えたcoldだった"
+skip_checks=[{code="subtitle_gap_too_short",reason="回放底字直接切旁白"}]
+
+[[operations]]
+op="insert"
+segment_id="1-s48a"
+speaker="speaker_0"
+start=112.746
+end=113.646
+ja="不良品かと思ったらちゃんと"
+[[operations]]
+op="edit"
+segment_id="1-s48a"
+skip_checks=[{code="subtitle_gap_too_short",reason="原字直接切换"}]
+
+[[operations]]
+op="merge"
+source_ids=["1-s51","1-s52"]
+merged_id="1-s51"
+ja="リベンジしるこ"
+[[operations]]
+op="edit"
+segment_id="1-s51"
+start=116.416
+end=117.518
+skip_checks=[{code="subtitle_gap_too_short",reason="原字直接切换"}]
+
+[[operations]]
+op="edit"
+segment_id="1-s53"
+start=117.518
+end=119.353
+ja="今回はしっかりとあたたか～いを"
+skip_checks=[{code="subtitle_gap_too_short",reason="原字直接切换"}]
+
+[[operations]]
+op="insert"
+segment_id="1-s53a"
+speaker="speaker_0"
+start=119.353
+end=120.921
+ja="確認させていただきました"
+[[operations]]
+op="edit"
+segment_id="1-s53a"
+skip_checks=[{code="subtitle_gap_too_short",reason="原字直接切换"}]
+
+[[operations]]
+op="edit"
+segment_id="1-s54"
+start=120.921
+end=122.256
+ja="でも邪魔なので結局"
+skip_checks=[{code="subtitle_gap_too_short",reason="原字直接切换"}]
+
+[[operations]]
+op="edit"
+segment_id="1-s55"
+start=123.924
+end=125.025
+ja="すぐ手放しました"
+skip_checks=[{code="subtitle_gap_too_short",reason="回放特写与字幕同切"}]
+
+[[operations]]
+op="insert"
+segment_id="1-s54a"
+speaker="speaker_0"
+start=122.256
+end=123.924
+ja="同じくらいのスピードで飲み干して"
+[[operations]]
+op="edit"
+segment_id="1-s54a"
+skip_checks=[{code="subtitle_gap_too_short",reason="与画中画同时切入"}]
+
+[[operations]]
+op="edit"
+segment_id="1-s56"
+start=125.025
+end=126.326
+ja="地図がありますね"
+skip_checks=[{code="subtitle_gap_too_short",reason="原字直接切换"}]
+
+[[operations]]
+op="edit"
+segment_id="1-s57"
+start=126.326
+end=129.229
+ja="高尾山はいろんなコースから\n登れるので味変ができて"
+skip_checks=[{code="subtitle_gap_too_short",reason="原字直接切换"}]
+
+[[operations]]
+op="edit"
+segment_id="1-s58"
+start=129.229
+end=131.031
+ja="ドパガキ大歓喜"
+skip_checks=[{code="subtitle_gap_too_short",reason="原字直接切换"}]
+
+[[operations]]
+op="edit"
+segment_id="1-s59"
+start=131.031
+end=133.166
+ja="なんだかもみじマークがいっぱい付いているので"
+skip_checks=[{code="subtitle_gap_too_short",reason="原字直接切换"}]
+
+[[operations]]
+op="edit"
+segment_id="1-s60"
+start=133.166
+end=135.035
+ja="6号路で行ってみましょう"
+skip_checks=[{code="subtitle_gap_too_short",reason="原字直接切换"}]
+
+[[operations]]
+op="edit"
+segment_id="1-s61"
+start=135.035
+end=136.937
+ja="人工物が苔むしている様って"
+skip_checks=[{code="subtitle_gap_too_short",reason="原字直接切换"}]
+
+[[operations]]
+op="edit"
+segment_id="1-s62"
+start=136.937
+end=140.040
+ja="人間の産物がやっと共存の\nスタートラインに立ったような"
+skip_checks=[{code="subtitle_gap_too_short",reason="原字直接切换"}]
+
+[[operations]]
+op="edit"
+segment_id="1-s63"
+start=141.675
+end=143.310
+ja="ありがたいですよね"
+skip_checks=[{code="subtitle_gap_too_short",reason="原字直接切换"}]
+
+[[operations]]
+op="insert"
+segment_id="1-s62a"
+speaker="speaker_0"
+start=140.040
+end=141.675
+ja="退廃的な雰囲気がヒタヒタで"
+[[operations]]
+op="edit"
+segment_id="1-s62a"
+skip_checks=[{code="subtitle_gap_too_short",reason="原字直接切换"}]
+
+[[operations]]
+op="edit"
+segment_id="1-s64"
+start=143.310
+end=144.044
+ja="おお～"
+skip_checks=[{code="subtitle_gap_too_short",reason="原字直接切换"}]
+
+[[operations]]
+op="edit"
+segment_id="1-s65"
+start=144.044
+end=145.646
+ja="紅葉の絨毯"
+skip_checks=[{code="subtitle_gap_too_short",reason="原字直接切换"}]
+
+[[operations]]
+op="edit"
+segment_id="1-s66"
+start=145.646
+end=147.781
+ja="こちらは水でヒタヒタ"
+skip_checks=[{code="subtitle_gap_too_short",reason="原字直接切换"}]
+
+[[operations]]
+op="edit"
+segment_id="1-s67"
+start=147.781
+end=150.617
+ja="結局頂上までに3-4組とすれ違ったんですが"
+skip_checks=[{code="subtitle_gap_too_short",reason="原字直接切换"}]
+
+[[operations]]
+op="edit"
+segment_id="1-s68"
+start=150.617
+end=152.686
+ja="のんびり自分のペースで登ればいいのに"
+skip_checks=[{code="subtitle_gap_too_short",reason="原字直接切换"}]
+
+[[operations]]
+op="edit"
+segment_id="1-s69"
+start=155.756
+end=157.625
+ja="絶対に追い越す"
+skip_checks=[{code="subtitle_gap_too_short",reason="书法字特写直接切入"}]
+
+[[operations]]
+op="insert"
+segment_id="1-s68a"
+speaker="speaker_0"
+start=152.686
+end=155.756
+ja="前に人がいるとどうしても\n負けず嫌いが自己主張してきて"
+[[operations]]
+op="edit"
+segment_id="1-s68a"
+skip_checks=[{code="subtitle_gap_too_short",reason="原字直接切换"}]
+
+[[operations]]
+op="edit"
+segment_id="1-s70"
+start=157.625
+end=159.526
+ja="毎回レースを始めてしまいます"
+skip_checks=[{code="subtitle_gap_too_short",reason="原字直接切换"}]
+
+[[operations]]
+op="edit"
+segment_id="1-s71"
+start=159.526
+end=160.093
+ja="登山"
+skip_checks=[{code="subtitle_gap_too_short",reason="登山单独短显后接大字"}]
+
+[[operations]]
+op="insert"
+segment_id="1-s71a"
+speaker="speaker_0"
+start=160.093
+end=161.361
+ja="向いていないかも"
+[[operations]]
+op="edit"
+segment_id="1-s71a"
+skip_checks=[{code="subtitle_gap_too_short",reason="原字直接切换"}]
+
+[[operations]]
+op="edit"
+segment_id="1-s72"
+start=161.361
+end=163.463
+ja="写真を見返していたらほとんど緑で"
+skip_checks=[{code="subtitle_gap_too_short",reason="原字直接切换"}]
+
+[[operations]]
+op="edit"
+segment_id="1-s73"
+start=163.463
+end=165.465
+ja="紅葉狩りにも向いてなさそう"
+skip_checks=[{code="subtitle_gap_too_short",reason="原字直接切换"}]
+
+[[operations]]
+op="edit"
+segment_id="1-s74"
+start=169.936
+end=172.172
+ja="さて、そろそろ頂上に到着です"
+skip_checks=[{code="ja_common_punctuation",reason="保留原画さて后的顿号"}]
+
+[[operations]]
+op="edit"
+segment_id="1-s75"
+start=172.172
+end=173.940
+ja="そして途中沢渡りさせられて"
+skip_checks=[{code="subtitle_gap_too_short",reason="原字直接切换"}]
+
+[[operations]]
+op="insert"
+segment_id="1-s75a"
+speaker="speaker_0"
+start=173.940
+end=175.375
+ja="靴がびしょびしょです"
+[[operations]]
+op="edit"
+segment_id="1-s75a"
+skip_checks=[{code="subtitle_gap_too_short",reason="与画内旁注同时出现"}]
+
+[[operations]]
+op="edit"
+segment_id="1-s76"
+start=175.375
+end=176.076
+ja="おお"
+skip_checks=[{code="subtitle_gap_too_short",reason="原字直接切换"}]
+
+[[operations]]
+op="insert"
+segment_id="1-s76a"
+speaker="speaker_0"
+start=176.076
+end=179.412
+ja="小さい秋が群れをなして大きい秋になっている様"
+[[operations]]
+op="edit"
+segment_id="1-s76a"
+skip_checks=[{code="subtitle_gap_too_short",reason="原字直接切换"}]
+
+[[operations]]
+op="edit"
+segment_id="1-s77"
+start=179.412
+end=180.614
+ja="壮観です"
+skip_checks=[{code="subtitle_gap_too_short",reason="原字直接切换"}]
+
+[[operations]]
+op="edit"
+segment_id="1-s78"
+start=180.614
+end=181.815
+ja="おしるこしか飲んでいないので"
+skip_checks=[{code="subtitle_gap_too_short",reason="原字直接切换"}]
+
+[[operations]]
+op="insert"
+segment_id="1-s78a"
+speaker="speaker_0"
+start=181.815
+end=184.151
+ja="さすがに喉が乾きましたね"
+[[operations]]
+op="edit"
+segment_id="1-s78a"
+skip_checks=[{code="subtitle_gap_too_short",reason="原字直接切换"}]
+
+[[operations]]
+op="edit"
+segment_id="1-s79"
+start=184.151
+end=185.753
+ja="ここまで引っ張った水分"
+skip_checks=[{code="subtitle_gap_too_short",reason="原字直接切换"}]
+
+[[operations]]
+op="insert"
+segment_id="1-s79a"
+speaker="speaker_0"
+start=185.753
+end=187.354
+ja="さぞ美味しいことで"
+[[operations]]
+op="edit"
+segment_id="1-s79a"
+skip_checks=[{code="subtitle_gap_too_short",reason="原字直接切换"}]
+
+[[operations]]
+op="insert"
+segment_id="1-s79b"
+speaker="speaker_0"
+start=187.354
+end=188.388
+ja="￥260"
+[[operations]]
+op="edit"
+segment_id="1-s79b"
+skip_checks=[{code="subtitle_gap_too_short",reason="原价大字打断上句"}]
+
+[[operations]]
+op="edit"
+segment_id="1-s80"
+start=188.388
+end=189.956
+ja="場所によってレートが変わる"
+skip_checks=[{code="subtitle_gap_too_short",reason="原字直接切换"}]
+
+[[operations]]
+op="insert"
+segment_id="1-s80a"
+speaker="speaker_0"
+start=189.956
+end=192.525
+ja="需要と供給を思い知らされますね"
+[[operations]]
+op="edit"
+segment_id="1-s80a"
+skip_checks=[{code="subtitle_gap_too_short",reason="原字直接切换"}]
+
+[[operations]]
+op="edit"
+segment_id="1-s81"
+start=192.525
+end=193.727
+ja="致し方なし"
+skip_checks=[{code="subtitle_gap_too_short",reason="原字直接切换"}]
+
+[[operations]]
+op="insert"
+segment_id="1-s81a"
+speaker="speaker_0"
+start=193.727
+end=194.995
+ja="ですよねえ"
+[[operations]]
+op="edit"
+segment_id="1-s81a"
+skip_checks=[{code="subtitle_gap_too_short",reason="原字直接切换"}]
+
+[[operations]]
+op="edit"
+segment_id="1-s82"
+start=194.995
+end=198.065
+ja="せっかくなので山頂の景色も覗いてみましょう"
+skip_checks=[{code="subtitle_gap_too_short",reason="原字直接切换"}]
+
+[[operations]]
+op="merge"
+source_ids=["1-s83","1-s84"]
+merged_id="1-s83"
+ja="オー"
+[[operations]]
+op="edit"
+segment_id="1-s83"
+start=198.065
+end=199.466
+skip_checks=[{code="subtitle_gap_too_short",reason="原字直接切换"}]
+
+[[operations]]
+op="edit"
+segment_id="1-s85"
+start=199.466
+end=201.902
+ja="富士山が綺麗に見えます"
+skip_checks=[{code="subtitle_gap_too_short",reason="原字直接切换"}]
+
+[[operations]]
+op="edit"
+segment_id="1-s86"
+start=201.902
+end=203.102
+ja="富士山...って"
+skip_checks=[{code="subtitle_gap_too_short",reason="原字直接切换"},{code="ja_common_punctuation",reason="原画三点停顿"}]
+
+[[operations]]
+op="edit"
+segment_id="1-s87"
+start=203.102
+end=205.105
+ja="なんか意外とどこでも見えるな"
+skip_checks=[{code="subtitle_gap_too_short",reason="原字从左到右揭示"}]
+
+[[operations]]
+op="edit"
+segment_id="1-s88"
+start=205.105
+end=207.541
+ja="それでもやっぱりパッとみて富士山ってわかるのは"
+skip_checks=[{code="subtitle_gap_too_short",reason="原字直接切换"}]
+
+[[operations]]
+op="edit"
+segment_id="1-s89"
+start=207.541
+end=209.409
+ja="さすがのJAPANランドマーク"
+skip_checks=[{code="subtitle_gap_too_short",reason="原字直接切换"}]
+
+[[operations]]
+op="merge"
+source_ids=["1-s90","1-s91","1-s92"]
+merged_id="1-s92"
+ja="最終目的地の狩場へ移動していきます"
+[[operations]]
+op="edit"
+segment_id="1-s92"
+start=210.911
+end=213.546
+skip_checks=[{code="subtitle_gap_too_short",reason="原字直接切换"}]
+
+[[operations]]
+op="insert"
+segment_id="1-s89a"
+speaker="speaker_0"
+start=209.409
+end=210.911
+ja="さてここから少し進んで"
+[[operations]]
+op="edit"
+segment_id="1-s89a"
+skip_checks=[{code="subtitle_gap_too_short",reason="原字直接切换"}]

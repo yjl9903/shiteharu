@@ -1,0 +1,25 @@
+name = "Long segment split suggestions"
+summary = "Split long Japanese transcript segments into reviewable subtitle units. Chunk 000 covers 0s-659.524s."
+created_by = "rajio"
+start = 0
+end = 659.524
+
+[[operations]]
+op = "split"
+reason = "Low-confidence long segment split at punctuation/whitespace boundaries; review timing and meaning before applying."
+confidence = "low"
+source_id = "1-s67"
+
+[[operations.replacements]]
+segment_id = "1-s67.1"
+start = 147.92
+end = 150.485517
+speaker = "speaker_0"
+ja = "結局山頂までに3 4組とすれ違ったんですが"
+
+[[operations.replacements]]
+segment_id = "1-s67.2"
+start = 150.485517
+end = 151.64
+speaker = "speaker_0"
+ja = "なにより自分のペー"

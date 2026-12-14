@@ -1,0 +1,605 @@
+created_by = "96157d"
+start = 213.546
+end = 424.024
+
+[[operations]]
+op = "edit"
+segment_id = "1-s93"
+zh = "到了"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s94"
+zh = "我就是奔着这「红叶台」来的"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s96"
+zh = "哇～"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s96b"
+zh = "好多只啊"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s97"
+zh = "这下总算能来场“红叶狩”了"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s98"
+zh = "没错"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s98b"
+zh = "我盯上的可不是嫩叶"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s98c"
+zh = "是落叶"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s99"
+zh = "跟水果一样"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s100"
+zh = "熟到正好吃的时候"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s100b"
+zh = "就自己掉下来了"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s101"
+zh = "那就开始准备吧"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s102"
+zh = "发现一根趁手的木棍"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s104"
+zh = "锵——"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s105"
+zh = "陷阱布置好了"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s106"
+zh = "趁着正当季 咱们多猎几只吧"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s107"
+zh = "哦 有一只走过来了"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s109"
+zh = "忍住 忍住 忍住…"
+skip_checks = [{code="subtitle_gap_too_short",reason="原画缩小字紧接前句"},{code="ja_terminal_punctuation",reason="原片省略号表现等待"},{code="zh_terminal_punctuation",reason="跟着原画屏息等待猎物靠近"}]
+
+[[operations]]
+op = "edit"
+segment_id = "1-s111"
+zh = "就是现在！"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s112"
+zh = "好耶！"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s113"
+zh = "捕获成功"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s115"
+zh = "就照这势头 再多猎几只吧"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s116"
+zh = "来了来了来了来了"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s117"
+zh = "嘿"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s118"
+zh = "等等 等等 等等……"
+skip_checks = [{code="subtitle_gap_too_short",reason="原画紧接发力声换字"},{code="ja_common_punctuation",reason="照录原片四点"},{code="ja_terminal_punctuation",reason="四点表示拖长的等待"},{code="zh_terminal_punctuation",reason="保留原片延长等待的停顿"}]
+
+[[operations]]
+op = "edit"
+segment_id = "1-s119"
+zh = "嘿"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s120"
+zh = "嘿呀"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s121"
+zh = "嚯"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s122"
+zh = "就是现在！"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s123"
+zh = "哎呀 大丰收大丰收"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s124"
+zh = "可不能把它们抓到灭绝"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s126"
+zh = "精挑细选留几只"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s126b"
+zh = "剩下的就放生吧"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s127"
+zh = "等明年长大一圈"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s127b"
+zh = "再回来哦"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s128"
+zh = "说到赏红叶"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s128b"
+zh = "果然还是少不了这个"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s129"
+zh = "「红叶酒」"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s132"
+zh = "让它漂在酒面上吧"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s133"
+zh = "红叶"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s134"
+zh = "既然漂不起来"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s134b"
+zh = "干脆塞进去"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s135"
+zh = "酒里闪着光 透着红"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s135b"
+zh = "真漂亮啊"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s136"
+zh = "干杯——"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s137"
+zh = "嗯——"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s139"
+zh = "真舒坦"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s140"
+zh = "那就来点下酒菜吧"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s141"
+zh = "红叶"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s142"
+zh = "锵——"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s143"
+zh = "这不"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s144"
+zh = "就是红叶（鸡爪）嘛！"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s145"
+zh = "我开动了"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s146"
+zh = "嗯——"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s147"
+zh = "好硬"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s148"
+zh = "店里的大叔说"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s148b"
+zh = "「这个软软弹弹的 好吃哟～」"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s149"
+zh = "再配点酒 保准一口接一口"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s150"
+zh = "话是这么说"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s151"
+zh = "该不会骨头不用吃吧？"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s152"
+zh = "剩下的我就打包回去吃了"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s153"
+zh = "毕竟还有件事非做不可"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s154"
+zh = "走吧 咱们下山"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s154b"
+zh = "顺带一提 我下山走的是1号线"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s155"
+zh = "怎么看都是1号线的红叶更多"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s156"
+zh = "各位要是也想来猎红叶"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s156b"
+zh = "推荐走1号线"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s157"
+zh = "还有自动售货机"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s158"
+zh = "半山腰的水190日元"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s158b"
+zh = "海拔有多高 价格就有多高"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s159"
+zh = "我回来啦——"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s160"
+zh = "好 事不宜迟"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s160b"
+zh = "这就下厨吧"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s161"
+zh = "我可喜欢吃了～"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s162"
+zh = "野味"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s163"
+zh = "有点腥膻 味道挺特别"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s164"
+zh = "大口啃着兽肉 就能感受到生命"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s165"
+zh = "抓来的红叶才放了一夜"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s166"
+zh = "就从鲜血色变成了淤血色"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s166b"
+zh = "果然 新鲜就是命"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s167"
+zh = "看来还真是这么回事"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s168"
+zh = "野生红叶跟养殖的不一样"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s168b"
+zh = "在野外求生 难免弄得一身脏"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s169"
+zh = "仔细洗干净"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s169b"
+zh = "煮沸"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s170"
+zh = "污渍是顽强求生的勋章"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s171"
+zh = "真叫人感慨啊"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s172"
+zh = "煮着煮着"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s172b"
+zh = "怎么还一个劲儿地掉色"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s172c"
+zh = "水都开始上色了"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s173"
+zh = "还是赶紧捞出来吧"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s174"
+zh = "就相信高温能杀菌吧"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s174b"
+zh = "把水分仔细擦干"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s175"
+zh = "接着"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s175b"
+zh = "裹上调好的天妇罗面糊"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s176"
+zh = "下油锅"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s177"
+zh = "一路顺风——"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s179"
+zh = "哦哦～"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s180"
+zh = "真好听♪"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s181"
+zh = "咦？"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s182"
+zh = "狂欢时间结束了？"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s183"
+zh = "也不知道得炸到什么时候"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s184"
+zh = "总之先捞起来看看"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s185"
+zh = "看着像是炸好了"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s186"
+zh = "大概吧！"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s187"
+zh = "我也嗨起来了"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s188"
+zh = "接着炸起来↑"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s189"
+zh = "锅里的面渣是挺扎眼的"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s190"
+zh = "可してはる小店压根没备漏勺"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s190b"
+zh = "不管了 继续炸"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s191"
+zh = "顺手把这个也炸了吧"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s192"
+zh = "红叶馒头"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s194"
+zh = "再顺手炸一个吧"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s194b"
+zh = "红叶仙贝"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s195"
+zh = "那就再顺手炸一个吧"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s195b"
+zh = "银杏叶"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s196"
+zh = "噼里啪啦接着炸"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s197"
+zh = "都说什么东西下油锅一炸就好吃"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s198"
+zh = "好嘞"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s199"
+zh = "沥干油就大功告成啦——"

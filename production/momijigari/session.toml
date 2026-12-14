@@ -1,0 +1,63 @@
+rajio_version = "0.2.1"
+session_id = "20261214T121740-279ae8a5"
+created_at = "2026-12-14T12:17:40.101Z"
+updated_at = "2026-12-14T15:37:09.390Z"
+current_stage = "done"
+
+[input]
+description = "description.md"
+media = "../../downloads/紅葉を狩猟して食おう【もみじ狩り】 [Zo09-4Pyahw].mkv"
+media_sha256 = "c27a531c4eaca217e8774e98ac97648430ac6923973fbb7f2632d806a179ad66"
+
+[stages.audio]
+status = "done"
+started_at = "2026-12-14T12:17:40.119Z"
+metadata = "audio/metadata.json"
+audio = "audio/extracted.m4a"
+audio_size = 5870472
+audio_sha256 = "02a7be5b4d3f696ec211a9a107ce47565c13782f741910fc20d2f7d9292428ef"
+duration = 660.041
+media_sha256 = "c27a531c4eaca217e8774e98ac97648430ac6923973fbb7f2632d806a179ad66"
+strategy = "single_file"
+completed_at = "2026-12-14T12:17:45.513Z"
+
+[stages.transcript_raw]
+status = "done"
+started_at = "2026-12-14T12:17:45.513Z"
+input_audio = "audio/extracted.m4a"
+checkpoints_dir = "transcript/raw/checkpoints"
+input_count = 1
+segments = "transcript/raw/segments.toml"
+segments_sha256 = "6ccf1a2b06dbd2d6bd2d66323101c2bd3e7e86d626af96c5ed9cc574de33529d"
+completed_at = "2026-12-14T12:21:29.519Z"
+
+[stages.transcript_work]
+status = "committed"
+source_segments = "transcript/raw/segments.toml"
+segments = "transcript/work/segments.toml"
+started_at = "2026-12-14T12:21:29.550Z"
+segments_sha256 = "6542f661f934ce532e2f1882cb95b4a9892152b6a6b340097318cc6471a1199b"
+committed_at = "2026-12-14T12:36:58.372Z"
+completed_at = "2026-12-14T12:36:58.372Z"
+
+[stages.translation_work]
+status = "committed"
+source_segments = "transcript/work/segments.toml"
+segments = "translation/work/segments.toml"
+started_at = "2026-12-14T12:36:58.376Z"
+segments_sha256 = "42c465dc38f67dd9719040c8077150f1e5380c78edc4b3b24b6a678deea4f407"
+committed_at = "2026-12-14T15:37:08.715Z"
+completed_at = "2026-12-14T15:37:08.715Z"
+
+[stages.export]
+status = "done"
+started_at = "2026-12-14T15:37:09.375Z"
+ja_srt = "output/紅葉を狩猟して食おう【もみじ狩り】.ja.srt"
+zh_srt = "output/紅葉を狩猟して食おう【もみじ狩り】.zh.srt"
+bilingual_ass = "output/紅葉を狩猟して食おう【もみじ狩り】.ja-zh.ass"
+completed_at = "2026-12-14T15:37:09.390Z"
+
+[transcription]
+provider = "elevenlabs"
+model = "scribe_v2"
+segmenter = "integrated"

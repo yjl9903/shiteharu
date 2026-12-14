@@ -1,0 +1,262 @@
+[[events]]
+id = "autumn-calendar"
+supplemental = true
+start = 33.100
+end = 34.535
+text_ja = "・気象庁の基準（天気予報・気候）：9月～11月（9月1日～11月30日）"
+text_zh = "气象厅（天气预报及气候）　9月至11月（9月1日至11月30日）"
+font_role = "sans"
+text_runs = [{length=19,font_role="sans",spacing=2.5},{length=13,font_role="sans_regular",spacing=1}]
+align = 7
+x = 98
+y = 379
+fontsize = 59
+scale_x = 109
+max_width = 2070
+color = "070707"
+blur = 0.8
+outline = 0
+source_boxes = []
+source_style = "气象厅一行用粗黑体，末尾括号内的具体日期用常规字重"
+backplate = {width=1490,height=90,x_offset=-24,y_offset=-14,color="FFFFFF"}
+evidence = ["frames/cuts/sheet-002.jpg"]
+
+[[events]]
+id = "autumn-calendar-terms"
+supplemental = true
+start = 33.100
+end = 34.535
+text_ja = "・二十四節気（暦の上）：立秋（8月7日頃）～立冬（11月7日頃）の前日"
+text_zh = "二十四节气　立秋（8月7日前后）至立冬（11月7日前后）的前一天"
+font_role = "sans"
+align = 7
+x = 98
+y = 491
+fontsize = 59
+scale_x = 106
+spacing = 0.8
+max_width = 2020
+color = "070707"
+blur = 0.8
+outline = 0
+source_boxes = []
+source_style = "二十四节气一行通栏粗黑体，左侧保留原项目符号"
+backplate = {width=1490,height=90,x_offset=-24,y_offset=-14,color="FFFFFF"}
+evidence = ["frames/cuts/sheet-002.jpg"]
+
+[[events]]
+id = "autumn-calendar-astronomy"
+supplemental = true
+start = 33.100
+end = 34.535
+text_ja = "・天文学の基準：秋分（9月23日頃）～冬至（12月22日頃）の前日"
+text_zh = "天文学　秋分（9月23日前后）至冬至（12月22日前后）的前一天"
+font_role = "sans"
+align = 7
+x = 98
+y = 605
+fontsize = 59
+spacing = 0.6
+max_width = 1900
+color = "070707"
+blur = 0.8
+outline = 0
+source_boxes = []
+source_style = "天文学一行粗黑体，字尾及遮罩避开右侧来源标志"
+backplate = {width=1358,height=90,x_offset=-24,y_offset=-14,color="FFFFFF"}
+evidence = ["frames/cuts/sheet-002.jpg"]
+
+[[events]]
+id = "green"
+supplemental = true
+start = 40.841
+end = 42.242
+text_ja = "緑視点"
+text_zh = "绿色视角"
+font_role = "mincho"
+fontsize = 172
+outline = 7
+y = 451
+soft_shadow = {spread=21, blur=23, x=0, y=2, alpha="04"}
+source_style = "面部中央的明朝体吐槽"
+source_boxes = [[665,478,1260,660]]
+evidence = ["frames/cuts/sheet-003.jpg"]
+
+[[events]]
+id = "crowd"
+supplemental = true
+start = 82.416
+end = 83.450
+text_ja = "紅葉と数で勝負"
+text_zh = "跟红叶比谁多"
+font_role = "sans"
+fontsize = 181
+outline = 9
+y = 423
+soft_shadow = {spread=17, blur=19, x=0, y=2, alpha="04"}
+source_style = "人群中央粗黑体"
+source_boxes = [[296,440,1610,645]]
+evidence = ["frames/cuts/sheet-005.jpg"]
+
+[[events]]
+id = "flashback-title"
+supplemental = true
+start = 108.007
+end = 113.646
+text_ja = "▼ 2026/12/6「自転車を盗まれ歩いていく工場夜景」"
+text_zh = "▼ 2026/12/6「自行车被偷 走着去看工厂夜景」"
+font_role = "sans_regular"
+align = 8
+y = 41
+fontsize = 62
+scale_x = 108
+outline = 0
+source_boxes = []
+source_style = "上方回放标题条，原位替换"
+backplate = {width=1136, height=68, y_offset=-2, color="090909"}
+evidence = ["frames/cuts/sheet-007.jpg","frames/cuts/sheet-008.jpg"]
+
+[[events]]
+id = "record"
+supplemental = true
+start = 122.256
+end = 123.924
+text_ja = "おしるこ史上最速で飲み干して"
+text_zh = "我以红豆汤史上最快速度喝光了它"
+font_role = "mincho"
+fontsize = 83
+max_width = 1070
+outline = 4
+y = 681
+effect = "slide"
+slide_keyframes = [{ms=0,x=960,y=675,scale=95.5,alpha=0},{ms=1668,x=960,y=688,scale=104.5,alpha=0}]
+soft_shadow = {spread=9, blur=10, x=0, y=1, alpha="08"}
+source_style = "小窗内的明朝字随回放以画面中心为原点放大并下移"
+source_boxes = [[420,696,1500,831]]
+evidence = ["frames/cuts/sheet-008.jpg"]
+
+[[events]]
+id = "soup"
+supplemental = true
+start = 123.924
+end = 125.025
+text_ja = "おしるこもびっくり"
+text_zh = "红豆汤都惊了"
+fontsize = 72
+outline = 5
+y = 497
+effect = "slide"
+slide_keyframes = [{ms=0,x=960,y=499,scale=96,alpha=0},{ms=1101,x=960,y=495.5,scale=104,alpha=0}]
+source_style = "近景回放中央的小圆字随画面放大，中文锚点略微上移"
+source_boxes = [[650,500,1264,586]]
+evidence = ["frames/cuts/sheet-008.jpg","frames/cuts/sheet-009.jpg"]
+
+[[events]]
+id = "route"
+supplemental = true
+start = 173.940
+end = 175.375
+text_ja = "そういうルートなんだ"
+text_zh = "原来这条路是这么走的"
+font_role = "sans"
+fontsize = 90
+scale_x = 94
+outline = 1.2
+blur = 0.6
+y = 510
+source_style = "脸部中央的粗黑体白字，细黑边"
+source_boxes = [[620,501,1300,582]]
+evidence = ["frames/cuts/sheet-012.jpg"]
+
+[[events]]
+id = "fuji"
+supplemental = true
+start = 203.903
+end = 205.105
+text_ja = "それがいいんでしょうが"
+text_zh = "妙就妙在这儿啊"
+font_role = "sans"
+fontsize = 61
+spacing = 1.5
+outline = 0
+blur = 0.4
+y = 528
+source_style = "富士山中央的白色粗黑体，无描边和阴影"
+source_boxes = [[709,528,1211,575]]
+evidence = ["frames/cuts/sheet-014.jpg"]
+
+[[events]]
+id = "washed"
+supplemental = true
+start = 281.948
+end = 283.116
+text_ja = "洗いました"
+text_zh = "洗过了"
+font_role = "mincho"
+fontsize = 84
+outline = 5
+y = 494
+source_style = "酒杯上的黑边明朝体"
+source_boxes = [[748,496,1170,584]]
+evidence = ["frames/cuts/sheet-020.jpg"]
+
+[[events]]
+id = "warning"
+supplemental = true
+start = 374.474
+end = 376.576
+text_ja = "※やめてね"
+text_zh = "※请勿模仿"
+font_role = "mincho"
+fontsize = 101
+outline = 8
+y = 489
+source_style = "锅中央的粗黑边警示"
+source_boxes = [[726,490,1198,593]]
+evidence = ["frames/cuts/sheet-027.jpg"]
+
+[[events]]
+id = "plate-replay"
+supplemental = true
+start = 507.707
+end = 509.642
+text_ja = "もみじの盛り合わせ"
+text_zh = "红叶拼盘"
+font_role = "display"
+fontsize = 162
+outline = 8
+y = 851
+effect = "slide"
+slide_keyframes = [
+  {ms=0,x=960,y=820,scale=85.5,alpha=255},
+  {ms=367,x=960,y=828,scale=87.9,alpha=255},
+  {ms=500,x=960,y=831,scale=88.7,alpha=126},
+  {ms=934,x=960,y=840,scale=91.5,alpha=0},
+  {ms=1935,x=960,y=862,scale=98,alpha=0},
+]
+source_style = "拼盘小窗以画面中心为原点放大，菜名随原字下移，和「银杏叶」错开淡入淡出"
+source_boxes = [[250,830,1660,1050]]
+evidence = ["frames/cuts/sheet-037.jpg"]
+
+[[events]]
+id = "plate-close"
+supplemental = true
+start = 509.642
+end = 511.745
+text_ja = "もみじの盛り合わせ"
+text_zh = "红叶拼盘"
+font_role = "display"
+fontsize = 362
+outline = 19
+align = 1
+x = 158
+y = 610
+effect = "slide"
+slide_keyframes = [
+  {ms=0,x=78,y=658,scale=100,alpha=0},
+  {ms=33,x=78,y=658,scale=100,alpha=0},
+  {ms=2103,x=253,y=560,scale=124.5,alpha=0},
+]
+source_style = "切近时贴着「も」左缘，向右上跟随首字放大，完整保留中文菜名"
+source_boxes = [[65,576,1920,1040]]
+evidence = ["frames/cuts/sheet-037.jpg"]

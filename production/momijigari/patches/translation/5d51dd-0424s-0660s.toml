@@ -1,0 +1,644 @@
+created_by = "5d51dd"
+start = 424.024
+end = 660.041
+
+[[operations]]
+op = "edit"
+segment_id = "1-s200"
+zh = "锵锵——"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s201"
+zh = "红叶拼盘"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s203"
+zh = "颇有几分侘寂之美"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s205"
+zh = "好 咱们再多花点心思"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s206"
+zh = "巴掌大的研钵和研杵"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s206b"
+zh = "真可爱呀～"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s207"
+zh = "往里放点红叶"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s207b"
+zh = "然后这样"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s208"
+zh = "好"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s209"
+zh = "大功告成"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s210"
+zh = "说到红叶料理 怎么能少了它"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s210b"
+zh = "红叶泥"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s211"
+zh = "嗯 这更像是"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s211b"
+zh = "粉"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s212"
+zh = "这么形容比较贴切吧"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s213"
+zh = "那就蘸点面汁 我开动——"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s214"
+zh = "啊…"
+skip_checks = [{code="subtitle_gap_too_short", reason="看见洒出的面汁时打断前句"}, {code="ja_terminal_punctuation", reason="保留原画省略号表现语塞"}, {code="zh_terminal_punctuation", reason="按原画停顿保留发现洒了面汁时的语塞"}]
+
+[[operations]]
+op = "edit"
+segment_id = "1-s215"
+zh = "这下暴露了 我底下垫的是画纸"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s216"
+zh = "振作起来"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s216b"
+zh = "咱们边介绍这帮奇葩队员"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s217"
+zh = "边把他们挨个尝一遍吧"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s218"
+zh = "打头阵的是"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s218b"
+zh = "普通红叶"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s219"
+zh = "炸得很透 外面这层面衣脆脆的"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s220"
+zh = "这次可得蘸上面汁"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s220b"
+zh = "我开动了"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s220c"
+zh = "嗯～"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s221"
+zh = "面汁的味道"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s222"
+zh = "也就是说"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s222b"
+zh = "没味儿"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s223"
+zh = "面汁真好吃啊"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s224"
+zh = "口感很轻盈 也没什么怪味"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s224b"
+zh = "嚼完嘴里也不留筋"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s225"
+zh = "吃起来还挺顺口的"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s226"
+zh = "接下来是这位"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s227"
+zh = "红叶馒头"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s228"
+zh = "油炸红叶馒头本来就有卖的"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s229"
+zh = "好吃是板上钉钉的"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s230"
+zh = "总之先蘸点面汁"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s230b"
+zh = "我开动了"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s231"
+zh = "做菜嘛 越是意想不到的搭配"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s231b"
+zh = "就越容易变出魔法来"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s231c"
+zh = "嗯——"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s232"
+zh = "还是别蘸面汁了"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s233"
+zh = "不过又甜又酥 挺好吃的"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s234"
+zh = "油一炸 那股子干巴劲儿就没了"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s235"
+zh = "真是一绝"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s236"
+zh = "下一位是"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s237"
+zh = "银杏叶"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s238"
+zh = "「枫叶」和「秋叶」日文都写作紅葉"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s239"
+zh = "所以这也算红叶"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s240"
+zh = "虽说面衣有点儿脱落"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s241"
+zh = "但并无大碍"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s242"
+zh = "我开动了"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s243"
+zh = "嗯嗯～"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s244"
+zh = "嗯！"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s245"
+zh = "哦！"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s246"
+zh = "回味有点苦啊"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s247"
+zh = "不过我生吃的时候更苦"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s248"
+zh = "这么一炸 好入口多了"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s249"
+zh = "拿蔬菜来比苦味的话"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s249b"
+zh = "青椒≤银杏叶＜茼蒿"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s250"
+zh = "大概就是这么个水平吧"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s251"
+zh = "好了 最后一位"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s252"
+zh = "红叶仙贝"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s253"
+zh = "它叫高尾山仙贝"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s253b"
+zh = "在特产店里有卖"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s254"
+zh = "一看就是特别能吸水的体质"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s255"
+zh = "感觉吸饱了油都变沉了"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s256"
+zh = "我开动了"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s256b"
+zh = "哦～"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s257"
+zh = "这是！"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s257b"
+zh = "甜口的湿米果"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s258"
+zh = "外酥里糯 又扎实又有嚼头"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s260"
+zh = "还挺顶饱的"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s261"
+zh = "自带的那点甜味也刚刚好 好吃"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s262"
+zh = "还真是匹黑马啊"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s263"
+zh = "啊 还有红叶泥"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s264"
+zh = "我给忘了"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s265"
+zh = "所以呢"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s266"
+zh = "锵——"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s268"
+zh = "荞麦面(￥29)"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s269"
+zh = "试试把红叶泥放进面汁里当佐料"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s270"
+zh = "我开动了"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s271"
+zh = "嗯…怎么说呢"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s272"
+zh = "多此一举"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s273"
+zh = "就像往里撒了把没味儿的粉"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s273b"
+zh = "碍事"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s274"
+zh = "剩下的就做成热汤荞麦面"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s274b"
+zh = "一口气吃光吧"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s275"
+zh = "嗯～"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s277"
+zh = "好吃！"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s278"
+zh = "我说的是面汁！"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s278b"
+zh = "红叶虽说没啥味儿"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s278c"
+zh = "但炸得又酥又脆 嚼起来很有意思"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s279"
+zh = "这顿饭吃得真是又风雅又丰盛"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s280"
+zh = "多谢款待"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s281"
+zh = "结论"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s282"
+zh = "面汁真好吃！"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s282b"
+zh = "这下算是搞清楚了"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s283"
+zh = "吃饱了"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s283b"
+zh = "心满意足"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s284"
+zh = "哎呀"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s285"
+zh = "这致死量的红叶"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s285b"
+zh = "看着赏心悦目 吃着也香"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s285c"
+zh = "今年秋天也过足了瘾 真开心"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s286"
+zh = "对了 说起「红叶天妇罗」"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s287"
+zh = "听说在大阪是当特产卖的"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s288"
+zh = "不过那边的"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s288b"
+zh = "好像是花林糖那样的甜点心"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s289"
+zh = "下次也想去大阪尝尝那儿的红叶"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s290"
+zh = "还有"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s290b"
+zh = "鹿肉版红叶"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s290c"
+zh = "真鲷版红叶"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s291"
+zh = "金鱼版红叶"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s291b"
+zh = "酱油渍三文鱼配鱼籽版红叶"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s291c"
+zh = "等等等等"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s292"
+zh = "世上居然有这么多种红叶"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s292b"
+zh = "真有意思啊"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s293"
+zh = "不过！"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s294"
+zh = "各位没受过特殊训练的乖孩子"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s295"
+zh = "野生的红叶"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s295b"
+zh = "还是尽量别吃哦"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s296"
+zh = "大家也"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s296b"
+zh = "吃点「正经的红叶」"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s297"
+zh = "尽情享受这短短的秋天"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s298"
+zh = "然后就准备冬眠吧"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s299"
+zh = "那就拜拜啦"
