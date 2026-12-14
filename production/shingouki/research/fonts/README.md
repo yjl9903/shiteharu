@@ -1,40 +1,14 @@
-# 字体研究资料
+# 《信号灯墓场》字幕字体
 
-本目录保存《信号機の墓場》的字体识别依据、逐事件提案、候选来源和有限字集派生字库资料。它是工程数据，不包含播放器、服务器、自动同步器或公共工具实现。Loupe 启动只需要 `preview.toml`、`design/`、时间轴和媒体，不读取本目录。
+原日文字体的识别依据是同文试排与原画的字形比对，未经原作者确认。
 
-## 保留的数据
+| 原片字形 | 中文处理 |
+| --- | --- |
+| 胖圆对白的假名与「にくまるフォント」高度吻合 | 用资源圆体 Heavy 覆盖简体中文，保留圆角和笔画厚度。 |
+| 大字标题的明朝体横细竖粗，确切字体未确认 | 用思源宋体 Heavy。带软黑投影的镜头单独渲染阴影层，保持前景白字清晰。 |
+| 记号笔字、气泡手写字与粗毛笔标题 | 三类分别用龙珠体、悠哉体和庞门正道粗书体。恐怖字（1-s30）的毛边仅作近似。 |
+| 「覚悟と強い意志」（1-s88）的裂纹与源界明朝高度吻合 | 保留已有字形，用思源宋体 Heavy 给“觉、坚”补字并加裂纹。引号收紧内侧留白。 |
+| “烫”（1-s212）的笔画扭曲、残缺 | 单独对思源宋体 Heavy 的字形做静态变形和缺口，近似原片效果。 |
+| 四处直立装饰字的菱形收笔与「赤のアリス」高度吻合 | 用风雅宋加厚细横并添加菱形端点，保持字形直立。 |
 
-- `HANDOFF.txt`：历史识别结论、字形及阴影参数依据。记录的字幕数量是当时快照，不代表当前成片验收。
-- `source-events.json`、`source/`：重点字幕采样及原片裁切。
-- `font-config.proposed.toml`、`event-font-patches.json`、`diamond-event-patches.json`、`shadow-event-patches.json`：待人工审阅的资源及事件参数提案。
-- `baseline-events.json`、`proposed-events.json`、`proposed-full.ass`、`coverage.json`：历史提案及覆盖检查。
-- `downloads*.json`、`candidate-inventory.json`、发布记录及作者页摘录：候选字体的下载来源、字面与覆盖范围。
-- `derived/`：派生字库来源说明、许可及本地重建产物；正式使用的字库与许可在仓库顶层 `fonts/`。
-- `candidates/`、研究图片、试排视频和字体副本均被 Git 忽略。没有素材时可重新下载或生成，不影响 Loupe 审阅正式成片。
-
-资源清单中的文件路径以 `production/shingouki/` 为基准。例如 `source-events.json` 的 `source_frame` 为 `research/fonts/source/…`。
-
-## 研究配方与命令
-
-`recipe.toml` 保存本片的事件 ID、字体选择、候选下载来源、派生字库命名和提案参数。算法统一在仓库 `tools/forge/pipeline/research/`；本目录只保存工程数据。从工程目录调用 Forge：
-
-```sh
-uv run --locked python ../../tools/forge/forge.py --config forge.toml research-capture
-uv run --locked python ../../tools/forge/forge.py --config forge.toml research-fracture
-uv run --locked python ../../tools/forge/forge.py --config forge.toml research-diamond
-uv run --locked python ../../tools/forge/forge.py --config forge.toml research-propose
-uv run --locked python ../../tools/forge/forge.py --config forge.toml research-sheets
-```
-
-这些命令会重新读取设计并更新研究产物。
-
-其他命令：`research-discover` 查询候选发布记录，`research-download` 与 `research-download-extra` 下载字体，`research-specimens` 生成字形试样，`research-reel` 和 `research-render` 生成提案视频。所有帮助都在加载实现前处理；运行研究命令不自动发布到 Loupe，也不自动合入设计。
-
-合入已审阅提案仍使用 `../../tools/forge/forge.py --config forge.toml fonts-merge`，它会修改设计与共享字体，需要明确选择执行；普通预览或重建不会调用它。
-
-
-## 派生字库与候选缓存
-
-正式字库及源字体均保存在仓库顶层 `fonts/`，直接使用。只有修改字集或字形时才运行 `research-fracture` 或 `research-diamond`。
-
-其余候选研究仍是可选流程：`research-download` 读取已保存的发布记录，部分压缩包需手工解压；`research-download-extra` 的历史记录含资源 404，不能视为所有候选都可自动恢复的保证。已采用字体及派生源均已独立保存。重新制作提案会更新研究结果，迁移恢复当前字幕无需执行这些步骤。
+裂纹字、变形字与菱形字仅覆盖片中所用文字。改动相关译文时，按[派生字库配方](recipe.toml)更新字集。各条字幕使用的字体、描边和阴影参数见工程的 `design/`。
