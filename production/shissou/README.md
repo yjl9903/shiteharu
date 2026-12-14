@@ -15,7 +15,7 @@
 | [日文工作稿](transcript/work/segments.toml)／[中文工作稿](translation/work/segments.toml) | 全片 290 条中日文主轨字幕，画面标题按原帧切换，补入口播按逐词转写定时；原始 ASR 保留在 `transcript/raw/`，人工修订补丁在 `patches/`。 |
 | [并发画面文字清单](research/evidence/supplemental-source.toml) | 全片 0–735.261s 并发弹幕/吐槽、推文/评论截图、Discord、公寓告示、章节角标与重点特效观察。 |
 | [标准导出字幕](output/) | `rajio` 导出的标准 `.ja.srt`、`.zh.srt` 与双语 `.ja-zh.ass`。 |
-| [Forge 配置](forge.toml)／[设计约束](design/SCHEMA.md)／[字体角色](design/fonts.toml) | [逐段演出](design/)、[破损字库配方](research/fonts/recipe.toml)、[局部选段](design/clips.toml)与 [Loupe 入口](preview.toml)。 |
+| [Forge 配置](forge.toml)／[设计约束](design/SCHEMA.md)／[字体角色](design/fonts.toml) | [逐段演出](design/)、[裂纹与手写波形字配方](research/fonts/recipe.toml)、[局部选段](design/clips.toml)与 [Loupe 入口](preview.toml)。 |
 
 ## 已有取证画面
 

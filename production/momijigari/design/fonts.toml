@@ -20,7 +20,7 @@ bold = false
 
 [speed]
 family = "MomijigariSpeedSC"
-file = "../../fonts/momijigari-speed/MomijigariSpeedSC.ttf"
+file = "../../fonts/derived/speed/MomijigariSpeedSC.ttf"
 weight = 900
 bold = false
 
@@ -31,7 +31,7 @@ bold = false
 
 [ripple]
 family = "MomijigariRippleSC"
-file = "../../fonts/momijigari-ripple/MomijigariRippleSC.ttf"
+file = "../../fonts/derived/ripple-fengyasong/MomijigariRippleSC.ttf"
 weight = 700
 bold = false
 
@@ -42,7 +42,7 @@ bold = false
 
 [members]
 family = "MomijigariBrushSC"
-file = "../../fonts/momijigari-brush/MomijigariBrushSC.ttf"
+file = "../../fonts/derived/brush-yozai/MomijigariBrushSC.ttf"
 weight = 800
 bold = false
 

@@ -27,6 +27,7 @@ COMMANDS = {
     'research-capture': ('research.capture', '提取配置工程重点字幕的研究画面'),
     'research-diamond': ('research.make_diamond', '重建配置工程菱形笔锋派生字库'),
     'research-fracture': ('research.make_fracture', '重建配置工程破损及变形派生字库'),
+    'research-ripple': ('research.make_ripple', '按字幕角色生成波形笔画派生字库'),
     'research-propose': ('research.build_proposal', '按工程数据规则生成字体提案及试排，不修改设计'),
     'research-sheets': ('research.proof_sheets', '生成研究对照图及候选字体清单'),
     'research-specimens': ('research.specimens', '生成候选字体试样图'),

@@ -89,6 +89,7 @@ def main():
         if recipe_file:
             recipe = read_config(recipe_file)
             for section, keys in [('diamond', ('source', 'license')),
+                                  ('ripple', ('source', 'license')),
                                   ('fracture', ('original', 'fallback', 'license'))]:
                 for key in keys:
                     if key in recipe.get(section, {}):

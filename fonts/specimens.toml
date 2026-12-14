@@ -1,0 +1,28 @@
+# 路径相对本目录。基础字面尽量用同一句，派生字面用各片已有的字。
+label_font = "round/ResourceHanRoundedCN-Bold.ttf"
+
+[base]
+"round/ResourceHanRoundedCN-Heavy.ttf" = { label = "资源圆体 Heavy", text = "大家好 我是时事解说" }
+"round/ResourceHanRoundedCN-Bold.ttf" = { label = "资源圆体 Bold", text = "大家好 我是时事解说" }
+"mincho/SourceHanSerifSC-Heavy.otf" = { label = "思源宋体 Heavy", text = "大家好 我是时事解说" }
+"fengyasong/MaoKenWangFengYaSong.ttf" = { label = "风雅宋", text = "大家好 我是时事解说" }
+"genkai/Genkaimincho.ttf" = { label = "源界明朝", text = "冰透了" }
+"casual/Yozai-Regular.ttf" = { label = "悠哉体", text = "大家好 我是时事解说" }
+"marker/LongZhuTi-Regular.ttf" = { label = "龙珠体", text = "大家好 我是时事解说" }
+"mashanzheng/MaShanZheng-Regular.ttf" = { label = "马善政楷书", text = "大家好 我是时事解说" }
+"zcool-kuaile/ZCOOLKuaiLe-Regular.ttf" = { label = "站酷快乐体", text = "大家好 我是时事解说" }
+
+[derived]
+"derived/speed/MomijigariSpeedSC.ttf" = { label = "排线粗圆", text = "不愧是JAPAN的地标" }
+"derived/brush-yozai/MomijigariBrushSC.ttf" = { label = "粗笔手绘", text = "奇葩队员" }
+"derived/ripple-yozai/ShissouRippleSC.ttf" = { label = "手写波形", text = "大家好 我是时事解说" }
+"derived/ripple-fengyasong/MomijigariRippleSC.ttf" = { label = "宋体波形", text = "海拔有多高 价格就有多高" }
+"derived/diamond/ShingoukiDiamondSC.ttf" = { label = "菱形收笔", text = "只是喜欢它的造型" }
+"derived/diamond/KoujouyakeiDiamondSC.ttf" = { label = "菱形收笔", text = "还不是你自己没锁车" }
+"derived/fracture/ShingoukiFractureSC.ttf" = { label = "裂纹", text = "「觉悟与坚定的意志」" }
+"derived/fracture/GinzawaFractureSC.ttf" = { label = "裂纹", text = "勉强算寿司" }
+"derived/fracture/ShiawaseFractureSC.ttf" = { label = "裂纹", text = "「placebo（安慰剂）」" }
+"derived/fracture/ShissouFractureSC.ttf" = { label = "裂纹", text = "『知名主播失踪事件』" }
+"derived/fracture/KoujouyakeiFractureSC.ttf" = { label = "裂纹", text = "是谁偷的？" }
+"derived/fracture/HatsuhaishinFractureSC.ttf" = { label = "裂纹", text = "首次直播的VTuber" }
+"derived/melt/ShingoukiMeltSC.ttf" = { label = "融化", text = "烫" }

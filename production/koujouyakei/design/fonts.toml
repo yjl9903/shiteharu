@@ -25,7 +25,7 @@ bold = false
 
 [diamond]
 family = "KoujouyakeiDiamondSC"
-file = "../../fonts/koujouyakei-diamond/KoujouyakeiDiamondSC.ttf"
+file = "../../fonts/derived/diamond/KoujouyakeiDiamondSC.ttf"
 weight = 700
 bold = false
 
@@ -58,6 +58,6 @@ bold = false
 
 [fracture]
 family = "KoujouyakeiFractureSC"
-file = "../../fonts/koujouyakei-fracture/KoujouyakeiFractureSC.ttf"
+file = "../../fonts/derived/fracture/KoujouyakeiFractureSC.ttf"
 weight = 900
 bold = false

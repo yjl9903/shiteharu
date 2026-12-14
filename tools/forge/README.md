@@ -55,7 +55,7 @@ uv run --locked python tools/forge/forge.py --config production/shingouki/forge.
 | `fonts-merge` | **修改设计与共享字体**，预检后合并已审阅的提案；不属于日常构建。 |
 | `research-discover`、`research-download`、`research-download-extra` | 查询候选发布记录与下载工程指定资源。 |
 | `research-capture`、`research-specimens`、`research-sheets` | 生成指定样例画面、字体试样与研究对照图。 |
-| `research-diamond`、`research-fracture` | 根据指定轮廓、文字及许可生成有限字集派生字体。 |
+| `research-diamond`、`research-fracture`、`research-ripple` | 生成菱形、裂纹与融化、手写波形字。取字方式和配方见[派生字扩字说明](../../fonts/README.md#新片缺字怎么办)。 |
 | `research-propose` | 应用数据中的字体提案规则，检查覆盖并生成试排；不修改正式设计。 |
 | `research-reel`、`research-render` | 输出研究提案的摘录或全片视频，不发布到 Loupe。 |
 
@@ -72,6 +72,10 @@ uv run --locked python tools/forge/forge.py --config production/shingouki/forge.
 原画文字无需重复叠加时，事件设置 `source_only = true`：中文 ASS/SRT 不输出该条，日文审阅轨与工作时间轴保留。
 
 审计字段 `source_boxes` 使用画布坐标的 `[left, top, right, bottom]` 矩形；`evidence` 为工程相对截图路径，`timing_status = "frame-confirmed"` 只适用于确实查看过相邻源帧的事件。技术审计不会自动做出这个判断，且联系表采样不能冒充完整动态观看。
+
+## 共享字体试排
+
+还没建立工程时，在仓库根目录运行 `uv run --locked python tools/forge/font_sheet.py '本句译文'`，按[字样表](../../fonts/specimens.toml)检查字符映射和空轮廓，输出完整覆盖这句的字体对照图到 `.cache/font-sheet/preview.png`。不带文字时输出基础和派生两张样图，更新字样表后核对并采纳到 `fonts/samples/`。
 
 ## 实现与验证
 

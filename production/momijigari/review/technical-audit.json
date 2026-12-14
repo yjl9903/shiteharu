@@ -34,7 +34,7 @@
     {
       "role": "speed",
       "family": "MomijigariSpeedSC",
-      "file": "../../fonts/momijigari-speed/MomijigariSpeedSC.ttf",
+      "file": "../../fonts/derived/speed/MomijigariSpeedSC.ttf",
       "face_index": 0
     },
     {
@@ -46,7 +46,7 @@
     {
       "role": "ripple",
       "family": "MomijigariRippleSC",
-      "file": "../../fonts/momijigari-ripple/MomijigariRippleSC.ttf",
+      "file": "../../fonts/derived/ripple-fengyasong/MomijigariRippleSC.ttf",
       "face_index": 0
     },
     {
@@ -58,7 +58,7 @@
     {
       "role": "members",
       "family": "MomijigariBrushSC",
-      "file": "../../fonts/momijigari-brush/MomijigariBrushSC.ttf",
+      "file": "../../fonts/derived/brush-yozai/MomijigariBrushSC.ttf",
       "face_index": 0
     },
     {

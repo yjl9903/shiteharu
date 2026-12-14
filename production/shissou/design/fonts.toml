@@ -48,11 +48,11 @@ bold = false
 
 [fracture_sc]
 family = "ShissouFractureSC"
-file = "../../fonts/shissou-fracture/ShissouFractureSC.ttf"
+file = "../../fonts/derived/fracture/ShissouFractureSC.ttf"
 weight = 900
 bold = false
 
 [ripple]
 family = "ShissouRippleSC"
-file = "../../fonts/shissou-ripple/ShissouRippleSC.ttf"
+file = "../../fonts/derived/ripple-yozai/ShissouRippleSC.ttf"
 bold = false

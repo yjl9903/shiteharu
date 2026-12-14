@@ -138,6 +138,15 @@ class ForgeTests(unittest.TestCase):
         self.assertIn('plate.toml: missing input', result.stdout)
         write_data(self.project/'plate.toml', {'fills': [{'color': 'FFFFFF', 'drawing': 'm 0 0 l 40 0 40 25 0 25'}]})
         self.command('check-inputs', '--no-media', tool=tool)
+        config = tomllib.loads(self.config.read_text())
+        config['research'] = 'recipe.toml'
+        write_data(self.config, config)
+        write_data(self.project / 'recipe.toml', {'ripple': {
+            'source': '../../fonts/local/fixture.ttf', 'license': 'OFL.txt'}})
+        result = self.command('check-inputs', '--no-media', tool=tool, success=False)
+        self.assertIn('OFL.txt: missing input', result.stdout)
+        (self.project / 'OFL.txt').write_text('fixture license')
+        self.command('check-inputs', '--no-media', tool=tool)
         with TTFont(local) as fixture:
             for name in fixture['name'].names:
                 if name.nameID == 6:
@@ -154,6 +163,60 @@ class ForgeTests(unittest.TestCase):
         result = self.command('check-inputs', '--no-media', tool=tool, success=False)
         self.assertIn('outside repository', result.stdout)
         self.assertFalse((self.project / 'output').exists())
+
+    def test_font_sheet_excludes_missing_and_blank_glyphs(self):
+        from fontTools.ttLib import TTFont
+        import font_sheet
+        source = self.project / 'fixture.ttf'
+        create_font(source)
+        with TTFont(source) as font:
+            font['glyf']['B'] = font['glyf']['space']
+            self.assertEqual(font_sheet.missing_chars(font, 'A BBC'), 'BC')
+        with patch.object(font_sheet, 'FONTS', self.project), patch('sys.stdout'):
+            entries = {'fixture.ttf': {'label': 'Fixture', 'text': 'A'}}
+            self.assertFalse(list(font_sheet.candidates(entries, 'AC')))
+            rows = list(font_sheet.candidates(entries, None))
+            self.assertEqual(rows, [('Fixture', 'ForgeFixture', source, 'A')])
+            font_sheet.draw_sheet(rows, source, self.project / 'proof.png')
+            self.assertTrue((self.project / 'proof.png').is_file())
+
+    def test_ripple_uses_only_requested_runs_and_supplemental_captions(self):
+        from fontTools.ttLib import TTFont
+        source = self.project / 'fonts/fixture.ttf'
+        create_font(source)
+        config = tomllib.loads(self.config.read_text())
+        config['research'] = 'recipe.toml'
+        write_data(self.config, config)
+        write_data(self.project / 'recipe.toml', {'directory': 'research', 'ripple': {
+            'source': 'fonts/fixture.ttf', 'license': 'fonts/OFL.txt',
+            'family': 'FixtureRipple', 'role': 'wave'}})
+        fonts = tomllib.loads((self.project / 'fonts.toml').read_text())
+        fonts['wave'] = fonts['plain']
+        write_data(self.project / 'fonts.toml', fonts)
+        rows = json.loads((self.project / 'timeline.json').read_text())
+        rows[0]['translation'] = 'CA'
+        write_data(self.project / 'timeline.json', rows)
+        events = [{'id': 'first', 'text_runs': [{'length': 1}, {'length': 1, 'font_role': 'wave'}]},
+                  {'id': 'second', 'source_only': True, 'font_role': 'wave'},
+                  {'id': 'extra', 'supplemental': True, 'start': 1, 'end': 2,
+                   'text_ja': 'A', 'text_zh': 'B', 'font_role': 'wave'}]
+        write_data(self.project / 'events.toml', {'events': events})
+        (source.parent / 'OFL.txt').write_text('fixture license')
+        self.command('research-ripple')
+        output = self.project / 'research/derived/FixtureRipple.ttf'
+        first = output.read_bytes()
+        with TTFont(output) as font:
+            self.assertEqual(set(font.getBestCmap()), {65, 66})
+        record = json.loads(output.with_suffix('.json').read_text())
+        self.assertEqual(record['events'], ['first', 'extra'])
+        self.assertEqual(record['coverage'], 'AB')
+        self.assertEqual((output.parent / 'OFL.txt').read_text(), 'fixture license')
+        self.command('research-ripple')
+        self.assertEqual(first, output.read_bytes())
+        events[-1]['text_zh'] = 'C'
+        write_data(self.project / 'events.toml', {'events': events})
+        self.assertIn('Missing source glyph', self.command('research-ripple', success=False).stderr)
+        self.assertEqual(first, output.read_bytes())
 
     def test_diamond_rebuild_inherits_source_timestamps(self):
         from fontTools.ttLib import TTFont

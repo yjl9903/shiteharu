@@ -53,7 +53,7 @@
     {
       "role": "diamond",
       "family": "KoujouyakeiDiamondSC",
-      "file": "../../fonts/koujouyakei-diamond/KoujouyakeiDiamondSC.ttf",
+      "file": "../../fonts/derived/diamond/KoujouyakeiDiamondSC.ttf",
       "face_index": 0
     },
     {
@@ -89,7 +89,7 @@
     {
       "role": "fracture",
       "family": "KoujouyakeiFractureSC",
-      "file": "../../fonts/koujouyakei-fracture/KoujouyakeiFractureSC.ttf",
+      "file": "../../fonts/derived/fracture/KoujouyakeiFractureSC.ttf",
       "face_index": 0
     }
   ],

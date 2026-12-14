@@ -1,4 +1,4 @@
-directory = ".cache/fracture"
+directory = ".cache/fonts"
 
 [fracture]
 original = "../../fonts/genkai/Genkaimincho.ttf"
@@ -19,3 +19,9 @@ melt = false
 original_source = "https://booth.pm/ja/items/1028548"
 sc_source = "https://github.com/adobe-fonts/source-han-serif"
 limitation = "Limited caption font. Missing simplified Chinese glyphs use deterministic fractured Source Han Serif outlines; not an identification of the original video font."
+
+[ripple]
+role = "ripple"
+family = "ShissouRippleSC"
+source = "../../fonts/casual/Yozai-Regular.ttf"
+license = "../../fonts/casual/OFL.txt"

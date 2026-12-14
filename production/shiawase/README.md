@@ -77,6 +77,6 @@ uv run --locked python tools/loupe/loupe.py --config production/shiawase/preview
 
 `design/clips.toml` 控制局部对照。`frames/`、`review/` 中的证据媒体及交付视频虽被 Git 忽略，仍须按需备份；取帧配方在 `research/evidence/plans/`，索引随对应画面保存。缓存可重建，不能替代人工工作稿或历史证据。
 
-`deliverables/` 只保留当前已确认交付。历史试排不另存字体副本，所用字库来自仓库共享 `fonts/`；正式派生字体见[字库与许可](../../fonts/shiawase-fracture/)，研究配方为 `research/fonts/recipe.toml`。
+`deliverables/` 只保留当前已确认交付。历史试排不另存字体副本，所用字库来自仓库共享 `fonts/`；正式派生字体见[ShiawaseFractureSC](../../fonts/derived/fracture/ShiawaseFractureSC.ttf)，研究配方为 `research/fonts/recipe.toml`。
 
 修订期间只修改工作稿与设计，Loupe 根据 `[stills].forge` 自动更新下方逐条画面对照，不运行 `render full`。顶部完整视频读取 `deliverables/zh.performance.1080p.mp4`，有未导出修改时保持 dirty。用户确认并要求导出后，再运行 Forge 渲染，直接覆盖 `deliverables/` 中的现有视频和字幕，不另建版本目录；成功渲染生成对应 `.render.json` 记录，供 Loupe 核对并清除 dirty。

@@ -55,15 +55,15 @@ bold = false
 
 [fracture]
 family = "ShingoukiFractureSC"
-file = "../../fonts/fracture/ShingoukiFractureSC.ttf"
+file = "../../fonts/derived/fracture/ShingoukiFractureSC.ttf"
 bold = false
 
 [melt]
 family = "ShingoukiMeltSC"
-file = "../../fonts/melt/ShingoukiMeltSC.ttf"
+file = "../../fonts/derived/melt/ShingoukiMeltSC.ttf"
 bold = false
 
 [diamond]
 family = "ShingoukiDiamondSC"
-file = "../../fonts/diamond/ShingoukiDiamondSC.ttf"
+file = "../../fonts/derived/diamond/ShingoukiDiamondSC.ttf"
 bold = false

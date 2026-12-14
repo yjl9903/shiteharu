@@ -22,7 +22,8 @@
 | 从开工到审片、定稿和投稿准备 | [视频翻译制作流程](docs/workflow.md) |
 | 查共用译法、字幕摆位与演出要求 | [中文字幕制作指南](docs/subtitles.md) |
 | 查本片术语、内容取舍与镜头要求 | 工程内的 `description.md`、`design/SCHEMA.md` |
-| 选用字体、核对来源与许可 | [字体来源](fonts/SOURCES.md) |
+| 选用字体、试排字幕、查缺字与扩字配方 | [中文字幕字样库](fonts/README.md) |
+| 核对字体来源与许可 | [字体来源](fonts/SOURCES.md) |
 | 构建字幕、渲染视频与生成对照 | [Forge](tools/forge/README.md) |
 | 打开预览、对照画面或修改审阅工具 | [Loupe](tools/loupe/README.md) |
 

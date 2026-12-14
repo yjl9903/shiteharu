@@ -63,12 +63,11 @@ UV_CACHE_DIR=.cache/uv UV_TOOL_DIR=.cache/uv-tools \
 
 字体复用共享 `fonts/`；本机字体文件按 [来源](../../fonts/SOURCES.md) 和 [本机字体清单](../../fonts/local-fonts.toml) 准备到 `fonts/local/`，不随仓库分发。实际引用见 `design/fonts.toml`，缺少输入时不回退到系统字体。
 
-本片有限字集碎裂衬线字体从共享轮廓重建，配方、逐字来源与近似限制见 [字体说明](research/fonts/README.md)。首次构建前执行下列 `research-fracture` 命令；其余可分发字体已在共享目录中。
+本片裂纹字已入库，逐字来源和改字方法见[字体说明](research/fonts/README.md)。
 
 从仓库根目录运行以下命令可重建当前审阅版；重建成功不代表听审或连续观看验收：
 
 ```sh
-UV_CACHE_DIR=.cache/uv uv run --locked python tools/forge/forge.py --config production/hatsuhaishin/forge.toml research-fracture
 UV_CACHE_DIR=.cache/uv uv run --locked python tools/forge/forge.py --config production/hatsuhaishin/forge.toml check-inputs
 UV_CACHE_DIR=.cache/uv uv run --locked python tools/forge/forge.py --config production/hatsuhaishin/forge.toml build
 UV_CACHE_DIR=.cache/uv uv run --locked python tools/forge/forge.py --config production/hatsuhaishin/forge.toml render preview

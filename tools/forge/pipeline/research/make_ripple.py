@@ -1,17 +1,16 @@
 """Draw the captions that use gently bent strokes."""
 from math import ceil, dist, sin, tau
-from pathlib import Path
+import json
 import shutil
-import tomllib
 
 from fontTools.fontBuilder import FontBuilder
 from fontTools.pens.basePen import BasePen
 from fontTools.pens.ttGlyphPen import TTGlyphPen
 from fontTools.ttLib import TTFont
 
-PROJECT = Path(__file__).resolve().parents[2]
-FONTS = PROJECT.parents[1] / 'fonts'
-FAMILY = 'ShissouRippleSC'
+from captions import font_runs
+from ..paths import path, research
+from ..subtitles.build import load
 
 
 class RipplePen(BasePen):
@@ -65,31 +64,46 @@ class RipplePen(BasePen):
 
 
 def main():
-    timeline = tomllib.loads((PROJECT/'translation/work/segments.toml').read_text())['segments']
-    captions = {s['id']: s['zh'] for s in timeline}
-    phrases = []
-    for design in sorted((PROJECT/'design').glob('events-*.toml')):
-        for event in tomllib.loads(design.read_text())['events']:
-            if event.get('font_role') == 'ripple':
-                phrases.append(event['text_zh'] if event.get('supplemental') else captions[event['id']])
-    letters = sorted(set(''.join(phrases)))
+    recipe = research()
+    job = recipe['ripple']
+    family = job['family']
+    license_file = path(job['license'])
+    events, fonts = load()
+    phrases = {}
+    for event in events:
+        if event.get('source_only'):
+            continue
+        text = ''.join(run['text'] for run in font_runs(event['zh'], event, fonts, event['id'])
+                       if run['font_role'] == job['role'])
+        if text:
+            phrases[event['id']] = text
+    coverage = ''.join(phrases.values()).replace('\n', '')
+    if not coverage.strip():
+        raise ValueError(f"No caption text for ripple role {job['role']!r}")
+    letters = sorted(set(coverage))
     glyphs = {'.notdef': TTGlyphPen(None).glyph()}
     widths = {'.notdef': (500, 0)}
     cmap = {}
-    with TTFont(FONTS/'casual/Yozai-Regular.ttf') as source:
+    with TTFont(path(job['source'])) as source:
         units = source['head'].unitsPerEm
         original = source.getGlyphSet()
+        source_family = source['name'].getDebugName(1)
+        mapping = source.getBestCmap()
         for char in letters:
-            name = source.getBestCmap()[ord(char)]
+            name = mapping.get(ord(char))
+            if not name:
+                raise ValueError(f'Missing source glyph for {char!r} in {source_family}')
             target = TTGlyphPen(None)
             original[name].draw(RipplePen(original, target, units, char))
             result = target.glyph()
+            if not char.isspace() and not result.numberOfContours:
+                raise ValueError(f'Empty source glyph for {char!r} in {source_family}')
             result.recalcBounds(None)
             key = f'uni{ord(char):04X}'
             glyphs[key] = result
             cmap[ord(char)] = key
             widths[key] = (round(original[name].width*1000/units), getattr(result,'xMin',0))
-        copyright_text = source['name'].getDebugName(0)
+        copyright_text = source['name'].getDebugName(0) or ''
     builder = FontBuilder(1000, isTTF=True)
     builder.setupGlyphOrder(list(glyphs))
     builder.setupCharacterMap(cmap)
@@ -97,17 +111,22 @@ def main():
     builder.setupHorizontalMetrics(widths)
     builder.setupHorizontalHeader(ascent=900, descent=-150)
     builder.setupOS2(sTypoAscender=900, sTypoDescender=-150, usWinAscent=1000, usWinDescent=200)
-    builder.setupNameTable(dict(familyName=FAMILY,styleName='Regular',fullName=FAMILY,
-                                psName=FAMILY,uniqueFontIdentifier=FAMILY+' Regular 1',
+    builder.setupNameTable(dict(familyName=family,styleName='Regular',fullName=family,
+                                psName=family,uniqueFontIdentifier=family+' Regular 1',
                                 copyright=copyright_text,licenseDescription='SIL Open Font License 1.1'))
     builder.setupPost()
     builder.setupMaxp()
     builder.font.recalcTimestamp = False
     builder.font['head'].created = builder.font['head'].modified = 2082844800
-    output = FONTS / 'shissou-ripple'
+    output = path(recipe['directory']) / 'derived'
     output.mkdir(exist_ok=True)
-    builder.save(output/(FAMILY+'.ttf'))
-    shutil.copyfile(FONTS/'casual/OFL.txt', output/'OFL.txt')
+    shutil.copyfile(license_file, output / 'OFL.txt')
+    builder.save(output / (family + '.ttf'))
+    record = dict(family=family, source_family=source_family, license='OFL.txt',
+                  events=list(phrases), coverage=coverage,
+                  adaptation='按字符固定波形相位，分段弯曲笔画轮廓。')
+    (output / (family + '.json')).write_text(json.dumps(record, ensure_ascii=False, indent=2) + '\n')
+    print(f'Built {family} with {len(letters)} characters from {len(phrases)} captions.')
 
 
 if __name__ == '__main__':

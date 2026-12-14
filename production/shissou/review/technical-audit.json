@@ -233,13 +233,13 @@
     {
       "role": "fracture_sc",
       "family": "ShissouFractureSC",
-      "file": "../../fonts/shissou-fracture/ShissouFractureSC.ttf",
+      "file": "../../fonts/derived/fracture/ShissouFractureSC.ttf",
       "face_index": 0
     },
     {
       "role": "ripple",
       "family": "ShissouRippleSC",
-      "file": "../../fonts/shissou-ripple/ShissouRippleSC.ttf",
+      "file": "../../fonts/derived/ripple-yozai/ShissouRippleSC.ttf",
       "face_index": 0
     }
   ],
