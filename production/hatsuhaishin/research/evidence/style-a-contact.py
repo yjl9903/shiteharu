@@ -5,7 +5,7 @@ from PIL import Image, ImageDraw
 
 root = Path(__file__).resolve().parents[2]
 atlas = root / "frames/style-a-triplets"
-entries = json.loads((atlas / "index.json").read_text())["windows"]
+entries = json.loads((atlas / "index.json").read_bytes())["windows"]
 for offset in range(0, len(entries), 9):
     batch = entries[offset:offset + 9]
     sheet = Image.new("RGB", (1920, 386 * ((len(batch) + 2) // 3)), "#222222")

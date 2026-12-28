@@ -6,6 +6,7 @@ from pathlib import Path
 import subprocess
 import tomllib
 
+from ffmpeg_args import media_path
 from ..paths import PROJECT as ROOT, CONFIG, source_media
 
 
@@ -15,8 +16,8 @@ def media():
 
 def capture(t, path, width=960):
     path.parent.mkdir(parents=True, exist_ok=True)
-    subprocess.run(['ffmpeg', '-v', 'error', '-y', '-ss', str(t), '-i', str(media()),
-                    '-frames:v', '1', '-vf', f'scale={width}:-1', str(path)], check=True)
+    subprocess.run(['ffmpeg', '-v', 'error', '-y', '-ss', str(t), '-i', media_path(media()),
+                    '-frames:v', '1', '-vf', f'scale={width}:-1', '-update', '1', media_path(path)], check=True)
 
 
 def main():
@@ -50,12 +51,12 @@ def main():
             with Image.open(out / name) as im:
                 sheet.paste(im, (x,y+28))
             draw.text((x+10,y+5), f'{t:.3f}s', fill='white', font_size=18)
-            entries.append({'requested_time':t, 'file':str((out/name).relative_to(ROOT))})
+            entries.append({'requested_time':t, 'file':(out/name).relative_to(ROOT).as_posix()})
         sheet.save(out / f'sheet-{offset//12:03}.jpg', quality=90)
         print((out / f'sheet-{offset//12:03}.jpg').relative_to(ROOT), flush=True)
     (out/'index.json').write_text(json.dumps({'note':'Requested seek times, not certified frame PTS. Manual inspection required.',
         'capture':{'start':args.start,'end':end,'step':args.step,'width':args.width,'label':args.label},
-        'frames':entries}, indent=2)+'\n')
+        'frames':entries}, indent=2)+'\n', encoding='utf-8', newline='\n')
 
 
 if __name__ == '__main__':

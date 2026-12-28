@@ -60,11 +60,11 @@ done
 修改时间轴工作稿后，在本工程目录运行以下命令更新 SRT：
 
 ```sh
-python3 - <<'PY'
+uv run --locked python - <<'PY'
 from pathlib import Path
 import tomllib
 
-segments = tomllib.loads(Path('transcript/work/segments.toml').read_text())['segments']
+segments = tomllib.loads(Path('transcript/work/segments.toml').read_text(encoding='utf-8'))['segments']
 def timestamp(seconds):
     seconds, ms = divmod(round(seconds * 1000), 1000)
     minutes, seconds = divmod(seconds, 60)
@@ -72,7 +72,7 @@ def timestamp(seconds):
     return f'{hours:02}:{minutes:02}:{seconds:02},{ms:03}'
 blocks = [f'{i}\n{timestamp(s["start"])} --> {timestamp(s["end"])}\n{s["ja"]}'
           for i, s in enumerate(segments, 1)]
-Path('deliverables/ja.srt').write_text('\n\n'.join(blocks) + '\n')
+Path('deliverables/ja.srt').write_text('\n\n'.join(blocks) + '\n', encoding='utf-8', newline='\n')
 PY
 ```
 

@@ -8,7 +8,8 @@
 | --- | --- | --- | --- |
 | 马善政楷书（Ma Shan Zheng Regular） | [MaShanZheng-Regular.ttf](mashanzheng/MaShanZheng-Regular.ttf) | [Google Fonts](https://github.com/google/fonts/tree/main/ofl/mashanzheng) · [上游项目](https://github.com/googlefonts/mashanzheng) | [SIL OFL 1.1](mashanzheng/OFL.txt) |
 | 资源圆体（Resource Han Rounded CN，Heavy／Bold） | [ResourceHanRoundedCN-Heavy.ttf](round/ResourceHanRoundedCN-Heavy.ttf)／[ResourceHanRoundedCN-Bold.ttf](round/ResourceHanRoundedCN-Bold.ttf) | [CyanoHao/Resource-Han-Rounded，0.990 发布版](https://github.com/CyanoHao/Resource-Han-Rounded/releases/tag/v0.990) | [SIL OFL 1.1](round/OFL-License.txt) |
-| 思源宋体（Source Han Serif SC Heavy） | [SourceHanSerifSC-Heavy.otf](mincho/SourceHanSerifSC-Heavy.otf) | [adobe-fonts/source-han-serif](https://github.com/adobe-fonts/source-han-serif) | [SIL OFL 1.1](mincho/LICENSE.txt) |
+| 思源黑体（日文 Source Han Sans Bold） | [Bold](gothic/SourceHanSans-Bold.otf) | [adobe-fonts/source-han-sans](https://github.com/adobe-fonts/source-han-sans) | [SIL OFL 1.1](gothic/LICENSE.txt) |
+| 思源宋体（Source Han Serif SC） | [Regular](mincho/SourceHanSerifSC-Regular.otf)／[Bold](mincho/SourceHanSerifSC-Bold.otf)／[Heavy](mincho/SourceHanSerifSC-Heavy.otf) | [adobe-fonts/source-han-serif](https://github.com/adobe-fonts/source-han-serif) | [SIL OFL 1.1](mincho/LICENSE.txt) |
 | 龙珠体（LongZhuTi Regular） | [LongZhuTi-Regular.ttf](marker/LongZhuTi-Regular.ttf) | [maoken-fonts/LongZhuTi](https://github.com/maoken-fonts/LongZhuTi) | [SIL OFL 1.1](marker/OFL.txt) |
 | 悠哉体（Yozai Regular） | [Yozai-Regular.ttf](casual/Yozai-Regular.ttf) | [lxgw/yozai-font](https://github.com/lxgw/yozai-font) | [SIL OFL 1.1](casual/OFL.txt) |
 | 站酷快乐体（ZCOOL KuaiLe Regular） | [ZCOOLKuaiLe-Regular.ttf](zcool-kuaile/ZCOOLKuaiLe-Regular.ttf) | [Google Fonts](https://github.com/google/fonts/tree/main/ofl/zcoolkuaile) · [上游项目](https://github.com/googlefonts/zcool-kuaile) | [SIL OFL 1.1](zcool-kuaile/OFL.txt) |
@@ -43,4 +44,4 @@
 
 ## 本机准备的字体
 
-按工程 `design/fonts.toml` 的实际引用，从 [local-fonts.toml](local-fonts.toml) 查文件名、来源和准备方式。将所需文件放在 `fonts/local/`，不随仓库分发。宋体和日文 TTC 需从自己的合法安装准备，保留完整集合。
+按工程 `design/fonts.toml` 的实际引用，从 [local-fonts.toml](local-fonts.toml) 查文件名、来源和准备方式。将所需文件放在 `fonts/local/`，不随仓库分发。

@@ -57,5 +57,5 @@ fb.font['head'].modified=source['head'].modified
 fb.font.recalcTimestamp=False
 fb.save(D/(name+'.ttf'))
 shutil.copy2(path(job['license']),D/job['license_name'])
-(D/(name+'.json')).write_text(json.dumps({**job['provenance'],'family':name,'events':IDS,'coverage':text,'italic':False,'synthesis':False,'glyphs':details},ensure_ascii=False,indent=2))
+(D/(name+'.json')).write_text(json.dumps({**job['provenance'],'family':name,'events':IDS,'coverage':text,'italic':False,'synthesis':False,'glyphs':details},ensure_ascii=False,indent=2), encoding='utf-8', newline='\n')
 print('Built',len(chars),'characters;',sum(x['decorations'] for x in details.values()),'terminal decorations')

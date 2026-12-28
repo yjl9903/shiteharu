@@ -8,6 +8,7 @@ import sys
 COMMANDS = {
     'build': ('subtitles.build', '生成 ASS 和 SRT 字幕'),
     'check-inputs': ('review.inputs', '只读检查工程输入、字体名称与版本及视频工具'),
+    'prepare-trial': ('review.trial', '用重下的候选原片在仓库缓存中另建审阅副本'),
     'calibrate-top': ('subtitles.calibrate_top', '测量顶部字形并修改设计位置'),
     'fonts-prepare': ('fonts.prepare_fonts', '准备本地渲染字体缓存'),
     'fonts-merge': ('fonts.merge_font_proposal', '合入已审阅的字体提案，修改设计及共享字体'),
@@ -100,4 +101,6 @@ def main(argv=None):
 
 
 if __name__ == '__main__':
+    sys.stdout.reconfigure(encoding='utf-8')
+    sys.stderr.reconfigure(encoding='utf-8')
     raise SystemExit(main())

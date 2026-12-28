@@ -59,7 +59,7 @@ UV_CACHE_DIR=.cache/uv UV_TOOL_DIR=.cache/uv-tools \
 
 ## 运行环境与重建
 
-沿用仓库根目录 `pyproject.toml`、`uv.lock`、`.python-version`，先执行 `UV_CACHE_DIR=.cache/uv uv sync --locked`。转写使用 rajio 0.2.1、ElevenLabs scribe_v2、FFmpeg 7.1.1。原始转写保存后，字幕重建不再调用外部转写服务。
+沿用仓库根目录 `pyproject.toml`、`uv.lock`、`.python-version`，先执行 `uv sync --locked`。转写使用 rajio 0.2.1、ElevenLabs scribe_v2、FFmpeg 7.1.1。原始转写保存后，字幕重建不再调用外部转写服务。
 
 字体复用共享 `fonts/`；本机字体文件按 [来源](../../fonts/SOURCES.md) 和 [本机字体清单](../../fonts/local-fonts.toml) 准备到 `fonts/local/`，不随仓库分发。实际引用见 `design/fonts.toml`，缺少输入时不回退到系统字体。
 
@@ -68,14 +68,15 @@ UV_CACHE_DIR=.cache/uv UV_TOOL_DIR=.cache/uv-tools \
 从仓库根目录运行以下命令可重建当前审阅版；重建成功不代表听审或连续观看验收：
 
 ```sh
-UV_CACHE_DIR=.cache/uv uv run --locked python tools/forge/forge.py --config production/hatsuhaishin/forge.toml check-inputs
-UV_CACHE_DIR=.cache/uv uv run --locked python tools/forge/forge.py --config production/hatsuhaishin/forge.toml build
-UV_CACHE_DIR=.cache/uv uv run --locked python tools/forge/forge.py --config production/hatsuhaishin/forge.toml render preview
-UV_CACHE_DIR=.cache/uv uv run --locked python tools/forge/forge.py --config production/hatsuhaishin/forge.toml render full
-UV_CACHE_DIR=.cache/uv uv run --locked python tools/forge/forge.py --config production/hatsuhaishin/forge.toml render soft
-UV_CACHE_DIR=.cache/uv uv run --locked python tools/forge/forge.py --config production/hatsuhaishin/forge.toml compare-clips
-UV_CACHE_DIR=.cache/uv uv run --locked python tools/forge/forge.py --config production/hatsuhaishin/forge.toml compare-stills
-UV_CACHE_DIR=.cache/uv uv run --locked python tools/loupe/loupe.py --config production/hatsuhaishin/preview.toml --serve --port 8974
+uv run --locked python tools/forge/forge.py --config production/hatsuhaishin/forge.toml check-inputs
+uv run --locked python tools/forge/forge.py --config production/hatsuhaishin/forge.toml build
+uv run --locked python tools/forge/forge.py --config production/hatsuhaishin/forge.toml render preview
+uv run --locked python tools/forge/forge.py --config production/hatsuhaishin/forge.toml render full
+uv run --locked python tools/forge/forge.py --config production/hatsuhaishin/forge.toml render soft
+uv run --locked python tools/forge/forge.py --config production/hatsuhaishin/forge.toml fonts-prepare
+uv run --locked python tools/forge/forge.py --config production/hatsuhaishin/forge.toml compare-clips
+uv run --locked python tools/forge/forge.py --config production/hatsuhaishin/forge.toml compare-stills
+uv run --locked python tools/loupe/loupe.py --config production/hatsuhaishin/preview.toml --serve --port 8974
 ```
 
 `compare-clips` 读取已构建的 ASS 和字体缓存生成局部对照视频，`compare-stills` 再提取中点图。只重做局部对照时，先执行 `build` 和 `fonts-prepare`；工作稿不会自动同步到已有样片，重跑会覆盖同名文件。

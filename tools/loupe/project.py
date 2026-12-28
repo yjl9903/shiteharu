@@ -1,14 +1,14 @@
 """Declarative inputs, normalized timeline and media metadata. No project imports."""
 from fractions import Fraction
 from datetime import datetime, timezone
-from pathlib import Path
+from pathlib import Path, PureWindowsPath
 import hashlib
 import json
 import math
-import os
 import subprocess
 import tomllib
 from fonts import font_runs
+from ffmpeg_args import media_path
 from captions import render_asset_paths
 
 REPOSITORY = Path(__file__).resolve().parents[2]
@@ -20,7 +20,7 @@ def digest(data):
 
 
 def relative_path(root, value):
-    if not isinstance(value, str) or not value or Path(value).is_absolute() or "\\" in value:
+    if not isinstance(value, str) or not value or PureWindowsPath(value).anchor or "\\" in value:
         raise ValueError("配置路径必须是相对于工程目录的路径")
     return (root / value).resolve()
 
@@ -28,9 +28,9 @@ def relative_path(root, value):
 def probe(path):
     result = subprocess.run([
         "ffprobe", "-v", "error", "-select_streams", "v:0",
-        "-show_entries", "stream=codec_name,width,height,avg_frame_rate,r_frame_rate,sample_aspect_ratio:stream_side_data=rotation:format=duration",
-        "-of", "json", str(path),
-    ], capture_output=True, text=True)
+        "-show_streams", "-show_format",
+        "-of", "json", media_path(path),
+    ], capture_output=True)
     if result.returncode:
         raise ValueError(f"视频无法读取：{path.name}")
     raw = json.loads(result.stdout)
@@ -48,8 +48,9 @@ def probe(path):
     sar = stream.get("sample_aspect_ratio", "1:1")
     aspect = float(Fraction(sar.replace(":", "/"))) if sar not in ("N/A", "0:1") else 1
     display_ratio = width * aspect / height
-    rotation = next((s.get("rotation", 0) for s in stream.get("side_data_list", []) if "rotation" in s), 0)
-    if abs(rotation) % 180 == 90:
+    rotation = next((s["rotation"] for s in stream.get("side_data_list", []) if "rotation" in s),
+                    stream.get("tags", {}).get("rotate", 0))
+    if abs(float(rotation)) % 180 == 90:
         display_ratio = 1 / display_ratio
     return dict(width=width, height=height, duration=duration, fps=fps,
                 frame_rate=rate, display_ratio=display_ratio, codec=stream["codec_name"])
@@ -78,7 +79,7 @@ class Project:
             if self.output == self.root or not self.output.is_relative_to(self.root):
                 raise ValueError("output 必须位于工程目录的子目录中")
         else:
-            identity = os.path.relpath(self.path, REPOSITORY)
+            identity = self.path.as_posix()
             self.output = CACHE_ROOT / (self.root.name + "-" + digest(identity.encode())[:12])
 
     def resolve(self, value):
@@ -91,8 +92,8 @@ class Project:
         if cached and cached[0] == stamp:
             return cached[1]
         raw = path.read_bytes()
-        self.snapshots[os.path.relpath(path, self.root)] = digest(raw)
-        document = tomllib.loads(raw.decode("utf-8")) if path.suffix == ".toml" else json.loads(raw)
+        self.snapshots[path.relative_to(self.root, walk_up=True).as_posix()] = digest(raw)
+        document = tomllib.loads(raw.decode("utf-8-sig")) if path.suffix == ".toml" else json.loads(raw)
         self.documents[path] = (stamp, document)
         return document
 
@@ -211,6 +212,7 @@ class Project:
         content = self.config.get("content", {})
         # UI and pipeline changes also invalidate generated snapshots.
         tool_files = (sorted(Path(__file__).parent.glob("*.py"))
+                      + [REPOSITORY / 'tools/ffmpeg_args.py']
                       + sorted((Path(__file__).parent / "assets").glob("*"))
                       + sorted((REPOSITORY / 'tools/captions').glob('*.py')))
         if forge:
@@ -219,7 +221,7 @@ class Project:
         for file in tool_files:
             if file.is_file():
                 stat = file.stat()
-                stamps[os.path.relpath(file, self.root)] = (stat.st_size, stat.st_mtime_ns, stat.st_ctime_ns)
+                stamps[file.relative_to(REPOSITORY).as_posix()] = (stat.st_size, stat.st_mtime_ns, stat.st_ctime_ns)
         revision = digest(json.dumps([self.snapshots, stamps], sort_keys=True).encode())[:20]
         return dict(revision=revision, timeline=events, videos=videos, media=metadata,
                     fonts=fonts, content=content)

@@ -1,4 +1,5 @@
 from pathlib import Path
+from ffmpeg_args import media_path
 from ..paths import PROJECT, CONFIG, research, path, source_media, design_files, setting_path
 RESEARCH=research()
 from concurrent.futures import ThreadPoolExecutor
@@ -9,14 +10,14 @@ import sys
 from ..subtitles.build import load
 rows=load()[0];lookup={e['id']:e for e in rows}
 ids=RESEARCH['capture_ids']
-src=str(source_media())
+src=media_path(source_media())
 (HERE/'source').mkdir(exist_ok=True)
 def capture(eid):
  e=lookup[eid];t=e['start']+min(.6,(e['end']-e['start'])/2);out=HERE/'source'/f'{eid}.png'
- subprocess.run(['ffmpeg','-v','error','-ss',str(t),'-i',src,'-frames:v','1','-update','1',str(out)],check=True)
- return {**e,'sample_time':t,'source_frame':str(out.relative_to(ROOT))}
+ subprocess.run(['ffmpeg','-v','error','-ss',str(t),'-i',src,'-frames:v','1','-update','1',media_path(out)],check=True)
+ return {**e,'sample_time':t,'source_frame':out.relative_to(ROOT).as_posix()}
 with ThreadPoolExecutor(max_workers=4) as ex:items=list(ex.map(capture,ids))
-(HERE/'source-events.json').write_text(json.dumps(items,ensure_ascii=False,indent=2))
+(HERE/'source-events.json').write_text(json.dumps(items,ensure_ascii=False,indent=2), encoding='utf-8', newline='\n')
 font=ImageFont.truetype(str(path(RESEARCH['label_font'])),20)
 for pg in range((len(items)+15)//16):
  page=Image.new('RGB',(1600,1200),'#161b22');draw=ImageDraw.Draw(page)

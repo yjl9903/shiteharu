@@ -57,6 +57,39 @@ uv 会按 `.python-version` 选择 Python；本机缺少该版本时会下载。
 
 若运行环境不允许写入用户级 uv 缓存，可从仓库根目录执行 `UV_CACHE_DIR=.cache/uv uv sync --locked`，后续 `uv run` 同样设置此变量。它只改变缓存位置，不改变锁定依赖。
 
+### macOS 和 Windows 共用的工程输入
+
+工程配置、报告和预览链接统一使用 `/`。字幕和配置保存为 UTF-8、LF。Forge 和 Loupe 也能读取带 BOM 或 CRLF 的 UTF-8 TOML。
+
+两端都使用仓库内的日文思源黑体 Bold 和简体思源宋体 Regular／Bold，分别替代旧工程的 Hiragino Sans W6 和 Songti SC。其余本机字体按[字体清单](../fonts/local-fonts.toml)准备。先执行 `check-inputs --no-media` 核对。缺字体时仍可用 `build` 重建字幕。
+
+### macOS
+
+在启动制作工具的终端确认 FFmpeg 和 ffprobe 可用，且 FFmpeg 提供字幕滤镜和编码器。
+
+```sh
+command -v uv ffmpeg ffprobe
+ffmpeg -hide_banner -filters | grep ' ass '
+ffmpeg -hide_banner -encoders | grep -E ' libx264 | aac '
+```
+
+如果当前 FFmpeg 缺少 `ass` 滤镜，且已用 Homebrew 安装 `ffmpeg-full`，在当前终端执行 `export PATH="$(brew --prefix ffmpeg-full)/bin:$PATH"` 后重新检查。
+
+### Windows
+
+使用 Git for Windows、uv 和带 ffprobe 的 FFmpeg。PowerShell 可直接运行本文和工程 README 的单行 uv 命令。含反斜杠续行、行首环境变量赋值、函数、循环或 heredoc 的 sh 示例在 Git Bash 中运行。需要自定义 uv 缓存时，在仓库根目录的 PowerShell 会话中先执行 `$env:UV_CACHE_DIR = Join-Path $PWD '.cache/uv'`。
+
+```powershell
+Get-Command uv, ffmpeg, ffprobe
+uv sync --locked
+ffmpeg -hide_banner -filters | Select-String ' ass '
+ffmpeg -hide_banner -encoders | Select-String ' libx264 | aac '
+```
+
+带方括号的原片名在 PowerShell 中用 `-LiteralPath` 指定。
+
+旧版 libass 可能无法直接读取长路径或特殊字符。工具会为它准备临时副本，字体内容不变。若提示临时目录不可用，将当前 PowerShell 会话的 `$env:TEMP` 设为较短、可写的英文目录。
+
 ## 启用路径检查
 
 在 Git 检出根目录执行：
@@ -65,20 +98,20 @@ uv 会按 `.python-version` 选择 Python；本机缺少该版本时会下载。
 git config core.hooksPath .githooks
 ```
 
-该设置不随克隆复制。已有其他 hooks 时先整合，避免覆盖其用途。
+提交检查通过 uv 使用仓库锁定的 Python，启动 Git 的终端或图形客户端需要能找到 uv。该设置不随克隆复制。已有其他 hooks 时先整合，避免覆盖其用途。
 
 ## 工具与阶段依赖
 
 | 操作 | 必需输入与环境 | 不需要的输入 |
 | --- | --- | --- |
 | Forge `build` | 锁定的 Python 环境、时间轴、设计、字体配置 | 原片、字体文件本体、FFmpeg、ASR 服务 |
-| `fonts-prepare`、字体/排版检查 | 配置中的字体文件；TTC 必须保留完整字面集合 | 系统安装字体、历史字体缓存 |
+| `fonts-prepare`、字体/排版检查 | 配置中的字体文件 | 系统安装字体、历史字体缓存 |
 | `render`、对照、原片取帧 | 同一原片、字幕输入、字体、FFmpeg/ffprobe | ASR 服务、候选字体目录 |
 | Loupe | `preview.toml` 指定的媒体、时间轴、字体、FFmpeg/ffprobe；首次导出前的 Forge 单帧审阅只需原片 | 字体研究提案、旧 Loupe 缓存 |
 | `research-fracture` / `research-diamond` / `research-ripple` | 配方、字集/时间轴、仓库完整源字库及许可、锁定的 Python 环境 | 网络下载和候选目录；不自动替换正式字库 |
 | 其他字体研究 | `research/fonts/README.md` 与配方声明的候选、发布记录和下载工具 | 不属于日常成片复现；上游资源可能变更或下架 |
 
-Python 包由 `uv.lock` 管理；FFmpeg 按 [官方入口](https://ffmpeg.org/download.html)单独准备，须包含 `ass` 滤镜（libass）、`libx264` 与 AAC 编码器。rajio 按现有工程说明使用。
+Python 包由 `uv.lock` 管理；FFmpeg 按 [官方入口](https://ffmpeg.org/download.html)单独准备，须包含 `ass` 滤镜（libass）、`libx264` 与 AAC 编码器。Loupe 预览带音轨的 VP8/VP9 原片还需要 `libopus`，字体提案摘录 `research-reel` 需要 `drawtext`。rajio 按现有工程说明使用。
 
 ## 原片恢复
 
@@ -105,4 +138,18 @@ uv tool run --from 'yt-dlp[default]==2026.3.17' yt-dlp \
   'https://www.youtube.com/watch?v=l_jfyIEddfw'
 ```
 
-这些命令用于获取候选恢复素材。固定格式不可用、平台策略变化或旧下载器不再工作时应明确处理失败，不能静默换流。即使格式相同，平台重编码和 MKV 封装也可能改变哈希。先用 `shasum -a 256` 与会话记录比对；不一致时保留原记录，核查流参数及字幕对应的真实 PTS，再决定是否接纳新素材，不能直接改哈希让检查通过。
+这些命令用于获取候选恢复素材。固定格式不可用、平台策略变化或旧下载器不再工作时应明确处理失败，不能静默换流。即使格式相同，平台重编码和 MKV 封装也可能改变哈希。先用 `shasum -a 256` 或 PowerShell 的 `Get-FileHash -Algorithm SHA256 -LiteralPath $file`（`$file` 为候选文件路径）与会话记录比对；不一致时保留原记录，核查流参数及字幕对应的真实 PTS，再决定是否接纳新素材，不能直接改哈希让检查通过。
+
+## 在独立副本中试排
+
+没有原片备份时，将重下的同名候选 MKV 放入 `downloads/reacquired/`。试排副本沿用工程字体和演出，原工程仍按会话记录检查片源。
+
+从仓库根目录执行以下 PowerShell 示例。其他终端使用命令输出的副本目录替换 `$trial`。
+
+```powershell
+$trial = uv run --locked python tools/forge/forge.py --config production/ginzawa/forge.toml prepare-trial
+uv run --locked python tools/forge/forge.py --config "$trial/forge.toml" check-inputs
+uv run --locked python tools/loupe/loupe.py --config "$trial/preview.toml" --serve
+```
+
+每次创建新的 `.cache/trial-*/` 快照。Loupe 使用候选原片与实时合成图。用副本的 Forge 配置运行 `build` 或 `render` 时，结果写到副本内的 `trial-output/`。副本通过输入检查只说明候选文件可用。仍须核对原片哈希、字幕边界、缺字和画面排版，再决定是否采用。源稿变化后重新生成副本。

@@ -9,8 +9,9 @@ file = "../../fonts/local/MiSans-Regular.ttf"
 bold = false
 
 [ja]
-family = "Hiragino Sans"
-file = "../../fonts/local/ヒラギノ角ゴシック W6.ttc"
+family = "Source Han Sans"
+file = "../../fonts/gothic/SourceHanSans-Bold.otf"
+weight = 700
 bold = true
 
 [round]
@@ -24,8 +25,8 @@ file = "../../fonts/mincho/SourceHanSerifSC-Heavy.otf"
 bold = false
 
 [serif_regular]
-family = "Songti SC"
-file = "../../fonts/local/Songti.ttc"
+family = "Source Han Serif SC"
+file = "../../fonts/mincho/SourceHanSerifSC-Regular.otf"
 weight = 400
 bold = false
 

@@ -57,9 +57,9 @@ def make(name,text,melt=False):
  fb.font['head'].modified=max(gen['head'].modified,sc['head'].modified)
  fb.font.recalcTimestamp=False
  fb.save(D/(name+'.ttf'))
- (D/(name+'.json')).write_text(json.dumps({**job['provenance'],'font':name,'coverage':text,'glyph_sources':sources},ensure_ascii=False,indent=2))
+ (D/(name+'.json')).write_text(json.dumps({**job['provenance'],'font':name,'coverage':text,'glyph_sources':sources},ensure_ascii=False,indent=2), encoding='utf-8', newline='\n')
 for item in job['jobs']:make(item['family'],item['text'],item['melt'])
 shutil.copy2(path(job['license']),D/job['fallback_license_name'])
-license_text=path(job['license']).read_text()
-(D/job['original_license_name']).write_text(str(gen['name'].getDebugName(0))+'\n'+job['original_license_note']+'\n\n'+license_text[license_text.index('SIL OPEN FONT LICENSE Version'):])
+license_text=path(job['license']).read_text(encoding='utf-8')
+(D/job['original_license_name']).write_text(str(gen['name'].getDebugName(0))+'\n'+job['original_license_note']+'\n\n'+license_text[license_text.index('SIL OPEN FONT LICENSE Version'):], encoding='utf-8', newline='\n')
 print('Built',len(job['jobs']),'limited-coverage caption fonts; glyph provenance recorded.')

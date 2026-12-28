@@ -18,8 +18,8 @@ Dialogue: 0,0:00:01.13,0:00:08.37,Default,a002,0,0,0,,{\an1\fnMiSans\fs225\b1\fs
 Dialogue: 0,0:00:08.37,0:00:08.80,Default,a003,0,0,0,,{\an2\fnResource Han Rounded CN Heavy\fs108\b0\fscx100.00\fscy100\fsp0\bord5.5\shad0\1c&HFFFFFF&\3c&H000000&\frz0\pos(960,960)}这么想的
 Dialogue: 0,0:00:08.80,0:00:10.37,Default,a004,0,0,0,,{\an2\fnResource Han Rounded CN Heavy\fs150\b0\fscx100.00\fscy100\fsp0\bord7\shad0\1c&HFFFFFF&\3c&H000000&\frz0\pos(960,900)}大家——
 Dialogue: 0,0:00:10.37,0:00:11.91,Default,a005,0,0,0,,{\an2\fnResource Han Rounded CN Heavy\fs108\b0\fscx100.00\fscy100\fsp0\bord5.5\shad0\1c&HFFFFFF&\3c&H000000&\frz0\pos(960,960)}都在干嘛哈噜～
-Dialogue: 0,0:00:11.91,0:00:14.08,Default,a006,0,0,0,,{\an2\fnResource Han Rounded CN Heavy\fs80\b0\fscx100.00\fscy100\fsp0\bord5.5\shad0\1c&HFFFFFF&\3c&H000000&\frz0\pos(960,865)}{\fnResource Han Rounded CN Heavy\b0}大家好 「{\fnHiragino Sans\b1}してはる{\fnResource Han Rounded CN Heavy\b0}」的「shi」\N就是「白银周」日语开头的「shi」
-Dialogue: 0,0:00:14.08,0:00:16.25,Default,a007,0,0,0,,{\an2\fnSource Han Serif SC Heavy\fs125\b0\fscx100.00\fscy100\fsp0\bord5.5\shad0\1c&HFFFFFF&\3c&H000000&\frz0\pos(960,955)}{\fnSource Han Serif SC Heavy\b0}我是自认白银周的{\fnHiragino Sans\b1}してはる
+Dialogue: 0,0:00:11.91,0:00:14.08,Default,a006,0,0,0,,{\an2\fnResource Han Rounded CN Heavy\fs80\b0\fscx100.00\fscy100\fsp0\bord5.5\shad0\1c&HFFFFFF&\3c&H000000&\frz0\pos(960,865)}{\fnResource Han Rounded CN Heavy\b0}大家好 「{\fnSource Han Sans\b1}してはる{\fnResource Han Rounded CN Heavy\b0}」的「shi」\N就是「白银周」日语开头的「shi」
+Dialogue: 0,0:00:14.08,0:00:16.25,Default,a007,0,0,0,,{\an2\fnSource Han Serif SC Heavy\fs125\b0\fscx100.00\fscy100\fsp0\bord5.5\shad0\1c&HFFFFFF&\3c&H000000&\frz0\pos(960,955)}{\fnSource Han Serif SC Heavy\b0}我是自认白银周的{\fnSource Han Sans\b1}してはる
 Dialogue: 1,0:00:16.25,0:00:17.48,Default,a-tweet-bottom-small,0,0,0,,{\an7\fnMiSans\fs40\b0\fscx100.00\fscy100\fsp0\bord0\shad0\1c&H202020&\3c&HFFFFFF&\frz0\pos(1125,712)}难道现在是白银周？
 Dialogue: 1,0:00:16.25,0:00:17.48,Default,a-tweet-middle-small,0,0,0,,{\an7\fnMiSans\fs40\b0\fscx100.00\fscy100\fsp0\bord0\shad0\1c&H202020&\3c&HFFFFFF&\frz0\pos(1125,510)}难道白银周要结束了？
 Dialogue: 1,0:00:16.25,0:00:17.48,Default,a-tweet-top-small,0,0,0,,{\an7\fnMiSans\fs40\b0\fscx100.00\fscy100\fsp0\bord0\shad0\1c&H202020&\3c&HFFFFFF&\frz0\pos(1125,308)}难道白银周已经结束了？
@@ -113,7 +113,7 @@ Dialogue: 0,0:02:52.43,0:02:54.67,Default,a078,0,0,0,,{\an8\fnSource Han Serif S
 Dialogue: 0,0:02:54.67,0:02:56.17,Default,a079,0,0,0,,{\an2\fnResource Han Rounded CN Heavy\fs108\b0\fscx100.00\fscy100\fsp0\bord5.5\shad0\1c&HFFFFFF&\3c&H000000&\frz0\pos(960,950)}说不定就这样诞生了
 Dialogue: 0,0:02:56.17,0:02:59.14,Default,a080,0,0,0,,{\an2\fnSource Han Serif SC Heavy\fs100\b0\fscx100.00\fscy100\fsp0\bord4.5\shad0\1c&HFFFFFF&\3c&H000000&\frz0\pos(960,824)}但作为日本人代表我还是努力忍住了
 Dialogue: 0,0:02:59.14,0:03:01.68,Default,a081,0,0,0,,{\an2\fnResource Han Rounded CN Heavy\fs108\b0\fscx100.00\fscy100\fsp0\bord5.5\shad0\1c&HFFFFFF&\3c&H000000&\frz0\pos(960,960)}来都来了 再抽个签吧
-Dialogue: 0,0:03:01.68,0:03:05.35,Default,a082,0,0,0,,{\an2\fnResource Han Rounded CN Heavy\fs105\b0\fscx100.00\fscy100\fsp0\bord5.5\shad0\1c&HFFFFFF&\3c&H000000&\frz0\pos(960,865)}{\fnResource Han Rounded CN Heavy\b0}像{\fnHiragino Sans\b1}してはる{\fnResource Han Rounded CN Heavy\b0}这么幸运的人\N简直就是大吉本吉
+Dialogue: 0,0:03:01.68,0:03:05.35,Default,a082,0,0,0,,{\an2\fnResource Han Rounded CN Heavy\fs105\b0\fscx100.00\fscy100\fsp0\bord5.5\shad0\1c&HFFFFFF&\3c&H000000&\frz0\pos(960,865)}{\fnResource Han Rounded CN Heavy\b0}像{\fnSource Han Sans\b1}してはる{\fnResource Han Rounded CN Heavy\b0}这么幸运的人\N简直就是大吉本吉
 Dialogue: 0,0:03:05.35,0:03:06.35,Default,a083,0,0,0,,{\an2\fnResource Han Rounded CN Heavy\fs108\b0\fscx100.00\fscy100\fsp0\bord5.5\shad0\1c&HFFFFFF&\3c&H000000&\frz0\pos(960,960)}稳稳抽中了大吉
 Dialogue: 0,0:03:06.35,0:03:08.48,Default,a084,0,0,0,,{\an2\fnSource Han Serif SC Heavy\fs215\b0\fscx100.00\fscy100\fsp0\bord7\shad0\1c&HFFFFFF&\3c&H000000&\frz0\pos(960,912)}这下有证据了
 Dialogue: 1,0:03:07.35,0:03:08.48,Default,a-certified,0,0,0,,{\an8\fnSource Han Serif SC Heavy\fs72\b0\fscx100.00\fscy100\fsp0\bord2.5\shad0\1c&HFFFFFF&\3c&H000000&\frz0\pos(960,3)}权威认证
@@ -242,7 +242,7 @@ Dialogue: 0,0:07:16.13,0:07:17.90,Default,c014,0,0,0,,{\an2\fnResource Han Round
 Dialogue: 0,0:07:17.90,0:07:19.47,Default,c015,0,0,0,,{\an2\fnSource Han Serif SC Heavy\fs140\b0\fscx100.00\fscy100\fsp0\bord3.5\shad1\1c&HFFFFFF&\3c&H000000&\frz0\pos(960,918)}都是自己跑进来的
 Dialogue: 0,0:07:19.47,0:07:21.30,Default,c016,0,0,0,,{\an2\fnSource Han Serif SC Heavy\fs120\b0\fscx100.00\fscy100\fsp0\bord3.5\shad1\1c&HFFFFFF&\3c&H000000&\frz0\pos(960,917)}偶尔也会有乌鸦进来
 Dialogue: 0,0:07:21.30,0:07:24.31,Default,c017,0,0,0,,{\an2\fnMiSans\fs108\b1\fscx100.00\fscy100\fsp0\bord5\shad1\1c&HFFFFFF&\3c&H000000&\frz0\pos(960,870)}不过大家倒也相处得挺和谐
-Dialogue: 1,0:07:22.60,0:07:24.31,Default,c-note-wild,0,0,0,,{\an2\fnSongti SC\fs54\b0\fscx100.00\fscy100\fsp0\bord0\shad0\1c&HFFFFFF&\3c&H000000&\frz0\pos(960,575)}真野
+Dialogue: 1,0:07:22.60,0:07:24.31,Default,c-note-wild,0,0,0,,{\an2\fnSource Han Serif SC\fs54\b0\fscx100.00\fscy100\fsp0\bord0\shad0\1c&HFFFFFF&\3c&H000000&\frz0\pos(960,575)}真野
 Dialogue: 0,0:07:24.31,0:07:25.94,Default,c018,0,0,0,,{\an2\fnResource Han Rounded CN Heavy\fs96\b0\fscx100.00\fscy100\fsp0\bord6\shad1\1c&HFFFFFF&\3c&H000000&\frz0\pos(960,965)}顺带一提 这里其实是间
 Dialogue: 0,0:07:25.94,0:07:29.11,Default,c019,0,0,0,,{\an2\fnResource Han Rounded CN Heavy\fs96\b0\fscx100.00\fscy100\fsp0\bord6\shad1\1c&HFFFFFF&\3c&H000000&\frz0\pos(960,875)}展出蒲公英绒毛和果皮艺术的
 Dialogue: 0,0:07:29.11,0:07:30.48,Default,c020,0,0,0,,{\an2\fnResource Han Rounded CN Heavy\fs96\b0\fscx100.00\fscy100\fsp0\bord6\shad1\1c&HFFFFFF&\3c&H000000&\frz0\pos(960,965)}装置艺术工作室
@@ -277,7 +277,7 @@ Dialogue: 0,0:08:29.90,0:08:33.58,Default,c043,0,0,0,,{\an2\fnResource Han Round
 Dialogue: 0,0:08:33.58,0:08:35.91,Default,c044,0,0,0,,{\an2\fnResource Han Rounded CN Heavy\fs96\b0\fscx100.00\fscy100\fsp0\bord6\shad1\1c&HFFFFFF&\3c&H000000&\frz0\pos(960,965)}替我屏蔽了那些细节信息
 Dialogue: 0,0:08:35.91,0:08:39.28,Default,c045,0,0,0,,{\an2\fnResource Han Rounded CN Heavy\fs96\b0\fscx100.00\fscy100\fsp0\bord6\shad1\1c&HFFFFFF&\3c&H000000&\frz0\pos(960,775)}眼睛和脑袋都轻松了些 
 Dialogue: 0,0:08:35.91,0:08:39.28,Default,c045,0,0,0,,{\an2\fnResource Han Rounded CN Heavy\fs96\b0\fscx100.00\fscy100\fsp0\bord6\shad1\1c&HFFFFFF&\3c&H000000&\frz0\pos(960,875)}还挺贴心的
-Dialogue: 1,0:08:41.45,0:08:43.15,Default,c-note-fish,0,0,0,,{\an2\fnSongti SC\fs44\b0\fscx100.00\fscy100\fsp0\bord0\shad0\1c&HCCCCCC&\3c&H000000&\frz0\pos(960,975)\fad(400,0)}谢谢你 生鱼
+Dialogue: 1,0:08:41.45,0:08:43.15,Default,c-note-fish,0,0,0,,{\an2\fnSource Han Serif SC\fs44\b0\fscx100.00\fscy100\fsp0\bord0\shad0\1c&HCCCCCC&\3c&H000000&\frz0\pos(960,975)\fad(400,0)}谢谢你 生鱼
 Dialogue: 0,0:08:43.15,0:08:44.99,Default,c046,0,0,0,,{\an2\fnResource Han Rounded CN Heavy\fs96\b0\fscx100.00\fscy100\fsp0\bord6\shad1\1c&HFFFFFF&\3c&H000000&\frz0\pos(960,965)}心血来潮排队吃个海鲜饭
 Dialogue: 0,0:08:44.99,0:08:47.32,Default,c047,0,0,0,,{\an8\fnSource Han Serif SC Heavy\fs220\b0\fscx100.00\fscy100\fsp0\bord3\shad3\1c&HFFFFFF&\3c&H000000&\frz0\pos(960,-22)}一等就是3小时
 Dialogue: 0,0:08:47.32,0:08:49.59,Default,c048,0,0,0,,{\an2\fnResource Han Rounded CN Heavy\fs96\b0\fscx100.00\fscy100\fsp0\bord6\shad1\1c&HFFFFFF&\3c&H000000&\frz0\pos(960,965)}回过神来 天已经全黑了
@@ -318,5 +318,5 @@ Dialogue: 0,0:09:57.26,0:10:00.36,Default,c080,0,0,0,,{\an2\fnSource Han Serif S
 Dialogue: 0,0:10:00.36,0:10:01.80,Default,c081,0,0,0,,{\an2\fnResource Han Rounded CN Heavy\fs96\b0\fscx100.00\fscy100\fsp0\bord6\shad1\1c&HFFFFFF&\3c&H000000&\frz0\pos(960,962)}拭目以待吧
 Dialogue: 0,0:10:01.80,0:10:03.10,Default,c082,0,0,0,,{\an8\fnSource Han Serif SC Heavy\fs180\b0\fscx100.00\fscy100\fsp0\bord3.5\shad2\1c&HFFFFFF&\3c&H000000&\frz0\pos(960,-12)}下一站「铜泽」
 Dialogue: 0,0:10:03.10,0:10:05.03,Default,c083,0,0,0,,{\an2\fnResource Han Rounded CN Heavy\fs96\b0\fscx100.00\fscy100\fsp0\bord6\shad1\1c&HFFFFFF&\3c&H000000&\frz0\pos(960,962)}真想去玩玩呢
-Dialogue: 1,0:10:04.20,0:10:05.03,Default,c-note-trust,0,0,0,,{\an2\fnSongti SC\fs48\b0\fscx100.00\fscy100\fsp0\bord0\shad0\1c&HFFFFFF&\3c&H000000&\frz0\pos(960,552)}就拜托你了
+Dialogue: 1,0:10:04.20,0:10:05.03,Default,c-note-trust,0,0,0,,{\an2\fnSource Han Serif SC\fs48\b0\fscx100.00\fscy100\fsp0\bord0\shad0\1c&HFFFFFF&\3c&H000000&\frz0\pos(960,552)}就拜托你了
 Dialogue: 0,0:10:05.03,0:10:06.60,Default,c084,0,0,0,,{\an2\fnResource Han Rounded CN Heavy\fs96\b0\fscx100.00\fscy100\fsp0\bord5\shad1\1c&HFFFFFF&\3c&H000000&\frz0\pos(960,962)\fad(0,200)}那么 下次再见啦～

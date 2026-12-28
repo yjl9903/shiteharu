@@ -4,6 +4,9 @@ label_font = "round/ResourceHanRoundedCN-Bold.ttf"
 [base]
 "round/ResourceHanRoundedCN-Heavy.ttf" = { label = "资源圆体 Heavy", text = "大家好 我是时事解说" }
 "round/ResourceHanRoundedCN-Bold.ttf" = { label = "资源圆体 Bold", text = "大家好 我是时事解说" }
+"gothic/SourceHanSans-Bold.otf" = { label = "思源黑体 日文 Bold", text = "こんにちは、してはるです" }
+"mincho/SourceHanSerifSC-Regular.otf" = { label = "思源宋体 Regular", text = "大家好 我是时事解说" }
+"mincho/SourceHanSerifSC-Bold.otf" = { label = "思源宋体 Bold", text = "大家好 我是时事解说" }
 "mincho/SourceHanSerifSC-Heavy.otf" = { label = "思源宋体 Heavy", text = "大家好 我是时事解说" }
 "fengyasong/MaoKenWangFengYaSong.ttf" = { label = "风雅宋", text = "大家好 我是时事解说" }
 "genkai/Genkaimincho.ttf" = { label = "源界明朝", text = "冰透了" }

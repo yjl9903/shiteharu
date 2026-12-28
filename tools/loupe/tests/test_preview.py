@@ -17,8 +17,31 @@ import urllib.request
 TOOL = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(TOOL))
 from project import Project, probe
-from loupe import Handler, Preview, ffmpeg, render_index
+from loupe import Handler, Preview, ffmpeg, lock_snapshot, render_index
+from ffmpeg_args import media_path
 from fonts import export_fonts
+
+
+class SnapshotLock(unittest.TestCase):
+    def test_another_writer_waits_for_close(self):
+        waiting, acquired = threading.Event(), threading.Event()
+        with tempfile.TemporaryDirectory() as folder:
+            path = Path(folder) / '.sync.lock'
+
+            def writer():
+                with path.open('a+b') as second:
+                    waiting.set()
+                    lock_snapshot(second)
+                    acquired.set()
+
+            with path.open('a+b') as first:
+                lock_snapshot(first)
+                thread = threading.Thread(target=writer, daemon=True)
+                thread.start()
+                self.assertTrue(waiting.wait(5))
+                self.assertFalse(acquired.wait(.2))
+            thread.join(5)
+            self.assertTrue(acquired.is_set())
 
 
 class FontSpans(unittest.TestCase):
@@ -48,7 +71,7 @@ class FontSpans(unittest.TestCase):
     def timeline(self, runs):
         rows = [{'id': 'mixed', 'start': 0, 'end': 1, 'text': 'AB',
                  'style': {'font_role': 'base', 'text_runs': runs}}]
-        (self.root/'timeline.json').write_text(json.dumps(rows))
+        (self.root/'timeline.json').write_text(json.dumps(rows), encoding='utf-8')
         project = Project(self.root/'preview.toml')
         return project, project.timeline()
 
@@ -96,7 +119,7 @@ class InitialDocument(unittest.TestCase):
 @unittest.skipUnless(shutil.which("ffmpeg") and shutil.which("ffprobe"), "ffmpeg and ffprobe required")
 class PreviewIntegration(unittest.TestCase):
     def setUp(self):
-        self.temp = tempfile.TemporaryDirectory()
+        self.temp = tempfile.TemporaryDirectory(prefix="Loupe 100% [校对] ")
         self.root = Path(self.temp.name)
         fixture = Path(__file__).resolve().parent / "fixtures/portable"
         for name in ("preview.toml", "timeline.json"):
@@ -123,7 +146,7 @@ class PreviewIntegration(unittest.TestCase):
             self.assertAlmostEqual(row["time"] * 24, row["frame"])
         # The two sides have different aspect ratios; neither becomes a 16:9 thumbnail.
         def image_size(side):
-            return json.loads(subprocess.check_output(["ffprobe", "-v", "error", "-show_entries", "stream=width,height", "-of", "json", str(self.preview.output / first["frames"][0][side])]))["streams"][0]
+            return json.loads(subprocess.check_output(["ffprobe", "-v", "error", "-show_entries", "stream=width,height", "-of", "json", media_path(self.preview.output / first["frames"][0][side])]))["streams"][0]
         a, b = image_size("original"), image_size("rendered")
         self.assertEqual((a["width"], a["height"]), (240, 426))
         self.assertEqual((b["width"], b["height"]), (240, 180))
@@ -138,23 +161,23 @@ class PreviewIntegration(unittest.TestCase):
 
     def test_inline_content_is_published_and_changes_invalidate_snapshot(self):
         cfg = self.root / "preview.toml"
-        document = tomlkit.parse(cfg.read_text())
+        document = tomlkit.parse(cfg.read_text(encoding='utf-8'))
         content = {"description": "页面说明",
                    "notes": ["待核对"], "role_labels": {"body": "正文"},
                    "links": [{"label": "来源", "url": "https://example.com/source"}],
                    "video": {"channel": "作者", "published": "2026-09-26"}}
         document["content"] = content
-        cfg.write_text(tomlkit.dumps(document))
+        cfg.write_text(tomlkit.dumps(document), encoding='utf-8')
         first = self.preview.sync()
         self.assertEqual(first["content"], content)
         document["content"]["notes"] = ["已核对"]
-        cfg.write_text(tomlkit.dumps(document))
+        cfg.write_text(tomlkit.dumps(document), encoding='utf-8')
         second = self.preview.sync()
         self.assertNotEqual(first["revision"], second["revision"])
         self.assertEqual(second["content"]["notes"], ["已核对"])
         self.assertEqual(first["timeline"], second["timeline"])
         document["content"] = "removed-content.toml"
-        cfg.write_text(tomlkit.dumps(document))
+        cfg.write_text(tomlkit.dumps(document), encoding='utf-8')
         with self.assertRaisesRegex(ValueError, r"\[content\]"):
             Project(cfg)
 
@@ -163,7 +186,7 @@ class PreviewIntegration(unittest.TestCase):
         timeline = [{"id": f"caption-{i}", "start": i / 100, "end": (i + .8) / 100,
                      "source_text": "Hello", "text": "你好", "style": {}}
                     for i in range(160)]
-        (self.root / "timeline.json").write_text(json.dumps(timeline))
+        (self.root / "timeline.json").write_text(json.dumps(timeline), encoding='utf-8')
         snapshot = self.preview.sync()
         self.assertEqual(len(snapshot["frames"]), 160)
         for side in ("original", "rendered"):
@@ -177,7 +200,7 @@ class PreviewIntegration(unittest.TestCase):
         with self.assertRaisesRegex(ValueError, "不会回退"):
             self.preview.sync()
         self.assertEqual((self.preview.output / "snapshot.json").read_bytes(), before)
-        self.assertEqual(json.loads((self.preview.output / "status.json").read_text())["state"], "error")
+        self.assertEqual(json.loads((self.preview.output / "status.json").read_bytes())["state"], "error")
         self.video("rendered", "blue", "320x240", 24, duration=.5)
         with self.assertRaisesRegex(ValueError, "时长不一致"):
             self.preview.sync()
@@ -190,39 +213,39 @@ class PreviewIntegration(unittest.TestCase):
 
     def test_declarative_toml_overlay_and_new_file(self):
         cfg = self.root / "preview.toml"
-        text = cfg.read_text().replace('file = "timeline.json"', '''file = "segments.toml"
+        text = cfg.read_text(encoding='utf-8').replace('file = "timeline.json"', '''file = "segments.toml"
 collection = "rows"
 text = "translated"
 source_text = "original"
 overlays = ["styles/*.toml"]
 supplemental_text = "extra_text"
 supplemental_source_text = "extra_original"''')
-        cfg.write_text(text)
-        (self.root / "segments.toml").write_text('[[rows]]\nid="a"\nstart=0\nend=1\ntranslated="Hola"\noriginal="Hello"\n')
+        cfg.write_text(text, encoding='utf-8-sig', newline='\r\n')
+        (self.root / "segments.toml").write_text('[[rows]]\nid="a"\nstart=0\nend=1\ntranslated="Hola"\noriginal="Hello"\n', encoding='utf-8-sig', newline='\r\n')
         (self.root / "styles").mkdir()
         first = Project(cfg).inputs()
         (self.root / "styles/a.toml").write_text(tomlkit.dumps({"events": [
             {"id": "a", "fontsize": 42},
             {"id": "b", "start": 1, "end": 1.9, "supplemental": True, "extra_text": "Adiós", "extra_original": "Goodbye"},
-        ]}))
+        ]}), encoding='utf-8')
         second = Project(cfg).inputs()
         self.assertNotEqual(first["revision"], second["revision"])
         self.assertEqual(second["timeline"][0]["style"]["fontsize"], 42)
         self.assertEqual(second["timeline"][1]["text"], "Adiós")
-        (self.root / "styles/b.toml").write_text('[[events]]\nid="unknown"\n')
+        (self.root / "styles/b.toml").write_text('[[events]]\nid="unknown"\n', encoding='utf-8')
         with self.assertRaisesRegex(ValueError, "没有时间轴来源"):
             Project(cfg).inputs()
 
     def test_validation_and_empty_timeline(self):
         file = self.root / "timeline.json"
         for events in ([{"id":"bad","start":0,"end":-1}], [{"id":"same","start":0,"end":1}]*2):
-            file.write_text(json.dumps(events))
+            file.write_text(json.dumps(events), encoding='utf-8')
             with self.assertRaises(ValueError):
                 Project(self.root / "preview.toml").inputs()
-        file.write_text('[]')
+        file.write_text('[]', encoding='utf-8')
         self.assertEqual(self.preview.sync()["frames"], [])
         cfg = self.root / "preview.toml"
-        cfg.write_text(cfg.read_text().replace('output = "preview-output"', 'output = "../outside"'))
+        cfg.write_text(cfg.read_text(encoding='utf-8').replace('output = "preview-output"', 'output = "../outside"'), encoding='utf-8')
         with self.assertRaisesRegex(ValueError, "子目录"):
             Project(cfg)
 
@@ -232,25 +255,28 @@ supplemental_source_text = "extra_original"''')
         from loupe import extract_frames
         def mutate(*args):
             result = extract_frames(*args)
-            (self.root / "timeline.json").write_text('[]')
+            (self.root / "timeline.json").write_text('[]', encoding='utf-8')
             return result
         with patch("loupe.extract_frames", side_effect=mutate):
             with self.assertRaisesRegex(ValueError, "输入发生变化"):
                 self.preview.sync()
-        self.assertEqual(json.loads((self.preview.output / "snapshot.json").read_text())["revision"], first["revision"])
+        self.assertEqual(json.loads((self.preview.output / "snapshot.json").read_bytes())["revision"], first["revision"])
 
     def test_default_cache_is_outside_project(self):
         cfg = self.root / "preview.toml"
-        cfg.write_text(cfg.read_text().replace('output = "preview-output"\n', ''))
-        with tempfile.TemporaryDirectory() as cache_dir, patch("project.CACHE_ROOT", Path(cache_dir)):
+        cfg.write_text(cfg.read_text(encoding='utf-8').replace('output = "preview-output"\n', ''), encoding='utf-8')
+        tmp = tempfile.TemporaryDirectory()
+        self.addCleanup(tmp.cleanup)
+        cache_dir = Path(tmp.name) / ('editor-' * 14) / ('preview-' * 14) / '100% [审阅]'
+        with patch("project.CACHE_ROOT", cache_dir):
             preview = Preview(cfg)
             result = preview.sync()
-            self.assertEqual(preview.output.parent, Path(cache_dir))
+            self.assertEqual(preview.output.parent, cache_dir)
             self.assertFalse(preview.output.is_relative_to(self.root))
             self.assertTrue((preview.output / result["media"]["rendered"]["url"]).is_file())
             self.assertFalse((self.root / "preview-output/snapshot.json").exists())
             other = self.root / "alternate.toml"
-            other.write_text(cfg.read_text())
+            other.write_text(cfg.read_text(encoding='utf-8'), encoding='utf-8')
             self.assertNotEqual(Project(other).output, preview.output)
 
     def test_server_range_and_private_paths(self):
@@ -301,10 +327,10 @@ supplemental_source_text = "extra_original"''')
         builder.setupOS2(sTypoAscender=800, sTypoDescender=-200, usWinAscent=800, usWinDescent=200)
         builder.setupPost()
         builder.save(self.root / "fixture.ttf")
-        (self.root / "fonts.toml").write_text(tomlkit.dumps({"title":{"file":"fixture.ttf","family":"Fixture Face"}}))
+        (self.root / "fonts.toml").write_text(tomlkit.dumps({"title":{"file":"fixture.ttf","family":"Fixture Face"}}), encoding='utf-8')
         cfg = self.root / "preview.toml"
-        cfg.write_text('fonts = "fonts.toml"\n' + cfg.read_text())
-        (self.root / "timeline.json").write_text(json.dumps([{"id":"letters","start":0,"end":1,"text":"AB","style":{"font_role":"title"}}]))
+        cfg.write_text('fonts = "fonts.toml"\n' + cfg.read_text(encoding='utf-8'), encoding='utf-8')
+        (self.root / "timeline.json").write_text(json.dumps([{"id":"letters","start":0,"end":1,"text":"AB","style":{"font_role":"title"}}]), encoding='utf-8')
         result = self.preview.sync()
         self.assertEqual(result["fonts"][0]["missing"], [{"id":"letters","characters":"B"}])
         self.assertTrue((self.preview.output / result["fonts"][0]["url"]).is_file())
@@ -327,14 +353,14 @@ supplemental_source_text = "extra_original"''')
         builder.setupNameTable(dict(familyName='Fixture', styleName='Regular', uniqueFontIdentifier='live',
                                     fullName='Fixture', psName='Fixture'))
         builder.setupOS2(); builder.setupPost(); builder.save(self.root / 'fixture.ttf')
-        (self.root / 'fonts.toml').write_text(tomlkit.dumps({'base': {'file': 'fixture.ttf', 'family': 'Fixture'}}))
+        (self.root / 'fonts.toml').write_text(tomlkit.dumps({'base': {'file': 'fixture.ttf', 'family': 'Fixture'}}), encoding='utf-8')
         defaults = dict(font_role='base', fontsize=32, x=90, y=200, align=2, outline=1,
                         shadow=0, color='FFFFFF', outline_color='000000', effect='none', max_width=160)
-        (self.root / 'defaults.toml').write_text(tomlkit.dumps({'default': defaults}))
+        (self.root / 'defaults.toml').write_text(tomlkit.dumps({'default': defaults}), encoding='utf-8')
         rows = [dict(id='a', start=0, end=1, source_text='A', text='A'),
                 dict(id='b', start=0, end=1.9, source_text='B', text='B', y=130),
                 dict(id='c', start=1, end=1.9, source_text='A', text='A')]
-        (self.root / 'timeline.json').write_text(json.dumps(rows))
+        (self.root / 'timeline.json').write_text(json.dumps(rows), encoding='utf-8')
         config = dict(version=1, title='Live fixture', canvas=[180, 320], duration=2,
                       media='media/original.mp4', timeline='timeline.json', source_text='source_text', text='text',
                       fonts='fonts.toml', defaults='defaults.toml', overlays=[], default_font='base',
@@ -345,27 +371,30 @@ supplemental_source_text = "extra_original"''')
                       ass_style=dict(fontsize=32, bold=0, outline=1, shadow=0, align=2,
                                      margin_left=0, margin_right=0, margin_vertical=0),
                       render={'full': dict(file='rendered.mp4', crf=25, audio_bitrate='96k')})
-        (self.root / 'forge.toml').write_text(tomlkit.dumps(config))
+        (self.root / 'forge.toml').write_text(tomlkit.dumps(config), encoding='utf-8')
         cfg = self.root / 'preview.toml'
-        doc = tomlkit.parse(cfg.read_text())
+        doc = tomlkit.parse(cfg.read_text(encoding='utf-8'))
         doc['fonts'] = 'fonts.toml'
         doc['stills'] = {'forge': 'forge.toml'}
         doc['timeline']['defaults'] = 'defaults.toml'
         doc['timeline']['defaults_key'] = 'default'
-        cfg.write_text(tomlkit.dumps(doc))
+        cfg.write_text(tomlkit.dumps(doc), encoding='utf-8')
 
     def test_live_stills_update_overlaps_without_encoding_video_or_fonts(self):
         self.enable_live_stills()
         first = self.preview.sync()
         self.assertTrue(first['video_state']['dirty'])
         initial = {row['id']: row for row in first['frames']}
+        for side in ('original', 'rendered'):
+            self.assertTrue(first['media'][side]['url'].startswith('snapshots/assets/media/'))
+            self.assertTrue(initial['a'][side].startswith('snapshots/assets/frames/'))
         font_file = self.preview.output / first['fonts'][0]['url']
         font_mtime = font_file.stat().st_mtime_ns
         source = self.root / 'media/rendered.mp4'
         video_mtime = source.stat().st_mtime_ns
-        rows = json.loads((self.root / 'timeline.json').read_text())
+        rows = json.loads((self.root / 'timeline.json').read_bytes())
         rows[0]['x'] = 110
-        (self.root / 'timeline.json').write_text(json.dumps(rows))
+        (self.root / 'timeline.json').write_text(json.dumps(rows), encoding='utf-8')
         with patch('loupe.snapshot_video', side_effect=AssertionError('must reuse full videos')):
             second = self.preview.sync()
         updated = {row['id']: row for row in second['frames']}
@@ -381,17 +410,17 @@ supplemental_source_text = "extra_original"''')
         # An explicitly requested full render writes the matching receipt and clears dirty.
         result = subprocess.run([sys.executable, str(TOOL.parent / 'forge/forge.py'),
                                  '--config', str(self.root / 'forge.toml'), 'render', 'full'],
-                                capture_output=True, text=True)
+                                capture_output=True, encoding='utf-8')
         self.assertEqual(result.returncode, 0, result.stderr)
         self.assertFalse(self.preview.sync()['video_state']['dirty'])
         # Editing after export marks the unchanged full video dirty again.
         rows[2]['text'] = 'B'
-        (self.root / 'timeline.json').write_text(json.dumps(rows))
+        (self.root / 'timeline.json').write_text(json.dumps(rows), encoding='utf-8')
         self.assertTrue(self.preview.sync()['video_state']['dirty'])
         # Invalid current libass design cannot replace a valid published preview.
         published = (self.preview.output / 'snapshot.json').read_bytes()
         rows[0]['line_breaks'] = [99]
-        (self.root / 'timeline.json').write_text(json.dumps(rows))
+        (self.root / 'timeline.json').write_text(json.dumps(rows), encoding='utf-8')
         with self.assertRaisesRegex(ValueError, 'Forge 快速预览准备失败'):
             self.preview.sync()
         self.assertEqual((self.preview.output / 'snapshot.json').read_bytes(), published)
@@ -399,17 +428,17 @@ supplemental_source_text = "extra_original"''')
     def test_live_stills_follow_stencil_edits(self):
         self.enable_live_stills()
         config = self.root / 'forge.toml'
-        doc = tomlkit.parse(config.read_text())
+        doc = tomlkit.parse(config.read_text(encoding='utf-8'))
         doc['overlays'] = ['events.toml']
-        config.write_text(tomlkit.dumps(doc))
+        config.write_text(tomlkit.dumps(doc), encoding='utf-8')
         plate = dict(width=60, height=30, color='FFFFFF', stencil='plate.toml')
-        (self.root / 'events.toml').write_text(tomlkit.dumps({'events': [dict(id='a', backplate=plate)]}))
+        (self.root / 'events.toml').write_text(tomlkit.dumps({'events': [dict(id='a', backplate=plate)]}), encoding='utf-8')
         stencil = self.root / 'plate.toml'
         fill = dict(color='FF0000', drawing='m 0 0 l 60 0 60 30 0 30')
-        stencil.write_text(tomlkit.dumps({'fills': [fill]}))
+        stencil.write_text(tomlkit.dumps({'fills': [fill]}), encoding='utf-8')
         first = self.preview.sync()
         fill['color'] = '0000FF'
-        stencil.write_text(tomlkit.dumps({'fills': [fill]}))
+        stencil.write_text(tomlkit.dumps({'fills': [fill]}), encoding='utf-8')
         second = self.preview.sync()
         self.assertNotEqual(first['revision'], second['revision'])
         before = {row['id']: row for row in first['frames']}
@@ -423,15 +452,15 @@ supplemental_source_text = "extra_original"''')
     def test_live_stills_watches_forge_media_session(self):
         self.enable_live_stills()
         config = self.root / 'forge.toml'
-        doc = tomlkit.parse(config.read_text())
+        doc = tomlkit.parse(config.read_text(encoding='utf-8'))
         doc.pop('media')
         doc['media_session'] = 'session.toml'
-        config.write_text(tomlkit.dumps(doc))
+        config.write_text(tomlkit.dumps(doc), encoding='utf-8')
         session = self.root / 'session.toml'
-        session.write_text(tomlkit.dumps({'input': {'media': 'media/original.mp4'}}))
+        session.write_text(tomlkit.dumps({'input': {'media': 'media/original.mp4'}}), encoding='utf-8')
         self.preview.sync()
         published = (self.preview.output / 'snapshot.json').read_bytes()
-        session.write_text(tomlkit.dumps({'input': {'media': 'media/rendered.mp4'}}))
+        session.write_text(tomlkit.dumps({'input': {'media': 'media/rendered.mp4'}}), encoding='utf-8')
         with self.assertRaisesRegex(ValueError, '原片不一致'):
             self.preview.sync()
         self.assertEqual((self.preview.output / 'snapshot.json').read_bytes(), published)
@@ -439,9 +468,9 @@ supplemental_source_text = "extra_original"''')
     def test_live_stills_before_first_export(self):
         self.enable_live_stills()
         cfg = self.root / 'preview.toml'
-        doc = tomlkit.parse(cfg.read_text())
+        doc = tomlkit.parse(cfg.read_text(encoding='utf-8'))
         rendered = doc['media'].pop('rendered')
-        cfg.write_text(tomlkit.dumps(doc))
+        cfg.write_text(tomlkit.dumps(doc), encoding='utf-8')
         (self.root / rendered).unlink()
         snapshot = self.preview.sync()
         self.assertEqual(set(snapshot['media']), {'original'})
@@ -450,15 +479,15 @@ supplemental_source_text = "extra_original"''')
         self.assertTrue(all((self.preview.output / row['rendered']).is_file() for row in snapshot['frames']))
         self.assertIn(b'initialSnapshot', render_index(snapshot))
         doc['media']['rendered'] = rendered
-        cfg.write_text(tomlkit.dumps(doc))
+        cfg.write_text(tomlkit.dumps(doc), encoding='utf-8')
         with self.assertRaisesRegex(ValueError, 'rendered 视频不存在'):
             self.preview.sync()
 
     def test_live_stills_rejects_another_forge_project_root(self):
         cfg = self.root / 'preview.toml'
-        doc = tomlkit.parse(cfg.read_text())
+        doc = tomlkit.parse(cfg.read_text(encoding='utf-8'))
         doc['stills'] = {'forge': 'nested/forge.toml'}
-        cfg.write_text(tomlkit.dumps(doc))
+        cfg.write_text(tomlkit.dumps(doc), encoding='utf-8')
         with self.assertRaisesRegex(ValueError, '同一工程根目录'):
             Project(cfg)
 

@@ -1,8 +1,9 @@
 #!/usr/bin/env python3
 """Build and serve a portable preview from a project-relative configuration."""
 import argparse
+import sys
 from datetime import datetime, timezone
-import fcntl
+import time
 from html import escape
 from io import BytesIO
 from functools import partial
@@ -20,6 +21,7 @@ from urllib.parse import unquote, urlsplit
 from project import Project, probe
 from fonts import export_fonts
 from live_stills import cached_media, prepare_plan, render_frames, video_state
+from ffmpeg_args import frame_sync, image_sequence, media_path, video_filter_file
 
 ASSETS = Path(__file__).resolve().parent / "assets"
 
@@ -60,7 +62,7 @@ def render_index(snapshot):
 
 
 def atomic(path, value):
-    with tempfile.NamedTemporaryFile(mode="w", encoding="utf-8", dir=path.parent, delete=False) as f:
+    with tempfile.NamedTemporaryFile(mode="w", encoding="utf-8", newline="\n", dir=path.parent, delete=False) as f:
         temp = Path(f.name)
         json.dump(value, f, ensure_ascii=False, indent=2)
     try:
@@ -70,8 +72,8 @@ def atomic(path, value):
 
 
 def ffmpeg(args, *, cwd=None):
-    result = subprocess.run(["ffmpeg", "-hide_banner", "-loglevel", "error", "-y", *map(str, args)],
-                            capture_output=True, text=True, cwd=cwd)
+    result = subprocess.run(["ffmpeg", "-hide_banner", "-loglevel", "error", "-y", *(media_path(a) if isinstance(a, Path) else str(a) for a in args)],
+                            capture_output=True, cwd=cwd)
     if result.returncode:
         # ffmpeg stderr may contain machine-specific paths. Do not persist it.
         raise ValueError("ffmpeg 处理失败，请检查媒体格式及磁盘空间")
@@ -116,8 +118,8 @@ def extract_frames(inputs, folder, width):
         # A filter script avoids shell quoting and command-line length limits on long timelines.
         filter_path = folder / "frames.filter"
         filter_path.write_text(f"fps={rate},select='{expression}',scale={width}:{height},setsar=1", encoding="utf-8")
-        ffmpeg(["-i", source, "-/filter:v", filter_path, "-fps_mode", "vfr", "-q:v", "3",
-                "-threads", "2", folder / f"{side}-%06d.jpg"])
+        ffmpeg(["-i", source, *video_filter_file(filter_path), *frame_sync("vfr"), "-q:v", "3",
+                "-threads", "2", image_sequence(folder, f"{side}-%06d.jpg")])
         filter_path.unlink()
         outputs = sorted(folder.glob(f"{side}-*.jpg"))
         if len(outputs) != len(frames):
@@ -126,6 +128,21 @@ def extract_frames(inputs, folder, width):
         for row in rows:
             row[side] = names[row["frame"]]
     return rows
+
+
+def lock_snapshot(stream):
+    """Wait for other Loupe processes. Closing the file releases the lock."""
+    if os.name == "nt":
+        import msvcrt
+        while True:
+            try:
+                msvcrt.locking(stream.fileno(), msvcrt.LK_NBLCK, 1)
+                return
+            except PermissionError:
+                time.sleep(.1)
+    else:
+        import fcntl
+        fcntl.flock(stream, fcntl.LOCK_EX)
 
 
 class Preview:
@@ -139,8 +156,9 @@ class Preview:
         atomic(self.output / "status.json", {"state": state, **extra})
 
     def sync(self):
-        with self.lock, (self.output / ".sync.lock").open("w") as lock:
-            fcntl.flock(lock, fcntl.LOCK_EX)
+        with self.lock, (self.output / ".sync.lock").open("a+b") as lock:
+            lock.seek(0)
+            lock_snapshot(lock)
             try:
                 return self._sync()
             except Exception as exc:
@@ -158,7 +176,7 @@ class Preview:
         manifest = self.output / "snapshot.json"
         previous = None
         if manifest.exists():
-            previous = json.loads(manifest.read_text())
+            previous = json.loads(manifest.read_bytes())
             urls = [m["url"] for m in previous["media"].values()]
             urls += [r[s] for r in previous["frames"] for s in ("original", "rendered")]
             urls += [f["url"] for f in previous["fonts"]]
@@ -251,7 +269,7 @@ class Handler(SimpleHTTPRequestHandler):
             data = self.preview.sync()
             self.reply(200, {"revision": data["revision"]})
         except Exception:
-            self.reply(500, json.loads((self.preview.output / "status.json").read_text()))
+            self.reply(500, json.loads((self.preview.output / "status.json").read_bytes()))
 
     def reply(self, code, data):
         raw = json.dumps(data, ensure_ascii=False).encode()
@@ -270,7 +288,7 @@ class Handler(SimpleHTTPRequestHandler):
         path = Path(self.translate_path(self.path))
         manifest = self.preview.output / "snapshot.json"
         if path == ASSETS / "index.html" and manifest.is_file():
-            raw = render_index(json.loads(manifest.read_text(encoding="utf-8")))
+            raw = render_index(json.loads(manifest.read_bytes()))
             self.send_response(200)
             self.send_header("Content-Type", "text/html; charset=utf-8")
             self.send_header("Content-Length", str(len(raw)))
@@ -360,4 +378,6 @@ def main(argv=None):
 
 
 if __name__ == "__main__":
+    sys.stdout.reconfigure(encoding='utf-8')
+    sys.stderr.reconfigure(encoding='utf-8')
     main()

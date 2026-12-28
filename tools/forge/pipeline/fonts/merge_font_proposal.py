@@ -3,7 +3,6 @@ import copy
 import hashlib
 import json
 import tomlkit
-import os
 from ..paths import PROJECT, CONFIG, path, setting_path, design_files, research, read_config
 from .assets import companions
 from captions import font_runs
@@ -11,9 +10,9 @@ from captions import font_runs
 
 def main():
     proposal = path(research()['directory'])
-    fonts = tomlkit.parse(setting_path('fonts').read_text())
+    fonts = tomlkit.parse(setting_path('fonts').read_text(encoding='utf-8-sig'))
     new = read_config(proposal / 'font-config.proposed.toml')
-    rows = json.loads((proposal / 'event-font-patches.json').read_text())
+    rows = json.loads((proposal / 'event-font-patches.json').read_bytes())
     patches = {p['id']: p for p in rows}
     if len(patches) != len(rows):
         raise ValueError('Duplicate font proposal event IDs')
@@ -37,7 +36,7 @@ def main():
             destination = shared / identity
         copies.append((source, destination / source.name))
         copies.extend((extra, destination / extra.name) for extra in companions(source))
-        fonts[role] = {**config, 'file': os.path.relpath(destination / source.name, PROJECT)}
+        fonts[role] = {**config, 'file': (destination / source.name).relative_to(PROJECT, walk_up=True).as_posix()}
     from ..subtitles.build import load
     current = {event['id']: event for event in load()[0]}
     if patches.keys() - current.keys():
@@ -52,7 +51,7 @@ def main():
     updates = []
     count = 0
     for filename in design_files():
-        data = tomlkit.parse(filename.read_text())
+        data = tomlkit.parse(filename.read_text(encoding='utf-8-sig'))
         events = data['events']
         for event in events:
             if event['id'] not in patches:
@@ -104,7 +103,7 @@ def main():
             if destination.read_bytes() != content:
                 raise ValueError(f'Refusing to overwrite font asset: {destination.name}')
     for filename, data in [(setting_path('fonts'), fonts), *updates]:
-        filename.write_text(tomlkit.dumps(data))
+        filename.write_text(tomlkit.dumps(data), encoding='utf-8', newline='\n')
     print(f'Merged font proposal for {count} events; retained positions, sizes, times and text.')
 
 

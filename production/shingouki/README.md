@@ -50,7 +50,7 @@ uv run --locked python ../../tools/forge/forge.py --config forge.toml compare-st
 
 配置、报告和预览元数据中的文件路径统一相对本工程目录解析；`clips/*/clip.toml` 的 `source_media` 也遵循 rajio 的工程目录基准。Forge 以显式配置文件所在目录定位工程，避免依赖启动命令时的工作目录。
 
-未随仓库分发的本机字体放在仓库顶层 `fonts/local/`（已被 Git 忽略）。按 `design/fonts.toml` 准备 MiSans-Bold.ttf、LXGWWenKai-Regular.ttf、SarasaMonoSC-Bold.ttf、Songti.ttc 和ヒラギノ角ゴシック W6.ttc。从自己的合法字体安装中复制同名文件即可；保留实际字体文件，不使用指向本机绝对路径的软链接。Loupe 按配置的字面检查字形覆盖。配置中只填写 `../../fonts/local/文件名`，不填写用户目录或系统安装位置。
+未随仓库分发的本机字体放在仓库顶层 `fonts/local/`（已被 Git 忽略）。按 `design/fonts.toml` 准备 MiSans-Bold.ttf、LXGWWenKai-Regular.ttf 和 SarasaMonoSC-Bold.ttf。从自己的合法字体安装中复制同名文件即可；保留实际字体文件，不使用指向本机绝对路径的软链接。Loupe 按配置的字面检查字形覆盖。配置中只填写 `../../fonts/local/文件名`，不填写用户目录或系统安装位置。
 
 `soft` 无损复制原始音视频并附加可开关的中文、日文 ASS；默认仅开启中文。播放器需要支持 libass 或 ASS 样式并能找到配置字体。烧录预览不依赖播放端字体。
 

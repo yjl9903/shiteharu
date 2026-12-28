@@ -4,7 +4,7 @@ RESEARCH=research()
 from PIL import Image,ImageDraw,ImageFont
 from fontTools.ttLib import TTFont
 H=path(RESEARCH['directory'])
-paths=sorted({p for pattern in RESEARCH['specimen_font_globs'] for p in PROJECT.glob(pattern) if not any(x in str(p.relative_to(PROJECT)) for x in RESEARCH['specimen_exclude'])})
+paths=sorted({p for pattern in RESEARCH['specimen_font_globs'] for p in PROJECT.glob(pattern) if not any(x in p.relative_to(PROJECT).as_posix() for x in RESEARCH['specimen_exclude'])})
 label=ImageFont.truetype(str(path(RESEARCH['label_font'])),22)
 def glyph(p,t,size=90):
  f=ImageFont.truetype(str(p),size);b=f.getbbox(t,stroke_width=3)

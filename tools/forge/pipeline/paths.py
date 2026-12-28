@@ -1,5 +1,5 @@
 """Explicit project context for the Forge CLI; configuration paths are project-relative."""
-from pathlib import Path
+from pathlib import Path, PureWindowsPath
 import tomllib
 
 REPOSITORY = Path(__file__).resolve().parents[3]
@@ -26,10 +26,13 @@ def configure(filename):
         raise ValueError('duration must be positive')
 
 
+def is_relative(value):
+    return not PureWindowsPath(value).anchor and '\\' not in value
+
+
 def path(value):
-    value = Path(value)
-    if value.is_absolute():
-        raise ValueError(f'Configured paths must be project-relative: {value.name}')
+    if not is_relative(value):
+        raise ValueError(f'Configured paths must be project-relative and use /: {PureWindowsPath(value).name}')
     return (PROJECT / value).resolve()
 
 
@@ -44,7 +47,7 @@ def design_files():
 def source_media():
     if 'media' in CONFIG:
         return setting_path('media')
-    session = tomllib.loads(setting_path('media_session').read_text())
+    session = read_config(setting_path('media_session'))
     return path(session['input']['media'])
 
 
@@ -61,5 +64,4 @@ def read_config(filename):
     filename = Path(filename)
     if filename.suffix != '.toml':
         raise ValueError(f'Configuration must use .toml: {filename.name}')
-    with filename.open('rb') as stream:
-        return tomllib.load(stream)
+    return tomllib.loads(filename.read_text(encoding='utf-8-sig'))

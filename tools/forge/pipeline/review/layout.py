@@ -5,6 +5,7 @@ import json
 from pathlib import Path
 import subprocess
 from PIL import Image
+from ffmpeg_args import ass_filter, media_path
 from ..paths import PROJECT, CONFIG, setting_path
 from ..subtitles.build import load, header, render_event
 from ..subtitles.shadow_render import render_with_shadow
@@ -22,7 +23,7 @@ def main():
     args = parser.parse_args()
     events, fonts = load()
     width,height=CONFIG['canvas']
-    font_cache=setting_path('font_cache').relative_to(PROJECT)
+    font_cache=setting_path('font_cache')
     out = PROJECT / '.cache' / 'layout-audit' / args.label
     out.mkdir(parents=True, exist_ok=True)
     results = []
@@ -32,7 +33,7 @@ def main():
         duration = event['end'] - event['start']
         local = {**event, 'start':0, 'end':duration}
         ass = out / (event['id'] + '.ass')
-        ass.write_text(header(fonts[CONFIG['default_font']]['family']) + render_with_shadow(local, fonts, render_event))
+        ass.write_text(header(fonts[CONFIG['default_font']]['family']) + render_with_shadow(local, fonts, render_event), encoding='utf-8', newline='\n')
         samples = [duration / 2]
         if event.get('effect') == 'distress' and event.get('glitch_windows_ms'):
             samples.extend((begin + end) / 2000 for begin, end in event['glitch_windows_ms'])
@@ -41,11 +42,10 @@ def main():
             samples = [min(0.067, duration / 4), duration / 2, max(0, duration - 0.067)]
         for number, time in enumerate(samples):
             png = out / f'{event["id"]}-{number}.png'
-            vf = (f'setpts=PTS+{time}/TB,ass={ass.relative_to(PROJECT)}:'
-                  f'fontsdir={font_cache}:alpha=1')
+            vf = f'setpts=PTS+{time}/TB,{ass_filter(ass.name, font_cache.relative_to(out, walk_up=True), out)}:alpha=1'
             subprocess.run(['ffmpeg', '-v', 'error', '-y', '-f', 'lavfi', '-i',
                             f'color=c=black@0:s={width}x{height}:r=30,format=rgba',
-                            '-vf', vf, '-frames:v', '1', str(png)], cwd=PROJECT, check=True)
+                            '-vf', vf, '-frames:v', '1', '-update', '1', media_path(png)], cwd=out, check=True)
             with Image.open(png) as image:
                 mask = image.getchannel('A').point(lambda value:255 if value > 32 else 0)
                 bounds = mask.getbbox()
@@ -64,14 +64,14 @@ def main():
                             'ink_bounds':bounds, 'source_ink_intersections':collisions,
                             'face_ink_intersections':face_collisions,'allow_face_overlap':event.get('allow_face_overlap',False),
                             'touches_edge':edge, 'allow_offscreen':event.get('allow_offscreen',False),
-                            'mask':str(png.relative_to(PROJECT))})
+                            'mask':png.relative_to(PROJECT).as_posix()})
     target = PROJECT / 'review' / f'layout-{args.label}.json'
     target.parent.mkdir(exist_ok=True)
     target.write_text(json.dumps({'note':'Candidate flags only; source boxes and visual results require human review.',
-                                 'samples':results},ensure_ascii=False,indent=2)+'\n')
+                                 'samples':results},ensure_ascii=False,indent=2)+'\n', encoding='utf-8', newline='\n')
     flags = [item for item in results if item['source_ink_intersections'] or (item['touches_edge'] and not item['allow_offscreen']) or (item['face_ink_intersections'] and not item['allow_face_overlap'])]
     print(json.dumps({'samples':len(results),'flagged_ids':sorted({item['id'] for item in flags}),
-                      'report':str(target.relative_to(PROJECT))},ensure_ascii=False))
+                      'report':target.relative_to(PROJECT).as_posix()},ensure_ascii=False))
 
 
 if __name__ == '__main__':

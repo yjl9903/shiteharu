@@ -59,7 +59,7 @@ UV_CACHE_DIR=.cache/uv UV_TOOL_DIR=.cache/uv-tools \
 
 ## 构建与审阅
 
-先准备仓库锁定的 Python 环境及共享[本机字体](../../fonts/local-fonts.toml)：本片使用 MiSans Bold／Regular／Light、LXGW WenKai、Songti SC Regular 和日文 W6 TTC；可分发字体直接使用仓库 `fonts/` 中资源。FFmpeg 必须包含 `ass`、`libx264` 与 AAC。macOS 的 Homebrew 普通 `ffmpeg` 若缺少 `ass`，安装 `ffmpeg-full` 并在当前终端执行 `export PATH="$(brew --prefix ffmpeg-full)/bin:$PATH"`。
+先准备仓库锁定的 Python 环境及共享[本机字体](../../fonts/local-fonts.toml)：本片使用 MiSans Bold／Regular／Light 和 LXGW WenKai；可分发字体直接使用仓库 `fonts/` 中资源。FFmpeg 必须包含 `ass`、`libx264` 与 AAC。macOS 的 Homebrew 普通 `ffmpeg` 若缺少 `ass`，安装 `ffmpeg-full` 并在当前终端执行 `export PATH="$(brew --prefix ffmpeg-full)/bin:$PATH"`。
 
 以下从仓库根目录执行；已有工作稿的重建不需要重新转写或云服务凭据：
 

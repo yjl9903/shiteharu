@@ -7,7 +7,7 @@ import re
 import sys
 import tomllib
 from fontTools.ttLib import TTFont, TTCollection
-from ..paths import PROJECT, CONFIG, setting_path
+from ..paths import PROJECT, CONFIG, is_relative, setting_path
 from ..subtitles.build import load
 from captions import font_runs
 
@@ -64,18 +64,18 @@ def main():
         if not refs:
             missing_evidence.append({'id':e['id'],'reason':'no evidence references'})
         for ref in refs:
-            if Path(ref).is_absolute() or not (PROJECT/ref).is_file():
+            if not is_relative(ref) or not (PROJECT/ref).is_file():
                 missing_evidence.append({'id':e['id'],'reference':ref})
     machine_paths=[]
+    bad = re.compile('/'+'Users/|/'+'System/Library/|/'+'Library/Fonts/'
+                     r'|(?<![A-Za-z0-9])[A-Za-z]:[\\/]')
     for path in PROJECT.rglob('*'):
         if not path.is_file() or any(part in {'.venv','.cache','frames','audio'} for part in path.relative_to(PROJECT).parts):
             continue
         if path.suffix not in {'.md','.json','.toml','.py','.sh','.txt','.ass','.srt'}:
             continue
-        # Runtime test expression below is split so the scanner does not flag itself.
-        bad=re.compile('/'+'Users/|/'+'System/Library/|/'+'Library/Fonts/')
-        if bad.search(path.read_text(errors='replace')):
-            machine_paths.append(str(path.relative_to(PROJECT)))
+        if bad.search(path.read_text(encoding='utf-8', errors='replace')):
+            machine_paths.append(path.relative_to(PROJECT).as_posix())
     manifest=[{'role':role,'family':f['family'],'file':f['file'],'face_index':faces[role][1]}
               for role,f in fonts.items()]
     data={'event_count':len(events),'supplemental_count':sum(bool(e.get('supplemental')) for e in events),
@@ -86,7 +86,7 @@ def main():
           'used_font_faces':[{'role':role,'bold':bold,'face_index':face[1]} for (role,bold),face in style_faces.items()],
           'note':'Technical audit only. Full visual review and comparison clips are separately required.'}
     target=PROJECT/args.output;target.parent.mkdir(parents=True,exist_ok=True)
-    target.write_text(json.dumps(data,ensure_ascii=False,indent=2)+'\n')
+    target.write_text(json.dumps(data,ensure_ascii=False,indent=2)+'\n', encoding='utf-8', newline='\n')
     print(json.dumps({k:len(v) if isinstance(v,list) else v for k,v in data.items()},ensure_ascii=False))
     return 1 if missing or machine_paths or unverified or undesigned or missing_evidence else 0
 

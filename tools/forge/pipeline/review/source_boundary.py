@@ -6,6 +6,7 @@ from pathlib import Path
 import re
 import subprocess
 from PIL import Image, ImageDraw
+from ffmpeg_args import frame_sync, image_sequence, media_path
 from .source_frames import ROOT, media
 
 p = argparse.ArgumentParser(description=__doc__)
@@ -23,9 +24,9 @@ vf = 'showinfo'
 if a.crop:
     x,y,w,h=map(int,a.crop.split(',')); vf += f',crop={w}:{h}:{x}:{y}'
 vf += ',scale=480:-1'
-run = subprocess.run(['ffmpeg','-hide_banner','-y','-ss',str(start),'-t',str(end-start),'-copyts','-i',str(media()),
-                      '-vf',vf,'-fps_mode','passthrough',str(out/'%04d.jpg')],
-                     capture_output=True,text=True)
+run = subprocess.run(['ffmpeg','-hide_banner','-y','-ss',str(start),'-t',str(end-start),'-copyts','-i',media_path(media()),
+                      '-vf',vf,*frame_sync('passthrough'),image_sequence(out, '%04d.jpg')],
+                     capture_output=True, encoding='utf-8')
 if run.returncode:
     raise SystemExit(run.stderr)
 pts = [float(v) for v in re.findall(r'pts_time:([0-9.]+)',run.stderr)]
@@ -41,9 +42,9 @@ for offset in range(0,len(files),24):
         n=offset+i; x=i%4*w;y=i//4*(h+26)
         with Image.open(path) as im: sheet.paste(im,(x,y+26))
         draw.text((x+4,y+4),f'{pts[n]:.6f}s',fill='white',font_size=17)
-        entries.append({'pts':pts[n],'file':str(path.relative_to(ROOT))})
+        entries.append({'pts':pts[n],'file':path.relative_to(ROOT).as_posix()})
     target=out/f'sheet-{offset//24:03}.jpg';sheet.save(target,quality=92)
     print(target.relative_to(ROOT))
-(out/'index.json').write_text(json.dumps(entries,indent=2)+'\n')
+(out/'index.json').write_text(json.dumps(entries,indent=2)+'\n', encoding='utf-8', newline='\n')
 (out/'capture.json').write_text(json.dumps({'time':a.time,'radius':a.radius,'crop':a.crop,'label':a.label,
-    'note':'Each frame has decoded source PTS. Caption boundaries require manual inspection.'},indent=2)+'\n')
+    'note':'Each frame has decoded source PTS. Caption boundaries require manual inspection.'},indent=2)+'\n', encoding='utf-8', newline='\n')

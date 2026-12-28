@@ -4,7 +4,6 @@ from io import StringIO
 import errno
 import hashlib
 import json
-import os
 from pathlib import Path
 import tempfile
 from ..paths import PROJECT, CONFIG, source_media, setting_path, read_config
@@ -36,7 +35,7 @@ def describe(*, for_stills=False):
     stat = source.stat()
     revision = checksum(json.dumps([text, font_keys, stat.st_size, stat.st_mtime_ns],
                                    sort_keys=True).encode())
-    plan = dict(revision=revision, fonts=font_keys, source=os.path.relpath(source, PROJECT))
+    plan = dict(revision=revision, fonts=font_keys, source=source.relative_to(PROJECT, walk_up=True).as_posix())
     if for_stills:
         plan.update(header=checksum(preamble.encode()), events=rows)
     return plan, text
@@ -48,7 +47,7 @@ def prepare(plan, text):
     output.mkdir(parents=True, exist_ok=True)
     ass = output / (plan['revision'] + '.ass')
     if not ass.exists():
-        with tempfile.NamedTemporaryFile(mode='w', encoding='utf-8', dir=output, delete=False) as stream:
+        with tempfile.NamedTemporaryFile(mode='w', encoding='utf-8', newline='\n', dir=output, delete=False) as stream:
             temporary = Path(stream.name)
             stream.write(text)
         try:

@@ -6,7 +6,7 @@ from pathlib import Path
 import subprocess
 from fontTools.ttLib import TTCollection, TTFont, TTLibError
 
-from ..paths import PROJECT, REPOSITORY, CONFIG, read_config
+from ..paths import PROJECT, REPOSITORY, CONFIG, is_relative, read_config
 from captions import render_asset_paths
 
 
@@ -19,7 +19,7 @@ def main():
 
     def require(value):
         relative = Path(value)
-        if relative.is_absolute():
+        if not is_relative(value):
             errors.append(f'{relative.name}: expected project-relative path')
             return None
         file = PROJECT / relative
@@ -41,14 +41,14 @@ def main():
         require(CONFIG['clips'])
     overlays = []
     for pattern in CONFIG['overlays']:
-        if Path(pattern).is_absolute():
+        if not is_relative(pattern):
             errors.append('overlays: expected project-relative pattern')
             continue
         matches = sorted(PROJECT.glob(pattern))
         if not matches:
             errors.append(f'{pattern}: no design inputs')
         for file in matches:
-            if require(str(file.relative_to(PROJECT))):
+            if require(file.relative_to(PROJECT).as_posix()):
                 overlays.extend(read_config(file)['events'])
     if timeline and defaults:
         data = read_config(timeline) if timeline.suffix == '.toml' else json.loads(timeline.read_bytes())
@@ -121,7 +121,7 @@ def main():
         ]:
             try:
                 result = subprocess.run([executable, '-hide_banner', option],
-                                        capture_output=True, text=True, timeout=20, check=True)
+                                        capture_output=True, encoding='utf-8', timeout=20, check=True)
                 names = {fields[1] for line in result.stdout.splitlines() if len(fields := line.split()) >= 2}
                 for capability in capabilities:
                     if capability not in names:

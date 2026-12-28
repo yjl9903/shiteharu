@@ -9,8 +9,9 @@ file = "../../fonts/local/MiSans-Regular.ttf"
 bold = false
 
 [ja]
-family = "Hiragino Sans"
-file = "../../fonts/local/ヒラギノ角ゴシック W6.ttc"
+family = "Source Han Sans"
+file = "../../fonts/gothic/SourceHanSans-Bold.otf"
+weight = 700
 bold = true
 
 [round]

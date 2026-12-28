@@ -41,17 +41,3 @@ version = "Version 1.0.27; ttfautohint (v1.8.4)"
 postscript_names = ["Sarasa-Mono-SC-Bold"]
 source = "https://github.com/be5invis/Sarasa-Gothic/releases/tag/v1.0.27"
 prepare = "从 v1.0.27 的 SarasaMonoSC-TTF-1.0.27.7z 提取 Bold；保留 OFL；如上游文件名大小写不同，在目标目录使用本清单文件名。"
-
-[[fonts]]
-file = "Songti.ttc"
-version = "17.0d2e3"
-postscript_names = ["STSongti-SC-Black", "STSongti-SC-Bold", "STSongti-TC-Bold", "STSongti-SC-Light", "STSong", "STSongti-TC-Light", "STSongti-SC-Regular", "STSongti-TC-Regular"]
-source = ""
-prepare = "从自己合法持有、许可允许使用的字体安装中复制完整 TTC；不分发。本清单记录文件内版本，不保证其他系统版本提供相同文件。"
-
-[[fonts]]
-file = "ヒラギノ角ゴシック W6.ttc"
-version = "20.0d1e1"
-postscript_names = ["HiraginoSans-W6", ".HiraKakuInterface-W6", "HiraKakuProN-W6", "HiraKakuPro-W6"]
-source = ""
-prepare = "从自己合法持有、许可允许使用的字体安装中复制完整 TTC；不分发。本清单记录文件内版本，不保证其他系统版本提供相同文件。"

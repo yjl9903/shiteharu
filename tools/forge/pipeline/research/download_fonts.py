@@ -10,7 +10,7 @@ def fetch(url,path):
     return path
 jobs=list(RESEARCH['downloads'])
 for release in RESEARCH['releases']:
-    rel=json.loads((H/(release['name']+'-release.json')).read_text())
+    rel=json.loads((H/(release['name']+'-release.json')).read_text(encoding='utf-8'))
     for asset in rel['assets']:
         if release['assets'] and asset['name'] not in release['assets']:continue
         jobs.append((release['name'],asset['browser_download_url'],asset['name']))
@@ -24,7 +24,7 @@ def run(job):
                     dest=(p.parent/member.filename).resolve()
                     if dest.is_relative_to(p.parent.resolve()):z.extract(member,p.parent)
         print('OK',group,name,p.stat().st_size,flush=True)
-        return {'group':group,'url':url,'file':str(p.relative_to(PROJECT))}
+        return {'group':group,'url':url,'file':p.relative_to(PROJECT).as_posix()}
     except Exception as e:print('FAILED',name,str(e),flush=True);return {'url':url,'error':type(e).__name__}
 with concurrent.futures.ThreadPoolExecutor(max_workers=5) as ex:results=list(ex.map(run,jobs))
-(H/'downloads.json').write_text(json.dumps(results,ensure_ascii=False,indent=2))
+(H/'downloads.json').write_text(json.dumps(results,ensure_ascii=False,indent=2), encoding='utf-8', newline='\n')

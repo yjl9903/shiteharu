@@ -1,5 +1,6 @@
 """Content-addressed preview assets and fresh libass stills; never encode a full film."""
 from concurrent.futures import ThreadPoolExecutor
+from contextlib import ExitStack
 import hashlib
 import json
 import math
@@ -8,6 +9,7 @@ import subprocess
 import sys
 from PIL import Image
 from project import REPOSITORY
+from ffmpeg_args import ass_filter
 
 
 def key(value):
@@ -31,14 +33,14 @@ def cached_media(output, source, metadata, side, previous, convert):
     folder = output / 'snapshots/assets/media' / key([side, metadata['source'], identity])
     record = folder / 'media.json'
     if record.is_file():
-        result = json.loads(record.read_text())
+        result = json.loads(record.read_bytes())
         if (output / result['url']).is_file():
             return result
     folder.mkdir(parents=True, exist_ok=True)
     name, measured = convert(source, metadata, folder, side)
     result = {**metadata, **measured, 'input_key': identity,
-              'url': str((folder / name).relative_to(output))}
-    record.write_text(json.dumps(result) + '\n')
+              'url': (folder / name).relative_to(output).as_posix()}
+    record.write_text(json.dumps(result) + '\n', encoding='utf-8', newline='\n')
     return result
 
 
@@ -46,7 +48,7 @@ def prepare_plan(project, timeline):
     config = project.config['stills']['forge']
     result = subprocess.run([sys.executable, str(REPOSITORY / 'tools/forge/forge.py'),
                              '--config', str(project.resolve(config)), 'preview-plan'],
-                            capture_output=True, text=True)
+                            capture_output=True, encoding='utf-8')
     if result.returncode:
         print(result.stderr, file=sys.stderr)
         raise ValueError('Forge 快速预览准备失败，请检查字幕设计和字体')
@@ -62,15 +64,11 @@ def prepare_plan(project, timeline):
 
 def video_state(source, plan):
     receipt = source.with_name(source.name + '.render.json')
-    exported = json.loads(receipt.read_text()) if receipt.is_file() else {}
+    exported = json.loads(receipt.read_bytes()) if receipt.is_file() else {}
     stat = source.stat()
     clean = (exported.get('revision') == plan['revision'] and exported.get('size') == stat.st_size
              and exported.get('mtime_ns') == stat.st_mtime_ns)
     return dict(dirty=not clean, revision=exported.get('revision'), current_revision=plan['revision'])
-
-
-def filter_path(path):
-    return str(path).replace('\\', '\\\\').replace("'", "'\\''").replace(':', '\\:')
 
 
 def render_frames(project, inputs, output, plan, previous, width, run):
@@ -98,7 +96,7 @@ def render_frames(project, inputs, output, plan, previous, width, run):
         for side in ('original', 'rendered'):
             identity = key(base + ([plan['header'], plan['fonts'], active] if side == 'rendered' else []))
             target = folder / (identity + '.jpg')
-            row[side] = str(target.relative_to(output))
+            row[side] = target.relative_to(output).as_posix()
             if target.is_file():
                 continue
             old = previous_rows.get(frame, {}).get(side)
@@ -114,18 +112,20 @@ def render_frames(project, inputs, output, plan, previous, width, run):
         side, time, target = job
         filters = f'setpts=PTS+{time}/TB'
         if side == 'rendered':
-            filters += f",ass='{filter_path(plan['ass'])}':fontsdir='{filter_path(plan['fontsdir'])}'"
+            filters += ',' + subtitle
         filters += f',scale={width}:{height},setsar=1'
         temporary = target.with_name(target.stem + '.tmp.jpg')
         try:
             run(['-threads', '2', '-ss', str(time), '-i', source, '-frames:v', '1',
-                 '-vf', filters, '-q:v', '3', '-threads', '1', temporary], cwd=project.root)
+                 '-vf', filters, '-q:v', '3', '-threads', '1', '-update', '1', temporary], cwd=project.root)
             if not temporary.is_file():
                 raise ValueError('快速预览未生成画面')
             temporary.replace(target)
         finally:
             temporary.unlink(missing_ok=True)
 
-    with ThreadPoolExecutor(max_workers=3) as pool:
+    with ExitStack() as staging, ThreadPoolExecutor(max_workers=3) as pool:
+        if any(side == 'rendered' for side, _, _ in jobs.values()):
+            subtitle = ass_filter(plan['ass'], plan['fontsdir'], project.root, staging.callback)
         list(pool.map(render, jobs.values()))
     return rows, len(jobs)

@@ -438,7 +438,7 @@ source_style = "黑底人生句为竖长横窄的明朝细体，白色字面外�
 source_boxes = [[60,885,1860,1040]]
 timing_status = "frame-confirmed"
 evidence = ["frames/source/transcript-b/boundaries/sheet-008.jpg", "frames/design/c/source/000244.628.jpg", "frames/review/revisions/s109-edge/candidates.jpg"]
-limitations = "Songti SC Regular为类别近似，源字体更尖细狭长；中文保持既有比例和靠顶居中位置避开眼口。原黑底掩住了部分黑边，描边和柔影根据人物背景上的轮廓近似，非原工程参数复原。"
+limitations = "Source Han Serif SC Regular为类别近似，源字体更尖细狭长；中文保持既有比例和靠顶居中位置避开眼口。原黑底掩住了部分黑边，描边和柔影根据人物背景上的轮廓近似，非原工程参数复原。"
 
 [events.soft_shadow]
 x = 0

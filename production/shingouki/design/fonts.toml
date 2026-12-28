@@ -4,8 +4,9 @@ file = "../../fonts/local/MiSans-Bold.ttf"
 bold = true
 
 [serif]
-family = "Songti SC"
-file = "../../fonts/local/Songti.ttc"
+family = "Source Han Serif SC"
+file = "../../fonts/mincho/SourceHanSerifSC-Bold.otf"
+weight = 700
 bold = true
 
 [hand]
@@ -24,8 +25,9 @@ file = "../../fonts/local/SarasaMonoSC-Bold.ttf"
 bold = true
 
 [ja]
-family = "Hiragino Sans"
-file = "../../fonts/local/ヒラギノ角ゴシック W6.ttc"
+family = "Source Han Sans"
+file = "../../fonts/gothic/SourceHanSans-Bold.otf"
+weight = 700
 bold = true
 
 [round]

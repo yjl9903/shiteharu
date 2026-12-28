@@ -42,6 +42,7 @@ uv run --locked python tools/forge/forge.py --config production/shingouki/forge.
 | --- | --- |
 | `check-inputs [--no-media]` | 只读检查时间轴、设计、正式/本机字体、派生源资产、原片 SHA-256 以及 FFmpeg 的 ass/libx264/AAC 能力；本机字体按版本和 PostScript 字面名核对，清单见 `fonts/local-fonts.toml`。`--no-media` 跳过原片与工具检查，不检查历史证据及其他候选。准备方法见 [迁移与恢复指南](../../docs/migration.md)。 |
 | `build [--output DIR]` | 生成主轨、审阅轨 ASS 与两份 SRT。输出目录可覆盖，用于回归比较。 |
+| `prepare-trial` | 将旧片的字幕与设计复制到独立缓存目录，用重下的片源和工程字体生成 Forge 与 Loupe 配置。见[迁移试排](../../docs/migration.md#在独立副本中试排)。 |
 | `fonts-prepare` | 校验并复制配置字体到缓存，移除缓存中不再配置的字体。 |
 | `render [preview\|full\|soft]` | 构建字幕、准备字体、渲染所选视频；成功并通过时长校验后才替换目标。烧录视频同时生成 `.render.json` 字幕签名，供 Loupe 判断完整视频是否 dirty。 |
 | `compare-clips [FILTER]`、`compare-stills` | 按工程选定片段生成原片／译文对照视频和截图。截图默认取片段中点，片段可用 `still_at` 指定原片时间（秒）。 |
@@ -79,7 +80,7 @@ uv run --locked python tools/forge/forge.py --config production/shingouki/forge.
 
 ## 实现与验证
 
-`forge.py` 解析参数；`pipeline/paths.py` 载入显式工程上下文；`subtitles/`、`fonts/`、`delivery/`、`research/` 分别负责对应流程。完整渲染和快速预览共用 `subtitles/render_plan.py`，把 ASS 与字体固定到工程缓存，避免编辑或预览刷新改变正在渲染的输入；失败编码清理临时文件，保留已有视频和签名。文字分段与字体角色解析和 Loupe 共用 `tools/captions/`，复制工具时须一并保留。内部模块由 CLI 在配置完成后运行，不作为独立脚本或多工程常驻服务接口。
+`forge.py` 解析参数；`pipeline/paths.py` 载入显式工程上下文；`subtitles/`、`fonts/`、`delivery/`、`research/` 分别负责对应流程。完整渲染和快速预览共用 `subtitles/render_plan.py`，把 ASS 与字体固定到工程缓存，避免编辑或预览刷新改变正在渲染的输入；失败编码清理临时文件，保留已有视频和签名。复制工具时一并保留与 Loupe 共用的 `tools/captions/` 和 `tools/ffmpeg_args.py`。内部模块由 CLI 在配置完成后运行，不作为独立脚本或多工程常驻服务接口。
 
 ```sh
 uv run --locked python -m unittest discover -s tools/forge/tests -v

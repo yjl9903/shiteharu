@@ -49,7 +49,9 @@ bold = false
 | 胖圆口播、较轻的圆体旁注 | 资源圆体 Heavy／Bold。两者的家族名和 `bold` 设置不同。 | [幸福药的 round、round_bold](../production/shiawase/design/fonts.toml) |
 | 明朝大标题、清秀的装饰字 | 思源宋体 Heavy 的竖画更厚，风雅宋更修长。原字有剥落时试源界明朝。 | [赏枫的 mincho、display、fracture](../production/momijigari/design/fonts.toml) |
 | 气泡细字、记号笔、毛笔、俏皮短句 | 依次试悠哉体、龙珠体、马善政楷书、站酷快乐体。注意起收笔和重心。 | [初配信的 casual、marker、brush](../production/hatsuhaishin/design/fonts.toml) · [幸福药的 playful](../production/shiawase/design/fonts.toml) |
-| 推文、界面、批注、等宽文字和日文审阅轨 | 按需准备[本机字面](local-fonts.toml)。推文正文先看 MiSans Regular，区分 Normal、Light 和 Bold。 | [失踪主播的 MiSans 与宋体](../production/shissou/design/fonts.toml) · [银泽的 hand、mono、ja](../production/ginzawa/design/fonts.toml) |
+| 日文审阅轨、日文专名 | 日文思源黑体 Bold，使用日文字形。 | [赏枫的 ja](../production/momijigari/design/fonts.toml) |
+| 宋体注释、提示框正文 | 简体思源宋体 Regular，需加重时用 Bold。 | [工厂夜景的 serif_regular 和 serif_bold](../production/koujouyakei/design/fonts.toml) |
+| 推文、界面、批注和等宽文字 | 按需准备[本机字面](local-fonts.toml)。推文正文先看 MiSans Regular，区分 Normal、Light 和 Bold。 | [失踪主播的 MiSans 与宋体](../production/shissou/design/fonts.toml) · [银泽的 hand、mono、ja](../production/ginzawa/design/fonts.toml) |
 
 ## 新片缺字怎么办
 

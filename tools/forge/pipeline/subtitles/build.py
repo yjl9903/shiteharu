@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """Deterministic ASS/SRT export from manually reviewed text + editable design TOML."""
-import argparse, html, json, math, re, subprocess, tomllib
+import argparse, html, json, math, re, subprocess
 from ..paths import PROJECT, CONFIG, setting_path, design_files, read_config, path
 from pathlib import Path
 from captions import font_runs
@@ -261,7 +261,7 @@ def render_event(e,fonts):
 
 def load():
     src=setting_path('timeline')
-    data=tomllib.loads(src.read_text()) if src.suffix == '.toml' else json.loads(src.read_text()); rows=data[CONFIG['collection']] if CONFIG.get('collection') else data
+    data=read_config(src) if src.suffix == '.toml' else json.loads(src.read_bytes()); rows=data[CONFIG['collection']] if CONFIG.get('collection') else data
     rows=[{**r,'ja':r[CONFIG['source_text']],'zh':r[CONFIG['text']]} for r in rows]
     if not rows:raise SystemExit('No reviewed translation segments')
     fonts=read_config(setting_path('fonts')); defaults=read_config(setting_path('defaults'))['default']
@@ -299,7 +299,7 @@ def load():
 def main(output=None):
     from .shadow_render import render_with_shadow
     events,fonts=load(); out=ROOT/(output or CONFIG['output']);out.mkdir(exist_ok=True,parents=True)
-    (out/CONFIG['performance_ass']).write_text(header(fonts[CONFIG['default_font']]['family'])+''.join(render_with_shadow(e,fonts,render_event) for e in events))
+    (out/CONFIG['performance_ass']).write_text(header(fonts[CONFIG['default_font']]['family'])+''.join(render_with_shadow(e,fonts,render_event) for e in events), encoding='utf-8', newline='\n')
     ja=[]; review_slots=[]; review=CONFIG['review']; fs=review['fontsize']
     for e in events:
         # Japanese review is independently toggleable, and never burned into Chinese preview.
@@ -314,10 +314,10 @@ def main(output=None):
             if y<bottom:y=bottom
         review_slots.append((e['end'],y,y+height))
         ja.append(line(e,esc(e['ja']),fr'\an8\pos({review['x']},{y})\fs{fs}\fscx{sx:.2f}\bord{review['outline']}\shad{review['shadow']}'))
-    (out/CONFIG['review_ass']).write_text(header(fonts[CONFIG['review']['font']]['family'])+''.join(ja))
+    (out/CONFIG['review_ass']).write_text(header(fonts[CONFIG['review']['font']]['family'])+''.join(ja), encoding='utf-8', newline='\n')
     for lang,filename in [('ja',CONFIG['source_srt']),('zh',CONFIG['text_srt'])]:
         selected=[e for e in events if lang=='ja' or not e.get('source_only')]
-        (out/filename).write_text('\n'.join(f'{i}\n{srt_time(e["start"])} --> {srt_time(e["end"])}\n{e[lang]}\n' for i,e in enumerate(selected,1)))
+        (out/filename).write_text('\n'.join(f'{i}\n{srt_time(e["start"])} --> {srt_time(e["end"])}\n{e[lang]}\n' for i,e in enumerate(selected,1)), encoding='utf-8', newline='\n')
     print(f'Built {len(events)} events; {sum(bool(e.get("supplemental")) for e in events)} supplemental; '+str(out))
 if __name__=='__main__':
     parser=argparse.ArgumentParser(description=__doc__)

@@ -5,7 +5,7 @@ RESEARCH=research()
 from PIL import Image,ImageDraw,ImageFont
 from fontTools.ttLib import TTFont
 H=path(RESEARCH['directory'])
-samples=json.loads((H/'source-events.json').read_text())
+samples=json.loads((H/'source-events.json').read_bytes())
 label=ImageFont.truetype(str(path(RESEARCH['label_font'])),22)
 for page in range((len(samples)+7)//8):
  im=Image.new('RGB',(1600,1440),'#171b22');d=ImageDraw.Draw(im)
@@ -27,6 +27,6 @@ im.save(H/'identification.jpg')
 inventory=[]
 for p in (H/'candidates').rglob('*'):
  if p.suffix.lower() not in ['.ttf','.otf']:continue
- f=TTFont(p);inventory.append({'file':str(p.relative_to(PROJECT)),'family':f['name'].getDebugName(1),'style':f['name'].getDebugName(2),'characters':len(f.getBestCmap())})
-(H/'candidate-inventory.json').write_text(json.dumps(inventory,ensure_ascii=False,indent=2))
+ f=TTFont(p);inventory.append({'file':p.relative_to(PROJECT).as_posix(),'family':f['name'].getDebugName(1),'style':f['name'].getDebugName(2),'characters':len(f.getBestCmap())})
+(H/'candidate-inventory.json').write_text(json.dumps(inventory,ensure_ascii=False,indent=2), encoding='utf-8', newline='\n')
 print('Proof sheets:',len(samples),'proofs;',len(inventory),'candidate font files.')

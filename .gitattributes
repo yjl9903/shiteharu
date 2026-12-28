@@ -1,0 +1,6 @@
+.githooks/* text eol=lf
+*.py text eol=lf
+*.toml text eol=lf
+*.json text eol=lf
+*.ass text eol=lf
+*.srt text eol=lf

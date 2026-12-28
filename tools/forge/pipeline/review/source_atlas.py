@@ -4,8 +4,9 @@ import json
 import math
 import re
 import subprocess
-import tomllib
 from PIL import Image, ImageChops, ImageDraw
+from ffmpeg_args import frame_sync, image_sequence, media_path
+from ..paths import path, read_config
 from .source_frames import ROOT, media
 
 
@@ -14,7 +15,7 @@ def main():
     parser.add_argument('--plan', required=True, help='TOML capture recipe relative to project')
     parser.add_argument('--label', required=True)
     args = parser.parse_args()
-    plan = tomllib.loads((ROOT / args.plan).read_text())
+    plan = read_config(path(args.plan))
     width = int(plan.get('width', 480))
     stride = int(plan.get('stride', 1))
     columns = int(plan.get('columns', 4))
@@ -44,14 +45,14 @@ def main():
             vf += f',crop={w}:{h}:{x}:{y}'
         vf += f',scale={width}:-1'
         run = subprocess.run(['ffmpeg','-hide_banner','-y','-ss',str(window['start']),
-            '-t',str(window['end']-window['start']),'-copyts','-i',str(media()),
-            '-vf',vf,'-fps_mode','passthrough',str(folder/'%04d.jpg')],
-            capture_output=True,text=True,check=True)
+            '-t',str(window['end']-window['start']),'-copyts','-i',media_path(media()),
+            '-vf',vf,*frame_sync('passthrough'),image_sequence(folder, '%04d.jpg')],
+            capture_output=True, encoding='utf-8',check=True)
         pts = [float(v) for v in re.findall(r'pts_time:([0-9.]+)', run.stderr)]
         files = sorted(folder.glob('[0-9][0-9][0-9][0-9].jpg'))
         if not files or len(files) != len(pts):
             raise ValueError('Decoded images and PTS are empty or inconsistent')
-        frames = [{'pts': t, 'file': str(f.relative_to(ROOT))} for t, f in zip(pts, files)]
+        frames = [{'pts': t, 'file': f.relative_to(ROOT).as_posix()} for t, f in zip(pts, files)]
         entry = {'window': window, 'frames': frames}
         selected = list(range(len(files)))
         if threshold is not None:
@@ -87,7 +88,7 @@ def main():
         sheet.save(target,quality=95)
         print(target.relative_to(ROOT),flush=True)
     (out/'index.json').write_text(json.dumps({'capture':plan,'windows':entries,
-        'note':'Decoded PTS evidence only; all caption decisions require human inspection.'},indent=2)+'\n')
+        'note':'Decoded PTS evidence only; all caption decisions require human inspection.'},indent=2)+'\n', encoding='utf-8', newline='\n')
 
 
 if __name__ == '__main__':

@@ -13,7 +13,7 @@ def run(j):
    with tarfile.open(p) as t:t.extractall(p.parent,filter='data')
   if p.suffix=='.zip':
    with zipfile.ZipFile(p) as z:z.extractall(p.parent)
-  print(n,p.stat().st_size,flush=True);return {'file':str(p.relative_to(PROJECT)),'url':u}
+  print(n,p.stat().st_size,flush=True);return {'file':p.relative_to(PROJECT).as_posix(),'url':u}
  except Exception as e: print(n,e,flush=True);return {'url':u,'error':type(e).__name__}
 with concurrent.futures.ThreadPoolExecutor(max_workers=5) as ex:r=list(ex.map(run,jobs))
-(H/'downloads-extra.json').write_text(json.dumps(r,indent=2))
+(H/'downloads-extra.json').write_text(json.dumps(r,indent=2), encoding='utf-8', newline='\n')

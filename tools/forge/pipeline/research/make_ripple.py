@@ -125,7 +125,7 @@ def main():
     record = dict(family=family, source_family=source_family, license='OFL.txt',
                   events=list(phrases), coverage=coverage,
                   adaptation='按字符固定波形相位，分段弯曲笔画轮廓。')
-    (output / (family + '.json')).write_text(json.dumps(record, ensure_ascii=False, indent=2) + '\n')
+    (output / (family + '.json')).write_text(json.dumps(record, ensure_ascii=False, indent=2) + '\n', encoding='utf-8', newline='\n')
     print(f'Built {family} with {len(letters)} characters from {len(phrases)} captions.')
 
 

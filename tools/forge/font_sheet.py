@@ -1,5 +1,6 @@
 """在选定工程前，用共享字体试排一句字幕。"""
 import argparse
+import sys
 from pathlib import Path
 import tomllib
 
@@ -72,7 +73,7 @@ def main():
     text = parser.parse_args().text
     if text is not None and (not text.strip() or text.splitlines() != [text]):
         parser.error('请提供一行非空字幕')
-    spec = tomllib.loads((FONTS / 'specimens.toml').read_text())
+    spec = tomllib.loads((FONTS / 'specimens.toml').read_text(encoding='utf-8-sig'))
     pages = {'base': spec['base'], 'derived': spec['derived']}
     if text:
         pages = {'preview': spec['base'] | spec['derived']}
@@ -86,4 +87,6 @@ def main():
 
 
 if __name__ == '__main__':
+    sys.stdout.reconfigure(encoding='utf-8')
+    sys.stderr.reconfigure(encoding='utf-8')
     main()
