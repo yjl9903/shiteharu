@@ -108,7 +108,7 @@ select option{background:#fff;color:#202b36;font-size:13px;font-weight:400}
 #event{flex:1;width:100%;min-width:0}
 .caption-action{display:flex;align-items:center;justify-content:center;gap:6px;flex-shrink:0;font-size:12px;border-color:transparent;background:#fff;padding:8px 10px;border-radius:5px}
 .caption-action svg{width:16px;height:16px}
-.loop-button[aria-pressed=true]{background:#eaf3ed;border-color:#aac8b4;color:var(--accent)}
+.loop-button[aria-pressed=true],#predecode[aria-pressed=true]{background:#eaf3ed;border-color:#aac8b4;color:var(--accent)}
 .current-caption{min-height:130px;margin-top:12px;padding:0}
 .caption-meta{display:flex;flex-wrap:wrap;align-items:baseline;gap:12px;margin-bottom:14px;font-size:11px;color:var(--muted);font-variant-numeric:tabular-nums}
 .caption-meta strong{font-size:13px;color:#202b36;font-weight:600}

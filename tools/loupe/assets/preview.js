@@ -1,7 +1,7 @@
 'use strict';
 const $ = id => document.getElementById(id);
 const node = (tag, text, cls) => {const e=document.createElement(tag);if(text!==undefined)e.textContent=text;if(cls)e.className=cls;return e;};
-const original=$('original'), rendered=$('rendered');
+let original=$('original'), rendered=$('rendered');
 let snapshot, selected='', busy=false, loading=false, mediaReady=false, refreshPending=false;
 let looping=false, sentencePlayback=false, followPlayback=true;
 // Playback intent survives a temporary pause for decoding or buffering.
@@ -93,9 +93,97 @@ async function json(url){const r=await fetch(url,{cache:'no-store'});if(!r.ok)th
 function playerStatus(message='',pending=false){$('playerStatus').textContent=message;$('playerStatus').hidden=!message;$('playerStatus').classList.toggle('loading-status',pending);}
 const videos=()=>snapshot.media.rendered?[original,rendered]:[original];
 const position=()=>scrubbing?+$('seek').value:pendingStep??original.currentTime;
+// Keep one muted pair five seconds behind and one ahead. No transcoding or file cache.
+const skipSeconds=5;
+const neighbors=[[],[]];
+let nextWarmup=0;
+function releaseNeighbors(){
+  for(const pair of neighbors){
+    for(const video of pair){
+      video.pause();video.removeAttribute('src');video.load();video.remove();
+    }
+    pair.length=0;
+  }
+}
+function disablePredecode(){
+  $('predecode').setAttribute('aria-pressed','false');
+  releaseNeighbors();
+  playerStatus('预解码不可用，已关闭。仍可使用方向键跳转。');
+}
+$('predecode').onclick=()=>{
+  const enabled=$('predecode').getAttribute('aria-pressed')!=='true';
+  $('predecode').setAttribute('aria-pressed',String(enabled));
+  if(!enabled)releaseNeighbors();
+};
+document.addEventListener('visibilitychange',()=>{if(document.hidden)releaseNeighbors();});
+function warmNeighbors(now){
+  if(now<nextWarmup||document.hidden||scrubbing||looping||sentencePlayback||stepTimer||now-lastStepAt<250||
+     $('predecode').getAttribute('aria-pressed')!=='true')return;
+  nextWarmup=now+50;
+  if(videos().some(v=>v.seeking||v.readyState<HTMLMediaElement.HAVE_FUTURE_DATA))return;
+  neighbors.forEach((pair,i)=>{
+    const target=original.currentTime+(i?skipSeconds:-skipSeconds);
+    if(target<0||target>=duration()){
+      for(const v of pair)if(!v.paused)v.pause();
+      return;
+    }
+    if(!pair.length){
+      for(const source of videos()){
+        const v=source.cloneNode(false);
+        v.removeAttribute('id');v.hidden=v.muted=true;
+        source.after(v);pair.push(v);
+      }
+    }
+    for(const v of pair){
+      if(!v.readyState||v.seeking||target>=v.duration)continue;
+      const drift=target-v.currentTime,rate=original.playbackRate;
+      if(original.paused){
+        if(!v.paused)v.pause();
+        if(Math.abs(drift)>.00001)v.currentTime=target;
+      }else if(Math.abs(drift)>Math.max(1,rate)||v.ended){
+        v.currentTime=target;
+      }else{
+        // Recover the time spent seeking without restarting the decoder at high speeds.
+        const adjusted=rate+Math.max(-rate*.5,Math.min(rate*.8,drift*6));
+        if(Math.abs(v.playbackRate-adjusted)>.01)v.playbackRate=adjusted;
+        if(v.paused)v.play().catch(error=>{
+          if(error.name!=='AbortError'&&v.isConnected&&v.hidden)disablePredecode();
+        });
+      }
+    }
+  });
+}
+function skip(step){
+  const target=position()+step*skipSeconds;
+  const index=step>0?1:0,pair=neighbors[index];
+  const tolerance=playing ? 0.012 : 0.00001;
+  if(!pair.length||scrubbing||stepTimer||repeatingArrow||target<=0||target>=duration()||
+     pair.some(v=>v.seeking||v.ended||v.paused===playing||v.readyState<HTMLMediaElement.HAVE_FUTURE_DATA||
+       Math.abs(v.currentTime-target)>tolerance)){
+    seek(target,{step:true});return;
+  }
+  // Promote both sides together. The old pair can immediately serve the reverse jump.
+  ++playAttempt;
+  clearTimeout(stepExpiry);stepAnchor=undefined;followTimeline();
+  const current=videos();
+  current.forEach((v,i)=>{
+    const next=pair[i];
+    next.id=v.id;v.removeAttribute('id');
+    v.hidden=v.muted=true;
+    next.hidden=false;next.muted=i!==0;
+    next.playbackRate=original.playbackRate;
+  });
+  original=pair[0];
+  if(pair[1])rendered=pair[1];
+  neighbors[index]=neighbors[1-index];
+  neighbors[1-index]=current;
+  lastStepAt=performance.now();
+  updateTime();updateStepButtons();
+}
 function hold(){
   ++playAttempt;
   original.pause();rendered.pause();
+  for(const pair of neighbors)for(const v of pair)v.pause();
   rendered.playbackRate=original.playbackRate;
 }
 function pause(){
@@ -444,7 +532,7 @@ function loadVideo(video,url){return new Promise((resolve,reject)=>{
 async function apply(next){
   const reload=!snapshot||!mediaReady||['original','rendered'].some(side=>snapshot.media[side]?.url!==next.media[side]?.url);
   const t=position(),resume=playing;
-  if(reload){cancelSteps();scrubbing=pendingScrub=false;pause();loading=true;playerAvailable(false);playerStatus('正在载入视频…',true);}
+  if(reload){releaseNeighbors();cancelSteps();scrubbing=pendingScrub=false;pause();loading=true;playerAvailable(false);playerStatus('正在载入视频…',true);}
   try{
     // Reserve each display ratio before assigning sources or waiting for metadata.
     for(const [side,media] of Object.entries(next.media))$(side).style.setProperty('--video-aspect',media.display_ratio);
@@ -596,7 +684,7 @@ document.addEventListener('keydown',e=>{
     control.focus();control.select();
   }else if(control===$('rate')||control===$('seek')){
     const step=e.key===shortcutKeys(control)[0]?-1:1;
-    if(control===$('seek'))seek(position()+step*5,{step:true});
+    if(control===$('seek'))skip(step);
     else{
       control.selectedIndex=Math.max(0,Math.min(control.options.length-1,control.selectedIndex+step));
       control.dispatchEvent(new Event('change'));
@@ -617,19 +705,23 @@ $('refresh').onclick=async()=>{
     refreshPending=false;await sync();
   }catch(error){refreshPending=false;syncState('error','同步失败：'+error.message);}
 };
-for(const video of [original,rendered]){
-  video.addEventListener('ended',()=>{if(video.ended&&pendingStep===undefined)pause();});
-  video.addEventListener('error',()=>{pause();playerStatus('视频加载失败，请检查服务和配置输入。');});
-  video.addEventListener('waiting',()=>{
-    if(playing&&!video.paused&&video.readyState<HTMLMediaElement.HAVE_FUTURE_DATA)hold();
-  });
-  video.addEventListener('canplay',startWhenReady);
-  video.addEventListener('seeked',()=>{
-    if(pendingStep!==undefined&&!videos().some(v=>v.seeking))flushStep();
-    startWhenReady();
-  });
+for(const type of ['ended','error','waiting','canplay','seeked']){
+  $('compare').addEventListener(type,({target:video})=>{
+    if(video.hidden){
+      if(type==='error')disablePredecode();
+      return;
+    }
+    if(type==='ended'){if(video.ended&&pendingStep===undefined)pause();}
+    else if(type==='error'){pause();playerStatus('视频加载失败，请检查服务和配置输入。');}
+    else if(type==='waiting'){
+      if(playing&&!video.paused&&video.readyState<HTMLMediaElement.HAVE_FUTURE_DATA)hold();
+    }else{
+      if(pendingStep!==undefined&&!videos().some(v=>v.seeking))flushStep();
+      startWhenReady();
+    }
+  },true);
 }
-function tick(){
+function tick(now){
   if(mediaReady&&!loading){
     if(scrubbing&&pendingScrub){
       // The slider follows the pointer even while the previous pair is decoding.
@@ -642,6 +734,7 @@ function tick(){
       else if(snapshot.media.rendered)alignPlayback();
       updateTime();
     }
+    warmNeighbors(now);
   }
   requestAnimationFrame(tick);
 }
