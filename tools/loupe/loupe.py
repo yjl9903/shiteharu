@@ -19,6 +19,7 @@ import threading
 from urllib.parse import unquote, urlsplit
 
 from project import Project, probe
+from comments import CodexQueue, LodyQueue, comment_prompt
 from fonts import export_fonts
 from live_stills import cached_media, prepare_plan, render_frames, video_state
 from ffmpeg_args import frame_sync, image_sequence, media_path, video_filter_file
@@ -26,9 +27,14 @@ from ffmpeg_args import frame_sync, image_sequence, media_path, video_filter_fil
 ASSETS = Path(__file__).resolve().parent / "assets"
 
 
-def render_index(snapshot):
+def render_index(snapshot, comments=None):
     """Include measured geometry and the first caption in the initial document."""
     page = (ASSETS / "index.html").read_text(encoding="utf-8")
+    if comments:
+        page = page.replace('id="comment" hidden', f'id="comment" data-token="{comments.token}"')
+        page = page.replace('发送到 Codex 会话', f'发送到 {comments.provider} 会话')
+        page = page.replace('<span id="commentSession"></span>',
+                            f'<span id="commentSession">{escape(comments.session)}</span>')
     payload = json.dumps(snapshot, ensure_ascii=False).replace("<", "\\u003c")
     page = page.replace('<script id="initialSnapshot" type="application/json">null</script>',
                         f'<script id="initialSnapshot" type="application/json">{payload}</script>')
@@ -237,8 +243,9 @@ class Preview:
 
 
 class Handler(SimpleHTTPRequestHandler):
-    def __init__(self, *args, preview, **kwargs):
+    def __init__(self, *args, preview, comments=None, **kwargs):
         self.preview = preview
+        self.comments = comments
         super().__init__(*args, directory=str(preview.output), **kwargs)
 
     def translate_path(self, path):
@@ -261,6 +268,9 @@ class Handler(SimpleHTTPRequestHandler):
         return None
 
     def do_POST(self):
+        if self.path == "/api/comment":
+            self.post_comment()
+            return
         origin = self.headers.get("Origin")
         if self.path not in ("/api/rebuild", "/api/media") or self.headers.get("X-Preview-Rebuild") != "1" or (origin and origin != "http://" + self.headers.get("Host", "")):
             self.send_error(403)
@@ -270,6 +280,37 @@ class Handler(SimpleHTTPRequestHandler):
             self.reply(200, {"revision": data["revision"]})
         except Exception:
             self.reply(500, json.loads((self.preview.output / "status.json").read_bytes()))
+
+    def post_comment(self):
+        if not self.comments:
+            return self.reply(404, {"message": "服务未启用评论"})
+        host = self.headers.get("Host")
+        port = self.server.server_port
+        if (host not in (f"127.0.0.1:{port}", f"localhost:{port}")
+                or self.headers.get("Origin") != f"http://{host}"
+                or self.headers.get("X-Loupe-Comment") != self.comments.token):
+            return self.reply(403, {"message": "评论入口已失效，请刷新页面并核对目标会话"})
+        size = self.headers.get("Content-Length", "")
+        if (self.headers.get_content_type() != "application/json" or not re.fullmatch(r"\d{1,5}", size)
+                or int(size) > 32768):
+            return self.reply(400, {"message": "评论请求格式或长度无效"})
+        try:
+            data = json.loads(self.rfile.read(int(size)))
+            if not isinstance(data, dict):
+                raise ValueError
+        except (ValueError, RecursionError):
+            return self.reply(400, {"message": "评论请求格式无效"})
+        snapshot = json.loads((self.preview.output / "snapshot.json").read_bytes())
+        if data.get("revision") != snapshot["revision"]:
+            return self.reply(409, {"message": "预览已更新，请关闭评论框，核对位置后重新打开。草稿会保留。"})
+        try:
+            prompt = comment_prompt(self.preview.config, snapshot, data)
+            delivery = self.comments.send(prompt)
+        except ValueError as exc:
+            return self.reply(400, {"message": str(exc)})
+        except RuntimeError as exc:
+            return self.reply(502, {"message": str(exc)})
+        self.reply(200, {"delivery": delivery})
 
     def reply(self, code, data):
         raw = json.dumps(data, ensure_ascii=False).encode()
@@ -288,7 +329,7 @@ class Handler(SimpleHTTPRequestHandler):
         path = Path(self.translate_path(self.path))
         manifest = self.preview.output / "snapshot.json"
         if path == ASSETS / "index.html" and manifest.is_file():
-            raw = render_index(json.loads(manifest.read_bytes()))
+            raw = render_index(json.loads(manifest.read_bytes()), self.comments)
             self.send_response(200)
             self.send_header("Content-Type", "text/html; charset=utf-8")
             self.send_header("Content-Length", str(len(raw)))
@@ -339,7 +380,7 @@ class Handler(SimpleHTTPRequestHandler):
                     break
                 outputfile.write(chunk)
                 self.remaining -= len(chunk)
-        except (BrokenPipeError, ConnectionResetError):
+        except (BrokenPipeError, ConnectionResetError, ConnectionAbortedError):
             pass
 
 
@@ -347,6 +388,10 @@ def main(argv=None):
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--config", required=True, type=Path)
     parser.add_argument("--serve", action="store_true")
+    target = parser.add_mutually_exclusive_group()
+    target.add_argument("--codex-session", help="Queue player comments to this Codex session UUID or exact name")
+    target.add_argument("--lody-session", nargs="?", const=os.environ.get("LODY_SESSION_ID", ""),
+                        help="Send comments to a Lody session ID or link (default: LODY_SESSION_ID)")
     parser.add_argument("--watch", action="store_true")
     parser.add_argument("--validate", action="store_true", help="Read and validate inputs without generating output")
     parser.add_argument("--port", type=int, default=8973)
@@ -354,16 +399,23 @@ def main(argv=None):
     args = parser.parse_args(argv)
     if args.interval <= 0:
         parser.error("--interval must be positive")
+    if (args.codex_session is not None or args.lody_session is not None) and (not args.serve or args.validate):
+        parser.error("comment sessions require --serve and cannot be used with --validate")
     try:
         if args.validate:
             data = Project(args.config).inputs()
             print(json.dumps({"events": len(data["timeline"]), "media": data["media"], "revision": data["revision"]}, ensure_ascii=False, indent=2))
             return
+        comments = None
+        if args.lody_session is not None:
+            comments = LodyQueue(args.lody_session)
+        elif args.codex_session is not None:
+            comments = CodexQueue(args.codex_session)
         preview = Preview(args.config)
         preview.sync()
         stop = threading.Event()
         if args.serve:
-            server = ThreadingHTTPServer(("127.0.0.1", args.port), partial(Handler, preview=preview))
+            server = ThreadingHTTPServer(("127.0.0.1", args.port), partial(Handler, preview=preview, comments=comments))
             threading.Thread(target=preview.watch, args=(stop, args.interval), daemon=True).start()
             print(f"Open http://127.0.0.1:{server.server_port}/", flush=True)
             try:
