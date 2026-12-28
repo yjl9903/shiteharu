@@ -1,0 +1,78 @@
+[[events]]
+id = "1-s212"
+font_role = "mincho"
+fontsize = 150
+y = 879
+source_boxes = [[0, 892, 1920, 1080]]
+source_style = "明朝体强调"
+
+[[events]]
+id = "1-s213"
+
+[[events]]
+id = "1-s213b"
+font_role = "mincho"
+fontsize = 192
+y = 813
+effect = "fade"
+in_ms = 0
+out_ms = 750
+source_boxes = [[0, 827, 1920, 1080]]
+source_style = "明朝体强调"
+
+[[events]]
+id = "1-s214"
+font_role = "fracture"
+fontsize = 321
+y = 385
+outline = 9
+source_style = "固定破损明朝体"
+source_boxes = [[0, 400, 1920, 755]]
+soft_shadow = {spread=14, blur=13, x=0, y=2, alpha="08"}
+
+[[events]]
+id = "1-s215"
+
+[[events]]
+id = "1-s215b"
+source_only = true
+
+[[events]]
+id = "1-s215c"
+font_role = "mincho"
+fontsize = 148
+y = 884
+effect = "fade"
+in_ms = 150
+out_ms = 750
+source_boxes = [[0, 896, 1920, 1080]]
+source_style = "明朝体强调"
+
+[[events]]
+id = "1-s216"
+
+[[events]]
+id = "1-s217"
+font_role = "mincho"
+fontsize = 154
+y = 851
+outline = 6
+source_style = "乌鸦引语用明朝体，保留方引号"
+source_boxes = [[0, 864, 1920, 1080]]
+
+[[events]]
+id = "1-s218"
+
+[[events]]
+id = "1-s219"
+font_role = "mincho"
+fontsize = 147
+y = 829
+source_boxes = [[0, 838, 1920, 1080]]
+source_style = "明朝体强调"
+
+[[events]]
+id = "1-s219b"
+
+[[events]]
+id = "1-s220"

@@ -1,0 +1,75 @@
+[[clips]]
+name = "opening"
+start = 0
+end = 42.776
+
+[[clips]]
+name = "board"
+start = 53.8
+end = 59.6
+still_at = 55.464
+
+[[clips]]
+name = "price"
+start = 67.5
+end = 78.7
+still_at = 75.95
+
+[[clips]]
+name = "shops"
+start = 107.4
+end = 117.3
+still_at = 115.98
+
+[[clips]]
+name = "tower"
+start = 370
+end = 376.5
+still_at = 373
+
+[[clips]]
+name = "chopsticks"
+start = 434.7
+end = 444.4
+still_at = 442.92
+
+[[clips]]
+name = "crows"
+start = 463.797
+end = 493.193
+
+[[clips]]
+name = "posts"
+start = 560.4
+end = 576
+still_at = 570.9
+
+[[clips]]
+name = "store-closeups"
+start = 625.725
+end = 647.547
+still_at = 634.840
+
+[[clips]]
+name = "store-fade"
+start = 656.889
+end = 663.063
+still_at = 660.293
+
+[[clips]]
+name = "replay"
+start = 736.8
+end = 759.5
+still_at = 754.6
+
+[[clips]]
+name = "brush"
+start = 791.8
+end = 802.8
+still_at = 797.05
+
+[[clips]]
+name = "lid"
+start = 843.3
+end = 855
+still_at = 849

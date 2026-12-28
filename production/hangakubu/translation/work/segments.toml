@@ -1,0 +1,5645 @@
+version = 1
+
+[source]
+kind = "translation"
+generated_at = "2026-12-28T13:29:51.245Z"
+
+[[segments]]
+id = "1-s1"
+start = 0
+end = 1.134
+speaker = "speaker_0"
+ja = "ばんわんこ～"
+zh = "汪上好～"
+
+[[segments]]
+id = "1-s2"
+start = 1.134
+end = 2.536
+speaker = "speaker_0"
+ja = "クリスマスケーキ半額部の"
+zh = "圣诞蛋糕半价部的"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "问候后画面直接换成社团全称。"
+
+[[segments]]
+id = "1-s3"
+start = 2.536
+end = 4.037
+speaker = "speaker_0"
+ja = "皆さーん！"
+zh = "各位——！"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "「皆さーん！」在社团名后立即放大。"
+
+[[segments]]
+id = "1-s4"
+start = 4.037
+end = 5.438
+speaker = "speaker_0"
+ja = "なにしてはる～"
+zh = "都在干嘛哈噜～"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "放大字消失即切回固定问候。"
+
+[[segments]]
+id = "1-s5"
+start = 5.438
+end = 7.841
+speaker = "speaker_0"
+ja = "どうも半額部・新入部員のしてはるです"
+zh = "大家好 我是半价部的新社员 してはる"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "问候和自我介绍的底字直接替换。"
+
+[[segments]]
+id = "1-s6"
+start = 7.841
+end = 10.81
+speaker = "speaker_0"
+ja = "顔の動きちょっとだけリッチになりました"
+zh = "我的面部动作丰富了一丢丢"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "自报姓名后立即换成面部动作说明。"
+
+[[segments]]
+id = "1-s7"
+start = 10.81
+end = 12.579
+speaker = "speaker_0"
+ja = "12月24日25日は"
+zh = "12月24号和25号是"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "面部动作说明后原画直接显示日期。"
+
+[[segments]]
+id = "1-s9"
+start = 12.579
+end = 13.346
+speaker = "speaker_0"
+ja = "クリスマス(+イブ)"
+zh = "圣诞节(+平安夜)"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "日期直接切到圣诞节大字。"
+
+[[segments]]
+id = "1-s10"
+start = 13.346
+end = 15.782
+speaker = "speaker_0"
+ja = "皆様いかがお過ごしでしたでしょうか"
+zh = "各位都是怎么过的呢"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "大字消失时下方立即显示问候。"
+
+[[segments]]
+id = "1-s11"
+start = 15.782
+end = 16.817
+speaker = "speaker_0"
+ja = "クリスマスといえば"
+zh = "说到圣诞节就得是"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "原画在问候结束时立即换成「クリスマスといえば」。"
+
+[[segments]]
+id = "1-s11.2"
+start = 16.817
+end = 17.251
+speaker = "speaker_0"
+ja = "カキク"
+zh = "カキク"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "黑底闪字紧接上句进入カ行接龙。"
+
+[[segments]]
+id = "1-s11.3"
+start = 17.251
+end = 17.918
+speaker = "speaker_0"
+ja = "ケーキ！"
+zh = "蛋糕！"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "黑底结束的第一帧揭晓「ケーキ！」。"
+
+[[segments]]
+id = "1-s11.4"
+start = 17.918
+end = 18.686
+speaker = "speaker_0"
+ja = "ですよね"
+zh = "对吧"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "「ケーキ！」直接切回普通字号的「ですよね」。"
+
+[[segments]]
+id = "1-s12"
+start = 18.686
+end = 22.589
+speaker = "speaker_0"
+ja = "整地された白い生クリームの上に\n添えられた赤いイチゴのホールケーキ"
+zh = "圆蛋糕上抹一层雪白的鲜奶油 再点缀上红草莓"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "换背景时立即显示整段蛋糕描述。"
+
+[[segments]]
+id = "1-s14"
+start = 22.589
+end = 22.989
+speaker = "speaker_0"
+ja = "まさに"
+zh = "正是"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "「まさに」对应描述结束后紧接的黑底箭头。"
+
+[[segments]]
+id = "1-s14.2"
+start = 22.989
+end = 24.224
+speaker = "speaker_0"
+ja = "夢の形"
+zh = "梦想的形状"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "箭头直接切到「夢の形」。"
+
+[[segments]]
+id = "1-s15"
+start = 24.224
+end = 27.327
+speaker = "speaker_0"
+ja = "しかし我が家は市販より\n手作りなことが多かったです"
+zh = "不过我家很少买现成的 大多是自己做"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "原画由「夢の形」直接换至两行家常叙述。"
+
+[[segments]]
+id = "1-s16"
+start = 27.327
+end = 28.896
+speaker = "speaker_0"
+ja = "一体なぜか！"
+zh = "这究竟是为什么！"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "两行叙述后紧接黑底大字提问。"
+
+[[segments]]
+id = "1-s17"
+start = 28.896
+end = 29.497
+speaker = "speaker_0"
+ja = "そう"
+zh = "没错"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "问句切回亮背景时立即显示「そう」。"
+
+[[segments]]
+id = "1-s18"
+start = 29.497
+end = 30.531
+speaker = "speaker_0"
+ja = "クリスマスケーキは"
+zh = "因为圣诞蛋糕"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "「そう」直接换成圣诞蛋糕这一主语。"
+
+[[segments]]
+id = "1-s19"
+start = 30.531
+end = 31.565
+speaker = "speaker_0"
+ja = "たッッッッッッッッッッッッッ"
+zh = "太————"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "黑底拉长音和前一句按画面无缝接续。"
+
+[[segments]]
+id = "1-s19.2"
+start = 31.565
+end = 32.433
+speaker = "speaker_0"
+ja = "かいから"
+zh = "贵了"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "「高い」按原画拆成两拍，亮底切入即接后半词。"
+
+[[segments]]
+id = "1-s19.3"
+start = 32.433
+end = 33.3
+speaker = "speaker_0"
+ja = "ですね"
+zh = "嘛"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "按原画从大字理由直接切到小字句尾。"
+
+[[segments]]
+id = "1-s20"
+start = 33.3
+end = 34.101
+speaker = "speaker_0"
+ja = "しかし！"
+zh = "但是！"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "句尾小字直接切到黑底「しかし！」。"
+
+[[segments]]
+id = "1-s20.2"
+start = 34.101
+end = 35.769
+speaker = "speaker_0"
+ja = "やつにも弱点はあります"
+zh = "这家伙也有弱点"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "「しかし！」结束即切换到说明弱点的画面。"
+
+[[segments]]
+id = "1-s21"
+start = 35.769
+end = 36.236
+speaker = "speaker_0"
+ja = "それは"
+zh = "那就是"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "原字紧接弱点说明闪出「それは」。"
+
+[[segments]]
+id = "1-s21.2"
+start = 36.236
+end = 38.105
+speaker = "speaker_0"
+ja = "季節ものであるということ"
+zh = "它是应季货"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "「それは」直接切至揭晓弱点的大字。"
+
+[[segments]]
+id = "1-s21.3"
+start = 38.105
+end = 40.007
+speaker = "speaker_0"
+ja = "季節ものには寿命がつきもの"
+zh = "应季货总有过季的一天"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "大字消失立即接回「季節もの」的解释。"
+
+[[segments]]
+id = "1-s22"
+start = 40.007
+end = 41.008
+speaker = "speaker_0"
+ja = "ということはそう"
+zh = "也就是说 没错"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "原画在「つきもの」之后立即接「ということはそう」。"
+
+[[segments]]
+id = "1-s23"
+start = 41.008
+end = 42.776
+speaker = "speaker_0"
+ja = "割引が期待できる"
+zh = "有望打折"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "黑底出现即揭晓打折的推论。"
+
+[[segments]]
+id = "1-s24"
+start = 42.776
+end = 43.277
+speaker = "speaker_0"
+ja = "みなさんは"
+zh = "各位"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "打折大字直接切回问候。"
+
+[[segments]]
+id = "1-s24.2"
+start = 43.277
+end = 44.478
+speaker = "speaker_0"
+ja = "「クリスマスケーキ半額部」"
+zh = "「圣诞蛋糕半价部」"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "称呼后立刻以大字显示部名。"
+
+[[segments]]
+id = "1-s25"
+start = 44.478
+end = 46.547
+speaker = "speaker_0"
+ja = "という部活をご存知でしょうか？"
+zh = "这个社团你们听说过吗？"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "部名后立即接问句。"
+
+[[segments]]
+id = "1-s26"
+start = 46.547
+end = 50.117
+speaker = "speaker_0"
+ja = "クリスマスイブからクリスマス当日にかけて\nスーパーやコンビニを巡り"
+zh = "平安夜到圣诞节 跑遍超市和便利店"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "问句直接切入活动时间和地点。"
+
+[[segments]]
+id = "1-s27"
+start = 50.117
+end = 54.288
+speaker = "speaker_0"
+ja = "値引きされたクリスマスケーキを\n探し求めるネット上の恒例行事"
+zh = "到处找打折的圣诞蛋糕\n这是网友们每年的保留节目"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "接续上一屏社团活动说明。"
+
+[[segments]]
+id = "1-s29"
+start = 54.288
+end = 57.424
+speaker = "speaker_0"
+ja = "いやー今年も盛り上がって"
+zh = "哎呀 今年也热闹得很"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "活动说明后马上切到检索页。"
+
+[[segments]]
+id = "1-s30"
+start = 57.424
+end = 58.292
+speaker = "speaker_0"
+ja = "ない…"
+zh = "才怪…"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "检索页推近时大字反转。"
+
+[[segments.skip_checks]]
+code = "ja_terminal_punctuation"
+reason = "画面用省略号停在否定上。"
+
+[[segments.skip_checks]]
+code = "zh_terminal_punctuation"
+reason = "反转后停一拍才接拖音。"
+
+[[segments]]
+id = "1-s30.2"
+start = 58.292
+end = 59.192
+speaker = "speaker_0"
+ja = "ですね～"
+zh = "啊～"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "反转后直接切回小字拖音。"
+
+[[segments]]
+id = "1-s31"
+start = 59.192
+end = 61.027
+speaker = "speaker_0"
+ja = "近年は食品ロス削減のために"
+zh = "这几年为了减少食物浪费"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "检索页消失即谈食品浪费。"
+
+[[segments]]
+id = "1-s31.2"
+start = 61.027
+end = 64.33
+speaker = "speaker_0"
+ja = "予約を主軸にして大幅な製造を\n避けているところが多く"
+zh = "很多店都改成以预订为主 免得做太多"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "目的和做法连续换字。"
+
+[[segments]]
+id = "1-s32"
+start = 64.33
+end = 66.833
+speaker = "speaker_0"
+ja = "そもそも店頭に並ぶ数が減ってきていること"
+zh = "摆出来卖的蛋糕自然也少了"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "预约生产后直接说明陈列量减少。"
+
+[[segments]]
+id = "1-s33"
+start = 66.833
+end = 68.068
+speaker = "speaker_0"
+ja = "物価高の影響で"
+zh = "加上物价上涨"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "减少陈列量后马上强调物价。"
+
+[[segments]]
+id = "1-s33.2"
+start = 68.068
+end = 70.604
+speaker = "speaker_0"
+ja = "そもそも半額でも高すぎること"
+zh = "就算打了五折也贵得离谱"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "黑底切入时接物价后果。"
+
+[[segments]]
+id = "1-s34"
+start = 70.604
+end = 72.306
+speaker = "speaker_0"
+ja = "も影響していそうですね"
+zh = "估计也跟这些有关吧"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "大字原因后直接补句尾。"
+
+[[segments]]
+id = "1-s35"
+start = 72.306
+end = 73.84
+speaker = "speaker_0"
+ja = "このまま物価が上がり続けたら"
+zh = "物价再这么涨下去"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "说完现状即提出假设。"
+
+[[segments]]
+id = "1-s35.2"
+start = 73.84
+end = 76.81
+speaker = "speaker_0"
+ja = "10年後には8000円"
+zh = "10年后就要8000日元"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "假设后图表与价格大字同时出现。"
+
+[[segments]]
+id = "1-s36"
+start = 76.81
+end = 78.445
+speaker = "speaker_0"
+ja = "定価では買えない"
+zh = "原价我可买不起"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "图表直接切黑底结论。"
+
+[[segments]]
+id = "1-s36.2"
+start = 78.445
+end = 79.112
+speaker = "speaker_0"
+ja = "ということで"
+zh = "所以"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "黑底消失即显过渡语。"
+
+[[segments]]
+id = "1-s37"
+start = 79.112
+end = 81.648
+speaker = "speaker_0"
+ja = "今年は「クリスマスケーキ半額部」に入部"
+zh = "今年我加入了「圣诞蛋糕半价部」"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "过渡语后原画马上显示入部决定。"
+
+[[segments]]
+id = "1-s38"
+start = 81.648
+end = 84.351
+speaker = "speaker_0"
+ja = "新入部員として活動していこうと思います"
+zh = "作为新社员 正式开始活动"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "入部后马上交代身份。"
+
+[[segments]]
+id = "1-s39"
+start = 84.351
+end = 87.054
+speaker = "speaker_0"
+ja = "今や貴重で希少な存在となった半額ケーキ"
+zh = "如今半价蛋糕可是稀罕得很"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "黑底切回时介绍目标。"
+
+[[segments]]
+id = "1-s39.2"
+start = 87.054
+end = 88.022
+speaker = "speaker_0"
+ja = "今年のクリスマスは"
+zh = "今年圣诞节"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "切黑即起宣言第一拍。"
+
+[[segments]]
+id = "1-s40"
+start = 88.022
+end = 88.989
+speaker = "speaker_0"
+ja = "半額ケーキに"
+zh = "就为半价蛋糕"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "宣言第二拍紧接第一拍。"
+
+[[segments]]
+id = "1-s41"
+start = 88.989
+end = 91.158
+speaker = "speaker_0"
+ja = "全てを捧げていきましょう！"
+zh = "献上我的一切吧！"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "宣言第三拍接前屏的对象。"
+
+[[segments]]
+id = "1-s42"
+start = 91.158
+end = 92.459
+speaker = "speaker_0"
+ja = "それでは、いざ"
+zh = "那么，这就"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "宣言结束即回到小字。"
+
+[[segments.skip_checks]]
+code = "ja_common_punctuation"
+reason = "保留「いざ」前的原画顿号。"
+
+[[segments.skip_checks]]
+code = "zh_common_punctuation"
+reason = "配合原字在号令前停顿。"
+
+[[segments]]
+id = "1-s42.2"
+start = 92.459
+end = 93.594
+speaker = "speaker_0"
+ja = "出陣！"
+zh = "出征！"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "「いざ」接黑底出阵大字。"
+
+[[segments]]
+id = "1-s43"
+start = 97.431
+end = 100.301
+speaker = "speaker_0"
+ja = "さて、時刻は24日のお昼過ぎです"
+zh = "好，现在是24号刚过中午"
+
+[[segments.skip_checks]]
+code = "ja_common_punctuation"
+reason = "保留「さて」后原画顿号。"
+
+[[segments.skip_checks]]
+code = "zh_common_punctuation"
+reason = "配合原画报时前的停顿。"
+
+[[segments]]
+id = "1-s43.2"
+start = 100.301
+end = 102.469
+speaker = "speaker_0"
+ja = "散りばめられたちっちゃなクリスマス"
+zh = "随处可见小小的圣诞装饰"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "报时后直接换到装饰。"
+
+[[segments]]
+id = "1-s44"
+start = 102.469
+end = 103.637
+speaker = "speaker_0"
+ja = "嬉しいですね"
+zh = "看着就开心"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "装饰说明即接感想。"
+
+[[segments]]
+id = "1-s45"
+start = 103.637
+end = 106.907
+speaker = "speaker_0"
+ja = "早速の現在の価格を確かめに行ってみましょう"
+zh = "赶紧去看看现在卖多少钱吧"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "感想后立即说行动。"
+
+[[segments]]
+id = "1-s46"
+start = 106.907
+end = 108.608
+speaker = "speaker_0"
+ja = "まずはセブンイレブン"
+zh = "先去7-Eleven"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "行动后直接进第一家店。"
+
+[[segments]]
+id = "1-s47"
+start = 108.608
+end = 109.543
+speaker = "speaker_0"
+ja = "うーん"
+zh = "嗯——"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "第一家店后立即思索。"
+
+[[segments]]
+id = "1-s48"
+start = 109.543
+end = 110.11
+speaker = "speaker_0"
+ja = "定価"
+zh = "原价"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "第一声拖音后切原价。"
+
+[[segments]]
+id = "1-s49"
+start = 110.11
+end = 111.978
+speaker = "speaker_0"
+ja = "そしてセブンイレブン"
+zh = "然后又是7-Eleven"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "原价后立刻换第二家店。"
+
+[[segments]]
+id = "1-s50"
+start = 111.978
+end = 112.913
+speaker = "speaker_0"
+ja = "うーん"
+zh = "嗯——"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "第二家店接同样的停顿。"
+
+[[segments]]
+id = "1-s51"
+start = 112.913
+end = 113.714
+speaker = "speaker_0"
+ja = "定価"
+zh = "原价"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "第二声拖音后切原价。"
+
+[[segments]]
+id = "1-s52"
+start = 113.714
+end = 114.815
+speaker = "speaker_0"
+ja = "スーパー"
+zh = "超市"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "第二次原价后直接换超市。"
+
+[[segments]]
+id = "1-s53"
+start = 114.815
+end = 115.749
+speaker = "speaker_0"
+ja = "うーん"
+zh = "嗯——"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "超市名后重复拖音。"
+
+[[segments]]
+id = "1-s55"
+start = 115.749
+end = 116.984
+speaker = "speaker_0"
+ja = "定価"
+zh = "原价"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "第三声拖音后切最大号原价。"
+
+[[segments]]
+id = "1-s56"
+start = 116.984
+end = 119.552
+speaker = "speaker_0"
+ja = "さすがにまだまだ望み薄ですね"
+zh = "果然现在还没什么指望"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "原价后回小字感想。"
+
+[[segments]]
+id = "1-s57"
+start = 119.552
+end = 121.221
+speaker = "speaker_0"
+ja = "ということで夜を待つ間"
+zh = "那就趁等天黑的工夫"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "感想后直接转到等天黑。"
+
+[[segments]]
+id = "1-s59"
+start = 121.221
+end = 123.957
+speaker = "speaker_0"
+ja = "参加しておくべき行事"
+zh = "先去参加个不能错过的活动"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "等天黑后即显活动大字。"
+
+[[segments]]
+id = "1-s60"
+start = 123.957
+end = 125.392
+speaker = "speaker_0"
+ja = "ジャジャーン"
+zh = "锵锵——"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "活动介绍后立刻揭晓。"
+
+[[segments]]
+id = "1-s62"
+start = 125.392
+end = 126.193
+speaker = "speaker_0"
+ja = "教会"
+zh = "教堂"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "音效拟声后切教堂大字。"
+
+[[segments]]
+id = "1-s63"
+start = 126.193
+end = 126.76
+speaker = "speaker_0"
+ja = "そう"
+zh = "没错"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "教堂后紧接肯定词。"
+
+[[segments]]
+id = "1-s64"
+start = 126.76
+end = 128.495
+speaker = "speaker_0"
+ja = "クリスマスミサ"
+zh = "圣诞弥撒"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "肯定词后立即显弥撒名称。"
+
+[[segments]]
+id = "1-s65"
+start = 128.495
+end = 132.099
+speaker = "speaker_0"
+ja = "クリスマスはイエスキリスト\nなくして成り立ちませんからね"
+zh = "没有耶稣基督 哪来的圣诞节嘛"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "接弥撒名称立刻说明缘由。"
+
+[[segments]]
+id = "1-s66"
+start = 132.099
+end = 133.834
+speaker = "speaker_0"
+ja = "表面をなぞるだけのクリスマスなど"
+zh = "过圣诞节光做表面功夫"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "圣诞由来后接评论。"
+
+[[segments]]
+id = "1-s66.2"
+start = 133.834
+end = 134.768
+speaker = "speaker_0"
+ja = "ナンセンス"
+zh = "不像话"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "评论最后一词立即放大。"
+
+[[segments]]
+id = "1-s67"
+start = 134.768
+end = 137.237
+speaker = "speaker_0"
+ja = "しっかりと前準備を済ませておきましょう"
+zh = "该做的准备可得做足了"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "大字切回准备说明。"
+
+[[segments]]
+id = "1-s68"
+start = 137.237
+end = 138.772
+speaker = "speaker_0"
+ja = "信者の方がニコニコしながら"
+zh = "教友们笑眯眯地对我说"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "准备说明接信徒登场。"
+
+[[segments]]
+id = "1-s68.2"
+start = 138.772
+end = 140.107
+speaker = "speaker_0"
+ja = "「おめでとうございます！」"
+zh = "「恭喜您！」"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "微笑后原画直接打出祝贺语。"
+
+[[segments]]
+id = "1-s69"
+start = 140.107
+end = 141.041
+speaker = "speaker_0"
+ja = "って言ってくれるので"
+zh = "这么一恭喜"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "引语后直接切回叙述。"
+
+[[segments]]
+id = "1-s70"
+start = 141.041
+end = 142.809
+speaker = "speaker_0"
+ja = "私も誕生しかけました"
+zh = "我都差点当场降生了"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "因果转折按画面立即落梗。"
+
+[[segments]]
+id = "1-s72"
+start = 142.809
+end = 146.28
+speaker = "speaker_0"
+ja = "返答が「ありがとうございます」なのか\n「おめでとうございます」なのか"
+zh = "该回「谢谢您」还是「恭喜您」"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "誕生大字直接切到两种回答。"
+
+[[segments]]
+id = "1-s74"
+start = 146.28
+end = 147.648
+speaker = "speaker_0"
+ja = "正解がわからず"
+zh = "我也拿不准"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "两种回答后立即表示不知所措。"
+
+[[segments]]
+id = "1-s75"
+start = 147.648
+end = 149.716
+speaker = "speaker_0"
+ja = "ｱｧ...ｱﾅﾅﾝﾅス…"
+zh = "啊啊...啊嗯嗯嗯您…"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "画面放大时接含糊回答。"
+
+[[segments.skip_checks]]
+code = "ja_common_punctuation"
+reason = "保留开口结巴的三个低点。"
+
+[[segments.skip_checks]]
+code = "ja_terminal_punctuation"
+reason = "保留嘟囔结束的高点省略号。"
+
+[[segments.skip_checks]]
+code = "zh_common_punctuation"
+reason = "照原画保留结巴开口后的低点。"
+
+[[segments.skip_checks]]
+code = "zh_terminal_punctuation"
+reason = "保留回礼未说清就含糊收尾的停顿。"
+
+[[segments]]
+id = "1-s76"
+start = 149.716
+end = 151.318
+speaker = "speaker_0"
+ja = "になってしまいましたね"
+zh = "结果就含糊成这样了"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "回答直接切回句尾。"
+
+[[segments]]
+id = "1-s77"
+start = 155.255
+end = 157.524
+speaker = "speaker_0"
+ja = "ということで参加してまいりました"
+zh = "好啦 弥撒参加完了"
+
+[[segments]]
+id = "1-s78"
+start = 157.524
+end = 159.226
+speaker = "speaker_0"
+ja = "式自体は1時間程度ですが"
+zh = "仪式也就一个小时"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "活动结束即说明时长。"
+
+[[segments]]
+id = "1-s78.2"
+start = 159.226
+end = 161.695
+speaker = "speaker_0"
+ja = "お外はすでに暗くなっていますね"
+zh = "外头天就已经黑了"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "时长后立刻转回天色。"
+
+[[segments]]
+id = "1-s79"
+start = 161.695
+end = 164.164
+speaker = "speaker_0"
+ja = "チョコパイも貰って嬉しいですね"
+zh = "还领了个巧克力派 真开心"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "天色说明即切零食特写。"
+
+[[segments]]
+id = "1-s80"
+start = 164.164
+end = 165.999
+speaker = "speaker_0"
+ja = "後ろの方の席座ったんですが"
+zh = "我坐在后排"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "零食后直接讲座位。"
+
+[[segments]]
+id = "1-s81"
+start = 165.999
+end = 168.101
+speaker = "speaker_0"
+ja = "周りも初参加らしき人が多く"
+zh = "周围好多人看着也是头一回来"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "座位后立即带出周围的人。"
+
+[[segments]]
+id = "1-s82"
+start = 168.101
+end = 169.803
+speaker = "speaker_0"
+ja = "聖歌の歌詞や唱和の文が"
+zh = "圣歌的歌词和齐诵的祷文"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "介绍完初来者即切到唱词。"
+
+[[segments]]
+id = "1-s82.2"
+start = 169.803
+end = 171.471
+speaker = "speaker_0"
+ja = "どこに書いてあるのか分からず"
+zh = "都不知道写在哪儿"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "唱词后的困惑按原字接续。"
+
+[[segments]]
+id = "1-s83"
+start = 171.471
+end = 173.84
+speaker = "speaker_0"
+ja = "みんなして配布された冊子を\nペラペラめくっていて"
+zh = "大家捧着发的小册子哗啦哗啦地翻"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "找不到唱词后马上集体翻页。"
+
+[[segments]]
+id = "1-s84"
+start = 173.84
+end = 175.208
+speaker = "speaker_0"
+ja = "面白かったですね"
+zh = "可有意思了"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "翻页画面直接切感想。"
+
+[[segments]]
+id = "1-s85"
+start = 175.208
+end = 176.409
+speaker = "speaker_0"
+ja = "そしてやがて諦め"
+zh = "后来干脆不找了"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "感想后接放弃翻找。"
+
+[[segments]]
+id = "1-s85.2"
+start = 176.409
+end = 178.178
+speaker = "speaker_0"
+ja = "なんとなく口パクをしておくという"
+zh = "跟着大家对对口型"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "放弃后立刻突出对口型。"
+
+[[segments]]
+id = "1-s86"
+start = 178.178
+end = 180.514
+speaker = "speaker_0"
+ja = "全く覚えられなかった校歌的なアレ"
+zh = "当年死活背不下校歌那回事"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "对口型接想起校歌。"
+
+[[segments]]
+id = "1-s86.2"
+start = 180.514
+end = 181.882
+speaker = "speaker_0"
+ja = "思い出しました"
+zh = "一下就想起来了"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "校歌大字直接接小字收尾。"
+
+[[segments]]
+id = "1-s87"
+start = 181.882
+end = 184.051
+speaker = "speaker_0"
+ja = "ただ最後の聖歌「あめのみつかいの」"
+zh = "不过最后那首圣歌「天使歌唱在高天」"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "回忆后立即显示圣歌名。"
+
+[[segments]]
+id = "1-s87.2"
+start = 184.051
+end = 185.485
+speaker = "speaker_0"
+ja = "だけが全員分かって"
+zh = "倒是人人都会唱"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "曲名直接接大家都会唱。"
+
+[[segments]]
+id = "1-s88"
+start = 185.485
+end = 186.887
+speaker = "speaker_0"
+ja = "若干声が大きくなり"
+zh = "歌声也响了点"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "认出圣歌便放大字号。"
+
+[[segments]]
+id = "1-s88.2"
+start = 186.887
+end = 189.356
+speaker = "speaker_0"
+ja = "目の前のおじいちゃんが\nノリノリになったりしていて"
+zh = "我前头的老爷爷都唱嗨了"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "音量变大后马上描述爷爷。"
+
+[[segments]]
+id = "1-s89"
+start = 189.356
+end = 190.424
+speaker = "speaker_0"
+ja = "愉快でしたね"
+zh = "真欢乐啊"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "爷爷的反应后立即接感想。"
+
+[[segments]]
+id = "1-s90"
+start = 190.424
+end = 193.994
+speaker = "speaker_0"
+ja = "それではそろそろ半額捜査開始していきましょう"
+zh = "差不多该开始搜查半价蛋糕了"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "弥撒感想直接转到搜查。"
+
+[[segments]]
+id = "1-s91"
+start = 197.998
+end = 200.667
+speaker = "speaker_0"
+ja = "さて、本日の戦場は錦糸町"
+zh = "好，今天的战场是锦糸町"
+
+[[segments.skip_checks]]
+code = "ja_common_punctuation"
+reason = "保留地点介绍前的原画顿号。"
+
+[[segments.skip_checks]]
+code = "zh_common_punctuation"
+reason = "按原画在战场介绍前停顿。"
+
+[[segments]]
+id = "1-s92"
+start = 200.667
+end = 202.435
+speaker = "speaker_0"
+ja = "時刻はおよそ18:00"
+zh = "现在大约是18:00"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "地点后直接接报时。"
+
+[[segments]]
+id = "1-s92.2"
+start = 202.435
+end = 205.605
+speaker = "speaker_0"
+ja = "ここから可能な限り\n全てのスーパーやコンビニに入りつつ"
+zh = "接下来 超市和便利店能进的都进"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "报时后直接进入逛店计划。"
+
+[[segments]]
+id = "1-s93"
+start = 205.605
+end = 207.974
+speaker = "speaker_0"
+ja = "周辺を練り練りに練り歩いていきます"
+zh = "在这一带转啊转啊转个遍"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "说明进店条件后立即接路线。"
+
+[[segments]]
+id = "1-s94"
+start = 207.974
+end = 209.142
+speaker = "speaker_0"
+ja = "改札を降りてすぐ"
+zh = "刚出检票口"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "路线直接切到车站。"
+
+[[segments]]
+id = "1-s94.2"
+start = 209.142
+end = 211.478
+speaker = "speaker_0"
+ja = "駅前に出張ケーキ販売がありましたが"
+zh = "就看到站前有卖蛋糕的临时摊位"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "检票口之后直接介绍售卖点。"
+
+[[segments]]
+id = "1-s95"
+start = 211.478
+end = 212.846
+speaker = "speaker_0"
+ja = "さすがに定価"
+zh = "果然是原价"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "售卖点之后大字显示原价。"
+
+[[segments]]
+id = "1-s96"
+start = 212.846
+end = 215.549
+speaker = "speaker_0"
+ja = "街中にはヤンチャの目立つサンタさんも多め"
+zh = "街上还有不少特别调皮的圣诞老人"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "原价之后直接转入街头见闻。"
+
+[[segments]]
+id = "1-s97"
+start = 215.549
+end = 217.017
+speaker = "speaker_0"
+ja = "むしろいい子にしないことで"
+zh = "说不定他们故意不当乖孩子"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "顽皮的圣诞老人后立即转折。"
+
+[[segments]]
+id = "1-s98"
+start = 217.017
+end = 220.687
+speaker = "speaker_0"
+ja = "自分のプレゼント枠を\n子供たちに分け与えている可能性"
+zh = "好把自己那份礼物让给小朋友"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "不当乖孩子的缘由随即揭示。"
+
+[[segments]]
+id = "1-s99"
+start = 220.687
+end = 223.657
+speaker = "speaker_0"
+ja = "知られざるサンタ活動の多様化"
+zh = "没想到当圣诞老人还有这么多花样"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "让出礼物后即接大字结论。"
+
+[[segments]]
+id = "1-s100"
+start = 223.657
+end = 225.025
+speaker = "speaker_0"
+ja = "コンビニ、定価"
+zh = "便利店，原价"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "感想后立刻回到报价。"
+
+[[segments.skip_checks]]
+code = "ja_common_punctuation"
+reason = "保留店名与价格间的顿号。"
+
+[[segments.skip_checks]]
+code = "zh_common_punctuation"
+reason = "保留店名与原价之间的停顿。"
+
+[[segments]]
+id = "1-s102"
+start = 225.025
+end = 227.594
+speaker = "speaker_0"
+ja = "マルイのケーキ屋さん、定価"
+zh = "丸井的蛋糕店，原价"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "第二家店连续报价。"
+
+[[segments.skip_checks]]
+code = "ja_common_punctuation"
+reason = "丸井和便利店均按原画以顿号分隔报价。"
+
+[[segments.skip_checks]]
+code = "zh_common_punctuation"
+reason = "和上一家店同样停顿后报价。"
+
+[[segments]]
+id = "1-s103"
+start = 227.594
+end = 228.295
+speaker = "speaker_0"
+ja = "しかしここで"
+zh = "可就在这时"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "丸井原价后立刻转折。"
+
+[[segments]]
+id = "1-s103.2"
+start = 228.295
+end = 229.996
+speaker = "speaker_0"
+ja = "20時閉店のスーパー"
+zh = "晚上8点关门的超市里"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "转折后立即介绍超市。"
+
+[[segments]]
+id = "1-s103.3"
+start = 229.996
+end = 231.431
+speaker = "speaker_0"
+ja = "カットケーキのホールセット"
+zh = "切片拼成的整只蛋糕"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "超市之后紧接商品名称。"
+
+[[segments]]
+id = "1-s104"
+start = 231.431
+end = 232.466
+speaker = "speaker_0"
+ja = "三割引"
+zh = "七折"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "套装介绍完马上闪出折扣。"
+
+[[segments]]
+id = "1-s105"
+start = 232.466
+end = 235.002
+speaker = "speaker_0"
+ja = "いつかスレ内で\n見たことのあるケーキが売っていて"
+zh = "以前在帖子里见过的蛋糕 这儿就有卖"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "折扣后立即联想帖子。"
+
+[[segments]]
+id = "1-s106"
+start = 235.002
+end = 237.338
+speaker = "speaker_0"
+ja = "思わず想いを馳せてしまいました"
+zh = "看得我不禁思绪万千"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "帖子中见过的蛋糕接感慨。"
+
+[[segments]]
+id = "1-s107"
+start = 237.338
+end = 238.806
+speaker = "speaker_0"
+ja = "ただ半額ではないので"
+zh = "不过还没到半价"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "感慨后直接切回社团条件。"
+
+[[segments]]
+id = "1-s107.2"
+start = 238.806
+end = 239.406
+speaker = "speaker_0"
+ja = "不買"
+zh = "不买"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "不达半价后立即打出拒买。"
+
+[[segments]]
+id = "1-s108"
+start = 239.406
+end = 241.508
+speaker = "speaker_0"
+ja = "20時閉店前に再訪しましたが"
+zh = "晚上8点关门前我又去了一趟"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "拒买后立刻切回访。"
+
+[[segments]]
+id = "1-s108.2"
+start = 241.508
+end = 243.21
+speaker = "speaker_0"
+ja = "ケーキは全て終了"
+zh = "蛋糕全卖光了"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "回访后马上说明售罄。"
+
+[[segments]]
+id = "1-s109"
+start = 243.21
+end = 243.81
+speaker = "speaker_0"
+ja = "しかし！"
+zh = "但是！"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "蛋糕售罄后立即转折。"
+
+[[segments]]
+id = "1-s109.2"
+start = 243.81
+end = 245.578
+speaker = "speaker_0"
+ja = "チキンが半額"
+zh = "烤鸡半价"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "转折后揭晓鸡肉半价。"
+
+[[segments]]
+id = "1-s110"
+start = 245.578
+end = 248.882
+speaker = "speaker_0"
+ja = "クリスマスケーキ半額部及びチキン部も\n兼部しているため"
+zh = "除了圣诞蛋糕半价部\n我还兼报了烤鸡部"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "鸡肉半价后马上搬出兼部。"
+
+[[segments]]
+id = "1-s111"
+start = 248.882
+end = 250.35
+speaker = "speaker_0"
+ja = "手に入れてまいりました"
+zh = "所以我就拿下了"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "兼部理由后接买下鸡肉。"
+
+[[segments]]
+id = "1-s112"
+start = 250.35
+end = 253.353
+speaker = "speaker_0"
+ja = "早くも夜ご飯が見つかって一安心ですね"
+zh = "晚饭这么快就有了着落 这下放心了"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "入手鸡肉即接晚饭有着落。"
+
+[[segments]]
+id = "1-s114"
+start = 253.353
+end = 257.423
+speaker = "speaker_0"
+ja = "駅ビルのケーキ屋さんは\n閉店まで終始大行列で最後まで定価"
+zh = "车站商场的蛋糕店一直排着长队\n直到打烊也没降价"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "晚饭感想后立即切回蛋糕店。"
+
+[[segments]]
+id = "1-s115"
+start = 257.423
+end = 259.159
+speaker = "speaker_0"
+ja = "そのままほぼ完売でした"
+zh = "照样卖得差不多了"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "原价之后接售罄情况。"
+
+[[segments]]
+id = "1-s116"
+start = 259.159
+end = 262.562
+speaker = "speaker_0"
+ja = "ひとつ、駅の外まで\nとんでもない行列が続いている店舗があって"
+zh = "有一家店，队伍长得离谱\n一路排到了车站外头"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "售罄说明后马上转到另一支队伍。"
+
+[[segments.skip_checks]]
+code = "ja_common_punctuation"
+reason = "保留「ひとつ」后的原画顿号。"
+
+[[segments.skip_checks]]
+code = "zh_common_punctuation"
+reason = "对应原画指出那家店之后的停顿。"
+
+[[segments]]
+id = "1-s117"
+start = 262.562
+end = 265.532
+speaker = "speaker_0"
+ja = "一体どんな大人気店舗なんですかと思ったら"
+zh = "我正纳闷 什么店能火成这样"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "长队之后紧接疑问。"
+
+[[segments]]
+id = "1-s118"
+start = 265.532
+end = 267.067
+speaker = "speaker_0"
+ja = "宝くじ屋さん"
+zh = "彩票店"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "疑问后大字揭晓彩票店。"
+
+[[segments]]
+id = "1-s119"
+start = 267.067
+end = 268.268
+speaker = "speaker_0"
+ja = "花より団子"
+zh = "赏花不如吃团子"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "彩票店后立刻引俗语。"
+
+[[segments]]
+id = "1-s120"
+start = 268.268
+end = 269.87
+speaker = "speaker_0"
+ja = "ケーキより宝くじですね"
+zh = "吃蛋糕不如买彩票"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "俗语紧接改写的后半拍。"
+
+[[segments]]
+id = "1-s121"
+start = 269.87
+end = 273.273
+speaker = "speaker_0"
+ja = "その後も徐々に場所を移動しながら\n見て回っていきます"
+zh = "接着我就一路走一路逛"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "彩票感想后回到探店。"
+
+[[segments]]
+id = "1-s122"
+start = 273.273
+end = 275.342
+speaker = "speaker_0"
+ja = "これは完全に道草なんですが"
+zh = "这下纯属开小差了"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "探店转入绕路插曲。"
+
+[[segments]]
+id = "1-s123"
+start = 275.342
+end = 278.078
+speaker = "speaker_0"
+ja = "この辺りって良い公園がたくさんあるんですよね"
+zh = "这附近有好多不错的公园"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "绕路说明接公园画面。"
+
+[[segments]]
+id = "1-s124"
+start = 278.078
+end = 280.213
+speaker = "speaker_0"
+ja = "EX.あまりにも檻すぎる砂場"
+zh = "EX.这沙坑也太像笼子了"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "说完公园即以沙坑举例。"
+
+[[segments.skip_checks]]
+code = "ja_common_punctuation"
+reason = "保留原画 EX. 的缩写点。"
+
+[[segments.skip_checks]]
+code = "zh_common_punctuation"
+reason = "举例标记 EX. 沿用画面缩写。"
+
+[[segments]]
+id = "1-s125"
+start = 280.213
+end = 283.116
+speaker = "speaker_0"
+ja = "保育園のカーゴ散歩と似たようなものを感じますね"
+zh = "有点像托儿所带孩子散步用的大推车"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "沙坑立刻引出托儿所推车联想。"
+
+[[segments]]
+id = "1-s126"
+start = 283.116
+end = 285.852
+speaker = "speaker_0"
+ja = "良い公園の良い土管に吸い込まれてしまったところ"
+zh = "好公园里的好水泥管把我吸了进去"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "推车感想后切换水泥管。"
+
+[[segments]]
+id = "1-s127"
+start = 285.852
+end = 288.421
+speaker = "speaker_0"
+ja = "後ろから二人組が来て公園で遊び始め"
+zh = "后脚就来了两个人 在公园里玩了起来"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "进管后马上交代二人组出现。"
+
+[[segments]]
+id = "1-s128"
+start = 288.421
+end = 291.057
+speaker = "speaker_0"
+ja = "完全に出るタイミングを失う"
+zh = "这下彻底错过了出去的时机"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "二人组出现后大字强调困境。"
+
+[[segments]]
+id = "1-s129"
+start = 291.057
+end = 292.959
+speaker = "speaker_0"
+ja = "隙を見て出ようと思ったタイミングで"
+zh = "好不容易找了个空当正要出去"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "说完困境即转到找机会出去。"
+
+[[segments]]
+id = "1-s129.2"
+start = 292.959
+end = 294.461
+speaker = "speaker_0"
+ja = "今度は3人組が来て"
+zh = "这回又来了三个人"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "刚想出去就切三人组。"
+
+[[segments]]
+id = "1-s130"
+start = 294.461
+end = 296.897
+speaker = "speaker_0"
+ja = "しばらく土管の中で息を殺す時間..."
+zh = "只好躲在管子里大气都不敢出..."
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "三人组之后直接切屏息大字。"
+
+[[segments.skip_checks]]
+code = "ja_common_punctuation"
+reason = "保留屏息画面末尾三个低点。"
+
+[[segments.skip_checks]]
+code = "ja_terminal_punctuation"
+reason = "句末停顿延至「スリル」闪字。"
+
+[[segments.skip_checks]]
+code = "zh_common_punctuation"
+reason = "跟原画用三个低点表现屏息。"
+
+[[segments.skip_checks]]
+code = "zh_terminal_punctuation"
+reason = "句末悬停到下一拍的「刺激」。"
+
+[[segments]]
+id = "1-s131"
+start = 296.897
+end = 297.631
+speaker = "speaker_0"
+ja = "スリル"
+zh = "刺激"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "屏息后闪出惊险二字。"
+
+[[segments]]
+id = "1-s132"
+start = 297.631
+end = 299.266
+speaker = "speaker_0"
+ja = "サンタ職業体験"
+zh = "圣诞老人职业体验"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "惊险后即切职业体验大字。"
+
+[[segments]]
+id = "1-s132.2"
+start = 299.266
+end = 301.435
+speaker = "speaker_0"
+ja = "本当に土管を覗かれなくてよかった"
+zh = "还好没人往管子里瞧"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "职业体验后直接接庆幸的话。"
+
+[[segments]]
+id = "1-s133"
+start = 301.435
+end = 303.237
+speaker = "speaker_0"
+ja = "みなさんも安易に土管を覗くのは"
+zh = "随便往水泥管里探头这种事"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "庆幸后立即转向观众。"
+
+[[segments]]
+id = "1-s133.2"
+start = 303.237
+end = 304.337
+speaker = "speaker_0"
+ja = "やめてくださいね"
+zh = "大家可别干"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "劝告句尾紧跟前半句。"
+
+[[segments]]
+id = "1-s134"
+start = 304.337
+end = 306.573
+speaker = "speaker_0"
+ja = "そこにはしてはるがいるかもしれない"
+zh = "没准里面就藏着してはる"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "劝告后立刻揭示自己在里面。"
+
+[[segments]]
+id = "1-s136"
+start = 306.573
+end = 308.541
+speaker = "speaker_0"
+ja = "さて！道草間食を完食！"
+zh = "好！开小差这道点心也吃完了！"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "玩笑结束后立即回到正题。"
+
+[[segments]]
+id = "1-s137"
+start = 308.541
+end = 310.71
+speaker = "speaker_0"
+ja = "半額捜査を再開していきましょう"
+zh = "接着搜查半价蛋糕吧"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "吃完道草的双关后马上重启搜查。"
+
+[[segments]]
+id = "1-s138"
+start = 310.71
+end = 312.646
+speaker = "speaker_0"
+ja = "ここはさすがのクリスマスイブ"
+zh = "真不愧是平安夜"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "恢复搜索后直接切入平安夜见闻。"
+
+[[segments]]
+id = "1-s139"
+start = 312.646
+end = 315.882
+speaker = "speaker_0"
+ja = "道中やっぱり恋人らしきペアを\nたくさん目撃したんですが"
+zh = "一路上果然碰见了好多疑似情侣"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "平安夜后直接换两行情侣见闻。"
+
+[[segments]]
+id = "1-s140"
+start = 315.882
+end = 318.318
+speaker = "speaker_0"
+ja = "目の前に４組並んでいたタイミングがあって"
+zh = "有一阵子我前面正好排了4对"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "切门面时直接换成眼前四组。"
+
+[[segments]]
+id = "1-s141"
+start = 318.318
+end = 321.888
+speaker = "speaker_0"
+ja = "前から若者・大人・外国人・外国人が"
+zh = "从前往后是年轻人·大人·外国人·外国人"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "四对的身份紧接数字列出。"
+
+[[segments]]
+id = "1-s142"
+start = 321.888
+end = 325.024
+speaker = "speaker_0"
+ja = "手繋ぎ・腕組み・腰に手を添える・何もしない"
+zh = "牵手·挽胳膊·搂腰·啥也不干"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "四组身份整行切换为对应的动作。"
+
+[[segments]]
+id = "1-s143"
+start = 325.024
+end = 325.859
+speaker = "speaker_0"
+ja = "をしており"
+zh = "一对一个样"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "四个动作后立即切回短句尾。"
+
+[[segments]]
+id = "1-s144"
+start = 325.859
+end = 327.828
+speaker = "speaker_0"
+ja = "それぞれの在り方みたいなものを"
+zh = "各自的相处方式"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "句尾切特写时换明朝体。"
+
+[[segments]]
+id = "1-s145"
+start = 327.828
+end = 330.364
+speaker = "speaker_0"
+ja = "まざまざと見せつけられた"
+zh = "全都秀到我脸上来了"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "紧跟上句放大强调被迫目睹。"
+
+[[segments]]
+id = "1-s146"
+start = 330.364
+end = 332.999
+speaker = "speaker_0"
+ja = "一方私の左手は荷物で塞がっており"
+zh = "而我左手正牵着行李"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "大字转到自己的左手时没有空帧。"
+
+[[segments]]
+id = "1-s148"
+start = 332.999
+end = 336.536
+speaker = "speaker_0"
+ja = "私自身も在り方パレードの一員"
+zh = "我俩也算游行队伍里的一对了"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "左手的句子直接换成游行队伍。"
+
+[[segments]]
+id = "1-s149"
+start = 336.536
+end = 338.004
+speaker = "speaker_0"
+ja = "興奮しますね"
+zh = "真让人兴奋呢"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "队伍后紧接放大的感叹。"
+
+[[segments]]
+id = "1-s150"
+start = 338.004
+end = 340.14
+speaker = "speaker_0"
+ja = "もうそろそろ半額の見込みも薄そうなので"
+zh = "这会儿估计也等不到半价了"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "感叹结束立即切回路面旁白。"
+
+[[segments]]
+id = "1-s150b"
+start = 340.14
+end = 341.741
+speaker = "speaker_0"
+ja = "終電に駆け込みます"
+zh = "我得去赶末班车了"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "从半价希望渺茫直接切到赶末班车。"
+
+[[segments]]
+id = "1-s151"
+start = 341.741
+end = 343.41
+speaker = "speaker_0"
+ja = "急げ急げ"
+zh = "快点快点"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "末班车后紧接催促。"
+
+[[segments]]
+id = "1-s152"
+start = 343.41
+end = 344.645
+speaker = "speaker_0"
+ja = "ﾌｰ"
+zh = "呼——"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "切进车站立刻换喘气声。"
+
+[[segments]]
+id = "1-s153"
+start = 344.645
+end = 346.747
+speaker = "speaker_0"
+ja = "間に合っ"
+zh = "赶上"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "喘气后紧接被截断的庆幸，随告示淡出。"
+
+[[segments]]
+id = "1-s155"
+start = 349.583
+end = 351.585
+speaker = "speaker_0"
+ja = "ケーキ半額に全力を注ぐあまり"
+zh = "一门心思扑在半价蛋糕上"
+
+[[segments]]
+id = "1-s155b"
+start = 351.585
+end = 354.421
+speaker = "speaker_0"
+ja = "電車の運行状況を確認しないというミス"
+zh = "居然忘了查电车还开不开"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "紧接半价蛋糕换成放大的失误说明。"
+
+[[segments]]
+id = "1-s156"
+start = 354.421
+end = 357.724
+speaker = "speaker_0"
+ja = "＝　失敗から学びを与えるという\nクリスマスプレゼント"
+zh = "＝ 一份让我吃一堑长一智的圣诞礼物"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "失误直接接等号引出的圣诞礼物。"
+
+[[segments]]
+id = "1-s157"
+start = 357.724
+end = 359.226
+speaker = "speaker_0"
+ja = "さて24時を回り"
+zh = "好 现在已经过了24点"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "圣诞礼物之后切午夜时间。"
+
+[[segments]]
+id = "1-s158"
+start = 359.226
+end = 361.995
+speaker = "speaker_0"
+ja = "そろそろお店も開いていないぞ\nとなってまいりました"
+zh = "差不多也没几家店还开着了"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "午夜之后紧接店铺打烊。"
+
+[[segments]]
+id = "1-s159"
+start = 361.995
+end = 364.13
+speaker = "speaker_0"
+ja = "ということで本日の晩餐会・会場"
+zh = "那么 今晚的宴会场地就在"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "店铺打烊转入晚宴介绍。"
+
+[[segments]]
+id = "1-s160"
+start = 364.13
+end = 366.733
+speaker = "speaker_0"
+ja = "隅田公園"
+zh = "隅田公园"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "晚宴会场后切公园招牌亮出地名。"
+
+[[segments]]
+id = "1-s161"
+start = 366.733
+end = 369.937
+speaker = "speaker_0"
+ja = "なぜここが会場に抜擢されたかと言いますと"
+zh = "要说这里为什么能当选晚宴会场"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "公园名退场即说明选址。"
+
+[[segments]]
+id = "1-s162"
+start = 369.937
+end = 371.672
+speaker = "speaker_0"
+ja = "東京スカイツリーが"
+zh = "因为这里能看到东京晴空塔"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "选址问题直接接晴空塔。"
+
+[[segments]]
+id = "1-s163"
+start = 371.672
+end = 373.073
+speaker = "speaker_0"
+ja = "ﾃﾞｰﾝ"
+zh = "当——"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "晴空塔切到远景时直接出音效字。"
+
+[[segments]]
+id = "1-s164"
+start = 373.073
+end = 375.175
+speaker = "speaker_0"
+ja = "光ってない"
+zh = "灯没亮"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "音效后立刻切暗塔特写，文字自左向右揭开。"
+
+[[segments]]
+id = "1-s165"
+start = 375.175
+end = 376.276
+speaker = "speaker_0"
+ja = "後で調べたらなんか"
+zh = "后来我查了一下"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "暗塔特写接查证旁白。"
+
+[[segments]]
+id = "1-s165b"
+start = 376.276
+end = 378.611
+speaker = "speaker_0"
+ja = "24時で消灯するらしい"
+zh = "好像24点就熄灯了"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "查证引子后立即放大熄灯时间。"
+
+[[segments]]
+id = "1-s166"
+start = 378.611
+end = 380.68
+speaker = "speaker_0"
+ja = "スカイツリーって消えるんだ"
+zh = "原来晴空塔也会熄灯啊"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "紧接熄灯时间切回感想。"
+
+[[segments]]
+id = "1-s167"
+start = 380.68
+end = 382.916
+speaker = "speaker_0"
+ja = "東京クリスマスカイツリーは不在ですが"
+zh = "虽说东京圣诞晴空塔缺席了"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "紧跟熄灯感想换成圣诞晴空塔的合成词。"
+
+[[segments]]
+id = "1-s168"
+start = 382.916
+end = 385.218
+speaker = "speaker_0"
+ja = "晩餐会を始めてまいりましょう"
+zh = "咱们还是开宴吧"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "晴空塔缺席后随即宣布开宴。"
+
+[[segments]]
+id = "1-s169"
+start = 385.218
+end = 386.553
+speaker = "speaker_0"
+ja = "ジャジャーン"
+zh = "锵锵——"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "紧接开宴切餐盒揭晓音效。"
+
+[[segments]]
+id = "1-s170"
+start = 386.553
+end = 388.188
+speaker = "speaker_0"
+ja = "20時閉店ギリギリに売れ残っていた"
+zh = "这是晚上8点快打烊时剩下的"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "揭晓音效直接换闭店前的情况。"
+
+[[segments]]
+id = "1-s170b"
+start = 388.188
+end = 389.389
+speaker = "speaker_0"
+ja = "ローストチキン(半額)"
+zh = "烤鸡(半价)"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "闭店前剩下的商品名立即放大。"
+
+[[segments]]
+id = "1-s171"
+start = 389.389
+end = 392.693
+speaker = "speaker_0"
+ja = "税込1624円が812円です"
+zh = "含税1624日元 现在只要812日元"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "半价烤鸡后直接出含税价。"
+
+[[segments]]
+id = "1-s175"
+start = 392.693
+end = 395.295
+speaker = "speaker_0"
+ja = "銀色におめかしされたおにくが３つも入っていて"
+zh = "穿着银色礼服的肉肉 一盒足足三块"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "紧接价格介绍银色包装的三块肉。"
+
+[[segments]]
+id = "1-s175b"
+start = 395.295
+end = 396.63
+speaker = "speaker_0"
+ja = "お得ですね"
+zh = "真划算呢"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "三块肉之后直接换感想。"
+
+[[segments]]
+id = "1-s176"
+start = 396.63
+end = 398.031
+speaker = "speaker_0"
+ja = "そして続きまして"
+zh = "接下来是"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "感叹划算后立即介绍下一件。"
+
+[[segments]]
+id = "1-s177"
+start = 398.031
+end = 398.932
+speaker = "speaker_0"
+ja = "ジャジャーン"
+zh = "锵锵——"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "第二次揭晓紧跟引子。"
+
+[[segments]]
+id = "1-s179"
+start = 398.932
+end = 400.367
+speaker = "speaker_0"
+ja = "鶏の丸焼き(半額)"
+zh = "烤全鸡(半价)"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "音效后切整鸡大字。"
+
+[[segments]]
+id = "1-s180"
+start = 400.367
+end = 404.371
+speaker = "speaker_0"
+ja = "こちら2780円の半額で1390円"
+zh = "这只2780日元 半价1390日元"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "整鸡商品名后紧接折价。"
+
+[[segments]]
+id = "1-s183"
+start = 404.371
+end = 407.875
+speaker = "speaker_0"
+ja = "でっかいクリスマスの形をしていて壮観ですね"
+zh = "长得像个超大号的圣诞节 真壮观"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "价格直接切换为整鸡外观。"
+
+[[segments]]
+id = "1-s186"
+start = 409.076
+end = 409.91
+speaker = "speaker_0"
+ja = "以上"
+zh = "没了"
+
+[[segments]]
+id = "1-s187"
+start = 409.91
+end = 412.513
+speaker = "speaker_0"
+ja = "24日は半額ケーキ入手ならず"
+zh = "24号没能买到半价蛋糕"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "以上大字消失时立即开始总结。"
+
+[[segments]]
+id = "1-s188"
+start = 412.513
+end = 415.281
+speaker = "speaker_0"
+ja = "購入できたのは致死量の半額チキン"
+zh = "倒是买到了致死量的半价鸡"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "没买到蛋糕直接揭晓致死量的鸡。"
+
+[[segments]]
+id = "1-s189"
+start = 415.281
+end = 417.15
+speaker = "speaker_0"
+ja = "あとお水も買ってきました"
+zh = "对了 我还买了水"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "鸡的总结后立即补充水。"
+
+[[segments]]
+id = "1-s190"
+start = 417.15
+end = 417.917
+speaker = "speaker_0"
+ja = "あれっ"
+zh = "咦"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "说买了水后立刻换疑问。"
+
+[[segments]]
+id = "1-s191"
+start = 418.885
+end = 419.786
+speaker = "speaker_0"
+ja = "ｺﾚﾊｯ"
+zh = "这是"
+
+[[segments]]
+id = "1-s191b"
+start = 419.786
+end = 421.321
+speaker = "speaker_0"
+ja = "もしかしてっ"
+zh = "难道说"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "片假名惊叹紧接猜测。"
+
+[[segments]]
+id = "1-s192"
+start = 421.321
+end = 422.456
+speaker = "speaker_0"
+ja = "あこれ"
+zh = "啊 这是"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "猜测后立即换认出的反应。"
+
+[[segments]]
+id = "1-s193"
+start = 422.456
+end = 424.625
+speaker = "speaker_0"
+ja = "葡萄酒"
+zh = "葡萄酒"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "认出后直接给葡萄酒大字。"
+
+[[segments]]
+id = "1-s194"
+start = 424.625
+end = 426.693
+speaker = "speaker_0"
+ja = "ということは石ころも…"
+zh = "这么说来 石头也…"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "酒的大字退场立即换石头。"
+
+[[segments.skip_checks]]
+code = "ja_terminal_punctuation"
+reason = "石头会变成什么，原画以省略号留悬念。"
+
+[[segments.skip_checks]]
+code = "zh_terminal_punctuation"
+reason = "石头会变成什么，中文也停在省略号。"
+
+[[segments]]
+id = "1-s196a"
+start = 426.693
+end = 427.827
+speaker = "speaker_0"
+ja = "あっ、これはっ"
+zh = "啊，这是"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "省略号后紧接第二次发现。"
+
+[[segments.skip_checks]]
+code = "ja_common_punctuation"
+reason = "原字用顿号隔开两次短促语气。"
+
+[[segments.skip_checks]]
+code = "zh_common_punctuation"
+reason = "第二次认出食物时，保留原字两拍间的停顿。"
+
+[[segments]]
+id = "1-s196"
+start = 427.827
+end = 430.463
+speaker = "speaker_0"
+ja = "三層仕立てホイップデニッシュドーナツだ"
+zh = "三层奶油丹麦酥皮甜甜圈"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "感叹后一步亮出甜甜圈全名。"
+
+[[segments]]
+id = "1-s197"
+start = 430.463
+end = 432.131
+speaker = "speaker_0"
+ja = "まあクリスマスですから"
+zh = "毕竟是圣诞节嘛"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "商品名后立即解释圣诞奇迹。"
+
+[[segments]]
+id = "1-s197b"
+start = 432.131
+end = 434.134
+speaker = "speaker_0"
+ja = "これくらいの奇跡も起きますわな"
+zh = "发生这点奇迹也很正常"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "圣诞节紧接放大的奇迹字样。"
+
+[[segments]]
+id = "1-s198"
+start = 434.134
+end = 435.135
+speaker = "speaker_0"
+ja = "いただきます"
+zh = "我开动了"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "圣诞奇迹之后直接开吃。"
+
+[[segments]]
+id = "1-s199"
+start = 435.135
+end = 439.206
+speaker = "speaker_0"
+ja = "箸(スシロー)…しかありませんでしたけれども"
+zh = "筷子(寿司郎)…手边就这么一双"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "开吃后立即出现寿司郎筷子。"
+
+[[segments]]
+id = "1-s201"
+start = 440.273
+end = 442.575
+speaker = "speaker_0"
+ja = "箸…では難しいみたいなので"
+zh = "用筷子…好像有点难夹"
+
+[[segments]]
+id = "1-s201b"
+start = 442.575
+end = 443.81
+speaker = "speaker_0"
+ja = "かじります"
+zh = "直接啃吧"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "筷子难用逐字亮完紧接啃食大字。"
+
+[[segments]]
+id = "1-s202"
+start = 445.011
+end = 446.112
+speaker = "speaker_0"
+ja = "んー"
+zh = "嗯——"
+
+[[segments]]
+id = "1-s203"
+start = 446.112
+end = 448.848
+speaker = "speaker_0"
+ja = "もしかしたら温めた方が美味しいかも"
+zh = "说不定热一热会更好吃"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "咀嚼感叹后紧接加热建议。"
+
+[[segments]]
+id = "1-s204"
+start = 448.848
+end = 449.983
+speaker = "speaker_0"
+ja = "ﾌｰ"
+zh = "呼——"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "加热感想后直接换叹气声。"
+
+[[segments]]
+id = "1-s206"
+start = 449.983
+end = 451.952
+speaker = "speaker_0"
+ja = "食べても食べても無限に鶏肉"
+zh = "怎么吃都吃不完的鸡肉"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "叹气声后紧接无限鸡肉。"
+
+[[segments]]
+id = "1-s208"
+start = 451.952
+end = 453.887
+speaker = "speaker_0"
+ja = "この鶏肉の可食部の多さ"
+zh = "一只鸡能吃的地方可真多"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "无限鸡肉直接切换可食部分。"
+
+[[segments]]
+id = "1-s209"
+start = 453.887
+end = 456.823
+speaker = "speaker_0"
+ja = "そりゃ食肉としてメジャーに採用されるわけです"
+zh = "难怪鸡能成为肉食界的主力"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "可食部多的感想紧接食肉用途。"
+
+[[segments]]
+id = "1-s210"
+start = 456.823
+end = 459.092
+speaker = "speaker_0"
+ja = "モモとムネと手羽が全部入っている"
+zh = "鸡腿 鸡胸 鸡翅 一应俱全"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "用途说明后立即列各部位。"
+
+[[segments]]
+id = "1-s210b"
+start = 459.092
+end = 462.262
+speaker = "speaker_0"
+ja = "いっぴきの中にこんなに\n味の違う肉が入ってていいんですか"
+zh = "同一只鸡 味道能差这么多吗"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "列完各部位立即换两行设问。"
+
+[[segments]]
+id = "1-s211"
+start = 462.262
+end = 463.797
+speaker = "speaker_0"
+ja = "と思ってしまいますね"
+zh = "我都忍不住这么想了"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "两行设问直接切回感想。"
+
+[[segments]]
+id = "1-s212"
+start = 463.797
+end = 465.699
+speaker = "speaker_0"
+ja = "あとここカラスがすごい"
+zh = "还有 这儿的乌鸦可真多"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "感想后切夜景介绍乌鸦。"
+
+[[segments]]
+id = "1-s213"
+start = 465.699
+end = 468.535
+speaker = "speaker_0"
+ja = "ずっと早朝みたいな量のカラスがお喋りしていて"
+zh = "跟大清早似的 一大群乌鸦聊个没完"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "乌鸦多直接换早晨般的喧闹。"
+
+[[segments]]
+id = "1-s213b"
+start = 468.535
+end = 470.737
+speaker = "speaker_0"
+ja = "非常に…"
+zh = "好一个…"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "乌鸦聊天之后立即放大悬念词。"
+
+[[segments.skip_checks]]
+code = "ja_terminal_punctuation"
+reason = "原字省略号对应警报夜揭晓前的停顿。"
+
+[[segments.skip_checks]]
+code = "zh_terminal_punctuation"
+reason = "好一个后跟原画省略号，等下一拍再揭晓警报夜。"
+
+[[segments]]
+id = "1-s214"
+start = 471.305
+end = 472.472
+speaker = "speaker_0"
+ja = "SirenNight"
+zh = "警报夜"
+
+[[segments]]
+id = "1-s215"
+start = 472.472
+end = 474.374
+speaker = "speaker_0"
+ja = "せっかくなので混ざってみます"
+zh = "来都来了 我也加入试试"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "谐音标题后紧接加入乌鸦。"
+
+[[segments]]
+id = "1-s215b"
+start = 474.374
+end = 475.409
+speaker = "speaker_0"
+ja = "※音量注意"
+zh = "※注意音量"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "学叫前音量提示跟随上一句直接出现。"
+
+[[segments]]
+id = "1-s215c"
+start = 477.878
+end = 481.081
+speaker = "speaker_0"
+ja = "鳴き真似の調子◎"
+zh = "学乌鸦叫 状态◎"
+
+[[segments]]
+id = "1-s216"
+start = 482.382
+end = 484.684
+speaker = "speaker_0"
+ja = "うんうんなになに"
+zh = "嗯嗯 你们说什么"
+
+[[segments]]
+id = "1-s217"
+start = 484.684
+end = 487.22
+speaker = "speaker_0"
+ja = "「我々が本当のサンタCrows」"
+zh = "「我们才是真正的圣诞老鸦」"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "「なになに」直接换成乌鸦的引语大字。"
+
+[[segments]]
+id = "1-s218"
+start = 487.22
+end = 488.388
+speaker = "speaker_0"
+ja = "だそうです"
+zh = "它们是这么说的"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "乌鸦的引语消失时立即切回转述者的小字。"
+
+[[segments]]
+id = "1-s219"
+start = 488.388
+end = 489.122
+speaker = "speaker_0"
+ja = "確かに"
+zh = "也是"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "转述之后紧接肯定大字。"
+
+[[segments]]
+id = "1-s219b"
+start = 489.122
+end = 491.658
+speaker = "speaker_0"
+ja = "時間的にもちょうどお仕事中ですからね"
+zh = "这个点正是你们上班的时候呢"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "肯定回应直接换上班时间。"
+
+[[segments]]
+id = "1-s220"
+start = 491.658
+end = 493.193
+speaker = "speaker_0"
+ja = "失礼いたしました"
+zh = "打扰各位了"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "确认上班时间后立刻道歉。"
+
+[[segments]]
+id = "1-s221"
+start = 493.193
+end = 495.061
+speaker = "speaker_0"
+ja = "そしてご馳走様でした"
+zh = "那么 多谢款待"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "道歉后转回吃完的餐盒。"
+
+[[segments]]
+id = "1-s221b"
+start = 495.061
+end = 497.196
+speaker = "speaker_0"
+ja = "本当～～にお腹がいっぱいなので"
+zh = "实在是太～～撑了"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "餐后致谢紧跟强调吃饱了。"
+
+[[segments]]
+id = "1-s222"
+start = 497.196
+end = 499.599
+speaker = "speaker_0"
+ja = "おめかし三つ子チキンは持ち帰ります"
+zh = "穿银礼服的烤鸡三胞胎就打包带走吧"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "吃饱的强调后立即交代鸡肉去向。"
+
+[[segments]]
+id = "1-s223"
+start = 499.599
+end = 501.267
+speaker = "speaker_0"
+ja = "いけると思ったんですが…"
+zh = "还以为我能吃完呢…"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "打包说明后直接接自嘲。"
+
+[[segments.skip_checks]]
+code = "ja_terminal_punctuation"
+reason = "原画省略号保留没能吃完的尴尬。"
+
+[[segments.skip_checks]]
+code = "zh_terminal_punctuation"
+reason = "接着自嘲胃口，照原画留出欲言又止的省略号。"
+
+[[segments]]
+id = "1-s223b"
+start = 501.267
+end = 502.902
+speaker = "speaker_0"
+ja = "まあまあな年月を生きてきて"
+zh = "好歹也活了这么多年"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "以为能吃完的省略号后直接切感叹年月。"
+
+[[segments]]
+id = "1-s224"
+start = 502.902
+end = 505.138
+speaker = "speaker_0"
+ja = "まだ胃の許容量を理解していない"
+zh = "还没搞清楚自己能吃多少"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "活了这么久后直接点题胃容量。"
+
+[[segments]]
+id = "1-s225"
+start = 505.138
+end = 506.673
+speaker = "speaker_0"
+ja = "調査続行"
+zh = "继续调查"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "自嘲后立刻换调查继续大字。"
+
+[[segments]]
+id = "1-s227"
+start = 506.673
+end = 508.274
+speaker = "speaker_0"
+ja = "とはいえこの時間回れるのって"
+zh = "不过这个点还能逛的"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "调查大字直接切深夜街景。"
+
+[[segments]]
+id = "1-s227b"
+start = 508.274
+end = 510.009
+speaker = "speaker_0"
+ja = "コンビニくらいなんですよね"
+zh = "也就只有便利店了"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "能去的地方立即换成便利店。"
+
+[[segments]]
+id = "1-s228"
+start = 510.009
+end = 511.644
+speaker = "speaker_0"
+ja = "うーん在庫も少ないし"
+zh = "嗯 剩得也不多了"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "便利店后直接感叹存货少。"
+
+[[segments]]
+id = "1-s229"
+start = 511.644
+end = 513.913
+speaker = "speaker_0"
+ja = "ここから安くなる見込みもなさそうなので"
+zh = "再等下去估计也不会降价"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "库存少后紧接不易降价。"
+
+[[segments]]
+id = "1-s230"
+start = 513.913
+end = 515.748
+speaker = "speaker_0"
+ja = "一旦ネカフェ就寝"
+zh = "先去网吧睡一觉"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "不易降价后立即换网咖大字。"
+
+[[segments]]
+id = "1-s231"
+start = 515.748
+end = 517.483
+speaker = "speaker_0"
+ja = "朝に備えましょう"
+zh = "养足精神 早上再战"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "网咖就寝后紧接迎接早晨。"
+
+[[segments]]
+id = "1-s232"
+start = 521.621
+end = 522.789
+speaker = "speaker_0"
+ja = "おはようございます"
+zh = "早上好"
+
+[[segments]]
+id = "1-s232b"
+start = 522.789
+end = 523.923
+speaker = "speaker_0"
+ja = "あメリークリスマス"
+zh = "啊 圣诞快乐"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "早安之后独立换节日问候。"
+
+[[segments]]
+id = "1-s233"
+start = 523.923
+end = 525.792
+speaker = "speaker_0"
+ja = "気を引き締めてまいりましょう"
+zh = "打起精神来吧"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "圣诞祝福后紧接打起精神。"
+
+[[segments]]
+id = "1-s234"
+start = 525.792
+end = 527.36
+speaker = "speaker_0"
+ja = "クリスマスにふさわしい"
+zh = "圣诞节就该有这样的"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "打起精神后直接引出圣诞天气。"
+
+[[segments]]
+id = "1-s234b"
+start = 527.36
+end = 528.828
+speaker = "speaker_0"
+ja = "いい天気ですね"
+zh = "好天气啊"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "圣诞引子紧接好天气特写。"
+
+[[segments]]
+id = "1-s235"
+start = 528.828
+end = 529.329
+speaker = "speaker_0"
+ja = "そして"
+zh = "还有"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "天气大字消失立刻切连接词。"
+
+[[segments]]
+id = "1-s235b"
+start = 529.329
+end = 531.731
+speaker = "speaker_0"
+ja = "まだ本当にお腹がいっぱい"
+zh = "我到现在还撑得很"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "连接词之后直接放大强调饱腹。"
+
+[[segments]]
+id = "1-s236"
+start = 531.731
+end = 534.634
+speaker = "speaker_0"
+ja = "この程度でそうなってくると\n妊婦さんって大変すぎなので"
+zh = "我这就受不了了 孕妇得多辛苦啊"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "仍然很饱之后紧跟孕妇话题。"
+
+[[segments]]
+id = "1-s237"
+start = 534.634
+end = 536.803
+speaker = "speaker_0"
+ja = "電車では席を譲ろうと思います"
+zh = "以后坐电车我得给孕妇让座"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "孕妇辛苦后紧接让座。"
+
+[[segments]]
+id = "1-s238"
+start = 536.803
+end = 542.542
+speaker = "speaker_0"
+ja = "私の腹の中には死後の肉しか入っていないのに\n妊婦さんの腹の中には生前の肉が入っていて"
+zh = "我肚子里的肉都已经死了\n孕妇肚子里的肉可还没出生呢"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "让座话题立即接两行生死对比。"
+
+[[segments]]
+id = "1-s239"
+start = 542.542
+end = 543.977
+speaker = "speaker_0"
+ja = "格が違いすぎる"
+zh = "完全不是一个级别"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "生死对比直接切结论大字。"
+
+[[segments]]
+id = "1-s240"
+start = 543.977
+end = 545.445
+speaker = "speaker_0"
+ja = "席を譲ります"
+zh = "我让座"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "结论大字后立即再说让座。"
+
+[[segments]]
+id = "1-s241"
+start = 545.445
+end = 546.68
+speaker = "speaker_0"
+ja = "さてここから夜まで"
+zh = "好 从现在到晚上"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "让座大字切回街景旁白。"
+
+[[segments]]
+id = "1-s241b"
+start = 546.68
+end = 548.348
+speaker = "speaker_0"
+ja = "ノンストップで巡っていきます"
+zh = "咱们一刻不停地逛下去"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "从现在到晚上紧跟不停歇大字。"
+
+[[segments]]
+id = "1-s242"
+start = 548.348
+end = 550.884
+speaker = "speaker_0"
+ja = "結構コンビニでも\n当日販売のホールケーキを"
+zh = "不少便利店好像连圣诞节当天"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "不停歇的字幕后紧接便利店当日销售。"
+
+[[segments.skip_checks]]
+code = "ja_line_break_can_merge_soft"
+reason = "原画将便利店与当日销售的整蛋糕分两行。"
+
+[[segments]]
+id = "1-s243"
+start = 550.884
+end = 553.186
+speaker = "speaker_0"
+ja = "置いていないところも多いみたいですね"
+zh = "都没有整只蛋糕的现货"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "整蛋糕后立即切缺货情况。"
+
+[[segments]]
+id = "1-s244"
+start = 553.186
+end = 554.721
+speaker = "speaker_0"
+ja = "感触としては午前中か"
+zh = "我感觉上午"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "缺货情况直接转入打折时间。"
+
+[[segments]]
+id = "1-s245"
+start = 554.721
+end = 558.992
+speaker = "speaker_0"
+ja = "飛んで16時くらいから\n割引遭遇率が高かった気がします"
+zh = "还有下午4点往后 比较容易碰上打折"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "上午后直接跳到下午四点。"
+
+[[segments]]
+id = "1-s246"
+start = 558.992
+end = 560.86
+speaker = "speaker_0"
+ja = "ちなみにクリスマスケーキ半額部"
+zh = "对了 我们圣诞蛋糕半价部"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "折扣概率后立刻转社团话题。"
+
+[[segments]]
+id = "1-s247"
+start = 560.86
+end = 564.597
+speaker = "speaker_0"
+ja = "当日ツイッターにて\n皆様に戦果報告の呼びかけをしてみました"
+zh = "当天还在推特上号召大家来报战果"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "社团名称后立刻出推文和征集说明。"
+
+[[segments]]
+id = "1-s248"
+start = 564.597
+end = 567.901
+speaker = "speaker_0"
+ja = "勝利を勝ち取った半額部員の嬉しいお写真のほか"
+zh = "除了半价部社员晒的胜利照 还有"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "征集说明直接换战果照片。"
+
+[[segments]]
+id = "1-s249"
+start = 567.901
+end = 568.701
+speaker = "speaker_0"
+ja = "倍額部"
+zh = "双倍价部"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "照片之后第一条回帖直接出倍額部。"
+
+[[segments]]
+id = "1-s250"
+start = 568.701
+end = 569.435
+speaker = "speaker_0"
+ja = "定額部"
+zh = "原价部"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "倍額部直接换定額部。"
+
+[[segments]]
+id = "1-s251"
+start = 569.435
+end = 570.27
+speaker = "speaker_0"
+ja = "無料部"
+zh = "免费部"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "定額部紧跟無料部。"
+
+[[segments]]
+id = "1-s252"
+start = 570.27
+end = 571.671
+speaker = "speaker_0"
+ja = "親だけ焼肉部"
+zh = "只有爸妈吃烤肉部"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "免费部切父母吃烤肉的推文。"
+
+[[segments]]
+id = "1-s253"
+start = 571.671
+end = 573.373
+speaker = "speaker_0"
+ja = "親に懇願部"
+zh = "求爸妈部"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "烤肉部后紧接求父母的推文。"
+
+[[segments]]
+id = "1-s254"
+start = 573.373
+end = 575.341
+speaker = "speaker_0"
+ja = "ケーキの味を忘れてしまった部"
+zh = "忘了蛋糕啥味部"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "求父母部后直接换忘了蛋糕味。"
+
+[[segments]]
+id = "1-s254b"
+start = 575.341
+end = 578.344
+speaker = "speaker_0"
+ja = "様々な類似部の戦果報告をいただいております"
+zh = "各路兄弟社团也都来报了战果"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "最后一个社团名称后立即切回总结。"
+
+[[segments]]
+id = "1-s255"
+start = 578.344
+end = 579.679
+speaker = "speaker_0"
+ja = "ご報告いただいた皆様"
+zh = "各位来报战果的朋友"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "介绍各部战果后紧接称呼。"
+
+[[segments]]
+id = "1-s256"
+start = 579.679
+end = 580.947
+speaker = "speaker_0"
+ja = "ありがとうございました"
+zh = "非常感谢大家"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "向报战果的各位直接致谢。"
+
+[[segments]]
+id = "1-s257"
+start = 580.947
+end = 582.015
+speaker = "speaker_0"
+ja = "さてここからは"
+zh = "好 接下来"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "致谢后直接引出接下来的行程。"
+
+[[segments]]
+id = "1-s257b"
+start = 582.015
+end = 584.384
+speaker = "speaker_0"
+ja = "ただただ延々と店舗をめぐる映像"
+zh = "这没完没了的逛店画面"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "引子紧接接连跑店的大字。"
+
+[[segments]]
+id = "1-s258"
+start = 584.384
+end = 586.253
+speaker = "speaker_0"
+ja = "ダイジェストでお送りしております"
+zh = "就让大家看个精华版吧"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "逛店画面说明后直接换精简播放。"
+
+[[segments]]
+id = "1-s259"
+start = 586.253
+end = 588.588
+speaker = "speaker_0"
+ja = "スーパーって離れたところに点在しているので"
+zh = "超市东一家西一家 隔得挺远"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "精简播放后直接解释超市分布。"
+
+[[segments]]
+id = "1-s260"
+start = 588.588
+end = 591.257
+speaker = "speaker_0"
+ja = "都度大きめのスーパーが多めにある場所を目指して"
+zh = "所以我专挑大超市扎堆的地方去"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "超市分布紧接选路原则。"
+
+[[segments]]
+id = "1-s261"
+start = 591.257
+end = 593.727
+speaker = "speaker_0"
+ja = "その道中で寄れそうな店舗を片っ端から"
+zh = "一路上能顺便逛的店"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "目的地直接换沿途店铺。"
+
+[[segments]]
+id = "1-s262"
+start = 593.727
+end = 595.662
+speaker = "speaker_0"
+ja = "巡りに巡っていったわけなんですが"
+zh = "我也挨家挨户逛了个遍"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "沿途店铺紧接跑店动作。"
+
+[[segments]]
+id = "1-s263"
+start = 595.662
+end = 597.831
+speaker = "speaker_0"
+ja = "全てを己の足で行っているため"
+zh = "全程就靠我这两条腿"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "跑店后立刻切全凭双脚。"
+
+[[segments]]
+id = "1-s264"
+start = 597.831
+end = 600.634
+speaker = "speaker_0"
+ja = "せめて自転車で回ればよかったですよね"
+zh = "怎么着也该骑辆自行车的"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "步行后紧接自行车感想。"
+
+[[segments]]
+id = "1-s265"
+start = 600.634
+end = 601.835
+speaker = "speaker_0"
+ja = "今気づきました"
+zh = "我刚想到"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "自行车后立即给才发现的特写。"
+
+[[segments]]
+id = "1-s267"
+start = 601.835
+end = 606.139
+speaker = "speaker_0"
+ja = "車があれば5倍くらいの量周れていそうですよね"
+zh = "要是开车 逛的店估计能有现在的5倍"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "才发现之后直接换汽车效率。"
+
+[[segments]]
+id = "1-s268"
+start = 606.139
+end = 608.208
+speaker = "speaker_0"
+ja = "ただ今回はいろんな店舗を巡っていますが"
+zh = "不过 这回我虽然跑了这么多店"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "开车假设立刻转回实际行程。"
+
+[[segments]]
+id = "1-s269"
+start = 608.208
+end = 610.043
+speaker = "speaker_0"
+ja = "狙いを定めた2～3店舗で"
+zh = "感觉还是选准2～3家"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "逛遍多店之后直接强调锁定两三家。"
+
+[[segments]]
+id = "1-s270"
+start = 610.043
+end = 612.812
+speaker = "speaker_0"
+ja = "目を光らせておく\n戦い方のほうが良さそうです"
+zh = "守在店里盯紧了 这招更管用"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "锁定门店接两行战术。"
+
+[[segments]]
+id = "1-s271"
+start = 612.812
+end = 616.015
+speaker = "speaker_0"
+ja = "なんか今か今かと皆が獲物を睨んでいる姿勢って"
+zh = "大家死盯着猎物 就等着出手那一刻"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "战术后立即换大家盯猎物。"
+
+[[segments]]
+id = "1-s273"
+start = 616.015
+end = 618.751
+speaker = "speaker_0"
+ja = "椅子取りゲームみたいで面白いですよね"
+zh = "跟玩抢椅子似的 还挺有意思"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "盯着猎物之后直接切抢椅子。"
+
+[[segments]]
+id = "1-s274"
+start = 618.751
+end = 621.654
+speaker = "speaker_0"
+ja = "そして半額部として元も子もないことを言うと"
+zh = "说句砸我们半价部招牌的话"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "抢椅子后直接引出半价部发言。"
+
+[[segments]]
+id = "1-s275"
+start = 621.654
+end = 624.323
+speaker = "speaker_0"
+ja = "コンビニの半額ってスーパーの定価の高さなので"
+zh = "便利店打完五折 跟超市原价差不多"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "发言开头紧接便利店和超市比价。"
+
+[[segments]]
+id = "1-s276"
+start = 624.323
+end = 625.725
+speaker = "speaker_0"
+ja = "コンビニの半額を狙うなら"
+zh = "与其等便利店打五折"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "价格比较后紧接等待半价的假设。"
+
+[[segments]]
+id = "1-s277"
+start = 625.725
+end = 629.762
+speaker = "speaker_0"
+ja = "素直に好きなタイミングで\nスーパーの定価を買った方が良さそう"
+zh = "还不如想吃就去超市买原价的"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "等待半价的假设直接切换超市建议。"
+
+[[segments]]
+id = "1-s278"
+start = 629.762
+end = 632.231
+speaker = "speaker_0"
+ja = "マップを見ながら巡っていて5,6箇所くらい"
+zh = "我照着地图找过去 有五六家店"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "超市建议后立刻转到地图。"
+
+[[segments.skip_checks]]
+code = "ja_common_punctuation"
+reason = "原画以半角逗号分隔概数5和6。"
+
+[[segments]]
+id = "1-s279"
+start = 632.231
+end = 634.567
+speaker = "speaker_0"
+ja = "すでに無くなっている店舗"
+zh = "早就没了"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "地图上的数量后立即放大已关店。"
+
+[[segments]]
+id = "1-s280"
+start = 634.567
+end = 636.669
+speaker = "speaker_0"
+ja = "時の流れを感じました"
+zh = "顿感岁月流逝"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "门店消失后紧跟时间感叹。"
+
+[[segments]]
+id = "1-s281"
+start = 636.669
+end = 638.437
+speaker = "speaker_0"
+ja = "マップ上ではまだ営業しているのって"
+zh = "可地图上还显示营业中"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "感叹过后立刻回到地图营业状态。"
+
+[[segments]]
+id = "1-s282"
+start = 638.437
+end = 641.674
+speaker = "speaker_0"
+ja = "若干世界線がズレたみたいで\nちょっと面白いですよね"
+zh = "像是世界线错开了一点 还挺有意思"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "营业状态后紧接世界线联想。"
+
+[[segments]]
+id = "1-s283"
+start = 641.674
+end = 642.675
+speaker = "speaker_0"
+ja = "スマホの中では今なお"
+zh = "说不定在手机里"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "世界线之后直接切手机。"
+
+[[segments]]
+id = "1-s283b"
+start = 642.675
+end = 645.111
+speaker = "speaker_0"
+ja = "いらっしゃいませしているのかもしれないんですが"
+zh = "他们还在喊着欢迎光临呢"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "手机中紧接想象的招呼声。"
+
+[[segments]]
+id = "1-s284"
+start = 645.111
+end = 647.547
+speaker = "speaker_0"
+ja = "本当に無駄足なので勘弁してください"
+zh = "可我是真白跑啊 饶了我吧"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "迎客的想象立即转成白跑抱怨。"
+
+[[segments]]
+id = "1-s285"
+start = 647.547
+end = 649.248
+speaker = "speaker_0"
+ja = "そういえば24日の序盤に"
+zh = "说起来 24号刚出发那会儿"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "抱怨后立即转到24日。"
+
+[[segments]]
+id = "1-s286"
+start = 649.248
+end = 651.751
+speaker = "speaker_0"
+ja = "せっかくなので記録がてら\nスレを立ててみたところ"
+zh = "我顺手开了个帖 记录一下战况"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "24日紧接开帖记录。"
+
+[[segments]]
+id = "1-s287"
+start = 651.751
+end = 654.22
+speaker = "speaker_0"
+ja = "早々にクリスマス自体の是非を問われ"
+zh = "一上来就被质问圣诞节到底该不该过"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "发帖之后直接给出质疑圣诞的回复。"
+
+[[segments]]
+id = "1-s287b"
+start = 654.22
+end = 655.088
+speaker = "speaker_0"
+ja = "叱られ"
+zh = "还挨了顿骂"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "质疑圣诞之后换挨骂特写。"
+
+[[segments]]
+id = "1-s288"
+start = 655.088
+end = 656.055
+speaker = "speaker_0"
+ja = "レス21(うち自レス9)"
+zh = "21条回复(自回9条)"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "挨骂之后立刻公布回帖和自回数量。"
+
+[[segments]]
+id = "1-s288b"
+start = 656.055
+end = 656.489
+speaker = "speaker_0"
+ja = "えー"
+zh = "呃——"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "回复数后直接切迟疑的小字。"
+
+[[segments]]
+id = "1-s289"
+start = 656.489
+end = 658.257
+speaker = "speaker_0"
+ja = "かなりの盛りあがりということで"
+zh = "就这样 在一片热烈的气氛中"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "短促的迟疑后立即放大强调热闹。"
+
+[[segments]]
+id = "1-s290"
+start = 658.257
+end = 660.46
+speaker = "speaker_0"
+ja = "幕を下ろしておりますね"
+zh = "落下了帷幕"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "热闹之后紧接落幕并淡出黑场。"
+
+[[segments]]
+id = "1-s291"
+start = 661.227
+end = 663.063
+speaker = "speaker_0"
+ja = "さて24時になりました"
+zh = "好 现在是24点"
+
+[[segments]]
+id = "1-s292"
+start = 663.063
+end = 666.266
+speaker = "speaker_0"
+ja = "近くのコンビニはほとんどが\nケーキの在庫なしということで"
+zh = "附近的便利店几乎都没蛋糕了"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "24时报时后直接换为库存说明。"
+
+[[segments]]
+id = "1-s293"
+start = 666.266
+end = 668.768
+speaker = "speaker_0"
+ja = "ここで活動を終了したいと思います"
+zh = "今天的社团活动就到这里"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "切近景即宣布结束。"
+
+[[segments]]
+id = "1-s294"
+start = 668.768
+end = 670.203
+speaker = "speaker_0"
+ja = "お疲れ様でした"
+zh = "大家辛苦了"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "结束语直接切大字。"
+
+[[segments]]
+id = "1-s295"
+start = 670.203
+end = 671.437
+speaker = "speaker_0"
+ja = "それでは公園にて"
+zh = "接下来就在公园里"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "换景即出公园引语。"
+
+[[segments]]
+id = "1-s295b"
+start = 671.437
+end = 673.306
+speaker = "speaker_0"
+ja = "戦利品のお披露目です"
+zh = "给大家展示一下战利品"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "战利品标题紧跟公园引语。"
+
+[[segments]]
+id = "1-s296"
+start = 673.306
+end = 675.475
+speaker = "speaker_0"
+ja = "本日はチキンが半額でも購入せず"
+zh = "今天连半价鸡我都没买"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "展示标题直接换成鸡肉说明。"
+
+[[segments]]
+id = "1-s296b"
+start = 675.475
+end = 677.644
+speaker = "speaker_0"
+ja = "半額ケーキのみを購入しております"
+zh = "只买了半价蛋糕"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "直接从没买鸡切到只买蛋糕。"
+
+[[segments]]
+id = "1-s297"
+start = 677.644
+end = 678.778
+speaker = "speaker_0"
+ja = "まだあるので"
+zh = "因为鸡还没吃完"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "上一句刚结束就切大字解释原因。"
+
+[[segments]]
+id = "1-s298"
+start = 678.778
+end = 680.48
+speaker = "speaker_0"
+ja = "まずはケーキその①"
+zh = "首先是蛋糕①"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "切到第一份即显示编号。"
+
+[[segments]]
+id = "1-s299"
+start = 680.48
+end = 682.482
+speaker = "speaker_0"
+ja = "チョコボンブ3.5号！"
+zh = "3.5号巧克力炸弹！"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "编号即切巧克力蛋糕名。"
+
+[[segments.skip_checks]]
+code = "ja_common_punctuation"
+reason = "3.5号中的小数点表示商品尺寸。"
+
+[[segments.skip_checks]]
+code = "zh_common_punctuation"
+reason = "蛋糕尺寸是3.5号，保留小数点。"
+
+[[segments]]
+id = "1-s301"
+start = 682.482
+end = 686.186
+speaker = "speaker_0"
+ja = "ローソンで2700円が半額1350円"
+zh = "罗森2700日元 半价1350日元"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "商品名直切罗森价格。"
+
+[[segments]]
+id = "1-s303"
+start = 686.186
+end = 688.321
+speaker = "speaker_0"
+ja = "なんと11:00に買えちゃっている"
+zh = "没想到11:00就买到了"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "价格后立即出现11点大字。"
+
+[[segments]]
+id = "1-s304"
+start = 688.321
+end = 689.89
+speaker = "speaker_0"
+ja = "滑り止め合格した気持ちで"
+zh = "跟考上了保底学校似的"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "11点大字直切保底比喻。"
+
+[[segments]]
+id = "1-s304b"
+start = 689.89
+end = 692.425
+speaker = "speaker_0"
+ja = "午後の心持ちが違いましたね"
+zh = "下午逛起来心里就踏实多了"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "保底比喻后放大强调午後。"
+
+[[segments]]
+id = "1-s305"
+start = 692.425
+end = 693.86
+speaker = "speaker_0"
+ja = "続いてケーキその②"
+zh = "接下来是蛋糕②"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "下午心情后直切第二份。"
+
+[[segments]]
+id = "1-s306"
+start = 693.86
+end = 695.361
+speaker = "speaker_0"
+ja = "ブッシュドノエル"
+zh = "圣诞树桩蛋糕"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "第二份编号立即换为品名。"
+
+[[segments]]
+id = "1-s307"
+start = 695.361
+end = 698.831
+speaker = "speaker_0"
+ja = "ローソンで832円が半額の416円"
+zh = "罗森832日元 半价416日元"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "树桩蛋糕名后紧接价格。"
+
+[[segments]]
+id = "1-s309"
+start = 698.831
+end = 700.734
+speaker = "speaker_0"
+ja = "こちらも12:00に発見"
+zh = "这份也是12:00就找到了"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "价格直接切12点大字。"
+
+[[segments]]
+id = "1-s309b"
+start = 700.734
+end = 703.002
+speaker = "speaker_0"
+ja = "むしろこの先買え過ぎてまずいのではないかと"
+zh = "照这样下去 买太多了可怎么办"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "12点后立即切到担心买太多。"
+
+[[segments]]
+id = "1-s310"
+start = 703.002
+end = 705.505
+speaker = "speaker_0"
+ja = "幸先が逆不安になってきましたね"
+zh = "开局太顺 我反倒慌了"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "买太多的后半句无缝换行。"
+
+[[segments]]
+id = "1-s311"
+start = 705.505
+end = 707.841
+speaker = "speaker_0"
+ja = "続いてケーキその③"
+zh = "接下来是蛋糕③"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "不安话音落下换第三份。"
+
+[[segments]]
+id = "1-s312"
+start = 707.841
+end = 710.01
+speaker = "speaker_0"
+ja = "ガトーフレーズ4号！"
+zh = "4号草莓奶油蛋糕！"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "编号直切4号品名。"
+
+[[segments]]
+id = "1-s313"
+start = 710.01
+end = 714.114
+speaker = "speaker_0"
+ja = "セブンイレブンで3780円が1890円"
+zh = "7-Eleven 3780日元降到1890日元"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "4号品名立即换成购买价。"
+
+[[segments]]
+id = "1-s314"
+start = 714.114
+end = 716.182
+speaker = "speaker_0"
+ja = "16:00に購入していますね"
+zh = "这份是16:00买的"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "购买价直切16点。"
+
+[[segments]]
+id = "1-s315"
+start = 716.182
+end = 717.617
+speaker = "speaker_0"
+ja = "これこれこれ～"
+zh = "对对对 就是这个～"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "16点后立刻切蛋糕特写。"
+
+[[segments]]
+id = "1-s316"
+start = 717.617
+end = 718.451
+speaker = "speaker_0"
+ja = "でっかい立派な"
+zh = "又大又气派"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "拖音后直接切形容词。"
+
+[[segments]]
+id = "1-s317"
+start = 718.451
+end = 720.586
+speaker = "speaker_0"
+ja = "ザ・クリスマスケーキの形"
+zh = "这才是圣诞蛋糕该有的样子"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "形容词直切圣诞蛋糕大字。"
+
+[[segments]]
+id = "1-s318"
+start = 720.586
+end = 722.422
+speaker = "speaker_0"
+ja = "続いてケーキその④"
+zh = "接下来是蛋糕④"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "圣诞蛋糕特写直接切第四份。"
+
+[[segments]]
+id = "1-s319"
+start = 722.422
+end = 724.591
+speaker = "speaker_0"
+ja = "二個入りいちごのショートケーキ"
+zh = "两块装草莓切片蛋糕"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "第四份编号立即换品名。"
+
+[[segments]]
+id = "1-s320"
+start = 724.591
+end = 728.228
+speaker = "speaker_0"
+ja = "ファミリーマートで978円が489円"
+zh = "全家978日元降到489日元"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "双块装名称直接换成全家价格。"
+
+[[segments]]
+id = "1-s322"
+start = 728.228
+end = 730.73
+speaker = "speaker_0"
+ja = "23時ギリギリに購入しました"
+zh = "赶在23点前买到的"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "全家价格直切23时。"
+
+[[segments]]
+id = "1-s323"
+start = 730.73
+end = 734.267
+speaker = "speaker_0"
+ja = "ここでコンビニ四天王のケーキが全て揃いましたね"
+zh = "这下便利店四天王可算凑齐了"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "23时后直切四天王总结。"
+
+[[segments]]
+id = "1-s324"
+start = 734.267
+end = 734.868
+speaker = "speaker_0"
+ja = "そう"
+zh = "没错"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "四天王后立即接短促转折。"
+
+[[segments]]
+id = "1-s325"
+start = 734.868
+end = 737.07
+speaker = "speaker_0"
+ja = "今回購入できた半額ケーキ全て"
+zh = "这次买到的半价蛋糕"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "そう后立即换成揭晓前半句。"
+
+[[segments]]
+id = "1-s325b"
+start = 737.07
+end = 739.205
+speaker = "speaker_0"
+ja = "コンビニエンスストア産"
+zh = "全是便利店出品"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "全て直接切到产地大字。"
+
+[[segments]]
+id = "1-s326"
+start = 739.506
+end = 742.275
+speaker = "speaker_0"
+ja = "そして半額部として元も子もないことを言うと"
+zh = "说句砸我们半价部招牌的话"
+
+[[segments]]
+id = "1-s327"
+start = 742.275
+end = 744.911
+speaker = "speaker_0"
+ja = "コンビニの半額ってスーパーの定価の高さなので"
+zh = "便利店打完五折 跟超市原价差不多"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "回放开头直切价格比较。"
+
+[[segments]]
+id = "1-s329"
+start = 744.911
+end = 746.312
+speaker = "speaker_0"
+ja = "コンビニの半額を狙うなら"
+zh = "与其等便利店打五折"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "回放价格比较后立即提条件。"
+
+[[segments]]
+id = "1-s330"
+start = 746.312
+end = 750.249
+speaker = "speaker_0"
+ja = "素直に好きなタイミングで\nスーパーの定価を買った方が良さそう"
+zh = "还不如想吃就去超市买原价的"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "条件句立即转双行结论。"
+
+[[segments]]
+id = "1-s331"
+start = 750.249
+end = 751.517
+speaker = "speaker_0"
+ja = "コンビニの半額を狙うなら"
+zh = "与其等便利店打五折"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "第二轮回放无缝重播条件句。"
+
+[[segments]]
+id = "1-s332"
+start = 751.517
+end = 755.554
+speaker = "speaker_0"
+ja = "素直に好きなタイミングで\nスーパーの定価を買った方が良さそう"
+zh = "还不如想吃就去超市买原价的"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "放大回放中条件句直接接结论。"
+
+[[segments]]
+id = "1-s334"
+start = 755.755
+end = 757.156
+speaker = "speaker_0"
+ja = "コンビニの半額を狙うなら"
+zh = "与其等便利店打五折"
+
+[[segments]]
+id = "1-s335"
+start = 757.156
+end = 758.858
+speaker = "speaker_0"
+ja = "スーパーの定価を買った方が"
+zh = "买超市原价的…"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "切面部特写同时跳到被截断的结论。"
+
+[[segments.skip_checks]]
+code = "zh_terminal_punctuation"
+reason = "第三次回放切断句尾，省略号标明中断。"
+
+[[segments]]
+id = "1-s337"
+start = 759.125
+end = 761.061
+speaker = "speaker_0"
+ja = "いやー買えてよかったですね"
+zh = "哎呀 能买到真是太好了"
+
+[[segments]]
+id = "1-s338"
+start = 761.061
+end = 762.128
+speaker = "speaker_0"
+ja = "半額のケーキ"
+zh = "半价蛋糕"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "感叹后直切半价蛋糕大字。"
+
+[[segments]]
+id = "1-s338b"
+start = 762.128
+end = 763.163
+speaker = "speaker_0"
+ja = "こんなにたくさん…"
+zh = "买了这么多…"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "切蛋糕盒特写即出数量铺垫。"
+
+[[segments.skip_checks]]
+code = "ja_terminal_punctuation"
+reason = "原画以三点悬停，下一拍才揭晓四份。"
+
+[[segments.skip_checks]]
+code = "zh_terminal_punctuation"
+reason = "跟随底字停在数量揭晓前。"
+
+[[segments]]
+id = "1-s338c"
+start = 763.163
+end = 763.896
+speaker = "speaker_0"
+ja = "四つも"
+zh = "整整四份"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "省略号后立刻切四份大字。"
+
+[[segments]]
+id = "1-s339"
+start = 763.896
+end = 765.698
+speaker = "speaker_0"
+ja = "いや～よかったですね～"
+zh = "哎呀～真好啊～"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "四份后立即重说感叹。"
+
+[[segments]]
+id = "1-s340"
+start = 765.698
+end = 766.232
+speaker = "speaker_0"
+ja = "半額の"
+zh = "半价的"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "第二次感叹后即出被打断的半价字样。"
+
+[[segments]]
+id = "1-s340b"
+start = 766.232
+end = 768.434
+speaker = "speaker_0"
+ja = "さすがに昨日の丸鶏が消化されて"
+zh = "昨天那一整只鸡总算消化完了"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "半額の被整鸡话题打断。"
+
+[[segments]]
+id = "1-s340c"
+start = 768.434
+end = 769.902
+speaker = "speaker_0"
+ja = "お腹がぺこぺこ"
+zh = "肚子饿扁了"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "整鸡消化后直接出现肚饿一句。"
+
+[[segments]]
+id = "1-s341"
+start = 769.902
+end = 772.138
+speaker = "speaker_0"
+ja = "ゲット順にいただいていきましょう"
+zh = "咱们按到手的顺序吃吧"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "肚饿直切进食顺序。"
+
+[[segments]]
+id = "1-s342"
+start = 772.138
+end = 773.506
+speaker = "speaker_0"
+ja = "まずはチョコボンブ(1350)"
+zh = "先吃巧克力炸弹(1350)"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "顺序后立即切第一份价格。"
+
+[[segments]]
+id = "1-s342b"
+start = 773.506
+end = 774.774
+speaker = "speaker_0"
+ja = "いただきます"
+zh = "我开动了"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "1350日元蛋糕后立即说开动。"
+
+[[segments]]
+id = "1-s343"
+start = 776.242
+end = 777.143
+speaker = "speaker_0"
+ja = "甘い"
+zh = "好甜"
+
+[[segments]]
+id = "1-s344"
+start = 777.143
+end = 780.246
+speaker = "speaker_0"
+ja = "思ったより濃厚でねっとり系の高級感あるクリーム"
+zh = "这奶油比想象中浓稠 口感很高级"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "甘い大字直接换为奶油口感。"
+
+[[segments]]
+id = "1-s345"
+start = 780.246
+end = 782.248
+speaker = "speaker_0"
+ja = "甘さが疲れに沁みます"
+zh = "累了一天 这口甜太治愈了"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "奶油口感后马上转缓解疲劳。"
+
+[[segments]]
+id = "1-s346"
+start = 782.248
+end = 784.116
+speaker = "speaker_0"
+ja = "3号やら4号やら5号やら"
+zh = "什么3号4号5号的"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "甜味感想直切尺寸列举。"
+
+[[segments]]
+id = "1-s346b"
+start = 784.116
+end = 786.085
+speaker = "speaker_0"
+ja = "大きさが分からなかったので賭けでしたが"
+zh = "我也不知道有多大 只能赌一把"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "列完尺寸立即解释赌一把。"
+
+[[segments]]
+id = "1-s347"
+start = 786.085
+end = 788.454
+speaker = "speaker_0"
+ja = "これには食い切り勝利を確信"
+zh = "一看这大小 稳了 绝对吃得完"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "尺寸说明后立即换成胜利宣言。"
+
+[[segments]]
+id = "1-s348"
+start = 788.454
+end = 789.155
+speaker = "speaker_0"
+ja = "ペロリ"
+zh = "秒光"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "胜利宣言后立即亮出吃光短句。"
+
+[[segments]]
+id = "1-s348b"
+start = 789.155
+end = 790.656
+speaker = "speaker_0"
+ja = "ご馳走様でした"
+zh = "多谢款待"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "ペロリ直切第一份餐后致谢。"
+
+[[segments]]
+id = "1-s349"
+start = 790.656
+end = 792.425
+speaker = "speaker_0"
+ja = "お次はブッシュドノエル(416)"
+zh = "接着是圣诞树桩蛋糕(416)"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "致谢直切下一份树桩蛋糕。"
+
+[[segments]]
+id = "1-s350"
+start = 792.425
+end = 793.826
+speaker = "speaker_0"
+ja = "いただきます"
+zh = "我开动了"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "树桩蛋糕名直接接开动。"
+
+[[segments]]
+id = "1-s351"
+start = 795.895
+end = 796.762
+speaker = "speaker_0"
+ja = "飲料"
+zh = "饮料"
+
+[[segments]]
+id = "1-s352"
+start = 796.762
+end = 798.964
+speaker = "speaker_0"
+ja = "さっきと違ってゆるいタイプのクリームなので"
+zh = "这款奶油比刚才的稀多了"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "飲料大字直切质地说明。"
+
+[[segments]]
+id = "1-s353"
+start = 798.964
+end = 801.001
+speaker = "speaker_0"
+ja = "ゴクゴクと言う感じですね"
+zh = "感觉能咕嘟咕嘟喝下去"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "质地说明后立即换成拟声词。"
+
+[[segments]]
+id = "1-s354"
+start = 801.001
+end = 803.036
+speaker = "speaker_0"
+ja = "次はもっと大事に食べたいです…"
+zh = "下次得慢慢品了…"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "吞咽拟声直切反思。"
+
+[[segments.skip_checks]]
+code = "ja_terminal_punctuation"
+reason = "原字三点表示吃太快后的懊悔。"
+
+[[segments.skip_checks]]
+code = "zh_terminal_punctuation"
+reason = "跟随原字保留吃太快后的欲言又止。"
+
+[[segments]]
+id = "1-s354b"
+start = 803.036
+end = 804.47
+speaker = "speaker_0"
+ja = "ご馳走様でした"
+zh = "多谢款待"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "反思句随空盒换为餐后致谢。"
+
+[[segments]]
+id = "1-s355"
+start = 804.47
+end = 806.973
+speaker = "speaker_0"
+ja = "さあお次はガトーフレーズ4号"
+zh = "接下来是4号草莓奶油蛋糕"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "致谢后即切4号蛋糕。"
+
+[[segments]]
+id = "1-s356"
+start = 806.973
+end = 809.943
+speaker = "speaker_0"
+ja = "美しさを保つ透明なヴェールを\n剥がしていきます"
+zh = "来揭开这层守护美貌的透明面纱"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "4号蛋糕名紧接撕膜说明。"
+
+[[segments]]
+id = "1-s357"
+start = 809.943
+end = 811.511
+speaker = "speaker_0"
+ja = "ふわふわですね"
+zh = "好松软啊"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "撕膜解说直切松软感想。"
+
+[[segments]]
+id = "1-s358"
+start = 811.511
+end = 814.38
+speaker = "speaker_0"
+ja = "それではいただきます"
+zh = "那我开动了"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "松软感想后立刻说开动。"
+
+[[segments]]
+id = "1-s359"
+start = 814.768
+end = 815.568
+speaker = "speaker_0"
+ja = "うーん"
+zh = "嗯——"
+
+[[segments]]
+id = "1-s361"
+start = 815.615
+end = 817.317
+speaker = "speaker_0"
+ja = "生クリーム"
+zh = "鲜奶油"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "尝味的鼻音刚落即切鲜奶油大字。"
+
+[[segments]]
+id = "1-s362"
+start = 817.317
+end = 818.485
+speaker = "speaker_0"
+ja = "クリームがホイップじゃなくて"
+zh = "这用的不是普通的打发奶油"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "鲜奶油直切奶油类型解释。"
+
+[[segments]]
+id = "1-s362b"
+start = 818.485
+end = 819.886
+speaker = "speaker_0"
+ja = "生クリームです"
+zh = "是鲜奶油"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "否定前一种奶油后直接切正解。"
+
+[[segments]]
+id = "1-s363"
+start = 819.886
+end = 822.655
+speaker = "speaker_0"
+ja = "チープじゃないミルキーさが嬉しいですね"
+zh = "这奶香一点都不廉价 真开心"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "正解即换成奶味感想。"
+
+[[segments]]
+id = "1-s364"
+start = 822.655
+end = 824.624
+speaker = "speaker_0"
+ja = "嬉しいんですが"
+zh = "开心是开心"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "重复嬉しい转折时直接换字。"
+
+[[segments]]
+id = "1-s365"
+start = 824.624
+end = 826.86
+speaker = "speaker_0"
+ja = "ちょっと手が止まってるか？"
+zh = "我这手是不是停住了？"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "转折后立即切疑问大字。"
+
+[[segments]]
+id = "1-s365b"
+start = 826.86
+end = 828.661
+speaker = "speaker_0"
+ja = "ということでジャジャーン"
+zh = "锵锵——"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "疑问后马上引出新道具。"
+
+[[segments]]
+id = "1-s366"
+start = 828.661
+end = 831.831
+speaker = "speaker_0"
+ja = "牛乳(半額)"
+zh = "牛奶(半价)"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "拟声后立刻切牛乳大字。"
+
+[[segments]]
+id = "1-s367"
+start = 831.831
+end = 834.067
+speaker = "speaker_0"
+ja = "牛乳のお力をそこそこに借りつつ"
+zh = "靠着牛奶帮了不少忙"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "牛乳大字直切借助牛奶。"
+
+[[segments]]
+id = "1-s368"
+start = 834.067
+end = 835.702
+speaker = "speaker_0"
+ja = "無事完食いたしました"
+zh = "顺利吃完了"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "借助牛奶后立即宣布吃完。"
+
+[[segments]]
+id = "1-s369"
+start = 835.702
+end = 837.003
+speaker = "speaker_0"
+ja = "1時間かけて"
+zh = "花了整整一小时"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "完食后立即切耗时大字。"
+
+[[segments]]
+id = "1-s369b"
+start = 837.003
+end = 838.471
+speaker = "speaker_0"
+ja = "ご馳走様でした"
+zh = "多谢款待"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "耗时直切第三份餐后致谢。"
+
+[[segments]]
+id = "1-s370"
+start = 838.471
+end = 839.773
+speaker = "speaker_0"
+ja = "いやーチョコレートボンブも"
+zh = "哎呀 巧克力炸弹"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "致谢后立刻开始列举。"
+
+[[segments]]
+id = "1-s370b"
+start = 839.773
+end = 841.007
+speaker = "speaker_0"
+ja = "ブッシュドノエルも"
+zh = "圣诞树桩蛋糕"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "列举第二份时立即放大换字。"
+
+[[segments]]
+id = "1-s371"
+start = 841.007
+end = 842.175
+speaker = "speaker_0"
+ja = "ガトーフレーズも"
+zh = "草莓奶油蛋糕"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "列举第三份时再次放大。"
+
+[[segments]]
+id = "1-s371b"
+start = 842.175
+end = 843.776
+speaker = "speaker_0"
+ja = "さらに牛乳まで"
+zh = "就连牛奶"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "列举完蛋糕紧接牛奶。"
+
+[[segments]]
+id = "1-s371c"
+start = 843.776
+end = 845.511
+speaker = "speaker_0"
+ja = "全部半額でカロリーも半分♪"
+zh = "全都半价 热量也减半♪"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "牛奶后立即切到热量减半。"
+
+[[segments]]
+id = "1-s372"
+start = 845.511
+end = 852.818
+speaker = "speaker_0"
+ja = "美味しかったですね"
+zh = "真好吃啊"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "热量后直切渐隐的感叹。"
+
+[[segments]]
+id = "1-s373"
+start = 866.799
+end = 867.834
+speaker = "speaker_0"
+ja = "ということで"
+zh = "那么"
+
+[[segments]]
+id = "1-s373b"
+start = 867.834
+end = 868.568
+speaker = "speaker_0"
+ja = "結果！"
+zh = "结论！"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "转场词直接切结果标题。"
+
+[[segments]]
+id = "1-s373c"
+start = 868.568
+end = 870.403
+speaker = "speaker_0"
+ja = "半額のチキンも半額のケーキも"
+zh = "半价鸡和半价蛋糕"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "标题直切半价鸡肉与蛋糕。"
+
+[[segments]]
+id = "1-s373d"
+start = 870.403
+end = 871.404
+speaker = "speaker_0"
+ja = "買える！"
+zh = "都能买到！"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "列举后立即揭晓能买到。"
+
+[[segments]]
+id = "1-s374"
+start = 871.404
+end = 873.94
+speaker = "speaker_0"
+ja = "収穫量はチキン2・ケーキ4"
+zh = "战果是鸡肉2份·蛋糕4份"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "结论直切数目统计。"
+
+[[segments]]
+id = "1-s374b"
+start = 873.94
+end = 874.774
+speaker = "speaker_0"
+ja = "かかったお値段"
+zh = "一共花了多少呢"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "数目统计后立即列价格标题。"
+
+[[segments]]
+id = "1-s375"
+start = 874.774
+end = 876.543
+speaker = "speaker_0"
+ja = "ローストチキン812円"
+zh = "烤鸡812日元"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "价格标题直切烤鸡。"
+
+[[segments]]
+id = "1-s376"
+start = 876.543
+end = 878.845
+speaker = "speaker_0"
+ja = "丸焼き1390円"
+zh = "烤全鸡1390日元"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "烤鸡价格立即换为整鸡价格。"
+
+[[segments]]
+id = "1-s377"
+start = 878.845
+end = 881.381
+speaker = "speaker_0"
+ja = "チョコボンブ3.5号1350円"
+zh = "3.5号巧克力炸弹1350日元"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "整鸡后直切巧克力蛋糕。"
+
+[[segments.skip_checks]]
+code = "ja_common_punctuation"
+reason = "结算中3.5号是尺寸，保留小数点。"
+
+[[segments.skip_checks]]
+code = "zh_common_punctuation"
+reason = "结算沿用3.5号商品尺寸。"
+
+[[segments]]
+id = "1-s378"
+start = 881.381
+end = 883.917
+speaker = "speaker_0"
+ja = "ガトーフレーズ4号1750円"
+zh = "4号草莓奶油蛋糕1750日元"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "结算第二个蛋糕紧接前项。"
+
+[[segments]]
+id = "1-s378b"
+start = 883.917
+end = 885.585
+speaker = "speaker_0"
+ja = "ブッシュドノエル416円"
+zh = "圣诞树桩蛋糕416日元"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "4号蛋糕金额直接换树桩蛋糕。"
+
+[[segments]]
+id = "1-s379"
+start = 885.585
+end = 887.787
+speaker = "speaker_0"
+ja = "ショートケーキ489円"
+zh = "草莓切片蛋糕489日元"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "树桩蛋糕金额直切最后一项。"
+
+[[segments]]
+id = "1-s380"
+start = 887.787
+end = 890.189
+speaker = "speaker_0"
+ja = "合計6,207円"
+zh = "合计6,207日元"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "最后一项后立即切合计。"
+
+[[segments.skip_checks]]
+code = "ja_common_punctuation"
+reason = "原画合计按千位分隔。"
+
+[[segments.skip_checks]]
+code = "zh_common_punctuation"
+reason = "总额与原画同用千分位逗号。"
+
+[[segments]]
+id = "1-s382"
+start = 890.189
+end = 893.159
+speaker = "speaker_0"
+ja = "＋宿泊＋交通費＋雑費もろもろ合わせて"
+zh = "＋住宿费＋交通费＋各种杂费"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "合计后紧接另算的三项支出。"
+
+[[segments]]
+id = "1-s383"
+start = 893.159
+end = 894.46
+speaker = "speaker_0"
+ja = "約一万円"
+zh = "约一万日元"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "其他支出直切约一万。"
+
+[[segments]]
+id = "1-s384"
+start = 894.46
+end = 895.861
+speaker = "speaker_0"
+ja = "今回周った店舗"
+zh = "这次跑了多少家店"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "总开销后立即切店铺话题。"
+
+[[segments]]
+id = "1-s385"
+start = 895.861
+end = 897.863
+speaker = "speaker_0"
+ja = "多分153店舗"
+zh = "大概153家"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "店铺标题立即换成带多分的数字。"
+
+[[segments]]
+id = "1-s385b"
+start = 897.863
+end = 899.432
+speaker = "speaker_0"
+ja = "見かけたサンタの数"
+zh = "遇到的圣诞老人"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "店数直切圣诞老人统计。"
+
+[[segments]]
+id = "1-s386"
+start = 899.432
+end = 900.833
+speaker = "speaker_0"
+ja = "49人"
+zh = "49人"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "圣诞老人统计标题直切人数。"
+
+[[segments]]
+id = "1-s387"
+start = 900.833
+end = 903.569
+speaker = "speaker_0"
+ja = "歩数は2.7万歩と5.2万歩"
+zh = "两天分别走了2.7万步和5.2万步"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "人数立即换成两日步数。"
+
+[[segments.skip_checks]]
+code = "ja_common_punctuation"
+reason = "两天的万步数都有小数点。"
+
+[[segments.skip_checks]]
+code = "zh_common_punctuation"
+reason = "两天的步数与原画一样精确到千步。"
+
+[[segments]]
+id = "1-s388"
+start = 903.569
+end = 905.671
+speaker = "speaker_0"
+ja = "いや～さすがに疲れましたね"
+zh = "哎呀～真是累坏了"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "步数后立即感叹疲劳。"
+
+[[segments]]
+id = "1-s389"
+start = 905.671
+end = 907.173
+speaker = "speaker_0"
+ja = "足よりも荷物が重くて"
+zh = "腿还好 主要是行李太重"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "疲劳感叹紧接行李重量。"
+
+[[segments]]
+id = "1-s390"
+start = 907.173
+end = 909.942
+speaker = "speaker_0"
+ja = "相対的に首が伸びた"
+zh = "显得脖子都变长了"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "行李重量直切脖子变长大字。"
+
+[[segments]]
+id = "1-s391"
+start = 909.942
+end = 912.278
+speaker = "speaker_0"
+ja = "ほとんどずっと歩き続けていたわけですが"
+zh = "这两天我几乎一直在走"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "脖子大字切回步行经历。"
+
+[[segments]]
+id = "1-s392"
+start = 912.278
+end = 917.183
+speaker = "speaker_0"
+ja = "車とかいう座っているだけで\n目的地に着くことのできる文明の素晴らしさ"
+zh = "坐上车就能到目的地 这发明有多伟大"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "步行感言直切两行乘车感言。"
+
+[[segments]]
+id = "1-s394"
+start = 917.183
+end = 918.651
+speaker = "speaker_0"
+ja = "身に沁みましたね"
+zh = "我算是切身体会到了"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "乘车感言末尾直接放大。"
+
+[[segments]]
+id = "1-s395"
+start = 918.651
+end = 920.786
+speaker = "speaker_0"
+ja = "ちなみに26日にもケーキ屋さんで"
+zh = "对了 到了26号"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "感言后立即补充26日情况。"
+
+[[segments]]
+id = "1-s396"
+start = 920.786
+end = 923.589
+speaker = "speaker_0"
+ja = "クリスマス商品が2,3割引で売っていましたよ"
+zh = "蛋糕店的圣诞商品还在打七八折呢"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "26日场景紧接折扣幅度。"
+
+[[segments.skip_checks]]
+code = "ja_common_punctuation"
+reason = "原画2,3割引用逗号表示两三成折扣。"
+
+[[segments]]
+id = "1-s397"
+start = 923.589
+end = 926.859
+speaker = "speaker_0"
+ja = "クリスマスケーキ半額部は\n楽しいので存続してほしいですが"
+zh = "圣诞蛋糕半价部这么好玩\n我当然希望能一直办下去"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "折扣直切希望社团继续的感想。"
+
+[[segments]]
+id = "1-s398"
+start = 926.859
+end = 928.728
+speaker = "speaker_0"
+ja = "このまま食品ロスがどんどんなくなって"
+zh = "可要是食物浪费越来越少"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "社团存续后立即转到食品浪费。"
+
+[[segments]]
+id = "1-s399"
+start = 928.728
+end = 931.764
+speaker = "speaker_0"
+ja = "部活が消滅せざるを得ない状況になったとしたら"
+zh = "少到有一天半价部不得不解散"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "减少食品浪费直切社团消失假设。"
+
+[[segments]]
+id = "1-s400"
+start = 931.764
+end = 934.967
+speaker = "speaker_0"
+ja = "それはそれで清々しく\n成部仏できるのかもしれません"
+zh = "那我说不定就能安心地一部成佛了"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "消失假设后立即出成部仏双关。"
+
+[[segments]]
+id = "1-s401"
+start = 934.967
+end = 938.204
+speaker = "speaker_0"
+ja = "むしろメリークリスマスに\nメリーバッドエンドの味がして"
+zh = "圣诞快乐 还附赠一个快乐的坏结局"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "成部仏直切两行メリー双关。"
+
+[[segments]]
+id = "1-s402"
+start = 938.204
+end = 939.605
+speaker = "speaker_0"
+ja = "かなりお得"
+zh = "真划算"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "双关后立即放大划算二字。"
+
+[[segments]]
+id = "1-s403"
+start = 939.605
+end = 941.941
+speaker = "speaker_0"
+ja = "廃部になる前にみなさんも一度入部して"
+zh = "趁半价部还在 大家也来入个社"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "划算后马上邀请入部。"
+
+[[segments]]
+id = "1-s403b"
+start = 941.941
+end = 943.409
+speaker = "speaker_0"
+ja = "当事者になってみては"
+zh = "亲身体验一回"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "入部邀请直切当事者大字。"
+
+[[segments]]
+id = "1-s404"
+start = 943.409
+end = 944.71
+speaker = "speaker_0"
+ja = "いかがでしょうか"
+zh = "怎么样"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "当事者后马上换为问句结尾。"
+
+[[segments]]
+id = "1-s405"
+start = 944.71
+end = 947.613
+speaker = "speaker_0"
+ja = "ちなみに今年の25日は雨だったわけですが"
+zh = "话说今年25号下的是雨"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "问句结束即切25日下雨。"
+
+[[segments]]
+id = "1-s406"
+start = 947.613
+end = 950.883
+speaker = "speaker_0"
+ja = "そんな雨が雪へと変わった\nタイミングは26日だったので"
+zh = "等到雨变成雪 已经是26号了"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "25日下雨直切26日转雪。"
+
+[[segments]]
+id = "1-s407"
+start = 950.883
+end = 953.753
+speaker = "speaker_0"
+ja = "24日の夜更け過ぎが26日となり"
+zh = "所以24号的深夜一过就是26号"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "雨雪转换直接接24日深夜的推论。"
+
+[[segments]]
+id = "1-s408"
+start = 953.753
+end = 956.288
+speaker = "speaker_0"
+ja = "若干の時差が生じている模様"
+zh = "看来是有点时差"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "推论后立刻揭晓时差。"
+
+[[segments]]
+id = "1-s409"
+start = 956.288
+end = 957.29
+speaker = "speaker_0"
+ja = "皆様各自！"
+zh = "各位！"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "时差直切各自的短促呼吁。"
+
+[[segments]]
+id = "1-s410"
+start = 957.29
+end = 960.26
+speaker = "speaker_0"
+ja = "年越しまでに調整しておくようにしましょう"
+zh = "记得在跨年前自己把时差调回来"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "呼吁一结束即放大跨年提醒。"
+
+[[segments]]
+id = "1-s411"
+start = 960.26
+end = 962.128
+speaker = "speaker_0"
+ja = "ソリデワァ"
+zh = "那就拜啦"
+
+[[segments.skip_checks]]
+code = "subtitle_gap_too_short"
+reason = "跨年提醒直接切片假名告别。"

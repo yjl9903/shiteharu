@@ -1,0 +1,33 @@
+directory = ".cache/fonts"
+
+[diamond]
+source = "../../fonts/fengyasong/MaoKenWangFengYaSong.ttf"
+events = ["1-s9", "1-s11.3", "1-s12", "1-s14.2", "1-s37", "1-s44", "1-s64", "1-s68.2", "1-s79", "1-s89", "1-s103.3", "1-s104", "1-s109.2", "1-s111", "1-s149", "1-s156", "1-s162", "1-s170b", "1-s175b", "1-s183", "1-s197b", "1-s232b", "1-s256", "1-s294", "1-s315", "1-s317", "1-s338", "1-s356", "1-s362b"]
+family = "HangakubuDiamondSC"
+license = "../../fonts/fengyasong/OFL.txt"
+license_name = "OFL-FengYaSong.txt"
+
+[diamond.provenance]
+source = "https://github.com/maoken-fonts/fengyasong"
+reference_style = "Akano Alice, visual identification only; no proprietary outlines used"
+limitation = "Chinese approximation using FengYaSong and diamond terminals, subset to the listed captions."
+
+[fracture]
+original = "../../fonts/genkai/Genkaimincho.ttf"
+fallback = "../../fonts/mincho/SourceHanSerifSC-Heavy.otf"
+original_label = "Genkai Mincho original outline"
+fallback_label = "Source Han Serif SC Heavy + static fracture approximation"
+license = "../../fonts/mincho/LICENSE.txt"
+fallback_license_name = "OFL-SourceHanSerif.txt"
+original_license_name = "OFL-Genkai.txt"
+original_license_note = "Derivative design: FLOP DESIGN / Genkai Mincho (https://booth.pm/ja/items/1028548)."
+
+[[fracture.jobs]]
+family = "HangakubuFractureSC"
+text = "就算打了五折也贵得离谱原价我可买不起跟着大家对口型街上还有少特别调皮的圣诞老人警报夜让座只爸妈吃烤肉部"
+melt = false
+
+[fracture.provenance]
+original_source = "https://booth.pm/ja/items/1028548"
+sc_source = "https://github.com/adobe-fonts/source-han-serif"
+limitation = "Limited caption font. Missing simplified Chinese glyphs use deterministic fractured Source Han Serif outlines; not an identification of the original video font."

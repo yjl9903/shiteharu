@@ -1,0 +1,15 @@
+created_by = "681f5c"
+start = 505.138
+end = 506.673
+
+[[operations]]
+op = "delete"
+segment_id = "1-s226"
+reason = "零时长的「行」并入完整的「調査続行」。"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s225"
+start = 505.138
+end = 506.673
+ja = "調査続行"

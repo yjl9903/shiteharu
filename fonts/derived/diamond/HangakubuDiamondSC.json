@@ -1,0 +1,481 @@
+{
+  "source": "https://github.com/maoken-fonts/fengyasong",
+  "reference_style": "Akano Alice, visual identification only; no proprietary outlines used",
+  "limitation": "Chinese approximation using FengYaSong and diamond terminals, subset to the listed captions.",
+  "family": "HangakubuDiamondSC",
+  "events": [
+    "1-s9",
+    "1-s11.3",
+    "1-s12",
+    "1-s14.2",
+    "1-s37",
+    "1-s44",
+    "1-s64",
+    "1-s68.2",
+    "1-s79",
+    "1-s89",
+    "1-s103.3",
+    "1-s104",
+    "1-s109.2",
+    "1-s111",
+    "1-s149",
+    "1-s156",
+    "1-s162",
+    "1-s170b",
+    "1-s175b",
+    "1-s183",
+    "1-s197b",
+    "1-s232b",
+    "1-s256",
+    "1-s294",
+    "1-s315",
+    "1-s317",
+    "1-s338",
+    "1-s356",
+    "1-s362b"
+  ],
+  "coverage": "圣诞节(+平安夜)蛋糕！圆蛋糕上抹一层雪白的鲜奶油 再点缀上红草莓梦想的形状今年我加入了「圣诞蛋糕半价部」看着就开心圣诞弥撒「恭喜您！」还领了个巧克力派 真开心真欢乐啊切片拼成的整只蛋糕七折烤鸡半价所以我就拿下了真让人兴奋呢＝ 一份让我吃一堑长一智的圣诞礼物因为这里能看到东京晴空塔烤鸡(半价)真划算呢长得像个超大号的圣诞节 真壮观发生这点奇迹也很正常啊 圣诞快乐非常感谢大家大家辛苦了对对对 就是这个～这才是圣诞蛋糕该有的样子半价蛋糕来揭开这层守护美貌的透明面纱是鲜奶油",
+  "italic": false,
+  "synthesis": false,
+  "glyphs": {
+    " ": {
+      "decorations": 0
+    },
+    "(": {
+      "decorations": 0
+    },
+    ")": {
+      "decorations": 0
+    },
+    "+": {
+      "decorations": 0
+    },
+    "「": {
+      "decorations": 1
+    },
+    "」": {
+      "decorations": 1
+    },
+    "一": {
+      "decorations": 2
+    },
+    "七": {
+      "decorations": 1
+    },
+    "上": {
+      "decorations": 4
+    },
+    "下": {
+      "decorations": 2
+    },
+    "东": {
+      "decorations": 4
+    },
+    "个": {
+      "decorations": 1
+    },
+    "为": {
+      "decorations": 2
+    },
+    "乐": {
+      "decorations": 2
+    },
+    "也": {
+      "decorations": 2
+    },
+    "了": {
+      "decorations": 1
+    },
+    "京": {
+      "decorations": 3
+    },
+    "人": {
+      "decorations": 0
+    },
+    "今": {
+      "decorations": 1
+    },
+    "以": {
+      "decorations": 2
+    },
+    "价": {
+      "decorations": 1
+    },
+    "份": {
+      "decorations": 2
+    },
+    "像": {
+      "decorations": 3
+    },
+    "克": {
+      "decorations": 5
+    },
+    "入": {
+      "decorations": 0
+    },
+    "兴": {
+      "decorations": 2
+    },
+    "再": {
+      "decorations": 4
+    },
+    "切": {
+      "decorations": 3
+    },
+    "划": {
+      "decorations": 3
+    },
+    "到": {
+      "decorations": 6
+    },
+    "力": {
+      "decorations": 2
+    },
+    "加": {
+      "decorations": 4
+    },
+    "半": {
+      "decorations": 5
+    },
+    "发": {
+      "decorations": 1
+    },
+    "只": {
+      "decorations": 1
+    },
+    "号": {
+      "decorations": 3
+    },
+    "吃": {
+      "decorations": 4
+    },
+    "呢": {
+      "decorations": 4
+    },
+    "啊": {
+      "decorations": 0
+    },
+    "喜": {
+      "decorations": 9
+    },
+    "因": {
+      "decorations": 4
+    },
+    "圆": {
+      "decorations": 1
+    },
+    "圣": {
+      "decorations": 6
+    },
+    "堑": {
+      "decorations": 10
+    },
+    "塔": {
+      "decorations": 10
+    },
+    "壮": {
+      "decorations": 6
+    },
+    "夜": {
+      "decorations": 2
+    },
+    "大": {
+      "decorations": 3
+    },
+    "奇": {
+      "decorations": 6
+    },
+    "奋": {
+      "decorations": 7
+    },
+    "奶": {
+      "decorations": 3
+    },
+    "子": {
+      "decorations": 3
+    },
+    "守": {
+      "decorations": 3
+    },
+    "安": {
+      "decorations": 2
+    },
+    "家": {
+      "decorations": 0
+    },
+    "对": {
+      "decorations": 4
+    },
+    "就": {
+      "decorations": 0
+    },
+    "层": {
+      "decorations": 5
+    },
+    "巧": {
+      "decorations": 4
+    },
+    "常": {
+      "decorations": 2
+    },
+    "平": {
+      "decorations": 4
+    },
+    "年": {
+      "decorations": 4
+    },
+    "开": {
+      "decorations": 4
+    },
+    "弥": {
+      "decorations": 2
+    },
+    "形": {
+      "decorations": 6
+    },
+    "很": {
+      "decorations": 3
+    },
+    "得": {
+      "decorations": 0
+    },
+    "心": {
+      "decorations": 1
+    },
+    "快": {
+      "decorations": 6
+    },
+    "恭": {
+      "decorations": 8
+    },
+    "您": {
+      "decorations": 2
+    },
+    "想": {
+      "decorations": 4
+    },
+    "感": {
+      "decorations": 5
+    },
+    "成": {
+      "decorations": 0
+    },
+    "我": {
+      "decorations": 3
+    },
+    "所": {
+      "decorations": 3
+    },
+    "才": {
+      "decorations": 3
+    },
+    "折": {
+      "decorations": 4
+    },
+    "护": {
+      "decorations": 4
+    },
+    "抹": {
+      "decorations": 6
+    },
+    "拼": {
+      "decorations": 7
+    },
+    "拿": {
+      "decorations": 6
+    },
+    "揭": {
+      "decorations": 4
+    },
+    "撒": {
+      "decorations": 8
+    },
+    "整": {
+      "decorations": 9
+    },
+    "明": {
+      "decorations": 5
+    },
+    "是": {
+      "decorations": 5
+    },
+    "晴": {
+      "decorations": 10
+    },
+    "智": {
+      "decorations": 6
+    },
+    "有": {
+      "decorations": 4
+    },
+    "来": {
+      "decorations": 5
+    },
+    "样": {
+      "decorations": 7
+    },
+    "梦": {
+      "decorations": 4
+    },
+    "欢": {
+      "decorations": 1
+    },
+    "正": {
+      "decorations": 6
+    },
+    "油": {
+      "decorations": 5
+    },
+    "派": {
+      "decorations": 0
+    },
+    "点": {
+      "decorations": 3
+    },
+    "烤": {
+      "decorations": 7
+    },
+    "片": {
+      "decorations": 3
+    },
+    "物": {
+      "decorations": 2
+    },
+    "状": {
+      "decorations": 4
+    },
+    "生": {
+      "decorations": 6
+    },
+    "白": {
+      "decorations": 2
+    },
+    "的": {
+      "decorations": 2
+    },
+    "看": {
+      "decorations": 5
+    },
+    "真": {
+      "decorations": 0
+    },
+    "着": {
+      "decorations": 6
+    },
+    "礼": {
+      "decorations": 2
+    },
+    "空": {
+      "decorations": 4
+    },
+    "算": {
+      "decorations": 5
+    },
+    "糕": {
+      "decorations": 6
+    },
+    "红": {
+      "decorations": 4
+    },
+    "纱": {
+      "decorations": 1
+    },
+    "缀": {
+      "decorations": 3
+    },
+    "美": {
+      "decorations": 9
+    },
+    "能": {
+      "decorations": 5
+    },
+    "节": {
+      "decorations": 5
+    },
+    "苦": {
+      "decorations": 8
+    },
+    "草": {
+      "decorations": 8
+    },
+    "莓": {
+      "decorations": 9
+    },
+    "蛋": {
+      "decorations": 4
+    },
+    "观": {
+      "decorations": 1
+    },
+    "让": {
+      "decorations": 5
+    },
+    "诞": {
+      "decorations": 5
+    },
+    "该": {
+      "decorations": 3
+    },
+    "谢": {
+      "decorations": 6
+    },
+    "貌": {
+      "decorations": 2
+    },
+    "超": {
+      "decorations": 8
+    },
+    "辛": {
+      "decorations": 6
+    },
+    "还": {
+      "decorations": 3
+    },
+    "这": {
+      "decorations": 3
+    },
+    "迹": {
+      "decorations": 3
+    },
+    "透": {
+      "decorations": 4
+    },
+    "部": {
+      "decorations": 5
+    },
+    "里": {
+      "decorations": 4
+    },
+    "长": {
+      "decorations": 4
+    },
+    "雪": {
+      "decorations": 13
+    },
+    "非": {
+      "decorations": 8
+    },
+    "面": {
+      "decorations": 7
+    },
+    "领": {
+      "decorations": 3
+    },
+    "鲜": {
+      "decorations": 7
+    },
+    "鸡": {
+      "decorations": 3
+    },
+    "！": {
+      "decorations": 0
+    },
+    "＝": {
+      "decorations": 0
+    },
+    "～": {
+      "decorations": 0
+    }
+  },
+  "spacing": "按可见字宽居中。单侧留白一般为 27 单位，半角括号与加号为 42，方引号与叹号为 75。"
+}

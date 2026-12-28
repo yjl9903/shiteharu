@@ -1,0 +1,26 @@
+created_by = "92340a"
+start = 482.382
+end = 488.388
+
+[[operations]]
+op = "edit"
+segment_id = "1-s216"
+start = 482.382
+end = 484.684
+ja = "うんうんなになに"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s217"
+start = 484.684
+end = 487.220
+ja = "「我々が本当のサンタCrows」"
+skip_checks = [{ code = "subtitle_gap_too_short", reason = "「なになに」直接换成乌鸦的引语大字。" }]
+
+[[operations]]
+op = "edit"
+segment_id = "1-s218"
+start = 487.220
+end = 488.388
+ja = "だそうです"
+skip_checks = [{ code = "subtitle_gap_too_short", reason = "乌鸦的引语消失时立即切回转述者的小字。" }]

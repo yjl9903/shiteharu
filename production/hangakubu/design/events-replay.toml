@@ -1,0 +1,177 @@
+[[events]]
+id = "1-s326"
+font_role = "round"
+fontsize = 101
+y = 918
+source_boxes = [[0, 923, 1920, 1080]]
+color = "706A6A"
+outline = 5.7
+source_style = "雪花回放，逐次切大"
+effect = "distress"
+amplitude = 0.68
+glitch_windows_ms = [[0, 70]]
+max_width = 2500
+interference_bands = [[1367, 1400, 855, 859, 9], [1501, 1534, 877, 881, 9], [1568, 1601, 903, 907, -9], [1835, 1868, 881, 885, -9], [1968, 2001, 862, 866, -9], [2101, 2134, 900, 904, -9], [2168, 2201, 866, 870, 9], [2302, 2335, 836, 840, 9], [2569, 2602, 843, 847, 9]]
+extra_tags = "\\fade(162,0,0,0,310,310,2769)"
+outline_color = "040304"
+soft_shadow = {spread=7, blur=5, x=0, y=1, alpha="62"}
+
+[[events]]
+id = "1-s327"
+font_role = "round"
+fontsize = 101
+y = 918
+source_boxes = [[0, 923, 1920, 1080]]
+color = "706A6A"
+outline = 5.7
+source_style = "雪花回放，逐次切大"
+effect = "distress"
+amplitude = 0.68
+glitch_windows_ms = [[0, 70]]
+max_width = 2500
+interference_bands = [[200, 233, 836, 840, 9], [400, 433, 903, 907, -9], [467, 500, 866, 870, 9], [600, 633, 873, 877, 9], [667, 700, 866, 870, -9], [734, 767, 855, 859, 9], [801, 834, 855, 859, -9], [934, 967, 900, 904, -9], [1134, 1167, 828, 832, 9], [1535, 1568, 825, 829, 9], [1601, 1634, 855, 859, -9], [1668, 1701, 873, 877, 9], [1801, 1834, 832, 836, 9], [2002, 2035, 903, 907, -9], [2135, 2168, 881, 885, -9], [2202, 2235, 821, 825, 9], [2402, 2435, 836, 840, -9], [2469, 2502, 862, 866, 9], [2536, 2569, 900, 904, -9]]
+outline_color = "040304"
+soft_shadow = {spread=7, blur=5, x=0, y=1, alpha="62"}
+
+[[events]]
+id = "1-s329"
+font_role = "round"
+fontsize = 101
+y = 918
+source_boxes = [[0, 923, 1920, 1080]]
+color = "706A6A"
+outline = 5.7
+source_style = "雪花回放，逐次切大"
+effect = "distress"
+amplitude = 0.68
+glitch_windows_ms = [[0, 70]]
+max_width = 2500
+interference_bands = [[100, 133, 832, 836, 9], [166, 199, 903, 907, -9], [233, 266, 903, 907, 9], [367, 400, 903, 907, 9], [1034, 1067, 817, 821, 9], [1234, 1267, 900, 904, -9]]
+outline_color = "040304"
+soft_shadow = {spread=7, blur=5, x=0, y=1, alpha="62"}
+
+[[events]]
+id = "1-s330"
+font_role = "mincho"
+fontsize = 135
+y = 777
+source_boxes = [[0, 782, 1920, 1080]]
+color = "706A6A"
+outline = 3.4
+source_style = "雪花回放，逐次切大"
+effect = "distress"
+amplitude = 0.68
+glitch_windows_ms = [[0, 70]]
+max_width = 2500
+interference_bands = [[33, 66, 675, 679, 9], [100, 133, 746, 750, -9], [167, 200, 723, 727, 9], [367, 400, 708, 712, -9], [434, 467, 708, 712, 9], [634, 667, 753, 757, -9], [701, 734, 697, 701, 9], [767, 800, 701, 705, -9], [901, 934, 648, 652, -9], [1034, 1067, 742, 746, -9], [1101, 1134, 772, 776, 9], [1168, 1201, 765, 769, -9], [1235, 1268, 727, 731, 9], [1301, 1334, 765, 769, -9], [1768, 1801, 678, 682, 9], [3103, 3136, 693, 697, 9], [3170, 3203, 667, 671, -9], [3303, 3336, 645, 649, -9], [3370, 3403, 671, 675, 9], [3504, 3537, 753, 757, 9], [3570, 3603, 675, 679, -9], [3637, 3670, 708, 712, 9], [3704, 3737, 671, 675, -9], [3837, 3870, 667, 671, -9], [3904, 3937, 716, 720, 9]]
+outline_color = "040304"
+soft_shadow = {spread=12, blur=13, x=0, y=0, alpha="10"}
+
+[[events]]
+id = "1-s331"
+font_role = "round"
+fontsize = 149
+y = 926
+source_boxes = [[0, 931, 1920, 1080]]
+color = "706A6A"
+outline = 7.6
+source_style = "雪花回放，逐次切大"
+effect = "distress"
+amplitude = 0.68
+glitch_windows_ms = [[0, 70]]
+max_width = 2500
+interference_bands = [[34, 67, 795, 799, -9], [100, 133, 836, 840, 9], [234, 267, 855, 859, 9], [701, 734, 828, 832, -9]]
+outline_color = "040304"
+soft_shadow = {spread=10, blur=7, x=0, y=1, alpha="62"}
+
+[[events]]
+id = "1-s332"
+font_role = "mincho"
+fontsize = 177
+y = 694
+source_boxes = [[0, 699, 1920, 1080]]
+color = "706A6A"
+outline = 4.3
+source_style = "雪花回放，逐次切大"
+effect = "distress"
+amplitude = 0.68
+glitch_windows_ms = [[0, 70]]
+max_width = 2500
+interference_bands = [[100, 133, 543, 547, -9], [501, 534, 592, 596, -9], [701, 734, 588, 592, 9], [767, 800, 540, 544, -9], [901, 934, 581, 585, -9], [968, 1001, 513, 517, 9], [1034, 1067, 551, 555, -9], [1101, 1134, 585, 589, 9], [1168, 1201, 671, 675, -9], [1235, 1268, 592, 596, 9], [1368, 1401, 633, 637, 9], [1768, 1801, 588, 592, 9], [2102, 2135, 633, 637, -9], [2903, 2936, 633, 637, -9], [3103, 3136, 513, 517, 9], [3237, 3270, 656, 660, 9], [3303, 3336, 532, 536, -9], [3637, 3670, 521, 525, 9], [3704, 3737, 652, 656, -9], [3770, 3803, 596, 600, 9]]
+outline_color = "040304"
+soft_shadow = {spread=15, blur=16, x=0, y=0, alpha="10"}
+
+[[events]]
+id = "flash-map"
+supplemental = true
+start = 755.554
+end = 755.722
+text_ja = "ップを見ながら巡っていて5,6箇所くら"
+text_zh = "照着地图找过去 有五六家店"
+font_role = "round"
+x = 960
+y = 912
+align = 2
+fontsize = 149
+color = "706A6A"
+outline = 7.6
+source_boxes = [[0, 926, 1920, 1080]]
+source_style = "回放中闪过上段结尾，保留切断处"
+evidence = ["frames/inserts/index.json"]
+outline_color = "040304"
+soft_shadow = {spread=10, blur=7, x=0, y=1, alpha="62"}
+
+[[events]]
+id = "flash-price"
+supplemental = true
+start = 755.722
+end = 755.755
+text_ja = "ってスーパーの定"
+text_zh = "跟超市原价"
+font_role = "round"
+x = 960
+y = 843
+align = 2
+fontsize = 258
+color = "706A6A"
+outline = 12
+source_boxes = [[0, 848, 1920, 1080]]
+source_style = "再推近时闪过前句中段一帧"
+evidence = ["frames/inserts/index.json"]
+outline_color = "040304"
+soft_shadow = {spread=15, blur=10, x=0, y=1, alpha="62"}
+
+[[events]]
+id = "1-s334"
+font_role = "round"
+fontsize = 258
+y = 843
+source_boxes = [[0, 848, 1920, 1080]]
+color = "706A6A"
+outline = 12
+source_style = "雪花回放，逐次切大"
+effect = "distress"
+amplitude = 0.68
+glitch_windows_ms = [[0, 70]]
+max_width = 2500
+interference_bands = [[0, 33, 652, 656, -9], [66, 99, 633, 637, 9], [133, 166, 742, 746, -9], [800, 833, 708, 712, -9], [867, 900, 731, 735, 9], [934, 967, 735, 739, -9]]
+outline_color = "040304"
+soft_shadow = {spread=15, blur=10, x=0, y=1, alpha="62"}
+
+[[events]]
+id = "1-s335"
+font_role = "mincho"
+fontsize = 271
+y = 1030
+source_boxes = []
+color = "706A6A"
+outline = 6
+source_style = "雪花回放，逐次切大"
+effect = "distress"
+amplitude = 0.68
+glitch_windows_ms = [[0, 70]]
+max_width = 2500
+interference_bands = [[133, 166, 930, 934, 9], [467, 500, 780, 784, -9], [534, 567, 1005, 1009, 9], [601, 634, 1005, 1009, -9], [734, 767, 787, 791, -9], [801, 834, 930, 934, 9], [868, 901, 795, 799, -9], [934, 967, 986, 990, 9], [1001, 1034, 1005, 1009, -9], [1068, 1101, 1005, 1009, 9], [1134, 1167, 922, 926, -9], [1268, 1301, 780, 784, -9], [1335, 1368, 855, 859, 9], [1536, 1569, 1005, 1009, -9], [1669, 1702, 791, 795, -9]]
+extra_tags = "\\fade(0,0,255,0,0,1490,1630)"
+outline_color = "040304"
+soft_shadow = {spread=21, blur=24, x=0, y=2, alpha="10"}

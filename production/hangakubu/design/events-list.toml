@@ -1,0 +1,44 @@
+[[events]]
+id = "stops-late"
+supplemental = true
+start = 663.063
+end = 666.266
+text_ja = "23:00\nファミリーマート ケーキ在庫無し\nローソン 定価\nローソン 定価\nファミリーマート ケーキ在庫無し\nファミリーマート ショートケーキ×2コ入り半額\nローソン ケーキ在庫無し・チキン20%引き\nセブンイレブン 定価\nまいばすけっと ケーキ・チキン在庫無し\nローソン ケーキ在庫無し・チキン三割引"
+text_zh = "23:00\n全家  蛋糕无货\n罗森  原价\n罗森  原价\n全家  蛋糕无货\n全家  两块装草莓切片蛋糕半价\n罗森  蛋糕无货·鸡肉八折\n7-Eleven  原价\nMyBasket  蛋糕和鸡肉无货\n罗森  蛋糕无货·鸡肉七折"
+font_role = "shop"
+x = 28
+y = 16
+align = 7
+fontsize = 57
+color = "FFFFFF"
+outline = 0.7
+source_boxes = []
+source_style = "原位替换画内文字"
+backplate = {width=1046, height=836, x_offset=-20, y_offset=-6, color="0C0D0E"}
+line_advance = 47
+layer = -4
+evidence = ["frames/inserts/index.json"]
+outline_color = "FFFFFF"
+outer_outline = {width=5.4, color="000000"}
+
+[[events]]
+id = "stops-later"
+supplemental = true
+start = 663.063
+end = 666.266
+text_ja = "23:30\nセブンイレブン ケーキ在庫無し・チキン(半額だった形跡あり)\nまいばすけっと ケーキ在庫無し\nローソン ケーキ在庫無し・チキン(半額になった形跡あり)\nファミマ ケーキ在庫無し・チキン定価\nまいばすけっと 定価(ほぼ売り切れ)"
+text_zh = "23:30\n7-Eleven  蛋糕无货·鸡肉(有过半价的痕迹)\nMyBasket  蛋糕无货\n罗森  蛋糕无货·鸡肉(有过半价的痕迹)\n全家  蛋糕无货·鸡肉原价\nMyBasket  原价(几乎售罄)"
+font_role = "shop"
+x = 28
+y = 534
+align = 7
+fontsize = 57
+color = "FFFFFF"
+outline = 0.7
+source_boxes = []
+source_style = "原位替换画内文字"
+line_advance = 47
+layer = -3
+evidence = ["frames/inserts/index.json"]
+outline_color = "FFFFFF"
+outer_outline = {width=5.4, color="000000"}

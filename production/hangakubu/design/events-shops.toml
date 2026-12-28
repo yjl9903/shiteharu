@@ -1,0 +1,2786 @@
+[[events]]
+id = "shop-223657"
+supplemental = true
+start = 223.657
+end = 225.025
+text_ja = "18:00 セブンイレブン 定価"
+text_zh = "18:00 7-Eleven 原价"
+font_role = "shop"
+x = 36
+y = 3
+align = 7
+fontsize = 69
+color = "FFFFFF"
+outline = 0.85
+source_boxes = []
+source_style = "左上巡店角标"
+backplate = {width=576, height=82, x_offset=-16, y_offset=-3, color="101011"}
+max_width = 2540
+evidence = ["frames/shops/index.json"]
+allow_offscreen = true
+outline_color = "FFFFFF"
+outer_outline = {width=7, color="000000"}
+
+[[events]]
+id = "shop-225025"
+supplemental = true
+start = 225.025
+end = 226.293
+text_ja = "18:00 コージーコーナー 定価"
+text_zh = "18:00 Cozy Corner 原价"
+font_role = "shop"
+x = 36
+y = 3
+align = 7
+fontsize = 69
+color = "FFFFFF"
+outline = 0.85
+source_boxes = []
+source_style = "左上巡店角标"
+backplate = {width=635, height=82, x_offset=-16, y_offset=-3, color="101011"}
+max_width = 2540
+evidence = ["frames/shops/index.json"]
+allow_offscreen = true
+outline_color = "FFFFFF"
+outer_outline = {width=7, color="000000"}
+
+[[events]]
+id = "shop-226293"
+supplemental = true
+start = 226.293
+end = 227.594
+text_ja = "18:00 Dalloyau 定価"
+text_zh = "18:00 Dalloyau 原价"
+font_role = "shop"
+x = 36
+y = 3
+align = 7
+fontsize = 69
+color = "FFFFFF"
+outline = 0.85
+source_boxes = []
+source_style = "左上巡店角标"
+backplate = {width=489, height=82, x_offset=-16, y_offset=-3, color="101011"}
+max_width = 2540
+evidence = ["frames/shops/index.json"]
+allow_offscreen = true
+outline_color = "FFFFFF"
+outer_outline = {width=7, color="000000"}
+
+[[events]]
+id = "shop-229996"
+supplemental = true
+start = 229.996
+end = 232.466
+text_ja = "18:00 ジャパンミート ケーキ三割引"
+text_zh = "18:00 JapanMeat 蛋糕七折"
+font_role = "shop"
+x = 36
+y = 3
+align = 7
+fontsize = 69
+color = "FFFFFF"
+outline = 0.85
+source_boxes = []
+source_style = "左上巡店角标"
+backplate = {width=748, height=82, x_offset=-16, y_offset=-3, color="101011"}
+max_width = 2540
+evidence = ["frames/shops/index.json"]
+allow_offscreen = true
+outline_color = "FFFFFF"
+outer_outline = {width=7, color="000000"}
+
+[[events]]
+id = "shop-232466"
+supplemental = true
+start = 232.466
+end = 235.002
+text_ja = "19:00 西友 定価"
+text_zh = "19:00 西友 原价"
+font_role = "shop"
+x = 36
+y = 3
+align = 7
+fontsize = 69
+color = "FFFFFF"
+outline = 0.85
+source_boxes = []
+source_style = "左上巡店角标"
+backplate = {width=373, height=82, x_offset=-16, y_offset=-3, color="101011"}
+max_width = 2540
+evidence = ["frames/shops/index.json"]
+allow_offscreen = true
+outline_color = "FFFFFF"
+outer_outline = {width=7, color="000000"}
+
+[[events]]
+id = "shop-235002"
+supplemental = true
+start = 235.002
+end = 237.338
+text_ja = "19:00 フジヤ 定価"
+text_zh = "19:00 不二家 原价"
+font_role = "shop"
+x = 36
+y = 3
+align = 7
+fontsize = 69
+color = "FFFFFF"
+outline = 0.85
+source_boxes = []
+source_style = "左上巡店角标"
+backplate = {width=420, height=82, x_offset=-16, y_offset=-3, color="101011"}
+max_width = 2540
+evidence = ["frames/shops/index.json"]
+allow_offscreen = true
+outline_color = "FFFFFF"
+outer_outline = {width=7, color="000000"}
+
+[[events]]
+id = "shop-237338"
+supplemental = true
+start = 237.338
+end = 239.406
+text_ja = "19:00 ライフ 定価"
+text_zh = "19:00 LIFE 原价"
+font_role = "shop"
+x = 36
+y = 3
+align = 7
+fontsize = 69
+color = "FFFFFF"
+outline = 0.85
+source_boxes = []
+source_style = "左上巡店角标"
+backplate = {width=401, height=82, x_offset=-16, y_offset=-3, color="101011"}
+max_width = 2540
+evidence = ["frames/shops/index.json"]
+allow_offscreen = true
+outline_color = "FFFFFF"
+outer_outline = {width=7, color="000000"}
+
+[[events]]
+id = "shop-239406"
+supplemental = true
+start = 239.406
+end = 243.81
+text_ja = "19:00 ジャパンミート ケーキ売り切れ"
+text_zh = "19:00 JapanMeat 蛋糕售罄"
+font_role = "shop"
+x = 36
+y = 3
+align = 7
+fontsize = 69
+color = "FFFFFF"
+outline = 0.85
+source_boxes = []
+source_style = "左上巡店角标"
+backplate = {width=785, height=82, x_offset=-16, y_offset=-3, color="101011"}
+max_width = 2540
+evidence = ["frames/shops/index.json"]
+allow_offscreen = true
+outline_color = "FFFFFF"
+outer_outline = {width=7, color="000000"}
+
+[[events]]
+id = "shop-243810"
+supplemental = true
+start = 243.81
+end = 245.578
+text_ja = "19:00 ジャパンミート ケーキ売り切れ・チキン半額"
+text_zh = "19:00 JapanMeat 蛋糕售罄·鸡肉半价"
+font_role = "shop"
+x = 36
+y = 3
+align = 7
+fontsize = 69
+color = "FFFFFF"
+outline = 0.85
+source_boxes = []
+source_style = "左上巡店角标"
+backplate = {width=1027, height=82, x_offset=-16, y_offset=-3, color="101011"}
+max_width = 2540
+evidence = ["frames/shops/index.json"]
+allow_offscreen = true
+outline_color = "FFFFFF"
+outer_outline = {width=7, color="000000"}
+
+[[events]]
+id = "shop-245578"
+supplemental = true
+start = 245.578
+end = 248.882
+text_ja = "19:00 駅前販売 定価"
+text_zh = "19:00 车站前摊位 原价"
+font_role = "shop"
+x = 36
+y = 3
+align = 7
+fontsize = 69
+color = "FFFFFF"
+outline = 0.85
+source_boxes = []
+source_style = "左上巡店角标"
+backplate = {width=515, height=82, x_offset=-16, y_offset=-3, color="101011"}
+max_width = 2540
+evidence = ["frames/shops/index.json"]
+allow_offscreen = true
+outline_color = "FFFFFF"
+outer_outline = {width=7, color="000000"}
+
+[[events]]
+id = "shop-248882"
+supplemental = true
+start = 248.882
+end = 251.752
+text_ja = "19:00 トップス 定価"
+text_zh = "19:00 Top's 原价"
+font_role = "shop"
+x = 36
+y = 3
+align = 7
+fontsize = 69
+color = "FFFFFF"
+outline = 0.85
+source_boxes = []
+source_style = "左上巡店角标"
+backplate = {width=441, height=82, x_offset=-16, y_offset=-3, color="101011"}
+max_width = 2540
+evidence = ["frames/shops/index.json"]
+allow_offscreen = true
+outline_color = "FFFFFF"
+outer_outline = {width=7, color="000000"}
+
+[[events]]
+id = "shop-251752"
+supplemental = true
+start = 251.752
+end = 254.888
+text_ja = "19:00 FLO 定価"
+text_zh = "19:00 FLO 原价"
+font_role = "shop"
+x = 36
+y = 3
+align = 7
+fontsize = 69
+color = "FFFFFF"
+outline = 0.85
+source_boxes = []
+source_style = "左上巡店角标"
+backplate = {width=376, height=82, x_offset=-16, y_offset=-3, color="101011"}
+max_width = 2540
+evidence = ["frames/shops/index.json"]
+allow_offscreen = true
+outline_color = "FFFFFF"
+outer_outline = {width=7, color="000000"}
+
+[[events]]
+id = "shop-254888"
+supplemental = true
+start = 254.888
+end = 257.423
+text_ja = "19:00 テルミナ地下 ケーキ定価・チキン三割引"
+text_zh = "19:00 TERMINA地下层 蛋糕原价·鸡肉七折"
+font_role = "shop"
+x = 36
+y = 3
+align = 7
+fontsize = 69
+color = "FFFFFF"
+outline = 0.85
+source_boxes = []
+source_style = "左上巡店角标"
+backplate = {width=958, height=82, x_offset=-16, y_offset=-3, color="101011"}
+max_width = 2540
+evidence = ["frames/shops/index.json"]
+allow_offscreen = true
+outline_color = "FFFFFF"
+outer_outline = {width=7, color="000000"}
+
+[[events]]
+id = "shop-257423"
+supplemental = true
+start = 257.423
+end = 259.192
+text_ja = "19:00 パティスリーMar's 定価"
+text_zh = "19:00 Mar's西点屋 原价"
+font_role = "shop"
+x = 36
+y = 3
+align = 7
+fontsize = 69
+color = "FFFFFF"
+outline = 0.85
+source_boxes = []
+source_style = "左上巡店角标"
+backplate = {width=656, height=82, x_offset=-16, y_offset=-3, color="101011"}
+max_width = 2540
+evidence = ["frames/shops/index.json"]
+allow_offscreen = true
+outline_color = "FFFFFF"
+outer_outline = {width=7, color="000000"}
+
+[[events]]
+id = "shop-259192"
+supplemental = true
+start = 259.192
+end = 260.994
+text_ja = "20:00 まいばすけっと 定価"
+text_zh = "20:00 MyBasket 原价"
+font_role = "shop"
+x = 36
+y = 3
+align = 7
+fontsize = 69
+color = "FFFFFF"
+outline = 0.85
+source_boxes = []
+source_style = "左上巡店角标"
+backplate = {width=573, height=82, x_offset=-16, y_offset=-3, color="101011"}
+max_width = 2540
+evidence = ["frames/shops/index.json"]
+allow_offscreen = true
+outline_color = "FFFFFF"
+outer_outline = {width=7, color="000000"}
+
+[[events]]
+id = "shop-260994"
+supplemental = true
+start = 260.994
+end = 263.83
+text_ja = "20:00 コージーコーナー 定価"
+text_zh = "20:00 Cozy Corner 原价"
+font_role = "shop"
+x = 36
+y = 3
+align = 7
+fontsize = 69
+color = "FFFFFF"
+outline = 0.85
+source_boxes = []
+source_style = "左上巡店角标"
+backplate = {width=635, height=82, x_offset=-16, y_offset=-3, color="101011"}
+max_width = 2540
+evidence = ["frames/shops/index.json"]
+allow_offscreen = true
+outline_color = "FFFFFF"
+outer_outline = {width=7, color="000000"}
+
+[[events]]
+id = "shop-263830"
+supplemental = true
+start = 263.83
+end = 265.532
+text_ja = "20:00 セブンイレブン 定価"
+text_zh = "20:00 7-Eleven 原价"
+font_role = "shop"
+x = 36
+y = 3
+align = 7
+fontsize = 69
+color = "FFFFFF"
+outline = 0.85
+source_boxes = []
+source_style = "左上巡店角标"
+backplate = {width=576, height=82, x_offset=-16, y_offset=-3, color="101011"}
+max_width = 2540
+evidence = ["frames/shops/index.json"]
+allow_offscreen = true
+outline_color = "FFFFFF"
+outer_outline = {width=7, color="000000"}
+
+[[events]]
+id = "shop-265532"
+supplemental = true
+start = 265.532
+end = 267.033
+text_ja = "20:00 テルミナ地下 ケーキ定価・チキン4割引"
+text_zh = "20:00 TERMINA地下层 蛋糕原价·鸡肉六折"
+font_role = "shop"
+x = 36
+y = 3
+align = 7
+fontsize = 69
+color = "FFFFFF"
+outline = 0.85
+source_boxes = []
+source_style = "左上巡店角标"
+backplate = {width=951, height=82, x_offset=-16, y_offset=-3, color="101011"}
+max_width = 2540
+evidence = ["frames/shops/index.json"]
+allow_offscreen = true
+outline_color = "FFFFFF"
+outer_outline = {width=7, color="000000"}
+
+[[events]]
+id = "shop-267033"
+supplemental = true
+start = 267.033
+end = 268.869
+text_ja = "20:00 シャトレーゼ 定価"
+text_zh = "20:00 莎得徕兹 原价"
+font_role = "shop"
+x = 36
+y = 3
+align = 7
+fontsize = 69
+color = "FFFFFF"
+outline = 0.85
+source_boxes = []
+source_style = "左上巡店角标"
+backplate = {width=532, height=82, x_offset=-16, y_offset=-3, color="101011"}
+max_width = 2540
+evidence = ["frames/shops/index.json"]
+allow_offscreen = true
+outline_color = "FFFFFF"
+outer_outline = {width=7, color="000000"}
+
+[[events]]
+id = "shop-268869"
+supplemental = true
+start = 268.869
+end = 271.905
+text_ja = "20:00 西友 定価"
+text_zh = "20:00 西友 原价"
+font_role = "shop"
+x = 36
+y = 3
+align = 7
+fontsize = 69
+color = "FFFFFF"
+outline = 0.85
+source_boxes = []
+source_style = "左上巡店角标"
+backplate = {width=380, height=82, x_offset=-16, y_offset=-3, color="101011"}
+max_width = 2540
+evidence = ["frames/shops/index.json"]
+allow_offscreen = true
+outline_color = "FFFFFF"
+outer_outline = {width=7, color="000000"}
+
+[[events]]
+id = "shop-271905"
+supplemental = true
+start = 271.905
+end = 273.273
+text_ja = "20:00 オリナスブランデ ケーキ定価・チキン全滅"
+text_zh = "20:00 OLINAS内的BLANDE 蛋糕原价·鸡肉全灭"
+font_role = "shop"
+x = 36
+y = 3
+align = 7
+fontsize = 69
+color = "FFFFFF"
+outline = 0.85
+source_boxes = []
+source_style = "左上巡店角标"
+backplate = {width=1069, height=82, x_offset=-16, y_offset=-3, color="101011"}
+max_width = 2540
+evidence = ["frames/shops/index.json"]
+allow_offscreen = true
+outline_color = "FFFFFF"
+outer_outline = {width=7, color="000000"}
+
+[[events]]
+id = "shop-273273"
+supplemental = true
+start = 273.273
+end = 275.342
+text_ja = "20:00 セブンイレブン 定価"
+text_zh = "20:00 7-Eleven 原价"
+font_role = "shop"
+x = 36
+y = 3
+align = 7
+fontsize = 69
+color = "FFFFFF"
+outline = 0.85
+source_boxes = []
+source_style = "左上巡店角标"
+backplate = {width=576, height=82, x_offset=-16, y_offset=-3, color="101011"}
+max_width = 2540
+evidence = ["frames/shops/index.json"]
+allow_offscreen = true
+outline_color = "FFFFFF"
+outer_outline = {width=7, color="000000"}
+
+[[events]]
+id = "shop-315882"
+supplemental = true
+start = 315.882
+end = 318.318
+text_ja = "21:00 イオンフードスタイル ケーキ定価・チキン全滅"
+text_zh = "21:00 永旺FoodStyle 蛋糕原价·鸡肉全灭"
+font_role = "shop"
+x = 36
+y = 3
+align = 7
+fontsize = 69
+color = "FFFFFF"
+outline = 0.85
+source_boxes = []
+source_style = "左上巡店角标"
+backplate = {width=1078, height=82, x_offset=-16, y_offset=-3, color="101011"}
+max_width = 2540
+evidence = ["frames/shops/index.json"]
+allow_offscreen = true
+outline_color = "FFFFFF"
+outer_outline = {width=7, color="000000"}
+
+[[events]]
+id = "shop-318318"
+supplemental = true
+start = 318.318
+end = 321.888
+text_ja = "21:00 セブンイレブン 定価"
+text_zh = "21:00 7-Eleven 原价"
+font_role = "shop"
+x = 36
+y = 3
+align = 7
+fontsize = 69
+color = "FFFFFF"
+outline = 0.85
+source_boxes = []
+source_style = "左上巡店角标"
+backplate = {width=576, height=82, x_offset=-16, y_offset=-3, color="101011"}
+max_width = 2540
+evidence = ["frames/shops/index.json"]
+allow_offscreen = true
+outline_color = "FFFFFF"
+outer_outline = {width=7, color="000000"}
+
+[[events]]
+id = "shop-321888"
+supplemental = true
+start = 321.888
+end = 324.057
+text_ja = "21:00 東武ストア ケーキ定価・チキン全滅"
+text_zh = "21:00 东武超市 蛋糕原价·鸡肉全灭"
+font_role = "shop"
+x = 36
+y = 3
+align = 7
+fontsize = 69
+color = "FFFFFF"
+outline = 0.85
+source_boxes = []
+source_style = "左上巡店角标"
+backplate = {width=871, height=82, x_offset=-16, y_offset=-3, color="101011"}
+max_width = 2540
+evidence = ["frames/shops/index.json"]
+allow_offscreen = true
+outline_color = "FFFFFF"
+outer_outline = {width=7, color="000000"}
+
+[[events]]
+id = "shop-324057"
+supplemental = true
+start = 324.057
+end = 325.859
+text_ja = "21:00 Big-A 定価"
+text_zh = "21:00 Big-A 原价"
+font_role = "shop"
+x = 36
+y = 3
+align = 7
+fontsize = 69
+color = "FFFFFF"
+outline = 0.85
+source_boxes = []
+source_style = "左上巡店角标"
+backplate = {width=416, height=82, x_offset=-16, y_offset=-3, color="101011"}
+max_width = 2540
+evidence = ["frames/shops/index.json"]
+allow_offscreen = true
+outline_color = "FFFFFF"
+outer_outline = {width=7, color="000000"}
+
+[[events]]
+id = "shop-325859"
+supplemental = true
+start = 325.859
+end = 327.828
+text_ja = "22:00 まいばすけっと 定価"
+text_zh = "22:00 MyBasket 原价"
+font_role = "shop"
+x = 36
+y = 3
+align = 7
+fontsize = 69
+color = "FFFFFF"
+outline = 0.85
+source_boxes = []
+source_style = "左上巡店角标"
+backplate = {width=573, height=82, x_offset=-16, y_offset=-3, color="101011"}
+max_width = 2540
+evidence = ["frames/shops/index.json"]
+allow_offscreen = true
+outline_color = "FFFFFF"
+outer_outline = {width=7, color="000000"}
+
+[[events]]
+id = "shop-327828"
+supplemental = true
+start = 327.828
+end = 330.364
+text_ja = "22:00 ライフ ありえない量のチキンが半額"
+text_zh = "22:00 LIFE 多到离谱的半价鸡肉"
+font_role = "shop"
+x = 36
+y = 3
+align = 7
+fontsize = 69
+color = "FFFFFF"
+outline = 0.85
+source_boxes = []
+source_style = "左上巡店角标"
+backplate = {width=882, height=82, x_offset=-16, y_offset=-3, color="101011"}
+max_width = 2540
+evidence = ["frames/shops/index.json"]
+allow_offscreen = true
+outline_color = "FFFFFF"
+outer_outline = {width=7, color="000000"}
+
+[[events]]
+id = "shop-330364"
+supplemental = true
+start = 330.364
+end = 332.999
+text_ja = "23:00 肉のハナマサ 在庫無し"
+text_zh = "23:00 肉之花正 无货"
+font_role = "shop"
+x = 36
+y = 3
+align = 7
+fontsize = 69
+color = "FFFFFF"
+outline = 0.85
+source_boxes = []
+source_style = "左上巡店角标"
+backplate = {width=632, height=82, x_offset=-16, y_offset=-3, color="101011"}
+max_width = 2540
+evidence = ["frames/shops/index.json"]
+allow_offscreen = true
+outline_color = "FFFFFF"
+outer_outline = {width=7, color="000000"}
+
+[[events]]
+id = "shop-332999"
+supplemental = true
+start = 332.999
+end = 338.004
+text_ja = "23:00 ローソン 定価"
+text_zh = "23:00 罗森 原价"
+font_role = "shop"
+x = 36
+y = 3
+align = 7
+fontsize = 69
+color = "FFFFFF"
+outline = 0.85
+source_boxes = []
+source_style = "左上巡店角标"
+backplate = {width=453, height=82, x_offset=-16, y_offset=-3, color="101011"}
+max_width = 2540
+evidence = ["frames/shops/index.json"]
+allow_offscreen = true
+outline_color = "FFFFFF"
+outer_outline = {width=7, color="000000"}
+
+[[events]]
+id = "shop-351585"
+supplemental = true
+start = 351.585
+end = 354.421
+text_ja = "24:00 ローソンストア100 定価・一部スイーツ100円引き"
+text_zh = "24:00 罗森STORE100 原价·部分甜点减100日元"
+font_role = "shop"
+x = 36
+y = 3
+align = 7
+fontsize = 69
+color = "FFFFFF"
+outline = 0.85
+source_boxes = []
+source_style = "左上巡店角标"
+backplate = {width=1168, height=82, x_offset=-16, y_offset=-3, color="101011"}
+max_width = 2540
+evidence = ["frames/shops/index.json"]
+allow_offscreen = true
+outline_color = "FFFFFF"
+outer_outline = {width=7, color="000000"}
+
+[[events]]
+id = "shop-354421"
+supplemental = true
+start = 354.421
+end = 357.724
+text_ja = "24:00 セブンイレブン 定価"
+text_zh = "24:00 7-Eleven 原价"
+font_role = "shop"
+x = 36
+y = 3
+align = 7
+fontsize = 69
+color = "FFFFFF"
+outline = 0.85
+source_boxes = []
+source_style = "左上巡店角标"
+backplate = {width=576, height=82, x_offset=-16, y_offset=-3, color="101011"}
+max_width = 2540
+evidence = ["frames/shops/index.json"]
+allow_offscreen = true
+outline_color = "FFFFFF"
+outer_outline = {width=7, color="000000"}
+
+[[events]]
+id = "shop-510042"
+supplemental = true
+start = 510.042
+end = 511.644
+text_ja = "3:00 ミニストップ (在庫無)"
+text_zh = "3:00 迷你岛 (无货)"
+font_role = "shop"
+x = 36
+y = 3
+align = 7
+fontsize = 69
+color = "FFFFFF"
+outline = 0.85
+source_boxes = []
+source_style = "左上巡店角标"
+backplate = {width=581, height=82, x_offset=-16, y_offset=-3, color="101011"}
+max_width = 2540
+evidence = ["frames/shops/index.json"]
+allow_offscreen = true
+outline_color = "FFFFFF"
+outer_outline = {width=7, color="000000"}
+
+[[events]]
+id = "shop-511644"
+supplemental = true
+start = 511.644
+end = 513.913
+text_ja = "3:00 デイリーヤマザキ (在庫無)"
+text_zh = "3:00 Daily山崎 (无货)"
+font_role = "shop"
+x = 36
+y = 3
+align = 7
+fontsize = 69
+color = "FFFFFF"
+outline = 0.85
+source_boxes = []
+source_style = "左上巡店角标"
+backplate = {width=665, height=82, x_offset=-16, y_offset=-3, color="101011"}
+max_width = 2540
+evidence = ["frames/shops/index.json"]
+allow_offscreen = true
+outline_color = "FFFFFF"
+outer_outline = {width=7, color="000000"}
+
+[[events]]
+id = "shop-513913"
+supplemental = true
+start = 513.913
+end = 515.748
+text_ja = "3:00 セブンイレブン 定価(在庫少)"
+text_zh = "3:00 7-Eleven 原价(余量少)"
+font_role = "shop"
+x = 36
+y = 3
+align = 7
+fontsize = 69
+color = "FFFFFF"
+outline = 0.85
+source_boxes = []
+source_style = "左上巡店角标"
+backplate = {width=722, height=82, x_offset=-16, y_offset=-3, color="101011"}
+max_width = 2540
+evidence = ["frames/shops/index.json"]
+allow_offscreen = true
+outline_color = "FFFFFF"
+outer_outline = {width=7, color="000000"}
+
+[[events]]
+id = "shop-515748"
+supplemental = true
+start = 515.748
+end = 517.483
+text_ja = "4:00 セブンイレブン 定価・一部100円引き"
+text_zh = "4:00 7-Eleven 原价·部分减100日元"
+font_role = "shop"
+x = 36
+y = 3
+align = 7
+fontsize = 69
+color = "FFFFFF"
+outline = 0.85
+source_boxes = []
+source_style = "左上巡店角标"
+backplate = {width=867, height=82, x_offset=-16, y_offset=-3, color="101011"}
+max_width = 2540
+evidence = ["frames/shops/index.json"]
+allow_offscreen = true
+outline_color = "FFFFFF"
+outer_outline = {width=7, color="000000"}
+
+[[events]]
+id = "shop-531731"
+supplemental = true
+start = 531.731
+end = 534.634
+text_ja = "9:00 セブンイレブン 定価"
+text_zh = "9:00 7-Eleven 原价"
+font_role = "shop"
+x = 36
+y = 3
+align = 7
+fontsize = 69
+color = "FFFFFF"
+outline = 0.85
+source_boxes = []
+source_style = "左上巡店角标"
+backplate = {width=548, height=82, x_offset=-16, y_offset=-3, color="101011"}
+max_width = 2540
+evidence = ["frames/shops/index.json"]
+allow_offscreen = true
+outline_color = "FFFFFF"
+outer_outline = {width=7, color="000000"}
+
+[[events]]
+id = "shop-548348"
+supplemental = true
+start = 548.348
+end = 550.884
+text_ja = "9:00 ファミリーマート 定価"
+text_zh = "9:00 全家 原价"
+font_role = "shop"
+x = 36
+y = 3
+align = 7
+fontsize = 69
+color = "FFFFFF"
+outline = 0.85
+source_boxes = []
+source_style = "左上巡店角标"
+backplate = {width=642, height=82, x_offset=-16, y_offset=-3, color="101011"}
+max_width = 2540
+evidence = ["frames/shops/index.json"]
+allow_offscreen = true
+outline_color = "FFFFFF"
+outer_outline = {width=7, color="000000"}
+
+[[events]]
+id = "shop-550884"
+supplemental = true
+start = 550.884
+end = 553.22
+text_ja = "10:00 オオゼキ ケーキ20%引き"
+text_zh = "10:00 大关超市 蛋糕八折"
+font_role = "shop"
+x = 36
+y = 3
+align = 7
+fontsize = 69
+color = "FFFFFF"
+outline = 0.85
+source_boxes = []
+source_style = "左上巡店角标"
+backplate = {width=669, height=82, x_offset=-16, y_offset=-3, color="101011"}
+max_width = 2540
+evidence = ["frames/shops/index.json"]
+allow_offscreen = true
+outline_color = "FFFFFF"
+outer_outline = {width=7, color="000000"}
+
+[[events]]
+id = "shop-553220"
+supplemental = true
+start = 553.22
+end = 554.721
+text_ja = "11:00 浅草ROX西友 定価"
+text_zh = "11:00 浅草ROX西友 原价"
+font_role = "shop"
+x = 36
+y = 3
+align = 7
+fontsize = 69
+color = "FFFFFF"
+outline = 0.85
+source_boxes = []
+source_style = "左上巡店角标"
+backplate = {width=567, height=82, x_offset=-16, y_offset=-3, color="101011"}
+max_width = 2540
+evidence = ["frames/shops/index.json"]
+allow_offscreen = true
+outline_color = "FFFFFF"
+outer_outline = {width=7, color="000000"}
+
+[[events]]
+id = "shop-554721"
+supplemental = true
+start = 554.721
+end = 556.089
+text_ja = "11:00 三瓶ストア 定価"
+text_zh = "11:00 三瓶超市 原价"
+font_role = "shop"
+x = 36
+y = 3
+align = 7
+fontsize = 69
+color = "FFFFFF"
+outline = 0.85
+source_boxes = []
+source_style = "左上巡店角标"
+backplate = {width=495, height=82, x_offset=-16, y_offset=-3, color="101011"}
+max_width = 2540
+evidence = ["frames/shops/index.json"]
+allow_offscreen = true
+outline_color = "FFFFFF"
+outer_outline = {width=7, color="000000"}
+
+[[events]]
+id = "shop-556089"
+supplemental = true
+start = 556.089
+end = 557.357
+text_ja = "11:00 メガドンキ 定価"
+text_zh = "11:00 MEGA唐吉诃德 原价"
+font_role = "shop"
+x = 36
+y = 3
+align = 7
+fontsize = 69
+color = "FFFFFF"
+outline = 0.85
+source_boxes = []
+source_style = "左上巡店角标"
+backplate = {width=603, height=82, x_offset=-16, y_offset=-3, color="101011"}
+max_width = 2540
+evidence = ["frames/shops/index.json"]
+allow_offscreen = true
+outline_color = "FFFFFF"
+outer_outline = {width=7, color="000000"}
+
+[[events]]
+id = "shop-557357"
+supplemental = true
+start = 557.357
+end = 558.992
+text_ja = "11:00 ローソン ケーキ半額"
+text_zh = "11:00 罗森 蛋糕半价"
+font_role = "shop"
+x = 36
+y = 3
+align = 7
+fontsize = 69
+color = "FFFFFF"
+outline = 0.85
+source_boxes = []
+source_style = "左上巡店角标"
+backplate = {width=586, height=82, x_offset=-16, y_offset=-3, color="101011"}
+max_width = 2540
+evidence = ["frames/shops/index.json"]
+allow_offscreen = true
+outline_color = "FFFFFF"
+outer_outline = {width=7, color="000000"}
+
+[[events]]
+id = "shop-558992"
+supplemental = true
+start = 558.992
+end = 560.86
+text_ja = "11:00 OKストア ケーキ定価"
+text_zh = "11:00 OK超市 蛋糕原价"
+font_role = "shop"
+x = 36
+y = 3
+align = 7
+fontsize = 69
+color = "FFFFFF"
+outline = 0.85
+source_boxes = []
+source_style = "左上巡店角标"
+backplate = {width=603, height=82, x_offset=-16, y_offset=-3, color="101011"}
+max_width = 2540
+evidence = ["frames/shops/index.json"]
+allow_offscreen = true
+outline_color = "FFFFFF"
+outer_outline = {width=7, color="000000"}
+
+[[events]]
+id = "shop-560860"
+supplemental = true
+start = 560.86
+end = 562.829
+text_ja = "12:00 ライフ 定価"
+text_zh = "12:00 LIFE 原价"
+font_role = "shop"
+x = 36
+y = 3
+align = 7
+fontsize = 69
+color = "FFFFFF"
+outline = 0.85
+source_boxes = []
+source_style = "左上巡店角标"
+backplate = {width=401, height=82, x_offset=-16, y_offset=-3, color="101011"}
+max_width = 2540
+evidence = ["frames/shops/index.json"]
+allow_offscreen = true
+outline_color = "FFFFFF"
+outer_outline = {width=7, color="000000"}
+
+[[events]]
+id = "shop-562829"
+supplemental = true
+start = 562.829
+end = 564.597
+text_ja = "12:00 スーパーイズミ 在庫無し"
+text_zh = "12:00 泉超市 无货"
+font_role = "shop"
+x = 36
+y = 3
+align = 7
+fontsize = 69
+color = "FFFFFF"
+outline = 0.85
+source_boxes = []
+source_style = "左上巡店角标"
+backplate = {width=670, height=82, x_offset=-16, y_offset=-3, color="101011"}
+max_width = 2540
+evidence = ["frames/shops/index.json"]
+allow_offscreen = true
+outline_color = "FFFFFF"
+outer_outline = {width=7, color="000000"}
+
+[[events]]
+id = "shop-564597"
+supplemental = true
+start = 564.597
+end = 566.232
+text_ja = "12:00 ローソン 定価"
+text_zh = "12:00 罗森 原价"
+font_role = "shop"
+x = 36
+y = 3
+align = 7
+fontsize = 69
+color = "FFFFFF"
+outline = 0.85
+source_boxes = []
+source_style = "左上巡店角标"
+backplate = {width=450, height=82, x_offset=-16, y_offset=-3, color="101011"}
+max_width = 2540
+evidence = ["frames/shops/index.json"]
+allow_offscreen = true
+outline_color = "FFFFFF"
+outer_outline = {width=7, color="000000"}
+
+[[events]]
+id = "shop-566232"
+supplemental = true
+start = 566.232
+end = 567.033
+text_ja = "12:00 マルエツ 定価"
+text_zh = "12:00 丸悦 原价"
+font_role = "shop"
+x = 36
+y = 3
+align = 7
+fontsize = 69
+color = "FFFFFF"
+outline = 0.85
+source_boxes = []
+source_style = "左上巡店角标"
+backplate = {width=450, height=82, x_offset=-16, y_offset=-3, color="101011"}
+max_width = 2540
+evidence = ["frames/shops/index.json"]
+allow_offscreen = true
+outline_color = "FFFFFF"
+outer_outline = {width=7, color="000000"}
+
+[[events]]
+id = "shop-567033"
+supplemental = true
+start = 567.033
+end = 568.701
+text_ja = "12:00 ファミマ 定価"
+text_zh = "12:00 全家 原价"
+font_role = "shop"
+x = 36
+y = 3
+align = 7
+fontsize = 69
+color = "FFFFFF"
+outline = 0.85
+source_boxes = []
+source_style = "左上巡店角标"
+backplate = {width=439, height=82, x_offset=-16, y_offset=-3, color="101011"}
+max_width = 2540
+evidence = ["frames/shops/index.json"]
+allow_offscreen = true
+outline_color = "FFFFFF"
+outer_outline = {width=7, color="000000"}
+
+[[events]]
+id = "shop-568701"
+supplemental = true
+start = 568.701
+end = 569.435
+text_ja = "12:00 ローソン 定価"
+text_zh = "12:00 罗森 原价"
+font_role = "shop"
+x = 36
+y = 3
+align = 7
+fontsize = 69
+color = "FFFFFF"
+outline = 0.85
+source_boxes = []
+source_style = "左上巡店角标"
+backplate = {width=453, height=82, x_offset=-16, y_offset=-3, color="101011"}
+max_width = 2540
+evidence = ["frames/shops/index.json"]
+allow_offscreen = true
+outline_color = "FFFFFF"
+outer_outline = {width=7, color="000000"}
+
+[[events]]
+id = "shop-569435"
+supplemental = true
+start = 569.435
+end = 570.27
+text_ja = "12:00 ファミマ ケーキ5%引き"
+text_zh = "12:00 全家 蛋糕九五折"
+font_role = "shop"
+x = 36
+y = 3
+align = 7
+fontsize = 69
+color = "FFFFFF"
+outline = 0.85
+source_boxes = []
+source_style = "左上巡店角标"
+backplate = {width=638, height=82, x_offset=-16, y_offset=-3, color="101011"}
+max_width = 2540
+evidence = ["frames/shops/index.json"]
+allow_offscreen = true
+outline_color = "FFFFFF"
+outer_outline = {width=7, color="000000"}
+
+[[events]]
+id = "shop-570270"
+supplemental = true
+start = 570.27
+end = 571.671
+text_ja = "12:00 big-A 定価"
+text_zh = "12:00 Big-A 原价"
+font_role = "shop"
+x = 36
+y = 3
+align = 7
+fontsize = 69
+color = "FFFFFF"
+outline = 0.85
+source_boxes = []
+source_style = "左上巡店角标"
+backplate = {width=412, height=82, x_offset=-16, y_offset=-3, color="101011"}
+max_width = 2540
+evidence = ["frames/shops/index.json"]
+allow_offscreen = true
+outline_color = "FFFFFF"
+outer_outline = {width=7, color="000000"}
+
+[[events]]
+id = "shop-571671"
+supplemental = true
+start = 571.671
+end = 575.341
+text_ja = "12:00 セブンイレブン 定価"
+text_zh = "12:00 7-Eleven 原价"
+font_role = "shop"
+x = 36
+y = 3
+align = 7
+fontsize = 69
+color = "FFFFFF"
+outline = 0.85
+source_boxes = []
+source_style = "左上巡店角标"
+backplate = {width=576, height=82, x_offset=-16, y_offset=-3, color="101011"}
+max_width = 2540
+evidence = ["frames/shops/index.json"]
+allow_offscreen = true
+outline_color = "FFFFFF"
+outer_outline = {width=7, color="000000"}
+
+[[events]]
+id = "shop-575341"
+supplemental = true
+start = 575.341
+end = 576.843
+text_ja = "12:00 ローソン ケーキ半額"
+text_zh = "12:00 罗森 蛋糕半价"
+font_role = "shop"
+x = 36
+y = 3
+align = 7
+fontsize = 69
+color = "FFFFFF"
+outline = 0.85
+source_boxes = []
+source_style = "左上巡店角标"
+backplate = {width=586, height=82, x_offset=-16, y_offset=-3, color="101011"}
+max_width = 2540
+evidence = ["frames/shops/index.json"]
+allow_offscreen = true
+outline_color = "FFFFFF"
+outer_outline = {width=7, color="000000"}
+
+[[events]]
+id = "shop-576843"
+supplemental = true
+start = 576.843
+end = 580.947
+text_ja = "12:00 東武ストア ケーキ一部4割引き"
+text_zh = "12:00 东武超市 部分蛋糕六折"
+font_role = "shop"
+x = 36
+y = 3
+align = 7
+fontsize = 69
+color = "FFFFFF"
+outline = 0.85
+source_boxes = []
+source_style = "左上巡店角标"
+backplate = {width=787, height=82, x_offset=-16, y_offset=-3, color="101011"}
+max_width = 2540
+evidence = ["frames/shops/index.json"]
+allow_offscreen = true
+outline_color = "FFFFFF"
+outer_outline = {width=7, color="000000"}
+
+[[events]]
+id = "shop-580947"
+supplemental = true
+start = 580.947
+end = 582.015
+text_ja = "12:00 業務スーパー 在庫なし"
+text_zh = "12:00 业务超市 无货"
+font_role = "shop"
+x = 36
+y = 3
+align = 7
+fontsize = 69
+color = "FFFFFF"
+outline = 0.85
+source_boxes = []
+source_style = "左上巡店角标"
+backplate = {width=635, height=82, x_offset=-16, y_offset=-3, color="101011"}
+max_width = 2540
+evidence = ["frames/shops/index.json"]
+allow_offscreen = true
+outline_color = "FFFFFF"
+outer_outline = {width=7, color="000000"}
+
+[[events]]
+id = "shop-582015"
+supplemental = true
+start = 582.015
+end = 584.384
+text_ja = "13:00 まいばすけっと 定価"
+text_zh = "13:00 MyBasket 原价"
+font_role = "shop"
+x = 36
+y = 3
+align = 7
+fontsize = 69
+color = "FFFFFF"
+outline = 0.85
+source_boxes = []
+source_style = "左上巡店角标"
+backplate = {width=573, height=82, x_offset=-16, y_offset=-3, color="101011"}
+max_width = 2540
+evidence = ["frames/shops/index.json"]
+allow_offscreen = true
+outline_color = "FFFFFF"
+outer_outline = {width=7, color="000000"}
+
+[[events]]
+id = "shop-584384"
+supplemental = true
+start = 584.384
+end = 586.253
+text_ja = "13:00 ローソン 定価(ほぼ売り切れ)"
+text_zh = "13:00 罗森 原价(几乎售罄)"
+font_role = "shop"
+x = 36
+y = 3
+align = 7
+fontsize = 69
+color = "FFFFFF"
+outline = 0.85
+source_boxes = []
+source_style = "左上巡店角标"
+backplate = {width=745, height=82, x_offset=-16, y_offset=-3, color="101011"}
+max_width = 2540
+evidence = ["frames/shops/index.json"]
+allow_offscreen = true
+outline_color = "FFFFFF"
+outer_outline = {width=7, color="000000"}
+
+[[events]]
+id = "shop-586253"
+supplemental = true
+start = 586.253
+end = 587.22
+text_ja = "13:00 まいばすけっと 定価"
+text_zh = "13:00 MyBasket 原价"
+font_role = "shop"
+x = 36
+y = 3
+align = 7
+fontsize = 69
+color = "FFFFFF"
+outline = 0.85
+source_boxes = []
+source_style = "左上巡店角标"
+backplate = {width=573, height=82, x_offset=-16, y_offset=-3, color="101011"}
+max_width = 2540
+evidence = ["frames/shops/index.json"]
+allow_offscreen = true
+outline_color = "FFFFFF"
+outer_outline = {width=7, color="000000"}
+
+[[events]]
+id = "shop-587220"
+supplemental = true
+start = 587.22
+end = 587.821
+text_ja = "13:00 フレッシュ中村 在庫なし"
+text_zh = "13:00 中村生鲜 无货"
+font_role = "shop"
+x = 36
+y = 3
+align = 7
+fontsize = 69
+color = "FFFFFF"
+outline = 0.85
+source_boxes = []
+source_style = "左上巡店角标"
+backplate = {width=662, height=82, x_offset=-16, y_offset=-3, color="101011"}
+max_width = 2540
+evidence = ["frames/shops/index.json"]
+allow_offscreen = true
+outline_color = "FFFFFF"
+outer_outline = {width=7, color="000000"}
+
+[[events]]
+id = "shop-587821"
+supplemental = true
+start = 587.821
+end = 588.588
+text_ja = "13:00 スーパーシマダヤ 定価"
+text_zh = "13:00 岛田屋超市 原价"
+font_role = "shop"
+x = 36
+y = 3
+align = 7
+fontsize = 69
+color = "FFFFFF"
+outline = 0.85
+source_boxes = []
+source_style = "左上巡店角标"
+backplate = {width=640, height=82, x_offset=-16, y_offset=-3, color="101011"}
+max_width = 2540
+evidence = ["frames/shops/index.json"]
+allow_offscreen = true
+outline_color = "FFFFFF"
+outer_outline = {width=7, color="000000"}
+
+[[events]]
+id = "shop-588588"
+supplemental = true
+start = 588.588
+end = 589.656
+text_ja = "13:00 セブンイレブン 定価"
+text_zh = "13:00 7-Eleven 原价"
+font_role = "shop"
+x = 36
+y = 3
+align = 7
+fontsize = 69
+color = "FFFFFF"
+outline = 0.85
+source_boxes = []
+source_style = "左上巡店角标"
+backplate = {width=576, height=82, x_offset=-16, y_offset=-3, color="101011"}
+max_width = 2540
+evidence = ["frames/shops/index.json"]
+allow_offscreen = true
+outline_color = "FFFFFF"
+outer_outline = {width=7, color="000000"}
+
+[[events]]
+id = "shop-589656"
+supplemental = true
+start = 589.656
+end = 590.423
+text_ja = "13:00 ローソン 定価"
+text_zh = "13:00 罗森 原价"
+font_role = "shop"
+x = 36
+y = 3
+align = 7
+fontsize = 69
+color = "FFFFFF"
+outline = 0.85
+source_boxes = []
+source_style = "左上巡店角标"
+backplate = {width=453, height=82, x_offset=-16, y_offset=-3, color="101011"}
+max_width = 2540
+evidence = ["frames/shops/index.json"]
+allow_offscreen = true
+outline_color = "FFFFFF"
+outer_outline = {width=7, color="000000"}
+
+[[events]]
+id = "shop-590423"
+supplemental = true
+start = 590.423
+end = 591.257
+text_ja = "13:00 三徳 定価"
+text_zh = "13:00 三德 原价"
+font_role = "shop"
+x = 36
+y = 3
+align = 7
+fontsize = 69
+color = "FFFFFF"
+outline = 0.85
+source_boxes = []
+source_style = "左上巡店角标"
+backplate = {width=372, height=82, x_offset=-16, y_offset=-3, color="101011"}
+max_width = 2540
+evidence = ["frames/shops/index.json"]
+allow_offscreen = true
+outline_color = "FFFFFF"
+outer_outline = {width=7, color="000000"}
+
+[[events]]
+id = "shop-591257"
+supplemental = true
+start = 591.257
+end = 592.025
+text_ja = "13:00 ローソン 定価"
+text_zh = "13:00 罗森 原价"
+font_role = "shop"
+x = 36
+y = 3
+align = 7
+fontsize = 69
+color = "FFFFFF"
+outline = 0.85
+source_boxes = []
+source_style = "左上巡店角标"
+backplate = {width=453, height=82, x_offset=-16, y_offset=-3, color="101011"}
+max_width = 2540
+evidence = ["frames/shops/index.json"]
+allow_offscreen = true
+outline_color = "FFFFFF"
+outer_outline = {width=7, color="000000"}
+
+[[events]]
+id = "shop-592025"
+supplemental = true
+start = 592.025
+end = 593.727
+text_ja = "14:00 リブレ京成 定価"
+text_zh = "14:00 Libre京成 原价"
+font_role = "shop"
+x = 36
+y = 3
+align = 7
+fontsize = 69
+color = "FFFFFF"
+outline = 0.85
+source_boxes = []
+source_style = "左上巡店角标"
+backplate = {width=495, height=82, x_offset=-16, y_offset=-3, color="101011"}
+max_width = 2540
+evidence = ["frames/shops/index.json"]
+allow_offscreen = true
+outline_color = "FFFFFF"
+outer_outline = {width=7, color="000000"}
+
+[[events]]
+id = "shop-593727"
+supplemental = true
+start = 593.727
+end = 594.694
+text_ja = "14:00 くすりの福太郎 定価"
+text_zh = "14:00 福太郎药妆 原价"
+font_role = "shop"
+x = 36
+y = 3
+align = 7
+fontsize = 69
+color = "FFFFFF"
+outline = 0.85
+source_boxes = []
+source_style = "左上巡店角标"
+backplate = {width=574, height=82, x_offset=-16, y_offset=-3, color="101011"}
+max_width = 2540
+evidence = ["frames/shops/index.json"]
+allow_offscreen = true
+outline_color = "FFFFFF"
+outer_outline = {width=7, color="000000"}
+
+[[events]]
+id = "shop-594694"
+supplemental = true
+start = 594.694
+end = 595.662
+text_ja = "14:00 セブンイレブン 定価"
+text_zh = "14:00 7-Eleven 原价"
+font_role = "shop"
+x = 36
+y = 3
+align = 7
+fontsize = 69
+color = "FFFFFF"
+outline = 0.85
+source_boxes = []
+source_style = "左上巡店角标"
+backplate = {width=576, height=82, x_offset=-16, y_offset=-3, color="101011"}
+max_width = 2540
+evidence = ["frames/shops/index.json"]
+allow_offscreen = true
+outline_color = "FFFFFF"
+outer_outline = {width=7, color="000000"}
+
+[[events]]
+id = "shop-595662"
+supplemental = true
+start = 595.662
+end = 596.596
+text_ja = "15:00 ライフ 定価"
+text_zh = "15:00 LIFE 原价"
+font_role = "shop"
+x = 36
+y = 3
+align = 7
+fontsize = 69
+color = "FFFFFF"
+outline = 0.85
+source_boxes = []
+source_style = "左上巡店角标"
+backplate = {width=401, height=82, x_offset=-16, y_offset=-3, color="101011"}
+max_width = 2540
+evidence = ["frames/shops/index.json"]
+allow_offscreen = true
+outline_color = "FFFFFF"
+outer_outline = {width=7, color="000000"}
+
+[[events]]
+id = "shop-596596"
+supplemental = true
+start = 596.596
+end = 597.831
+text_ja = "15:00 ファミリーマート 定価"
+text_zh = "15:00 全家 原价"
+font_role = "shop"
+x = 36
+y = 3
+align = 7
+fontsize = 69
+color = "FFFFFF"
+outline = 0.85
+source_boxes = []
+source_style = "左上巡店角标"
+backplate = {width=608, height=82, x_offset=-16, y_offset=-3, color="101011"}
+max_width = 2540
+evidence = ["frames/shops/index.json"]
+allow_offscreen = true
+outline_color = "FFFFFF"
+outer_outline = {width=7, color="000000"}
+
+[[events]]
+id = "shop-597831"
+supplemental = true
+start = 597.831
+end = 598.699
+text_ja = "16:00 BIGＡ 一部10%引き"
+text_zh = "16:00 Big-A 部分九折"
+font_role = "shop"
+x = 36
+y = 3
+align = 7
+fontsize = 69
+color = "FFFFFF"
+outline = 0.85
+source_boxes = []
+source_style = "左上巡店角标"
+backplate = {width=587, height=82, x_offset=-16, y_offset=-3, color="101011"}
+max_width = 2540
+evidence = ["frames/shops/index.json"]
+allow_offscreen = true
+outline_color = "FFFFFF"
+outer_outline = {width=7, color="000000"}
+
+[[events]]
+id = "shop-598699"
+supplemental = true
+start = 598.699
+end = 599.666
+text_ja = "16:00 まいばすけっと 定価"
+text_zh = "16:00 MyBasket 原价"
+font_role = "shop"
+x = 36
+y = 3
+align = 7
+fontsize = 69
+color = "FFFFFF"
+outline = 0.85
+source_boxes = []
+source_style = "左上巡店角标"
+backplate = {width=573, height=82, x_offset=-16, y_offset=-3, color="101011"}
+max_width = 2540
+evidence = ["frames/shops/index.json"]
+allow_offscreen = true
+outline_color = "FFFFFF"
+outer_outline = {width=7, color="000000"}
+
+[[events]]
+id = "shop-599666"
+supplemental = true
+start = 599.666
+end = 600.634
+text_ja = "16:00 ファミリーマート 定価"
+text_zh = "16:00 全家 原价"
+font_role = "shop"
+x = 36
+y = 3
+align = 7
+fontsize = 69
+color = "FFFFFF"
+outline = 0.85
+source_boxes = []
+source_style = "左上巡店角标"
+backplate = {width=608, height=82, x_offset=-16, y_offset=-3, color="101011"}
+max_width = 2540
+evidence = ["frames/shops/index.json"]
+allow_offscreen = true
+outline_color = "FFFFFF"
+outer_outline = {width=7, color="000000"}
+
+[[events]]
+id = "shop-600634"
+supplemental = true
+start = 600.634
+end = 601.835
+text_ja = "16:00 セブンイレブン 一部100円引き"
+text_zh = "16:00 7-Eleven 部分减100日元"
+font_role = "shop"
+x = 36
+y = 3
+align = 7
+fontsize = 69
+color = "FFFFFF"
+outline = 0.85
+source_boxes = []
+source_style = "左上巡店角标"
+backplate = {width=782, height=82, x_offset=-16, y_offset=-3, color="101011"}
+max_width = 2540
+evidence = ["frames/shops/index.json"]
+allow_offscreen = true
+outline_color = "FFFFFF"
+outer_outline = {width=7, color="000000"}
+
+[[events]]
+id = "shop-601835"
+supplemental = true
+start = 601.835
+end = 603.236
+text_ja = "16:00 ミニストップ 定価"
+text_zh = "16:00 迷你岛 原价"
+font_role = "shop"
+x = 36
+y = 3
+align = 7
+fontsize = 69
+color = "FFFFFF"
+outline = 0.85
+source_boxes = []
+source_style = "左上巡店角标"
+backplate = {width=528, height=82, x_offset=-16, y_offset=-3, color="101011"}
+max_width = 2540
+evidence = ["frames/shops/index.json"]
+allow_offscreen = true
+outline_color = "FFFFFF"
+outer_outline = {width=7, color="000000"}
+
+[[events]]
+id = "shop-603236"
+supplemental = true
+start = 603.236
+end = 604.404
+text_ja = "16:00 リコス 在庫なし"
+text_zh = "16:00 Rico's 无货"
+font_role = "shop"
+x = 36
+y = 3
+align = 7
+fontsize = 69
+color = "FFFFFF"
+outline = 0.85
+source_boxes = []
+source_style = "左上巡店角标"
+backplate = {width=505, height=82, x_offset=-16, y_offset=-3, color="101011"}
+max_width = 2540
+evidence = ["frames/shops/index.json"]
+allow_offscreen = true
+outline_color = "FFFFFF"
+outer_outline = {width=7, color="000000"}
+
+[[events]]
+id = "shop-604404"
+supplemental = true
+start = 604.404
+end = 605.305
+text_ja = "16:00 セブンイレブン ケーキ半額"
+text_zh = "16:00 7-Eleven 蛋糕半价"
+font_role = "shop"
+x = 36
+y = 3
+align = 7
+fontsize = 69
+color = "FFFFFF"
+outline = 0.85
+source_boxes = []
+source_style = "左上巡店角标"
+backplate = {width=708, height=82, x_offset=-16, y_offset=-3, color="101011"}
+max_width = 2540
+evidence = ["frames/shops/index.json"]
+allow_offscreen = true
+outline_color = "FFFFFF"
+outer_outline = {width=7, color="000000"}
+
+[[events]]
+id = "shop-605305"
+supplemental = true
+start = 605.305
+end = 606.139
+text_ja = "16:00 ミニストップ 定価"
+text_zh = "16:00 迷你岛 原价"
+font_role = "shop"
+x = 36
+y = 3
+align = 7
+fontsize = 69
+color = "FFFFFF"
+outline = 0.85
+source_boxes = []
+source_style = "左上巡店角标"
+backplate = {width=528, height=82, x_offset=-16, y_offset=-3, color="101011"}
+max_width = 2540
+evidence = ["frames/shops/index.json"]
+allow_offscreen = true
+outline_color = "FFFFFF"
+outer_outline = {width=7, color="000000"}
+
+[[events]]
+id = "shop-606139"
+supplemental = true
+start = 606.139
+end = 607.14
+text_ja = "17:00 激安本舗 在庫なし"
+text_zh = "17:00 激安本铺 无货"
+font_role = "shop"
+x = 36
+y = 3
+align = 7
+fontsize = 69
+color = "FFFFFF"
+outline = 0.85
+source_boxes = []
+source_style = "左上巡店角标"
+backplate = {width=549, height=82, x_offset=-16, y_offset=-3, color="101011"}
+max_width = 2540
+evidence = ["frames/shops/index.json"]
+allow_offscreen = true
+outline_color = "FFFFFF"
+outer_outline = {width=7, color="000000"}
+
+[[events]]
+id = "shop-607140"
+supplemental = true
+start = 607.14
+end = 608.208
+text_ja = "17:00 セブンイレブン 定価"
+text_zh = "17:00 7-Eleven 原价"
+font_role = "shop"
+x = 36
+y = 3
+align = 7
+fontsize = 69
+color = "FFFFFF"
+outline = 0.85
+source_boxes = []
+source_style = "左上巡店角标"
+backplate = {width=576, height=82, x_offset=-16, y_offset=-3, color="101011"}
+max_width = 2540
+evidence = ["frames/shops/index.json"]
+allow_offscreen = true
+outline_color = "FFFFFF"
+outer_outline = {width=7, color="000000"}
+
+[[events]]
+id = "shop-608208"
+supplemental = true
+start = 608.208
+end = 610.043
+text_ja = "17:00 お母さん食品館 チキン20%引き・ケーキ無し"
+text_zh = "17:00 妈妈食品馆 鸡肉八折·无蛋糕"
+font_role = "shop"
+x = 36
+y = 3
+align = 7
+fontsize = 69
+color = "FFFFFF"
+outline = 0.85
+source_boxes = []
+source_style = "左上巡店角标"
+backplate = {width=1094, height=82, x_offset=-16, y_offset=-3, color="101011"}
+max_width = 2540
+evidence = ["frames/shops/index.json"]
+allow_offscreen = true
+outline_color = "FFFFFF"
+outer_outline = {width=7, color="000000"}
+
+[[events]]
+id = "shop-610043"
+supplemental = true
+start = 610.043
+end = 611.445
+text_ja = "17:00 ローソン100 定価"
+text_zh = "17:00 罗森100 原价"
+font_role = "shop"
+x = 36
+y = 3
+align = 7
+fontsize = 69
+color = "FFFFFF"
+outline = 0.85
+source_boxes = []
+source_style = "左上巡店角标"
+backplate = {width=537, height=82, x_offset=-16, y_offset=-3, color="101011"}
+max_width = 2540
+evidence = ["frames/shops/index.json"]
+allow_offscreen = true
+outline_color = "FFFFFF"
+outer_outline = {width=7, color="000000"}
+
+[[events]]
+id = "shop-611445"
+supplemental = true
+start = 611.445
+end = 612.812
+text_ja = "17:00 ファミリーマート 小ケーキ一部20%引き・ホールケーキ500円引き"
+text_zh = "17:00 全家 部分小蛋糕八折·整只蛋糕减500日元"
+font_role = "shop"
+x = 36
+y = 3
+align = 7
+fontsize = 69
+color = "FFFFFF"
+outline = 0.85
+source_boxes = []
+source_style = "左上巡店角标"
+backplate = {width=1500, height=82, x_offset=-16, y_offset=-3, color="101011"}
+max_width = 2540
+evidence = ["frames/shops/index.json"]
+allow_offscreen = true
+outline_color = "FFFFFF"
+outer_outline = {width=7, color="000000"}
+
+[[events]]
+id = "shop-612812"
+supplemental = true
+start = 612.812
+end = 613.846
+text_ja = "17:00 ヨークマート\nチキン一部10%引き・小ケーキ定価・ホールケーキ30%引き"
+text_zh = "17:00 YorkMart\n部分鸡肉九折·小蛋糕原价·整只蛋糕七折"
+font_role = "shop"
+x = 36
+y = 3
+align = 7
+fontsize = 69
+color = "FFFFFF"
+outline = 0.85
+source_boxes = []
+source_style = "左上巡店角标"
+backplate = {width=1240, height=139, x_offset=-16, y_offset=-3, color="101011"}
+max_width = 2540
+line_advance = 56
+evidence = ["frames/shops/index.json"]
+allow_offscreen = true
+outline_color = "FFFFFF"
+outer_outline = {width=7, color="000000"}
+
+[[events]]
+id = "shop-616015"
+supplemental = true
+start = 616.015
+end = 617.083
+text_ja = "17:00 ローソン ケーキ200円引き"
+text_zh = "17:00 罗森 蛋糕减200日元"
+font_role = "shop"
+x = 36
+y = 3
+align = 7
+fontsize = 69
+color = "FFFFFF"
+outline = 0.85
+source_boxes = []
+source_style = "左上巡店角标"
+backplate = {width=794, height=82, x_offset=-16, y_offset=-3, color="101011"}
+max_width = 2540
+evidence = ["frames/shops/index.json"]
+allow_offscreen = true
+outline_color = "FFFFFF"
+outer_outline = {width=7, color="000000"}
+
+[[events]]
+id = "shop-617083"
+supplemental = true
+start = 617.083
+end = 618.184
+text_ja = "17:00 ドンキホーテ 定価"
+text_zh = "17:00 唐吉诃德 原价"
+font_role = "shop"
+x = 36
+y = 3
+align = 7
+fontsize = 69
+color = "FFFFFF"
+outline = 0.85
+source_boxes = []
+source_style = "左上巡店角标"
+backplate = {width=536, height=82, x_offset=-16, y_offset=-3, color="101011"}
+max_width = 2540
+evidence = ["frames/shops/index.json"]
+allow_offscreen = true
+outline_color = "FFFFFF"
+outer_outline = {width=7, color="000000"}
+
+[[events]]
+id = "shop-618184"
+supplemental = true
+start = 618.184
+end = 619.318
+text_ja = "17:00 セブンイレブン 定価"
+text_zh = "17:00 7-Eleven 原价"
+font_role = "shop"
+x = 36
+y = 3
+align = 7
+fontsize = 69
+color = "FFFFFF"
+outline = 0.85
+source_boxes = []
+source_style = "左上巡店角标"
+backplate = {width=576, height=82, x_offset=-16, y_offset=-3, color="101011"}
+max_width = 2540
+evidence = ["frames/shops/index.json"]
+allow_offscreen = true
+outline_color = "FFFFFF"
+outer_outline = {width=7, color="000000"}
+
+[[events]]
+id = "shop-619318"
+supplemental = true
+start = 619.318
+end = 620.386
+text_ja = "17:00\nアンテノール/アラカンパーニュ/FLO/\nTAKANO/パステル/風月堂/ジュテーム/柿山\n定価"
+text_zh = "17:00\nAnténor / à la campagne / FLO /\nTAKANO / Pastel / 风月堂 / Je T’aime /\n柿山  全部原价"
+font_role = "shop"
+x = 36
+y = 3
+align = 7
+fontsize = 69
+color = "FFFFFF"
+outline = 0.85
+source_boxes = []
+source_style = "左上巡店角标"
+backplate = {width=935, height=248, x_offset=-16, y_offset=-3, color="101011"}
+max_width = 2540
+line_advance = 56
+evidence = ["frames/shops/index.json"]
+allow_offscreen = true
+outline_color = "FFFFFF"
+outer_outline = {width=7, color="000000"}
+
+[[events]]
+id = "shop-620386"
+supplemental = true
+start = 620.386
+end = 621.654
+text_ja = "17:00 FUJIYA 限定商品20%引き"
+text_zh = "17:00 不二家 限定商品八折"
+font_role = "shop"
+x = 36
+y = 3
+align = 7
+fontsize = 69
+color = "FFFFFF"
+outline = 0.85
+source_boxes = []
+source_style = "左上巡店角标"
+backplate = {width=718, height=82, x_offset=-16, y_offset=-3, color="101011"}
+max_width = 2540
+evidence = ["frames/shops/index.json"]
+allow_offscreen = true
+outline_color = "FFFFFF"
+outer_outline = {width=7, color="000000"}
+
+[[events]]
+id = "shop-621654"
+supplemental = true
+start = 621.654
+end = 622.655
+text_ja = "18:00 富澤商店 定価"
+text_zh = "18:00 富泽商店 原价"
+font_role = "shop"
+x = 36
+y = 3
+align = 7
+fontsize = 69
+color = "FFFFFF"
+outline = 0.85
+source_boxes = []
+source_style = "左上巡店角标"
+backplate = {width=467, height=82, x_offset=-16, y_offset=-3, color="101011"}
+max_width = 2540
+evidence = ["frames/shops/index.json"]
+allow_offscreen = true
+outline_color = "FFFFFF"
+outer_outline = {width=7, color="000000"}
+
+[[events]]
+id = "shop-622655"
+supplemental = true
+start = 622.655
+end = 623.689
+text_ja = "18:00 成城石井 5~10%引き"
+text_zh = "18:00 成城石井 九折至九五折"
+font_role = "shop"
+x = 36
+y = 3
+align = 7
+fontsize = 69
+color = "FFFFFF"
+outline = 0.85
+source_boxes = []
+source_style = "左上巡店角标"
+backplate = {width=658, height=82, x_offset=-16, y_offset=-3, color="101011"}
+max_width = 2540
+evidence = ["frames/shops/index.json"]
+allow_offscreen = true
+outline_color = "FFFFFF"
+outer_outline = {width=7, color="000000"}
+
+[[events]]
+id = "shop-623689"
+supplemental = true
+start = 623.689
+end = 624.59
+text_ja = "18:00 ローソン 定価"
+text_zh = "18:00 罗森 原价"
+font_role = "shop"
+x = 36
+y = 3
+align = 7
+fontsize = 69
+color = "FFFFFF"
+outline = 0.85
+source_boxes = []
+source_style = "左上巡店角标"
+backplate = {width=453, height=82, x_offset=-16, y_offset=-3, color="101011"}
+max_width = 2540
+evidence = ["frames/shops/index.json"]
+allow_offscreen = true
+outline_color = "FFFFFF"
+outer_outline = {width=7, color="000000"}
+
+[[events]]
+id = "shop-624590"
+supplemental = true
+start = 624.59
+end = 625.391
+text_ja = "18:00 セブンイレブン\n定価・ただしローストチキンレッグか\nななチキをセットで買うとケーキが半額になる"
+text_zh = "18:00 7-Eleven\n原价·但搭配烤鸡腿或小七炸鸡\n一起买的话 蛋糕半价"
+font_role = "shop"
+x = 36
+y = 3
+align = 7
+fontsize = 69
+color = "FFFFFF"
+outline = 0.85
+source_boxes = []
+source_style = "左上巡店角标"
+backplate = {width=937, height=191, x_offset=-16, y_offset=-3, color="101011"}
+max_width = 2540
+line_advance = 56
+evidence = ["frames/shops/index.json"]
+allow_offscreen = true
+outline_color = "FFFFFF"
+outer_outline = {width=7, color="000000"}
+
+[[events]]
+id = "shop-625391"
+supplemental = true
+start = 625.391
+end = 626.392
+text_ja = "18:00 ローソン 定価"
+text_zh = "18:00 罗森 原价"
+font_role = "shop"
+x = 36
+y = 3
+align = 7
+fontsize = 69
+color = "FFFFFF"
+outline = 0.85
+source_boxes = []
+source_style = "左上巡店角标"
+backplate = {width=570, height=82, x_offset=-16, y_offset=-3, color="101011"}
+max_width = 2540
+evidence = ["frames/shops/index.json"]
+allow_offscreen = true
+outline_color = "FFFFFF"
+outer_outline = {width=7, color="000000"}
+
+[[events]]
+id = "shop-626392"
+supplemental = true
+start = 626.392
+end = 627.159
+text_ja = "18:00 ファミリーマート 定価"
+text_zh = "18:00 全家 原价"
+font_role = "shop"
+x = 36
+y = 3
+align = 7
+fontsize = 69
+color = "FFFFFF"
+outline = 0.85
+source_boxes = []
+source_style = "左上巡店角标"
+backplate = {width=608, height=82, x_offset=-16, y_offset=-3, color="101011"}
+max_width = 2540
+evidence = ["frames/shops/index.json"]
+allow_offscreen = true
+outline_color = "FFFFFF"
+outer_outline = {width=7, color="000000"}
+
+[[events]]
+id = "shop-628828"
+supplemental = true
+start = 628.828
+end = 629.762
+text_ja = "18:00 ドンレミーアウトレット 一部20%引き"
+text_zh = "18:00 Domremy折扣店 部分八折"
+font_role = "shop"
+x = 36
+y = 3
+align = 7
+fontsize = 69
+color = "FFFFFF"
+outline = 0.85
+source_boxes = []
+source_style = "左上巡店角标"
+backplate = {width=922, height=82, x_offset=-16, y_offset=-3, color="101011"}
+max_width = 2540
+evidence = ["frames/shops/index.json"]
+allow_offscreen = true
+outline_color = "FFFFFF"
+outer_outline = {width=7, color="000000"}
+
+[[events]]
+id = "shop-629762"
+supplemental = true
+start = 629.762
+end = 630.83
+text_ja = "18:00 セブンイレブン 定価"
+text_zh = "18:00 7-Eleven 原价"
+font_role = "shop"
+x = 36
+y = 3
+align = 7
+fontsize = 69
+color = "FFFFFF"
+outline = 0.85
+source_boxes = []
+source_style = "左上巡店角标"
+backplate = {width=576, height=82, x_offset=-16, y_offset=-3, color="101011"}
+max_width = 2540
+evidence = ["frames/shops/index.json"]
+allow_offscreen = true
+outline_color = "FFFFFF"
+outer_outline = {width=7, color="000000"}
+
+[[events]]
+id = "shop-630830"
+supplemental = true
+start = 630.83
+end = 632.231
+text_ja = "18:00 全日食チェーンスーパー田中 ケーキ一部20円引き"
+text_zh = "18:00 全日食连锁田中超市 部分蛋糕减20日元"
+font_role = "shop"
+x = 36
+y = 3
+align = 7
+fontsize = 69
+color = "FFFFFF"
+outline = 0.85
+source_boxes = []
+source_style = "左上巡店角标"
+backplate = {width=1176, height=82, x_offset=-16, y_offset=-3, color="101011"}
+max_width = 2540
+evidence = ["frames/shops/index.json"]
+allow_offscreen = true
+outline_color = "FFFFFF"
+outer_outline = {width=7, color="000000"}
+
+[[events]]
+id = "shop-632231"
+supplemental = true
+start = 632.231
+end = 633.399
+text_ja = "18:00 ミニストップ 定価"
+text_zh = "18:00 迷你岛 原价"
+font_role = "shop"
+x = 36
+y = 3
+align = 7
+fontsize = 69
+color = "FFFFFF"
+outline = 0.85
+source_boxes = []
+source_style = "左上巡店角标"
+backplate = {width=528, height=82, x_offset=-16, y_offset=-3, color="101011"}
+max_width = 2540
+evidence = ["frames/shops/index.json"]
+allow_offscreen = true
+outline_color = "FFFFFF"
+outer_outline = {width=7, color="000000"}
+
+[[events]]
+id = "shop-633399"
+supplemental = true
+start = 633.399
+end = 634.567
+text_ja = "18:00 セブンイレブン 定価・ホールケーキ30%引き"
+text_zh = "18:00 7-Eleven 原价·整只蛋糕七折"
+font_role = "shop"
+x = 36
+y = 3
+align = 7
+fontsize = 69
+color = "FFFFFF"
+outline = 0.85
+source_boxes = []
+source_style = "左上巡店角标"
+backplate = {width=1042, height=82, x_offset=-16, y_offset=-3, color="101011"}
+max_width = 2540
+evidence = ["frames/shops/index.json"]
+allow_offscreen = true
+outline_color = "FFFFFF"
+outer_outline = {width=7, color="000000"}
+
+[[events]]
+id = "shop-636669"
+supplemental = true
+start = 636.669
+end = 638.437
+text_ja = "19:00 big-A 定価"
+text_zh = "19:00 Big-A 原价"
+font_role = "shop"
+x = 36
+y = 3
+align = 7
+fontsize = 69
+color = "FFFFFF"
+outline = 0.85
+source_boxes = []
+source_style = "左上巡店角标"
+backplate = {width=413, height=82, x_offset=-16, y_offset=-3, color="101011"}
+max_width = 2540
+evidence = ["frames/shops/index.json"]
+allow_offscreen = true
+outline_color = "FFFFFF"
+outer_outline = {width=7, color="000000"}
+
+[[events]]
+id = "shop-638437"
+supplemental = true
+start = 638.437
+end = 639.906
+text_ja = "19:00 セブンイレブン 定価"
+text_zh = "19:00 7-Eleven 原价"
+font_role = "shop"
+x = 36
+y = 3
+align = 7
+fontsize = 69
+color = "FFFFFF"
+outline = 0.85
+source_boxes = []
+source_style = "左上巡店角标"
+backplate = {width=566, height=82, x_offset=-16, y_offset=-3, color="101011"}
+max_width = 2540
+evidence = ["frames/shops/index.json"]
+allow_offscreen = true
+outline_color = "FFFFFF"
+outer_outline = {width=7, color="000000"}
+
+[[events]]
+id = "shop-639906"
+supplemental = true
+start = 639.906
+end = 641.674
+text_ja = "19:00 どらっぐぱぱす 在庫なし"
+text_zh = "19:00 Papas药妆 无货"
+font_role = "shop"
+x = 36
+y = 3
+align = 7
+fontsize = 69
+color = "FFFFFF"
+outline = 0.85
+source_boxes = []
+source_style = "左上巡店角标"
+backplate = {width=657, height=82, x_offset=-16, y_offset=-3, color="101011"}
+max_width = 2540
+evidence = ["frames/shops/index.json"]
+allow_offscreen = true
+outline_color = "FFFFFF"
+outer_outline = {width=7, color="000000"}
+
+[[events]]
+id = "shop-641674"
+supplemental = true
+start = 641.674
+end = 642.675
+text_ja = "19:00 食品宝島 ケーキ定価・チキン半額"
+text_zh = "19:00 食品宝岛 蛋糕原价·鸡肉半价"
+font_role = "shop"
+x = 36
+y = 3
+align = 7
+fontsize = 69
+color = "FFFFFF"
+outline = 0.85
+source_boxes = []
+source_style = "左上巡店角标"
+backplate = {width=837, height=82, x_offset=-16, y_offset=-3, color="101011"}
+max_width = 2540
+evidence = ["frames/shops/index.json"]
+allow_offscreen = true
+outline_color = "FFFFFF"
+outer_outline = {width=7, color="000000"}
+
+[[events]]
+id = "shop-642675"
+supplemental = true
+start = 642.675
+end = 643.709
+text_ja = "19:00 セブンイレブン 定価"
+text_zh = "19:00 7-Eleven 原价"
+font_role = "shop"
+x = 36
+y = 3
+align = 7
+fontsize = 69
+color = "FFFFFF"
+outline = 0.85
+source_boxes = []
+source_style = "左上巡店角标"
+backplate = {width=576, height=82, x_offset=-16, y_offset=-3, color="101011"}
+max_width = 2540
+evidence = ["frames/shops/index.json"]
+allow_offscreen = true
+outline_color = "FFFFFF"
+outer_outline = {width=7, color="000000"}
+
+[[events]]
+id = "shop-643709"
+supplemental = true
+start = 643.709
+end = 645.111
+text_ja = "19:00 ココスナカムラ ケーキ定価・チキン20%引き"
+text_zh = "19:00 Cocos中村 蛋糕原价·鸡肉八折"
+font_role = "shop"
+x = 36
+y = 3
+align = 7
+fontsize = 69
+color = "FFFFFF"
+outline = 0.85
+source_boxes = []
+source_style = "左上巡店角标"
+backplate = {width=1049, height=82, x_offset=-16, y_offset=-3, color="101011"}
+max_width = 2540
+evidence = ["frames/shops/index.json"]
+allow_offscreen = true
+outline_color = "FFFFFF"
+outer_outline = {width=7, color="000000"}
+
+[[events]]
+id = "shop-645111"
+supplemental = true
+start = 645.111
+end = 646.145
+text_ja = "19:00 セブンイレブン 定価"
+text_zh = "19:00 7-Eleven 原价"
+font_role = "shop"
+x = 36
+y = 3
+align = 7
+fontsize = 69
+color = "FFFFFF"
+outline = 0.85
+source_boxes = []
+source_style = "左上巡店角标"
+backplate = {width=576, height=82, x_offset=-16, y_offset=-3, color="101011"}
+max_width = 2540
+evidence = ["frames/shops/index.json"]
+allow_offscreen = true
+outline_color = "FFFFFF"
+outer_outline = {width=7, color="000000"}
+
+[[events]]
+id = "shop-646145"
+supplemental = true
+start = 646.145
+end = 647.113
+text_ja = "19:00 ローソン 定価"
+text_zh = "19:00 罗森 原价"
+font_role = "shop"
+x = 36
+y = 3
+align = 7
+fontsize = 69
+color = "FFFFFF"
+outline = 0.85
+source_boxes = []
+source_style = "左上巡店角标"
+backplate = {width=453, height=82, x_offset=-16, y_offset=-3, color="101011"}
+max_width = 2540
+evidence = ["frames/shops/index.json"]
+allow_offscreen = true
+outline_color = "FFFFFF"
+outer_outline = {width=7, color="000000"}
+
+[[events]]
+id = "shop-647113"
+supplemental = true
+start = 647.113
+end = 648.214
+text_ja = "19:00 ライフ ケーキ定価・チキン20%引き"
+text_zh = "19:00 LIFE 蛋糕原价·鸡肉八折"
+font_role = "shop"
+x = 36
+y = 3
+align = 7
+fontsize = 69
+color = "FFFFFF"
+outline = 0.85
+source_boxes = []
+source_style = "左上巡店角标"
+backplate = {width=870, height=82, x_offset=-16, y_offset=-3, color="101011"}
+max_width = 2540
+evidence = ["frames/shops/index.json"]
+allow_offscreen = true
+outline_color = "FFFFFF"
+outer_outline = {width=7, color="000000"}
+
+[[events]]
+id = "shop-648214"
+supplemental = true
+start = 648.214
+end = 649.248
+text_ja = "20:00 ファミリーマート 小ケーキ200円引き・ホールケーキ500円引き"
+text_zh = "20:00 全家 小蛋糕减200日元·整只蛋糕减500日元"
+font_role = "shop"
+x = 36
+y = 3
+align = 7
+fontsize = 69
+color = "FFFFFF"
+outline = 0.85
+source_boxes = []
+source_style = "左上巡店角标"
+backplate = {width=1500, height=82, x_offset=-16, y_offset=-3, color="101011"}
+max_width = 2540
+evidence = ["frames/shops/index.json"]
+allow_offscreen = true
+outline_color = "FFFFFF"
+outer_outline = {width=7, color="000000"}
+
+[[events]]
+id = "shop-649248"
+supplemental = true
+start = 649.248
+end = 650.016
+text_ja = "20:00 東武ストア ケーキ定価・チキン20%引き"
+text_zh = "20:00 东武超市 蛋糕原价·鸡肉八折"
+font_role = "shop"
+x = 36
+y = 3
+align = 7
+fontsize = 69
+color = "FFFFFF"
+outline = 0.85
+source_boxes = []
+source_style = "左上巡店角标"
+backplate = {width=964, height=82, x_offset=-16, y_offset=-3, color="101011"}
+max_width = 2540
+evidence = ["frames/shops/index.json"]
+allow_offscreen = true
+outline_color = "FFFFFF"
+outer_outline = {width=7, color="000000"}
+
+[[events]]
+id = "shop-650016"
+supplemental = true
+start = 650.016
+end = 650.95
+text_ja = "20:00 ミニストップ 定価"
+text_zh = "20:00 迷你岛 原价"
+font_role = "shop"
+x = 36
+y = 3
+align = 7
+fontsize = 69
+color = "FFFFFF"
+outline = 0.85
+source_boxes = []
+source_style = "左上巡店角标"
+backplate = {width=528, height=82, x_offset=-16, y_offset=-3, color="101011"}
+max_width = 2540
+evidence = ["frames/shops/index.json"]
+allow_offscreen = true
+outline_color = "FFFFFF"
+outer_outline = {width=7, color="000000"}
+
+[[events]]
+id = "shop-650950"
+supplemental = true
+start = 650.95
+end = 651.751
+text_ja = "20:00 セレクション 定価・チキン売切れ"
+text_zh = "20:00 Selection 原价·鸡肉售罄"
+font_role = "shop"
+x = 36
+y = 3
+align = 7
+fontsize = 69
+color = "FFFFFF"
+outline = 0.85
+source_boxes = []
+source_style = "左上巡店角标"
+backplate = {width=855, height=82, x_offset=-16, y_offset=-3, color="101011"}
+max_width = 2540
+evidence = ["frames/shops/index.json"]
+allow_offscreen = true
+outline_color = "FFFFFF"
+outer_outline = {width=7, color="000000"}
+
+[[events]]
+id = "shop-651751"
+supplemental = true
+start = 651.751
+end = 652.418
+text_ja = "20:00 イトーヨーカドー 定価・チキン半額"
+text_zh = "20:00 伊藤洋华堂 原价·鸡肉半价"
+font_role = "shop"
+x = 36
+y = 3
+align = 7
+fontsize = 69
+color = "FFFFFF"
+outline = 0.85
+source_boxes = []
+source_style = "左上巡店角标"
+backplate = {width=864, height=82, x_offset=-16, y_offset=-3, color="101011"}
+max_width = 2540
+evidence = ["frames/shops/index.json"]
+allow_offscreen = true
+outline_color = "FFFFFF"
+outer_outline = {width=7, color="000000"}
+
+[[events]]
+id = "shop-652418"
+supplemental = true
+start = 652.418
+end = 653.352
+text_ja = "20:00 サーティワン 定価"
+text_zh = "20:00 31冰淇淋 原价"
+font_role = "shop"
+x = 36
+y = 3
+align = 7
+fontsize = 69
+color = "FFFFFF"
+outline = 0.85
+source_boxes = []
+source_style = "左上巡店角标"
+backplate = {width=529, height=82, x_offset=-16, y_offset=-3, color="101011"}
+max_width = 2540
+evidence = ["frames/shops/index.json"]
+allow_offscreen = true
+outline_color = "FFFFFF"
+outer_outline = {width=7, color="000000"}
+
+[[events]]
+id = "shop-653352"
+supplemental = true
+start = 653.352
+end = 654.22
+text_ja = "21:00 デイリーヤマザキ 定価"
+text_zh = "21:00 Daily山崎 原价"
+font_role = "shop"
+x = 36
+y = 3
+align = 7
+fontsize = 69
+color = "FFFFFF"
+outline = 0.85
+source_boxes = []
+source_style = "左上巡店角标"
+backplate = {width=622, height=82, x_offset=-16, y_offset=-3, color="101011"}
+max_width = 2540
+evidence = ["frames/shops/index.json"]
+allow_offscreen = true
+outline_color = "FFFFFF"
+outer_outline = {width=7, color="000000"}
+
+[[events]]
+id = "shop-654220"
+supplemental = true
+start = 654.22
+end = 655.088
+text_ja = "21:00 まいばすけっと 定価"
+text_zh = "21:00 MyBasket 原价"
+font_role = "shop"
+x = 36
+y = 3
+align = 7
+fontsize = 69
+color = "FFFFFF"
+outline = 0.85
+source_boxes = []
+source_style = "左上巡店角标"
+backplate = {width=573, height=82, x_offset=-16, y_offset=-3, color="101011"}
+max_width = 2540
+evidence = ["frames/shops/index.json"]
+allow_offscreen = true
+outline_color = "FFFFFF"
+outer_outline = {width=7, color="000000"}
+
+[[events]]
+id = "shop-655088"
+supplemental = true
+start = 655.088
+end = 656.055
+text_ja = "21:00 ドンキホーテ 在庫無し"
+text_zh = "21:00 唐吉诃德 无货"
+font_role = "shop"
+x = 36
+y = 3
+align = 7
+fontsize = 69
+color = "FFFFFF"
+outline = 0.85
+source_boxes = []
+source_style = "左上巡店角标"
+backplate = {width=625, height=82, x_offset=-16, y_offset=-3, color="101011"}
+max_width = 2540
+evidence = ["frames/shops/index.json"]
+allow_offscreen = true
+outline_color = "FFFFFF"
+outer_outline = {width=7, color="000000"}
+
+[[events]]
+id = "shop-656055"
+supplemental = true
+start = 656.055
+end = 656.889
+text_ja = "21:00 イオン 定価"
+text_zh = "21:00 永旺 原价"
+font_role = "shop"
+x = 36
+y = 3
+align = 7
+fontsize = 69
+color = "FFFFFF"
+outline = 0.85
+source_boxes = []
+source_style = "左上巡店角标"
+backplate = {width=404, height=82, x_offset=-16, y_offset=-3, color="101011"}
+max_width = 2540
+evidence = ["frames/shops/index.json"]
+allow_offscreen = true
+outline_color = "FFFFFF"
+outer_outline = {width=7, color="000000"}
+
+[[events]]
+id = "shop-656889"
+supplemental = true
+start = 656.889
+end = 658.257
+text_ja = "21:00 ファミリーマート 定価"
+text_zh = "21:00 全家 原价"
+font_role = "shop"
+x = 36
+y = 3
+align = 7
+fontsize = 69
+color = "FFFFFF"
+outline = 0.85
+source_boxes = []
+source_style = "左上巡店角标"
+backplate = {width=608, height=82, x_offset=-16, y_offset=-3, color="101011"}
+max_width = 2540
+evidence = ["frames/shops/index.json"]
+allow_offscreen = true
+outline_color = "FFFFFF"
+outer_outline = {width=7, color="000000"}
+
+[[events]]
+id = "shop-658257"
+supplemental = true
+start = 658.257
+end = 660.46
+text_ja = "22:00 ファミリーマート 在庫無し"
+text_zh = "22:00 全家 无货"
+font_role = "shop"
+x = 36
+y = 3
+align = 7
+fontsize = 69
+color = "FFFFFF"
+outline = 0.85
+source_boxes = []
+source_style = "左上巡店角标"
+backplate = {width=696, height=82, x_offset=-16, y_offset=-3, color="050505", color_ramp={start="101010", ms=2176, accel=8}}
+max_width = 2540
+extra_tags = '\t(1676,2010,1.16,\1c&HAAAAAA&)\t(2010,2110,\1c&H7F7F7F&)\t(2110,2143,\1c&H6D6D6D&)\t(2143,2176,\1c&H505050&)\t(1676,2320,1.55,\3c&H000000&)'
+evidence = ["frames/shops/index.json"]
+allow_offscreen = true
+outline_color = "FFFFFF"
+outer_outline = {width=7, color="000000"}

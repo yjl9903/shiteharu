@@ -1,0 +1,313 @@
+[[events]]
+id = "call"
+supplemental = true
+start = 560.86
+end = 564.597
+text_ja = "★クリスマスケーキ半額部の皆さん★\n成功失敗問わず、活動状況と戦果報告を広くお待ちしております"
+text_zh = "★圣诞蛋糕半价部的各位社员★\n无论成败，都欢迎大家来分享活动情况、汇报战果"
+font_role = "sans"
+x = 134
+y = 435
+align = 7
+fontsize = 57
+color = "16191F"
+outline = 0
+source_boxes = []
+source_style = "原位替换画内文字"
+backplate = {width=1420, height=222, x_offset=-7, y_offset=-4, color="FFFFFF"}
+line_advance = 140
+evidence = ["frames/inserts/index.json"]
+
+[[events]]
+id = "tag"
+supplemental = true
+start = 564.597
+end = 565.398
+text_ja = "#クリスマスケーキ半額部"
+text_zh = "#圣诞蛋糕半价部"
+font_role = "sans"
+x = 585
+y = 91
+align = 7
+fontsize = 30
+color = "2487BA"
+outline = 0
+source_boxes = []
+source_style = "原位替换画内文字"
+backplate = {width=320, height=36, x_offset=-7, y_offset=-4, color="FFFFFF"}
+evidence = ["frames/inserts/index.json"]
+
+[[events]]
+id = "mission"
+supplemental = true
+start = 565.398
+end = 566.232
+text_ja = "セブ〇にて17時、半額部任務完了"
+text_zh = "17点在7-1〇完成半价部任务"
+font_role = "sans"
+x = 577
+y = 187
+align = 7
+fontsize = 30
+color = "16191F"
+outline = 0
+source_boxes = []
+source_style = "原位替换画内文字"
+backplate = {width=341, height=38, x_offset=-7, y_offset=-4, color="FFFFFF"}
+evidence = ["frames/inserts/index.json"]
+
+[[events]]
+id = "early"
+supplemental = true
+start = 566.232
+end = 567.033
+text_ja = "ちなみに買ったのは23日"
+text_zh = "顺便一提 是23号买的"
+font_role = "sans"
+x = 581
+y = 97
+align = 7
+fontsize = 29
+color = "16191F"
+outline = 0
+source_boxes = []
+source_style = "原位替换画内文字"
+backplate = {width=312, height=39, x_offset=-7, y_offset=-4, color="F6F6F6"}
+evidence = ["frames/inserts/index.json"]
+
+[[events]]
+id = "eat-today"
+supplemental = true
+start = 567.033
+end = 567.901
+text_ja = "某コンビニで半額クリスマスケーキを購入しました！今日中に食べきらないといけ"
+text_zh = "在某家便利店买到了半价圣诞蛋糕！今天之内得把它全部吃完"
+font_role = "sans"
+x = 576
+y = 179
+align = 7
+fontsize = 34
+color = "16191F"
+outline = 0
+source_boxes = []
+source_style = "原位替换画内文字"
+backplate = {width=842, height=35, x_offset=-7, y_offset=-4, color="F6F6F6"}
+evidence = ["frames/inserts/index.json"]
+
+[[events]]
+id = "eat-end"
+supplemental = true
+start = 567.033
+end = 567.901
+text_ja = "ない"
+text_zh = "才行"
+font_role = "sans"
+x = 576
+y = 211
+align = 7
+fontsize = 32
+color = "16191F"
+outline = 0
+source_boxes = []
+source_style = "换行续字，保留原帖思考表情"
+backplate = {width=56, height=32, x_offset=-6, y_offset=-1, color="F6F6F6"}
+evidence = ["frames/inserts/index.json"]
+
+[[events]]
+id = "double"
+supplemental = true
+start = 567.901
+end = 568.701
+text_ja = "えー、イブに購入したため倍額部になってしまいました…"
+text_zh = "呃，因为平安夜就买了，结果我成了双倍价部的…"
+font_role = "sans"
+x = 249
+y = 498
+align = 7
+fontsize = 62
+color = "16191F"
+outline = 0
+source_boxes = []
+source_style = "原位替换画内文字"
+backplate = {width=1078, height=71, x_offset=-7, y_offset=-4, color="FFFFFF"}
+evidence = ["frames/inserts/index.json"]
+spacing = 1
+
+[[events]]
+id = "full-price"
+supplemental = true
+start = 568.701
+end = 569.435
+text_ja = "定価部でございます。定価で3つ、11000円で購入しました。おひとりさまです"
+text_zh = "在下是原价部的。原价买了3个，花了11000日元。就我一个人吃"
+font_role = "sans"
+x = 249
+y = 498
+align = 7
+fontsize = 51
+color = "16191F"
+outline = 0
+source_boxes = []
+source_style = "原位替换画内文字"
+backplate = {width=1534, height=71, x_offset=-7, y_offset=-4, color="FFFFFF"}
+max_width = 1850
+evidence = ["frames/inserts/index.json"]
+
+[[events]]
+id = "free"
+supplemental = true
+start = 569.435
+end = 570.27
+text_ja = "半額部のみなさんこんにちは\n私は知り合いからもらう無料部の者です"
+text_zh = "半价部的各位好\n我是熟人送我蛋糕的免费部成员"
+font_role = "sans"
+x = 249
+y = 460
+align = 7
+fontsize = 51
+color = "16191F"
+outline = 0
+source_boxes = []
+source_style = "原位替换画内文字"
+backplate = {width=826, height=128, x_offset=-7, y_offset=-4, color="FFFFFF"}
+line_advance = 64
+evidence = ["frames/inserts/index.json"]
+
+[[events]]
+id = "bbq"
+supplemental = true
+start = 570.27
+end = 571.671
+text_ja = "こちら親だけ焼肉部のものです\n私は1人寂しくケンタを食べました\nケーキは冷蔵庫です"
+text_zh = "这里是只有爸妈吃烤肉部\n我一个人孤零零地吃了肯德基\n蛋糕在冰箱里"
+font_role = "sans"
+x = 249
+y = 435
+align = 7
+fontsize = 51
+color = "16191F"
+outline = 0
+source_boxes = []
+source_style = "原位替换画内文字"
+backplate = {width=839, height=197, x_offset=-7, y_offset=-4, color="FFFFFF"}
+line_advance = 64
+evidence = ["frames/inserts/index.json"]
+
+[[events]]
+id = "parents"
+supplemental = true
+start = 571.671
+end = 573.373
+text_ja = "こちら親に懇願部の者です、現在冷蔵庫にしっかり眠っております"
+text_zh = "我是求爸妈部的，蛋糕现在正好好地躺在冰箱里呢"
+font_role = "sans"
+x = 253
+y = 501
+align = 7
+fontsize = 51
+color = "16191F"
+outline = 0
+source_boxes = []
+source_style = "原位替换画内文字"
+backplate = {width=1285, height=72, x_offset=-7, y_offset=-4, color="FFFFFF"}
+evidence = ["frames/inserts/index.json"]
+
+[[events]]
+id = "forgot"
+supplemental = true
+start = 573.373
+end = 575.341
+text_ja = "もはやケーキの味を忘れてしまった部です。\n活動状況としましては相も変わらずニコニコとようつべで動画みながらダラダラしてます。戦果報告としましてはみんなが食べたり作ったり投げたりしてるケーキおいしそうだなと言ったところです。現場からは以上です。"
+text_zh = "这里是已经忘了蛋糕啥味部。\n活动情况嘛，还是老样子，瘫着刷N站和油管的视频。\n战果嘛，大家吃的、做的、扔来扔去的蛋糕看着都好好吃啊。\n以上是现场报道。"
+font_role = "sans"
+x = 254
+y = 398
+align = 7
+fontsize = 51
+color = "16191F"
+outline = 0
+source_boxes = []
+source_style = "原位替换画内文字"
+backplate = {width=1544, height=258, x_offset=-7, y_offset=-4, color="FFFFFF"}
+line_advance = 64
+evidence = ["frames/inserts/index.json"]
+
+[[events]]
+id = "flame"
+supplemental = true
+start = 651.751
+end = 654.22
+text_ja = "カルト一神教の祭典\nマリア処女で妊娠しました凄え奇跡や(NTR托卵)\nキリストの誕生を皆で祝おう(托卵の子)\nジャップ性の３時間\nアホでしょ\nオマエラどんだけ一神教カルトに洗脳されてんだよマリア処女受胎マジで信じちゃってんの？キリストは十字架にかけられて死んだ日から数えて3日目に復活したとか水をワインに変えたと、こんなイカれた宗教に乗せられて恥ずかしくないんか？\nそりゃ自民党に投票しちゃう知能だわな"
+text_zh = "一神邪教的庆典\n玛利亚还是处女就怀孕了，好厉害的奇迹啊（NTR喜当爹）\n大家一起来庆祝基督诞生吧（隔壁老王的孩子）\n小日本的性爱三小时\n傻不傻啊\n你们到底被这邪教洗脑洗得多彻底？真信玛利亚是处女怀孕的？\n还说基督被钉死在十字架上，第三天就复活了，还能把水变成葡萄酒。\n被这么离谱的宗教忽悠，不嫌丢人吗？难怪这智商会投给自民党。"
+font_role = "sans"
+x = 188
+y = 264
+align = 7
+fontsize = 41
+color = "16191F"
+outline = 0
+source_boxes = []
+source_style = "原位替换画内文字"
+backplate = {width=1580, height=658, x_offset=-7, y_offset=-6, color="FFFFFF"}
+line_advance = 67
+max_width = 1910
+layer = -3
+evidence = ["frames/inserts/index.json"]
+
+[[events]]
+id = "rebuke"
+supplemental = true
+start = 654.22
+end = 655.088
+text_ja = "定価で買えよ乞食"
+text_zh = "原价买啊 叫花子"
+font_role = "sans"
+x = 133
+y = 539
+align = 7
+fontsize = 72
+color = "16191F"
+outline = 0
+source_boxes = []
+source_style = "原位替换画内文字"
+backplate = {width=492, height=87, x_offset=-7, y_offset=-4, color="FFFFFF"}
+evidence = ["frames/inserts/index.json"]
+
+[[events]]
+id = "thread"
+supplemental = true
+start = 655.088
+end = 656.055
+text_ja = "クリスマスケーキ半額部、クリス"
+text_zh = "圣诞蛋糕半价部，圣诞"
+font_role = "sans"
+x = 48
+y = 303
+align = 7
+fontsize = 155
+color = "663192"
+outline = 0
+source_boxes = []
+source_style = "原位替换画内文字"
+backplate = {width=1920, height=165, x_offset=-48, y_offset=-4, color="F7F8FB"}
+allow_offscreen = true
+evidence = ["frames/inserts/index.json"]
+
+[[events]]
+id = "responses"
+supplemental = true
+start = 655.088
+end = 656.055
+text_ja = "レス 21　勢い 693048"
+text_zh = "回复 21　热度 693048"
+font_role = "sans"
+x = 656
+y = 512
+align = 7
+fontsize = 126
+color = "55565B"
+outline = 0
+source_boxes = []
+source_style = "原位替换画内文字"
+backplate = {width=1140, height=155, x_offset=-7, y_offset=-4, color="F7F8FB"}
+evidence = ["frames/inserts/index.json"]

@@ -1,0 +1,63 @@
+rajio_version = "0.2.1"
+session_id = "20261228T125746-5d8c75af"
+created_at = "2026-12-28T12:57:46.287Z"
+updated_at = "2026-12-28T14:12:03.305Z"
+current_stage = "done"
+
+[input]
+description = "description.md"
+media = "../../downloads/クリスマスケーキ半額部、全てを捧げて2日間東京を徘徊【150店舗↑】【ケチ】 [qAm6RWdI8qo].mkv"
+media_sha256 = "95942efd95273bd3d8382eeaada2321a91481d1b5993681cf47b10405d54160b"
+
+[stages.audio]
+status = "done"
+started_at = "2026-12-28T12:57:46.296Z"
+metadata = "audio/metadata.json"
+audio = "audio/extracted.m4a"
+audio_size = 8637399
+audio_sha256 = "7ae37a829b0e17bdd13831f5627994f13f20715442d08bee84e9ea8a6c887ba7"
+duration = 971.521
+media_sha256 = "95942efd95273bd3d8382eeaada2321a91481d1b5993681cf47b10405d54160b"
+strategy = "single_file"
+completed_at = "2026-12-28T12:57:52.508Z"
+
+[stages.transcript_raw]
+status = "done"
+started_at = "2026-12-28T13:00:42.235Z"
+input_audio = "audio/extracted.m4a"
+checkpoints_dir = "transcript/raw/checkpoints"
+input_count = 1
+segments = "transcript/raw/segments.toml"
+segments_sha256 = "b0580b6980e60f57767482c5d0c6123ee11f2cb8632ab6b463cda66e01600a5e"
+completed_at = "2026-12-28T13:01:01.681Z"
+
+[stages.transcript_work]
+status = "committed"
+source_segments = "transcript/raw/segments.toml"
+segments = "transcript/work/segments.toml"
+started_at = "2026-12-28T13:01:01.731Z"
+segments_sha256 = "aea6e9d2bccc21a6b9104b9860372b18d5a62dd9be7f589c21cb598b40341bf0"
+committed_at = "2026-12-28T13:29:51.241Z"
+completed_at = "2026-12-28T13:29:51.241Z"
+
+[stages.translation_work]
+status = "committed"
+source_segments = "transcript/work/segments.toml"
+segments = "translation/work/segments.toml"
+started_at = "2026-12-28T13:29:51.248Z"
+segments_sha256 = "c4eb4f1880091aeff9e9ce8249c283029e030fabeda8fbbc96ae51c4bf4c7177"
+committed_at = "2026-12-28T14:12:03.289Z"
+completed_at = "2026-12-28T14:12:03.289Z"
+
+[stages.export]
+status = "done"
+started_at = "2026-12-28T14:12:03.291Z"
+ja_srt = "output/クリスマスケーキ半額部、全てを捧げて2日間東京を徘徊【150店舗↑】【ケチ】.ja.srt"
+zh_srt = "output/クリスマスケーキ半額部、全てを捧げて2日間東京を徘徊【150店舗↑】【ケチ】.zh.srt"
+bilingual_ass = "output/クリスマスケーキ半額部、全てを捧げて2日間東京を徘徊【150店舗↑】【ケチ】.ja-zh.ass"
+completed_at = "2026-12-28T14:12:03.305Z"
+
+[transcription]
+provider = "elevenlabs"
+model = "scribe_v2"
+segmenter = "integrated"

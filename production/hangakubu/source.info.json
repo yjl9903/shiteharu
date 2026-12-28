@@ -1,0 +1,54 @@
+{
+  "id": "qAm6RWdI8qo",
+  "title": "クリスマスケーキ半額部、全てを捧げて2日間東京を徘徊【150店舗↑】【ケチ】",
+  "channel": "してはる ",
+  "channel_id": "UCm9fknC7ObBFKCtEXN-6Hgg",
+  "channel_url": "https://www.youtube.com/channel/UCm9fknC7ObBFKCtEXN-6Hgg",
+  "webpage_url": "https://www.youtube.com/watch?v=qAm6RWdI8qo",
+  "upload_date": "20261228",
+  "duration": 972,
+  "description": "カラス語話者の方は翻訳をお願いします\n\n----------------------------------\nグッズ販売してはる屋さん\nhttps://shiteharu.booth.pm\n\nLINEスタンプ屋さん\nhttps://store.line.me/stickershop/pro...\n\nツイッター屋さん\nhttps://x.com/popico_pi\n----------------------------------\n一部素材を使用させていただいております\nSE:OtoLogic 様",
+  "thumbnail": "https://i.ytimg.com/vi_webp/qAm6RWdI8qo/maxresdefault.webp",
+  "published_at": "2026-12-28T19:00:24+08:00",
+  "download": {
+    "format_id": "616+251",
+    "media": "../../downloads/クリスマスケーキ半額部、全てを捧げて2日間東京を徘徊【150店舗↑】【ケチ】 [qAm6RWdI8qo].mkv",
+    "info_file": "../../downloads/クリスマスケーキ半額部、全てを捧げて2日間東京を徘徊【150店舗↑】【ケチ】 [qAm6RWdI8qo].info.json",
+    "description_file": "../../downloads/クリスマスケーキ半額部、全てを捧げて2日間東京を徘徊【150店舗↑】【ケチ】 [qAm6RWdI8qo].description",
+    "thumbnail_file": "../../downloads/クリスマスケーキ半額部、全てを捧げて2日間東京を徘徊【150店舗↑】【ケチ】 [qAm6RWdI8qo].webp",
+    "media_sha256": "95942efd95273bd3d8382eeaada2321a91481d1b5993681cf47b10405d54160b",
+    "media_bytes": 412321561,
+    "probe": {
+      "programs": [],
+      "streams": [
+        {
+          "index": 0,
+          "codec_name": "vp9",
+          "codec_type": "video",
+          "width": 1920,
+          "height": 1080,
+          "pix_fmt": "yuv420p",
+          "r_frame_rate": "5305/177",
+          "avg_frame_rate": "5305/177",
+          "time_base": "1/1000",
+          "start_time": "0.000000"
+        },
+        {
+          "index": 1,
+          "codec_name": "opus",
+          "codec_type": "audio",
+          "sample_rate": "48000",
+          "channels": 2,
+          "r_frame_rate": "0/0",
+          "avg_frame_rate": "0/0",
+          "time_base": "1/1000",
+          "start_time": "-0.007000"
+        }
+      ],
+      "format": {
+        "duration": "971.521000",
+        "size": "412321561"
+      }
+    }
+  }
+}

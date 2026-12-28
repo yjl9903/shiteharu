@@ -25,10 +25,12 @@
 | --- | --- | --- | --- |
 | 排线粗圆 · 资源圆体 Heavy，另绘 JAPAN | [MomijigariSpeedSC](derived/speed/MomijigariSpeedSC.ttf) | [赏枫](derived/speed/MomijigariSpeedSC.json) | [资源圆体](derived/speed/OFL-License.txt) |
 | 粗笔手绘 · 悠哉体 | [MomijigariBrushSC](derived/brush-yozai/MomijigariBrushSC.ttf) | [赏枫](derived/brush-yozai/MomijigariBrushSC.json) | [悠哉体](derived/brush-yozai/OFL.txt) |
+| 手绘粗笔 | [HangakubuBrushSC](derived/brush/HangakubuBrushSC.ttf) | [圣诞蛋糕半价部](derived/brush/HangakubuBrushSC.json) | 本片原创字形 |
 | 手写波形 · 悠哉体 | [ShissouRippleSC](derived/ripple-yozai/ShissouRippleSC.ttf) | [失踪主播](derived/ripple-yozai/ShissouRippleSC.json) | [悠哉体](derived/ripple-yozai/OFL.txt) |
 | 宋体波形 · 风雅宋 | [MomijigariRippleSC](derived/ripple-fengyasong/MomijigariRippleSC.ttf) | [赏枫](derived/ripple-fengyasong/MomijigariRippleSC.json) | [风雅宋](derived/ripple-fengyasong/OFL.txt) |
 | 菱形收笔 · 风雅宋 | [ShingoukiDiamondSC](derived/diamond/ShingoukiDiamondSC.ttf) | [信号灯](derived/diamond/ShingoukiDiamondSC.json) | [风雅宋](derived/diamond/OFL-FengYaSong.txt) |
 | 菱形收笔 · 风雅宋 | [KoujouyakeiDiamondSC](derived/diamond/KoujouyakeiDiamondSC.ttf) | [工厂夜景](derived/diamond/KoujouyakeiDiamondSC.json) | [风雅宋](derived/diamond/OFL-FengYaSong.txt) |
+| 菱形收笔 · 风雅宋 | [HangakubuDiamondSC](derived/diamond/HangakubuDiamondSC.ttf) | [圣诞蛋糕半价部](derived/diamond/HangakubuDiamondSC.json) | [风雅宋](derived/diamond/OFL-FengYaSong.txt) |
 | 融化 · 思源宋体 Heavy | [ShingoukiMeltSC](derived/melt/ShingoukiMeltSC.ttf) | [信号灯](derived/melt/ShingoukiMeltSC.json) | [思源宋体](derived/melt/OFL-SourceHanSerif.txt) · [源界明朝](derived/melt/OFL-Genkai.txt) |
 
 裂纹字共用[源界明朝许可](derived/fracture/OFL-Genkai.txt)与[思源宋体许可](derived/fracture/OFL-SourceHanSerif.txt)。逐字记录中的 `glyph_sources` 区分源界原轮廓和思源宋体 Heavy 裂纹补字。
@@ -41,6 +43,7 @@
 | [ShissouFractureSC](derived/fracture/ShissouFractureSC.ttf) | [失踪主播](derived/fracture/ShissouFractureSC.json) | [配方](../production/shissou/research/fonts/recipe.toml) |
 | [KoujouyakeiFractureSC](derived/fracture/KoujouyakeiFractureSC.ttf) | [工厂夜景](derived/fracture/KoujouyakeiFractureSC.json) | [配方](../production/koujouyakei/research/fonts/recipe.toml) |
 | [HatsuhaishinFractureSC](derived/fracture/HatsuhaishinFractureSC.ttf) | [初配信](derived/fracture/HatsuhaishinFractureSC.json) | [配方](../production/hatsuhaishin/research/fonts/recipe.toml) |
+| [HangakubuFractureSC](derived/fracture/HangakubuFractureSC.ttf) | [圣诞蛋糕半价部](derived/fracture/HangakubuFractureSC.json) | [配方](../production/hangakubu/research/fonts/recipe.toml) |
 
 ## 本机准备的字体
 

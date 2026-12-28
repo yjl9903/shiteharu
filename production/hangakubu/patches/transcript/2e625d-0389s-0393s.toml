@@ -1,0 +1,25 @@
+created_by = "2e625d"
+start = 389.389
+end = 392.693
+
+[[operations]]
+op = "delete"
+segment_id = "1-s172"
+reason = "零时长的「六」并入含税原价。"
+
+[[operations]]
+op = "delete"
+segment_id = "1-s173"
+reason = "两处金额的片段并入同一行价格说明。"
+
+[[operations]]
+op = "delete"
+segment_id = "1-s174"
+reason = "折后价末位和句尾并入同一行价格说明。"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s171"
+start = 389.389
+end = 392.693
+ja = "税込1624円が812円です"

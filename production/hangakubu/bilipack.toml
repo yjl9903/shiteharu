@@ -1,0 +1,45 @@
+[video]
+file = "deliverables/zh.performance.1080p.mp4"
+
+[cover]
+file = "deliverables/cover.jpg"
+# 4:3 裁剪靠右，保留完整标题和蛋糕盒上的半价贴纸。
+standard_position = [100, 50]
+
+[info]
+title = "【熟肉】圣诞蛋糕半价部，豁出一切在东京转了两天【跑了150多家店】【抠门】 してはる"
+category = "动画"
+tags = ["してはる", "VTuber", "Vlog", "圣诞蛋糕半价部", "圣诞节", "东京", "便利店", "圣诞蛋糕", "半价", "中文字幕"]
+declaration = "内容无需标注"
+description = '''
+会说乌鸦语的朋友麻烦给翻译一下
+
+原视频：してはる クリスマスケーキ半額部、全てを捧げて2日間東京を徘徊【150店舗↑】【ケチ】 https://www.youtube.com/watch?v=qAm6RWdI8qo
+翻译和字幕制作：GPT-6.3 Astra high effort by codex
+制作工作流开源：https://github.com/yjl9903/rajio https://github.com/yjl9903/shiteharu
+
+简介：
+カラス語話者の方は翻訳をお願いします
+
+----------------------------------
+グッズ販売してはる屋さん
+https://shiteharu.booth.pm
+
+LINEスタンプ屋さん
+https://store.line.me/stickershop/pro...
+
+ツイッター屋さん
+https://x.com/popico_pi
+----------------------------------
+一部素材を使用させていただいております
+SE:OtoLogic 様
+'''
+
+[interaction]
+dynamic = "圣诞蛋糕半价部，豁出一切在东京转了两天【跑了150多家店】【抠门】"
+comments = true
+danmaku = true
+selected_comments = false
+
+[publish]
+collection = "してはる"

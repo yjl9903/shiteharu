@@ -18,14 +18,17 @@ label_font = "round/ResourceHanRoundedCN-Bold.ttf"
 [derived]
 "derived/speed/MomijigariSpeedSC.ttf" = { label = "排线粗圆", text = "不愧是JAPAN的地标" }
 "derived/brush-yozai/MomijigariBrushSC.ttf" = { label = "粗笔手绘", text = "奇葩队员" }
+"derived/brush/HangakubuBrushSC.ttf" = { label = "手绘粗笔", text = "出征！ 饮料 结论！" }
 "derived/ripple-yozai/ShissouRippleSC.ttf" = { label = "手写波形", text = "大家好 我是时事解说" }
 "derived/ripple-fengyasong/MomijigariRippleSC.ttf" = { label = "宋体波形", text = "海拔有多高 价格就有多高" }
 "derived/diamond/ShingoukiDiamondSC.ttf" = { label = "菱形收笔", text = "只是喜欢它的造型" }
 "derived/diamond/KoujouyakeiDiamondSC.ttf" = { label = "菱形收笔", text = "还不是你自己没锁车" }
+"derived/diamond/HangakubuDiamondSC.ttf" = { label = "菱形收笔", text = "烤鸡半价" }
 "derived/fracture/ShingoukiFractureSC.ttf" = { label = "裂纹", text = "「觉悟与坚定的意志」" }
 "derived/fracture/GinzawaFractureSC.ttf" = { label = "裂纹", text = "勉强算寿司" }
 "derived/fracture/ShiawaseFractureSC.ttf" = { label = "裂纹", text = "「placebo（安慰剂）」" }
 "derived/fracture/ShissouFractureSC.ttf" = { label = "裂纹", text = "『知名主播失踪事件』" }
 "derived/fracture/KoujouyakeiFractureSC.ttf" = { label = "裂纹", text = "是谁偷的？" }
 "derived/fracture/HatsuhaishinFractureSC.ttf" = { label = "裂纹", text = "首次直播的VTuber" }
+"derived/fracture/HangakubuFractureSC.ttf" = { label = "裂纹", text = "警报夜" }
 "derived/melt/ShingoukiMeltSC.ttf" = { label = "融化", text = "烫" }

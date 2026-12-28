@@ -1,0 +1,238 @@
+[[events]]
+id = "1-s338"
+font_role = "diamond"
+fontsize = 217
+y = 815
+source_boxes = [[0, 830, 1920, 1080]]
+outline = 5.8
+source_style = "菱形收笔，细黑边"
+
+[[events]]
+id = "1-s338b"
+font_role = "brush"
+fontsize = 163
+y = 916
+source_boxes = [[0, 927, 1920, 1080]]
+outline = 1.3
+source_style = "手写粗笔，白字黑边"
+outline_color = "FFFFFF"
+outer_outline = {width=6.5, color="000000"}
+
+[[events]]
+id = "1-s338c"
+font_role = "mincho"
+fontsize = 236
+y = 832
+source_boxes = [[0, 837, 1920, 1080]]
+outline = 4
+source_style = "白字明朝体，浓黑柔影"
+soft_shadow = {spread=15, blur=19, x=0, y=2, alpha="08"}
+
+[[events]]
+id = "1-s339"
+font_role = "round"
+fontsize = 162
+y = 906
+source_boxes = [[0, 911, 1920, 1080]]
+outline = 7
+
+[[events]]
+id = "1-s340"
+font_role = "mincho"
+fontsize = 289
+y = 776
+source_boxes = [[0, 781, 1920, 1080]]
+outline = 4
+source_style = "白字明朝体，浓黑柔影"
+soft_shadow = {spread=15, blur=19, x=0, y=2, alpha="08"}
+
+[[events]]
+id = "1-s343"
+font_role = "round"
+fontsize = 233
+y = 816
+source_boxes = [[0, 821, 1920, 1080]]
+outline = 1.6
+outline_color = "FFFFFF"
+outer_outline = {width=8, color="000000"}
+source_style = "加粗圆体，白字黑边"
+
+[[events]]
+id = "1-s345"
+y = 945
+source_boxes = [[0, 951, 1920, 1080]]
+
+[[events]]
+id = "1-s346"
+y = 949
+source_boxes = [[0, 955, 1920, 1080]]
+
+[[events]]
+id = "1-s346b"
+y = 945
+source_boxes = [[0, 951, 1920, 1080]]
+
+[[events]]
+id = "1-s347"
+font_role = "calligraphy"
+fontsize = 134
+y = 889
+source_boxes = [[0, 908, 1920, 1080]]
+outline = 8
+source_style = "圆头粗笔，白字黑边"
+soft_shadow = {spread=10, blur=12, x=0, y=2, alpha="10"}
+
+[[events]]
+id = "1-s351"
+source_only = true
+font_role = "calligraphy"
+fontsize = 318
+y = 357
+source_boxes = [[0, 726, 1920, 1080]]
+outline = 13
+soft_shadow = {spread=13, blur=12, x=0, y=2, alpha="08"}
+source_style = "粗笔手绘，圆收笔"
+max_width = 2530
+
+[[events]]
+id = "1-s352"
+y = 953
+source_boxes = [[0, 959, 1920, 1080]]
+
+[[events]]
+id = "1-s353"
+y = 945
+source_boxes = [[0, 951, 1920, 1080]]
+
+[[events]]
+id = "1-s354"
+font_role = "brush"
+fontsize = 122
+outline_color = "FFFFFF"
+outline = 0.7
+outer_outline = {width=5, color="000000"}
+source_style = "手写粗笔，白字黑边"
+
+[[events]]
+id = "1-s356"
+font_role = "diamond"
+fontsize = 148
+y = 783
+source_boxes = [[0, 788, 1920, 1080]]
+outline = 3.9
+source_style = "菱形收笔，细黑边"
+
+[[events]]
+id = "1-s359"
+font_role = "round"
+fontsize = 88
+y = 963
+source_boxes = []
+source_style = "纯口播"
+
+[[events]]
+id = "1-s361"
+font_role = "mincho"
+fontsize = 289
+y = 281
+source_boxes = [[0, 781, 1920, 1080]]
+outline = 4
+source_style = "白字明朝体，浓黑柔影"
+soft_shadow = {spread=15, blur=19, x=0, y=2, alpha="08"}
+max_width = 2530
+
+[[events]]
+id = "1-s362b"
+font_role = "diamond"
+fontsize = 160
+y = 870
+source_boxes = [[0, 875, 1920, 1080]]
+outline = 4.3
+source_style = "菱形收笔，细黑边"
+
+[[events]]
+id = "1-s365"
+font_role = "mincho"
+fontsize = 172
+y = 885
+source_boxes = [[0, 890, 1920, 1080]]
+outline = 4
+source_style = "白字明朝体，浓黑柔影"
+soft_shadow = {spread=11, blur=14, x=0, y=2, alpha="08"}
+
+[[events]]
+id = "1-s366"
+font_role = "mincho"
+fontsize = 289
+y = 762
+source_boxes = [[0, 777, 1920, 1080]]
+outline = 4
+source_style = "白字明朝体，浓黑柔影"
+soft_shadow = {spread=15, blur=19, x=0, y=2, alpha="08"}
+max_width = 2530
+x = 664
+
+[[events]]
+id = "1-s368"
+y = 953
+source_boxes = [[0, 959, 1920, 1080]]
+
+[[events]]
+id = "1-s369"
+font_role = "mincho"
+fontsize = 236
+y = 832
+source_boxes = [[0, 837, 1920, 1080]]
+outline = 4
+source_style = "白字明朝体，浓黑柔影"
+soft_shadow = {spread=15, blur=19, x=0, y=2, alpha="08"}
+
+[[events]]
+id = "1-s369b"
+font_role = "round"
+fontsize = 125
+y = 933
+source_boxes = [[0, 938, 1920, 1080]]
+outline = 5.5
+
+[[events]]
+id = "1-s370b"
+font_role = "round"
+fontsize = 122
+y = 936
+source_boxes = [[0, 941, 1920, 1080]]
+outline = 5.4
+
+[[events]]
+id = "1-s371"
+font_role = "round"
+fontsize = 137
+y = 910
+source_boxes = [[0, 915, 1920, 1080]]
+outline = 5.8
+
+[[events]]
+id = "1-s371b"
+font_role = "round"
+fontsize = 165
+y = 884
+source_boxes = [[0, 889, 1920, 1080]]
+outline = 6
+
+[[events]]
+id = "1-s371c"
+font_role = "round"
+fontsize = 152
+y = 895
+source_boxes = [[0, 900, 1920, 1080]]
+outline = 7
+
+[[events]]
+id = "1-s372"
+font_role = "round"
+fontsize = 170
+y = 870
+source_boxes = [[0, 875, 1920, 1080]]
+outline = 7
+extra_tags = "\\fade(0,0,255,0,2269,2269,7307)"
+source_style = "随合盖动作缓慢消失"

@@ -1,0 +1,142 @@
+[[events]]
+id = "1-s2"
+fontsize = 126
+y = 943
+source_boxes = [[0, 944, 1920, 1080]]
+
+[[events]]
+id = "1-s3"
+fontsize = 157
+outline = 7
+y = 856
+source_boxes = [[0, 857, 1920, 1080]]
+
+[[events]]
+id = "1-s9"
+font_role = "diamond"
+fontsize = 147
+y = 850
+source_boxes = [[0, 852, 1920, 1080]]
+source_style = "菱形收笔，细黑边"
+outline = 3.9
+
+[[events]]
+id = "1-s10"
+fontsize = 115
+y = 944
+source_boxes = [[0, 945, 1920, 1080]]
+
+[[events]]
+id = "1-s11.2"
+source_only = true
+
+[[events]]
+id = "1-s11.3"
+font_role = "diamond"
+fontsize = 198
+y = 865
+source_boxes = [[0, 870, 1920, 1080]]
+source_style = "菱形收笔，细黑边"
+outline = 5.3
+
+[[events]]
+id = "1-s12"
+font_role = "diamond"
+fontsize = 110
+max_width = 2130
+y = 817
+source_boxes = [[0, 820, 1920, 1080]]
+source_style = "菱形收笔，细黑边"
+outline = 3.3
+
+[[events]]
+id = "1-s14"
+source_only = true
+
+[[events]]
+id = "1-s14.2"
+font_role = "diamond"
+fontsize = 166
+y = 854
+source_boxes = [[0, 858, 1920, 1080]]
+source_style = "菱形收笔，细黑边"
+outline = 4.4
+
+[[events]]
+id = "1-s15"
+max_width = 1970
+y = 855
+source_boxes = [[0, 858, 1920, 1080]]
+
+[[events]]
+id = "1-s16"
+font_role = "mincho"
+fontsize = 168
+y = 820
+soft_shadow = {spread=12, blur=15, x=0, y=2, alpha="10"}
+source_boxes = [[0, 834, 1920, 1080]]
+source_style = "明朝体强调"
+outline = 4
+
+[[events]]
+id = "1-s19"
+font_role = "mincho"
+fontsize = 166
+y = 843
+source_boxes = [[0, 380, 1920, 696], [0, 846, 1920, 1080]]
+source_style = "明朝体强调"
+
+[[events]]
+id = "1-s19.2"
+font_role = "mincho"
+fontsize = 165
+y = 822
+soft_shadow = {spread=9, blur=10, x=0, y=2, alpha="04"}
+source_boxes = [[0, 410, 1920, 666], [0, 828, 1920, 1080]]
+source_style = "明朝体强调"
+
+[[events]]
+id = "1-s20"
+font_role = "mincho"
+fontsize = 156
+y = 850
+soft_shadow = {spread=11, blur=14, x=0, y=2, alpha="10"}
+source_boxes = [[0, 865, 1920, 1080]]
+source_style = "明朝体强调"
+outline = 4
+
+[[events]]
+id = "1-s20.2"
+font_role = "mincho"
+fontsize = 115
+y = 912
+soft_shadow = {spread=8, blur=11, x=0, y=2, alpha="10"}
+source_boxes = [[0, 927, 1920, 1080]]
+source_style = "明朝体强调"
+outline = 3.4
+
+[[events]]
+id = "1-s21.2"
+font_role = "mincho"
+fontsize = 145
+y = 880
+soft_shadow = {spread=10, blur=13, x=0, y=2, alpha="10"}
+source_boxes = [[0, 895, 1920, 1080]]
+source_style = "明朝体强调"
+outline = 4
+
+[[events]]
+id = "1-s21.3"
+fontsize = 115
+y = 941
+source_boxes = [[0, 942, 1920, 1080]]
+
+[[events]]
+id = "1-s23"
+font_role = "mincho"
+fontsize = 156
+y = 835
+soft_shadow = {spread=11, blur=14, x=0, y=2, alpha="10"}
+source_boxes = [[0, 850, 1920, 1080]]
+source_style = "明朝体强调"
+outline = 4

@@ -1,0 +1,232 @@
+[[events]]
+id = "echo-618184"
+supplemental = true
+start = 739.506
+end = 739.939
+text_ja = "17:00 セブンイレブン 定価"
+text_zh = "17:00 7-Eleven 原价"
+font_role = "shop"
+x = 107
+y = 51
+align = 7
+fontsize = 63
+color = "6D6D6D"
+outline = 0.85
+source_boxes = []
+source_style = "黑白回放角标"
+backplate = {width=531, height=75, x_offset=-14, y_offset=-2, color="090909", color_ramp={start="030303", ms=430, accel=0.65}}
+max_width = 2540
+evidence = ["frames/inserts/index.json"]
+outline_color = "6D6D6D"
+outer_outline = {width=5.6, color="000000"}
+soft_shadow = {spread=7, blur=5, x=0, y=1, alpha="64"}
+extra_tags = "\\1a&HD8&\\3a&HD8&\\t(0,480,0.97,\\1a&H00&\\3a&H00&)"
+
+[[events]]
+id = "echo-619318"
+supplemental = true
+start = 739.939
+end = 741.007
+text_ja = "17:00\nアンテノール/アラカンパーニュ/FLO/\nTAKANO/パステル/風月堂/ジュテーム/柿山\n定価"
+text_zh = "17:00\nAnténor / à la campagne / FLO /\nTAKANO / Pastel / 风月堂 / Je T’aime /\n柿山  全部原价"
+font_role = "shop"
+x = 107
+y = 51
+align = 7
+fontsize = 63
+color = "6D6D6D"
+outline = 0.85
+source_boxes = []
+source_style = "黑白回放角标"
+backplate = {width=850, height=228, x_offset=-14, y_offset=-2, color="18130F"}
+max_width = 2540
+line_advance = 50
+evidence = ["frames/inserts/index.json"]
+outline_color = "6D6D6D"
+outer_outline = {width=5.6, color="000000"}
+soft_shadow = {spread=7, blur=5, x=0, y=1, alpha="64"}
+
+[[events]]
+id = "echo-620386"
+supplemental = true
+start = 741.007
+end = 742.275
+text_ja = "17:00 FUJIYA 限定商品20%引き"
+text_zh = "17:00 不二家 限定商品八折"
+font_role = "shop"
+x = 107
+y = 51
+align = 7
+fontsize = 63
+color = "6D6D6D"
+outline = 0.85
+source_boxes = []
+source_style = "黑白回放角标"
+backplate = {width=670, height=75, x_offset=-14, y_offset=-2, color="090909"}
+max_width = 2540
+evidence = ["frames/inserts/index.json"]
+outline_color = "6D6D6D"
+outer_outline = {width=5.6, color="000000"}
+soft_shadow = {spread=7, blur=5, x=0, y=1, alpha="64"}
+
+[[events]]
+id = "echo-621654"
+supplemental = true
+start = 742.275
+end = 743.276
+text_ja = "18:00 富澤商店 定価"
+text_zh = "18:00 富泽商店 原价"
+font_role = "shop"
+x = 107
+y = 51
+align = 7
+fontsize = 63
+color = "6D6D6D"
+outline = 0.85
+source_boxes = []
+source_style = "黑白回放角标"
+backplate = {width=451, height=75, x_offset=-14, y_offset=-2, color="0A0A0C"}
+max_width = 2540
+evidence = ["frames/inserts/index.json"]
+outline_color = "6D6D6D"
+outer_outline = {width=5.6, color="000000"}
+soft_shadow = {spread=7, blur=5, x=0, y=1, alpha="64"}
+
+[[events]]
+id = "echo-622655"
+supplemental = true
+start = 743.276
+end = 744.277
+text_ja = "18:00 成城石井 5~10%引き"
+text_zh = "18:00 成城石井 九折至九五折"
+font_role = "shop"
+x = 107
+y = 51
+align = 7
+fontsize = 63
+color = "6D6D6D"
+outline = 0.85
+source_boxes = []
+source_style = "黑白回放角标"
+backplate = {width=600, height=75, x_offset=-14, y_offset=-2, color="100D0C"}
+max_width = 2540
+evidence = ["frames/inserts/index.json"]
+outline_color = "6D6D6D"
+outer_outline = {width=5.6, color="000000"}
+soft_shadow = {spread=7, blur=5, x=0, y=1, alpha="64"}
+
+[[events]]
+id = "echo-623689"
+supplemental = true
+start = 744.277
+end = 745.178
+text_ja = "18:00 ローソン 定価"
+text_zh = "18:00 罗森 原价"
+font_role = "shop"
+x = 107
+y = 51
+align = 7
+fontsize = 63
+color = "6D6D6D"
+outline = 0.85
+source_boxes = []
+source_style = "黑白回放角标"
+backplate = {width=426, height=75, x_offset=-14, y_offset=-2, color="060409"}
+max_width = 2540
+evidence = ["frames/inserts/index.json"]
+outline_color = "6D6D6D"
+outer_outline = {width=5.6, color="000000"}
+soft_shadow = {spread=7, blur=5, x=0, y=1, alpha="64"}
+
+[[events]]
+id = "echo-624590"
+supplemental = true
+start = 745.178
+end = 745.978
+text_ja = "18:00 セブンイレブン\n定価・ただしローストチキンレッグか\nななチキをセットで買うとケーキが半額になる"
+text_zh = "18:00 7-Eleven\n原价·但搭配烤鸡腿或小七炸鸡\n一起买的话 蛋糕半价"
+font_role = "shop"
+x = 107
+y = 51
+align = 7
+fontsize = 63
+color = "6D6D6D"
+outline = 0.85
+source_boxes = []
+source_style = "黑白回放角标"
+backplate = {width=890, height=176, x_offset=-14, y_offset=-2, color="110E0E"}
+max_width = 2540
+line_advance = 50
+evidence = ["frames/inserts/index.json"]
+outline_color = "6D6D6D"
+outer_outline = {width=5.6, color="000000"}
+soft_shadow = {spread=7, blur=5, x=0, y=1, alpha="64"}
+
+[[events]]
+id = "echo-625391"
+supplemental = true
+start = 745.978
+end = 746.979
+text_ja = "18:00 ローソン 定価"
+text_zh = "18:00 罗森 原价"
+font_role = "shop"
+x = 107
+y = 51
+align = 7
+fontsize = 63
+color = "6D6D6D"
+outline = 0.85
+source_boxes = []
+source_style = "黑白回放角标"
+backplate = {width=513, height=75, x_offset=-14, y_offset=-2, color="130B1B"}
+max_width = 2540
+evidence = ["frames/inserts/index.json"]
+outline_color = "6D6D6D"
+outer_outline = {width=5.6, color="000000"}
+soft_shadow = {spread=7, blur=5, x=0, y=1, alpha="64"}
+
+[[events]]
+id = "echo-626392"
+supplemental = true
+start = 746.979
+end = 747.747
+text_ja = "18:00 ファミリーマート 定価"
+text_zh = "18:00 全家 原价"
+font_role = "shop"
+x = 107
+y = 51
+align = 7
+fontsize = 63
+color = "6D6D6D"
+outline = 0.85
+source_boxes = []
+source_style = "黑白回放角标"
+backplate = {width=568, height=75, x_offset=-14, y_offset=-2, color="0F0E0D"}
+max_width = 2540
+evidence = ["frames/inserts/index.json"]
+outline_color = "6D6D6D"
+outer_outline = {width=5.6, color="000000"}
+soft_shadow = {spread=7, blur=5, x=0, y=1, alpha="64"}
+
+[[events]]
+id = "echo-628828"
+supplemental = true
+start = 749.415
+end = 750.249
+text_ja = "18:00 ドンレミーアウトレット 一部20%引き"
+text_zh = "18:00 Domremy折扣店 部分八折"
+font_role = "shop"
+x = 107
+y = 51
+align = 7
+fontsize = 63
+color = "6D6D6D"
+outline = 0.85
+source_boxes = []
+source_style = "黑白回放角标"
+backplate = {width=853, height=75, x_offset=-14, y_offset=-2, color="121010"}
+max_width = 2540
+evidence = ["frames/inserts/index.json"]
+outline_color = "6D6D6D"
+outer_outline = {width=5.6, color="000000"}
+soft_shadow = {spread=7, blur=5, x=0, y=1, alpha="64"}

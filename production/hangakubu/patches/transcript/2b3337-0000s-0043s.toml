@@ -1,0 +1,295 @@
+created_by = "2b3337"
+start = 0
+end = 42.776
+
+[[operations]]
+op = "edit"
+segment_id = "1-s1"
+start = 0
+end = 1.134
+ja = "ばんわんこ～"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s2"
+skip_checks = [{ code = "subtitle_gap_too_short", reason = "问候后画面直接换成社团全称。" }]
+start = 1.134
+end = 2.536
+
+[[operations]]
+op = "edit"
+segment_id = "1-s3"
+skip_checks = [{ code = "subtitle_gap_too_short", reason = "「皆さーん！」在社团名后立即放大。" }]
+start = 2.536
+end = 4.037
+ja = "皆さーん！"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s4"
+skip_checks = [{ code = "subtitle_gap_too_short", reason = "放大字消失即切回固定问候。" }]
+start = 4.037
+end = 5.438
+ja = "なにしてはる～"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s5"
+skip_checks = [{ code = "subtitle_gap_too_short", reason = "问候和自我介绍的底字直接替换。" }]
+start = 5.438
+end = 7.841
+ja = "どうも半額部・新入部員のしてはるです"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s6"
+skip_checks = [{ code = "subtitle_gap_too_short", reason = "自报姓名后立即换成面部动作说明。" }]
+start = 7.841
+end = 10.810
+ja = "顔の動きちょっとだけリッチになりました"
+
+[[operations]]
+op = "delete"
+segment_id = "1-s8"
+reason = "零时长的「日」已并入 1-s7 的完整日期。"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s7"
+ja = "12月24日25日は"
+skip_checks = [{ code = "subtitle_gap_too_short", reason = "面部动作说明后原画直接显示日期。" }]
+start = 10.810
+end = 12.579
+
+[[operations]]
+op = "edit"
+segment_id = "1-s9"
+skip_checks = [{ code = "subtitle_gap_too_short", reason = "日期直接切到圣诞节大字。" }]
+start = 12.579
+end = 13.346
+ja = "クリスマス(+イブ)"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s10"
+skip_checks = [{ code = "subtitle_gap_too_short", reason = "大字消失时下方立即显示问候。" }]
+start = 13.346
+end = 15.782
+ja = "皆様いかがお過ごしでしたでしょうか"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s11"
+skip_checks = [{ code = "subtitle_gap_too_short", reason = "原画在问候结束时立即换成「クリスマスといえば」。" }]
+start = 15.782
+end = 16.817
+ja = "クリスマスといえば"
+
+[[operations]]
+op = "insert"
+segment_id = "1-s11.2"
+start = 16.817
+end = 17.251
+speaker = "speaker_0"
+ja = "カキク"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s11.2"
+skip_checks = [{ code = "subtitle_gap_too_short", reason = "黑底闪字紧接上句进入カ行接龙。" }]
+
+[[operations]]
+op = "insert"
+segment_id = "1-s11.3"
+start = 17.251
+end = 17.918
+speaker = "speaker_0"
+ja = "ケーキ！"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s11.3"
+skip_checks = [{ code = "subtitle_gap_too_short", reason = "黑底结束的第一帧揭晓「ケーキ！」。" }]
+
+[[operations]]
+op = "insert"
+segment_id = "1-s11.4"
+start = 17.918
+end = 18.686
+speaker = "speaker_0"
+ja = "ですよね"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s11.4"
+skip_checks = [{ code = "subtitle_gap_too_short", reason = "「ケーキ！」直接切回普通字号的「ですよね」。" }]
+
+[[operations]]
+op = "delete"
+segment_id = "1-s13"
+reason = "词尾「ルケーキ」已并入 1-s12 的整屏字幕。"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s12"
+ja = "整地された白い生クリームの上に\n添えられた赤いイチゴのホールケーキ"
+skip_checks = [{ code = "subtitle_gap_too_short", reason = "换背景时立即显示整段蛋糕描述。" }]
+start = 18.686
+end = 22.589
+
+[[operations]]
+op = "edit"
+segment_id = "1-s14"
+skip_checks = [{ code = "subtitle_gap_too_short", reason = "「まさに」对应描述结束后紧接的黑底箭头。" }]
+start = 22.589
+end = 22.989
+ja = "まさに"
+
+[[operations]]
+op = "insert"
+segment_id = "1-s14.2"
+start = 22.989
+end = 24.224
+speaker = "speaker_0"
+ja = "夢の形"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s14.2"
+skip_checks = [{ code = "subtitle_gap_too_short", reason = "箭头直接切到「夢の形」。" }]
+
+[[operations]]
+op = "edit"
+segment_id = "1-s15"
+skip_checks = [{ code = "subtitle_gap_too_short", reason = "原画由「夢の形」直接换至两行家常叙述。" }]
+start = 24.224
+end = 27.327
+ja = "しかし我が家は市販より\n手作りなことが多かったです"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s16"
+skip_checks = [{ code = "subtitle_gap_too_short", reason = "两行叙述后紧接黑底大字提问。" }]
+start = 27.327
+end = 28.896
+ja = "一体なぜか！"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s17"
+skip_checks = [{ code = "subtitle_gap_too_short", reason = "问句切回亮背景时立即显示「そう」。" }]
+start = 28.896
+end = 29.497
+ja = "そう"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s18"
+skip_checks = [{ code = "subtitle_gap_too_short", reason = "「そう」直接换成圣诞蛋糕这一主语。" }]
+start = 29.497
+end = 30.531
+
+[[operations]]
+op = "edit"
+segment_id = "1-s19"
+skip_checks = [{ code = "subtitle_gap_too_short", reason = "黑底拉长音和前一句按画面无缝接续。" }]
+start = 30.531
+end = 31.565
+ja = "たッッッッッッッッッッッッッ"
+
+[[operations]]
+op = "insert"
+segment_id = "1-s19.2"
+start = 31.565
+end = 32.433
+speaker = "speaker_0"
+ja = "かいから"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s19.2"
+skip_checks = [{ code = "subtitle_gap_too_short", reason = "「高い」按原画拆成两拍，亮底切入即接后半词。" }]
+
+[[operations]]
+op = "insert"
+segment_id = "1-s19.3"
+start = 32.433
+end = 33.300
+speaker = "speaker_0"
+ja = "ですね"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s19.3"
+skip_checks = [{ code = "subtitle_gap_too_short", reason = "按原画从大字理由直接切到小字句尾。" }]
+
+[[operations]]
+op = "edit"
+segment_id = "1-s20"
+skip_checks = [{ code = "subtitle_gap_too_short", reason = "句尾小字直接切到黑底「しかし！」。" }]
+start = 33.300
+end = 34.101
+ja = "しかし！"
+
+[[operations]]
+op = "insert"
+segment_id = "1-s20.2"
+start = 34.101
+end = 35.769
+speaker = "speaker_0"
+ja = "やつにも弱点はあります"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s20.2"
+skip_checks = [{ code = "subtitle_gap_too_short", reason = "「しかし！」结束即切换到说明弱点的画面。" }]
+
+[[operations]]
+op = "edit"
+segment_id = "1-s21"
+skip_checks = [{ code = "subtitle_gap_too_short", reason = "原字紧接弱点说明闪出「それは」。" }]
+start = 35.769
+end = 36.236
+ja = "それは"
+
+[[operations]]
+op = "insert"
+segment_id = "1-s21.2"
+start = 36.236
+end = 38.105
+speaker = "speaker_0"
+ja = "季節ものであるということ"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s21.2"
+skip_checks = [{ code = "subtitle_gap_too_short", reason = "「それは」直接切至揭晓弱点的大字。" }]
+
+[[operations]]
+op = "insert"
+segment_id = "1-s21.3"
+start = 38.105
+end = 40.007
+speaker = "speaker_0"
+ja = "季節ものには寿命がつきもの"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s21.3"
+skip_checks = [{ code = "subtitle_gap_too_short", reason = "大字消失立即接回「季節もの」的解释。" }]
+
+[[operations]]
+op = "edit"
+segment_id = "1-s22"
+skip_checks = [{ code = "subtitle_gap_too_short", reason = "原画在「つきもの」之后立即接「ということはそう」。" }]
+start = 40.007
+end = 41.008
+ja = "ということはそう"
+
+[[operations]]
+op = "edit"
+segment_id = "1-s23"
+skip_checks = [{ code = "subtitle_gap_too_short", reason = "黑底出现即揭晓打折的推论。" }]
+start = 41.008
+end = 42.776
+ja = "割引が期待できる"

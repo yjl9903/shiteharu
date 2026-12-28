@@ -26,6 +26,7 @@
 
 | 标题 | 视频 | 制作 | Bilibili |
 | --- | --- | --- | --- |
+| [クリスマスケーキ半額部、全てを捧げて2日間東京を徘徊【150店舗↑】【ケチ】](https://www.youtube.com/watch?v=qAm6RWdI8qo) | ✅ | [✅](production/hangakubu/README.md) | [圣诞蛋糕半价部，豁出一切在东京转了两天](https://www.bilibili.com/video/BV1FU2wz3ETE) |
 | [紅葉を狩猟して食おう【もみじ狩り】](https://www.youtube.com/watch?v=Zo09-4Pyahw) | ✅ | [✅](production/momijigari/README.md) | [去狩猎几只红叶来吃吧](https://www.bilibili.com/video/BV1XYUFz8Enu/) |
 | [盗まれた自転車で走り出したかった工場夜景【自転車返せ】](https://www.youtube.com/watch?v=8K9TGb4DhEo) | ✅ | [✅](production/koujouyakei/README.md) | [本想骑去看工厂夜景，结果自行车被偷了](https://www.bilibili.com/video/BV1xyCgzNERP) |
 | [突然失踪した配信者について【削除覚悟】](https://www.youtube.com/watch?v=o5EOiarXUoE) | ✅ | [✅](production/shissou/README.md) | [关于那位突然失踪的主播](https://www.bilibili.com/video/BV1s1kiziEYN/) |

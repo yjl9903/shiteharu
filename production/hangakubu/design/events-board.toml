@@ -1,0 +1,201 @@
+[[events]]
+id = "board-35"
+supplemental = true
+start = 54.288
+end = 55.589
+text_ja = "子供の頃のクリスマスケーキがヤマザキスイスロールだった奴来い"
+text_zh = "小时候拿山崎瑞士卷当圣诞蛋糕的进来"
+font_role = "sans"
+x = 107
+y = 901
+align = 7
+fontsize = 59
+color = "582989"
+outline = 0
+source_boxes = []
+source_style = "论坛标题随检索结果上下滚动"
+backplate = {width=1520, height=75, x_offset=-5, y_offset=-7, color="FFFFFF"}
+effect = "slide"
+slide_keyframes = [{ms=0, x=107, y=-41, alpha=0}, {ms=18, x=107, y=-41, alpha=0}, {ms=33, x=107, y=0, alpha=0}, {ms=51, x=107, y=0, alpha=0}, {ms=66, x=107, y=52, alpha=0}, {ms=84, x=107, y=52, alpha=0}, {ms=100, x=107, y=82, alpha=0}, {ms=118, x=107, y=82, alpha=0}, {ms=133, x=107, y=94, alpha=0}, {ms=151, x=107, y=94, alpha=0}, {ms=166, x=107, y=116, alpha=0}, {ms=184, x=107, y=116, alpha=0}, {ms=200, x=107, y=135, alpha=0}, {ms=218, x=107, y=135, alpha=0}, {ms=233, x=107, y=142, alpha=0}, {ms=251, x=107, y=142, alpha=0}, {ms=266, x=107, y=161, alpha=0}, {ms=284, x=107, y=161, alpha=0}, {ms=300, x=107, y=169, alpha=0}, {ms=318, x=107, y=169, alpha=0}, {ms=333, x=107, y=176, alpha=0}, {ms=351, x=107, y=176, alpha=0}, {ms=367, x=107, y=184, alpha=0}, {ms=385, x=107, y=184, alpha=0}, {ms=400, x=107, y=176, alpha=0}, {ms=418, x=107, y=176, alpha=0}, {ms=433, x=107, y=184, alpha=0}, {ms=467, x=107, y=184, alpha=0}, {ms=485, x=107, y=184, alpha=0}, {ms=500, x=107, y=218, alpha=0}, {ms=518, x=107, y=218, alpha=0}, {ms=533, x=107, y=229, alpha=0}, {ms=551, x=107, y=229, alpha=0}, {ms=567, x=107, y=262, alpha=0}, {ms=585, x=107, y=262, alpha=0}, {ms=600, x=107, y=315, alpha=0}, {ms=618, x=107, y=315, alpha=0}, {ms=634, x=107, y=334, alpha=0}, {ms=652, x=107, y=334, alpha=0}, {ms=667, x=107, y=356, alpha=0}, {ms=685, x=107, y=356, alpha=0}, {ms=700, x=107, y=409, alpha=0}, {ms=718, x=107, y=409, alpha=0}, {ms=734, x=107, y=446, alpha=0}, {ms=752, x=107, y=446, alpha=0}, {ms=767, x=107, y=465, alpha=0}, {ms=934, x=107, y=465, alpha=0}, {ms=952, x=107, y=465, alpha=0}, {ms=967, x=107, y=469, alpha=0}, {ms=1101, x=107, y=469, alpha=0}, {ms=1119, x=107, y=469, alpha=0}, {ms=1134, x=107, y=510, alpha=0}, {ms=1152, x=107, y=510, alpha=0}, {ms=1167, x=107, y=536, alpha=0}, {ms=1185, x=107, y=536, alpha=0}, {ms=1201, x=107, y=566, alpha=0}, {ms=1219, x=107, y=566, alpha=0}, {ms=1234, x=107, y=694, alpha=0}, {ms=1252, x=107, y=694, alpha=0}, {ms=1267, x=107, y=784, alpha=0}, {ms=1285, x=107, y=784, alpha=0}, {ms=1301, x=107, y=901, alpha=0}]
+layer = -3
+allow_offscreen = true
+evidence = ["frames/inserts/index.json"]
+
+[[events]]
+id = "board-34"
+supplemental = true
+start = 54.488
+end = 57.424
+text_ja = "クリスマスだからケーキ買ってきてよ"
+text_zh = "过圣诞了 去买个蛋糕回来嘛"
+font_role = "sans"
+x = 350
+y = 750
+align = 7
+fontsize = 59
+color = "582989"
+outline = 0
+source_boxes = []
+source_style = "论坛标题随检索结果上下滚动"
+backplate = {width=885, height=75, x_offset=-5, y_offset=-7, color="F6F7FA"}
+effect = "slide"
+slide_keyframes = [{ms=0, x=350, y=-45, alpha=0}, {ms=18, x=350, y=-45, alpha=0}, {ms=33, x=350, y=-38, alpha=0}, {ms=51, x=350, y=-38, alpha=0}, {ms=66, x=350, y=-19, alpha=0}, {ms=84, x=350, y=-19, alpha=0}, {ms=100, x=350, y=-11, alpha=0}, {ms=118, x=350, y=-11, alpha=0}, {ms=133, x=350, y=-4, alpha=0}, {ms=151, x=350, y=-4, alpha=0}, {ms=167, x=350, y=4, alpha=0}, {ms=185, x=350, y=4, alpha=0}, {ms=200, x=350, y=-4, alpha=0}, {ms=218, x=350, y=-4, alpha=0}, {ms=233, x=350, y=4, alpha=0}, {ms=267, x=350, y=4, alpha=0}, {ms=285, x=350, y=4, alpha=0}, {ms=300, x=350, y=38, alpha=0}, {ms=318, x=350, y=38, alpha=0}, {ms=333, x=350, y=49, alpha=0}, {ms=351, x=350, y=49, alpha=0}, {ms=367, x=350, y=82, alpha=0}, {ms=385, x=350, y=82, alpha=0}, {ms=400, x=350, y=135, alpha=0}, {ms=418, x=350, y=135, alpha=0}, {ms=434, x=350, y=154, alpha=0}, {ms=452, x=350, y=154, alpha=0}, {ms=467, x=350, y=176, alpha=0}, {ms=485, x=350, y=176, alpha=0}, {ms=500, x=350, y=229, alpha=0}, {ms=518, x=350, y=229, alpha=0}, {ms=534, x=350, y=266, alpha=0}, {ms=552, x=350, y=266, alpha=0}, {ms=567, x=350, y=285, alpha=0}, {ms=734, x=350, y=285, alpha=0}, {ms=752, x=350, y=285, alpha=0}, {ms=767, x=350, y=289, alpha=0}, {ms=901, x=350, y=289, alpha=0}, {ms=919, x=350, y=289, alpha=0}, {ms=934, x=350, y=330, alpha=0}, {ms=952, x=350, y=330, alpha=0}, {ms=967, x=350, y=356, alpha=0}, {ms=985, x=350, y=356, alpha=0}, {ms=1001, x=350, y=386, alpha=0}, {ms=1019, x=350, y=386, alpha=0}, {ms=1034, x=350, y=514, alpha=0}, {ms=1052, x=350, y=514, alpha=0}, {ms=1067, x=350, y=604, alpha=0}, {ms=1085, x=350, y=604, alpha=0}, {ms=1101, x=350, y=724, alpha=0}, {ms=1119, x=350, y=724, alpha=0}, {ms=1134, x=350, y=750, alpha=0}, {ms=1152, x=350, y=750, alpha=0}, {ms=1168, x=350, y=765, alpha=0}, {ms=1186, x=350, y=765, alpha=0}, {ms=1201, x=350, y=769, alpha=0}, {ms=1234, x=350, y=769, alpha=0}, {ms=1252, x=350, y=769, alpha=0}, {ms=1268, x=350, y=765, alpha=0}, {ms=1334, x=350, y=765, alpha=0}, {ms=1352, x=350, y=765, alpha=0}, {ms=1368, x=350, y=758, alpha=0}, {ms=1401, x=350, y=758, alpha=0}, {ms=1419, x=350, y=758, alpha=0}, {ms=1435, x=350, y=754, alpha=0}, {ms=1501, x=350, y=754, alpha=0}, {ms=1519, x=350, y=754, alpha=0}, {ms=1535, x=350, y=750, alpha=0}, {ms=2936, x=350, y=750, alpha=0}]
+layer = -3
+allow_offscreen = true
+evidence = ["frames/inserts/index.json"]
+
+[[events]]
+id = "board-33"
+supplemental = true
+start = 54.888
+end = 57.424
+text_ja = "クリスマスディナーやケーキは明後日くうのよな？"
+text_zh = "圣诞大餐和蛋糕都是后天吃对吧？"
+font_role = "sans"
+x = 107
+y = 570
+align = 7
+fontsize = 59
+color = "582989"
+outline = 0
+source_boxes = []
+source_style = "论坛标题随检索结果上下滚动"
+backplate = {width=1190, height=75, x_offset=-5, y_offset=-7, color="FFFFFF"}
+effect = "slide"
+slide_keyframes = [{ms=0, x=107, y=-45, alpha=0}, {ms=18, x=107, y=-45, alpha=0}, {ms=34, x=107, y=-26, alpha=0}, {ms=52, x=107, y=-26, alpha=0}, {ms=67, x=107, y=-4, alpha=0}, {ms=85, x=107, y=-4, alpha=0}, {ms=100, x=107, y=49, alpha=0}, {ms=118, x=107, y=49, alpha=0}, {ms=134, x=107, y=86, alpha=0}, {ms=152, x=107, y=86, alpha=0}, {ms=167, x=107, y=105, alpha=0}, {ms=334, x=107, y=105, alpha=0}, {ms=352, x=107, y=105, alpha=0}, {ms=367, x=107, y=109, alpha=0}, {ms=501, x=107, y=109, alpha=0}, {ms=519, x=107, y=109, alpha=0}, {ms=534, x=107, y=150, alpha=0}, {ms=552, x=107, y=150, alpha=0}, {ms=567, x=107, y=176, alpha=0}, {ms=585, x=107, y=176, alpha=0}, {ms=601, x=107, y=206, alpha=0}, {ms=619, x=107, y=206, alpha=0}, {ms=634, x=107, y=334, alpha=0}, {ms=652, x=107, y=334, alpha=0}, {ms=667, x=107, y=424, alpha=0}, {ms=685, x=107, y=424, alpha=0}, {ms=701, x=107, y=544, alpha=0}, {ms=719, x=107, y=544, alpha=0}, {ms=734, x=107, y=570, alpha=0}, {ms=752, x=107, y=570, alpha=0}, {ms=768, x=107, y=585, alpha=0}, {ms=786, x=107, y=585, alpha=0}, {ms=801, x=107, y=589, alpha=0}, {ms=834, x=107, y=589, alpha=0}, {ms=852, x=107, y=589, alpha=0}, {ms=868, x=107, y=585, alpha=0}, {ms=934, x=107, y=585, alpha=0}, {ms=952, x=107, y=585, alpha=0}, {ms=968, x=107, y=578, alpha=0}, {ms=1001, x=107, y=578, alpha=0}, {ms=1019, x=107, y=578, alpha=0}, {ms=1035, x=107, y=574, alpha=0}, {ms=1101, x=107, y=574, alpha=0}, {ms=1119, x=107, y=574, alpha=0}, {ms=1135, x=107, y=570, alpha=0}, {ms=2536, x=107, y=570, alpha=0}]
+layer = -3
+allow_offscreen = true
+evidence = ["frames/inserts/index.json"]
+
+[[events]]
+id = "board-32"
+supplemental = true
+start = 55.422
+end = 57.424
+text_ja = "クリスマスケーキ買ってきたんやが腹たったわ"
+text_zh = "买了个圣诞蛋糕 气死我了"
+font_role = "sans"
+x = 107
+y = 390
+align = 7
+fontsize = 59
+color = "582989"
+outline = 0
+source_boxes = []
+source_style = "论坛标题随检索结果上下滚动"
+backplate = {width=1085, height=75, x_offset=-5, y_offset=-7, color="F6F7FA"}
+effect = "slide"
+slide_keyframes = [{ms=0, x=107, y=-30, alpha=0}, {ms=18, x=107, y=-30, alpha=0}, {ms=33, x=107, y=-4, alpha=0}, {ms=51, x=107, y=-4, alpha=0}, {ms=67, x=107, y=26, alpha=0}, {ms=85, x=107, y=26, alpha=0}, {ms=100, x=107, y=154, alpha=0}, {ms=118, x=107, y=154, alpha=0}, {ms=133, x=107, y=244, alpha=0}, {ms=151, x=107, y=244, alpha=0}, {ms=167, x=107, y=364, alpha=0}, {ms=185, x=107, y=364, alpha=0}, {ms=200, x=107, y=390, alpha=0}, {ms=218, x=107, y=390, alpha=0}, {ms=234, x=107, y=405, alpha=0}, {ms=252, x=107, y=405, alpha=0}, {ms=267, x=107, y=409, alpha=0}, {ms=300, x=107, y=409, alpha=0}, {ms=318, x=107, y=409, alpha=0}, {ms=334, x=107, y=405, alpha=0}, {ms=400, x=107, y=405, alpha=0}, {ms=418, x=107, y=405, alpha=0}, {ms=434, x=107, y=398, alpha=0}, {ms=467, x=107, y=398, alpha=0}, {ms=485, x=107, y=398, alpha=0}, {ms=501, x=107, y=394, alpha=0}, {ms=567, x=107, y=394, alpha=0}, {ms=585, x=107, y=394, alpha=0}, {ms=601, x=107, y=390, alpha=0}, {ms=2002, x=107, y=390, alpha=0}]
+layer = -3
+allow_offscreen = true
+evidence = ["frames/inserts/index.json"]
+
+[[events]]
+id = "board-31"
+supplemental = true
+start = 55.522
+end = 57.424
+text_ja = "我が家は今年クリスマスケーキを作るって"
+text_zh = "我家里人说今年的圣诞蛋糕要自己动手做"
+font_role = "sans"
+x = 107
+y = 210
+align = 7
+fontsize = 62
+color = "582989"
+outline = 0
+source_boxes = []
+source_style = "论坛标题随检索结果上下滚动"
+backplate = {width=967, height=75, x_offset=-5, y_offset=-7, color="FFFFFF"}
+effect = "slide"
+slide_keyframes = [{ms=0, x=107, y=-26, alpha=0}, {ms=18, x=107, y=-26, alpha=0}, {ms=33, x=107, y=64, alpha=0}, {ms=51, x=107, y=64, alpha=0}, {ms=67, x=107, y=184, alpha=0}, {ms=85, x=107, y=184, alpha=0}, {ms=100, x=107, y=210, alpha=0}, {ms=118, x=107, y=210, alpha=0}, {ms=134, x=107, y=225, alpha=0}, {ms=152, x=107, y=225, alpha=0}, {ms=167, x=107, y=229, alpha=0}, {ms=200, x=107, y=229, alpha=0}, {ms=218, x=107, y=229, alpha=0}, {ms=234, x=107, y=225, alpha=0}, {ms=300, x=107, y=225, alpha=0}, {ms=318, x=107, y=225, alpha=0}, {ms=334, x=107, y=218, alpha=0}, {ms=367, x=107, y=218, alpha=0}, {ms=385, x=107, y=218, alpha=0}, {ms=401, x=107, y=214, alpha=0}, {ms=467, x=107, y=214, alpha=0}, {ms=485, x=107, y=214, alpha=0}, {ms=501, x=107, y=210, alpha=0}, {ms=1902, x=107, y=210, alpha=0}]
+layer = -3
+allow_offscreen = true
+evidence = ["frames/inserts/index.json"]
+spacing = 4
+
+[[events]]
+id = "board-30"
+supplemental = true
+start = 55.589
+end = 57.424
+text_ja = "クリスマスケーキ"
+text_zh = "圣诞蛋糕"
+font_role = "sans"
+x = 27
+y = 56
+align = 7
+fontsize = 59
+color = "161616"
+outline = 0
+source_boxes = []
+source_style = "论坛标题随检索结果上下滚动"
+backplate = {width=416, height=75, x_offset=-5, y_offset=-7, color="FFFFFF"}
+effect = "slide"
+slide_keyframes = [{ms=0, x=27, y=30, alpha=0}, {ms=18, x=27, y=30, alpha=0}, {ms=33, x=27, y=56, alpha=0}, {ms=51, x=27, y=56, alpha=0}, {ms=67, x=27, y=71, alpha=0}, {ms=85, x=27, y=71, alpha=0}, {ms=100, x=27, y=75, alpha=0}, {ms=133, x=27, y=75, alpha=0}, {ms=151, x=27, y=75, alpha=0}, {ms=167, x=27, y=71, alpha=0}, {ms=233, x=27, y=71, alpha=0}, {ms=251, x=27, y=71, alpha=0}, {ms=267, x=27, y=64, alpha=0}, {ms=300, x=27, y=64, alpha=0}, {ms=318, x=27, y=64, alpha=0}, {ms=334, x=27, y=60, alpha=0}, {ms=400, x=27, y=60, alpha=0}, {ms=418, x=27, y=60, alpha=0}, {ms=434, x=27, y=56, alpha=0}, {ms=1835, x=27, y=56, alpha=0}]
+layer = -3
+allow_offscreen = true
+evidence = ["frames/inserts/index.json"]
+
+[[events]]
+id = "board-zoom-32"
+supplemental = true
+start = 57.424
+end = 59.192
+text_ja = "クリスマスケーキ買ってきたんやが腹たっ"
+text_zh = "买了个圣诞蛋糕 气死我了"
+font_role = "sans"
+x = 223
+y = 64
+align = 7
+fontsize = 105
+color = "582989"
+outline = 0
+source_boxes = []
+source_style = "原位替换画内文字"
+backplate = {width=1703, height=115, x_offset=-6, y_offset=0, color="F6F7FA"}
+layer = -3
+allow_offscreen = true
+evidence = ["frames/inserts/index.json"]
+
+[[events]]
+id = "board-zoom-33"
+supplemental = true
+start = 57.424
+end = 59.192
+text_ja = "クリスマスディナーやケーキは明後日くう"
+text_zh = "圣诞大餐和蛋糕都是后天吃对吧？"
+font_role = "sans"
+x = 223
+y = 387
+align = 7
+fontsize = 105
+color = "582989"
+outline = 0
+source_boxes = []
+source_style = "原位替换画内文字"
+backplate = {width=1703, height=115, x_offset=-6, y_offset=0, color="FFFFFF"}
+layer = -3
+allow_offscreen = true
+evidence = ["frames/inserts/index.json"]
+
+[[events]]
+id = "board-zoom-34"
+supplemental = true
+start = 57.424
+end = 59.192
+text_ja = "クリスマスだからケーキ買って"
+text_zh = "过圣诞了 去买个蛋糕回来嘛"
+font_role = "sans"
+x = 647
+y = 708
+align = 7
+fontsize = 103
+color = "582989"
+outline = 0
+source_boxes = []
+source_style = "原位替换画内文字"
+backplate = {width=1279, height=115, x_offset=-6, y_offset=0, color="F6F7FA"}
+layer = -3
+allow_offscreen = true
+evidence = ["frames/inserts/index.json"]

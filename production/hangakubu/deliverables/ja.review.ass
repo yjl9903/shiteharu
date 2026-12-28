@@ -1,0 +1,652 @@
+[Script Info]
+Title: クリスマスケーキ半額部、全てを捧げて2日間東京を徘徊【150店舗↑】【ケチ】
+ScriptType: v4.00+
+PlayResX: 1920
+PlayResY: 1080
+WrapStyle: 2
+ScaledBorderAndShadow: yes
+YCbCr Matrix: TV.709
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Resource Han Rounded CN Heavy,58,&H00FFFFFF,&H00FFFFFF,&H00000000,&H90000000,0,0,0,0,100,100,0,0,1,3.5,1,2,60,60,265,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.00,0:00:01.13,Default,1-s1,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}ばんわんこ～
+Dialogue: 0,0:00:01.13,0:00:02.53,Default,1-s2,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}クリスマスケーキ半額部の
+Dialogue: 0,0:00:02.53,0:00:04.03,Default,1-s3,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}皆さーん！
+Dialogue: 0,0:00:04.03,0:00:05.43,Default,1-s4,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}なにしてはる～
+Dialogue: 0,0:00:05.43,0:00:07.84,Default,1-s5,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}どうも半額部・新入部員のしてはるです
+Dialogue: 0,0:00:07.84,0:00:10.81,Default,1-s6,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}顔の動きちょっとだけリッチになりました
+Dialogue: 0,0:00:10.81,0:00:12.57,Default,1-s7,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}12月24日25日は
+Dialogue: 0,0:00:12.57,0:00:13.34,Default,1-s9,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}クリスマス(+イブ)
+Dialogue: 0,0:00:13.34,0:00:15.78,Default,1-s10,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}皆様いかがお過ごしでしたでしょうか
+Dialogue: 0,0:00:15.78,0:00:16.81,Default,1-s11,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}クリスマスといえば
+Dialogue: 0,0:00:16.81,0:00:17.25,Default,1-s11.2,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}カキク
+Dialogue: 0,0:00:17.25,0:00:17.91,Default,1-s11.3,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}ケーキ！
+Dialogue: 0,0:00:17.91,0:00:18.68,Default,1-s11.4,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}ですよね
+Dialogue: 0,0:00:18.68,0:00:22.58,Default,1-s12,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}整地された白い生クリームの上に\N添えられた赤いイチゴのホールケーキ
+Dialogue: 0,0:00:22.58,0:00:22.98,Default,1-s14,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}まさに
+Dialogue: 0,0:00:22.98,0:00:24.22,Default,1-s14.2,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}夢の形
+Dialogue: 0,0:00:24.22,0:00:27.32,Default,1-s15,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}しかし我が家は市販より\N手作りなことが多かったです
+Dialogue: 0,0:00:27.32,0:00:28.89,Default,1-s16,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}一体なぜか！
+Dialogue: 0,0:00:28.89,0:00:29.49,Default,1-s17,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}そう
+Dialogue: 0,0:00:29.49,0:00:30.53,Default,1-s18,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}クリスマスケーキは
+Dialogue: 0,0:00:30.53,0:00:31.56,Default,1-s19,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}たッッッッッッッッッッッッッ
+Dialogue: 0,0:00:30.53,0:00:31.56,Default,price-headline,0,0,0,,{\an8\pos(960,114.9)\fs43\fscx100.00\bord3\shad1}今年の「Xmasケーキ」、平均4857円　5年で約1000円上昇
+Dialogue: 0,0:00:31.56,0:00:33.30,Default,headline-close,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}キ」、平均4857円　5年
+Dialogue: 0,0:00:31.56,0:00:32.43,Default,1-s19.2,0,0,0,,{\an8\pos(960,114.9)\fs43\fscx100.00\bord3\shad1}かいから
+Dialogue: 0,0:00:32.43,0:00:33.30,Default,1-s19.3,0,0,0,,{\an8\pos(960,114.9)\fs43\fscx100.00\bord3\shad1}ですね
+Dialogue: 0,0:00:33.30,0:00:34.10,Default,1-s20,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}しかし！
+Dialogue: 0,0:00:34.10,0:00:35.76,Default,1-s20.2,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}やつにも弱点はあります
+Dialogue: 0,0:00:35.76,0:00:36.23,Default,1-s21,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}それは
+Dialogue: 0,0:00:36.23,0:00:38.10,Default,1-s21.2,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}季節ものであるということ
+Dialogue: 0,0:00:38.10,0:00:40.00,Default,1-s21.3,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}季節ものには寿命がつきもの
+Dialogue: 0,0:00:40.00,0:00:41.00,Default,1-s22,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}ということはそう
+Dialogue: 0,0:00:41.00,0:00:42.77,Default,1-s23,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}割引が期待できる
+Dialogue: 0,0:00:42.77,0:00:43.27,Default,1-s24,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}みなさんは
+Dialogue: 0,0:00:43.27,0:00:44.47,Default,1-s24.2,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}「クリスマスケーキ半額部」
+Dialogue: 0,0:00:44.47,0:00:46.54,Default,1-s25,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}という部活をご存知でしょうか？
+Dialogue: 0,0:00:46.54,0:00:50.11,Default,1-s26,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}クリスマスイブからクリスマス当日にかけて\Nスーパーやコンビニを巡り
+Dialogue: 0,0:00:50.11,0:00:54.28,Default,1-s27,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}値引きされたクリスマスケーキを\N探し求めるネット上の恒例行事
+Dialogue: 0,0:00:54.28,0:00:55.58,Default,board-35,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}子供の頃のクリスマスケーキがヤマザキスイスロールだった奴来い
+Dialogue: 0,0:00:54.28,0:00:57.42,Default,1-s29,0,0,0,,{\an8\pos(960,114.9)\fs43\fscx100.00\bord3\shad1}いやー今年も盛り上がって
+Dialogue: 0,0:00:54.48,0:00:57.42,Default,board-34,0,0,0,,{\an8\pos(960,184.8)\fs43\fscx100.00\bord3\shad1}クリスマスだからケーキ買ってきてよ
+Dialogue: 0,0:00:54.88,0:00:57.42,Default,board-33,0,0,0,,{\an8\pos(960,254.70000000000002)\fs43\fscx100.00\bord3\shad1}クリスマスディナーやケーキは明後日くうのよな？
+Dialogue: 0,0:00:55.42,0:00:57.42,Default,board-32,0,0,0,,{\an8\pos(960,324.6)\fs43\fscx100.00\bord3\shad1}クリスマスケーキ買ってきたんやが腹たったわ
+Dialogue: 0,0:00:55.52,0:00:57.42,Default,board-31,0,0,0,,{\an8\pos(960,394.5)\fs43\fscx100.00\bord3\shad1}我が家は今年クリスマスケーキを作るって
+Dialogue: 0,0:00:55.58,0:00:57.42,Default,board-30,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}クリスマスケーキ
+Dialogue: 0,0:00:57.42,0:00:59.19,Default,board-zoom-32,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}クリスマスケーキ買ってきたんやが腹たっ
+Dialogue: 0,0:00:57.42,0:00:59.19,Default,board-zoom-33,0,0,0,,{\an8\pos(960,114.9)\fs43\fscx100.00\bord3\shad1}クリスマスディナーやケーキは明後日くう
+Dialogue: 0,0:00:57.42,0:00:59.19,Default,board-zoom-34,0,0,0,,{\an8\pos(960,184.8)\fs43\fscx100.00\bord3\shad1}クリスマスだからケーキ買って
+Dialogue: 0,0:00:57.42,0:00:58.29,Default,1-s30,0,0,0,,{\an8\pos(960,254.70000000000002)\fs43\fscx100.00\bord3\shad1}ない…
+Dialogue: 0,0:00:58.29,0:00:59.19,Default,1-s30.2,0,0,0,,{\an8\pos(960,254.70000000000002)\fs43\fscx100.00\bord3\shad1}ですね～
+Dialogue: 0,0:00:59.19,0:01:01.02,Default,1-s31,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}近年は食品ロス削減のために
+Dialogue: 0,0:01:01.02,0:01:04.33,Default,1-s31.2,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}予約を主軸にして大幅な製造を\N避けているところが多く
+Dialogue: 0,0:01:04.33,0:01:06.83,Default,1-s32,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}そもそも店頭に並ぶ数が減ってきていること
+Dialogue: 0,0:01:06.83,0:01:08.06,Default,1-s33,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}物価高の影響で
+Dialogue: 0,0:01:08.06,0:01:10.60,Default,1-s33.2,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}そもそも半額でも高すぎること
+Dialogue: 0,0:01:10.60,0:01:12.30,Default,1-s34,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}も影響していそうですね
+Dialogue: 0,0:01:12.30,0:01:13.84,Default,1-s35,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}このまま物価が上がり続けたら
+Dialogue: 0,0:01:13.84,0:01:16.81,Default,1-s35.2,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}10年後には8000円
+Dialogue: 0,0:01:13.84,0:01:14.94,Default,chart,0,0,0,,{\an8\pos(960,114.9)\fs43\fscx100.00\bord3\shad1}クリスマスケーキの平均価格推移（税込）
+Dialogue: 0,0:01:13.84,0:01:14.94,Default,estimate,0,0,0,,{\an8\pos(960,184.8)\fs43\fscx100.00\bord3\shad1}約8,300円
+Dialogue: 0,0:01:14.94,0:01:16.81,Default,estimate-close,0,0,0,,{\an8\pos(960,114.9)\fs43\fscx100.00\bord3\shad1}約8,300円
+Dialogue: 0,0:01:16.81,0:01:18.44,Default,1-s36,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}定価では買えない
+Dialogue: 0,0:01:18.44,0:01:19.11,Default,1-s36.2,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}ということで
+Dialogue: 0,0:01:19.11,0:01:21.64,Default,1-s37,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}今年は「クリスマスケーキ半額部」に入部
+Dialogue: 0,0:01:21.64,0:01:24.35,Default,1-s38,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}新入部員として活動していこうと思います
+Dialogue: 0,0:01:21.64,0:01:24.35,Default,no-disband,0,0,0,,{\an8\pos(960,114.9)\fs43\fscx100.00\bord3\shad1}廃部反対！
+Dialogue: 0,0:01:24.35,0:01:27.05,Default,1-s39,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}今や貴重で希少な存在となった半額ケーキ
+Dialogue: 0,0:01:27.05,0:01:28.02,Default,1-s39.2,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}今年のクリスマスは
+Dialogue: 0,0:01:28.02,0:01:28.98,Default,1-s40,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}半額ケーキに
+Dialogue: 0,0:01:28.98,0:01:31.15,Default,1-s41,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}全てを捧げていきましょう！
+Dialogue: 0,0:01:31.15,0:01:32.45,Default,1-s42,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}それでは、いざ
+Dialogue: 0,0:01:32.45,0:01:33.59,Default,1-s42.2,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}出陣！
+Dialogue: 0,0:01:37.43,0:01:40.30,Default,1-s43,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}さて、時刻は24日のお昼過ぎです
+Dialogue: 0,0:01:40.30,0:01:42.46,Default,1-s43.2,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}散りばめられたちっちゃなクリスマス
+Dialogue: 0,0:01:42.46,0:01:43.63,Default,1-s44,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}嬉しいですね
+Dialogue: 0,0:01:43.63,0:01:46.90,Default,1-s45,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}早速の現在の価格を確かめに行ってみましょう
+Dialogue: 0,0:01:46.90,0:01:48.60,Default,1-s46,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}まずはセブンイレブン
+Dialogue: 0,0:01:48.60,0:01:49.54,Default,1-s47,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}うーん
+Dialogue: 0,0:01:49.54,0:01:50.11,Default,1-s48,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}定価
+Dialogue: 0,0:01:50.11,0:01:51.97,Default,1-s49,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}そしてセブンイレブン
+Dialogue: 0,0:01:51.97,0:01:52.91,Default,1-s50,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}うーん
+Dialogue: 0,0:01:52.91,0:01:53.71,Default,1-s51,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}定価
+Dialogue: 0,0:01:53.71,0:01:54.81,Default,1-s52,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}スーパー
+Dialogue: 0,0:01:54.81,0:01:55.74,Default,1-s53,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}うーん
+Dialogue: 0,0:01:55.74,0:01:56.98,Default,1-s55,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}定価
+Dialogue: 0,0:01:56.98,0:01:59.55,Default,1-s56,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}さすがにまだまだ望み薄ですね
+Dialogue: 0,0:01:59.55,0:02:01.22,Default,1-s57,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}ということで夜を待つ間
+Dialogue: 0,0:02:01.22,0:02:03.95,Default,1-s59,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}参加しておくべき行事
+Dialogue: 0,0:02:03.95,0:02:05.39,Default,1-s60,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}ジャジャーン
+Dialogue: 0,0:02:05.39,0:02:06.19,Default,1-s62,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}教会
+Dialogue: 0,0:02:06.19,0:02:06.76,Default,1-s63,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}そう
+Dialogue: 0,0:02:06.76,0:02:08.49,Default,1-s64,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}クリスマスミサ
+Dialogue: 0,0:02:08.49,0:02:12.09,Default,1-s65,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}クリスマスはイエスキリスト\Nなくして成り立ちませんからね
+Dialogue: 0,0:02:12.09,0:02:13.83,Default,1-s66,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}表面をなぞるだけのクリスマスなど
+Dialogue: 0,0:02:13.83,0:02:14.76,Default,1-s66.2,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}ナンセンス
+Dialogue: 0,0:02:14.76,0:02:17.23,Default,1-s67,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}しっかりと前準備を済ませておきましょう
+Dialogue: 0,0:02:17.23,0:02:18.77,Default,1-s68,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}信者の方がニコニコしながら
+Dialogue: 0,0:02:18.77,0:02:20.10,Default,1-s68.2,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}「おめでとうございます！」
+Dialogue: 0,0:02:20.10,0:02:21.04,Default,1-s69,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}って言ってくれるので
+Dialogue: 0,0:02:20.10,0:02:31.31,Default,ticket,0,0,0,,{\an8\pos(960,114.9)\fs43\fscx100.00\bord3\shad1}カトリック神田教会　主の降誕　夜半のミサ\N【第１ミサ】入場整理券
+Dialogue: 0,0:02:21.04,0:02:22.80,Default,1-s70,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}私も誕生しかけました
+Dialogue: 0,0:02:22.80,0:02:26.28,Default,1-s72,0,0,0,,{\an8\pos(960,240.7)\fs43\fscx100.00\bord3\shad1}返答が「ありがとうございます」なのか\N「おめでとうございます」なのか
+Dialogue: 0,0:02:26.28,0:02:27.64,Default,1-s74,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}正解がわからず
+Dialogue: 0,0:02:27.64,0:02:29.71,Default,1-s75,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}ｱｧ...ｱﾅﾅﾝﾅス…
+Dialogue: 0,0:02:29.71,0:02:31.31,Default,1-s76,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}になってしまいましたね
+Dialogue: 0,0:02:35.25,0:02:37.52,Default,1-s77,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}ということで参加してまいりました
+Dialogue: 0,0:02:37.52,0:02:39.22,Default,1-s78,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}式自体は1時間程度ですが
+Dialogue: 0,0:02:39.22,0:02:41.69,Default,1-s78.2,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}お外はすでに暗くなっていますね
+Dialogue: 0,0:02:41.69,0:02:44.16,Default,1-s79,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}チョコパイも貰って嬉しいですね
+Dialogue: 0,0:02:44.16,0:02:45.99,Default,1-s80,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}後ろの方の席座ったんですが
+Dialogue: 0,0:02:45.99,0:02:48.10,Default,1-s81,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}周りも初参加らしき人が多く
+Dialogue: 0,0:02:48.10,0:02:49.80,Default,1-s82,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}聖歌の歌詞や唱和の文が
+Dialogue: 0,0:02:49.80,0:02:51.47,Default,1-s82.2,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}どこに書いてあるのか分からず
+Dialogue: 0,0:02:49.80,0:02:51.47,Default,page-1,0,0,0,,{\an8\pos(960,114.9)\fs43\fscx100.00\bord3\shad1}今どこの何…？
+Dialogue: 0,0:02:51.47,0:02:53.84,Default,1-s83,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}みんなして配布された冊子を\Nペラペラめくっていて
+Dialogue: 0,0:02:53.84,0:02:55.20,Default,1-s84,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}面白かったですね
+Dialogue: 0,0:02:53.84,0:02:55.20,Default,page-2,0,0,0,,{\an8\pos(960,114.9)\fs43\fscx100.00\bord3\shad1}今どこの何…？
+Dialogue: 0,0:02:55.20,0:02:56.40,Default,1-s85,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}そしてやがて諦め
+Dialogue: 0,0:02:56.40,0:02:58.17,Default,1-s85.2,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}なんとなく口パクをしておくという
+Dialogue: 0,0:02:58.17,0:03:00.51,Default,1-s86,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}全く覚えられなかった校歌的なアレ
+Dialogue: 0,0:03:00.51,0:03:01.88,Default,1-s86.2,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}思い出しました
+Dialogue: 0,0:03:01.88,0:03:04.05,Default,1-s87,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}ただ最後の聖歌「あめのみつかいの」
+Dialogue: 0,0:03:01.88,0:03:04.05,Default,carol,0,0,0,,{\an8\pos(960,114.9)\fs43\fscx100.00\bord3\shad1}（※プロテスタントでは「荒野の果てに」）
+Dialogue: 0,0:03:04.05,0:03:05.48,Default,1-s87.2,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}だけが全員分かって
+Dialogue: 0,0:03:05.48,0:03:06.88,Default,1-s88,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}若干声が大きくなり
+Dialogue: 0,0:03:06.88,0:03:09.35,Default,1-s88.2,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}目の前のおじいちゃんが\Nノリノリになったりしていて
+Dialogue: 0,0:03:09.35,0:03:10.42,Default,1-s89,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}愉快でしたね
+Dialogue: 0,0:03:10.42,0:03:13.99,Default,1-s90,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}それではそろそろ半額捜査開始していきましょう
+Dialogue: 0,0:03:17.99,0:03:20.66,Default,1-s91,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}さて、本日の戦場は錦糸町
+Dialogue: 0,0:03:20.66,0:03:22.43,Default,1-s92,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}時刻はおよそ18:00
+Dialogue: 0,0:03:22.43,0:03:25.60,Default,1-s92.2,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}ここから可能な限り\N全てのスーパーやコンビニに入りつつ
+Dialogue: 0,0:03:25.60,0:03:27.97,Default,1-s93,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}周辺を練り練りに練り歩いていきます
+Dialogue: 0,0:03:27.97,0:03:29.14,Default,1-s94,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}改札を降りてすぐ
+Dialogue: 0,0:03:29.14,0:03:31.47,Default,1-s94.2,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}駅前に出張ケーキ販売がありましたが
+Dialogue: 0,0:03:31.47,0:03:32.84,Default,1-s95,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}さすがに定価
+Dialogue: 0,0:03:32.84,0:03:35.54,Default,1-s96,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}街中にはヤンチャの目立つサンタさんも多め
+Dialogue: 0,0:03:35.54,0:03:37.01,Default,1-s97,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}むしろいい子にしないことで
+Dialogue: 0,0:03:37.01,0:03:40.68,Default,1-s98,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}自分のプレゼント枠を\N子供たちに分け与えている可能性
+Dialogue: 0,0:03:40.68,0:03:43.65,Default,1-s99,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}知られざるサンタ活動の多様化
+Dialogue: 0,0:03:43.65,0:03:45.02,Default,1-s100,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}コンビニ、定価
+Dialogue: 0,0:03:43.65,0:03:45.02,Default,shop-223657,0,0,0,,{\an8\pos(960,114.9)\fs43\fscx100.00\bord3\shad1}18:00 セブンイレブン 定価
+Dialogue: 0,0:03:45.02,0:03:47.59,Default,1-s102,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}マルイのケーキ屋さん、定価
+Dialogue: 0,0:03:45.02,0:03:46.29,Default,shop-225025,0,0,0,,{\an8\pos(960,114.9)\fs43\fscx100.00\bord3\shad1}18:00 コージーコーナー 定価
+Dialogue: 0,0:03:46.29,0:03:47.59,Default,shop-226293,0,0,0,,{\an8\pos(960,114.9)\fs43\fscx100.00\bord3\shad1}18:00 Dalloyau 定価
+Dialogue: 0,0:03:47.59,0:03:48.29,Default,1-s103,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}しかしここで
+Dialogue: 0,0:03:48.29,0:03:49.99,Default,1-s103.2,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}20時閉店のスーパー
+Dialogue: 0,0:03:49.99,0:03:51.43,Default,1-s103.3,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}カットケーキのホールセット
+Dialogue: 0,0:03:49.99,0:03:52.46,Default,shop-229996,0,0,0,,{\an8\pos(960,114.9)\fs43\fscx100.00\bord3\shad1}18:00 ジャパンミート ケーキ三割引
+Dialogue: 0,0:03:51.43,0:03:52.46,Default,1-s104,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}三割引
+Dialogue: 0,0:03:52.46,0:03:55.00,Default,1-s105,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}いつかスレ内で\N見たことのあるケーキが売っていて
+Dialogue: 0,0:03:52.46,0:03:55.00,Default,shop-232466,0,0,0,,{\an8\pos(960,170.8)\fs43\fscx100.00\bord3\shad1}19:00 西友 定価
+Dialogue: 0,0:03:55.00,0:03:57.33,Default,1-s106,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}思わず想いを馳せてしまいました
+Dialogue: 0,0:03:55.00,0:03:57.33,Default,shop-235002,0,0,0,,{\an8\pos(960,114.9)\fs43\fscx100.00\bord3\shad1}19:00 フジヤ 定価
+Dialogue: 0,0:03:57.33,0:03:58.80,Default,1-s107,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}ただ半額ではないので
+Dialogue: 0,0:03:57.33,0:03:59.40,Default,shop-237338,0,0,0,,{\an8\pos(960,114.9)\fs43\fscx100.00\bord3\shad1}19:00 ライフ 定価
+Dialogue: 0,0:03:58.80,0:03:59.40,Default,1-s107.2,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}不買
+Dialogue: 0,0:03:59.40,0:04:01.50,Default,1-s108,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}20時閉店前に再訪しましたが
+Dialogue: 0,0:03:59.40,0:04:03.81,Default,shop-239406,0,0,0,,{\an8\pos(960,114.9)\fs43\fscx100.00\bord3\shad1}19:00 ジャパンミート ケーキ売り切れ
+Dialogue: 0,0:04:01.50,0:04:03.21,Default,1-s108.2,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}ケーキは全て終了
+Dialogue: 0,0:04:03.21,0:04:03.81,Default,1-s109,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}しかし！
+Dialogue: 0,0:04:03.81,0:04:05.57,Default,1-s109.2,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}チキンが半額
+Dialogue: 0,0:04:03.81,0:04:05.57,Default,shop-243810,0,0,0,,{\an8\pos(960,114.9)\fs43\fscx100.00\bord3\shad1}19:00 ジャパンミート ケーキ売り切れ・チキン半額
+Dialogue: 0,0:04:05.57,0:04:08.88,Default,1-s110,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}クリスマスケーキ半額部及びチキン部も\N兼部しているため
+Dialogue: 0,0:04:05.57,0:04:08.88,Default,shop-245578,0,0,0,,{\an8\pos(960,170.8)\fs43\fscx100.00\bord3\shad1}19:00 駅前販売 定価
+Dialogue: 0,0:04:08.88,0:04:10.35,Default,1-s111,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}手に入れてまいりました
+Dialogue: 0,0:04:08.88,0:04:11.75,Default,shop-248882,0,0,0,,{\an8\pos(960,114.9)\fs43\fscx100.00\bord3\shad1}19:00 トップス 定価
+Dialogue: 0,0:04:10.35,0:04:13.35,Default,1-s112,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}早くも夜ご飯が見つかって一安心ですね
+Dialogue: 0,0:04:11.75,0:04:14.88,Default,shop-251752,0,0,0,,{\an8\pos(960,114.9)\fs43\fscx100.00\bord3\shad1}19:00 FLO 定価
+Dialogue: 0,0:04:13.35,0:04:17.42,Default,1-s114,0,0,0,,{\an8\pos(960,184.8)\fs43\fscx100.00\bord3\shad1}駅ビルのケーキ屋さんは\N閉店まで終始大行列で最後まで定価
+Dialogue: 0,0:04:14.88,0:04:17.42,Default,shop-254888,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}19:00 テルミナ地下 ケーキ定価・チキン三割引
+Dialogue: 0,0:04:17.42,0:04:19.15,Default,1-s115,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}そのままほぼ完売でした
+Dialogue: 0,0:04:17.42,0:04:19.19,Default,shop-257423,0,0,0,,{\an8\pos(960,114.9)\fs43\fscx100.00\bord3\shad1}19:00 パティスリーMar's 定価
+Dialogue: 0,0:04:19.15,0:04:22.56,Default,1-s116,0,0,0,,{\an8\pos(960,184.8)\fs43\fscx100.00\bord3\shad1}ひとつ、駅の外まで\Nとんでもない行列が続いている店舗があって
+Dialogue: 0,0:04:19.19,0:04:20.99,Default,shop-259192,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}20:00 まいばすけっと 定価
+Dialogue: 0,0:04:20.99,0:04:23.83,Default,shop-260994,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}20:00 コージーコーナー 定価
+Dialogue: 0,0:04:22.56,0:04:25.53,Default,1-s117,0,0,0,,{\an8\pos(960,114.9)\fs43\fscx100.00\bord3\shad1}一体どんな大人気店舗なんですかと思ったら
+Dialogue: 0,0:04:23.83,0:04:25.53,Default,shop-263830,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}20:00 セブンイレブン 定価
+Dialogue: 0,0:04:25.53,0:04:27.06,Default,1-s118,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}宝くじ屋さん
+Dialogue: 0,0:04:25.53,0:04:27.03,Default,shop-265532,0,0,0,,{\an8\pos(960,114.9)\fs43\fscx100.00\bord3\shad1}20:00 テルミナ地下 ケーキ定価・チキン4割引
+Dialogue: 0,0:04:27.03,0:04:28.86,Default,shop-267033,0,0,0,,{\an8\pos(960,114.9)\fs43\fscx100.00\bord3\shad1}20:00 シャトレーゼ 定価
+Dialogue: 0,0:04:27.06,0:04:28.26,Default,1-s119,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}花より団子
+Dialogue: 0,0:04:28.26,0:04:29.87,Default,1-s120,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}ケーキより宝くじですね
+Dialogue: 0,0:04:28.86,0:04:31.90,Default,shop-268869,0,0,0,,{\an8\pos(960,114.9)\fs43\fscx100.00\bord3\shad1}20:00 西友 定価
+Dialogue: 0,0:04:29.87,0:04:33.27,Default,1-s121,0,0,0,,{\an8\pos(960,184.8)\fs43\fscx100.00\bord3\shad1}その後も徐々に場所を移動しながら\N見て回っていきます
+Dialogue: 0,0:04:31.90,0:04:33.27,Default,shop-271905,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}20:00 オリナスブランデ ケーキ定価・チキン全滅
+Dialogue: 0,0:04:33.27,0:04:35.34,Default,1-s122,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}これは完全に道草なんですが
+Dialogue: 0,0:04:33.27,0:04:35.34,Default,shop-273273,0,0,0,,{\an8\pos(960,114.9)\fs43\fscx100.00\bord3\shad1}20:00 セブンイレブン 定価
+Dialogue: 0,0:04:35.34,0:04:38.07,Default,1-s123,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}この辺りって良い公園がたくさんあるんですよね
+Dialogue: 0,0:04:38.07,0:04:40.21,Default,1-s124,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}EX.あまりにも檻すぎる砂場
+Dialogue: 0,0:04:40.21,0:04:43.11,Default,1-s125,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}保育園のカーゴ散歩と似たようなものを感じますね
+Dialogue: 0,0:04:43.11,0:04:45.85,Default,1-s126,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}良い公園の良い土管に吸い込まれてしまったところ
+Dialogue: 0,0:04:45.85,0:04:48.42,Default,1-s127,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}後ろから二人組が来て公園で遊び始め
+Dialogue: 0,0:04:48.42,0:04:51.05,Default,1-s128,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}完全に出るタイミングを失う
+Dialogue: 0,0:04:51.05,0:04:52.95,Default,1-s129,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}隙を見て出ようと思ったタイミングで
+Dialogue: 0,0:04:52.95,0:04:54.46,Default,1-s129.2,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}今度は3人組が来て
+Dialogue: 0,0:04:54.46,0:04:56.89,Default,1-s130,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}しばらく土管の中で息を殺す時間...
+Dialogue: 0,0:04:56.89,0:04:57.63,Default,1-s131,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}スリル
+Dialogue: 0,0:04:57.63,0:04:59.26,Default,1-s132,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}サンタ職業体験
+Dialogue: 0,0:04:59.26,0:05:01.43,Default,1-s132.2,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}本当に土管を覗かれなくてよかった
+Dialogue: 0,0:05:01.43,0:05:03.23,Default,1-s133,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}みなさんも安易に土管を覗くのは
+Dialogue: 0,0:05:03.23,0:05:04.33,Default,1-s133.2,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}やめてくださいね
+Dialogue: 0,0:05:04.33,0:05:06.57,Default,1-s134,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}そこにはしてはるがいるかもしれない
+Dialogue: 0,0:05:06.57,0:05:08.54,Default,1-s136,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}さて！道草間食を完食！
+Dialogue: 0,0:05:08.54,0:05:10.71,Default,1-s137,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}半額捜査を再開していきましょう
+Dialogue: 0,0:05:10.71,0:05:12.64,Default,1-s138,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}ここはさすがのクリスマスイブ
+Dialogue: 0,0:05:12.64,0:05:15.88,Default,1-s139,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}道中やっぱり恋人らしきペアを\Nたくさん目撃したんですが
+Dialogue: 0,0:05:15.88,0:05:18.31,Default,1-s140,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}目の前に４組並んでいたタイミングがあって
+Dialogue: 0,0:05:15.88,0:05:18.31,Default,shop-315882,0,0,0,,{\an8\pos(960,114.9)\fs43\fscx100.00\bord3\shad1}21:00 イオンフードスタイル ケーキ定価・チキン全滅
+Dialogue: 0,0:05:18.31,0:05:21.88,Default,1-s141,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}前から若者・大人・外国人・外国人が
+Dialogue: 0,0:05:18.31,0:05:21.88,Default,shop-318318,0,0,0,,{\an8\pos(960,114.9)\fs43\fscx100.00\bord3\shad1}21:00 セブンイレブン 定価
+Dialogue: 0,0:05:21.88,0:05:25.02,Default,1-s142,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}手繋ぎ・腕組み・腰に手を添える・何もしない
+Dialogue: 0,0:05:21.88,0:05:24.05,Default,shop-321888,0,0,0,,{\an8\pos(960,114.9)\fs43\fscx100.00\bord3\shad1}21:00 東武ストア ケーキ定価・チキン全滅
+Dialogue: 0,0:05:24.05,0:05:25.85,Default,shop-324057,0,0,0,,{\an8\pos(960,114.9)\fs43\fscx100.00\bord3\shad1}21:00 Big-A 定価
+Dialogue: 0,0:05:25.02,0:05:25.85,Default,1-s143,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}をしており
+Dialogue: 0,0:05:25.85,0:05:27.82,Default,1-s144,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}それぞれの在り方みたいなものを
+Dialogue: 0,0:05:25.85,0:05:27.82,Default,shop-325859,0,0,0,,{\an8\pos(960,114.9)\fs43\fscx100.00\bord3\shad1}22:00 まいばすけっと 定価
+Dialogue: 0,0:05:27.82,0:05:30.36,Default,1-s145,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}まざまざと見せつけられた
+Dialogue: 0,0:05:27.82,0:05:30.36,Default,shop-327828,0,0,0,,{\an8\pos(960,114.9)\fs43\fscx100.00\bord3\shad1}22:00 ライフ ありえない量のチキンが半額
+Dialogue: 0,0:05:30.36,0:05:32.99,Default,1-s146,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}一方私の左手は荷物で塞がっており
+Dialogue: 0,0:05:30.36,0:05:32.99,Default,shop-330364,0,0,0,,{\an8\pos(960,114.9)\fs43\fscx100.00\bord3\shad1}23:00 肉のハナマサ 在庫無し
+Dialogue: 0,0:05:32.99,0:05:36.53,Default,1-s148,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}私自身も在り方パレードの一員
+Dialogue: 0,0:05:32.99,0:05:38.00,Default,shop-332999,0,0,0,,{\an8\pos(960,114.9)\fs43\fscx100.00\bord3\shad1}23:00 ローソン 定価
+Dialogue: 0,0:05:36.53,0:05:38.00,Default,1-s149,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}興奮しますね
+Dialogue: 0,0:05:38.00,0:05:40.14,Default,1-s150,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}もうそろそろ半額の見込みも薄そうなので
+Dialogue: 0,0:05:40.14,0:05:41.74,Default,1-s150b,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}終電に駆け込みます
+Dialogue: 0,0:05:41.74,0:05:43.41,Default,1-s151,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}急げ急げ
+Dialogue: 0,0:05:43.41,0:05:44.64,Default,1-s152,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}ﾌｰ
+Dialogue: 0,0:05:44.64,0:05:46.74,Default,1-s153,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}間に合っ
+Dialogue: 0,0:05:46.74,0:05:49.58,Default,suspended,0,0,0,,{\an8\pos(960,45)\fs43\fscx56.99\bord3\shad1}押上駅～京成曳舟駅間の脱線事故に伴う列車の運行について\N12月23日(水)午前8時40分、押上駅～京成曳舟駅間にて発生しました脱線に伴い、復旧作業等のため、押上駅～八広駅間は終日運転を見合わせます。
+Dialogue: 0,0:05:49.58,0:05:51.58,Default,1-s155,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}ケーキ半額に全力を注ぐあまり
+Dialogue: 0,0:05:51.58,0:05:54.42,Default,1-s155b,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}電車の運行状況を確認しないというミス
+Dialogue: 0,0:05:51.58,0:05:54.42,Default,shop-351585,0,0,0,,{\an8\pos(960,114.9)\fs43\fscx100.00\bord3\shad1}24:00 ローソンストア100 定価・一部スイーツ100円引き
+Dialogue: 0,0:05:54.42,0:05:57.72,Default,1-s156,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}＝　失敗から学びを与えるという\Nクリスマスプレゼント
+Dialogue: 0,0:05:54.42,0:05:57.72,Default,shop-354421,0,0,0,,{\an8\pos(960,170.8)\fs43\fscx100.00\bord3\shad1}24:00 セブンイレブン 定価
+Dialogue: 0,0:05:57.72,0:05:59.22,Default,1-s157,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}さて24時を回り
+Dialogue: 0,0:05:59.22,0:06:01.99,Default,1-s158,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}そろそろお店も開いていないぞ\Nとなってまいりました
+Dialogue: 0,0:06:01.99,0:06:04.13,Default,1-s159,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}ということで本日の晩餐会・会場
+Dialogue: 0,0:06:04.13,0:06:06.73,Default,1-s160,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}隅田公園
+Dialogue: 0,0:06:06.73,0:06:09.93,Default,1-s161,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}なぜここが会場に抜擢されたかと言いますと
+Dialogue: 0,0:06:09.93,0:06:11.67,Default,1-s162,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}東京スカイツリーが
+Dialogue: 0,0:06:11.67,0:06:13.07,Default,1-s163,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}ﾃﾞｰﾝ
+Dialogue: 0,0:06:13.07,0:06:15.17,Default,1-s164,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}光ってない
+Dialogue: 0,0:06:15.17,0:06:16.27,Default,1-s165,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}後で調べたらなんか
+Dialogue: 0,0:06:16.27,0:06:18.61,Default,1-s165b,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}24時で消灯するらしい
+Dialogue: 0,0:06:18.61,0:06:20.68,Default,1-s166,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}スカイツリーって消えるんだ
+Dialogue: 0,0:06:20.68,0:06:22.91,Default,1-s167,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}東京クリスマスカイツリーは不在ですが
+Dialogue: 0,0:06:20.68,0:06:22.91,Default,reason,0,0,0,,{\an8\pos(960,114.9)\fs43\fscx100.00\bord3\shad1}↓会場抜擢理由
+Dialogue: 0,0:06:22.91,0:06:25.21,Default,1-s168,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}晩餐会を始めてまいりましょう
+Dialogue: 0,0:06:25.21,0:06:26.55,Default,1-s169,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}ジャジャーン
+Dialogue: 0,0:06:26.55,0:06:28.18,Default,1-s170,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}20時閉店ギリギリに売れ残っていた
+Dialogue: 0,0:06:28.18,0:06:29.38,Default,1-s170b,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}ローストチキン(半額)
+Dialogue: 0,0:06:29.38,0:06:32.69,Default,1-s171,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}税込1624円が812円です
+Dialogue: 0,0:06:32.69,0:06:35.29,Default,1-s175,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}銀色におめかしされたおにくが３つも入っていて
+Dialogue: 0,0:06:35.29,0:06:36.63,Default,1-s175b,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}お得ですね
+Dialogue: 0,0:06:36.63,0:06:38.03,Default,1-s176,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}そして続きまして
+Dialogue: 0,0:06:38.03,0:06:38.93,Default,1-s177,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}ジャジャーン
+Dialogue: 0,0:06:38.93,0:06:40.36,Default,1-s179,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}鶏の丸焼き(半額)
+Dialogue: 0,0:06:40.36,0:06:44.37,Default,1-s180,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}こちら2780円の半額で1390円
+Dialogue: 0,0:06:44.37,0:06:47.87,Default,1-s183,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}でっかいクリスマスの形をしていて壮観ですね
+Dialogue: 0,0:06:49.07,0:06:49.91,Default,1-s186,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}以上
+Dialogue: 0,0:06:49.91,0:06:52.51,Default,1-s187,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}24日は半額ケーキ入手ならず
+Dialogue: 0,0:06:52.51,0:06:55.28,Default,1-s188,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}購入できたのは致死量の半額チキン
+Dialogue: 0,0:06:55.28,0:06:57.15,Default,1-s189,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}あとお水も買ってきました
+Dialogue: 0,0:06:57.15,0:06:57.91,Default,1-s190,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}あれっ
+Dialogue: 0,0:06:58.88,0:06:59.78,Default,1-s191,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}ｺﾚﾊｯ
+Dialogue: 0,0:06:59.78,0:07:01.32,Default,1-s191b,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}もしかしてっ
+Dialogue: 0,0:07:01.32,0:07:02.45,Default,1-s192,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}あこれ
+Dialogue: 0,0:07:02.45,0:07:04.62,Default,1-s193,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}葡萄酒
+Dialogue: 0,0:07:04.62,0:07:06.69,Default,1-s194,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}ということは石ころも…
+Dialogue: 0,0:07:06.69,0:07:07.82,Default,1-s196a,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}あっ、これはっ
+Dialogue: 0,0:07:07.82,0:07:10.46,Default,1-s196,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}三層仕立てホイップデニッシュドーナツだ
+Dialogue: 0,0:07:10.46,0:07:12.13,Default,1-s197,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}まあクリスマスですから
+Dialogue: 0,0:07:12.13,0:07:14.13,Default,1-s197b,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}これくらいの奇跡も起きますわな
+Dialogue: 0,0:07:14.13,0:07:15.13,Default,1-s198,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}いただきます
+Dialogue: 0,0:07:15.13,0:07:19.20,Default,1-s199,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}箸(スシロー)…しかありませんでしたけれども
+Dialogue: 0,0:07:20.27,0:07:22.57,Default,1-s201,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}箸…では難しいみたいなので
+Dialogue: 0,0:07:22.57,0:07:23.81,Default,1-s201b,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}かじります
+Dialogue: 0,0:07:25.01,0:07:26.11,Default,1-s202,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}んー
+Dialogue: 0,0:07:26.11,0:07:28.84,Default,1-s203,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}もしかしたら温めた方が美味しいかも
+Dialogue: 0,0:07:28.84,0:07:29.98,Default,1-s204,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}ﾌｰ
+Dialogue: 0,0:07:29.98,0:07:31.95,Default,1-s206,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}食べても食べても無限に鶏肉
+Dialogue: 0,0:07:31.95,0:07:33.88,Default,1-s208,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}この鶏肉の可食部の多さ
+Dialogue: 0,0:07:33.88,0:07:36.82,Default,1-s209,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}そりゃ食肉としてメジャーに採用されるわけです
+Dialogue: 0,0:07:36.82,0:07:39.09,Default,1-s210,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}モモとムネと手羽が全部入っている
+Dialogue: 0,0:07:39.09,0:07:42.26,Default,1-s210b,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}いっぴきの中にこんなに\N味の違う肉が入ってていいんですか
+Dialogue: 0,0:07:42.26,0:07:43.79,Default,1-s211,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}と思ってしまいますね
+Dialogue: 0,0:07:43.79,0:07:45.69,Default,1-s212,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}あとここカラスがすごい
+Dialogue: 0,0:07:45.69,0:07:48.53,Default,1-s213,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}ずっと早朝みたいな量のカラスがお喋りしていて
+Dialogue: 0,0:07:48.53,0:07:50.73,Default,1-s213b,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}非常に…
+Dialogue: 0,0:07:51.30,0:07:52.47,Default,1-s214,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}SirenNight
+Dialogue: 0,0:07:52.47,0:07:54.37,Default,1-s215,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}せっかくなので混ざってみます
+Dialogue: 0,0:07:54.37,0:07:55.40,Default,1-s215b,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}※音量注意
+Dialogue: 0,0:07:57.87,0:08:01.08,Default,1-s215c,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}鳴き真似の調子◎
+Dialogue: 0,0:08:02.38,0:08:04.68,Default,1-s216,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}うんうんなになに
+Dialogue: 0,0:08:04.68,0:08:07.22,Default,1-s217,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}「我々が本当のサンタCrows」
+Dialogue: 0,0:08:07.22,0:08:08.38,Default,1-s218,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}だそうです
+Dialogue: 0,0:08:08.38,0:08:09.12,Default,1-s219,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}確かに
+Dialogue: 0,0:08:09.12,0:08:11.65,Default,1-s219b,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}時間的にもちょうどお仕事中ですからね
+Dialogue: 0,0:08:11.65,0:08:13.19,Default,1-s220,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}失礼いたしました
+Dialogue: 0,0:08:13.19,0:08:15.06,Default,1-s221,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}そしてご馳走様でした
+Dialogue: 0,0:08:15.06,0:08:17.19,Default,1-s221b,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}本当～～にお腹がいっぱいなので
+Dialogue: 0,0:08:17.19,0:08:19.59,Default,1-s222,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}おめかし三つ子チキンは持ち帰ります
+Dialogue: 0,0:08:19.59,0:08:21.26,Default,1-s223,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}いけると思ったんですが…
+Dialogue: 0,0:08:21.26,0:08:22.90,Default,1-s223b,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}まあまあな年月を生きてきて
+Dialogue: 0,0:08:22.90,0:08:25.13,Default,1-s224,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}まだ胃の許容量を理解していない
+Dialogue: 0,0:08:25.13,0:08:26.67,Default,1-s225,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}調査続行
+Dialogue: 0,0:08:26.67,0:08:28.27,Default,1-s227,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}とはいえこの時間回れるのって
+Dialogue: 0,0:08:28.27,0:08:30.00,Default,1-s227b,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}コンビニくらいなんですよね
+Dialogue: 0,0:08:30.00,0:08:31.64,Default,1-s228,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}うーん在庫も少ないし
+Dialogue: 0,0:08:30.04,0:08:31.64,Default,shop-510042,0,0,0,,{\an8\pos(960,114.9)\fs43\fscx100.00\bord3\shad1}3:00 ミニストップ (在庫無)
+Dialogue: 0,0:08:31.64,0:08:33.91,Default,1-s229,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}ここから安くなる見込みもなさそうなので
+Dialogue: 0,0:08:31.64,0:08:33.91,Default,shop-511644,0,0,0,,{\an8\pos(960,114.9)\fs43\fscx100.00\bord3\shad1}3:00 デイリーヤマザキ (在庫無)
+Dialogue: 0,0:08:33.91,0:08:35.74,Default,1-s230,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}一旦ネカフェ就寝
+Dialogue: 0,0:08:33.91,0:08:35.74,Default,shop-513913,0,0,0,,{\an8\pos(960,114.9)\fs43\fscx100.00\bord3\shad1}3:00 セブンイレブン 定価(在庫少)
+Dialogue: 0,0:08:35.74,0:08:37.48,Default,1-s231,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}朝に備えましょう
+Dialogue: 0,0:08:35.74,0:08:37.48,Default,shop-515748,0,0,0,,{\an8\pos(960,114.9)\fs43\fscx100.00\bord3\shad1}4:00 セブンイレブン 定価・一部100円引き
+Dialogue: 0,0:08:41.62,0:08:42.78,Default,1-s232,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}おはようございます
+Dialogue: 0,0:08:42.78,0:08:43.92,Default,1-s232b,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}あメリークリスマス
+Dialogue: 0,0:08:43.92,0:08:45.79,Default,1-s233,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}気を引き締めてまいりましょう
+Dialogue: 0,0:08:45.79,0:08:47.36,Default,1-s234,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}クリスマスにふさわしい
+Dialogue: 0,0:08:47.36,0:08:48.82,Default,1-s234b,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}いい天気ですね
+Dialogue: 0,0:08:48.82,0:08:49.32,Default,1-s235,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}そして
+Dialogue: 0,0:08:49.32,0:08:51.73,Default,1-s235b,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}まだ本当にお腹がいっぱい
+Dialogue: 0,0:08:51.73,0:08:54.63,Default,1-s236,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}この程度でそうなってくると\N妊婦さんって大変すぎなので
+Dialogue: 0,0:08:51.73,0:08:54.63,Default,shop-531731,0,0,0,,{\an8\pos(960,170.8)\fs43\fscx100.00\bord3\shad1}9:00 セブンイレブン 定価
+Dialogue: 0,0:08:54.63,0:08:56.80,Default,1-s237,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}電車では席を譲ろうと思います
+Dialogue: 0,0:08:56.80,0:09:02.54,Default,1-s238,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}私の腹の中には死後の肉しか入っていないのに\N妊婦さんの腹の中には生前の肉が入っていて
+Dialogue: 0,0:09:02.54,0:09:03.97,Default,1-s239,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}格が違いすぎる
+Dialogue: 0,0:09:03.97,0:09:05.44,Default,1-s240,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}席を譲ります
+Dialogue: 0,0:09:05.44,0:09:06.68,Default,1-s241,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}さてここから夜まで
+Dialogue: 0,0:09:06.68,0:09:08.34,Default,1-s241b,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}ノンストップで巡っていきます
+Dialogue: 0,0:09:08.34,0:09:10.88,Default,1-s242,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}結構コンビニでも\N当日販売のホールケーキを
+Dialogue: 0,0:09:08.34,0:09:10.88,Default,shop-548348,0,0,0,,{\an8\pos(960,170.8)\fs43\fscx100.00\bord3\shad1}9:00 ファミリーマート 定価
+Dialogue: 0,0:09:10.88,0:09:13.18,Default,1-s243,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}置いていないところも多いみたいですね
+Dialogue: 0,0:09:10.88,0:09:13.22,Default,shop-550884,0,0,0,,{\an8\pos(960,114.9)\fs43\fscx100.00\bord3\shad1}10:00 オオゼキ ケーキ20%引き
+Dialogue: 0,0:09:13.18,0:09:14.72,Default,1-s244,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}感触としては午前中か
+Dialogue: 0,0:09:13.22,0:09:14.72,Default,shop-553220,0,0,0,,{\an8\pos(960,114.9)\fs43\fscx100.00\bord3\shad1}11:00 浅草ROX西友 定価
+Dialogue: 0,0:09:14.72,0:09:18.99,Default,1-s245,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}飛んで16時くらいから\N割引遭遇率が高かった気がします
+Dialogue: 0,0:09:14.72,0:09:16.08,Default,shop-554721,0,0,0,,{\an8\pos(960,170.8)\fs43\fscx100.00\bord3\shad1}11:00 三瓶ストア 定価
+Dialogue: 0,0:09:16.08,0:09:17.35,Default,shop-556089,0,0,0,,{\an8\pos(960,170.8)\fs43\fscx100.00\bord3\shad1}11:00 メガドンキ 定価
+Dialogue: 0,0:09:17.35,0:09:18.99,Default,shop-557357,0,0,0,,{\an8\pos(960,170.8)\fs43\fscx100.00\bord3\shad1}11:00 ローソン ケーキ半額
+Dialogue: 0,0:09:18.99,0:09:20.86,Default,1-s246,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}ちなみにクリスマスケーキ半額部
+Dialogue: 0,0:09:18.99,0:09:20.86,Default,shop-558992,0,0,0,,{\an8\pos(960,114.9)\fs43\fscx100.00\bord3\shad1}11:00 OKストア ケーキ定価
+Dialogue: 0,0:09:20.86,0:09:24.59,Default,1-s247,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}当日ツイッターにて\N皆様に戦果報告の呼びかけをしてみました
+Dialogue: 0,0:09:20.86,0:09:24.59,Default,call,0,0,0,,{\an8\pos(960,170.8)\fs43\fscx100.00\bord3\shad1}★クリスマスケーキ半額部の皆さん★\N成功失敗問わず、活動状況と戦果報告を広くお待ちしております
+Dialogue: 0,0:09:20.86,0:09:22.82,Default,shop-560860,0,0,0,,{\an8\pos(960,296.6)\fs43\fscx100.00\bord3\shad1}12:00 ライフ 定価
+Dialogue: 0,0:09:22.82,0:09:24.59,Default,shop-562829,0,0,0,,{\an8\pos(960,296.6)\fs43\fscx100.00\bord3\shad1}12:00 スーパーイズミ 在庫無し
+Dialogue: 0,0:09:24.59,0:09:27.90,Default,1-s248,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}勝利を勝ち取った半額部員の嬉しいお写真のほか
+Dialogue: 0,0:09:24.59,0:09:26.23,Default,shop-564597,0,0,0,,{\an8\pos(960,114.9)\fs43\fscx100.00\bord3\shad1}12:00 ローソン 定価
+Dialogue: 0,0:09:24.59,0:09:25.39,Default,tag,0,0,0,,{\an8\pos(960,184.8)\fs43\fscx100.00\bord3\shad1}#クリスマスケーキ半額部
+Dialogue: 0,0:09:25.39,0:09:26.23,Default,mission,0,0,0,,{\an8\pos(960,184.8)\fs43\fscx100.00\bord3\shad1}セブ〇にて17時、半額部任務完了
+Dialogue: 0,0:09:26.23,0:09:27.03,Default,early,0,0,0,,{\an8\pos(960,114.9)\fs43\fscx100.00\bord3\shad1}ちなみに買ったのは23日
+Dialogue: 0,0:09:26.23,0:09:27.03,Default,shop-566232,0,0,0,,{\an8\pos(960,184.8)\fs43\fscx100.00\bord3\shad1}12:00 マルエツ 定価
+Dialogue: 0,0:09:27.03,0:09:27.90,Default,eat-end,0,0,0,,{\an8\pos(960,114.9)\fs43\fscx100.00\bord3\shad1}ない
+Dialogue: 0,0:09:27.03,0:09:27.90,Default,eat-today,0,0,0,,{\an8\pos(960,184.8)\fs43\fscx100.00\bord3\shad1}某コンビニで半額クリスマスケーキを購入しました！今日中に食べきらないといけ
+Dialogue: 0,0:09:27.03,0:09:28.70,Default,shop-567033,0,0,0,,{\an8\pos(960,254.70000000000002)\fs43\fscx100.00\bord3\shad1}12:00 ファミマ 定価
+Dialogue: 0,0:09:27.90,0:09:28.70,Default,1-s249,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}倍額部
+Dialogue: 0,0:09:27.90,0:09:28.70,Default,double,0,0,0,,{\an8\pos(960,114.9)\fs43\fscx100.00\bord3\shad1}えー、イブに購入したため倍額部になってしまいました…
+Dialogue: 0,0:09:28.70,0:09:29.43,Default,1-s250,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}定額部
+Dialogue: 0,0:09:28.70,0:09:29.43,Default,full-price,0,0,0,,{\an8\pos(960,114.9)\fs43\fscx100.00\bord3\shad1}定価部でございます。定価で3つ、11000円で購入しました。おひとりさまです
+Dialogue: 0,0:09:28.70,0:09:29.43,Default,shop-568701,0,0,0,,{\an8\pos(960,184.8)\fs43\fscx100.00\bord3\shad1}12:00 ローソン 定価
+Dialogue: 0,0:09:29.43,0:09:30.27,Default,1-s251,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}無料部
+Dialogue: 0,0:09:29.43,0:09:30.27,Default,free,0,0,0,,{\an8\pos(960,114.9)\fs43\fscx100.00\bord3\shad1}半額部のみなさんこんにちは\N私は知り合いからもらう無料部の者です
+Dialogue: 0,0:09:29.43,0:09:30.27,Default,shop-569435,0,0,0,,{\an8\pos(960,240.7)\fs43\fscx100.00\bord3\shad1}12:00 ファミマ ケーキ5%引き
+Dialogue: 0,0:09:30.27,0:09:31.67,Default,1-s252,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}親だけ焼肉部
+Dialogue: 0,0:09:30.27,0:09:31.67,Default,bbq,0,0,0,,{\an8\pos(960,114.9)\fs43\fscx100.00\bord3\shad1}こちら親だけ焼肉部のものです\N私は1人寂しくケンタを食べました\Nケーキは冷蔵庫です
+Dialogue: 0,0:09:30.27,0:09:31.67,Default,shop-570270,0,0,0,,{\an8\pos(960,296.6)\fs43\fscx100.00\bord3\shad1}12:00 big-A 定価
+Dialogue: 0,0:09:31.67,0:09:33.37,Default,1-s253,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}親に懇願部
+Dialogue: 0,0:09:31.67,0:09:33.37,Default,parents,0,0,0,,{\an8\pos(960,114.9)\fs43\fscx100.00\bord3\shad1}こちら親に懇願部の者です、現在冷蔵庫にしっかり眠っております
+Dialogue: 0,0:09:31.67,0:09:35.34,Default,shop-571671,0,0,0,,{\an8\pos(960,184.8)\fs43\fscx100.00\bord3\shad1}12:00 セブンイレブン 定価
+Dialogue: 0,0:09:33.37,0:09:35.34,Default,1-s254,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}ケーキの味を忘れてしまった部
+Dialogue: 0,0:09:33.37,0:09:35.34,Default,forgot,0,0,0,,{\an8\pos(960,254.70000000000002)\fs43\fscx40.47\bord3\shad1}もはやケーキの味を忘れてしまった部です。\N活動状況としましては相も変わらずニコニコとようつべで動画みながらダラダラしてます。戦果報告としましてはみんなが食べたり作ったり投げたりしてるケーキおいしそうだなと言ったところです。現場からは以上です。
+Dialogue: 0,0:09:35.34,0:09:38.34,Default,1-s254b,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}様々な類似部の戦果報告をいただいております
+Dialogue: 0,0:09:35.34,0:09:36.84,Default,shop-575341,0,0,0,,{\an8\pos(960,114.9)\fs43\fscx100.00\bord3\shad1}12:00 ローソン ケーキ半額
+Dialogue: 0,0:09:36.84,0:09:40.94,Default,shop-576843,0,0,0,,{\an8\pos(960,114.9)\fs43\fscx100.00\bord3\shad1}12:00 東武ストア ケーキ一部4割引き
+Dialogue: 0,0:09:38.34,0:09:39.67,Default,1-s255,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}ご報告いただいた皆様
+Dialogue: 0,0:09:39.67,0:09:40.94,Default,1-s256,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}ありがとうございました
+Dialogue: 0,0:09:40.94,0:09:42.01,Default,1-s257,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}さてここからは
+Dialogue: 0,0:09:40.94,0:09:42.01,Default,shop-580947,0,0,0,,{\an8\pos(960,114.9)\fs43\fscx100.00\bord3\shad1}12:00 業務スーパー 在庫なし
+Dialogue: 0,0:09:42.01,0:09:44.38,Default,1-s257b,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}ただただ延々と店舗をめぐる映像
+Dialogue: 0,0:09:42.01,0:09:44.38,Default,shop-582015,0,0,0,,{\an8\pos(960,114.9)\fs43\fscx100.00\bord3\shad1}13:00 まいばすけっと 定価
+Dialogue: 0,0:09:44.38,0:09:46.25,Default,1-s258,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}ダイジェストでお送りしております
+Dialogue: 0,0:09:44.38,0:09:46.25,Default,shop-584384,0,0,0,,{\an8\pos(960,114.9)\fs43\fscx100.00\bord3\shad1}13:00 ローソン 定価(ほぼ売り切れ)
+Dialogue: 0,0:09:46.25,0:09:48.58,Default,1-s259,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}スーパーって離れたところに点在しているので
+Dialogue: 0,0:09:46.25,0:09:47.22,Default,shop-586253,0,0,0,,{\an8\pos(960,114.9)\fs43\fscx100.00\bord3\shad1}13:00 まいばすけっと 定価
+Dialogue: 0,0:09:47.22,0:09:47.82,Default,shop-587220,0,0,0,,{\an8\pos(960,114.9)\fs43\fscx100.00\bord3\shad1}13:00 フレッシュ中村 在庫なし
+Dialogue: 0,0:09:47.82,0:09:48.58,Default,shop-587821,0,0,0,,{\an8\pos(960,114.9)\fs43\fscx100.00\bord3\shad1}13:00 スーパーシマダヤ 定価
+Dialogue: 0,0:09:48.58,0:09:51.25,Default,1-s260,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}都度大きめのスーパーが多めにある場所を目指して
+Dialogue: 0,0:09:48.58,0:09:49.65,Default,shop-588588,0,0,0,,{\an8\pos(960,114.9)\fs43\fscx100.00\bord3\shad1}13:00 セブンイレブン 定価
+Dialogue: 0,0:09:49.65,0:09:50.42,Default,shop-589656,0,0,0,,{\an8\pos(960,114.9)\fs43\fscx100.00\bord3\shad1}13:00 ローソン 定価
+Dialogue: 0,0:09:50.42,0:09:51.25,Default,shop-590423,0,0,0,,{\an8\pos(960,114.9)\fs43\fscx100.00\bord3\shad1}13:00 三徳 定価
+Dialogue: 0,0:09:51.25,0:09:53.72,Default,1-s261,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}その道中で寄れそうな店舗を片っ端から
+Dialogue: 0,0:09:51.25,0:09:52.02,Default,shop-591257,0,0,0,,{\an8\pos(960,114.9)\fs43\fscx100.00\bord3\shad1}13:00 ローソン 定価
+Dialogue: 0,0:09:52.02,0:09:53.72,Default,shop-592025,0,0,0,,{\an8\pos(960,114.9)\fs43\fscx100.00\bord3\shad1}14:00 リブレ京成 定価
+Dialogue: 0,0:09:53.72,0:09:55.66,Default,1-s262,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}巡りに巡っていったわけなんですが
+Dialogue: 0,0:09:53.72,0:09:54.69,Default,shop-593727,0,0,0,,{\an8\pos(960,114.9)\fs43\fscx100.00\bord3\shad1}14:00 くすりの福太郎 定価
+Dialogue: 0,0:09:54.69,0:09:55.66,Default,shop-594694,0,0,0,,{\an8\pos(960,114.9)\fs43\fscx100.00\bord3\shad1}14:00 セブンイレブン 定価
+Dialogue: 0,0:09:55.66,0:09:57.83,Default,1-s263,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}全てを己の足で行っているため
+Dialogue: 0,0:09:55.66,0:09:56.59,Default,shop-595662,0,0,0,,{\an8\pos(960,114.9)\fs43\fscx100.00\bord3\shad1}15:00 ライフ 定価
+Dialogue: 0,0:09:56.59,0:09:57.83,Default,shop-596596,0,0,0,,{\an8\pos(960,114.9)\fs43\fscx100.00\bord3\shad1}15:00 ファミリーマート 定価
+Dialogue: 0,0:09:57.83,0:10:00.63,Default,1-s264,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}せめて自転車で回ればよかったですよね
+Dialogue: 0,0:09:57.83,0:09:58.69,Default,shop-597831,0,0,0,,{\an8\pos(960,114.9)\fs43\fscx100.00\bord3\shad1}16:00 BIGＡ 一部10%引き
+Dialogue: 0,0:09:58.69,0:09:59.66,Default,shop-598699,0,0,0,,{\an8\pos(960,114.9)\fs43\fscx100.00\bord3\shad1}16:00 まいばすけっと 定価
+Dialogue: 0,0:09:59.66,0:10:00.63,Default,shop-599666,0,0,0,,{\an8\pos(960,114.9)\fs43\fscx100.00\bord3\shad1}16:00 ファミリーマート 定価
+Dialogue: 0,0:10:00.63,0:10:01.83,Default,1-s265,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}今気づきました
+Dialogue: 0,0:10:00.63,0:10:01.83,Default,shop-600634,0,0,0,,{\an8\pos(960,114.9)\fs43\fscx100.00\bord3\shad1}16:00 セブンイレブン 一部100円引き
+Dialogue: 0,0:10:01.83,0:10:06.13,Default,1-s267,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}車があれば5倍くらいの量周れていそうですよね
+Dialogue: 0,0:10:01.83,0:10:03.23,Default,shop-601835,0,0,0,,{\an8\pos(960,114.9)\fs43\fscx100.00\bord3\shad1}16:00 ミニストップ 定価
+Dialogue: 0,0:10:03.23,0:10:04.40,Default,shop-603236,0,0,0,,{\an8\pos(960,114.9)\fs43\fscx100.00\bord3\shad1}16:00 リコス 在庫なし
+Dialogue: 0,0:10:04.40,0:10:05.30,Default,shop-604404,0,0,0,,{\an8\pos(960,114.9)\fs43\fscx100.00\bord3\shad1}16:00 セブンイレブン ケーキ半額
+Dialogue: 0,0:10:05.30,0:10:06.13,Default,shop-605305,0,0,0,,{\an8\pos(960,114.9)\fs43\fscx100.00\bord3\shad1}16:00 ミニストップ 定価
+Dialogue: 0,0:10:06.13,0:10:08.20,Default,1-s268,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}ただ今回はいろんな店舗を巡っていますが
+Dialogue: 0,0:10:06.13,0:10:07.14,Default,shop-606139,0,0,0,,{\an8\pos(960,114.9)\fs43\fscx100.00\bord3\shad1}17:00 激安本舗 在庫なし
+Dialogue: 0,0:10:07.14,0:10:08.20,Default,shop-607140,0,0,0,,{\an8\pos(960,114.9)\fs43\fscx100.00\bord3\shad1}17:00 セブンイレブン 定価
+Dialogue: 0,0:10:08.20,0:10:10.04,Default,1-s269,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}狙いを定めた2～3店舗で
+Dialogue: 0,0:10:08.20,0:10:10.04,Default,shop-608208,0,0,0,,{\an8\pos(960,114.9)\fs43\fscx100.00\bord3\shad1}17:00 お母さん食品館 チキン20%引き・ケーキ無し
+Dialogue: 0,0:10:10.04,0:10:12.81,Default,1-s270,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}目を光らせておく\N戦い方のほうが良さそうです
+Dialogue: 0,0:10:10.04,0:10:11.44,Default,shop-610043,0,0,0,,{\an8\pos(960,170.8)\fs43\fscx100.00\bord3\shad1}17:00 ローソン100 定価
+Dialogue: 0,0:10:11.44,0:10:12.81,Default,shop-611445,0,0,0,,{\an8\pos(960,170.8)\fs43\fscx100.00\bord3\shad1}17:00 ファミリーマート 小ケーキ一部20%引き・ホールケーキ500円引き
+Dialogue: 0,0:10:12.81,0:10:16.01,Default,1-s271,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}なんか今か今かと皆が獲物を睨んでいる姿勢って
+Dialogue: 0,0:10:12.81,0:10:13.84,Default,shop-612812,0,0,0,,{\an8\pos(960,114.9)\fs43\fscx100.00\bord3\shad1}17:00 ヨークマート\Nチキン一部10%引き・小ケーキ定価・ホールケーキ30%引き
+Dialogue: 0,0:10:16.01,0:10:18.75,Default,1-s273,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}椅子取りゲームみたいで面白いですよね
+Dialogue: 0,0:10:16.01,0:10:17.08,Default,shop-616015,0,0,0,,{\an8\pos(960,114.9)\fs43\fscx100.00\bord3\shad1}17:00 ローソン ケーキ200円引き
+Dialogue: 0,0:10:17.08,0:10:18.18,Default,shop-617083,0,0,0,,{\an8\pos(960,114.9)\fs43\fscx100.00\bord3\shad1}17:00 ドンキホーテ 定価
+Dialogue: 0,0:10:18.18,0:10:19.31,Default,shop-618184,0,0,0,,{\an8\pos(960,114.9)\fs43\fscx100.00\bord3\shad1}17:00 セブンイレブン 定価
+Dialogue: 0,0:10:18.75,0:10:21.65,Default,1-s274,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}そして半額部として元も子もないことを言うと
+Dialogue: 0,0:10:19.31,0:10:20.38,Default,shop-619318,0,0,0,,{\an8\pos(960,114.9)\fs43\fscx100.00\bord3\shad1}17:00\Nアンテノール/アラカンパーニュ/FLO/\NTAKANO/パステル/風月堂/ジュテーム/柿山\N定価
+Dialogue: 0,0:10:20.38,0:10:21.65,Default,shop-620386,0,0,0,,{\an8\pos(960,114.9)\fs43\fscx100.00\bord3\shad1}17:00 FUJIYA 限定商品20%引き
+Dialogue: 0,0:10:21.65,0:10:24.32,Default,1-s275,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}コンビニの半額ってスーパーの定価の高さなので
+Dialogue: 0,0:10:21.65,0:10:22.65,Default,shop-621654,0,0,0,,{\an8\pos(960,114.9)\fs43\fscx100.00\bord3\shad1}18:00 富澤商店 定価
+Dialogue: 0,0:10:22.65,0:10:23.68,Default,shop-622655,0,0,0,,{\an8\pos(960,114.9)\fs43\fscx100.00\bord3\shad1}18:00 成城石井 5~10%引き
+Dialogue: 0,0:10:23.68,0:10:24.59,Default,shop-623689,0,0,0,,{\an8\pos(960,114.9)\fs43\fscx100.00\bord3\shad1}18:00 ローソン 定価
+Dialogue: 0,0:10:24.32,0:10:25.72,Default,1-s276,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}コンビニの半額を狙うなら
+Dialogue: 0,0:10:24.59,0:10:25.39,Default,shop-624590,0,0,0,,{\an8\pos(960,114.9)\fs43\fscx100.00\bord3\shad1}18:00 セブンイレブン\N定価・ただしローストチキンレッグか\Nななチキをセットで買うとケーキが半額になる
+Dialogue: 0,0:10:25.39,0:10:26.39,Default,shop-625391,0,0,0,,{\an8\pos(960,114.9)\fs43\fscx100.00\bord3\shad1}18:00 ローソン 定価
+Dialogue: 0,0:10:25.72,0:10:29.76,Default,1-s277,0,0,0,,{\an8\pos(960,184.8)\fs43\fscx100.00\bord3\shad1}素直に好きなタイミングで\Nスーパーの定価を買った方が良さそう
+Dialogue: 0,0:10:26.39,0:10:27.15,Default,shop-626392,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}18:00 ファミリーマート 定価
+Dialogue: 0,0:10:28.82,0:10:29.76,Default,shop-628828,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}18:00 ドンレミーアウトレット 一部20%引き
+Dialogue: 0,0:10:29.76,0:10:32.23,Default,1-s278,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}マップを見ながら巡っていて5,6箇所くらい
+Dialogue: 0,0:10:29.76,0:10:30.83,Default,shop-629762,0,0,0,,{\an8\pos(960,114.9)\fs43\fscx100.00\bord3\shad1}18:00 セブンイレブン 定価
+Dialogue: 0,0:10:30.83,0:10:32.23,Default,shop-630830,0,0,0,,{\an8\pos(960,114.9)\fs43\fscx100.00\bord3\shad1}18:00 全日食チェーンスーパー田中 ケーキ一部20円引き
+Dialogue: 0,0:10:32.23,0:10:34.56,Default,1-s279,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}すでに無くなっている店舗
+Dialogue: 0,0:10:32.23,0:10:33.39,Default,shop-632231,0,0,0,,{\an8\pos(960,114.9)\fs43\fscx100.00\bord3\shad1}18:00 ミニストップ 定価
+Dialogue: 0,0:10:33.39,0:10:34.56,Default,shop-633399,0,0,0,,{\an8\pos(960,114.9)\fs43\fscx100.00\bord3\shad1}18:00 セブンイレブン 定価・ホールケーキ30%引き
+Dialogue: 0,0:10:34.56,0:10:36.66,Default,1-s280,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}時の流れを感じました
+Dialogue: 0,0:10:36.66,0:10:38.43,Default,1-s281,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}マップ上ではまだ営業しているのって
+Dialogue: 0,0:10:36.66,0:10:38.43,Default,shop-636669,0,0,0,,{\an8\pos(960,114.9)\fs43\fscx100.00\bord3\shad1}19:00 big-A 定価
+Dialogue: 0,0:10:38.43,0:10:41.67,Default,1-s282,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}若干世界線がズレたみたいで\Nちょっと面白いですよね
+Dialogue: 0,0:10:38.43,0:10:39.90,Default,shop-638437,0,0,0,,{\an8\pos(960,170.8)\fs43\fscx100.00\bord3\shad1}19:00 セブンイレブン 定価
+Dialogue: 0,0:10:39.90,0:10:41.67,Default,shop-639906,0,0,0,,{\an8\pos(960,170.8)\fs43\fscx100.00\bord3\shad1}19:00 どらっぐぱぱす 在庫なし
+Dialogue: 0,0:10:41.67,0:10:42.67,Default,1-s283,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}スマホの中では今なお
+Dialogue: 0,0:10:41.67,0:10:42.67,Default,shop-641674,0,0,0,,{\an8\pos(960,114.9)\fs43\fscx100.00\bord3\shad1}19:00 食品宝島 ケーキ定価・チキン半額
+Dialogue: 0,0:10:42.67,0:10:45.11,Default,1-s283b,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}いらっしゃいませしているのかもしれないんですが
+Dialogue: 0,0:10:42.67,0:10:43.70,Default,shop-642675,0,0,0,,{\an8\pos(960,114.9)\fs43\fscx100.00\bord3\shad1}19:00 セブンイレブン 定価
+Dialogue: 0,0:10:43.70,0:10:45.11,Default,shop-643709,0,0,0,,{\an8\pos(960,114.9)\fs43\fscx100.00\bord3\shad1}19:00 ココスナカムラ ケーキ定価・チキン20%引き
+Dialogue: 0,0:10:45.11,0:10:47.54,Default,1-s284,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}本当に無駄足なので勘弁してください
+Dialogue: 0,0:10:45.11,0:10:46.14,Default,shop-645111,0,0,0,,{\an8\pos(960,114.9)\fs43\fscx100.00\bord3\shad1}19:00 セブンイレブン 定価
+Dialogue: 0,0:10:46.14,0:10:47.11,Default,shop-646145,0,0,0,,{\an8\pos(960,114.9)\fs43\fscx100.00\bord3\shad1}19:00 ローソン 定価
+Dialogue: 0,0:10:47.11,0:10:48.21,Default,shop-647113,0,0,0,,{\an8\pos(960,114.9)\fs43\fscx100.00\bord3\shad1}19:00 ライフ ケーキ定価・チキン20%引き
+Dialogue: 0,0:10:47.54,0:10:49.24,Default,1-s285,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}そういえば24日の序盤に
+Dialogue: 0,0:10:48.21,0:10:49.24,Default,shop-648214,0,0,0,,{\an8\pos(960,114.9)\fs43\fscx100.00\bord3\shad1}20:00 ファミリーマート 小ケーキ200円引き・ホールケーキ500円引き
+Dialogue: 0,0:10:49.24,0:10:51.75,Default,1-s286,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}せっかくなので記録がてら\Nスレを立ててみたところ
+Dialogue: 0,0:10:49.24,0:10:50.01,Default,shop-649248,0,0,0,,{\an8\pos(960,170.8)\fs43\fscx100.00\bord3\shad1}20:00 東武ストア ケーキ定価・チキン20%引き
+Dialogue: 0,0:10:50.01,0:10:50.95,Default,shop-650016,0,0,0,,{\an8\pos(960,170.8)\fs43\fscx100.00\bord3\shad1}20:00 ミニストップ 定価
+Dialogue: 0,0:10:50.95,0:10:51.75,Default,shop-650950,0,0,0,,{\an8\pos(960,170.8)\fs43\fscx100.00\bord3\shad1}20:00 セレクション 定価・チキン売切れ
+Dialogue: 0,0:10:51.75,0:10:54.22,Default,flame,0,0,0,,{\an8\pos(960,45)\fs43\fscx36.46\bord3\shad1}カルト一神教の祭典\Nマリア処女で妊娠しました凄え奇跡や(NTR托卵)\Nキリストの誕生を皆で祝おう(托卵の子)\Nジャップ性の３時間\Nアホでしょ\Nオマエラどんだけ一神教カルトに洗脳されてんだよマリア処女受胎マジで信じちゃってんの？キリストは十字架にかけられて死んだ日から数えて3日目に復活したとか水をワインに変えたと、こんなイカれた宗教に乗せられて恥ずかしくないんか？\Nそりゃ自民党に投票しちゃう知能だわな
+Dialogue: 0,0:10:51.75,0:10:52.41,Default,shop-651751,0,0,0,,{\an8\pos(960,450.3)\fs43\fscx100.00\bord3\shad1}20:00 イトーヨーカドー 定価・チキン半額
+Dialogue: 0,0:10:51.75,0:10:54.22,Default,1-s287,0,0,0,,{\an8\pos(960,520.2)\fs43\fscx100.00\bord3\shad1}早々にクリスマス自体の是非を問われ
+Dialogue: 0,0:10:52.41,0:10:53.35,Default,shop-652418,0,0,0,,{\an8\pos(960,450.3)\fs43\fscx100.00\bord3\shad1}20:00 サーティワン 定価
+Dialogue: 0,0:10:53.35,0:10:54.22,Default,shop-653352,0,0,0,,{\an8\pos(960,450.3)\fs43\fscx100.00\bord3\shad1}21:00 デイリーヤマザキ 定価
+Dialogue: 0,0:10:54.22,0:10:55.08,Default,1-s287b,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}叱られ
+Dialogue: 0,0:10:54.22,0:10:55.08,Default,rebuke,0,0,0,,{\an8\pos(960,114.9)\fs43\fscx100.00\bord3\shad1}定価で買えよ乞食
+Dialogue: 0,0:10:54.22,0:10:55.08,Default,shop-654220,0,0,0,,{\an8\pos(960,184.8)\fs43\fscx100.00\bord3\shad1}21:00 まいばすけっと 定価
+Dialogue: 0,0:10:55.08,0:10:56.05,Default,1-s288,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}レス21(うち自レス9)
+Dialogue: 0,0:10:55.08,0:10:56.05,Default,responses,0,0,0,,{\an8\pos(960,114.9)\fs43\fscx100.00\bord3\shad1}レス 21　勢い 693048
+Dialogue: 0,0:10:55.08,0:10:56.05,Default,shop-655088,0,0,0,,{\an8\pos(960,184.8)\fs43\fscx100.00\bord3\shad1}21:00 ドンキホーテ 在庫無し
+Dialogue: 0,0:10:55.08,0:10:56.05,Default,thread,0,0,0,,{\an8\pos(960,254.70000000000002)\fs43\fscx100.00\bord3\shad1}クリスマスケーキ半額部、クリス
+Dialogue: 0,0:10:56.05,0:10:56.48,Default,1-s288b,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}えー
+Dialogue: 0,0:10:56.05,0:10:56.88,Default,shop-656055,0,0,0,,{\an8\pos(960,114.9)\fs43\fscx100.00\bord3\shad1}21:00 イオン 定価
+Dialogue: 0,0:10:56.48,0:10:58.25,Default,1-s289,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}かなりの盛りあがりということで
+Dialogue: 0,0:10:56.88,0:10:58.25,Default,shop-656889,0,0,0,,{\an8\pos(960,114.9)\fs43\fscx100.00\bord3\shad1}21:00 ファミリーマート 定価
+Dialogue: 0,0:10:58.25,0:11:00.46,Default,1-s290,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}幕を下ろしておりますね
+Dialogue: 0,0:10:58.25,0:11:00.46,Default,shop-658257,0,0,0,,{\an8\pos(960,114.9)\fs43\fscx100.00\bord3\shad1}22:00 ファミリーマート 在庫無し
+Dialogue: 0,0:11:01.22,0:11:03.06,Default,1-s291,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}さて24時になりました
+Dialogue: 0,0:11:03.06,0:11:06.26,Default,stops-late,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}23:00\Nファミリーマート ケーキ在庫無し\Nローソン 定価\Nローソン 定価\Nファミリーマート ケーキ在庫無し\Nファミリーマート ショートケーキ×2コ入り半額\Nローソン ケーキ在庫無し・チキン20%引き\Nセブンイレブン 定価\Nまいばすけっと ケーキ・チキン在庫無し\Nローソン ケーキ在庫無し・チキン三割引
+Dialogue: 0,0:11:03.06,0:11:06.26,Default,stops-later,0,0,0,,{\an8\pos(960,618.0)\fs43\fscx100.00\bord3\shad1}23:30\Nセブンイレブン ケーキ在庫無し・チキン(半額だった形跡あり)\Nまいばすけっと ケーキ在庫無し\Nローソン ケーキ在庫無し・チキン(半額になった形跡あり)\Nファミマ ケーキ在庫無し・チキン定価\Nまいばすけっと 定価(ほぼ売り切れ)
+Dialogue: 0,0:11:03.06,0:11:06.26,Default,1-s292,0,0,0,,{\an8\pos(960,967.4)\fs43\fscx100.00\bord3\shad1}近くのコンビニはほとんどが\Nケーキの在庫なしということで
+Dialogue: 0,0:11:06.26,0:11:08.76,Default,1-s293,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}ここで活動を終了したいと思います
+Dialogue: 0,0:11:08.76,0:11:10.20,Default,1-s294,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}お疲れ様でした
+Dialogue: 0,0:11:10.20,0:11:11.43,Default,1-s295,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}それでは公園にて
+Dialogue: 0,0:11:11.43,0:11:13.30,Default,1-s295b,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}戦利品のお披露目です
+Dialogue: 0,0:11:13.30,0:11:15.47,Default,1-s296,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}本日はチキンが半額でも購入せず
+Dialogue: 0,0:11:15.47,0:11:17.64,Default,1-s296b,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}半額ケーキのみを購入しております
+Dialogue: 0,0:11:17.64,0:11:18.77,Default,1-s297,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}まだあるので
+Dialogue: 0,0:11:18.77,0:11:20.48,Default,1-s298,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}まずはケーキその①
+Dialogue: 0,0:11:20.48,0:11:22.48,Default,1-s299,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}チョコボンブ3.5号！
+Dialogue: 0,0:11:22.48,0:11:26.18,Default,1-s301,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}ローソンで2700円が半額1350円
+Dialogue: 0,0:11:26.18,0:11:28.32,Default,1-s303,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}なんと11:00に買えちゃっている
+Dialogue: 0,0:11:28.32,0:11:29.89,Default,1-s304,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}滑り止め合格した気持ちで
+Dialogue: 0,0:11:29.89,0:11:32.42,Default,1-s304b,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}午後の心持ちが違いましたね
+Dialogue: 0,0:11:32.42,0:11:33.86,Default,1-s305,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}続いてケーキその②
+Dialogue: 0,0:11:33.86,0:11:35.36,Default,1-s306,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}ブッシュドノエル
+Dialogue: 0,0:11:35.36,0:11:38.83,Default,1-s307,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}ローソンで832円が半額の416円
+Dialogue: 0,0:11:38.83,0:11:40.73,Default,1-s309,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}こちらも12:00に発見
+Dialogue: 0,0:11:40.73,0:11:43.00,Default,1-s309b,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}むしろこの先買え過ぎてまずいのではないかと
+Dialogue: 0,0:11:43.00,0:11:45.50,Default,1-s310,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}幸先が逆不安になってきましたね
+Dialogue: 0,0:11:45.50,0:11:47.84,Default,1-s311,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}続いてケーキその③
+Dialogue: 0,0:11:47.84,0:11:50.01,Default,1-s312,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}ガトーフレーズ4号！
+Dialogue: 0,0:11:50.01,0:11:54.11,Default,1-s313,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}セブンイレブンで3780円が1890円
+Dialogue: 0,0:11:54.11,0:11:56.18,Default,1-s314,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}16:00に購入していますね
+Dialogue: 0,0:11:56.18,0:11:57.61,Default,1-s315,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}これこれこれ～
+Dialogue: 0,0:11:57.61,0:11:58.45,Default,1-s316,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}でっかい立派な
+Dialogue: 0,0:11:58.45,0:12:00.58,Default,1-s317,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}ザ・クリスマスケーキの形
+Dialogue: 0,0:12:00.58,0:12:02.42,Default,1-s318,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}続いてケーキその④
+Dialogue: 0,0:12:02.42,0:12:04.59,Default,1-s319,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}二個入りいちごのショートケーキ
+Dialogue: 0,0:12:04.59,0:12:08.22,Default,1-s320,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}ファミリーマートで978円が489円
+Dialogue: 0,0:12:08.22,0:12:10.73,Default,1-s322,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}23時ギリギリに購入しました
+Dialogue: 0,0:12:10.73,0:12:14.26,Default,1-s323,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}ここでコンビニ四天王のケーキが全て揃いましたね
+Dialogue: 0,0:12:14.26,0:12:14.86,Default,1-s324,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}そう
+Dialogue: 0,0:12:14.86,0:12:17.07,Default,1-s325,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}今回購入できた半額ケーキ全て
+Dialogue: 0,0:12:17.07,0:12:19.20,Default,1-s325b,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}コンビニエンスストア産
+Dialogue: 0,0:12:19.50,0:12:22.27,Default,1-s326,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}そして半額部として元も子もないことを言うと
+Dialogue: 0,0:12:19.50,0:12:19.93,Default,echo-618184,0,0,0,,{\an8\pos(960,114.9)\fs43\fscx100.00\bord3\shad1}17:00 セブンイレブン 定価
+Dialogue: 0,0:12:19.93,0:12:21.00,Default,echo-619318,0,0,0,,{\an8\pos(960,114.9)\fs43\fscx100.00\bord3\shad1}17:00\Nアンテノール/アラカンパーニュ/FLO/\NTAKANO/パステル/風月堂/ジュテーム/柿山\N定価
+Dialogue: 0,0:12:21.00,0:12:22.27,Default,echo-620386,0,0,0,,{\an8\pos(960,114.9)\fs43\fscx100.00\bord3\shad1}17:00 FUJIYA 限定商品20%引き
+Dialogue: 0,0:12:22.27,0:12:24.91,Default,1-s327,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}コンビニの半額ってスーパーの定価の高さなので
+Dialogue: 0,0:12:22.27,0:12:23.27,Default,echo-621654,0,0,0,,{\an8\pos(960,114.9)\fs43\fscx100.00\bord3\shad1}18:00 富澤商店 定価
+Dialogue: 0,0:12:23.27,0:12:24.27,Default,echo-622655,0,0,0,,{\an8\pos(960,114.9)\fs43\fscx100.00\bord3\shad1}18:00 成城石井 5~10%引き
+Dialogue: 0,0:12:24.27,0:12:25.17,Default,echo-623689,0,0,0,,{\an8\pos(960,114.9)\fs43\fscx100.00\bord3\shad1}18:00 ローソン 定価
+Dialogue: 0,0:12:24.91,0:12:26.31,Default,1-s329,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}コンビニの半額を狙うなら
+Dialogue: 0,0:12:25.17,0:12:25.97,Default,echo-624590,0,0,0,,{\an8\pos(960,114.9)\fs43\fscx100.00\bord3\shad1}18:00 セブンイレブン\N定価・ただしローストチキンレッグか\Nななチキをセットで買うとケーキが半額になる
+Dialogue: 0,0:12:25.97,0:12:26.97,Default,echo-625391,0,0,0,,{\an8\pos(960,114.9)\fs43\fscx100.00\bord3\shad1}18:00 ローソン 定価
+Dialogue: 0,0:12:26.31,0:12:30.24,Default,1-s330,0,0,0,,{\an8\pos(960,184.8)\fs43\fscx100.00\bord3\shad1}素直に好きなタイミングで\Nスーパーの定価を買った方が良さそう
+Dialogue: 0,0:12:26.97,0:12:27.74,Default,echo-626392,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}18:00 ファミリーマート 定価
+Dialogue: 0,0:12:29.41,0:12:30.24,Default,echo-628828,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}18:00 ドンレミーアウトレット 一部20%引き
+Dialogue: 0,0:12:30.24,0:12:31.51,Default,1-s331,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}コンビニの半額を狙うなら
+Dialogue: 0,0:12:31.51,0:12:35.55,Default,1-s332,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}素直に好きなタイミングで\Nスーパーの定価を買った方が良さそう
+Dialogue: 0,0:12:35.55,0:12:35.72,Default,flash-map,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}ップを見ながら巡っていて5,6箇所くら
+Dialogue: 0,0:12:35.72,0:12:35.75,Default,flash-price,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}ってスーパーの定
+Dialogue: 0,0:12:35.75,0:12:37.15,Default,1-s334,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}コンビニの半額を狙うなら
+Dialogue: 0,0:12:37.15,0:12:38.85,Default,1-s335,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}スーパーの定価を買った方が
+Dialogue: 0,0:12:39.12,0:12:41.06,Default,1-s337,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}いやー買えてよかったですね
+Dialogue: 0,0:12:41.06,0:12:42.12,Default,1-s338,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}半額のケーキ
+Dialogue: 0,0:12:42.12,0:12:43.16,Default,1-s338b,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}こんなにたくさん…
+Dialogue: 0,0:12:43.16,0:12:43.89,Default,1-s338c,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}四つも
+Dialogue: 0,0:12:43.89,0:12:45.69,Default,1-s339,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}いや～よかったですね～
+Dialogue: 0,0:12:45.69,0:12:46.23,Default,1-s340,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}半額の
+Dialogue: 0,0:12:46.23,0:12:48.43,Default,1-s340b,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}さすがに昨日の丸鶏が消化されて
+Dialogue: 0,0:12:48.43,0:12:49.90,Default,1-s340c,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}お腹がぺこぺこ
+Dialogue: 0,0:12:49.90,0:12:52.13,Default,1-s341,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}ゲット順にいただいていきましょう
+Dialogue: 0,0:12:52.13,0:12:53.50,Default,1-s342,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}まずはチョコボンブ(1350)
+Dialogue: 0,0:12:53.50,0:12:54.77,Default,1-s342b,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}いただきます
+Dialogue: 0,0:12:56.24,0:12:57.14,Default,1-s343,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}甘い
+Dialogue: 0,0:12:57.14,0:13:00.24,Default,1-s344,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}思ったより濃厚でねっとり系の高級感あるクリーム
+Dialogue: 0,0:13:00.24,0:13:02.24,Default,1-s345,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}甘さが疲れに沁みます
+Dialogue: 0,0:13:02.24,0:13:04.11,Default,1-s346,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}3号やら4号やら5号やら
+Dialogue: 0,0:13:04.11,0:13:06.08,Default,1-s346b,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}大きさが分からなかったので賭けでしたが
+Dialogue: 0,0:13:06.08,0:13:08.45,Default,1-s347,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}これには食い切り勝利を確信
+Dialogue: 0,0:13:08.45,0:13:09.15,Default,1-s348,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}ペロリ
+Dialogue: 0,0:13:09.15,0:13:10.65,Default,1-s348b,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}ご馳走様でした
+Dialogue: 0,0:13:10.65,0:13:12.42,Default,1-s349,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}お次はブッシュドノエル(416)
+Dialogue: 0,0:13:12.42,0:13:13.82,Default,1-s350,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}いただきます
+Dialogue: 0,0:13:15.89,0:13:16.76,Default,1-s351,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}飲料
+Dialogue: 0,0:13:16.76,0:13:18.96,Default,1-s352,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}さっきと違ってゆるいタイプのクリームなので
+Dialogue: 0,0:13:18.96,0:13:21.00,Default,1-s353,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}ゴクゴクと言う感じですね
+Dialogue: 0,0:13:21.00,0:13:23.03,Default,1-s354,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}次はもっと大事に食べたいです…
+Dialogue: 0,0:13:23.03,0:13:24.47,Default,1-s354b,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}ご馳走様でした
+Dialogue: 0,0:13:24.47,0:13:26.97,Default,1-s355,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}さあお次はガトーフレーズ4号
+Dialogue: 0,0:13:26.97,0:13:29.94,Default,1-s356,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}美しさを保つ透明なヴェールを\N剥がしていきます
+Dialogue: 0,0:13:29.94,0:13:31.51,Default,1-s357,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}ふわふわですね
+Dialogue: 0,0:13:31.51,0:13:34.38,Default,1-s358,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}それではいただきます
+Dialogue: 0,0:13:34.76,0:13:35.56,Default,1-s359,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}うーん
+Dialogue: 0,0:13:35.61,0:13:37.31,Default,1-s361,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}生クリーム
+Dialogue: 0,0:13:37.31,0:13:38.48,Default,1-s362,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}クリームがホイップじゃなくて
+Dialogue: 0,0:13:38.48,0:13:39.88,Default,1-s362b,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}生クリームです
+Dialogue: 0,0:13:38.48,0:13:39.88,Default,obvious,0,0,0,,{\an8\pos(960,114.9)\fs43\fscx100.00\bord3\shad1}それはそう
+Dialogue: 0,0:13:39.88,0:13:42.65,Default,1-s363,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}チープじゃないミルキーさが嬉しいですね
+Dialogue: 0,0:13:42.65,0:13:44.62,Default,1-s364,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}嬉しいんですが
+Dialogue: 0,0:13:44.62,0:13:46.86,Default,1-s365,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}ちょっと手が止まってるか？
+Dialogue: 0,0:13:46.86,0:13:48.66,Default,1-s365b,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}ということでジャジャーン
+Dialogue: 0,0:13:48.66,0:13:51.83,Default,1-s366,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}牛乳(半額)
+Dialogue: 0,0:13:50.24,0:13:51.38,Default,milk-thanks,0,0,0,,{\an8\pos(960,114.9)\fs43\fscx100.00\bord3\shad1}ありがたいですね
+Dialogue: 0,0:13:51.83,0:13:54.06,Default,1-s367,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}牛乳のお力をそこそこに借りつつ
+Dialogue: 0,0:13:54.06,0:13:55.70,Default,1-s368,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}無事完食いたしました
+Dialogue: 0,0:13:55.70,0:13:57.00,Default,1-s369,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}1時間かけて
+Dialogue: 0,0:13:57.00,0:13:58.47,Default,1-s369b,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}ご馳走様でした
+Dialogue: 0,0:13:58.47,0:13:59.77,Default,1-s370,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}いやーチョコレートボンブも
+Dialogue: 0,0:13:59.77,0:14:01.00,Default,1-s370b,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}ブッシュドノエルも
+Dialogue: 0,0:14:01.00,0:14:02.17,Default,1-s371,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}ガトーフレーズも
+Dialogue: 0,0:14:02.17,0:14:03.77,Default,1-s371b,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}さらに牛乳まで
+Dialogue: 0,0:14:03.77,0:14:05.51,Default,1-s371c,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}全部半額でカロリーも半分♪
+Dialogue: 0,0:14:05.51,0:14:12.81,Default,1-s372,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}美味しかったですね
+Dialogue: 0,0:14:26.79,0:14:27.83,Default,1-s373,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}ということで
+Dialogue: 0,0:14:27.83,0:14:28.56,Default,1-s373b,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}結果！
+Dialogue: 0,0:14:28.56,0:14:30.40,Default,1-s373c,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}半額のチキンも半額のケーキも
+Dialogue: 0,0:14:30.40,0:14:31.40,Default,1-s373d,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}買える！
+Dialogue: 0,0:14:31.40,0:14:33.94,Default,1-s374,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}収穫量はチキン2・ケーキ4
+Dialogue: 0,0:14:33.94,0:14:34.77,Default,1-s374b,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}かかったお値段
+Dialogue: 0,0:14:34.77,0:14:36.54,Default,1-s375,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}ローストチキン812円
+Dialogue: 0,0:14:36.54,0:14:38.84,Default,1-s376,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}丸焼き1390円
+Dialogue: 0,0:14:38.84,0:14:41.38,Default,1-s377,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}チョコボンブ3.5号1350円
+Dialogue: 0,0:14:41.38,0:14:43.91,Default,1-s378,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}ガトーフレーズ4号1750円
+Dialogue: 0,0:14:43.91,0:14:45.58,Default,1-s378b,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}ブッシュドノエル416円
+Dialogue: 0,0:14:45.58,0:14:47.78,Default,1-s379,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}ショートケーキ489円
+Dialogue: 0,0:14:47.78,0:14:50.18,Default,1-s380,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}合計6,207円
+Dialogue: 0,0:14:50.18,0:14:53.15,Default,1-s382,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}＋宿泊＋交通費＋雑費もろもろ合わせて
+Dialogue: 0,0:14:53.15,0:14:54.46,Default,1-s383,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}約一万円
+Dialogue: 0,0:14:54.46,0:14:55.86,Default,1-s384,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}今回周った店舗
+Dialogue: 0,0:14:55.86,0:14:57.86,Default,1-s385,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}多分153店舗
+Dialogue: 0,0:14:57.86,0:14:59.43,Default,1-s385b,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}見かけたサンタの数
+Dialogue: 0,0:14:59.43,0:15:00.83,Default,1-s386,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}49人
+Dialogue: 0,0:15:00.83,0:15:03.56,Default,1-s387,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}歩数は2.7万歩と5.2万歩
+Dialogue: 0,0:15:03.56,0:15:05.67,Default,1-s388,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}いや～さすがに疲れましたね
+Dialogue: 0,0:15:05.67,0:15:07.17,Default,1-s389,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}足よりも荷物が重くて
+Dialogue: 0,0:15:07.17,0:15:09.94,Default,1-s390,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}相対的に首が伸びた
+Dialogue: 0,0:15:07.40,0:15:09.86,Default,shoulder,0,0,0,,{\an8\pos(960,114.9)\fs43\fscx100.00\bord3\shad1}肩が10センチくらいへこんじゃった気がします
+Dialogue: 0,0:15:09.94,0:15:12.27,Default,1-s391,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}ほとんどずっと歩き続けていたわけですが
+Dialogue: 0,0:15:12.27,0:15:17.18,Default,1-s392,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}車とかいう座っているだけで\N目的地に着くことのできる文明の素晴らしさ
+Dialogue: 0,0:15:17.18,0:15:18.65,Default,1-s394,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}身に沁みましたね
+Dialogue: 0,0:15:18.65,0:15:20.78,Default,1-s395,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}ちなみに26日にもケーキ屋さんで
+Dialogue: 0,0:15:20.78,0:15:23.58,Default,1-s396,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}クリスマス商品が2,3割引で売っていましたよ
+Dialogue: 0,0:15:23.58,0:15:26.85,Default,1-s397,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}クリスマスケーキ半額部は\N楽しいので存続してほしいですが
+Dialogue: 0,0:15:26.85,0:15:28.72,Default,1-s398,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}このまま食品ロスがどんどんなくなって
+Dialogue: 0,0:15:28.72,0:15:31.76,Default,1-s399,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}部活が消滅せざるを得ない状況になったとしたら
+Dialogue: 0,0:15:31.76,0:15:34.96,Default,1-s400,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}それはそれで清々しく\N成部仏できるのかもしれません
+Dialogue: 0,0:15:34.96,0:15:38.20,Default,1-s401,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}むしろメリークリスマスに\Nメリーバッドエンドの味がして
+Dialogue: 0,0:15:38.20,0:15:39.60,Default,1-s402,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}かなりお得
+Dialogue: 0,0:15:39.60,0:15:41.94,Default,1-s403,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}廃部になる前にみなさんも一度入部して
+Dialogue: 0,0:15:41.94,0:15:43.40,Default,1-s403b,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}当事者になってみては
+Dialogue: 0,0:15:43.40,0:15:44.71,Default,1-s404,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}いかがでしょうか
+Dialogue: 0,0:15:44.71,0:15:47.61,Default,1-s405,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}ちなみに今年の25日は雨だったわけですが
+Dialogue: 0,0:15:47.61,0:15:50.88,Default,1-s406,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}そんな雨が雪へと変わった\Nタイミングは26日だったので
+Dialogue: 0,0:15:47.61,0:15:57.29,Default,song-reference,0,0,0,,{\an8\pos(960,170.8)\fs43\fscx100.00\bord3\shad1}※山下達郎
+Dialogue: 0,0:15:50.88,0:15:53.75,Default,1-s407,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}24日の夜更け過ぎが26日となり
+Dialogue: 0,0:15:53.75,0:15:56.28,Default,1-s408,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}若干の時差が生じている模様
+Dialogue: 0,0:15:56.28,0:15:57.29,Default,1-s409,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}皆様各自！
+Dialogue: 0,0:15:57.29,0:16:00.26,Default,1-s410,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}年越しまでに調整しておくようにしましょう
+Dialogue: 0,0:16:00.26,0:16:02.12,Default,1-s411,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}ソリデワァ
