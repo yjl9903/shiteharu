@@ -1,0 +1,271 @@
+version = 1
+status = "done"
+input_index = 0
+audio = "chunks\\chunk-000.m4a"
+start = 1094
+end = 1106
+provider = "openai"
+model = "whisper-1"
+segmenter = "integrated"
+started_at = "2026-12-30T16:48:02.994Z"
+completed_at = "2026-12-30T16:48:03.802Z"
+
+[response]
+language = "ja"
+duration = 12.0106875
+text = "また、ナスニンは水溶性で、化水分解によりデルフィニシンとなり、鉄やニッケルイオンが存在すると安定した円を作るという特徴。"
+
+[[response.words]]
+word = "また、"
+start = 0.02
+end = 0.7
+
+[[response.words]]
+word = "ナ"
+start = 1.18
+end = 1.24
+
+[[response.words]]
+word = "ス"
+start = 1.24
+end = 1.42
+
+[[response.words]]
+word = "ニ"
+start = 1.42
+end = 1.56
+
+[[response.words]]
+word = "ン"
+start = 1.56
+end = 1.64
+
+[[response.words]]
+word = "は"
+start = 1.64
+end = 1.78
+
+[[response.words]]
+word = "水"
+start = 1.78
+end = 2.06
+
+[[response.words]]
+word = "溶"
+start = 2.06
+end = 2.3
+
+[[response.words]]
+word = "性"
+start = 2.3
+end = 2.54
+
+[[response.words]]
+word = "で、"
+start = 2.54
+end = 2.96
+
+[[response.words]]
+word = "化"
+start = 3.46
+end = 3.62
+
+[[response.words]]
+word = "水"
+start = 3.62
+end = 3.84
+
+[[response.words]]
+word = "分"
+start = 3.84
+end = 4.04
+
+[[response.words]]
+word = "解"
+start = 4.04
+end = 4.28
+
+[[response.words]]
+word = "に"
+start = 4.28
+end = 4.46
+
+[[response.words]]
+word = "よ"
+start = 4.46
+end = 4.62
+
+[[response.words]]
+word = "り"
+start = 4.62
+end = 4.84
+
+[[response.words]]
+word = "デ"
+start = 4.84
+end = 5.12
+
+[[response.words]]
+word = "ル"
+start = 5.12
+end = 5.24
+
+[[response.words]]
+word = "フ"
+start = 5.24
+end = 5.38
+
+[[response.words]]
+word = "ィ"
+start = 5.38
+end = 5.44
+
+[[response.words]]
+word = "ニ"
+start = 5.44
+end = 5.56
+
+[[response.words]]
+word = "シ"
+start = 5.56
+end = 5.74
+
+[[response.words]]
+word = "ン"
+start = 5.74
+end = 5.84
+
+[[response.words]]
+word = "と"
+start = 5.84
+end = 5.98
+
+[[response.words]]
+word = "な"
+start = 5.98
+end = 6.16
+
+[[response.words]]
+word = "り、"
+start = 6.16
+end = 6.36
+
+[[response.words]]
+word = "鉄"
+start = 6.88
+end = 7.06
+
+[[response.words]]
+word = "や"
+start = 7.06
+end = 7.38
+
+[[response.words]]
+word = "ニ"
+start = 7.38
+end = 7.58
+
+[[response.words]]
+word = "ッ"
+start = 7.58
+end = 7.7
+
+[[response.words]]
+word = "ケ"
+start = 7.7
+end = 7.82
+
+[[response.words]]
+word = "ル"
+start = 7.82
+end = 7.96
+
+[[response.words]]
+word = "イ"
+start = 7.96
+end = 8.1
+
+[[response.words]]
+word = "オ"
+start = 8.1
+end = 8.22
+
+[[response.words]]
+word = "ン"
+start = 8.22
+end = 8.32
+
+[[response.words]]
+word = "が"
+start = 8.32
+end = 8.42
+
+[[response.words]]
+word = "存"
+start = 8.42
+end = 8.66
+
+[[response.words]]
+word = "在"
+start = 8.66
+end = 8.9
+
+[[response.words]]
+word = "する"
+start = 8.9
+end = 9.16
+
+[[response.words]]
+word = "と"
+start = 9.16
+end = 9.46
+
+[[response.words]]
+word = "安"
+start = 9.46
+end = 9.94
+
+[[response.words]]
+word = "定"
+start = 9.94
+end = 10.24
+
+[[response.words]]
+word = "した"
+start = 10.24
+end = 10.5
+
+[[response.words]]
+word = "円"
+start = 10.5
+end = 10.7
+
+[[response.words]]
+word = "を"
+start = 10.7
+end = 10.96
+
+[[response.words]]
+word = "作"
+start = 10.96
+end = 11.2
+
+[[response.words]]
+word = "る"
+start = 11.2
+end = 11.38
+
+[[response.words]]
+word = "という"
+start = 11.38
+end = 11.68
+
+[[response.words]]
+word = "特"
+start = 11.68
+end = 11.9
+
+[[response.words]]
+word = "徴。"
+start = 11.9
+end = 11.98

@@ -1,0 +1,131 @@
+rajio_version = "0.2.1"
+session_id = "20261230T163642-b857b4ba"
+created_at = "2026-12-30T16:36:42.870Z"
+updated_at = "2026-12-31T17:16:43.684Z"
+current_stage = "done"
+
+[input]
+description = "description.md"
+media = "../../downloads/media/251.webm"
+media_sha256 = "59097bd588c3ebf38762aa6fdccafdd6ed533aad73df4d5839997230250b1069"
+
+[stages.audio]
+status = "done"
+started_at = "2026-12-30T16:36:42.878Z"
+metadata = "audio/metadata.json"
+audio = "audio/extracted.m4a"
+audio_size = 38947036
+audio_sha256 = "e63f507768e7aee717380f8f9126e8bd54230972b209abfc57fbb037d2fe9d56"
+duration = 4430.061
+media_sha256 = "59097bd588c3ebf38762aa6fdccafdd6ed533aad73df4d5839997230250b1069"
+strategy = "silence_or_time"
+chunks_dir = "audio/chunks"
+chunk_count = 8
+completed_at = "2026-12-30T16:37:52.369Z"
+
+[stages.audio.chunking]
+strategy = "silence_or_time"
+requested_target_seconds = 600
+effective_target_seconds = 600
+boundary_search_seconds = 90
+silence_noise_db = -35
+silence_duration_seconds = 0.4
+max_seconds = 1350
+max_bytes = 25165824
+
+[[stages.audio.chunks]]
+audio = "audio/chunks/chunk-000.m4a"
+start = 0
+end = 630.8632815000001
+size = 5537926
+sha256 = "5fcc262403a16915c3c0b937c5e6952049bd2929bd524933f46839f181082789"
+
+[[stages.audio.chunks]]
+audio = "audio/chunks/chunk-001.m4a"
+start = 630.8632815000001
+end = 1255.428083
+size = 5504495
+sha256 = "65d5979590e74097c1490a5bb4314bc11651915666bf140315f78ccafc901e84"
+
+[[stages.audio.chunks]]
+audio = "audio/chunks/chunk-002.m4a"
+start = 1255.428083
+end = 1822.187042
+size = 4990803
+sha256 = "40c05c3e4dfb6149225f89f1d12f636f5ec85fd78f5f9f9c6c6a0c60b6caffc3"
+
+[[stages.audio.chunks]]
+audio = "audio/chunks/chunk-003.m4a"
+start = 1822.187042
+end = 2424.8256455
+size = 5311843
+sha256 = "f0e5df8043a5e62696ac76945acaaec8adfe108a87ecb1648af48fa321101ac6"
+
+[[stages.audio.chunks]]
+audio = "audio/chunks/chunk-004.m4a"
+start = 2424.8256455
+end = 3018.9047915
+size = 5235621
+sha256 = "886a83af26b673acb6b157bf709dc6a8ea4724f24cecfe575f416c4c29daf943"
+
+[[stages.audio.chunks]]
+audio = "audio/chunks/chunk-005.m4a"
+start = 3018.9047915
+end = 3645.217802
+size = 5503109
+sha256 = "42193025e3cfb469699b4a11577de6e41d0eb9267dedcee19dadb77e9c3b7005"
+
+[[stages.audio.chunks]]
+audio = "audio/chunks/chunk-006.m4a"
+start = 3645.217802
+end = 4269.5605
+size = 5475601
+sha256 = "8bbef38a63bb00314df137b7b46f4adf4fd34a3106299097177aae17cf45361f"
+
+[[stages.audio.chunks]]
+audio = "audio/chunks/chunk-007.m4a"
+start = 4269.5605
+end = 4430.037333
+size = 1400289
+sha256 = "81b8be332f336f4f56ae6c5376481080eac0b6ffcc90d9166d756e3da48dfa4e"
+
+[stages.transcript_raw]
+status = "done"
+started_at = "2026-12-30T16:37:57.564Z"
+input_audio = "audio/extracted.m4a"
+checkpoints_dir = "transcript/raw/checkpoints"
+input_count = 8
+segments = "transcript/raw/segments.toml"
+segments_sha256 = "758bdc4f608ad7f233581f710cf9d7bc4afef6a2724cdb43888e4f32c4253903"
+completed_at = "2026-12-30T16:40:27.919Z"
+
+[stages.transcript_work]
+status = "committed"
+source_segments = "transcript/raw/segments.toml"
+segments = "transcript/work/segments.toml"
+started_at = "2026-12-30T16:40:28.020Z"
+segments_sha256 = "390ef31410c30aad23a6fcc9f649462b7306b49388689ef0863ef1bef0f738a9"
+committed_at = "2026-12-30T17:06:14.081Z"
+completed_at = "2026-12-30T17:06:14.081Z"
+
+[stages.translation_work]
+status = "committed"
+source_segments = "transcript/work/segments.toml"
+segments = "translation/work/segments.toml"
+started_at = "2026-12-30T17:06:14.093Z"
+segments_sha256 = "aee9a1e55aef8ab0b5b39d7e3214173f2eafec79fdb2888a26b371419cc5cf38"
+committed_at = "2026-12-31T17:16:43.659Z"
+completed_at = "2026-12-31T17:16:43.659Z"
+
+[stages.export]
+status = "done"
+started_at = "2026-12-31T17:16:43.661Z"
+ja_srt = "output/初夢で絶対に茄子を見るための茄子情報朗読【睡眠導入】.ja.srt"
+zh_srt = "output/初夢で絶対に茄子を見るための茄子情報朗読【睡眠導入】.zh.srt"
+bilingual_ass = "output/初夢で絶対に茄子を見るための茄子情報朗読【睡眠導入】.ja-zh.ass"
+completed_at = "2026-12-31T17:16:43.684Z"
+
+[transcription]
+provider = "openai"
+model = "whisper-1"
+segmenter = "integrated"

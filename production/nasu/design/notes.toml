@@ -1,0 +1,116 @@
+[[events]]
+id = "leaf"
+supplemental = true
+start = 62.36
+end = 64.2
+text_ja = "原文：葉縁"
+text_zh = "原文写的是「叶缘」"
+source_style = "朗读与底稿有别，置于口播上方"
+font_role = "round_bold"
+fontsize = 49
+y = 868
+outline = 3
+
+[[events]]
+id = "light"
+supplemental = true
+start = 181.91
+end = 185.53
+text_ja = "原文：赤外線"
+text_zh = "原文写的是「红外线」"
+source_style = "朗读与底稿有别，置于口播上方"
+font_role = "round_bold"
+fontsize = 49
+y = 868
+outline = 3
+
+[[events]]
+id = "season"
+supplemental = true
+start = 1135.46
+end = 1138.84
+text_ja = "原文：初秋"
+text_zh = "原文写的是「初秋」"
+source_style = "朗读与底稿有别，置于口播上方"
+font_role = "round_bold"
+fontsize = 49
+y = 868
+outline = 3
+
+[[events]]
+id = "folk"
+supplemental = true
+start = 1544.14
+end = 1549.35
+text_ja = "原文：1回量　民間療法の紹介"
+text_zh = "原文写的是「每次」　此处仅为民间说法"
+source_style = "朗读与底稿有别，置于口播上方"
+font_role = "round_bold"
+fontsize = 49
+y = 868
+outline = 3
+
+[[events]]
+id = "poem"
+supplemental = true
+start = 1775.02
+end = 1780.15
+text_ja = "原文：前述"
+text_zh = "原文写的是「上文提到的歌」"
+source_style = "朗读与底稿有别，置于口播上方"
+font_role = "round_bold"
+fontsize = 49
+y = 868
+outline = 3
+
+[[events]]
+id = "usage"
+supplemental = true
+start = 1895.16
+end = 1897.93
+text_ja = "原文：利用文化"
+text_zh = "原文写的是「利用茄子的文化」"
+source_style = "朗读与底稿有别，置于口播上方"
+font_role = "round_bold"
+fontsize = 49
+y = 868
+outline = 3
+
+[[events]]
+id = "oldest"
+supplemental = true
+start = 1949.31
+end = 1951.41
+text_ja = "原文：最古"
+text_zh = "原文写的是「最早」"
+source_style = "朗读与底稿有别，置于口播上方"
+font_role = "round_bold"
+fontsize = 49
+y = 868
+outline = 3
+
+[[events]]
+id = "seeds"
+supplemental = true
+start = 2203.29
+end = 2205.5
+text_ja = "原文：種子が少ない"
+text_zh = "原文写的是「籽少」"
+source_style = "朗读与底稿有别，置于口播上方"
+font_role = "round_bold"
+fontsize = 49
+y = 868
+outline = 3
+
+[[events]]
+id = "heat"
+supplemental = true
+start = 2361.32
+end = 2363.51
+text_ja = "原文：加熱調理"
+text_zh = "原文写的是「加热烹调」"
+source_style = "朗读与底稿有别，置于口播上方"
+font_role = "round_bold"
+fontsize = 49
+y = 868
+outline = 3

@@ -1,0 +1,1296 @@
+[Script Info]
+Title: 初夢で絶対に茄子を見るための茄子情報朗読【睡眠導入】
+ScriptType: v4.00+
+PlayResX: 1920
+PlayResY: 1080
+WrapStyle: 2
+ScaledBorderAndShadow: yes
+YCbCr Matrix: TV.709
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Source Han Sans,58,&H00FFFFFF,&H00FFFFFF,&H00000000,&H90000000,0,0,0,0,100,100,0,0,1,3.5,1,2,60,60,265,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.00,0:00:08.61,Default,intro,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}本動画は夢で茄子を見たい人のための、\N聴覚占拠茄子情報朗読睡眠導入音声です。
+Dialogue: 0,0:00:04.85,0:00:09.51,Default,1-s1,0,0,0,,{\an8\pos(960,170.8)\fs43\fscx100.00\bord3\shad1}ナス 茄子 茄 ナスビ
+Dialogue: 0,0:00:10.19,0:00:12.85,Default,1-s5,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}学名 Solanum melongena は
+Dialogue: 0,0:00:13.08,0:00:15.33,Default,1-s6,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}ナス科ナス属の植物
+Dialogue: 0,0:00:15.95,0:00:18.03,Default,1-s7,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}またその果実のこと
+Dialogue: 0,0:00:18.91,0:00:20.91,Default,1-s8,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}別名ナスビとも呼ばれる
+Dialogue: 0,0:00:21.67,0:00:23.31,Default,1-s9,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}インド東部原産
+Dialogue: 0,0:00:24.25,0:00:25.86,Default,1-s10,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}クセのない味わいと
+Dialogue: 0,0:00:26.02,0:00:29.21,Default,1-s10b,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}火を通した時の滑らかな食感が特徴で
+Dialogue: 0,0:00:29.81,0:00:32.21,Default,1-s11,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}品種によって様々な調理法があり
+Dialogue: 0,0:00:32.59,0:00:34.73,Default,1-s12,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}料理のジャンルを問わず使えるため
+Dialogue: 0,0:00:35.27,0:00:38.07,Default,1-s13,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}定番の野菜として欠かさないものとなっている
+Dialogue: 0,0:00:39.61,0:00:40.25,Default,1-s14,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}形態
+Dialogue: 0,0:00:40.89,0:00:42.77,Default,1-s15,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}茎は黒紫色で
+Dialogue: 0,0:00:43.15,0:00:45.99,Default,1-s16,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}高さ60〜100cmになる
+Dialogue: 0,0:00:47.03,0:00:49.89,Default,1-s17,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}中には茎にトゲが見られるものがある
+Dialogue: 0,0:00:51.05,0:00:54.15,Default,1-s18,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}トゲは茎葉や萼片に見られるが
+Dialogue: 0,0:00:54.39,0:00:57.07,Default,1-s19,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}とげなし性品種も育成されている
+Dialogue: 0,0:00:57.97,0:00:59.25,Default,1-s20,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}葉は互生し
+Dialogue: 0,0:00:59.85,0:01:03.55,Default,1-s21,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}葉身は卵形楕円状で 葉脈は波打ち
+Dialogue: 0,0:01:02.36,0:01:04.20,Default,leaf,0,0,0,,{\an8\pos(960,114.9)\fs43\fscx100.00\bord3\shad1}原文：葉縁
+Dialogue: 0,0:01:04.21,0:01:07.61,Default,1-s22,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}葉柄に近いところでは左右非対称になる
+Dialogue: 0,0:01:08.55,0:01:12.12,Default,1-s23,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}花は両性花で 紫色の花弁を中心に
+Dialogue: 0,0:01:12.28,0:01:14.91,Default,1-s23b,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}黄緑色の柱頭と子房があり
+Dialogue: 0,0:01:15.47,0:01:18.29,Default,1-s24,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}それを囲むように黄色の葯がつく
+Dialogue: 0,0:01:19.63,0:01:22.10,Default,1-s25,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}日長の影響を受けることなく
+Dialogue: 0,0:01:22.26,0:01:24.31,Default,1-s25b,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}開花する中性植物である
+Dialogue: 0,0:01:25.79,0:01:27.59,Default,1-s26,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}花期は夏から秋で
+Dialogue: 0,0:01:27.81,0:01:31.27,Default,1-s26b,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}葉腋と次の葉柄の途中に花柄を出して
+Dialogue: 0,0:01:31.56,0:01:34.85,Default,1-s27,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}紫色の花を下向きに1個咲かせる
+Dialogue: 0,0:01:36.01,0:01:37.60,Default,1-s28,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}稀にトマトのように
+Dialogue: 0,0:01:37.76,0:01:40.60,Default,1-s28b,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}一つの花柄に複数の花をつけるが
+Dialogue: 0,0:01:40.79,0:01:44.77,Default,1-s29,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}その場合でも基部の1個以外は結実しない
+Dialogue: 0,0:01:45.63,0:01:49.13,Default,1-s30,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}果実は品種によって形も色も様々で
+Dialogue: 0,0:01:49.75,0:01:52.02,Default,1-s30b,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}色は普通紫色であるが
+Dialogue: 0,0:01:52.19,0:01:55.29,Default,1-s31,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}中には緑色 白色のものがある
+Dialogue: 0,0:01:56.37,0:01:58.37,Default,1-s32,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}果皮や花弁の紫色は
+Dialogue: 0,0:01:58.54,0:02:01.73,Default,1-s32b,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}アントシアニン色素のナスニンに由来する
+Dialogue: 0,0:02:02.71,0:02:04.88,Default,1-s33,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}種子は短卵型で無毛
+Dialogue: 0,0:02:05.57,0:02:12.26,Default,1-s34,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}大きさは3.5×3.0×1.0mm程度で
+Dialogue: 0,0:02:12.47,0:02:14.69,Default,1-s36,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}千粒重は4g程度
+Dialogue: 0,0:02:15.45,0:02:16.87,Default,1-s37,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}有胚乳種子
+Dialogue: 0,0:02:17.97,0:02:20.87,Default,1-s38,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}子葉は地上性で 種子の殻
+Dialogue: 0,0:02:21.51,0:02:24.29,Default,1-s39,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}外種皮を持ち上げて地上に出てくる
+Dialogue: 0,0:02:25.27,0:02:26.75,Default,1-s40,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}このタイプの子葉は
+Dialogue: 0,0:02:26.91,0:02:29.49,Default,1-s40b,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}胚乳の栄養を吸い取る吸器
+Dialogue: 0,0:02:29.73,0:02:32.84,Default,1-s41,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}および最初に光合成を行う器官という
+Dialogue: 0,0:02:33.00,0:02:34.59,Default,1-s41b,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}2つの役割がある
+Dialogue: 0,0:02:36.37,0:02:36.87,Default,1-s42,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}生態
+Dialogue: 0,0:02:37.89,0:02:40.47,Default,1-s43,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}ナスは寒さや乾燥には弱く
+Dialogue: 0,0:02:40.81,0:02:44.27,Default,1-s44,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}日当たりが良い場所と水を好む性質がある
+Dialogue: 0,0:02:45.33,0:02:49.13,Default,1-s45,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}着花位置は温度や日長の影響を受けるという
+Dialogue: 0,0:02:49.91,0:02:52.31,Default,1-s46,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}質の良い種子を得るためには
+Dialogue: 0,0:02:52.47,0:02:55.89,Default,1-s47,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}果実の登熟期間中は高温が望ましい
+Dialogue: 0,0:02:56.59,0:02:58.75,Default,1-s48,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}種子には休眠性がある
+Dialogue: 0,0:02:59.57,0:03:03.12,Default,1-s49,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}ナスの場合 高温環境や紫外線照射によって
+Dialogue: 0,0:03:01.91,0:03:05.53,Default,light,0,0,0,,{\an8\pos(960,114.9)\fs43\fscx100.00\bord3\shad1}原文：赤外線
+Dialogue: 0,0:03:03.28,0:03:05.53,Default,1-s50,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}深い休眠が誘導される
+Dialogue: 0,0:03:06.41,0:03:09.69,Default,1-s51,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}どのような条件で休眠が誘導されるのかは
+Dialogue: 0,0:03:10.00,0:03:11.75,Default,1-s52,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}種によって様々である
+Dialogue: 0,0:03:12.65,0:03:15.91,Default,1-s53,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}草本植物の種子の休眠についての
+Dialogue: 0,0:03:16.07,0:03:19.47,Default,1-s53b,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}総説論文に中村などがある
+Dialogue: 0,0:03:20.37,0:03:23.96,Default,1-s54,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}発芽には25度以上の高温が望ましく
+Dialogue: 0,0:03:24.27,0:03:27.33,Default,1-s54b,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}低温での発芽率は低く遅い
+Dialogue: 0,0:03:27.95,0:03:30.02,Default,1-s55,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}さらに恒温状態よりは
+Dialogue: 0,0:03:30.18,0:03:33.51,Default,1-s55b,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}夜はいくらか低くなる変温が望ましい
+Dialogue: 0,0:03:35.41,0:03:37.03,Default,1-s56,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}人間との関係
+Dialogue: 0,0:03:38.11,0:03:38.77,Default,1-s57,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}栽培
+Dialogue: 0,0:03:39.61,0:03:43.35,Default,1-s58,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}夏に収穫する野菜で日当たりの良い場所で
+Dialogue: 0,0:03:43.73,0:03:46.74,Default,1-s59,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}春の気温が十分暖かくなってきたら
+Dialogue: 0,0:03:47.00,0:03:48.57,Default,1-s59b,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}苗を植えて育てる
+Dialogue: 0,0:03:49.57,0:03:53.07,Default,1-s60,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}苗は一般の種から育てただけのものと
+Dialogue: 0,0:03:53.23,0:03:54.73,Default,1-s60b,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}接ぎ木苗があるが
+Dialogue: 0,0:03:55.29,0:03:58.63,Default,1-s61,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}耐病性に優れているのは接ぎ木苗の方である
+Dialogue: 0,0:03:59.69,0:04:01.77,Default,1-s62,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}栽培時期は晩春から秋まで
+Dialogue: 0,0:04:02.43,0:04:06.37,Default,1-s63,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}5〜10月で 夏の暑さによく耐える
+Dialogue: 0,0:04:07.35,0:04:10.48,Default,1-s64,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}果菜の中では高温を好む性質で
+Dialogue: 0,0:04:10.68,0:04:14.19,Default,1-s64b,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}栽培適温は昼温28〜30度
+Dialogue: 0,0:04:14.89,0:04:17.19,Default,1-s65,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}夜温15〜28度とされ
+Dialogue: 0,0:04:17.73,0:04:19.95,Default,1-s66,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}10度以下では成長が悪くなる
+Dialogue: 0,0:04:21.15,0:04:25.45,Default,1-s67,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}早いものは初夏 6月頃から収穫が始まり
+Dialogue: 0,0:04:25.87,0:04:29.59,Default,1-s69,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}夏に剪定して切り戻せば秋まで実がなる
+Dialogue: 0,0:04:30.65,0:04:32.34,Default,1-s70,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}良い実を収穫するには
+Dialogue: 0,0:04:32.55,0:04:34.41,Default,1-s70b,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}伸び始めのわき芽摘みと
+Dialogue: 0,0:04:34.78,0:04:38.47,Default,1-s71,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}夏場の水やりと追肥が重要になってくる
+Dialogue: 0,0:04:39.35,0:04:42.05,Default,1-s72,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}実の着色は光線に敏感であり
+Dialogue: 0,0:04:42.26,0:04:45.75,Default,1-s72b,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}光線不足は発色不良の原因となるので
+Dialogue: 0,0:04:46.02,0:04:47.81,Default,1-s73,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}混み入った葉を除いて
+Dialogue: 0,0:04:48.04,0:04:49.85,Default,1-s73b,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}光線に当てるようにする
+Dialogue: 0,0:04:50.89,0:04:53.08,Default,1-s74,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}大型サイズのプランター
+Dialogue: 0,0:04:53.31,0:04:56.19,Default,1-s75,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}コンテナを使っても栽培することができる
+Dialogue: 0,0:04:57.21,0:04:59.07,Default,1-s76,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}連作障害が出やすいので
+Dialogue: 0,0:04:59.39,0:05:01.43,Default,1-s76b,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}接ぎ木苗を使わない場合は
+Dialogue: 0,0:05:01.59,0:05:04.46,Default,1-s77,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}3〜5年はナス科の野菜を
+Dialogue: 0,0:05:04.62,0:05:06.61,Default,1-s77b,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}作っていない畑で育てる
+Dialogue: 0,0:05:07.59,0:05:09.74,Default,1-s78,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}根は深く張る方であるため
+Dialogue: 0,0:05:09.94,0:05:12.43,Default,1-s79,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}畑の元肥は深い位置に入れて
+Dialogue: 0,0:05:12.61,0:05:14.59,Default,1-s79b,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}根張りを良くすると良い
+Dialogue: 0,0:05:15.67,0:05:17.06,Default,1-s80,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}苗を作る場合は
+Dialogue: 0,0:05:17.27,0:05:21.12,Default,1-s80b,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}育苗箱などに種を4〜5cm間隔で蒔き
+Dialogue: 0,0:05:21.38,0:05:24.44,Default,1-s81,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}地温28〜30度になるように
+Dialogue: 0,0:05:24.60,0:05:26.21,Default,1-s81b,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}保温養生をすると
+Dialogue: 0,0:05:26.37,0:05:28.64,Default,1-s82,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}発芽するので間引きを行い
+Dialogue: 0,0:05:28.94,0:05:32.73,Default,1-s82b,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}葉が1枚になったら育苗ポットに鉢上げする
+Dialogue: 0,0:05:33.73,0:05:36.54,Default,1-s83,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}ただし ナスが育成期に入った頃
+Dialogue: 0,0:05:36.72,0:05:39.73,Default,1-s84,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}急にしおれて枯れてしまう青枯病
+Dialogue: 0,0:05:40.23,0:05:42.53,Default,1-s85,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}半枯病などの萎縮性障害が
+Dialogue: 0,0:05:42.69,0:05:44.03,Default,1-s85b,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}出ることが多いため
+Dialogue: 0,0:05:44.32,0:05:47.77,Default,1-s86,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}対策として台木専用種の「赤ナス」などの
+Dialogue: 0,0:05:47.93,0:05:50.07,Default,1-s86b,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}台木に接ぐのが一般的で
+Dialogue: 0,0:05:50.49,0:05:53.09,Default,1-s87,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}市場にも苗が広く出回っている
+Dialogue: 0,0:05:54.39,0:05:57.04,Default,1-s88,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}人工的な種子の発芽促進として
+Dialogue: 0,0:05:57.22,0:06:01.01,Default,1-s89,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}植物ホルモンのジベレリン処理が有効である
+Dialogue: 0,0:06:01.79,0:06:04.83,Default,1-s90,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}ポリエチレングリコール浸漬も効果がある
+Dialogue: 0,0:06:06.11,0:06:09.42,Default,1-s91,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}最低気温が15度を下回らなくなってから
+Dialogue: 0,0:06:09.73,0:06:13.09,Default,1-s92,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}地域の気候に適した品種の苗を植え付ける
+Dialogue: 0,0:06:13.97,0:06:15.44,Default,1-s93,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}乾燥を嫌うため
+Dialogue: 0,0:06:15.60,0:06:19.07,Default,1-s93b,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}藁やビニールなどでマルチングをすると良い
+Dialogue: 0,0:06:19.91,0:06:21.47,Default,1-s94,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}苗が伸びてきたら
+Dialogue: 0,0:06:21.73,0:06:25.29,Default,1-s94b,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}主枝とすぐ下の勢いがある枝を残して
+Dialogue: 0,0:06:25.75,0:06:28.75,Default,1-s95,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}二本仕立て あるいは三本仕立てで
+Dialogue: 0,0:06:28.91,0:06:30.71,Default,1-s95b,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}育てるのが基本である
+Dialogue: 0,0:06:31.71,0:06:34.24,Default,1-s96,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}1株に1本支柱を立てて
+Dialogue: 0,0:06:34.42,0:06:38.53,Default,1-s96b,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}主枝と支柱を紐で結んで支えてもよい
+Dialogue: 0,0:06:39.41,0:06:42.83,Default,1-s97,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}はじめの枝が伸びて枝が充実してくると
+Dialogue: 0,0:06:43.11,0:06:45.09,Default,1-s98,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}開花して実がつき始めるが
+Dialogue: 0,0:06:45.44,0:06:47.82,Default,1-s98b,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}栄養分を奪われないように
+Dialogue: 0,0:06:48.05,0:06:50.35,Default,1-s99,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}一番果は小さなうちに摘み取って
+Dialogue: 0,0:06:50.59,0:06:52.21,Default,1-s99b,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}株を充実させる
+Dialogue: 0,0:06:53.09,0:06:54.13,Default,1-s100,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}気温が上がると
+Dialogue: 0,0:06:54.29,0:06:56.93,Default,1-s100b,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}次々と実がなるようになるので
+Dialogue: 0,0:06:57.14,0:07:00.03,Default,1-s101,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}ヘタの上を切ってまめに収穫する
+Dialogue: 0,0:07:00.79,0:07:03.02,Default,1-s102,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}実を長く株につけておくと
+Dialogue: 0,0:07:03.54,0:07:05.19,Default,1-s102b,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}実が固くなってくる
+Dialogue: 0,0:07:05.71,0:07:09.26,Default,1-s103,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}ナスは栄養をたくさん必要とする野菜で
+Dialogue: 0,0:07:09.54,0:07:11.31,Default,1-s104,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}栄養不足にならないよう
+Dialogue: 0,0:07:11.51,0:07:14.13,Default,1-s104b,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}こまめに追肥することが肝要になる
+Dialogue: 0,0:07:15.11,0:07:16.67,Default,1-s105,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}雨が降らないときには
+Dialogue: 0,0:07:16.83,0:07:18.78,Default,1-s105b,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}実が硬くなってしまうため
+Dialogue: 0,0:07:18.96,0:07:21.09,Default,1-s106,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}十分な水やりも必要になる
+Dialogue: 0,0:07:21.87,0:07:25.87,Default,1-s107,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}肥料の状態が悪いと着果前に落花したり
+Dialogue: 0,0:07:26.41,0:07:30.56,Default,1-s108,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}着果しても肥大が停止する「石ナス果」となり
+Dialogue: 0,0:07:30.77,0:07:32.03,Default,1-s109,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}生産現場では
+Dialogue: 0,0:07:32.19,0:07:35.01,Default,1-s109b,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}商品価値がないものとして廃棄される
+Dialogue: 0,0:07:36.41,0:07:38.61,Default,1-s110,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}またナスの花の状態は
+Dialogue: 0,0:07:38.77,0:07:41.49,Default,1-s110b,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}育成状態のバロメーターとなり
+Dialogue: 0,0:07:41.71,0:07:43.82,Default,1-s111,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}栄養状態が良い場合には
+Dialogue: 0,0:07:43.99,0:07:46.53,Default,1-s111b,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}枝先から少し離れて花がつき
+Dialogue: 0,0:07:47.27,0:07:51.80,Default,1-s112,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}花柱が葯と同等かそれより長くなる長花柱花
+Dialogue: 0,0:07:52.49,0:07:56.85,Default,1-s113,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}栄養状態が悪いと枝先に花が咲くようになる
+Dialogue: 0,0:07:57.57,0:08:01.41,Default,1-s114,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}花柱が葯より短くなる短花柱花
+Dialogue: 0,0:08:02.23,0:08:05.77,Default,1-s115,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}真夏になると 枝が混み合い生長が鈍り
+Dialogue: 0,0:08:06.09,0:08:08.11,Default,1-s116,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}さらに枝の老化によって
+Dialogue: 0,0:08:08.27,0:08:10.03,Default,1-s116b,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}実付きが悪くなってくる
+Dialogue: 0,0:08:10.79,0:08:13.17,Default,1-s117,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}そこで葉を2〜3枚残して
+Dialogue: 0,0:08:13.37,0:08:18.56,Default,1-s118,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}地面から高さの約1/2から1/3くらいのところで
+Dialogue: 0,0:08:18.79,0:08:22.03,Default,1-s118b,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}枝を切り詰める切り返し剪定
+Dialogue: 0,0:08:22.99,0:08:24.65,Default,1-s119,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}更新剪定を行う
+Dialogue: 0,0:08:25.57,0:08:28.79,Default,1-s120,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}さらに剪定した株の周りの根を切って
+Dialogue: 0,0:08:29.13,0:08:31.84,Default,1-s121,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}肥料と水を十分与えておくと
+Dialogue: 0,0:08:32.12,0:08:33.98,Default,1-s121b,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}新しい枝や葉が伸びて
+Dialogue: 0,0:08:34.60,0:08:37.14,Default,1-s121c,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}約1か月後に再び実がつき
+Dialogue: 0,0:08:37.30,0:08:42.05,Default,1-s122,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}10月頃まで秋ナスを収穫できるようになる
+Dialogue: 0,0:08:43.29,0:08:45.23,Default,1-s123,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}ナスの代表的な病気に
+Dialogue: 0,0:08:45.41,0:08:48.83,Default,1-s124,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}葉が緑色のうちに急激にしおれてしまう
+Dialogue: 0,0:08:49.15,0:08:50.97,Default,1-s124b,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}青枯れ病があり
+Dialogue: 0,0:08:51.29,0:08:53.76,Default,1-s124c,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}梅雨明けから夏に発生しやすい
+Dialogue: 0,0:08:54.70,0:08:56.75,Default,1-s125,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}害虫はアブラムシ
+Dialogue: 0,0:08:57.03,0:08:58.43,Default,1-s126,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}オオニジュウヤホシテントウ
+Dialogue: 0,0:08:59.39,0:09:00.83,Default,1-s127,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}ダニ類がつきやすい
+Dialogue: 0,0:09:01.79,0:09:04.56,Default,1-s128,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}連作障害が出やすい植物なので
+Dialogue: 0,0:09:04.82,0:09:07.65,Default,1-s129,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}同じナス科のトマトやジャガイモ
+Dialogue: 0,0:09:07.87,0:09:09.71,Default,1-s129b,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}ピーマンを植えた場所では
+Dialogue: 0,0:09:09.94,0:09:11.61,Default,1-s129c,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}4〜5年ほど空けないと
+Dialogue: 0,0:09:11.83,0:09:14.40,Default,1-s130,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}土壌伝染する病気になりやすい
+Dialogue: 0,0:09:15.47,0:09:19.02,Default,1-s130b,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}害虫がつき始めたら葉の色に注意して
+Dialogue: 0,0:09:19.27,0:09:22.67,Default,1-s131,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}葉の表裏に薬剤を散布して防除する
+Dialogue: 0,0:09:23.97,0:09:25.39,Default,1-s132,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}ネギやニラなど
+Dialogue: 0,0:09:25.59,0:09:28.41,Default,1-s132b,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}ネギ属植物を混植しておくことで
+Dialogue: 0,0:09:28.99,0:09:30.61,Default,1-s133,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}これらの病気を防いだり
+Dialogue: 0,0:09:31.09,0:09:33.25,Default,1-s134,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}害虫除けの効果が期待できる
+Dialogue: 0,0:09:34.53,0:09:37.33,Default,1-s135,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}同様にコンパニオンプランツとして
+Dialogue: 0,0:09:37.85,0:09:39.17,Default,1-s136,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}マリーゴールドは
+Dialogue: 0,0:09:39.33,0:09:41.85,Default,1-s136b,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}土中のセンチュウ駆除や他の害虫除け
+Dialogue: 0,0:09:42.53,0:09:44.13,Default,1-s137,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}バジルやナスタチウムは
+Dialogue: 0,0:09:44.29,0:09:47.55,Default,1-s138,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}アブラムシをつきにくくする効果が期待できる
+Dialogue: 0,0:09:48.87,0:09:49.57,Default,1-s139,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}生産
+Dialogue: 0,0:09:51.17,0:09:54.07,Default,1-s140,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}日本では全国的に栽培されており
+Dialogue: 0,0:09:54.51,0:09:57.41,Default,1-s141,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}出荷量が最も多い高知県をはじめ
+Dialogue: 0,0:09:58.17,0:10:02.87,Default,1-s142,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}栃木県 福岡県 群馬県などが主産地である
+Dialogue: 0,0:10:04.15,0:10:07.03,Default,1-s145,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}季節により春は大阪府
+Dialogue: 0,0:10:07.75,0:10:11.55,Default,1-s146,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}岡山県 佐賀県 熊本県産
+Dialogue: 0,0:10:12.59,0:10:16.25,Default,1-s149,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}夏から秋は茨城県産も代表的である
+Dialogue: 0,0:10:17.57,0:10:21.64,Default,1-s150,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}夏野菜のため 出荷量のピークは6月であるが
+Dialogue: 0,0:10:21.97,0:10:24.07,Default,1-s151,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}通年安定して出回っている
+Dialogue: 0,0:10:25.49,0:10:28.60,Default,1-s152,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}日本へは韓国産やニュージーランド産が
+Dialogue: 0,0:10:28.76,0:10:30.29,Default,1-s152b,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}主に輸入されている
+Dialogue: 0,0:10:31.64,0:10:33.56,Default,2-s1,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}食用・薬用
+Dialogue: 0,0:10:34.75,0:10:37.55,Default,2-s3,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}ナス 果実 生
+Dialogue: 0,0:10:38.30,0:10:40.49,Default,2-s6,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}100gあたりの栄養価
+Dialogue: 0,0:10:41.51,0:10:47.02,Default,2-s7,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}エネルギー 92kJ（22kcal）
+Dialogue: 0,0:10:48.04,0:10:51.24,Default,2-s10,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}炭水化物 5.1g
+Dialogue: 0,0:10:52.30,0:10:54.88,Default,2-s13,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}デンプン 2.6g
+Dialogue: 0,0:10:55.97,0:10:59.47,Default,2-s16,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}食物繊維 2.2g
+Dialogue: 0,0:11:00.34,0:11:03.42,Default,2-s19,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}脂肪 0.1g
+Dialogue: 0,0:11:04.36,0:11:08.06,Default,2-s22,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}飽和脂肪酸 0.03g
+Dialogue: 0,0:11:09.03,0:11:12.34,Default,2-s25,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}タンパク質 1.1g
+Dialogue: 0,0:11:13.36,0:11:14.14,Default,2-s28,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}ビタミン
+Dialogue: 0,0:11:15.12,0:11:20.82,Default,2-s29,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}ビタミンA相当量 8μg 1%
+Dialogue: 0,0:11:21.90,0:11:27.01,Default,2-s32,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}β-カロテン 100μg 1%
+Dialogue: 0,0:11:27.99,0:11:33.74,Default,2-s34,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}チアミン B1 0.05mg 4%
+Dialogue: 0,0:11:34.60,0:11:40.73,Default,2-s35,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}リボフラビン B2 0.05mg 4%
+Dialogue: 0,0:11:41.64,0:11:47.33,Default,2-s36,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}ナイアシン B3 0.5mg 3%
+Dialogue: 0,0:11:48.40,0:11:54.89,Default,2-s38,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}パントテン酸 B5 0.33mg 7%
+Dialogue: 0,0:11:55.84,0:12:01.41,Default,2-s39,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}ビタミンB6 0.05mg 4%
+Dialogue: 0,0:12:02.54,0:12:09.08,Default,2-s40,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}葉酸 B9 32μg 8%
+Dialogue: 0,0:12:10.28,0:12:14.80,Default,2-s42,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}ビタミンC 4mg 5%
+Dialogue: 0,0:12:15.83,0:12:20.96,Default,2-s43,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}ビタミンE 0.3mg 2%
+Dialogue: 0,0:12:22.01,0:12:26.80,Default,2-s45,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}ビタミンK 10μg 10%
+Dialogue: 0,0:12:28.00,0:12:28.82,Default,2-s46,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}ミネラル
+Dialogue: 0,0:12:29.85,0:12:34.77,Default,2-s47,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}カリウム 220mg 5%
+Dialogue: 0,0:12:35.72,0:12:40.32,Default,2-s48,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}カルシウム 18mg 2%
+Dialogue: 0,0:12:41.31,0:12:46.24,Default,2-s49,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}マグネシウム 17mg 5%
+Dialogue: 0,0:12:47.30,0:12:51.37,Default,2-s50,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}リン 30mg 4%
+Dialogue: 0,0:12:52.55,0:12:57.20,Default,2-s51,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}鉄分 0.3mg 2%
+Dialogue: 0,0:12:58.26,0:13:02.88,Default,2-s53,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}亜鉛 0.2mg 2%
+Dialogue: 0,0:13:03.74,0:13:08.74,Default,2-s55,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}銅 0.06mg 3%
+Dialogue: 0,0:13:09.49,0:13:14.36,Default,2-s57,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}マンガン 0.16mg 8%
+Dialogue: 0,0:13:16.23,0:13:17.43,Default,2-s58,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}他の成分
+Dialogue: 0,0:13:18.18,0:13:20.97,Default,2-s58a,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}水分 93.2g
+Dialogue: 0,0:13:21.83,0:13:24.35,Default,2-s58b,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}コレステロール 1mg
+Dialogue: 0,0:13:25.47,0:13:29.61,Default,2-s58c,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}水溶性食物繊維 0.3g
+Dialogue: 0,0:13:30.51,0:13:34.38,Default,2-s58d,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}不溶性食物繊維 1.9g
+Dialogue: 0,0:13:35.27,0:13:39.34,Default,2-s58e,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}ビオチン B7 2.3μg
+Dialogue: 0,0:13:40.42,0:13:43.25,Default,2-s58f,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}有機酸 0.4g
+Dialogue: 0,0:13:44.36,0:13:46.28,Default,2-s59,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}廃棄部位 ヘタ
+Dialogue: 0,0:13:47.56,0:13:50.80,Default,2-s61,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}ナス類 漬物 ぬか味噌漬け
+Dialogue: 0,0:13:51.96,0:13:53.92,Default,2-s64,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}100gあたりの栄養価
+Dialogue: 0,0:13:55.14,0:14:00.28,Default,2-s65,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}エネルギー 113kJ（27kcal）
+Dialogue: 0,0:14:01.89,0:14:05.36,Default,2-s68,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}炭水化物 6.1g
+Dialogue: 0,0:14:06.10,0:14:09.02,Default,2-s70,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}食物繊維 2.7g
+Dialogue: 0,0:14:10.36,0:14:12.62,Default,2-s72,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}脂肪 0.1g
+Dialogue: 0,0:14:13.90,0:14:16.52,Default,2-s74,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}タンパク質 1.7g
+Dialogue: 0,0:14:17.70,0:14:18.37,Default,2-s76,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}ビタミン
+Dialogue: 0,0:14:19.22,0:14:25.04,Default,2-s77,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}ビタミンA相当量 2μg 0%
+Dialogue: 0,0:14:26.04,0:14:32.85,Default,2-s79,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}チアミン B1 0.10mg 9%
+Dialogue: 0,0:14:33.85,0:14:40.24,Default,2-s84,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}リボフラビン B2 0.04mg 3%
+Dialogue: 0,0:14:41.22,0:14:47.88,Default,2-s88,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}ナイアシン B3 1.0mg 7%
+Dialogue: 0,0:14:48.86,0:14:56.10,Default,2-s91,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}パントテン酸 B5 0.67mg 13%
+Dialogue: 0,0:14:57.08,0:15:02.92,Default,2-s92,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}ビタミンB6 0.15mg 12%
+Dialogue: 0,0:15:03.89,0:15:09.99,Default,2-s93,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}葉酸 B9 43μg 11%
+Dialogue: 0,0:15:11.08,0:15:16.56,Default,2-s94,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}ビタミンB12 0μg 0%
+Dialogue: 0,0:15:17.67,0:15:22.56,Default,2-s96,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}ビタミンC 8mg 10%
+Dialogue: 0,0:15:23.46,0:15:28.18,Default,2-s97,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}ビタミンD 0μg 0%
+Dialogue: 0,0:15:29.20,0:15:34.55,Default,2-s99,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}ビタミンE 0.3mg 2%
+Dialogue: 0,0:15:35.38,0:15:40.50,Default,2-s101,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}ビタミンK 12μg 11%
+Dialogue: 0,0:15:41.60,0:15:42.39,Default,2-s104,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}ミネラル
+Dialogue: 0,0:15:43.24,0:15:49.02,Default,2-s105,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}ナトリウム 990mg 66%
+Dialogue: 0,0:15:50.04,0:15:55.08,Default,2-s106,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}カリウム 430mg 9%
+Dialogue: 0,0:15:55.92,0:16:00.60,Default,2-s107,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}カルシウム 21mg 2%
+Dialogue: 0,0:16:01.42,0:16:06.44,Default,2-s108,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}マグネシウム 33mg 9%
+Dialogue: 0,0:16:07.57,0:16:12.01,Default,2-s109,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}リン 44mg 6%
+Dialogue: 0,0:16:12.98,0:16:17.67,Default,2-s109a,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}鉄分 0.5mg 4%
+Dialogue: 0,0:16:18.64,0:16:23.08,Default,2-s109b,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}亜鉛 0.2mg 2%
+Dialogue: 0,0:16:24.14,0:16:29.20,Default,2-s109c,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}マンガン 0.19mg 9%
+Dialogue: 0,0:16:30.09,0:16:31.10,Default,2-s109d,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}他の成分
+Dialogue: 0,0:16:31.92,0:16:35.01,Default,2-s109e,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}水分 88.7g
+Dialogue: 0,0:16:36.67,0:16:37.85,Default,2-s110,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}実際の栄養価は
+Dialogue: 0,0:16:38.06,0:16:42.61,Default,2-s110b,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}栽培条件 育成環境 収穫時期
+Dialogue: 0,0:16:42.90,0:16:44.99,Default,2-s111,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}品種などで異なるため
+Dialogue: 0,0:16:45.22,0:16:48.66,Default,2-s111b,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}一覧表に記載されている値は代表値である
+Dialogue: 0,0:16:49.75,0:16:53.69,Default,2-s112,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}ナス果実の93%は水分である
+Dialogue: 0,0:16:54.66,0:16:57.21,Default,2-s113,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}他の野菜と比べると低カロリーで
+Dialogue: 0,0:16:57.37,0:16:59.84,Default,2-s113b,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}脂肪燃焼ビタミンと言われる
+Dialogue: 0,0:16:59.99,0:17:03.70,Default,2-s114,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}ビタミンB2などをバランスよく含んでいる
+Dialogue: 0,0:17:05.14,0:17:07.77,Default,2-s115,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}ビタミン類はほとんど含まれていない
+Dialogue: 0,0:17:07.93,0:17:09.24,Default,2-s115b,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}とする意見はあるが
+Dialogue: 0,0:17:09.80,0:17:11.70,Default,2-s116,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}ビタミンCやカリウム
+Dialogue: 0,0:17:12.02,0:17:14.36,Default,2-s117,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}カルシウムなどのミネラル類は
+Dialogue: 0,0:17:14.62,0:17:16.46,Default,2-s118,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}比較的少ないながらも
+Dialogue: 0,0:17:16.62,0:17:18.38,Default,2-s118b,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}まんべんなく含まれている
+Dialogue: 0,0:17:19.44,0:17:20.85,Default,2-s119,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}食物繊維は
+Dialogue: 0,0:17:21.02,0:17:24.00,Default,2-s119b,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}淡色野菜としては平均的な量である
+Dialogue: 0,0:17:25.64,0:17:27.68,Default,2-s120,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}また ナスにはコリン
+Dialogue: 0,0:17:28.08,0:17:31.78,Default,2-s122,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}（コリンエステル）という機能性成分が含まれている
+Dialogue: 0,0:17:32.84,0:17:36.77,Default,2-s123,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}このコリンは無色の強アルカリ性物質で
+Dialogue: 0,0:17:36.95,0:17:39.88,Default,2-s124,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}血圧やコレステロールを下げる
+Dialogue: 0,0:17:40.56,0:17:42.34,Default,2-s125,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}動脈硬化を防ぐ
+Dialogue: 0,0:17:42.90,0:17:45.04,Default,2-s126,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}胃液の分泌を促す
+Dialogue: 0,0:17:45.72,0:17:47.90,Default,2-s127,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}肝臓の働きを良くする
+Dialogue: 0,0:17:48.50,0:17:52.82,Default,2-s128,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}気分改善効果などの作用が認められている
+Dialogue: 0,0:17:54.00,0:17:59.04,Default,2-s129,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}「茄子紺」と呼ばれるナス果皮の暗紫色の色素成分は
+Dialogue: 0,0:17:59.21,0:18:01.10,Default,2-s130.1,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}ポリフェノールの一種で
+Dialogue: 0,0:18:01.26,0:18:04.34,Default,2-s130.2,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}アントシアニン系の色素ナスニンである
+Dialogue: 0,0:18:05.40,0:18:08.29,Default,2-s131,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}ナスニンには抗酸化作用があり
+Dialogue: 0,0:18:08.57,0:18:13.44,Default,2-s132,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}動脈硬化予防や老化予防などに効果があるとされている
+Dialogue: 0,0:18:14.44,0:18:16.97,Default,2-s133.1,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}また ナスニンは水溶性で
+Dialogue: 0,0:18:17.13,0:18:20.28,Default,2-s133.2,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}加水分解によりデルフィニシンとなり
+Dialogue: 0,0:18:20.77,0:18:23.33,Default,2-s134,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}鉄やニッケルイオンが存在すると
+Dialogue: 0,0:18:23.49,0:18:26.70,Default,2-s135,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}安定した塩を作るという特徴がある
+Dialogue: 0,0:18:27.94,0:18:30.30,Default,2-s136.1,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}ナスの漬物を作るときに
+Dialogue: 0,0:18:30.46,0:18:32.94,Default,2-s136.2,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}鮮やかな色を保たせるために
+Dialogue: 0,0:18:33.13,0:18:37.20,Default,2-s137,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}ナスと一緒に鉄釘などを入れるのはこのためである
+Dialogue: 0,0:18:38.32,0:18:40.93,Default,2-s138,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}果皮の色素ナスニンは
+Dialogue: 0,0:18:41.09,0:18:44.34,Default,2-s139,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}抗酸化作用があるアントシアニンの一種である
+Dialogue: 0,0:18:45.24,0:18:49.31,Default,2-s140.1,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}果実は未熟で果肉や種子が柔らかいうちに
+Dialogue: 0,0:18:49.47,0:18:51.74,Default,2-s140.2,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}回収し 食用とする
+Dialogue: 0,0:18:52.98,0:18:56.12,Default,2-s141,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}野菜としての旬は初夏から初春
+Dialogue: 0,0:18:55.46,0:18:58.84,Default,season,0,0,0,,{\an8\pos(960,114.9)\fs43\fscx100.00\bord3\shad1}原文：初秋
+Dialogue: 0,0:18:56.90,0:18:58.84,Default,2-s142,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}6月から9月で
+Dialogue: 0,0:18:59.02,0:19:02.10,Default,2-s143,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}果皮は変色がなく張りツヤがあり
+Dialogue: 0,0:19:02.86,0:19:05.92,Default,2-s144,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}ヘタのトゲが鋭いものが良品とされる
+Dialogue: 0,0:19:06.96,0:19:10.02,Default,2-s145,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}ただし 萼片のトゲに関しては
+Dialogue: 0,0:19:10.21,0:19:14.08,Default,2-s147,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}生産上 管理作業の妨げとなったり
+Dialogue: 0,0:19:14.52,0:19:17.64,Default,2-s148,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}輸送時に果皮を傷つける原因となるため
+Dialogue: 0,0:19:18.20,0:19:21.58,Default,2-s149,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}とげなし性品種も育成されるようになっており
+Dialogue: 0,0:19:22.06,0:19:23.80,Default,2-s150,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}一般的になりつつある
+Dialogue: 0,0:19:24.72,0:19:27.77,Default,2-s151.1,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}ナスは味や香りに癖がないが
+Dialogue: 0,0:19:27.93,0:19:30.51,Default,2-s151.2,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}皮の下の部分に苦味がある
+Dialogue: 0,0:19:31.58,0:19:34.05,Default,2-s152.1,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}また 産地や品種により
+Dialogue: 0,0:19:34.21,0:19:36.84,Default,2-s152.2,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}アクの多い少ないに差がある
+Dialogue: 0,0:19:38.16,0:19:43.35,Default,2-s153,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}料理は蒸し物 煮物 炒め物や漬物など
+Dialogue: 0,0:19:43.54,0:19:45.46,Default,2-s154,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}幅広く使われている
+Dialogue: 0,0:19:46.66,0:19:48.75,Default,2-s155,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}特に油との相性が良く
+Dialogue: 0,0:19:49.26,0:19:50.86,Default,2-s156.1,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}炒めたり揚げたりすると
+Dialogue: 0,0:19:51.02,0:19:53.52,Default,2-s156.2,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}柔らかくなり美味しく食べられる
+Dialogue: 0,0:19:54.62,0:19:57.61,Default,2-s157,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}ナスは体を冷やす作用があることから
+Dialogue: 0,0:19:57.77,0:20:01.33,Default,2-s158,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}夏に食べるのには向いている野菜と言えるが
+Dialogue: 0,0:20:01.49,0:20:05.15,Default,2-s159,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}多く摂取すると体を冷やしすぎてしまうため
+Dialogue: 0,0:20:05.31,0:20:08.33,Default,2-s160.1,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}生姜などの体を温める作用がある食材と
+Dialogue: 0,0:20:08.49,0:20:11.12,Default,2-s160.2,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}一緒に食べると良いとされる
+Dialogue: 0,0:20:11.94,0:20:14.51,Default,2-s161.1,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}焼く 煮る 揚げるなど
+Dialogue: 0,0:20:14.67,0:20:16.90,Default,2-s161.2,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}あらゆる方法で調理される
+Dialogue: 0,0:20:17.82,0:20:21.13,Default,2-s162,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}淡白な味で他の食材とも合わせやすく
+Dialogue: 0,0:20:21.29,0:20:24.92,Default,2-s163,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}また 油をよく吸収し相性が良い
+Dialogue: 0,0:20:25.48,0:20:29.26,Default,2-s164,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}野菜炒めなどで油を吸わせたくない場合は
+Dialogue: 0,0:20:29.42,0:20:31.08,Default,2-s165.1,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}油を入れる前に
+Dialogue: 0,0:20:31.24,0:20:34.42,Default,2-s165.2,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}ナスを少量の水で軽く煮るように炒めて
+Dialogue: 0,0:20:34.58,0:20:38.11,Default,2-s166.1,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}スポンジ状の実に水分を含ませてやると
+Dialogue: 0,0:20:38.27,0:20:40.12,Default,2-s166.2,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}油を吸いにくくなる
+Dialogue: 0,0:20:41.08,0:20:43.14,Default,2-s167.1,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}皮も薄く柔らかいので
+Dialogue: 0,0:20:43.30,0:20:46.06,Default,2-s167.2,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}剥がさずに調理されることが多い
+Dialogue: 0,0:20:46.60,0:20:48.15,Default,2-s168.1,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}果実を切ったら
+Dialogue: 0,0:20:48.31,0:20:51.36,Default,2-s168.2,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}切り口からアクが回って酸化が始まり
+Dialogue: 0,0:20:51.53,0:20:54.58,Default,2-s169,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}放置すると次第に変色してくる
+Dialogue: 0,0:20:55.82,0:20:58.47,Default,3-s1,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}ナスはポリフェノール系化合物による
+Dialogue: 0,0:20:58.63,0:21:01.34,Default,3-s2,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}褐変を起こしやすい食材であり
+Dialogue: 0,0:21:01.78,0:21:06.22,Default,3-s3,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}この褐変を防ぐために水につけるのが一般的で
+Dialogue: 0,0:21:06.90,0:21:10.52,Default,3-s4,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}食塩水を利用すると酵素作用も抑制できる
+Dialogue: 0,0:21:11.88,0:21:14.59,Default,3-s5,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}しかし ナスニンは水溶性のため
+Dialogue: 0,0:21:14.75,0:21:18.79,Default,3-s6,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}長時間水につけると流れ出てしまうため
+Dialogue: 0,0:21:18.95,0:21:22.94,Default,3-s7.1,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}調理する直前に切ってすぐに加熱調理すれば
+Dialogue: 0,0:21:23.10,0:21:25.82,Default,3-s7.2,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}ナスニンの損失は少なく済む
+Dialogue: 0,0:21:27.12,0:21:29.16,Default,3-s8.1,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}また ナス科植物なので
+Dialogue: 0,0:21:29.32,0:21:31.91,Default,3-s8.2,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}アルカロイド（アク）を多く含み
+Dialogue: 0,0:21:32.10,0:21:36.28,Default,3-s9,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}一部の品種を除き生食はされない
+Dialogue: 0,0:21:37.26,0:21:40.29,Default,3-s10,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}加熱調理しない場合は漬物にするか
+Dialogue: 0,0:21:40.46,0:21:43.64,Default,3-s11,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}塩もみでアク抜きしてから供される
+Dialogue: 0,0:21:44.58,0:21:49.02,Default,3-s12,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}塩で揉んだ後さらにマリネなどに加工されることもある
+Dialogue: 0,0:21:50.14,0:21:51.99,Default,3-s13.1,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}多くの栽培品種は
+Dialogue: 0,0:21:52.15,0:21:55.48,Default,3-s13.2,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}品種改良によりアクが少なくなっている
+Dialogue: 0,0:21:56.48,0:22:00.24,Default,3-s14,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}アクは空気に触れると酸化して出てくるため
+Dialogue: 0,0:22:00.40,0:22:02.87,Default,3-s15.1,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}切ったらすぐに調理してしまえば
+Dialogue: 0,0:22:03.03,0:22:04.84,Default,3-s15.2,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}水につけなくても良い
+Dialogue: 0,0:22:06.08,0:22:08.74,Default,3-s16,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}大阪の泉州水茄子など
+Dialogue: 0,0:22:08.90,0:22:13.13,Default,3-s17,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}水なすと呼ばれる一部の品種は生食が可能で
+Dialogue: 0,0:22:13.29,0:22:17.50,Default,3-s18.1,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}皮を剥いて味噌だれで食べることができるほか
+Dialogue: 0,0:22:17.66,0:22:19.96,Default,3-s18.2,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}漬物（ぬか漬け）などにもする
+Dialogue: 0,0:22:21.36,0:22:26.58,Default,3-s19,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}日本ではしぎ焼き 揚げ出し 麻婆茄子
+Dialogue: 0,0:22:26.87,0:22:30.40,Default,3-s20,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}浅漬け ぬか漬けなどにして食べられる
+Dialogue: 0,0:22:31.64,0:22:34.12,Default,3-s21,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}長ナスは肉質が柔らかく
+Dialogue: 0,0:22:34.56,0:22:36.60,Default,3-s22,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}素焼きにして焼きなすに向く
+Dialogue: 0,0:22:37.64,0:22:42.34,Default,3-s23,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}一口なすとも呼ばれる民田なすは丸ごと辛子漬けに
+Dialogue: 0,0:22:43.18,0:22:46.26,Default,3-s24,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}水なすはぬか漬けにされることが多い
+Dialogue: 0,0:22:47.40,0:22:48.42,Default,3-s25,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}しぎ焼き
+Dialogue: 0,0:22:48.98,0:22:49.64,Default,3-s26,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}浅漬け
+Dialogue: 0,0:22:50.38,0:22:51.24,Default,3-s27,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}麻婆茄子
+Dialogue: 0,0:22:51.92,0:22:52.70,Default,3-s28,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}なす田楽
+Dialogue: 0,0:22:53.50,0:22:54.20,Default,3-s29,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}焼きなす
+Dialogue: 0,0:22:55.00,0:22:56.24,Default,3-s30,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}なすの味噌炒め
+Dialogue: 0,0:22:57.00,0:22:57.64,Default,3-s31,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}煮びたし
+Dialogue: 0,0:22:58.34,0:22:59.14,Default,3-s32,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}はさみ揚げ
+Dialogue: 0,0:23:00.02,0:23:00.80,Default,3-s33,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}カポナータ
+Dialogue: 0,0:23:01.58,0:23:02.42,Default,3-s34,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}カレーライス
+Dialogue: 0,0:23:03.28,0:23:04.02,Default,3-s35,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}ムサカ
+Dialogue: 0,0:23:04.76,0:23:05.78,Default,3-s36,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}ババガヌーシュ
+Dialogue: 0,0:23:06.70,0:23:07.70,Default,3-s37,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}アジャプサンダリ
+Dialogue: 0,0:23:08.62,0:23:09.36,Default,3-s38,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}トゥンベット
+Dialogue: 0,0:23:10.14,0:23:10.76,Default,3-s39,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}ナスジャム
+Dialogue: 0,0:23:11.50,0:23:12.46,Default,3-s40,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}地三鮮
+Dialogue: 0,0:23:13.22,0:23:14.16,Default,3-s41,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}チスト・マンチェゴ
+Dialogue: 0,0:23:14.98,0:23:15.71,Default,3-s42,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}ベグニ
+Dialogue: 0,0:23:16.12,0:23:17.06,Default,3-s43,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}肉詰めナス
+Dialogue: 0,0:23:19.22,0:23:23.20,Default,3-s44,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}乾燥と低温に弱いため紙袋などに入れて
+Dialogue: 0,0:23:23.43,0:23:28.80,Default,3-s45,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}風通しの良い10〜15度ほどの冷暗所に保存する
+Dialogue: 0,0:23:29.86,0:23:33.57,Default,3-s46,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}ただし 気温が高い時期に保存したいときには
+Dialogue: 0,0:23:33.88,0:23:35.53,Default,3-s47.1,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}ラップなどに包み
+Dialogue: 0,0:23:36.06,0:23:39.54,Default,3-s47.2,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}冷蔵庫に入れれば2〜3日ほどは持つ
+Dialogue: 0,0:23:40.56,0:23:42.49,Default,3-s48.1,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}ただし 冷蔵すると
+Dialogue: 0,0:23:42.65,0:23:46.66,Default,3-s48.2,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}皮も果肉も固くなってしまい風味も落ちる
+Dialogue: 0,0:23:47.84,0:23:51.95,Default,3-s49,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}実を薄くスライスして天日で乾燥させて
+Dialogue: 0,0:23:52.11,0:23:55.56,Default,3-s50,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}干しナスにすると長期保存も可能である
+Dialogue: 0,0:23:56.74,0:24:00.84,Default,3-s51,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}ナスの果実 茎 ヘタ 根
+Dialogue: 0,0:24:01.78,0:24:05.54,Default,3-s55,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}花などは薬用にできるため 民間療法で
+Dialogue: 0,0:24:05.75,0:24:09.44,Default,3-s56,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}打ち身 捻挫 やけど しもやけ
+Dialogue: 0,0:24:10.06,0:24:12.78,Default,3-s59,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}腫れ物 イボ あかぎれ
+Dialogue: 0,0:24:13.38,0:24:16.14,Default,3-s62,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}二日酔いなどに薬効があると言われている
+Dialogue: 0,0:24:17.28,0:24:18.28,Default,3-s63,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}果実は茄子（かし）
+Dialogue: 0,0:24:19.18,0:24:21.98,Default,3-s64,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}ヘタは茄蔕（かてい）と称して生薬になる
+Dialogue: 0,0:24:23.08,0:24:26.73,Default,3-s65,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}打ち身 捻挫 軽いやけどには
+Dialogue: 0,0:24:26.98,0:24:29.71,Default,3-s67,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}十分に冷やした果実を縦切りにして
+Dialogue: 0,0:24:29.87,0:24:33.55,Default,3-s68.1,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}切り口を患部に当てることを何度も繰り返すと
+Dialogue: 0,0:24:33.71,0:24:35.78,Default,3-s68.2,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}効果があると言われている
+Dialogue: 0,0:24:36.80,0:24:41.27,Default,3-s69,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}しもやけには乾燥した茎10〜20gを
+Dialogue: 0,0:24:41.48,0:24:47.64,Default,3-s70,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}水600ccで煎じた液（水性エキス）で患部を洗う
+Dialogue: 0,0:24:48.34,0:24:51.95,Default,3-s71,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}腫れ物には乾燥したヘタ10gを
+Dialogue: 0,0:24:52.11,0:24:56.96,Default,3-s72,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}600ccの水で煎じた液で患部を湿布する
+Dialogue: 0,0:24:57.96,0:25:01.52,Default,3-s73,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}イボには切り口で直接患部をこする
+Dialogue: 0,0:25:02.38,0:25:06.71,Default,3-s74,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}あかぎれでは乾燥した根10〜20gを
+Dialogue: 0,0:25:06.87,0:25:09.94,Default,3-s75,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}同様に煎じた液を患部につける
+Dialogue: 0,0:25:10.82,0:25:15.08,Default,3-s76,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}二日酔いの場合では乾燥した花とクズの花を
+Dialogue: 0,0:25:15.25,0:25:19.51,Default,3-s77.1,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}各5gずつ入れた水400ccを煎じて
+Dialogue: 0,0:25:19.67,0:25:22.66,Default,3-s77.2,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}服用すると良いと言われている
+Dialogue: 0,0:25:23.78,0:25:28.12,Default,3-s78,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}ナスのヘタの黒焼きを作って粉末状にして
+Dialogue: 0,0:25:28.29,0:25:31.87,Default,3-s79,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}食塩を混ぜたものは歯磨き粉代わりになり
+Dialogue: 0,0:25:32.50,0:25:34.62,Default,3-s80,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}歯槽膿漏 歯痛
+Dialogue: 0,0:25:35.52,0:25:38.06,Default,3-s81,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}口内炎に効果があると言われている
+Dialogue: 0,0:25:39.10,0:25:43.53,Default,3-s82,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}痔には果実を黒焼きにして粉末にしたものを
+Dialogue: 0,0:25:43.85,0:25:49.34,Default,3-s83,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}1日量1g 1日3回服用する用法が知られる
+Dialogue: 0,0:25:44.14,0:25:49.35,Default,folk,0,0,0,,{\an8\pos(960,114.9)\fs43\fscx100.00\bord3\shad1}原文：1回量　民間療法の紹介
+Dialogue: 0,0:25:50.64,0:25:52.91,Default,3-s84.1,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}2024年1月には
+Dialogue: 0,0:25:53.07,0:25:56.17,Default,3-s84.2,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}ナスのヘタに含まれる天然化合物が
+Dialogue: 0,0:25:56.33,0:26:00.16,Default,3-s85,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}子宮頸がん細胞に抗腫瘍効果があることが
+Dialogue: 0,0:26:00.32,0:26:04.64,Default,3-s86,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}名古屋大学の研究チームの実験で明らかになった
+Dialogue: 0,0:26:05.68,0:26:07.54,Default,3-s87.1,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}同じウイルス系疾患の
+Dialogue: 0,0:26:07.70,0:26:10.62,Default,3-s87.2,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}尖圭コンジローマで効果が確認され
+Dialogue: 0,0:26:10.86,0:26:15.42,Default,3-s88,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}ヒトの子宮頸がん細胞に応用し投与した結果
+Dialogue: 0,0:26:16.00,0:26:19.00,Default,3-s89,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}細胞死を誘導することが確認された
+Dialogue: 0,0:26:20.16,0:26:23.57,Default,3-s90,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}将来的に作用が強すぎない抗がん剤などの
+Dialogue: 0,0:26:23.73,0:26:26.38,Default,3-s91,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}創薬が期待できるとしている
+Dialogue: 0,0:26:27.64,0:26:31.87,Default,3-s92,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}ナスには鎮静 消炎の効果が
+Dialogue: 0,0:26:32.03,0:26:34.23,Default,3-s93,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}あると考えられてきたことから
+Dialogue: 0,0:26:34.40,0:26:38.37,Default,3-s94.1,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}日本では昔からナスを食べると体温を下げて
+Dialogue: 0,0:26:38.53,0:26:40.76,Default,3-s94.2,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}のぼせに有効とされてきた
+Dialogue: 0,0:26:41.82,0:26:42.68,Default,3-s95,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}象徴
+Dialogue: 0,0:26:43.68,0:26:45.57,Default,3-s96.1,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}初夢の縁起物
+Dialogue: 0,0:26:45.73,0:26:50.24,Default,3-s96.2,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}古来から「一富士 二鷹 三茄子」とされる
+Dialogue: 0,0:26:50.74,0:26:54.04,Default,3-s97.1,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}盂蘭盆会にはナスで馬をかたどって
+Dialogue: 0,0:26:54.20,0:26:57.02,Default,3-s97.2,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}祖先の霊に供える風習がある
+Dialogue: 0,0:26:57.88,0:27:00.96,Default,3-s98,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}お盆の期間中には故人の霊魂が
+Dialogue: 0,0:27:01.18,0:27:05.38,Default,3-s99,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}この世とあの世を行き来するための乗り物として
+Dialogue: 0,0:27:05.64,0:27:07.64,Default,3-s100.1,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}「精霊馬」と呼ばれる
+Dialogue: 0,0:27:07.80,0:27:11.00,Default,3-s100.2,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}キュウリやナスで作る動物を用意する
+Dialogue: 0,0:27:12.10,0:27:15.00,Default,3-s101,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}4本の麻幹あるいはマッチ棒
+Dialogue: 0,0:27:15.44,0:27:18.82,Default,3-s102,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}折った割り箸などを足に見立てて差し込み
+Dialogue: 0,0:27:19.34,0:27:21.06,Default,3-s103,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}馬 牛とする
+Dialogue: 0,0:27:22.00,0:27:24.88,Default,3-s105,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}キュウリは足の速い馬に見立てられ
+Dialogue: 0,0:27:25.04,0:27:28.04,Default,3-s106,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}あの世から早く家に戻ってくるように
+Dialogue: 0,0:27:28.56,0:27:31.39,Default,3-s107,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}ナスは歩みの遅い牛に見立てられ
+Dialogue: 0,0:27:31.57,0:27:33.94,Default,3-s108.1,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}この世からあの世に帰るのが
+Dialogue: 0,0:27:34.10,0:27:36.40,Default,3-s108.2,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}少しでも遅くなるように
+Dialogue: 0,0:27:37.90,0:27:40.39,Default,3-s109,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}また 供え物を牛に乗せて
+Dialogue: 0,0:27:40.57,0:27:44.52,Default,3-s110,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}あの世へ持ち帰ってもらうとの願いが込められている
+Dialogue: 0,0:27:45.24,0:27:48.53,Default,3-s111,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}七夕の「七夕馬」に
+Dialogue: 0,0:27:48.74,0:27:51.98,Default,3-s112.1,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}真菰や藁などの材料の代わりに
+Dialogue: 0,0:27:52.14,0:27:54.38,Default,3-s112.2,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}キュウリやナスを使う地域もある
+Dialogue: 0,0:27:55.38,0:27:59.20,Default,3-s113,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}子供の嫌いな野菜として挙げられることが多い
+Dialogue: 0,0:28:00.14,0:28:03.93,Default,3-s114,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}二宮尊徳は夏前にナスを食べたところ
+Dialogue: 0,0:28:04.09,0:28:08.42,Default,3-s115,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}秋茄子の味がしたため冷夏になることを予測した
+Dialogue: 0,0:28:09.32,0:28:13.83,Default,3-s116,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}「毒キノコでもナスと一緒に調理すれば中毒しない」
+Dialogue: 0,0:28:14.07,0:28:17.80,Default,3-s117,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}とする言い伝えがあるが全くの迷信であり
+Dialogue: 0,0:28:18.22,0:28:21.24,Default,3-s118,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}ナスにそのような効用は存在しない
+Dialogue: 0,0:28:22.46,0:28:26.29,Default,3-s119,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}中国では日本人が写真を撮るときに言う
+Dialogue: 0,0:28:26.85,0:28:29.40,Default,3-s120,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}「はい チーズ」の掛け声のように
+Dialogue: 0,0:28:29.96,0:28:34.06,Default,3-s121,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}「一 二 三 茄子」と言う文化がある
+Dialogue: 0,0:28:35.06,0:28:37.55,Default,3-s124,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}茄子の「子」を発音した際に
+Dialogue: 0,0:28:37.74,0:28:42.50,Default,3-s125,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}口が横に広がり笑顔が作りやすいためである
+Dialogue: 0,0:28:43.64,0:28:44.54,Default,3-s126,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}茄子紺
+Dialogue: 0,0:28:45.24,0:28:49.26,Default,3-s127,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}ナスの実のような紫みの濃い紺色のこと
+Dialogue: 0,0:28:49.90,0:28:52.36,Default,3-s128,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}江戸時代から使われる色名
+Dialogue: 0,0:28:53.50,0:28:55.56,Default,3-s129,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}「秋茄子は嫁に食わすな」
+Dialogue: 0,0:28:56.58,0:28:59.22,Default,3-s130,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}この言葉には三つの解釈がある
+Dialogue: 0,0:29:00.00,0:29:05.01,Default,3-s131,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}一つは秋のナスがシャキッと歯切れよく美味しいので
+Dialogue: 0,0:29:05.24,0:29:07.50,Default,3-s132,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}嫁にはもったいないという解釈
+Dialogue: 0,0:29:08.64,0:29:12.41,Default,3-s133,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}「秋茄子 わささの糟に漬けまぜて
+Dialogue: 0,0:29:12.65,0:29:15.76,Default,3-s134,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}嫁には呉れじ 棚に置くとも」
+Dialogue: 0,0:29:16.56,0:29:18.71,Default,3-s136,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}という歌が元になっており
+Dialogue: 0,0:29:19.19,0:29:22.78,Default,3-s137,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}嫁を憎む姑の心境を示しているという
+Dialogue: 0,0:29:23.93,0:29:26.92,Default,3-s138,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}二つ目は「嫁」とはネズミのことで
+Dialogue: 0,0:29:27.13,0:29:29.91,Default,3-s139.1,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}美味しく栄養価の高い秋茄子を
+Dialogue: 0,0:29:30.07,0:29:33.60,Default,3-s139.2,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}ネズミが食べると増えて困るという解釈
+Dialogue: 0,0:29:34.36,0:29:40.15,Default,3-s140,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}なお 前日の歌で「嫁には呉れじ」の「嫁」とは
+Dialogue: 0,0:29:35.02,0:29:40.15,Default,poem,0,0,0,,{\an8\pos(960,114.9)\fs43\fscx100.00\bord3\shad1}原文：前述
+Dialogue: 0,0:29:40.32,0:29:44.42,Default,3-s141,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}「嫁が君」（ネズミのこと）の略であり
+Dialogue: 0,0:29:44.80,0:29:48.86,Default,3-s142.1,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}それを嫁 姑の「嫁」と解するのは
+Dialogue: 0,0:29:49.02,0:29:52.04,Default,3-s142.2,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}後世に生じた誤解であるとする説もある
+Dialogue: 0,0:29:52.70,0:29:56.74,Default,3-s143,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}『広辞苑』第三版「あきなすび」の項
+Dialogue: 0,0:29:57.70,0:30:01.03,Default,3-s146,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}三つ目は秋茄子は種子が少なく
+Dialogue: 0,0:30:01.22,0:30:04.82,Default,3-s147,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}アクが強いのでお腹が冷えやすくなる
+Dialogue: 0,0:30:05.46,0:30:08.49,Default,3-s148.1,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}子供が生まれにくくなると困るので
+Dialogue: 0,0:30:08.65,0:30:10.80,Default,3-s148.2,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}嫁を案じたという解釈
+Dialogue: 0,0:30:11.74,0:30:13.34,Default,3-s149,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}「茄子は性寒利
+Dialogue: 0,0:30:13.80,0:30:16.92,Default,3-s150,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}多食すれば必ず腹痛下痢す
+Dialogue: 0,0:30:17.62,0:30:20.11,Default,3-s151,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}女人はよく子宮を破る」
+Dialogue: 0,0:30:20.37,0:30:23.42,Default,4-s1,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}『養生訓』などから
+Dialogue: 0,0:30:23.66,0:30:25.72,Default,4-s2,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}嫁の体を案じたという
+Dialogue: 0,0:30:26.72,0:30:28.76,Default,4-s3,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}ナスは熱帯の植物であり
+Dialogue: 0,0:30:29.48,0:30:33.79,Default,4-s4,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}8月上旬までに開花 結実した実でなければ
+Dialogue: 0,0:30:33.97,0:30:37.06,Default,4-s5,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}発芽力のある種子を得ることが難しい
+Dialogue: 0,0:30:38.00,0:30:41.82,Default,4-s6,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}そこから「秋ナスは子孫が絶えると困る」
+Dialogue: 0,0:30:42.16,0:30:44.78,Default,4-s8,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}と連想されたという説もある
+Dialogue: 0,0:30:46.06,0:30:50.62,Default,4-s9,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}「親の小言と茄子の花は 千に一つの無駄もない」
+Dialogue: 0,0:30:51.58,0:30:55.83,Default,4-s10,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}ナスの花には徒花がほとんど現れないことから
+Dialogue: 0,0:30:56.02,0:31:01.60,Default,4-s11,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}将来を思う親の意見に耳を傾けよという意味のことわざ
+Dialogue: 0,0:31:02.72,0:31:05.24,Default,4-s12,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}「瓜の蔓には茄子はならぬ」
+Dialogue: 0,0:31:06.18,0:31:08.61,Default,4-s13,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}非凡な子供を茄子に例えて
+Dialogue: 0,0:31:08.83,0:31:13.12,Default,4-s14,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}平凡な親からは非凡な子は生まれないという意味
+Dialogue: 0,0:31:13.68,0:31:18.06,Default,4-s15,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}似たことわざとして「蛙の子は蛙」がある
+Dialogue: 0,0:31:19.58,0:31:20.26,Default,4-s16,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}歴史
+Dialogue: 0,0:31:21.38,0:31:24.64,Default,4-s17,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}原産地はインドの東部が有力とされ
+Dialogue: 0,0:31:24.83,0:31:29.18,Default,4-s18,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}インドでは有史以前から栽培されていたと考えられている
+Dialogue: 0,0:31:30.32,0:31:33.14,Default,4-s19,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}実際にここに近い地域では
+Dialogue: 0,0:31:33.36,0:31:37.02,Default,4-s20,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}多様なナス類と美容文化が見られるという
+Dialogue: 0,0:31:35.16,0:31:37.93,Default,usage,0,0,0,,{\an8\pos(960,114.9)\fs43\fscx100.00\bord3\shad1}原文：利用文化
+Dialogue: 0,0:31:37.86,0:31:41.36,Default,4-s21,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}その後 ビルマを経由して中国へ
+Dialogue: 0,0:31:41.52,0:31:44.26,Default,4-s22,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}5世紀ごろに渡ったと考えられており
+Dialogue: 0,0:31:44.94,0:31:46.92,Default,4-s23,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}多くの変異が生じていった
+Dialogue: 0,0:31:48.42,0:31:51.46,Default,4-s24,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}ヨーロッパへは13世紀に伝わったが
+Dialogue: 0,0:31:51.90,0:31:54.24,Default,4-s25,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}もともと熱帯植物であったため
+Dialogue: 0,0:31:54.96,0:31:56.62,Default,4-s26,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}あまり普及はしなかった
+Dialogue: 0,0:31:57.46,0:32:00.72,Default,4-s27,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}東南アジアでは古くから栽培されており
+Dialogue: 0,0:32:01.16,0:32:03.04,Default,4-s28,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}日本では見られないような
+Dialogue: 0,0:32:03.23,0:32:07.18,Default,4-s29,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}赤 黄 緑 白などカラフルで
+Dialogue: 0,0:32:07.68,0:32:10.18,Default,4-s32.1,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}形や大きさも様々なものが
+Dialogue: 0,0:32:10.34,0:32:12.34,Default,4-s32.2,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}市場に並ぶようになった
+Dialogue: 0,0:32:13.42,0:32:17.74,Default,4-s33,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}日本には7世紀から8世紀ごろに中国から伝わり
+Dialogue: 0,0:32:18.01,0:32:21.06,Default,4-s34,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}奈良時代から食されていたと言われ
+Dialogue: 0,0:32:21.26,0:32:23.83,Default,4-s35.1,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}東大寺正倉院の古文書で
+Dialogue: 0,0:32:23.99,0:32:27.41,Default,4-s35.2,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}「天平勝宝二年 茄子進上」
+Dialogue: 0,0:32:28.03,0:32:31.00,Default,4-s35.3,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}とあるのが日本最後の記録である
+Dialogue: 0,0:32:29.31,0:32:31.41,Default,oldest,0,0,0,,{\an8\pos(960,114.9)\fs43\fscx100.00\bord3\shad1}原文：最古
+Dialogue: 0,0:32:31.86,0:32:36.46,Default,4-s36,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}平城京の長屋王邸宅跡から出土した木簡に
+Dialogue: 0,0:32:36.90,0:32:42.09,Default,4-s37,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}『進物 加須津毛瓜 加須津韓奈須比』
+Dialogue: 0,0:32:42.57,0:32:44.18,Default,4-s38,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}との記述があり
+Dialogue: 0,0:32:44.58,0:32:46.65,Default,4-s39,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}高位の者への進物に
+Dialogue: 0,0:32:46.84,0:32:50.64,Default,4-s40,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}ナスの粕漬けが使われていたことが判明した
+Dialogue: 0,0:32:52.04,0:32:54.02,Default,4-s41,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}また 正倉院文書には
+Dialogue: 0,0:32:54.52,0:32:58.12,Default,4-s42,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}「天平六年（734年）
+Dialogue: 0,0:32:59.14,0:33:04.77,Default,4-s44,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}茄子十一斛 直一貫三百五十六文」
+Dialogue: 0,0:33:05.38,0:33:09.44,Default,4-s45,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}をはじめとして多数の「茄子」の記述が見られる
+Dialogue: 0,0:33:10.40,0:33:14.51,Default,4-s47,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}平安時代中期に編纂された『延喜式』には
+Dialogue: 0,0:33:14.69,0:33:18.04,Default,4-s48,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}ナスの栽培方法の記載が見られる
+Dialogue: 0,0:33:19.32,0:33:22.88,Default,4-s49,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}1600年ごろ 静岡県三保では
+Dialogue: 0,0:33:23.73,0:33:26.10,Default,4-s51.1,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}地温が温まる砂地を利用した
+Dialogue: 0,0:33:26.26,0:33:29.82,Default,4-s51.2,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}日本初の促成栽培がナスで始まり
+Dialogue: 0,0:33:30.48,0:33:32.36,Default,4-s52.1,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}旬の早い「折戸なす」が
+Dialogue: 0,0:33:32.52,0:33:35.56,Default,4-s52.2,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}徳川家康にも献上されたと言われる
+Dialogue: 0,0:33:36.34,0:33:38.64,Default,4-s53,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}元は貴重な野菜であったが
+Dialogue: 0,0:33:38.98,0:33:42.04,Default,4-s54,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}江戸時代頃より広く栽培されるようになり
+Dialogue: 0,0:33:42.76,0:33:45.18,Default,4-s55,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}以降 日本人にとって馴染みのある
+Dialogue: 0,0:33:45.34,0:33:47.70,Default,4-s56,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}庶民的な野菜となった
+Dialogue: 0,0:33:48.64,0:33:55.14,Default,4-s57,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}寛文年間（1661年〜1673年）には
+Dialogue: 0,0:33:55.36,0:33:59.96,Default,4-s58,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}江戸でも旬を先取りするナスの促成栽培が広がり
+Dialogue: 0,0:34:00.12,0:34:04.03,Default,4-s59,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}『農業全書』（1697年）には
+Dialogue: 0,0:34:04.62,0:34:08.31,Default,4-s60.1,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}「紫 白 青の三色あり
+Dialogue: 0,0:34:08.47,0:34:11.82,Default,4-s60.2,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}又丸きあり長きあり」の記述があり
+Dialogue: 0,0:34:12.01,0:34:14.47,Default,4-s61.1,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}江戸時代から多くの品種が
+Dialogue: 0,0:34:14.63,0:34:17.36,Default,4-s61.2,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}栽培されていたことがうかがえる
+Dialogue: 0,0:34:18.90,0:34:21.80,Default,4-s62,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}1918年（大正7年）
+Dialogue: 0,0:34:22.50,0:34:26.74,Default,4-s64,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}鹿児島県指宿市で温泉ナスの栽培が始められ
+Dialogue: 0,0:34:27.56,0:34:31.38,Default,4-s65,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}1924年（大正13年）に
+Dialogue: 0,0:34:31.58,0:34:36.24,Default,4-s66,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}世界で最初の野菜のF1品種がナスで実用化され
+Dialogue: 0,0:34:36.84,0:34:40.57,Default,4-s67,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}埼玉県農業試験場の柿崎洋一が
+Dialogue: 0,0:34:40.75,0:34:45.71,Default,4-s68.1,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}「浦和交配1号」「浦和交配2号」を育成し
+Dialogue: 0,0:34:45.87,0:34:49.06,Default,4-s68.2,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}農家から「柿崎ナス」と呼ばれた
+Dialogue: 0,0:34:50.34,0:34:53.19,Default,4-s69,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}戦前の日本では果菜類の中で
+Dialogue: 0,0:34:53.37,0:34:56.90,Default,4-s70.1,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}最も生産量が多いのがナスであったが
+Dialogue: 0,0:34:57.06,0:35:00.52,Default,4-s70.2,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}終戦後は生食できる野菜に抜かれた
+Dialogue: 0,0:35:02.06,0:35:07.26,Default,4-s71,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}1961年（昭和36年）に誕生した「千両」は
+Dialogue: 0,0:35:07.42,0:35:10.70,Default,4-s72,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}実の形と食味の良さからヒットし
+Dialogue: 0,0:35:11.68,0:35:15.52,Default,4-s73,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}1964年（昭和39年）には
+Dialogue: 0,0:35:15.70,0:35:18.70,Default,4-s74.1,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}さらに改良された「千両二号」が
+Dialogue: 0,0:35:18.86,0:35:20.30,Default,4-s74.2,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}ロングセラーとなった
+Dialogue: 0,0:35:21.58,0:35:22.32,Default,4-s75,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}品種
+Dialogue: 0,0:35:23.16,0:35:27.31,Default,4-s76,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}品種は数が多く産地によっても様々で
+Dialogue: 0,0:35:27.55,0:35:30.44,Default,4-s77,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}日本ではおおむね70種類ほどある
+Dialogue: 0,0:35:31.08,0:35:33.86,Default,4-s78,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}世界では1000種類あると言われている
+Dialogue: 0,0:35:34.62,0:35:37.63,Default,4-s79,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}賀茂ナスなどの一部例外もあるが
+Dialogue: 0,0:35:37.85,0:35:39.15,Default,4-s79.2,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}日本においては
+Dialogue: 0,0:35:39.43,0:35:42.98,Default,4-s79.3,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}南方ほど晩生の長実または大長実で
+Dialogue: 0,0:35:43.19,0:35:45.62,Default,4-s80,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}北方ほど早生の小実品種となる
+Dialogue: 0,0:35:46.44,0:35:48.35,Default,4-s81,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}本州の中間地では
+Dialogue: 0,0:35:48.51,0:35:51.82,Default,4-s81.2,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}中間的な中長品種が栽培されてきた
+Dialogue: 0,0:35:52.60,0:35:56.56,Default,4-s82,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}これは寒い地域では栽培期間が短く
+Dialogue: 0,0:35:56.86,0:36:00.16,Default,4-s83,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}大きな実を収穫することが難しい上に
+Dialogue: 0,0:36:00.68,0:36:04.02,Default,4-s84,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}冬季の保存食として小さい実の方が
+Dialogue: 0,0:36:04.18,0:36:06.48,Default,4-s85,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}漬物に加工しやすいからである
+Dialogue: 0,0:36:07.42,0:36:10.13,Default,4-s86,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}日本で一般に流通している品種は
+Dialogue: 0,0:36:10.29,0:36:13.04,Default,4-s86.2,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}中長品種が中長ナスである
+Dialogue: 0,0:36:14.16,0:36:17.46,Default,4-s87,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}日本で栽培される栽培品種のほとんどは
+Dialogue: 0,0:36:17.69,0:36:21.44,Default,4-s88,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}果皮が紫色または黒紫色である
+Dialogue: 0,0:36:22.20,0:36:24.77,Default,4-s89,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}しかしヨーロッパやアメリカなどでは
+Dialogue: 0,0:36:24.94,0:36:28.24,Default,4-s90.1,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}白・黄緑色・明るい紫
+Dialogue: 0,0:36:29.14,0:36:32.32,Default,4-s92,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}さらに縞模様の品種も広く栽培される
+Dialogue: 0,0:36:33.38,0:36:35.84,Default,4-s93,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}果実の形態による分類は
+Dialogue: 0,0:36:36.02,0:36:37.58,Default,4-s93.2,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}以下のようなものがある
+Dialogue: 0,0:36:38.58,0:36:40.62,Default,4-s94,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}小丸ナス（小ナス）
+Dialogue: 0,0:36:41.82,0:36:44.74,Default,4-s96,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}皮が柔らかく種子がないのが特徴
+Dialogue: 0,0:36:43.29,0:36:45.50,Default,seeds,0,0,0,,{\an8\pos(960,114.9)\fs43\fscx100.00\bord3\shad1}原文：種子が少ない
+Dialogue: 0,0:36:45.58,0:36:48.44,Default,4-s97,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}従来品種では京都の椀ぎ
+Dialogue: 0,0:36:49.12,0:36:53.18,Default,4-s98,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}東北の民田 山形の出羽がある
+Dialogue: 0,0:36:54.70,0:36:55.56,Default,4-s100,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}丸ナス
+Dialogue: 0,0:36:56.48,0:36:58.38,Default,4-s101,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}扁球形の果実は
+Dialogue: 0,0:36:58.64,0:37:02.42,Default,4-s101.2,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}皮が硬めで果肉が緻密なのが特徴
+Dialogue: 0,0:37:03.38,0:37:06.56,Default,4-s102,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}煮崩れしにくく田楽などに使われる
+Dialogue: 0,0:37:07.84,0:37:09.94,Default,4-s103,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}信越地方・関西
+Dialogue: 0,0:37:10.82,0:37:13.36,Default,4-s105,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}京野菜の賀茂ナスなどがよく知られる
+Dialogue: 0,0:37:14.28,0:37:16.86,Default,4-s106,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}トキタ種苗の「グリルでイタリア」
+Dialogue: 0,0:37:17.44,0:37:19.04,Default,4-s107,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}家庭菜園向けの
+Dialogue: 0,0:37:19.21,0:37:21.60,Default,4-s107.2,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}サントリー本気野菜シリーズの
+Dialogue: 0,0:37:21.82,0:37:24.06,Default,4-s108,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}「とろとろ炒めナス」などもある
+Dialogue: 0,0:37:25.90,0:37:27.24,Default,4-s109,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}卵形ナス
+Dialogue: 0,0:37:28.04,0:37:30.82,Default,4-s110,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}関東一円で多く出回る品種
+Dialogue: 0,0:37:31.82,0:37:36.06,Default,4-s111,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}代表種は「真黒」で現在は流通していない
+Dialogue: 0,0:37:37.52,0:37:38.69,Default,4-s112.1,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}千両ナス
+Dialogue: 0,0:37:39.49,0:37:44.38,Default,4-s112,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}卵形ナスと中長ナスの交雑による改良品種
+Dialogue: 0,0:37:44.98,0:37:48.00,Default,4-s113,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}ヘタの近くにまで濃い紫色になる
+Dialogue: 0,0:37:48.96,0:37:51.76,Default,4-s114,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}関東を中心に東日本で出回る
+Dialogue: 0,0:37:52.50,0:37:56.30,Default,4-s115,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}タキイ種苗が開発した「千両」とその改良種
+Dialogue: 0,0:37:56.62,0:38:00.59,Default,4-s116,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}「千両二号」は長卵形の好まれる形と
+Dialogue: 0,0:38:00.80,0:38:03.23,Default,4-s116.2,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}黒く柔らかい果皮が好まれて
+Dialogue: 0,0:38:03.44,0:38:05.74,Default,4-s117,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}全国的なロングセラーとなった
+Dialogue: 0,0:38:07.26,0:38:08.24,Default,4-s118,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}中長ナス
+Dialogue: 0,0:38:08.86,0:38:11.48,Default,4-s119,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}流通量が最も多い品種
+Dialogue: 0,0:38:12.02,0:38:16.62,Default,4-s120,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}皮・果肉とも柔らかく調理法を選ばず使える
+Dialogue: 0,0:38:17.50,0:38:21.60,Default,4-s122,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}サカタのタネが開発した「黒福」などがある
+Dialogue: 0,0:38:22.82,0:38:23.62,Default,4-s123,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}長ナス
+Dialogue: 0,0:38:24.36,0:38:28.11,Default,4-s124,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}果実の長さが20〜30cmあり
+Dialogue: 0,0:38:28.41,0:38:30.70,Default,4-s124.2,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}果肉が柔らかいのが特徴
+Dialogue: 0,0:38:31.40,0:38:33.32,Default,4-s125,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}やや水分が多く
+Dialogue: 0,0:38:33.54,0:38:36.40,Default,4-s125.2,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}調理法は蒸したり焼いたりしたり
+Dialogue: 0,0:38:36.62,0:38:37.96,Default,4-s125.3,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}塩揉みに向く
+Dialogue: 0,0:38:38.60,0:38:43.36,Default,4-s126,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}代表品種の黒陽・PC筑陽があるほか
+Dialogue: 0,0:38:43.96,0:38:46.68,Default,4-s127,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}西日本の津田長・博多長
+Dialogue: 0,0:38:47.62,0:38:50.92,Default,4-s129,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}東北の仙台長・南部長などがある
+Dialogue: 0,0:38:51.78,0:38:53.66,Default,4-s131,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}洋種ではブルネットなど
+Dialogue: 0,0:38:54.52,0:38:58.72,Default,4-s132,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}大長ナスでは長さ30〜40cmになる
+Dialogue: 0,0:38:58.91,0:39:03.24,Default,4-s133,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}庄屋大長（タキイ種苗）などが知られる
+Dialogue: 0,0:39:04.86,0:39:07.04,Default,4-s134,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}米ナス（アメリカナス）
+Dialogue: 0,0:39:07.80,0:39:10.71,Default,4-s136,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}アメリカ品種ブラックビューティーを
+Dialogue: 0,0:39:10.87,0:39:12.91,Default,4-s136.2,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}日本で改良した大型種で
+Dialogue: 0,0:39:13.06,0:39:15.32,Default,4-s137,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}ヘタが緑色なのが特徴
+Dialogue: 0,0:39:15.90,0:39:17.78,Default,4-s138,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}果肉は締まっていて
+Dialogue: 0,0:39:18.06,0:39:22.86,Default,4-s139.1,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}焼き物・炒め物・煮物などの果肉調理に向く
+Dialogue: 0,0:39:21.32,0:39:23.51,Default,heat,0,0,0,,{\an8\pos(960,114.9)\fs43\fscx100.00\bord3\shad1}原文：加熱調理
+Dialogue: 0,0:39:23.52,0:39:25.06,Default,4-s141,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}「くろわし」などがある
+Dialogue: 0,0:39:26.38,0:39:27.46,Default,4-s142,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}巾着ナス
+Dialogue: 0,0:39:28.02,0:39:32.81,Default,4-s143,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}丸ナスの一種で小ぶりな丸く潰れた巾着型で
+Dialogue: 0,0:39:33.05,0:39:34.61,Default,4-s143.2,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}皮が柔らかく
+Dialogue: 0,0:39:35.01,0:39:38.10,Default,4-s144,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}果肉がしっかり詰まって硬いのが特徴
+Dialogue: 0,0:39:38.88,0:39:41.44,Default,4-s145,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}加熱しても煮崩れしにくく
+Dialogue: 0,0:39:41.72,0:39:45.16,Default,4-s146.1,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}煮物・揚げ物・漬物に使われる
+Dialogue: 0,0:39:46.00,0:39:49.16,Default,4-s148,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}新潟・魚沼産の長岡巾着
+Dialogue: 0,0:39:49.76,0:39:52.16,Default,4-s149,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}（中島巾着）がよく知られる
+Dialogue: 0,0:39:53.62,0:39:54.50,Default,4-s150,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}白ナス
+Dialogue: 0,0:39:55.46,0:39:59.58,Default,4-s151,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}東南アジアの品種で果実が真っ白になるナス
+Dialogue: 0,0:40:00.60,0:40:01.98,Default,4-s152,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}皮がやや硬い
+Dialogue: 0,0:40:02.76,0:40:06.14,Default,4-s153,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}アクが少なく皮から色素が出ないため
+Dialogue: 0,0:40:06.76,0:40:08.78,Default,4-s154,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}煮ると煮汁が黒くならない
+Dialogue: 0,0:40:09.44,0:40:13.18,Default,4-s155,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}ホワイトベル・越後白ナスなどがある
+Dialogue: 0,0:40:14.72,0:40:15.84,Default,4-s157,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}白長ナス
+Dialogue: 0,0:40:16.68,0:40:21.54,Default,4-s158,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}実が20〜23cmほどの大長タイプの白ナス
+Dialogue: 0,0:40:22.24,0:40:24.28,Default,4-s159,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}淡緑色でヘタが小さい
+Dialogue: 0,0:40:24.87,0:40:28.39,Default,5-s1,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}実は皮が硬いが果肉が柔らかく
+Dialogue: 0,0:40:28.79,0:40:30.41,Default,5-s3,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}焼きナスなどに使える
+Dialogue: 0,0:40:31.43,0:40:35.47,Default,5-s4,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}味しらかわ（丸種種苗）などがある
+Dialogue: 0,0:40:36.99,0:40:37.97,Default,5-s6,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}緑ナス
+Dialogue: 0,0:40:38.37,0:40:41.81,Default,5-s7,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}埼玉県などで栽培される緑色のナス
+Dialogue: 0,0:40:42.39,0:40:44.91,Default,5-s8,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}加熱すると身は柔らかくなり
+Dialogue: 0,0:40:45.11,0:40:48.77,Default,5-s9,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}焼き物・炒め物・揚げ物に向く
+Dialogue: 0,0:40:49.53,0:40:53.45,Default,5-s12,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}長さ30cmになる緑色の大長ナス
+Dialogue: 0,0:40:54.09,0:40:55.85,Default,5-s13,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}「緑美」などもある
+Dialogue: 0,0:40:57.35,0:40:58.37,Default,5-s14,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}ヘビナス
+Dialogue: 0,0:40:59.03,0:41:02.03,Default,5-s15,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}長さ25〜30cm
+Dialogue: 0,0:41:02.79,0:41:07.33,Default,5-s16,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}太さ2〜2.5cmの細身な果実が特徴
+Dialogue: 0,0:41:08.19,0:41:10.05,Default,5-s18,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}果皮は濃い紫色で
+Dialogue: 0,0:41:10.39,0:41:13.05,Default,5-s19,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}果皮や果肉も柔らかくて甘い
+Dialogue: 0,0:41:13.71,0:41:15.41,Default,5-s20,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}油と相性が良く
+Dialogue: 0,0:41:16.05,0:41:19.21,Default,5-s21,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}加熱調理するととろけたような食感になる
+Dialogue: 0,0:41:20.91,0:41:22.43,Default,5-s22,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}日本の栽培種
+Dialogue: 0,0:41:23.59,0:41:25.83,Default,5-s23,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}栽培の歴史が長いことから
+Dialogue: 0,0:41:26.19,0:41:29.23,Default,5-s24,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}その土地ならではの伝統品種が多く
+Dialogue: 0,0:41:29.53,0:41:33.27,Default,5-s25,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}北部で丸・卵形の小・中型品種
+Dialogue: 0,0:41:34.13,0:41:37.63,Default,5-s26,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}中部が卵形・中長形の品種
+Dialogue: 0,0:41:38.51,0:41:42.85,Default,5-s28,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}南部では長形・大型品種が多い傾向がある
+Dialogue: 0,0:41:43.57,0:41:46.99,Default,5-s30,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}在来品種は東北の仙台長
+Dialogue: 0,0:41:48.01,0:41:49.59,Default,5-s31,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}山形の民田なす
+Dialogue: 0,0:41:50.33,0:41:51.59,Default,5-s32,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}京都の賀茂ナス
+Dialogue: 0,0:41:52.73,0:41:54.57,Default,5-s33,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}大阪・泉州の水なす
+Dialogue: 0,0:41:55.51,0:41:58.65,Default,5-s34,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}九州の大長ナスなどがよく知られる
+Dialogue: 0,0:42:00.19,0:42:03.19,Default,5-s35,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}民田なす（民田小なす）
+Dialogue: 0,0:42:03.97,0:42:07.11,Default,5-s37,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}山形県鶴岡市民田に由来する
+Dialogue: 0,0:42:07.45,0:42:09.83,Default,5-s37.2,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}江戸時代から続く伝統品種
+Dialogue: 0,0:42:10.55,0:42:14.02,Default,5-s38,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}果実は15〜20gと小さく
+Dialogue: 0,0:42:14.34,0:42:16.37,Default,5-s38.2,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}辛子漬けなどに使われる
+Dialogue: 0,0:42:17.59,0:42:20.91,Default,5-s39,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}松尾芭蕉が『おくのほそ道』で詠んだ
+Dialogue: 0,0:42:21.28,0:42:26.46,Default,5-s39.2,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}「めずらしや 山をいで羽の 初茄子」は
+Dialogue: 0,0:42:26.65,0:42:28.37,Default,5-s40,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}民田なすだと伝わる
+Dialogue: 0,0:42:29.71,0:42:31.35,Default,5-s41,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}早生真黒茄子
+Dialogue: 0,0:42:32.37,0:42:35.87,Default,5-s42,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}埼玉県草加市で発達した中長ナス
+Dialogue: 0,0:42:36.57,0:42:38.11,Default,5-s43,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}やや小ぶりで
+Dialogue: 0,0:42:38.35,0:42:42.95,Default,5-s43.2,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}現在の中長ナス交配品種の原型と言われている
+Dialogue: 0,0:42:44.15,0:42:45.63,Default,5-s44,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}埼玉青なす
+Dialogue: 0,0:42:46.33,0:42:49.24,Default,5-s45,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}明治期に埼玉県に導入された
+Dialogue: 0,0:42:49.41,0:42:51.74,Default,5-s45.2,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}淡緑色の巾着型ナス
+Dialogue: 0,0:42:52.15,0:42:55.51,Default,5-s46,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}果重200〜300gと大きい
+Dialogue: 0,0:42:56.55,0:42:58.49,Default,5-s47,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}蔓細千成なす
+Dialogue: 0,0:42:59.11,0:43:00.29,Default,5-s48,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}東京都
+Dialogue: 0,0:43:01.63,0:43:02.87,Default,5-s49,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}やきなす
+Dialogue: 0,0:43:03.79,0:43:08.69,Default,5-s50,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}新潟県豊栄市（現・新潟市北区）
+Dialogue: 0,0:43:10.16,0:43:11.37,Default,5-s52,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}十全なす
+Dialogue: 0,0:43:12.07,0:43:14.19,Default,5-s53,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}泉州水なす系の一種で
+Dialogue: 0,0:43:14.49,0:43:18.77,Default,5-s53.2,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}昭和初期に新潟県中蒲原郡十全村
+Dialogue: 0,0:43:19.41,0:43:22.43,Default,5-s54,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}（現・五泉市）で栽培したのが始まり
+Dialogue: 0,0:43:23.77,0:43:24.93,Default,5-s55,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}深雪なす
+Dialogue: 0,0:43:26.03,0:43:28.79,Default,5-s56,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}新潟県魚沼巾着系のナス
+Dialogue: 0,0:43:29.57,0:43:33.61,Default,5-s57,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}果実はやや大きめで肉質が締まっている
+Dialogue: 0,0:43:34.61,0:43:36.17,Default,5-s58,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}煮崩れしにくい
+Dialogue: 0,0:43:37.01,0:43:38.01,Default,5-s59,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}梨なす
+Dialogue: 0,0:43:39.07,0:43:41.33,Default,5-s60,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}新潟県長岡市の在来種
+Dialogue: 0,0:43:41.95,0:43:45.57,Default,5-s61,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}巾着ナスより小ぶりで漬物にされる
+Dialogue: 0,0:43:46.73,0:43:48.23,Default,5-s62,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}小布施丸ナス
+Dialogue: 0,0:43:49.25,0:43:51.87,Default,5-s63,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}長野県の大型の丸ナスで
+Dialogue: 0,0:43:52.31,0:43:55.99,Default,5-s64,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}実は大きく400gほどになるものもある
+Dialogue: 0,0:43:56.81,0:43:59.59,Default,5-s65,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}郷土食「おやき」の具材にするなど
+Dialogue: 0,0:43:59.85,0:44:01.97,Default,5-s67,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}幅広い料理に使われる
+Dialogue: 0,0:44:03.49,0:44:04.37,Default,5-s68,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}ていざなす
+Dialogue: 0,0:44:04.91,0:44:07.85,Default,5-s69,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}長野県天龍村の巨大なナスで
+Dialogue: 0,0:44:08.37,0:44:12.97,Default,5-s70,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}長さ25cm 果重400g以上になる
+Dialogue: 0,0:44:14.39,0:44:16.54,Default,5-s72,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}1887年頃に
+Dialogue: 0,0:44:16.75,0:44:19.17,Default,5-s72.2,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}東京の種苗店から取り寄せた
+Dialogue: 0,0:44:19.39,0:44:21.89,Default,5-s73,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}巾着型のナスが起源とされる
+Dialogue: 0,0:44:22.79,0:44:23.77,Default,5-s74,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}折戸なす
+Dialogue: 0,0:44:24.69,0:44:27.68,Default,5-s75,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}静岡県清水区の伝統野菜で
+Dialogue: 0,0:44:28.08,0:44:29.71,Default,5-s75.2,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}2000年代に復活
+Dialogue: 0,0:44:30.51,0:44:33.02,Default,5-s76,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}初夢で縁起がいいとされる
+Dialogue: 0,0:44:33.31,0:44:36.89,Default,5-s77,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}「一富士二鷹三茄子」の由来と伝わっている
+Dialogue: 0,0:44:38.33,0:44:40.07,Default,5-s78,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}奥三河天狗茄子
+Dialogue: 0,0:44:40.97,0:44:42.91,Default,5-s79,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}愛知県北設楽郡
+Dialogue: 0,0:44:43.17,0:44:46.07,Default,5-s79.2,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}奥三河で栽培されてきた伝統野菜
+Dialogue: 0,0:44:46.75,0:44:49.98,Default,5-s80,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}天狗の鼻のような奇形果ができやすく
+Dialogue: 0,0:44:50.28,0:44:54.83,Default,5-s81,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}長さ25cm〜30cmになる大型品種
+Dialogue: 0,0:44:56.27,0:44:57.59,Default,5-s82,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}くぼ丸なす
+Dialogue: 0,0:44:58.11,0:45:00.57,Default,5-s83,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}福井県美浜町久保地区
+Dialogue: 0,0:45:02.27,0:45:03.39,Default,5-s84,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}下田なす
+Dialogue: 0,0:45:04.29,0:45:07.52,Default,5-s85,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}滋賀県湖南市下田地区で栽培され
+Dialogue: 0,0:45:07.75,0:45:10.31,Default,5-s85.2,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}小ぶりで柔らかくアクがない
+Dialogue: 0,0:45:11.85,0:45:13.15,Default,5-s86,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}杉谷なすび
+Dialogue: 0,0:45:13.93,0:45:18.12,Default,5-s87,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}滋賀県甲賀市甲南町杉谷地区で栽培され
+Dialogue: 0,0:45:18.42,0:45:23.07,Default,5-s88.1,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}浅漬け・田楽・煮物などに使われる丸ナス
+Dialogue: 0,0:45:24.69,0:45:26.07,Default,5-s90,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}高月丸なす
+Dialogue: 0,0:45:26.87,0:45:30.44,Default,5-s91,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}滋賀県長浜市高月地区で栽培され
+Dialogue: 0,0:45:30.69,0:45:35.11,Default,5-s92.1,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}煮物・田楽・浅漬けなどに使われる丸ナス
+Dialogue: 0,0:45:36.31,0:45:37.59,Default,5-s94,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}山科なす
+Dialogue: 0,0:45:39.05,0:45:41.61,Default,5-s95,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}京都府（山科周辺）
+Dialogue: 0,0:45:43.01,0:45:43.99,Default,5-s97,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}賀茂ナス
+Dialogue: 0,0:45:44.93,0:45:49.42,Default,5-s98,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}京都府の北山周辺で栽培される伝統野菜で
+Dialogue: 0,0:45:49.68,0:45:51.89,Default,5-s98.2,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}直径20〜15cm
+Dialogue: 0,0:45:52.53,0:45:54.77,Default,5-s99,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}重さ300gにもなる
+Dialogue: 0,0:45:55.65,0:45:59.13,Default,5-s100,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}田楽・煮物などに使われる丸ナス
+Dialogue: 0,0:46:00.05,0:46:02.17,Default,5-s102,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}別名 大芹川
+Dialogue: 0,0:46:02.95,0:46:05.89,Default,5-s103,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}「京の伝統野菜」に認定されている
+Dialogue: 0,0:46:08.15,0:46:09.51,Default,5-s104,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}大和丸なす
+Dialogue: 0,0:46:10.21,0:46:11.19,Default,5-s105,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}奈良県
+Dialogue: 0,0:46:12.85,0:46:15.65,Default,5-s106,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}水なす（泉州水なす）
+Dialogue: 0,0:46:16.51,0:46:20.68,Default,5-s107,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}大阪府泉州地域で栽培される特産品で
+Dialogue: 0,0:46:20.88,0:46:22.81,Default,5-s107.2,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}水分の多い丸ナス
+Dialogue: 0,0:46:23.71,0:46:26.44,Default,5-s108,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}現在は各地でも生産されている
+Dialogue: 0,0:46:26.84,0:46:30.21,Default,5-s109,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}皮も身も柔らかくアクも少ないので
+Dialogue: 0,0:46:30.77,0:46:33.01,Default,5-s110,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}浅漬けなどにして生食できる
+Dialogue: 0,0:46:33.59,0:46:36.95,Default,5-s111,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}大阪・泉州のぬか漬けが有名
+Dialogue: 0,0:46:38.31,0:46:39.59,Default,5-s113,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}鳥飼茄子
+Dialogue: 0,0:46:40.51,0:46:42.73,Default,5-s114,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}大阪府摂津市
+Dialogue: 0,0:46:43.97,0:46:44.65,Default,5-s116,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}田屋なす
+Dialogue: 0,0:46:45.57,0:46:48.71,Default,5-s117,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}山口県（長門市・萩市）
+Dialogue: 0,0:46:49.59,0:46:50.87,Default,5-s120,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}外観が良く
+Dialogue: 0,0:46:51.41,0:46:53.73,Default,5-s121,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}1本500g以上のものが
+Dialogue: 0,0:46:54.07,0:46:55.51,Default,5-s122,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}「萩たまげなす」
+Dialogue: 0,0:46:56.55,0:46:57.75,Default,5-s123,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}三豊なす
+Dialogue: 0,0:46:58.65,0:47:04.49,Default,5-s124,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}香川県（三豊市・観音寺市・高松市）
+Dialogue: 0,0:47:05.19,0:47:09.49,Default,5-s127,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}水なすの一種で果重300〜600g
+Dialogue: 0,0:47:10.15,0:47:12.99,Default,5-s128,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}形は丸型と巾着型がある
+Dialogue: 0,0:47:13.99,0:47:17.14,Default,5-s129,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}皮も身も柔らかく甘みがあり
+Dialogue: 0,0:47:17.51,0:47:19.12,Default,5-s129.2,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}アクが少ないので
+Dialogue: 0,0:47:19.33,0:47:22.41,Default,5-s130,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}辛子漬けなどにして生食できる
+Dialogue: 0,0:47:23.75,0:47:24.87,Default,5-s131,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}十市なす
+Dialogue: 0,0:47:25.89,0:47:30.55,Default,5-s132,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}高知県南国市で生産されている卵形の小ナス
+Dialogue: 0,0:47:31.35,0:47:36.05,Default,5-s133,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}色形が良く京都の料亭などでも使われている
+Dialogue: 0,0:47:37.92,0:47:39.94,Default,5-s134,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}黒びかり博多長なす
+Dialogue: 0,0:47:40.72,0:47:43.44,Default,5-s135,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}福岡県・博多野菜の一つ
+Dialogue: 0,0:47:43.96,0:47:48.22,Default,5-s136,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}実は長くて35〜38cmにもなり
+Dialogue: 0,0:47:48.82,0:47:52.78,Default,5-s137,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}曲がりは少なく皮が薄くて艶がある
+Dialogue: 0,0:47:53.40,0:47:57.67,Default,5-s138,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}生育旺盛で低温期でも弱ることなく
+Dialogue: 0,0:47:57.88,0:47:59.42,Default,5-s138.2,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}晩秋まで実をつける
+Dialogue: 0,0:48:00.62,0:48:01.92,Default,5-s139,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}大長ナス
+Dialogue: 0,0:48:02.78,0:48:05.06,Default,5-s140,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}熊本県旧鹿本郡
+Dialogue: 0,0:48:05.96,0:48:08.96,Default,5-s141,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}（山鹿市・熊本市）など
+Dialogue: 0,0:48:09.21,0:48:11.94,Default,5-s142,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}九州地方で多く栽培されている
+Dialogue: 0,0:48:12.66,0:48:16.29,Default,5-s143,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}長さ40cm〜50cmと長大で
+Dialogue: 0,0:48:16.52,0:48:19.14,Default,5-s143.2,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}皮が硬いが果肉は柔らかい
+Dialogue: 0,0:48:19.84,0:48:23.82,Default,5-s144,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}焼き物・煮物・炒め物に向くが
+Dialogue: 0,0:48:24.01,0:48:27.04,Default,5-s146,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}皮が硬いため漬物には向かない
+Dialogue: 0,0:48:28.04,0:48:28.88,Default,5-s147,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}赤ナス
+Dialogue: 0,0:48:29.62,0:48:33.64,Default,5-s148,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}長ナス系の早生種で熊本県の在来種
+Dialogue: 0,0:48:34.56,0:48:40.14,Default,5-s149,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}果皮が赤紫色で果肉が柔らかく種が少ない
+Dialogue: 0,0:48:40.80,0:48:44.54,Default,5-s150,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}焼きナスには向き漬物には向いていない
+Dialogue: 0,0:48:45.90,0:48:47.52,Default,5-s151,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}肥後紫なす
+Dialogue: 0,0:48:48.48,0:48:52.04,Default,5-s152,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}熊本の赤ナスから作られた大型品種
+Dialogue: 0,0:48:52.80,0:48:56.24,Default,5-s153,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}長さや太さがありやや赤みがある
+Dialogue: 0,0:48:56.98,0:48:59.35,Default,5-s154,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}アクが少なくて柔らかい
+Dialogue: 0,0:49:00.60,0:49:01.92,Default,5-s154.2,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}佐土原なす
+Dialogue: 0,0:49:02.62,0:49:06.96,Default,5-s155,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}宮崎県宮崎市佐土原町原産で
+Dialogue: 0,0:49:07.16,0:49:10.02,Default,5-s156,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}江戸時代から栽培されてきた在来種
+Dialogue: 0,0:49:10.84,0:49:12.17,Default,5-s157,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}2000年から
+Dialogue: 0,0:49:12.34,0:49:16.08,Default,5-s157.2,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}保管されていた種から復活する研究が始まり
+Dialogue: 0,0:49:16.36,0:49:20.52,Default,5-s158,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}生産者も生産・販売の取り組みが行われている
+Dialogue: 0,0:49:21.60,0:49:23.28,Default,5-s159,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}薩摩白丸なす
+Dialogue: 0,0:49:23.88,0:49:26.06,Default,5-s160,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}紫色の色素がなく
+Dialogue: 0,0:49:26.31,0:49:30.36,Default,5-s160.2,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}ヘタも実も淡緑色の大型の白丸ナス
+Dialogue: 0,0:49:31.10,0:49:35.00,Default,5-s161,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}皮は硬いが加熱すると身は柔らかくなる
+Dialogue: 0,0:49:36.34,0:49:38.12,Default,5-s162,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}鹿児島県白ナス
+Dialogue: 0,0:49:39.04,0:49:42.21,Default,5-s163,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}鹿児島県で栽培されている白ナスで
+Dialogue: 0,0:49:42.48,0:49:45.00,Default,5-s163.2,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}在来種の薩摩白なすの系統
+Dialogue: 0,0:49:45.92,0:49:50.30,Default,5-s164,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}果実が薄緑色で「青なす」の名で売られている
+Dialogue: 0,0:49:51.16,0:49:54.22,Default,5-s165,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}果肉は白色でとても柔らかい
+Dialogue: 0,0:49:55.92,0:49:57.76,Default,5-s166,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}日本国外の品種
+Dialogue: 0,0:49:58.96,0:50:01.76,Default,5-s167,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}ローザビアンカ（ロッサビアンコ）
+Dialogue: 0,0:50:02.62,0:50:04.28,Default,5-s169,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}イタリアナスの品種
+Dialogue: 0,0:50:04.82,0:50:08.27,Default,5-s170,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}紫と白のやや縦縞模様で
+Dialogue: 0,0:50:08.48,0:50:10.55,Default,5-s170.2,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}直径10cmほどになる
+Dialogue: 0,0:50:11.12,0:50:16.64,Default,5-s171,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}皮・身とも硬く締まり焼き物・煮込み料理に向く
+Dialogue: 0,0:50:17.44,0:50:18.26,Default,5-s172,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}ゼブラ
+Dialogue: 0,0:50:18.95,0:50:21.31,Default,6-s1,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}イタリアやスペインのナスで
+Dialogue: 0,0:50:21.49,0:50:24.65,Default,6-s2,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}紫と白の縦縞模様が特徴
+Dialogue: 0,0:50:25.35,0:50:27.85,Default,6-s3,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}皮は硬く身は柔らかい
+Dialogue: 0,0:50:28.61,0:50:29.70,Default,6-s5,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}ゼブラナスは
+Dialogue: 0,0:50:29.89,0:50:33.27,Default,6-s5.2,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}紫色の縞模様があるナスの総称で
+Dialogue: 0,0:50:34.03,0:50:38.23,Default,6-s6,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}ゼブラのほか カプリス フェアリー・テイル
+Dialogue: 0,0:50:39.05,0:50:42.87,Default,6-s9,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}リスターダ・デ・ガンディアなどの品種がある
+Dialogue: 0,0:50:44.15,0:50:45.43,Default,6-s10,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}スティックテイスト
+Dialogue: 0,0:50:46.35,0:50:51.11,Default,6-s11,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}イタリア系のゼブラ模様の長さ7〜8cm
+Dialogue: 0,0:50:51.91,0:50:54.21,Default,6-s12,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}50gほどになる小ナス
+Dialogue: 0,0:50:55.33,0:50:56.31,Default,6-s13,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}フィレンツェ
+Dialogue: 0,0:50:57.05,0:51:00.56,Default,6-s14,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}イタリアのトスカーナ地方の伝統品種で
+Dialogue: 0,0:51:00.77,0:51:04.33,Default,6-s15,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}直径15cmにもなる大型の丸ナス
+Dialogue: 0,0:51:04.99,0:51:06.45,Default,6-s16,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}パスタやラザニア
+Dialogue: 0,0:51:07.27,0:51:09.73,Default,6-s17,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}カポナータなどの料理に適している
+Dialogue: 0,0:51:11.05,0:51:12.77,Default,6-s18,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}リスターダデガンジア
+Dialogue: 0,0:51:13.69,0:51:15.65,Default,6-s19,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}スペインの伝統品種
+Dialogue: 0,0:51:16.43,0:51:20.71,Default,6-s20,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}赤紫と白の縦縞のまだら模様をしている
+Dialogue: 0,0:51:21.49,0:51:23.45,Default,6-s21,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}肉質は柔らかい
+Dialogue: 0,0:51:24.37,0:51:26.69,Default,6-s22,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}マクワポ（マクアポ）
+Dialogue: 0,0:51:27.37,0:51:28.83,Default,6-s23,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}タイナスの品種
+Dialogue: 0,0:51:29.65,0:51:32.74,Default,6-s24,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}果実が卵形で白いことから
+Dialogue: 0,0:51:33.04,0:51:35.01,Default,6-s24.2,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}「卵なす」とも呼ばれている
+Dialogue: 0,0:51:35.71,0:51:38.09,Default,6-s25,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}観賞用にされることも多い
+Dialogue: 0,0:51:38.55,0:51:41.66,Default,6-s26,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}タイの食卓では一般的な小ナスで
+Dialogue: 0,0:51:41.84,0:51:44.43,Default,6-s27,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}グリーンカレーの具材にも適している
+Dialogue: 0,0:51:46.07,0:51:47.94,Default,6-s28,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}マクアポー・ピンポン
+Dialogue: 0,0:51:48.84,0:51:50.25,Default,6-s28.2,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}タイナスの品種
+Dialogue: 0,0:51:51.15,0:51:54.49,Default,6-s29,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}ピンポン玉大と小ぶりの丸ナスで緑色
+Dialogue: 0,0:51:55.01,0:51:58.63,Default,6-s30,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}歯ごたえがありタイでは生のまま食べたり
+Dialogue: 0,0:51:58.82,0:52:00.31,Default,6-s31,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}カレーなどに使われる
+Dialogue: 0,0:52:02.09,0:52:02.77,Default,6-s32,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}名称
+Dialogue: 0,0:52:04.07,0:52:07.17,Default,6-s33,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}和名ナスの語源については諸説あり
+Dialogue: 0,0:52:07.69,0:52:12.37,Default,6-s34,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}実の味から「中酸実（なかすみ）」の略であるとする説
+Dialogue: 0,0:52:13.13,0:52:17.00,Default,6-s35,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}夏に実がなるので「夏実（なつみ）」と呼んだが
+Dialogue: 0,0:52:17.17,0:52:18.31,Default,6-s35.2,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}それが訛って
+Dialogue: 0,0:52:18.49,0:52:21.45,Default,6-s36,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}「なすび」と呼ばれたとする説がある
+Dialogue: 0,0:52:22.21,0:52:24.01,Default,6-s37,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}室町時代頃に
+Dialogue: 0,0:52:24.22,0:52:28.70,Default,6-s37.2,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}宮廷の女官が女房言葉として「おなす」と呼び
+Dialogue: 0,0:52:28.88,0:52:30.75,Default,6-s38,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}その呼称が定着した
+Dialogue: 0,0:52:31.67,0:52:35.73,Default,6-s39,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}英名はオーバァジーン（主に英国）
+Dialogue: 0,0:52:36.31,0:52:40.05,Default,6-s41,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}またはエッグプラント（主に北米）で
+Dialogue: 0,0:52:40.39,0:52:42.31,Default,6-s43,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}仏名はオーベルジーヌ
+Dialogue: 0,0:52:43.29,0:52:44.73,Default,6-s44,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}伊名はメランザーナ
+Dialogue: 0,0:52:45.67,0:52:46.79,Default,6-s45,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}漢名では茄（チェ）
+Dialogue: 0,0:52:46.97,0:52:50.33,Default,6-s46,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}もしくは茄子（チェーツ）の名で広く栽培される
+Dialogue: 0,0:52:51.43,0:52:53.75,Default,6-s47,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}「茄」は植物を指し
+Dialogue: 0,0:52:54.21,0:52:57.77,Default,6-s48,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}「茄子」は果実を指すとも言われている
+Dialogue: 0,0:53:00.85,0:53:02.38,Default,6-s49,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}ナスビが1匹
+Dialogue: 0,0:53:02.74,0:53:04.05,Default,6-s49.2,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}ナスビが2匹
+Dialogue: 0,0:53:04.52,0:53:06.02,Default,6-s49.3,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}ナスビが3匹
+Dialogue: 0,0:53:06.44,0:53:07.88,Default,6-s49.4,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}ナスビが4匹
+Dialogue: 0,0:53:08.46,0:53:09.86,Default,6-s50,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}ナスビが5匹
+Dialogue: 0,0:53:10.50,0:53:11.94,Default,6-s50.2,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}ナスビが6匹
+Dialogue: 0,0:53:12.47,0:53:13.89,Default,6-s50.3,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}ナスビが7匹
+Dialogue: 0,0:53:14.46,0:53:15.89,Default,6-s51,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}ナスビが8匹
+Dialogue: 0,0:53:16.45,0:53:17.94,Default,6-s51.2,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}ナスビが9匹
+Dialogue: 0,0:53:18.47,0:53:19.93,Default,6-s51.3,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}ナスビが10匹
+Dialogue: 0,0:53:20.46,0:53:22.09,Default,6-s51.4,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}ナスビが11匹
+Dialogue: 0,0:53:22.60,0:53:24.17,Default,6-s52,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}ナスビが12匹
+Dialogue: 0,0:53:24.68,0:53:26.40,Default,6-s52.2,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}ナスビが13匹
+Dialogue: 0,0:53:26.93,0:53:28.61,Default,6-s52.3,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}ナスビが14匹
+Dialogue: 0,0:53:29.24,0:53:30.79,Default,6-s53,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}ナスビが15匹
+Dialogue: 0,0:53:31.39,0:53:33.10,Default,6-s54,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}ナスビが16匹
+Dialogue: 0,0:53:33.72,0:53:35.45,Default,6-s55,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}ナスビが17匹
+Dialogue: 0,0:53:36.07,0:53:37.81,Default,6-s56,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}ナスビが18匹
+Dialogue: 0,0:53:38.40,0:53:40.16,Default,6-s57,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}ナスビが19匹
+Dialogue: 0,0:53:40.80,0:53:42.39,Default,6-s58,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}ナスビが20匹
+Dialogue: 0,0:53:43.28,0:53:45.13,Default,6-s59,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}ナスビが21匹
+Dialogue: 0,0:53:45.66,0:53:47.39,Default,6-s60,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}ナスビが22匹
+Dialogue: 0,0:53:48.06,0:53:49.90,Default,6-s61,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}ナスビが23匹
+Dialogue: 0,0:53:50.50,0:53:52.32,Default,6-s62,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}ナスビが24匹
+Dialogue: 0,0:53:53.04,0:53:54.86,Default,6-s63,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}ナスビが25匹
+Dialogue: 0,0:53:55.51,0:53:57.35,Default,6-s64,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}ナスビが26匹
+Dialogue: 0,0:53:58.04,0:53:59.89,Default,6-s65,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}ナスビが27匹
+Dialogue: 0,0:54:00.63,0:54:02.48,Default,6-s65.2,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}ナスビが28匹
+Dialogue: 0,0:54:03.17,0:54:05.09,Default,6-s65.3,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}ナスビが29匹
+Dialogue: 0,0:54:05.91,0:54:07.58,Default,6-s66,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}ナスビが30匹
+Dialogue: 0,0:54:08.27,0:54:10.13,Default,6-s66.2,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}ナスビが31匹
+Dialogue: 0,0:54:10.61,0:54:12.41,Default,6-s66.3,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}ナスビが32匹
+Dialogue: 0,0:54:13.03,0:54:14.95,Default,6-s67,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}ナスビが33匹
+Dialogue: 0,0:54:15.52,0:54:17.45,Default,6-s67.2,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}ナスビが34匹
+Dialogue: 0,0:54:18.10,0:54:19.97,Default,6-s67.3,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}ナスビが35匹
+Dialogue: 0,0:54:20.58,0:54:22.51,Default,6-s68,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}ナスビが36匹
+Dialogue: 0,0:54:23.09,0:54:25.07,Default,6-s68.2,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}ナスビが37匹
+Dialogue: 0,0:54:25.74,0:54:27.66,Default,6-s69,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}ナスビが38匹
+Dialogue: 0,0:54:28.34,0:54:30.25,Default,6-s70,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}ナスビが39匹
+Dialogue: 0,0:54:30.81,0:54:32.45,Default,6-s71,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}ナスビが40匹
+Dialogue: 0,0:54:33.15,0:54:35.04,Default,6-s72,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}ナスビが41匹
+Dialogue: 0,0:54:35.46,0:54:37.37,Default,6-s73,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}ナスビが42匹
+Dialogue: 0,0:54:37.96,0:54:40.00,Default,6-s74,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}ナスビが43匹
+Dialogue: 0,0:54:40.60,0:54:42.62,Default,6-s75,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}ナスビが44匹
+Dialogue: 0,0:54:43.18,0:54:45.11,Default,6-s76,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}ナスビが45匹
+Dialogue: 0,0:54:45.67,0:54:47.61,Default,6-s77,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}ナスビが46匹
+Dialogue: 0,0:54:48.24,0:54:50.22,Default,6-s78,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}ナスビが47匹
+Dialogue: 0,0:54:50.73,0:54:52.67,Default,6-s79,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}ナスビが48匹
+Dialogue: 0,0:54:53.29,0:54:55.35,Default,6-s80,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}ナスビが49匹
+Dialogue: 0,0:54:55.94,0:54:57.55,Default,6-s81,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}ナスビが50匹
+Dialogue: 0,0:54:58.34,0:55:00.35,Default,6-s82,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}ナスビが51匹
+Dialogue: 0,0:55:00.89,0:55:02.69,Default,6-s83,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}ナスビが52匹
+Dialogue: 0,0:55:03.38,0:55:05.35,Default,6-s84,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}ナスビが53匹
+Dialogue: 0,0:55:05.99,0:55:07.90,Default,6-s85,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}ナスビが54匹
+Dialogue: 0,0:55:08.69,0:55:10.49,Default,6-s85.2,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}ナスビが55匹
+Dialogue: 0,0:55:11.16,0:55:13.07,Default,6-s86,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}ナスビが56匹
+Dialogue: 0,0:55:13.73,0:55:15.66,Default,6-s87,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}ナスビが57匹
+Dialogue: 0,0:55:16.27,0:55:18.20,Default,6-s88,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}ナスビが58匹
+Dialogue: 0,0:55:18.72,0:55:20.69,Default,6-s89,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}ナスビが59匹
+Dialogue: 0,0:55:21.29,0:55:22.99,Default,6-s90,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}ナスビが60匹
+Dialogue: 0,0:55:23.84,0:55:25.78,Default,6-s91,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}ナスビが61匹
+Dialogue: 0,0:55:26.33,0:55:28.20,Default,6-s92,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}ナスビが62匹
+Dialogue: 0,0:55:28.89,0:55:30.86,Default,6-s93,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}ナスビが63匹
+Dialogue: 0,0:55:31.44,0:55:33.47,Default,6-s94,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}ナスビが64匹
+Dialogue: 0,0:55:34.08,0:55:35.94,Default,6-s95,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}ナスビが65匹
+Dialogue: 0,0:55:36.42,0:55:38.36,Default,6-s96,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}ナスビが66匹
+Dialogue: 0,0:55:39.02,0:55:41.06,Default,6-s97,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}ナスビが67匹
+Dialogue: 0,0:55:41.82,0:55:43.78,Default,6-s98,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}ナスビが68匹
+Dialogue: 0,0:55:44.58,0:55:46.56,Default,6-s99,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}ナスビが69匹
+Dialogue: 0,0:55:47.32,0:55:49.06,Default,6-s100,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}ナスビが70匹
+Dialogue: 0,0:55:49.41,0:55:51.36,Default,6-s101,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}ナスビが71匹
+Dialogue: 0,0:55:51.85,0:55:53.73,Default,6-s102,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}ナスビが72匹
+Dialogue: 0,0:55:54.47,0:55:56.50,Default,6-s103,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}ナスビが73匹
+Dialogue: 0,0:55:57.15,0:55:59.09,Default,6-s104,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}ナスビが74匹
+Dialogue: 0,0:55:59.93,0:56:01.86,Default,6-s105,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}ナスビが75匹
+Dialogue: 0,0:56:02.55,0:56:04.55,Default,6-s106,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}ナスビが76匹
+Dialogue: 0,0:56:05.32,0:56:07.29,Default,6-s107,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}ナスビが77匹
+Dialogue: 0,0:56:07.80,0:56:09.77,Default,6-s108,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}ナスビが78匹
+Dialogue: 0,0:56:10.49,0:56:12.54,Default,6-s109,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}ナスビが79匹
+Dialogue: 0,0:56:13.31,0:56:15.02,Default,6-s110,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}ナスビが80匹
+Dialogue: 0,0:56:16.07,0:56:18.04,Default,6-s111,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}ナスビが81匹
+Dialogue: 0,0:56:18.60,0:56:20.47,Default,6-s112,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}ナスビが82匹
+Dialogue: 0,0:56:21.19,0:56:23.27,Default,6-s113,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}ナスビが83匹
+Dialogue: 0,0:56:23.88,0:56:25.96,Default,6-s114,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}ナスビが84匹
+Dialogue: 0,0:56:26.67,0:56:28.63,Default,6-s115,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}ナスビが85匹
+Dialogue: 0,0:56:29.44,0:56:31.40,Default,6-s116,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}ナスビが86匹
+Dialogue: 0,0:56:32.21,0:56:34.22,Default,6-s117,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}ナスビが87匹
+Dialogue: 0,0:56:34.96,0:56:36.96,Default,6-s118,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}ナスビが88匹
+Dialogue: 0,0:56:37.71,0:56:39.71,Default,6-s119,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}ナスビが89匹
+Dialogue: 0,0:56:40.43,0:56:42.15,Default,6-s120,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}ナスビが90匹
+Dialogue: 0,0:56:43.17,0:56:45.12,Default,6-s121,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}ナスビが91匹
+Dialogue: 0,0:56:45.90,0:56:47.88,Default,6-s122,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}ナスビが92匹
+Dialogue: 0,0:56:48.98,0:56:51.03,Default,6-s123,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}ナスビが93匹
+Dialogue: 0,0:56:51.66,0:56:53.78,Default,6-s124,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}ナスビが94匹
+Dialogue: 0,0:56:54.51,0:56:56.52,Default,6-s125,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}ナスビが95匹
+Dialogue: 0,0:56:57.19,0:56:59.23,Default,6-s126,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}ナスビが96匹
+Dialogue: 0,0:57:00.02,0:57:02.06,Default,6-s127,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}ナスビが97匹
+Dialogue: 0,0:57:02.91,0:57:04.87,Default,6-s128,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}ナスビが98匹
+Dialogue: 0,0:57:05.59,0:57:07.63,Default,6-s129,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}ナスビが99匹
+Dialogue: 0,0:57:08.41,0:57:09.89,Default,6-s130,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}ナスビが100匹
+Dialogue: 0,0:57:10.89,0:57:12.63,Default,6-s130.2,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}ナスビが101匹
+Dialogue: 0,0:57:13.43,0:57:15.10,Default,6-s130.3,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}ナスビが102匹
+Dialogue: 0,0:57:15.92,0:57:17.69,Default,6-s131,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}ナスビが103匹
+Dialogue: 0,0:57:18.55,0:57:20.31,Default,6-s131.2,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}ナスビが104匹
+Dialogue: 0,0:57:21.16,0:57:22.80,Default,6-s131.3,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}ナスビが105匹
+Dialogue: 0,0:57:23.69,0:57:25.42,Default,6-s132,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}ナスビが106匹
+Dialogue: 0,0:57:26.28,0:57:27.98,Default,6-s132.2,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}ナスビが107匹
+Dialogue: 0,0:57:29.01,0:57:30.75,Default,6-s132.3,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}ナスビが108匹
+Dialogue: 0,0:57:31.53,0:57:33.30,Default,6-s133,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}ナスビが109匹
+Dialogue: 0,0:57:34.28,0:57:36.07,Default,6-s133.2,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}ナスビが110匹
+Dialogue: 0,0:57:37.03,0:57:39.02,Default,6-s134,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}ナスビが111匹
+Dialogue: 0,0:57:40.03,0:57:41.90,Default,6-s135,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}ナスビが112匹
+Dialogue: 0,0:57:42.85,0:57:44.93,Default,6-s136,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}ナスビが113匹
+Dialogue: 0,0:57:45.59,0:57:47.60,Default,6-s137,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}ナスビが114匹
+Dialogue: 0,0:57:48.55,0:57:50.48,Default,6-s138,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}ナスビが115匹
+Dialogue: 0,0:57:51.29,0:57:53.34,Default,6-s139,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}ナスビが116匹
+Dialogue: 0,0:57:54.33,0:57:56.46,Default,6-s140,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}ナスビが117匹
+Dialogue: 0,0:57:57.38,0:57:59.35,Default,6-s141,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}ナスビが118匹
+Dialogue: 0,0:58:00.40,0:58:02.45,Default,6-s142,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}ナスビが119匹
+Dialogue: 0,0:58:03.36,0:58:05.21,Default,6-s143,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}ナスビが120匹
+Dialogue: 0,0:58:06.25,0:58:08.43,Default,6-s144,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}ナスビが121匹
+Dialogue: 0,0:58:09.34,0:58:11.36,Default,6-s145,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}ナスビが122匹
+Dialogue: 0,0:58:12.45,0:58:14.58,Default,6-s146,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}ナスビが123匹
+Dialogue: 0,0:58:15.43,0:58:17.51,Default,6-s147,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}ナスビが124匹
+Dialogue: 0,0:58:18.38,0:58:20.43,Default,6-s148,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}ナスビが125匹
+Dialogue: 0,0:58:21.34,0:58:23.42,Default,6-s149,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}ナスビが126匹
+Dialogue: 0,0:58:24.49,0:58:26.62,Default,6-s150,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}ナスビが127匹
+Dialogue: 0,0:58:27.37,0:58:29.45,Default,6-s151,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}ナスビが128匹
+Dialogue: 0,0:58:30.24,0:58:32.42,Default,6-s152,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}ナスビが129匹
+Dialogue: 0,0:58:33.19,0:58:35.15,Default,6-s153,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}ナスビが130匹
+Dialogue: 0,0:58:36.04,0:58:38.27,Default,6-s154,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}ナスビが131匹
+Dialogue: 0,0:58:38.97,0:58:41.10,Default,6-s155,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}ナスビが132匹
+Dialogue: 0,0:58:41.91,0:58:44.17,Default,6-s156,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}ナスビが133匹
+Dialogue: 0,0:58:45.05,0:58:47.25,Default,6-s157,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}ナスビが134匹
+Dialogue: 0,0:58:48.04,0:58:50.15,Default,6-s158,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}ナスビが135匹
+Dialogue: 0,0:58:51.05,0:58:53.20,Default,6-s159,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}ナスビが136匹
+Dialogue: 0,0:58:54.12,0:58:56.30,Default,6-s160,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}ナスビが137匹
+Dialogue: 0,0:58:57.15,0:58:59.27,Default,6-s161,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}ナスビが138匹
+Dialogue: 0,0:59:00.49,0:59:02.72,Default,6-s162,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}ナスビが139匹
+Dialogue: 0,0:59:03.44,0:59:05.41,Default,6-s163,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}ナスビが140匹
+Dialogue: 0,0:59:06.47,0:59:08.67,Default,6-s164,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}ナスビが141匹
+Dialogue: 0,0:59:09.39,0:59:11.52,Default,6-s165,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}ナスビが142匹
+Dialogue: 0,0:59:12.29,0:59:14.58,Default,6-s166,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}ナスビが143匹
+Dialogue: 0,0:59:15.34,0:59:17.50,Default,6-s167,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}ナスビが144匹
+Dialogue: 0,0:59:18.24,0:59:20.30,Default,6-s168,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}ナスビが145匹
+Dialogue: 0,0:59:21.04,0:59:23.17,Default,6-s169,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}ナスビが146匹
+Dialogue: 0,0:59:24.02,0:59:26.20,Default,6-s170,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}ナスビが147匹
+Dialogue: 0,0:59:26.83,0:59:29.01,Default,6-s171,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}ナスビが148匹
+Dialogue: 0,0:59:29.76,0:59:31.95,Default,6-s172,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}ナスビが149匹
+Dialogue: 0,0:59:32.69,0:59:34.60,Default,6-s173,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}ナスビが150匹
+Dialogue: 0,0:59:35.54,0:59:37.63,Default,6-s174,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}ナスビが151匹
+Dialogue: 0,0:59:38.35,0:59:40.35,Default,6-s175,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}ナスビが152匹
+Dialogue: 0,0:59:41.14,0:59:43.27,Default,6-s176,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}ナスビが153匹
+Dialogue: 0,0:59:43.98,0:59:46.13,Default,6-s177,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}ナスビが154匹
+Dialogue: 0,0:59:47.04,0:59:49.09,Default,6-s178,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}ナスビが155匹
+Dialogue: 0,0:59:49.92,0:59:51.96,Default,6-s179,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}ナスビが156匹
+Dialogue: 0,0:59:52.70,0:59:54.83,Default,6-s180,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}ナスビが157匹
+Dialogue: 0,0:59:55.59,0:59:57.64,Default,6-s181,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}ナスビが158匹
+Dialogue: 0,0:59:58.40,1:00:00.47,Default,6-s182,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}ナスビが159匹
+Dialogue: 0,1:00:01.59,1:00:03.52,Default,6-s183,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}ナスビが160匹
+Dialogue: 0,1:00:04.58,1:00:06.64,Default,6-s184,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}ナスビが161匹
+Dialogue: 0,1:00:07.32,1:00:09.40,Default,6-s185,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}ナスビが162匹
+Dialogue: 0,1:00:10.25,1:00:12.48,Default,6-s186,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}ナスビが163匹
+Dialogue: 0,1:00:13.25,1:00:15.43,Default,6-s187,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}ナスビが164匹
+Dialogue: 0,1:00:16.18,1:00:18.28,Default,6-s188,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}ナスビが165匹
+Dialogue: 0,1:00:19.11,1:00:21.24,Default,6-s189,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}ナスビが166匹
+Dialogue: 0,1:00:21.98,1:00:24.15,Default,6-s190,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}ナスビが167匹
+Dialogue: 0,1:00:25.07,1:00:27.21,Default,6-s191,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}ナスビが168匹
+Dialogue: 0,1:00:27.95,1:00:30.22,Default,6-s192,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}ナスビが169匹
+Dialogue: 0,1:00:30.92,1:00:32.90,Default,6-s193,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}ナスビが170匹
+Dialogue: 0,1:00:33.83,1:00:36.00,Default,6-s194,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}ナスビが171匹
+Dialogue: 0,1:00:36.74,1:00:38.81,Default,6-s194.2,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}ナスビが172匹
+Dialogue: 0,1:00:39.58,1:00:41.78,Default,6-s194.3,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}ナスビが173匹
+Dialogue: 0,1:00:42.59,1:00:44.78,Default,6-s195,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}ナスビが174匹
+Dialogue: 0,1:00:45.66,1:00:47.76,Default,7-s1,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}ナスビが175匹
+Dialogue: 0,1:00:48.64,1:00:50.82,Default,7-s2,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}ナスビが176匹
+Dialogue: 0,1:00:51.63,1:00:53.83,Default,7-s3,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}ナスビが177匹
+Dialogue: 0,1:00:54.56,1:00:56.77,Default,7-s4,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}ナスビが178匹
+Dialogue: 0,1:00:57.54,1:00:59.75,Default,7-s5,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}ナスビが179匹
+Dialogue: 0,1:01:00.52,1:01:02.50,Default,7-s6,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}ナスビが180匹
+Dialogue: 0,1:01:03.47,1:01:05.66,Default,7-s7,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}ナスビが181匹
+Dialogue: 0,1:01:06.40,1:01:08.58,Default,7-s8,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}ナスビが182匹
+Dialogue: 0,1:01:09.27,1:01:11.47,Default,7-s9,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}ナスビが183匹
+Dialogue: 0,1:01:12.19,1:01:14.39,Default,7-s10,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}ナスビが184匹
+Dialogue: 0,1:01:15.24,1:01:17.37,Default,7-s10.2,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}ナスビが185匹
+Dialogue: 0,1:01:18.24,1:01:20.40,Default,7-s11,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}ナスビが186匹
+Dialogue: 0,1:01:21.40,1:01:23.61,Default,7-s11.2,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}ナスビが187匹
+Dialogue: 0,1:01:24.57,1:01:26.69,Default,7-s11.3,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}ナスビが188匹
+Dialogue: 0,1:01:27.58,1:01:29.84,Default,7-s12,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}ナスビが189匹
+Dialogue: 0,1:01:30.71,1:01:32.69,Default,7-s12.2,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}ナスビが190匹
+Dialogue: 0,1:01:33.58,1:01:35.72,Default,7-s13,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}ナスビが191匹
+Dialogue: 0,1:01:36.74,1:01:38.85,Default,7-s14,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}ナスビが192匹
+Dialogue: 0,1:01:39.69,1:01:41.90,Default,7-s14.2,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}ナスビが193匹
+Dialogue: 0,1:01:42.66,1:01:44.90,Default,7-s15,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}ナスビが194匹
+Dialogue: 0,1:01:45.75,1:01:47.88,Default,7-s16,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}ナスビが195匹
+Dialogue: 0,1:01:48.70,1:01:50.87,Default,7-s17,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}ナスビが196匹
+Dialogue: 0,1:01:51.67,1:01:53.88,Default,7-s18,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}ナスビが197匹
+Dialogue: 0,1:01:54.73,1:01:56.96,Default,7-s19,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}ナスビが198匹
+Dialogue: 0,1:01:57.69,1:01:59.97,Default,7-s20,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}ナスビが199匹
+Dialogue: 0,1:02:00.88,1:02:02.43,Default,7-s21,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}ナスビが200匹
+Dialogue: 0,1:02:03.66,1:02:05.52,Default,7-s22,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}ナスビが201匹
+Dialogue: 0,1:02:06.20,1:02:07.95,Default,7-s23,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}ナスビが202匹
+Dialogue: 0,1:02:08.79,1:02:10.70,Default,7-s24,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}ナスビが203匹
+Dialogue: 0,1:02:11.49,1:02:13.40,Default,7-s25,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}ナスビが204匹
+Dialogue: 0,1:02:14.18,1:02:15.99,Default,7-s26,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}ナスビが205匹
+Dialogue: 0,1:02:16.78,1:02:18.68,Default,7-s27,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}ナスビが206匹
+Dialogue: 0,1:02:19.54,1:02:21.49,Default,7-s28,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}ナスビが207匹
+Dialogue: 0,1:02:22.27,1:02:24.21,Default,7-s29,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}ナスビが208匹
+Dialogue: 0,1:02:25.04,1:02:26.94,Default,7-s30,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}ナスビが209匹
+Dialogue: 0,1:02:27.71,1:02:29.61,Default,7-s31,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}ナスビが210匹
+Dialogue: 0,1:02:30.57,1:02:32.75,Default,7-s32,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}ナスビが211匹
+Dialogue: 0,1:02:33.45,1:02:35.45,Default,7-s33,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}ナスビが212匹
+Dialogue: 0,1:02:36.22,1:02:38.34,Default,7-s34,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}ナスビが213匹
+Dialogue: 0,1:02:39.07,1:02:41.25,Default,7-s35,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}ナスビが214匹
+Dialogue: 0,1:02:42.26,1:02:44.27,Default,7-s36,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}ナスビが215匹
+Dialogue: 0,1:02:45.05,1:02:47.21,Default,7-s37,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}ナスビが216匹
+Dialogue: 0,1:02:48.01,1:02:50.14,Default,7-s38,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}ナスビが217匹
+Dialogue: 0,1:02:50.99,1:02:53.13,Default,7-s39,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}ナスビが218匹
+Dialogue: 0,1:02:53.98,1:02:56.14,Default,7-s40,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}ナスビが219匹
+Dialogue: 0,1:02:56.95,1:02:58.95,Default,7-s41,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}ナスビが220匹
+Dialogue: 0,1:02:59.99,1:03:02.14,Default,7-s42,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}ナスビが221匹
+Dialogue: 0,1:03:02.83,1:03:04.96,Default,7-s43,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}ナスビが222匹
+Dialogue: 0,1:03:05.73,1:03:07.92,Default,7-s44,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}ナスビが223匹
+Dialogue: 0,1:03:08.65,1:03:10.87,Default,7-s44.2,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}ナスビが224匹
+Dialogue: 0,1:03:11.69,1:03:13.88,Default,7-s45,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}ナスビが225匹
+Dialogue: 0,1:03:14.70,1:03:16.96,Default,7-s46,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}ナスビが226匹
+Dialogue: 0,1:03:17.72,1:03:20.05,Default,7-s47,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}ナスビが227匹
+Dialogue: 0,1:03:20.96,1:03:23.22,Default,7-s48,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}ナスビが228匹
+Dialogue: 0,1:03:24.00,1:03:26.26,Default,7-s49,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}ナスビが229匹
+Dialogue: 0,1:03:27.25,1:03:29.33,Default,7-s50,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}ナスビが230匹
+Dialogue: 0,1:03:30.17,1:03:32.48,Default,7-s51,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}ナスビが231匹
+Dialogue: 0,1:03:33.15,1:03:35.49,Default,7-s51.2,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}ナスビが232匹
+Dialogue: 0,1:03:36.29,1:03:38.70,Default,7-s52,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}ナスビが233匹
+Dialogue: 0,1:03:39.46,1:03:41.79,Default,7-s52.2,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}ナスビが234匹
+Dialogue: 0,1:03:42.72,1:03:44.99,Default,7-s53,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}ナスビが235匹
+Dialogue: 0,1:03:45.83,1:03:48.14,Default,7-s54,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}ナスビが236匹
+Dialogue: 0,1:03:49.00,1:03:51.33,Default,7-s55,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}ナスビが237匹
+Dialogue: 0,1:03:52.22,1:03:54.50,Default,7-s56,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}ナスビが238匹
+Dialogue: 0,1:03:55.35,1:03:57.72,Default,7-s57,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}ナスビが239匹
+Dialogue: 0,1:03:58.55,1:04:00.67,Default,7-s58,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}ナスビが240匹
+Dialogue: 0,1:04:01.66,1:04:04.00,Default,7-s59,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}ナスビが241匹
+Dialogue: 0,1:04:04.71,1:04:06.97,Default,7-s59.2,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}ナスビが242匹
+Dialogue: 0,1:04:07.89,1:04:10.20,Default,7-s60,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}ナスビが243匹
+Dialogue: 0,1:04:11.09,1:04:13.40,Default,7-s61,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}ナスビが244匹
+Dialogue: 0,1:04:14.09,1:04:16.38,Default,7-s62,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}ナスビが245匹
+Dialogue: 0,1:04:17.14,1:04:19.41,Default,7-s63,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}ナスビが246匹
+Dialogue: 0,1:04:20.39,1:04:22.72,Default,7-s64,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}ナスビが247匹
+Dialogue: 0,1:04:23.57,1:04:25.90,Default,7-s65,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}ナスビが248匹
+Dialogue: 0,1:04:26.81,1:04:29.26,Default,7-s66,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}ナスビが249匹
+Dialogue: 0,1:04:30.10,1:04:32.07,Default,7-s67,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}ナスビが250匹
+Dialogue: 0,1:04:33.00,1:04:35.21,Default,7-s68,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}ナスビが251匹
+Dialogue: 0,1:04:35.94,1:04:38.05,Default,7-s69,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}ナスビが252匹
+Dialogue: 0,1:04:38.88,1:04:41.10,Default,7-s70,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}ナスビが253匹
+Dialogue: 0,1:04:41.79,1:04:44.02,Default,7-s71,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}ナスビが254匹
+Dialogue: 0,1:04:44.85,1:04:47.00,Default,7-s72,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}ナスビが255匹
+Dialogue: 0,1:04:47.76,1:04:50.02,Default,7-s73,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}ナスビが256匹
+Dialogue: 0,1:04:50.88,1:04:53.13,Default,7-s74,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}ナスビが257匹
+Dialogue: 0,1:04:53.91,1:04:56.12,Default,7-s75,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}ナスビが258匹
+Dialogue: 0,1:04:56.93,1:04:59.14,Default,7-s76,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}ナスビが259匹
+Dialogue: 0,1:04:59.96,1:05:02.10,Default,7-s76.2,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}ナスビが260匹
+Dialogue: 0,1:05:03.07,1:05:05.34,Default,7-s77,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}ナスビが261匹
+Dialogue: 0,1:05:06.07,1:05:08.32,Default,7-s78,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}ナスビが262匹
+Dialogue: 0,1:05:09.09,1:05:11.41,Default,7-s79,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}ナスビが263匹
+Dialogue: 0,1:05:12.22,1:05:14.59,Default,7-s80,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}ナスビが264匹
+Dialogue: 0,1:05:15.47,1:05:17.71,Default,7-s81,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}ナスビが265匹
+Dialogue: 0,1:05:18.70,1:05:21.00,Default,7-s82,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}ナスビが266匹
+Dialogue: 0,1:05:21.79,1:05:24.08,Default,7-s83,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}ナスビが267匹
+Dialogue: 0,1:05:24.93,1:05:27.25,Default,7-s84,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}ナスビが268匹
+Dialogue: 0,1:05:28.13,1:05:30.44,Default,7-s85,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}ナスビが269匹
+Dialogue: 0,1:05:31.25,1:05:33.35,Default,7-s86,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}ナスビが270匹
+Dialogue: 0,1:05:34.39,1:05:36.73,Default,7-s86.2,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}ナスビが271匹
+Dialogue: 0,1:05:37.42,1:05:39.67,Default,7-s87,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}ナスビが272匹
+Dialogue: 0,1:05:40.43,1:05:42.80,Default,7-s87.2,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}ナスビが273匹
+Dialogue: 0,1:05:43.59,1:05:45.89,Default,7-s88,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}ナスビが274匹
+Dialogue: 0,1:05:46.77,1:05:48.99,Default,7-s89,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}ナスビが275匹
+Dialogue: 0,1:05:49.78,1:05:52.06,Default,7-s90,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}ナスビが276匹
+Dialogue: 0,1:05:52.85,1:05:55.15,Default,7-s91,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}ナスビが277匹
+Dialogue: 0,1:05:56.08,1:05:58.34,Default,7-s92,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}ナスビが278匹
+Dialogue: 0,1:05:59.14,1:06:01.54,Default,7-s92.2,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}ナスビが279匹
+Dialogue: 0,1:06:02.24,1:06:04.31,Default,7-s93,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}ナスビが280匹
+Dialogue: 0,1:06:05.27,1:06:07.60,Default,7-s94,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}ナスビが281匹
+Dialogue: 0,1:06:08.37,1:06:10.62,Default,7-s94.2,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}ナスビが282匹
+Dialogue: 0,1:06:11.46,1:06:13.83,Default,7-s95,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}ナスビが283匹
+Dialogue: 0,1:06:14.65,1:06:17.01,Default,7-s96,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}ナスビが284匹
+Dialogue: 0,1:06:17.72,1:06:19.94,Default,7-s96.2,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}ナスビが285匹
+Dialogue: 0,1:06:20.79,1:06:23.14,Default,7-s97,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}ナスビが286匹
+Dialogue: 0,1:06:23.92,1:06:26.31,Default,7-s97.2,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}ナスビが287匹
+Dialogue: 0,1:06:27.00,1:06:29.41,Default,7-s98,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}ナスビが288匹
+Dialogue: 0,1:06:30.25,1:06:32.63,Default,7-s98.2,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}ナスビが289匹
+Dialogue: 0,1:06:33.44,1:06:35.52,Default,7-s99,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}ナスビが290匹
+Dialogue: 0,1:06:36.48,1:06:38.87,Default,7-s100,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}ナスビが291匹
+Dialogue: 0,1:06:39.56,1:06:41.88,Default,7-s100.2,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}ナスビが292匹
+Dialogue: 0,1:06:42.69,1:06:45.15,Default,7-s101,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}ナスビが293匹
+Dialogue: 0,1:06:45.97,1:06:48.34,Default,7-s101.2,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}ナスビが294匹
+Dialogue: 0,1:06:49.24,1:06:51.54,Default,7-s102,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}ナスビが295匹
+Dialogue: 0,1:06:52.19,1:06:54.53,Default,7-s102.2,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}ナスビが296匹
+Dialogue: 0,1:06:55.24,1:06:57.66,Default,7-s103,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}ナスビが297匹
+Dialogue: 0,1:06:58.41,1:07:00.76,Default,7-s104,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}ナスビが298匹
+Dialogue: 0,1:07:01.62,1:07:04.11,Default,7-s105,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}ナスビが299匹
+Dialogue: 0,1:07:04.88,1:07:06.54,Default,7-s106,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}ナスビが300匹
+Dialogue: 0,1:07:07.71,1:07:11.69,Default,7-s107,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}ナスビ ナスビ ナスビ ナスビ
+Dialogue: 0,1:07:12.39,1:07:16.32,Default,7-s107b,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}ナスビ ナスビ ナスビ ナスビ
+Dialogue: 0,1:07:16.96,1:07:20.84,Default,7-s107c,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}ナスビ ナスビ ナスビ ナスビ
+Dialogue: 0,1:07:21.49,1:07:25.36,Default,7-s107d,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}ナスビ ナスビ ナスビ ナスビ
+Dialogue: 0,1:07:25.91,1:07:29.93,Default,7-s107e,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}ナスビ ナスビ ナスビ ナスビ
+Dialogue: 0,1:07:30.53,1:07:34.74,Default,7-s107f,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}ナスビ ナスビ ナスビ ナスビ
+Dialogue: 0,1:07:35.39,1:07:39.56,Default,7-s108,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}ナスビ ナスビ ナスビ ナスビ
+Dialogue: 0,1:07:40.23,1:07:44.40,Default,7-s108b,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}ナスビ ナスビ ナスビ ナスビ
+Dialogue: 0,1:07:45.04,1:07:49.13,Default,7-s108c,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}ナスビ ナスビ ナスビ ナスビ
+Dialogue: 0,1:07:49.76,1:07:53.70,Default,7-s108d,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}ナスビ ナスビ ナスビ ナスビ
+Dialogue: 0,1:07:54.29,1:07:58.11,Default,7-s108e,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}ナスビ ナスビ ナスビ ナスビ
+Dialogue: 0,1:07:58.67,1:08:02.62,Default,7-s108f,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}ナスビ ナスビ ナスビ ナスビ
+Dialogue: 0,1:08:03.16,1:08:07.14,Default,7-s109,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}ナスビ ナスビ ナスビ ナスビ
+Dialogue: 0,1:08:07.67,1:08:11.72,Default,7-s109b,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}ナスビ ナスビ ナスビ ナスビ
+Dialogue: 0,1:08:12.29,1:08:16.41,Default,7-s109c,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}ナスビ ナスビ ナスビ ナスビ
+Dialogue: 0,1:08:16.99,1:08:21.19,Default,7-s109d,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}ナスビ ナスビ ナスビ ナスビ
+Dialogue: 0,1:08:21.79,1:08:25.92,Default,7-s109e,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}ナスビ ナスビ ナスビ ナスビ
+Dialogue: 0,1:08:26.50,1:08:30.69,Default,7-s109f,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}ナスビ ナスビ ナスビ ナスビ
+Dialogue: 0,1:08:31.30,1:08:35.43,Default,7-s109g,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}ナスビ ナスビ ナスビ ナスビ
+Dialogue: 0,1:08:36.03,1:08:40.22,Default,7-s109h,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}ナスビ ナスビ ナスビ ナスビ
+Dialogue: 0,1:08:40.81,1:08:45.02,Default,7-s109i,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}ナスビ ナスビ ナスビ ナスビ
+Dialogue: 0,1:08:45.62,1:08:49.74,Default,7-s109j,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}ナスビ ナスビ ナスビ ナスビ
+Dialogue: 0,1:08:50.31,1:08:54.37,Default,7-s109k,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}ナスビ ナスビ ナスビ ナスビ
+Dialogue: 0,1:08:54.95,1:08:58.96,Default,7-s109l,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}ナスビ ナスビ ナスビ ナスビ
+Dialogue: 0,1:08:59.54,1:09:03.45,Default,7-s109m,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}ナスビ ナスビ ナスビ ナスビ
+Dialogue: 0,1:09:03.96,1:09:07.98,Default,7-s110,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}ナスビ ナスビ ナスビ ナスビ
+Dialogue: 0,1:09:08.55,1:09:12.60,Default,7-s110b,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}ナスビ ナスビ ナスビ ナスビ
+Dialogue: 0,1:09:13.16,1:09:17.25,Default,7-s110c,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}ナスビ ナスビ ナスビ ナスビ
+Dialogue: 0,1:09:17.78,1:09:21.91,Default,7-s110d,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}ナスビ ナスビ ナスビ ナスビ
+Dialogue: 0,1:09:22.50,1:09:26.62,Default,7-s110e,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}ナスビ ナスビ ナスビ ナスビ
+Dialogue: 0,1:09:27.19,1:09:31.44,Default,7-s110f,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}ナスビ ナスビ ナスビ ナスビ
+Dialogue: 0,1:09:32.06,1:09:36.16,Default,7-s111,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}ナスビ ナスビ ナスビ ナスビ
+Dialogue: 0,1:09:36.76,1:09:40.91,Default,7-s112,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}ナスビ ナスビ ナスビ ナスビ
+Dialogue: 0,1:09:41.54,1:09:45.75,Default,7-s112b,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}ナスビ ナスビ ナスビ ナスビ
+Dialogue: 0,1:09:46.39,1:09:50.19,Default,7-s112c,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}ナスビ ナスビ ナスビ ナスビ
+Dialogue: 0,1:09:50.75,1:09:54.61,Default,7-s112d,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}ナスビ ナスビ ナスビ ナスビ
+Dialogue: 0,1:09:55.18,1:09:59.04,Default,7-s112e,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}ナスビ ナスビ ナスビ ナスビ
+Dialogue: 0,1:09:59.61,1:10:03.57,Default,7-s112f,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}ナスビ ナスビ ナスビ ナスビ
+Dialogue: 0,1:10:04.15,1:10:08.19,Default,7-s113,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}ナスビ ナスビ ナスビ ナスビ
+Dialogue: 0,1:10:08.78,1:10:12.81,Default,7-s113b,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}ナスビ ナスビ ナスビ ナスビ
+Dialogue: 0,1:10:13.38,1:10:17.57,Default,7-s114,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}ナスビ ナスビ ナスビ ナスビ
+Dialogue: 0,1:10:18.13,1:10:22.25,Default,7-s115,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}ナスビ ナスビ ナスビ ナスビ
+Dialogue: 0,1:10:22.87,1:10:26.96,Default,7-s115b,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}ナスビ ナスビ ナスビ ナスビ
+Dialogue: 0,1:10:27.59,1:10:31.71,Default,7-s116,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}ナスビ ナスビ ナスビ ナスビ
+Dialogue: 0,1:10:32.40,1:10:36.46,Default,7-s117,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}ナスビ ナスビ ナスビ ナスビ
+Dialogue: 0,1:10:37.11,1:10:41.21,Default,7-s117b,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}ナスビ ナスビ ナスビ ナスビ
+Dialogue: 0,1:10:41.87,1:10:46.08,Default,7-s117c,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}ナスビ ナスビ ナスビ ナスビ
+Dialogue: 0,1:10:46.70,1:10:50.86,Default,7-s117d,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}ナスビ ナスビ ナスビ ナスビ
+Dialogue: 0,1:10:51.45,1:10:55.62,Default,7-s117e,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}ナスビ ナスビ ナスビ ナスビ
+Dialogue: 0,1:10:56.24,1:11:00.30,Default,7-s117f,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}ナスビ ナスビ ナスビ ナスビ
+Dialogue: 0,1:11:00.88,1:11:04.90,Default,7-s117g,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}ナスビ ナスビ ナスビ ナスビ
+Dialogue: 0,1:11:05.49,1:11:09.28,Default,7-s124,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}ナスビ ナスビ ナスビ ナスビ
+Dialogue: 0,1:11:09.90,1:11:14.07,Default,8-s1,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}ナスビ ナスビ ナスビ ナスビ
+Dialogue: 0,1:11:14.69,1:11:18.71,Default,8-s1b,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}ナスビ ナスビ ナスビ ナスビ
+Dialogue: 0,1:11:19.31,1:11:23.29,Default,8-s1c,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}ナスビ ナスビ ナスビ ナスビ
+Dialogue: 0,1:11:23.93,1:11:27.86,Default,8-s1d,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}ナスビ ナスビ ナスビ ナスビ
+Dialogue: 0,1:11:28.49,1:11:32.50,Default,8-s1e,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}ナスビ ナスビ ナスビ ナスビ
+Dialogue: 0,1:11:33.14,1:11:37.13,Default,8-s1f,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}ナスビ ナスビ ナスビ ナスビ
+Dialogue: 0,1:11:37.75,1:11:41.72,Default,8-s3,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}ナスビ ナスビ ナスビ ナスビ
+Dialogue: 0,1:11:42.36,1:11:46.38,Default,8-s3b,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}ナスビ ナスビ ナスビ ナスビ
+Dialogue: 0,1:11:46.97,1:11:50.94,Default,8-s3c,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}ナスビ ナスビ ナスビ ナスビ
+Dialogue: 0,1:11:51.60,1:11:55.62,Default,8-s3d,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}ナスビ ナスビ ナスビ ナスビ
+Dialogue: 0,1:11:56.22,1:12:00.17,Default,8-s3e,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}ナスビ ナスビ ナスビ ナスビ
+Dialogue: 0,1:12:00.78,1:12:04.73,Default,8-s3f,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}ナスビ ナスビ ナスビ ナスビ
+Dialogue: 0,1:12:05.31,1:12:09.05,Default,8-s3g,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}ナスビ ナスビ ナスビ ナスビ
+Dialogue: 0,1:12:09.67,1:12:13.54,Default,8-s4,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}ナスビ ナスビ ナスビ ナスビ
+Dialogue: 0,1:12:14.17,1:12:17.71,Default,8-s7,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}ナス ナス ナス ナス ナス
+Dialogue: 0,1:12:18.12,1:12:21.88,Default,8-s11,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}ナス ナス ナス ナス ナス
+Dialogue: 0,1:12:22.32,1:12:26.15,Default,8-s15,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}ナス ナス ナス ナス ナス
+Dialogue: 0,1:12:26.59,1:12:30.32,Default,8-s19,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}ナス ナス ナス ナス ナス
+Dialogue: 0,1:12:30.76,1:12:34.50,Default,8-s24,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}ナス ナス ナス ナス ナス
+Dialogue: 0,1:12:34.94,1:12:38.47,Default,8-s27,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}ナス ナス ナス ナス ナス
+Dialogue: 0,1:12:38.89,1:12:42.56,Default,8-s32,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}ナス ナス ナス ナス ナス
+Dialogue: 0,1:12:42.84,1:12:46.24,Default,8-s34,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}ナス ナス ナス ナス ナス
+Dialogue: 0,1:12:46.60,1:12:50.07,Default,8-s34b,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}ナス ナス ナス ナス ナス
+Dialogue: 0,1:12:50.43,1:12:53.85,Default,8-s34c,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}ナス ナス ナス ナス ナス
+Dialogue: 0,1:12:54.19,1:12:57.71,Default,8-s34d,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}ナス ナス ナス ナス ナス
+Dialogue: 0,1:12:58.02,1:13:01.32,Default,8-s34e,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}ナス ナス ナス ナス ナス
+Dialogue: 0,1:13:01.67,1:13:05.03,Default,8-s34f,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}ナス ナス ナス ナス ナス
+Dialogue: 0,1:13:05.42,1:13:08.84,Default,8-s34g,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}ナス ナス ナス ナス ナス
+Dialogue: 0,1:13:09.21,1:13:12.72,Default,8-s35,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}ナス ナス ナス ナス ナス
+Dialogue: 0,1:13:13.12,1:13:16.55,Default,8-s35b,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}ナス ナス ナス ナス ナス
+Dialogue: 0,1:13:16.95,1:13:20.34,Default,8-s36,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}ナス ナス ナス ナス ナス
+Dialogue: 0,1:13:20.75,1:13:24.26,Default,8-s36b,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}ナス ナス ナス ナス ナス
+Dialogue: 0,1:13:24.66,1:13:28.09,Default,8-s37,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}ナス ナス ナス ナス ナス
+Dialogue: 0,1:13:28.53,1:13:32.03,Default,8-s37b,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}ナス ナス ナス ナス ナス
+Dialogue: 0,1:13:32.43,1:13:35.92,Default,8-s38,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}ナス ナス ナス ナス ナス
+Dialogue: 0,1:13:36.33,1:13:39.74,Default,8-s39,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}ナス ナス ナス ナス ナス
+Dialogue: 0,1:13:38.46,1:13:48.58,Default,goodnight,0,0,0,,{\an8\pos(960,114.9)\fs43\fscx100.00\bord3\shad1}おナスみなさい
+Dialogue: 0,1:13:40.10,1:13:43.46,Default,8-s44,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}ナス ナス ナス ナス ナス
+Dialogue: 0,1:13:43.92,1:13:46.58,Default,8-s47,0,0,0,,{\an8\pos(960,45)\fs43\fscx100.00\bord3\shad1}ナス ナス ナス ナス

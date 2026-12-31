@@ -1,0 +1,1622 @@
+created_by = "5660ff"
+start = 1045
+end = 2121
+
+[[operations]]
+op = "merge"
+source_ids = ["2-s120","2-s121"]
+merged_id = "2-s120"
+ja = "また ナスにはコリン"
+
+[[operations]]
+op = "edit"
+segment_id = "2-s122"
+ja = "（コリンエステル）という機能性成分が含まれている"
+
+[[operations]]
+op = "edit"
+segment_id = "2-s123"
+end = 1056.77
+ja = "このコリンは無色の強アルカリ性物質で"
+
+[[operations]]
+op = "edit"
+segment_id = "2-s124"
+start = 1056.95
+ja = "血圧やコレステロールを下げる"
+
+[[operations]]
+op = "edit"
+segment_id = "2-s125"
+ja = "動脈硬化を防ぐ"
+
+[[operations]]
+op = "edit"
+segment_id = "2-s129"
+end = 1079.04
+ja = "「茄子紺」と呼ばれるナス果皮の暗紫色の色素成分は"
+
+[[operations]]
+op = "edit"
+segment_id = "2-s130"
+start = 1079.21
+ja = "ポリフェノールの一種でアントシアニン系の色素ナスニンである"
+
+[[operations]]
+op = "split"
+source_id = "2-s130"
+gap = 0.16
+replacements = [
+ {segment_id = "2-s130.1", start = 1079.21, end = 1081.18, speaker = "speaker_0", ja = "ポリフェノールの一種で"},
+ {segment_id = "2-s130.2", start = 1081.18, end = 1084.3432815, speaker = "speaker_0", ja = "アントシアニン系の色素ナスニンである"}
+]
+
+[[operations]]
+op = "edit"
+segment_id = "2-s131"
+end = 1088.29
+ja = "ナスニンには抗酸化作用があり"
+
+[[operations]]
+op = "edit"
+segment_id = "2-s132"
+start = 1088.57
+ja = "動脈硬化予防や老化予防などに効果があるとされている"
+
+[[operations]]
+op = "split"
+source_id = "2-s133"
+gap = 0.16
+replacements = [
+ {segment_id = "2-s133.1", start = 1094.4432815, end = 1097.05, speaker = "speaker_0", ja = "また ナスニンは水溶性で"},
+ {segment_id = "2-s133.2", start = 1097.05, end = 1100.288282, speaker = "speaker_0", ja = "加水分解によりデルフィニシンとなり"}
+]
+
+[[operations]]
+op = "edit"
+segment_id = "2-s134"
+end = 1103.33
+ja = "鉄やニッケルイオンが存在すると"
+
+[[operations]]
+op = "edit"
+segment_id = "2-s135"
+start = 1103.49
+ja = "安定した塩を作るという特徴がある"
+
+[[operations]]
+op = "edit"
+segment_id = "2-s136"
+end = 1112.94
+ja = "ナスの漬物を作るときに鮮やかな色を保たせるために"
+
+[[operations]]
+op = "edit"
+segment_id = "2-s137"
+start = 1113.13
+ja = "ナスと一緒に鉄釘などを入れるのはこのためである"
+
+[[operations]]
+op = "edit"
+segment_id = "2-s138"
+end = 1120.93
+ja = "果皮の色素ナスニンは"
+
+[[operations]]
+op = "edit"
+segment_id = "2-s139"
+start = 1121.09
+ja = "抗酸化作用があるアントシアニンの一種である"
+
+[[operations]]
+op = "split"
+source_id = "2-s140"
+gap = 0.16
+replacements = [
+ {segment_id = "2-s140.1", start = 1125.2432815, end = 1129.39, speaker = "speaker_0", ja = "果実は未熟で果肉や種子が柔らかいうちに"},
+ {segment_id = "2-s140.2", start = 1129.39, end = 1131.7432815000002, speaker = "speaker_0", ja = "回収し 食用とする"}
+]
+
+[[operations]]
+op = "edit"
+segment_id = "2-s141"
+ja = "野菜としての旬は初夏から初春"
+
+[[operations]]
+op = "edit"
+segment_id = "2-s142"
+end = 1138.84
+ja = "6月から9月で"
+
+[[operations]]
+op = "edit"
+segment_id = "2-s143"
+start = 1139.02
+ja = "果皮は変色がなく張りツヤがあり"
+
+[[operations]]
+op = "merge"
+source_ids = ["2-s145","2-s146"]
+merged_id = "2-s145"
+ja = "ただし 萼片のトゲに関しては"
+
+[[operations]]
+op = "edit"
+segment_id = "2-s145"
+end = 1150.02
+
+[[operations]]
+op = "edit"
+segment_id = "2-s147"
+start = 1150.21
+ja = "生産上 管理作業の妨げとなったり"
+
+[[operations]]
+op = "edit"
+segment_id = "2-s148"
+ja = "輸送時に果皮を傷つける原因となるため"
+
+[[operations]]
+op = "edit"
+segment_id = "2-s149"
+ja = "とげなし性品種も育成されるようになっており"
+
+[[operations]]
+op = "edit"
+segment_id = "2-s151"
+end = 1170.81
+ja = "ナスは味や香りに癖がないが皮の下の部分に苦味がある"
+
+[[operations]]
+op = "edit"
+segment_id = "2-s152"
+start = 1171.58
+ja = "また 産地や品種によりアクの多い少ないに差がある"
+
+[[operations]]
+op = "edit"
+segment_id = "2-s153"
+end = 1183.35
+ja = "料理は蒸し物 煮物 炒め物や漬物など"
+
+[[operations]]
+op = "edit"
+segment_id = "2-s154"
+start = 1183.54
+ja = "幅広く使われている"
+
+[[operations]]
+op = "edit"
+segment_id = "2-s155"
+end = 1188.75
+ja = "特に油との相性が良く"
+
+[[operations]]
+op = "edit"
+segment_id = "2-s156"
+start = 1188.91
+ja = "炒めたり揚げたりすると柔らかくなり美味しく食べられる"
+
+[[operations]]
+op = "edit"
+segment_id = "2-s157"
+end = 1197.61
+ja = "ナスは体を冷やす作用があることから"
+
+[[operations]]
+op = "edit"
+segment_id = "2-s158"
+start = 1197.77
+end = 1201.33
+ja = "夏に食べるのには向いている野菜と言えるが"
+
+[[operations]]
+op = "edit"
+segment_id = "2-s159"
+start = 1201.49
+end = 1205.15
+ja = "多く摂取すると体を冷やしすぎてしまうため"
+
+[[operations]]
+op = "edit"
+segment_id = "2-s160"
+start = 1205.31
+
+[[operations]]
+op = "split"
+source_id = "2-s160"
+gap = 0.16
+replacements = [
+ {segment_id = "2-s160.1", start = 1205.31, end = 1208.41, speaker = "speaker_0", ja = "生姜などの体を温める作用がある食材と"},
+ {segment_id = "2-s160.2", start = 1208.41, end = 1211.1232815, speaker = "speaker_0", ja = "一緒に食べると良いとされる"}
+]
+
+[[operations]]
+op = "edit"
+segment_id = "2-s161"
+ja = "焼く 煮る 揚げるなどあらゆる方法で調理される"
+
+[[operations]]
+op = "edit"
+segment_id = "2-s162"
+end = 1221.13
+ja = "淡白な味で他の食材とも合わせやすく"
+
+[[operations]]
+op = "edit"
+segment_id = "2-s163"
+start = 1221.29
+ja = "また 油をよく吸収し相性が良い"
+
+[[operations]]
+op = "edit"
+segment_id = "2-s164"
+end = 1229.26
+ja = "野菜炒めなどで油を吸わせたくない場合は"
+
+[[operations]]
+op = "edit"
+segment_id = "2-s165"
+start = 1229.42
+end = 1234.42
+ja = "油を入れる前にナスを少量の水で軽く煮るように炒めて"
+
+[[operations]]
+op = "edit"
+segment_id = "2-s166"
+start = 1234.58
+
+[[operations]]
+op = "split"
+source_id = "2-s166"
+gap = 0.16
+replacements = [
+ {segment_id = "2-s166.1", start = 1234.58, end = 1238.19, speaker = "speaker_0", ja = "スポンジ状の実に水分を含ませてやると"},
+ {segment_id = "2-s166.2", start = 1238.19, end = 1240.1232815, speaker = "speaker_0", ja = "油を吸いにくくなる"}
+]
+
+[[operations]]
+op = "split"
+source_id = "2-s167"
+gap = 0.16
+replacements = [
+ {segment_id = "2-s167.1", start = 1241.0832815, end = 1243.22, speaker = "speaker_0", ja = "皮も薄く柔らかいので"},
+ {segment_id = "2-s167.2", start = 1243.22, end = 1246.0632815000001, speaker = "speaker_0", ja = "剥がさずに調理されることが多い"}
+]
+
+[[operations]]
+op = "edit"
+segment_id = "2-s168"
+end = 1251.36
+ja = "果実を切ったら切り口からアクが回って酸化が始まり"
+
+[[operations]]
+op = "edit"
+segment_id = "2-s169"
+start = 1251.53
+ja = "放置すると次第に変色してくる"
+
+[[operations]]
+op = "edit"
+segment_id = "3-s1"
+end = 1258.47
+ja = "ナスはポリフェノール系化合物による"
+
+[[operations]]
+op = "edit"
+segment_id = "3-s2"
+start = 1258.63
+ja = "褐変を起こしやすい食材であり"
+
+[[operations]]
+op = "edit"
+segment_id = "3-s3"
+ja = "この褐変を防ぐために水につけるのが一般的で"
+
+[[operations]]
+op = "edit"
+segment_id = "3-s5"
+end = 1274.59
+ja = "しかし ナスニンは水溶性のため"
+
+[[operations]]
+op = "edit"
+segment_id = "3-s6"
+start = 1274.75
+end = 1278.79
+ja = "長時間水につけると流れ出てしまうため"
+
+[[operations]]
+op = "edit"
+segment_id = "3-s7"
+start = 1278.95
+
+[[operations]]
+op = "split"
+source_id = "3-s7"
+gap = 0.16
+replacements = [
+ {segment_id = "3-s7.1", start = 1278.95, end = 1283.02, speaker = "speaker_0", ja = "調理する直前に切ってすぐに加熱調理すれば"},
+ {segment_id = "3-s7.2", start = 1283.02, end = 1285.828083, speaker = "speaker_0", ja = "ナスニンの損失は少なく済む"}
+]
+
+[[operations]]
+op = "edit"
+segment_id = "3-s8"
+end = 1291.91
+ja = "また ナス科植物なのでアルカロイド（アク）を多く含み"
+
+[[operations]]
+op = "edit"
+segment_id = "3-s9"
+start = 1292.1
+ja = "一部の品種を除き生食はされない"
+
+[[operations]]
+op = "edit"
+segment_id = "3-s10"
+end = 1300.29
+ja = "加熱調理しない場合は漬物にするか"
+
+[[operations]]
+op = "edit"
+segment_id = "3-s11"
+start = 1300.46
+ja = "塩もみでアク抜きしてから供される"
+
+[[operations]]
+op = "split"
+source_id = "3-s13"
+gap = 0.16
+replacements = [
+ {segment_id = "3-s13.1", start = 1310.148083, end = 1312.07, speaker = "speaker_0", ja = "多くの栽培品種は"},
+ {segment_id = "3-s13.2", start = 1312.07, end = 1315.488083, speaker = "speaker_0", ja = "品種改良によりアクが少なくなっている"}
+]
+
+[[operations]]
+op = "edit"
+segment_id = "3-s14"
+end = 1320.24
+ja = "アクは空気に触れると酸化して出てくるため"
+
+[[operations]]
+op = "edit"
+segment_id = "3-s15"
+start = 1320.4
+ja = "切ったらすぐに調理してしまえば水につけなくても良い"
+
+[[operations]]
+op = "edit"
+segment_id = "3-s16"
+end = 1328.74
+ja = "大阪の泉州水茄子など"
+
+[[operations]]
+op = "edit"
+segment_id = "3-s17"
+start = 1328.9
+end = 1333.13
+ja = "水なすと呼ばれる一部の品種は生食が可能で"
+
+[[operations]]
+op = "edit"
+segment_id = "3-s18"
+start = 1333.29
+
+[[operations]]
+op = "split"
+source_id = "3-s18"
+gap = 0.16
+replacements = [
+ {segment_id = "3-s18.1", start = 1333.29, end = 1337.58, speaker = "speaker_0", ja = "皮を剥いて味噌だれで食べることができるほか"},
+ {segment_id = "3-s18.2", start = 1337.58, end = 1339.968083, speaker = "speaker_0", ja = "漬物（ぬか漬け）などにもする"}
+]
+
+[[operations]]
+op = "edit"
+segment_id = "3-s19"
+end = 1346.58
+ja = "日本ではしぎ焼き 揚げ出し 麻婆茄子"
+
+[[operations]]
+op = "edit"
+segment_id = "3-s20"
+start = 1346.87
+ja = "浅漬け ぬか漬けなどにして食べられる"
+
+[[operations]]
+op = "edit"
+segment_id = "3-s21"
+ja = "長ナスは肉質が柔らかく"
+
+[[operations]]
+op = "edit"
+segment_id = "3-s22"
+ja = "素焼きにして焼きなすに向く"
+
+[[operations]]
+op = "edit"
+segment_id = "3-s23"
+ja = "一口なすとも呼ばれる民田なすは丸ごと辛子漬けに"
+
+[[operations]]
+op = "edit"
+segment_id = "3-s24"
+ja = "水なすはぬか漬けにされることが多い"
+
+[[operations]]
+op = "edit"
+segment_id = "3-s25"
+ja = "しぎ焼き"
+
+[[operations]]
+op = "edit"
+segment_id = "3-s28"
+ja = "なす田楽"
+
+[[operations]]
+op = "edit"
+segment_id = "3-s29"
+ja = "焼きなす"
+
+[[operations]]
+op = "edit"
+segment_id = "3-s30"
+ja = "なすの味噌炒め"
+
+[[operations]]
+op = "edit"
+segment_id = "3-s35"
+end = 1384.02
+
+[[operations]]
+op = "edit"
+segment_id = "3-s39"
+ja = "ナスジャム"
+
+[[operations]]
+op = "edit"
+segment_id = "3-s40"
+ja = "地三鮮"
+
+[[operations]]
+op = "edit"
+segment_id = "3-s41"
+ja = "チスト・マンチェゴ"
+
+[[operations]]
+op = "edit"
+segment_id = "3-s42"
+end = 1395.71
+
+[[operations]]
+op = "edit"
+segment_id = "3-s44"
+end = 1403.2
+ja = "乾燥と低温に弱いため紙袋などに入れて"
+
+[[operations]]
+op = "edit"
+segment_id = "3-s45"
+start = 1403.43
+ja = "風通しの良い10〜15度ほどの冷暗所に保存する"
+
+[[operations]]
+op = "edit"
+segment_id = "3-s46"
+end = 1413.57
+ja = "ただし 気温が高い時期に保存したいときには"
+
+[[operations]]
+op = "edit"
+segment_id = "3-s47"
+start = 1413.88
+ja = "ラップなどに包み 冷蔵庫に入れれば2〜3日ほどは持つ"
+
+[[operations]]
+op = "split"
+source_id = "3-s48"
+gap = 0.16
+replacements = [
+ {segment_id = "3-s48.1", start = 1420.5680830000001, end = 1422.57, speaker = "speaker_0", ja = "ただし 冷蔵すると"},
+ {segment_id = "3-s48.2", start = 1422.57, end = 1426.668083, speaker = "speaker_0", ja = "皮も果肉も固くなってしまい風味も落ちる"}
+]
+
+[[operations]]
+op = "edit"
+segment_id = "3-s49"
+end = 1431.95
+ja = "実を薄くスライスして天日で乾燥させて"
+
+[[operations]]
+op = "edit"
+segment_id = "3-s50"
+start = 1432.11
+ja = "干しナスにすると長期保存も可能である"
+
+[[operations]]
+op = "merge"
+source_ids = ["3-s51","3-s52","3-s53","3-s54"]
+merged_id = "3-s51"
+ja = "ナスの果実 茎 ヘタ 根"
+
+[[operations]]
+op = "edit"
+segment_id = "3-s55"
+end = 1445.54
+ja = "花などは薬用にできるため 民間療法で"
+
+[[operations]]
+op = "merge"
+source_ids = ["3-s56","3-s57","3-s58"]
+merged_id = "3-s56"
+ja = "打ち身 捻挫 やけど しもやけ"
+
+[[operations]]
+op = "edit"
+segment_id = "3-s56"
+start = 1445.75
+
+[[operations]]
+op = "merge"
+source_ids = ["3-s59","3-s60","3-s61"]
+merged_id = "3-s59"
+ja = "腫れ物 イボ あかぎれ"
+
+[[operations]]
+op = "edit"
+segment_id = "3-s63"
+ja = "果実は茄子（かし）"
+
+[[operations]]
+op = "edit"
+segment_id = "3-s64"
+ja = "ヘタは茄蔕（かてい）と称して生薬になる"
+
+[[operations]]
+op = "merge"
+source_ids = ["3-s65","3-s66"]
+merged_id = "3-s65"
+ja = "打ち身 捻挫 軽いやけどには"
+
+[[operations]]
+op = "edit"
+segment_id = "3-s67"
+start = 1466.98
+end = 1469.71
+ja = "十分に冷やした果実を縦切りにして"
+
+[[operations]]
+op = "edit"
+segment_id = "3-s65"
+end = 1466.73
+
+[[operations]]
+op = "edit"
+segment_id = "3-s68"
+start = 1469.87
+
+[[operations]]
+op = "split"
+source_id = "3-s68"
+gap = 0.16
+replacements = [
+ {segment_id = "3-s68.1", start = 1469.87, end = 1473.63, speaker = "speaker_0", ja = "切り口を患部に当てることを何度も繰り返すと"},
+ {segment_id = "3-s68.2", start = 1473.63, end = 1475.788083, speaker = "speaker_0", ja = "効果があると言われている"}
+]
+
+[[operations]]
+op = "edit"
+segment_id = "3-s69"
+end = 1481.27
+ja = "しもやけには乾燥した茎10〜20gを"
+
+[[operations]]
+op = "edit"
+segment_id = "3-s70"
+start = 1481.48
+ja = "水600ccで煎じた液（水性エキス）で患部を洗う"
+
+[[operations]]
+op = "edit"
+segment_id = "3-s71"
+end = 1491.95
+ja = "腫れ物には乾燥したヘタ10gを"
+
+[[operations]]
+op = "edit"
+segment_id = "3-s72"
+start = 1492.11
+ja = "600ccの水で煎じた液で患部を湿布する"
+
+[[operations]]
+op = "edit"
+segment_id = "3-s73"
+ja = "イボには切り口で直接患部をこする"
+
+[[operations]]
+op = "edit"
+segment_id = "3-s74"
+end = 1506.71
+ja = "あかぎれでは乾燥した根10〜20gを"
+
+[[operations]]
+op = "edit"
+segment_id = "3-s75"
+start = 1506.87
+ja = "同様に煎じた液を患部につける"
+
+[[operations]]
+op = "edit"
+segment_id = "3-s76"
+end = 1515.08
+ja = "二日酔いの場合では乾燥した花とクズの花を"
+
+[[operations]]
+op = "edit"
+segment_id = "3-s77"
+start = 1515.25
+
+[[operations]]
+op = "split"
+source_id = "3-s77"
+gap = 0.16
+replacements = [
+ {segment_id = "3-s77.1", start = 1515.25, end = 1519.59, speaker = "speaker_0", ja = "各5gずつ入れた水400ccを煎じて"},
+ {segment_id = "3-s77.2", start = 1519.59, end = 1522.668083, speaker = "speaker_0", ja = "服用すると良いと言われている"}
+]
+
+[[operations]]
+op = "edit"
+segment_id = "3-s78"
+end = 1528.12
+ja = "ナスのヘタの黒焼きを作って粉末状にして"
+
+[[operations]]
+op = "edit"
+segment_id = "3-s79"
+start = 1528.29
+end = 1531.87
+ja = "食塩を混ぜたものは歯磨き粉代わりになり"
+
+[[operations]]
+op = "edit"
+segment_id = "3-s80"
+start = 1532.07
+ja = "歯槽膿漏 歯痛"
+
+[[operations]]
+op = "edit"
+segment_id = "3-s82"
+end = 1543.53
+ja = "痔には果実を黒焼きにして粉末にしたものを"
+
+[[operations]]
+op = "edit"
+segment_id = "3-s83"
+start = 1543.85
+ja = "1日量1g 1日3回服用する用法が知られる"
+
+[[operations]]
+op = "edit"
+segment_id = "3-s84"
+end = 1556.17
+ja = "2024年1月にはナスのヘタに含まれる天然化合物が"
+
+[[operations]]
+op = "edit"
+segment_id = "3-s85"
+start = 1556.33
+end = 1560.16
+ja = "子宮頸がん細胞に抗腫瘍効果があることが"
+
+[[operations]]
+op = "edit"
+segment_id = "3-s86"
+start = 1560.32
+ja = "名古屋大学の研究チームの実験で明らかになった"
+
+[[operations]]
+op = "edit"
+segment_id = "3-s87"
+end = 1570.62
+ja = "同じウイルス系疾患の尖圭コンジローマで効果が確認され"
+
+[[operations]]
+op = "edit"
+segment_id = "3-s88"
+start = 1570.86
+ja = "ヒトの子宮頸がん細胞に応用し投与した結果"
+
+[[operations]]
+op = "edit"
+segment_id = "3-s89"
+ja = "細胞死を誘導することが確認された"
+
+[[operations]]
+op = "edit"
+segment_id = "3-s90"
+end = 1583.57
+ja = "将来的に作用が強すぎない抗がん剤などの"
+
+[[operations]]
+op = "edit"
+segment_id = "3-s91"
+start = 1583.73
+ja = "創薬が期待できるとしている"
+
+[[operations]]
+op = "edit"
+segment_id = "3-s93"
+start = 1592.03
+end = 1594.23
+ja = "あると考えられてきたことから"
+
+[[operations]]
+op = "edit"
+segment_id = "3-s92"
+end = 1591.87
+ja = "ナスには鎮静 消炎の効果が"
+
+[[operations]]
+op = "edit"
+segment_id = "3-s94"
+start = 1594.4
+
+[[operations]]
+op = "split"
+source_id = "3-s94"
+gap = 0.16
+replacements = [
+ {segment_id = "3-s94.1", start = 1594.4, end = 1598.45, speaker = "speaker_0", ja = "日本では昔からナスを食べると体温を下げて"},
+ {segment_id = "3-s94.2", start = 1598.45, end = 1600.768083, speaker = "speaker_0", ja = "のぼせに有効とされてきた"}
+]
+
+[[operations]]
+op = "split"
+source_id = "3-s96"
+gap = 0.16
+replacements = [
+ {segment_id = "3-s96.1", start = 1603.688083, end = 1605.65, speaker = "speaker_0", ja = "初夢の縁起物"},
+ {segment_id = "3-s96.2", start = 1605.65, end = 1610.248083, speaker = "speaker_0", ja = "古来から「一富士 二鷹 三茄子」とされる"}
+]
+
+[[operations]]
+op = "split"
+source_id = "3-s97"
+gap = 0.16
+replacements = [
+ {segment_id = "3-s97.1", start = 1610.748083, end = 1614.12, speaker = "speaker_0", ja = "盂蘭盆会にはナスで馬をかたどって"},
+ {segment_id = "3-s97.2", start = 1614.12, end = 1617.0280830000002, speaker = "speaker_0", ja = "祖先の霊に供える風習がある"}
+]
+
+[[operations]]
+op = "edit"
+segment_id = "3-s98"
+end = 1620.96
+ja = "お盆の期間中には故人の霊魂が"
+
+[[operations]]
+op = "edit"
+segment_id = "3-s99"
+start = 1621.18
+end = 1625.38
+ja = "この世とあの世を行き来するための乗り物として"
+
+[[operations]]
+op = "edit"
+segment_id = "3-s100"
+start = 1625.64
+ja = "「精霊馬」と呼ばれるキュウリやナスで作る動物を用意する"
+
+[[operations]]
+op = "edit"
+segment_id = "3-s101"
+ja = "4本の麻幹あるいはマッチ棒"
+
+[[operations]]
+op = "merge"
+source_ids = ["3-s103","3-s104"]
+merged_id = "3-s103"
+ja = "馬 牛とする"
+
+[[operations]]
+op = "edit"
+segment_id = "3-s105"
+end = 1644.88
+ja = "キュウリは足の速い馬に見立てられ"
+
+[[operations]]
+op = "edit"
+segment_id = "3-s106"
+start = 1645.04
+ja = "あの世から早く家に戻ってくるように"
+
+[[operations]]
+op = "edit"
+segment_id = "3-s107"
+end = 1651.39
+ja = "ナスは歩みの遅い牛に見立てられ"
+
+[[operations]]
+op = "edit"
+segment_id = "3-s108"
+start = 1651.57
+ja = "この世からあの世に帰るのが少しでも遅くなるように"
+
+[[operations]]
+op = "edit"
+segment_id = "3-s109"
+end = 1660.39
+ja = "また 供え物を牛に乗せて"
+
+[[operations]]
+op = "edit"
+segment_id = "3-s110"
+start = 1660.57
+ja = "あの世へ持ち帰ってもらうとの願いが込められている"
+
+[[operations]]
+op = "edit"
+segment_id = "3-s111"
+end = 1668.53
+ja = "七夕の「七夕馬」に"
+
+[[operations]]
+op = "edit"
+segment_id = "3-s112"
+start = 1668.74
+
+[[operations]]
+op = "split"
+source_id = "3-s112"
+gap = 0.16
+replacements = [
+ {segment_id = "3-s112.1", start = 1668.74, end = 1672.06, speaker = "speaker_0", ja = "真菰や藁などの材料の代わりに"},
+ {segment_id = "3-s112.2", start = 1672.06, end = 1674.388083, speaker = "speaker_0", ja = "キュウリやナスを使う地域もある"}
+]
+
+[[operations]]
+op = "edit"
+segment_id = "3-s113"
+ja = "子供の嫌いな野菜として挙げられることが多い"
+
+[[operations]]
+op = "edit"
+segment_id = "3-s114"
+end = 1683.93
+ja = "二宮尊徳は夏前にナスを食べたところ"
+
+[[operations]]
+op = "edit"
+segment_id = "3-s115"
+start = 1684.09
+ja = "秋茄子の味がしたため冷夏になることを予測した"
+
+[[operations]]
+op = "edit"
+segment_id = "3-s116"
+end = 1693.83
+ja = "「毒キノコでもナスと一緒に調理すれば中毒しない」"
+
+[[operations]]
+op = "edit"
+segment_id = "3-s117"
+start = 1694.07
+ja = "とする言い伝えがあるが全くの迷信であり"
+
+[[operations]]
+op = "edit"
+segment_id = "3-s118"
+ja = "ナスにそのような効用は存在しない"
+
+[[operations]]
+op = "edit"
+segment_id = "3-s119"
+end = 1706.29
+ja = "中国では日本人が写真を撮るときに言う"
+
+[[operations]]
+op = "edit"
+segment_id = "3-s120"
+start = 1706.48
+ja = "「はい チーズ」の掛け声のように"
+
+[[operations]]
+op = "merge"
+source_ids = ["3-s121","3-s122","3-s123"]
+merged_id = "3-s121"
+ja = "「一 二 三 茄子」と言う文化がある"
+
+[[operations]]
+op = "edit"
+segment_id = "3-s124"
+end = 1717.55
+ja = "茄子の「子」を発音した際に"
+
+[[operations]]
+op = "edit"
+segment_id = "3-s125"
+start = 1717.74
+ja = "口が横に広がり笑顔が作りやすいためである"
+
+[[operations]]
+op = "edit"
+segment_id = "3-s126"
+ja = "茄子紺"
+
+[[operations]]
+op = "edit"
+segment_id = "3-s127"
+ja = "ナスの実のような紫みの濃い紺色のこと"
+
+[[operations]]
+op = "edit"
+segment_id = "3-s128"
+ja = "江戸時代から使われる色名"
+
+[[operations]]
+op = "edit"
+segment_id = "3-s129"
+ja = "「秋茄子は嫁に食わすな」"
+
+[[operations]]
+op = "edit"
+segment_id = "3-s131"
+end = 1745.01
+ja = "一つは秋のナスがシャキッと歯切れよく美味しいので"
+
+[[operations]]
+op = "edit"
+segment_id = "3-s132"
+start = 1745.24
+ja = "嫁にはもったいないという解釈"
+
+[[operations]]
+op = "merge"
+source_ids = ["3-s134","3-s135"]
+merged_id = "3-s134"
+ja = "嫁には呉れじ 棚に置くとも」"
+
+[[operations]]
+op = "edit"
+segment_id = "3-s134"
+start = 1752.65
+
+[[operations]]
+op = "edit"
+segment_id = "3-s133"
+end = 1752.41
+ja = "「秋茄子 わささの糟に漬けまぜて"
+
+[[operations]]
+op = "edit"
+segment_id = "3-s136"
+end = 1758.71
+ja = "という歌が元になっており"
+
+[[operations]]
+op = "edit"
+segment_id = "3-s137"
+start = 1758.88
+ja = "嫁を憎む姑の心境を示しているという"
+
+[[operations]]
+op = "edit"
+segment_id = "3-s138"
+end = 1766.92
+ja = "二つ目は「嫁」とはネズミのことで"
+
+[[operations]]
+op = "edit"
+segment_id = "3-s139"
+start = 1767.13
+
+[[operations]]
+op = "split"
+source_id = "3-s139"
+gap = 0.16
+replacements = [
+ {segment_id = "3-s139.1", start = 1767.13, end = 1769.99, speaker = "speaker_0", ja = "美味しく栄養価の高い秋茄子を"},
+ {segment_id = "3-s139.2", start = 1769.99, end = 1773.608083, speaker = "speaker_0", ja = "ネズミが食べると増えて困るという解釈"}
+]
+
+[[operations]]
+op = "edit"
+segment_id = "3-s140"
+end = 1780.15
+ja = "なお 前日の歌で「嫁には呉れじ」の「嫁」とは"
+
+[[operations]]
+op = "edit"
+segment_id = "3-s141"
+start = 1780.32
+end = 1784.64
+ja = "「嫁が君」（ネズミのこと）の略であり"
+
+[[operations]]
+op = "edit"
+segment_id = "3-s142"
+start = 1784.8
+
+[[operations]]
+op = "split"
+source_id = "3-s142"
+gap = 0.16
+replacements = [
+ {segment_id = "3-s142.1", start = 1784.8, end = 1788.94, speaker = "speaker_0", ja = "それを嫁 姑の「嫁」と解するのは"},
+ {segment_id = "3-s142.2", start = 1788.94, end = 1792.0480830000001, speaker = "speaker_0", ja = "後世に生じた誤解であるとする説もある"}
+]
+
+[[operations]]
+op = "merge"
+source_ids = ["3-s143","3-s144","3-s145"]
+merged_id = "3-s143"
+ja = "『広辞苑』第三版「あきなすび」の項"
+
+[[operations]]
+op = "edit"
+segment_id = "3-s146"
+end = 1801.03
+ja = "三つ目は秋茄子は種子が少なく"
+
+[[operations]]
+op = "edit"
+segment_id = "3-s147"
+start = 1801.22
+ja = "アクが強いのでお腹が冷えやすくなる"
+
+[[operations]]
+op = "split"
+source_id = "3-s148"
+gap = 0.16
+replacements = [
+ {segment_id = "3-s148.1", start = 1805.468083, end = 1808.57, speaker = "speaker_0", ja = "子供が生まれにくくなると困るので"},
+ {segment_id = "3-s148.2", start = 1808.57, end = 1810.808083, speaker = "speaker_0", ja = "嫁を案じたという解釈"}
+]
+
+[[operations]]
+op = "edit"
+segment_id = "3-s149"
+ja = "「茄子は性寒利"
+
+[[operations]]
+op = "edit"
+segment_id = "3-s151"
+end = 1820.11
+ja = "女人はよく子宮を破る」"
+
+[[operations]]
+op = "edit"
+segment_id = "4-s1"
+start = 1820.37
+ja = "『養生訓』などから"
+
+[[operations]]
+op = "edit"
+segment_id = "4-s3"
+ja = "ナスは熱帯の植物であり"
+
+[[operations]]
+op = "edit"
+segment_id = "4-s5"
+start = 1833.97
+ja = "発芽力のある種子を得ることが難しい"
+
+[[operations]]
+op = "edit"
+segment_id = "4-s4"
+end = 1833.79
+ja = "8月上旬までに開花 結実した実でなければ"
+
+[[operations]]
+op = "merge"
+source_ids = ["4-s6","4-s7"]
+merged_id = "4-s6"
+ja = "そこから「秋ナスは子孫が絶えると困る」"
+
+[[operations]]
+op = "edit"
+segment_id = "4-s9"
+ja = "「親の小言と茄子の花は 千に一つの無駄もない」"
+
+[[operations]]
+op = "edit"
+segment_id = "4-s10"
+end = 1855.83
+ja = "ナスの花には徒花がほとんど現れないことから"
+
+[[operations]]
+op = "edit"
+segment_id = "4-s11"
+start = 1856.02
+ja = "将来を思う親の意見に耳を傾けよという意味のことわざ"
+
+[[operations]]
+op = "edit"
+segment_id = "4-s12"
+ja = "「瓜の蔓には茄子はならぬ」"
+
+[[operations]]
+op = "edit"
+segment_id = "4-s13"
+end = 1868.61
+ja = "非凡な子供を茄子に例えて"
+
+[[operations]]
+op = "edit"
+segment_id = "4-s14"
+start = 1868.83
+ja = "平凡な親からは非凡な子は生まれないという意味"
+
+[[operations]]
+op = "edit"
+segment_id = "4-s15"
+ja = "似たことわざとして「蛙の子は蛙」がある"
+
+[[operations]]
+op = "edit"
+segment_id = "4-s17"
+end = 1884.64
+ja = "原産地はインドの東部が有力とされ"
+
+[[operations]]
+op = "edit"
+segment_id = "4-s18"
+start = 1884.83
+ja = "インドでは有史以前から栽培されていたと考えられている"
+
+[[operations]]
+op = "edit"
+segment_id = "4-s19"
+end = 1893.14
+ja = "実際にここに近い地域では"
+
+[[operations]]
+op = "edit"
+segment_id = "4-s20"
+start = 1893.36
+ja = "多様なナス類と美容文化が見られるという"
+
+[[operations]]
+op = "edit"
+segment_id = "4-s22"
+start = 1901.52
+ja = "5世紀ごろに渡ったと考えられており"
+
+[[operations]]
+op = "edit"
+segment_id = "4-s21"
+end = 1901.36
+ja = "その後 ビルマを経由して中国へ"
+
+[[operations]]
+op = "edit"
+segment_id = "4-s28"
+end = 1923.04
+ja = "日本では見られないような"
+
+[[operations]]
+op = "merge"
+source_ids = ["4-s29","4-s30","4-s31"]
+merged_id = "4-s29"
+ja = "赤 黄 緑 白などカラフルで"
+
+[[operations]]
+op = "edit"
+segment_id = "4-s29"
+start = 1923.23
+
+[[operations]]
+op = "edit"
+segment_id = "4-s33"
+end = 1937.74
+ja = "日本には7世紀から8世紀ごろに中国から伝わり"
+
+[[operations]]
+op = "edit"
+segment_id = "4-s34"
+start = 1938.01
+end = 1941.06
+ja = "奈良時代から食されていたと言われ"
+
+[[operations]]
+op = "edit"
+segment_id = "4-s35"
+start = 1941.26
+
+[[operations]]
+op = "split"
+source_id = "4-s35"
+gap = 0.16
+replacements = [
+ {segment_id = "4-s35.1", start = 1941.26, end = 1943.91, speaker = "speaker_0", ja = "東大寺正倉院の古文書で"},
+ {segment_id = "4-s35.2", start = 1943.91, end = 1947.49, speaker = "speaker_0", ja = "「天平勝宝二年 茄子進上」"},
+ {segment_id = "4-s35.3", start = 1947.49, end = 1951.007042, speaker = "speaker_0", ja = "とあるのが日本最後の記録である"}
+]
+
+[[operations]]
+op = "edit"
+segment_id = "4-s36"
+ja = "平城京の長屋王邸宅跡から出土した木簡に"
+
+[[operations]]
+op = "edit"
+segment_id = "4-s37"
+end = 1962.38
+ja = "『進物 加須津毛瓜 加須津韓奈須比』"
+
+[[operations]]
+op = "edit"
+segment_id = "4-s38"
+start = 1962.57
+ja = "との記述があり"
+
+[[operations]]
+op = "edit"
+segment_id = "4-s39"
+end = 1966.65
+ja = "高位の者への進物に"
+
+[[operations]]
+op = "edit"
+segment_id = "4-s40"
+start = 1966.84
+ja = "ナスの粕漬けが使われていたことが判明した"
+
+[[operations]]
+op = "edit"
+segment_id = "4-s41"
+ja = "また 正倉院文書には"
+
+[[operations]]
+op = "merge"
+source_ids = ["4-s42","4-s43"]
+merged_id = "4-s42"
+ja = "「天平六年（734年）"
+
+[[operations]]
+op = "merge"
+source_ids = ["4-s45","4-s46"]
+merged_id = "4-s45"
+ja = "をはじめとして多数の「茄子」の記述が見られる"
+
+[[operations]]
+op = "edit"
+segment_id = "4-s45"
+start = 1985.38
+
+[[operations]]
+op = "edit"
+segment_id = "4-s44"
+end = 1985.15
+ja = "茄子十一斛 直一貫三百五十六文」"
+
+[[operations]]
+op = "edit"
+segment_id = "4-s47"
+end = 1994.51
+ja = "平安時代中期に編纂された『延喜式』には"
+
+[[operations]]
+op = "edit"
+segment_id = "4-s48"
+start = 1994.69
+ja = "ナスの栽培方法の記載が見られる"
+
+[[operations]]
+op = "merge"
+source_ids = ["4-s49","4-s50"]
+merged_id = "4-s49"
+ja = "1600年ごろ 静岡県三保では"
+
+[[operations]]
+op = "split"
+source_id = "4-s51"
+gap = 0.16
+replacements = [
+ {segment_id = "4-s51.1", start = 2003.207042, end = 2006.18, speaker = "speaker_0", ja = "地温が温まる砂地を利用した"},
+ {segment_id = "4-s51.2", start = 2006.18, end = 2009.827042, speaker = "speaker_0", ja = "日本初の促成栽培がナスで始まり"}
+]
+
+[[operations]]
+op = "split"
+source_id = "4-s52"
+gap = 0.16
+replacements = [
+ {segment_id = "4-s52.1", start = 2010.487042, end = 2012.44, speaker = "speaker_0", ja = "旬の早い「折戸なす」が"},
+ {segment_id = "4-s52.2", start = 2012.44, end = 2015.5670420000001, speaker = "speaker_0", ja = "徳川家康にも献上されたと言われる"}
+]
+
+[[operations]]
+op = "edit"
+segment_id = "4-s56"
+start = 2025.34
+ja = "庶民的な野菜となった"
+
+[[operations]]
+op = "edit"
+segment_id = "4-s55"
+end = 2025.18
+ja = "以降 日本人にとって馴染みのある"
+
+[[operations]]
+op = "edit"
+segment_id = "4-s57"
+end = 2035.14
+ja = "寛文年間（1661年〜1673年）には"
+
+[[operations]]
+op = "edit"
+segment_id = "4-s58"
+start = 2035.36
+end = 2039.96
+ja = "江戸でも旬を先取りするナスの促成栽培が広がり"
+
+[[operations]]
+op = "edit"
+segment_id = "4-s59"
+start = 2040.12
+end = 2044.03
+ja = "『農業全書』（1697年）には"
+
+[[operations]]
+op = "edit"
+segment_id = "4-s60"
+start = 2044.27
+end = 2051.82
+
+[[operations]]
+op = "split"
+source_id = "4-s60"
+gap = 0.16
+replacements = [
+ {segment_id = "4-s60.1", start = 2044.27, end = 2048.39, speaker = "speaker_0", ja = "「紫 白 青の三色あり"},
+ {segment_id = "4-s60.2", start = 2048.39, end = 2051.82, speaker = "speaker_0", ja = "又丸きあり長きあり」の記述があり"}
+]
+
+[[operations]]
+op = "edit"
+segment_id = "4-s61"
+start = 2052.01
+ja = "江戸時代から多くの品種が栽培されていたことがうかがえる"
+
+[[operations]]
+op = "merge"
+source_ids = ["4-s62","4-s63"]
+merged_id = "4-s62"
+ja = "1918年（大正7年）"
+
+[[operations]]
+op = "edit"
+segment_id = "4-s64"
+ja = "鹿児島県指宿市で温泉ナスの栽培が始められ"
+
+[[operations]]
+op = "edit"
+segment_id = "4-s66"
+start = 2071.58
+ja = "世界で最初の野菜のF1品種がナスで実用化され"
+
+[[operations]]
+op = "edit"
+segment_id = "4-s65"
+end = 2071.38
+ja = "1924年（大正13年）に"
+
+[[operations]]
+op = "edit"
+segment_id = "4-s67"
+end = 2080.57
+ja = "埼玉県農業試験場の柿崎洋一が"
+
+[[operations]]
+op = "edit"
+segment_id = "4-s68"
+start = 2080.75
+
+[[operations]]
+op = "split"
+source_id = "4-s68"
+gap = 0.16
+replacements = [
+ {segment_id = "4-s68.1", start = 2080.75, end = 2085.79, speaker = "speaker_0", ja = "「浦和交配1号」「浦和交配2号」を育成し"},
+ {segment_id = "4-s68.2", start = 2085.79, end = 2089.067042, speaker = "speaker_0", ja = "農家から「柿崎ナス」と呼ばれた"}
+]
+
+[[operations]]
+op = "edit"
+segment_id = "4-s69"
+end = 2093.19
+ja = "戦前の日本では果菜類の中で"
+
+[[operations]]
+op = "edit"
+segment_id = "4-s70"
+start = 2093.37
+
+[[operations]]
+op = "split"
+source_id = "4-s70"
+gap = 0.16
+replacements = [
+ {segment_id = "4-s70.1", start = 2093.37, end = 2096.98, speaker = "speaker_0", ja = "最も生産量が多いのがナスであったが"},
+ {segment_id = "4-s70.2", start = 2096.98, end = 2100.527042, speaker = "speaker_0", ja = "終戦後は生食できる野菜に抜かれた"}
+]
+
+[[operations]]
+op = "edit"
+segment_id = "4-s71"
+end = 2107.26
+ja = "1961年（昭和36年）に誕生した「千両」は"
+
+[[operations]]
+op = "edit"
+segment_id = "4-s72"
+start = 2107.42
+ja = "実の形と食味の良さからヒットし"
+
+[[operations]]
+op = "edit"
+segment_id = "4-s73"
+end = 2115.52
+ja = "1964年（昭和39年）には"
+
+[[operations]]
+op = "edit"
+segment_id = "4-s74"
+start = 2115.7
+ja = "さらに改良された「千両二号」がロングセラーとなった"
+
+[[operations]]
+op = "split"
+source_id = "2-s136"
+gap = 0.16
+replacements = [
+ {segment_id = "2-s136.1", start = 1107.9432815, end = 1110.38, speaker = "speaker_0", ja = "ナスの漬物を作るときに"},
+ {segment_id = "2-s136.2", start = 1110.38, end = 1112.94, speaker = "speaker_0", ja = "鮮やかな色を保たせるために"}
+]
+
+[[operations]]
+op = "split"
+source_id = "2-s151"
+gap = 0.16
+replacements = [
+ {segment_id = "2-s151.1", start = 1164.7232815000002, end = 1167.85, speaker = "speaker_0", ja = "ナスは味や香りに癖がないが"},
+ {segment_id = "2-s151.2", start = 1167.85, end = 1170.81, speaker = "speaker_0", ja = "皮の下の部分に苦味がある"}
+]
+
+[[operations]]
+op = "split"
+source_id = "2-s152"
+gap = 0.16
+replacements = [
+ {segment_id = "2-s152.1", start = 1171.58, end = 1174.13, speaker = "speaker_0", ja = "また 産地や品種により"},
+ {segment_id = "2-s152.2", start = 1174.13, end = 1176.8432815, speaker = "speaker_0", ja = "アクの多い少ないに差がある"}
+]
+
+[[operations]]
+op = "split"
+source_id = "2-s156"
+gap = 0.16
+replacements = [
+ {segment_id = "2-s156.1", start = 1188.91, end = 1190.94, speaker = "speaker_0", ja = "炒めたり揚げたりすると"},
+ {segment_id = "2-s156.2", start = 1190.94, end = 1193.5232815, speaker = "speaker_0", ja = "柔らかくなり美味しく食べられる"}
+]
+
+[[operations]]
+op = "split"
+source_id = "2-s161"
+gap = 0.16
+replacements = [
+ {segment_id = "2-s161.1", start = 1211.9432815, end = 1214.59, speaker = "speaker_0", ja = "焼く 煮る 揚げるなど"},
+ {segment_id = "2-s161.2", start = 1214.59, end = 1216.9032815, speaker = "speaker_0", ja = "あらゆる方法で調理される"}
+]
+
+[[operations]]
+op = "split"
+source_id = "2-s165"
+gap = 0.16
+replacements = [
+ {segment_id = "2-s165.1", start = 1229.42, end = 1231.16, speaker = "speaker_0", ja = "油を入れる前に"},
+ {segment_id = "2-s165.2", start = 1231.16, end = 1234.42, speaker = "speaker_0", ja = "ナスを少量の水で軽く煮るように炒めて"}
+]
+
+[[operations]]
+op = "split"
+source_id = "2-s168"
+gap = 0.16
+replacements = [
+ {segment_id = "2-s168.1", start = 1246.6032815, end = 1248.23, speaker = "speaker_0", ja = "果実を切ったら"},
+ {segment_id = "2-s168.2", start = 1248.23, end = 1251.36, speaker = "speaker_0", ja = "切り口からアクが回って酸化が始まり"}
+]
+
+[[operations]]
+op = "split"
+source_id = "3-s8"
+gap = 0.16
+replacements = [
+ {segment_id = "3-s8.1", start = 1287.128083, end = 1289.24, speaker = "speaker_0", ja = "また ナス科植物なので"},
+ {segment_id = "3-s8.2", start = 1289.24, end = 1291.91, speaker = "speaker_0", ja = "アルカロイド（アク）を多く含み"}
+]
+
+[[operations]]
+op = "split"
+source_id = "3-s15"
+gap = 0.16
+replacements = [
+ {segment_id = "3-s15.1", start = 1320.4, end = 1322.95, speaker = "speaker_0", ja = "切ったらすぐに調理してしまえば"},
+ {segment_id = "3-s15.2", start = 1322.95, end = 1324.848083, speaker = "speaker_0", ja = "水につけなくても良い"}
+]
+
+[[operations]]
+op = "split"
+source_id = "3-s47"
+gap = 0.16
+replacements = [
+ {segment_id = "3-s47.1", start = 1413.88, end = 1415.61, speaker = "speaker_0", ja = "ラップなどに包み"},
+ {segment_id = "3-s47.2", start = 1415.61, end = 1419.5480830000001, speaker = "speaker_0", ja = "冷蔵庫に入れれば2〜3日ほどは持つ"}
+]
+
+[[operations]]
+op = "split"
+source_id = "3-s84"
+gap = 0.16
+replacements = [
+ {segment_id = "3-s84.1", start = 1550.648083, end = 1552.99, speaker = "speaker_0", ja = "2024年1月には"},
+ {segment_id = "3-s84.2", start = 1552.99, end = 1556.17, speaker = "speaker_0", ja = "ナスのヘタに含まれる天然化合物が"}
+]
+
+[[operations]]
+op = "split"
+source_id = "3-s87"
+gap = 0.16
+replacements = [
+ {segment_id = "3-s87.1", start = 1565.688083, end = 1567.62, speaker = "speaker_0", ja = "同じウイルス系疾患の"},
+ {segment_id = "3-s87.2", start = 1567.62, end = 1570.62, speaker = "speaker_0", ja = "尖圭コンジローマで効果が確認され"}
+]
+
+[[operations]]
+op = "split"
+source_id = "3-s100"
+gap = 0.16
+replacements = [
+ {segment_id = "3-s100.1", start = 1625.64, end = 1627.72, speaker = "speaker_0", ja = "「精霊馬」と呼ばれる"},
+ {segment_id = "3-s100.2", start = 1627.72, end = 1631.008083, speaker = "speaker_0", ja = "キュウリやナスで作る動物を用意する"}
+]
+
+[[operations]]
+op = "split"
+source_id = "3-s108"
+gap = 0.16
+replacements = [
+ {segment_id = "3-s108.1", start = 1651.57, end = 1654.02, speaker = "speaker_0", ja = "この世からあの世に帰るのが"},
+ {segment_id = "3-s108.2", start = 1654.02, end = 1656.408083, speaker = "speaker_0", ja = "少しでも遅くなるように"}
+]
+
+[[operations]]
+op = "split"
+source_id = "4-s32"
+gap = 0.16
+replacements = [
+ {segment_id = "4-s32.1", start = 1927.687042, end = 1930.26, speaker = "speaker_0", ja = "形や大きさも様々なものが"},
+ {segment_id = "4-s32.2", start = 1930.26, end = 1932.347042, speaker = "speaker_0", ja = "市場に並ぶようになった"}
+]
+
+[[operations]]
+op = "split"
+source_id = "4-s61"
+gap = 0.16
+replacements = [
+ {segment_id = "4-s61.1", start = 2052.01, end = 2054.55, speaker = "speaker_0", ja = "江戸時代から多くの品種が"},
+ {segment_id = "4-s61.2", start = 2054.55, end = 2057.367042, speaker = "speaker_0", ja = "栽培されていたことがうかがえる"}
+]
+
+[[operations]]
+op = "split"
+source_id = "4-s74"
+gap = 0.16
+replacements = [
+ {segment_id = "4-s74.1", start = 2115.7, end = 2118.78, speaker = "speaker_0", ja = "さらに改良された「千両二号」が"},
+ {segment_id = "4-s74.2", start = 2118.78, end = 2120.307042, speaker = "speaker_0", ja = "ロングセラーとなった"}
+]

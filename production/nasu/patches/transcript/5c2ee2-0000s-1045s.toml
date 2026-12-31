@@ -1,0 +1,1494 @@
+created_by = "5c2ee2"
+start = 0
+end = 1045
+
+[[operations]]
+op="merge"
+source_ids=["1-s1","1-s2","1-s3","1-s4"]
+merged_id="1-s1"
+ja="ナス 茄子 茄 ナスビ"
+
+[[operations]]
+op="edit"
+segment_id="1-s5"
+end=12.85
+ja="学名 Solanum melongena は"
+
+[[operations]]
+op="edit"
+segment_id="1-s6"
+start=13.08
+ja="ナス科ナス属の植物"
+
+[[operations]]
+op="split"
+source_id="1-s10"
+gap=0.16
+replacements=[
+ {segment_id="1-s10",start=24.25,end=25.94,speaker="speaker_0",ja="クセのない味わいと"},
+ {segment_id="1-s10b",start=25.94,end=29.21,speaker="speaker_0",ja="火を通した時の滑らかな食感が特徴で"}
+]
+
+[[operations]]
+op="edit"
+segment_id="1-s14"
+end=40.25
+
+[[operations]]
+op="edit"
+segment_id="1-s16"
+ja="高さ60〜100cmになる"
+
+[[operations]]
+op="edit"
+segment_id="1-s18"
+ja="トゲは茎葉や萼片に見られるが"
+
+[[operations]]
+op="edit"
+segment_id="1-s19"
+ja="とげなし性品種も育成されている"
+
+[[operations]]
+op="edit"
+segment_id="1-s20"
+ja="葉は互生し"
+
+[[operations]]
+op="edit"
+segment_id="1-s21"
+ja="葉身は卵形楕円状で 葉脈は波打ち"
+
+[[operations]]
+op="edit"
+segment_id="1-s22"
+ja="葉柄に近いところでは左右非対称になる"
+
+[[operations]]
+op="split"
+source_id="1-s23"
+gap=0.16
+replacements=[
+ {segment_id="1-s23",start=68.55,end=72.2,speaker="speaker_0",ja="花は両性花で 紫色の花弁を中心に"},
+ {segment_id="1-s23b",start=72.2,end=74.91,speaker="speaker_0",ja="黄緑色の柱頭と子房があり"}
+]
+
+[[operations]]
+op="edit"
+segment_id="1-s24"
+ja="それを囲むように黄色の葯がつく"
+
+[[operations]]
+op="split"
+source_id="1-s25"
+gap=0.16
+replacements=[
+ {segment_id="1-s25",start=79.63,end=82.18,speaker="speaker_0",ja="日長の影響を受けることなく"},
+ {segment_id="1-s25b",start=82.18,end=84.31,speaker="speaker_0",ja="開花する中性植物である"}
+]
+
+[[operations]]
+op="edit"
+segment_id="1-s26"
+end=91.27
+[[operations]]
+op="split"
+source_id="1-s26"
+gap=0.22
+replacements=[
+ {segment_id="1-s26",start=85.79,end=87.7,speaker="speaker_0",ja="花期は夏から秋で"},
+ {segment_id="1-s26b",start=87.7,end=91.27,speaker="speaker_0",ja="葉腋と次の葉柄の途中に花柄を出して"}
+]
+[[operations]]
+op="edit"
+segment_id="1-s27"
+start=91.56
+ja="紫色の花を下向きに1個咲かせる"
+
+[[operations]]
+op="edit"
+segment_id="1-s28"
+end=100.6
+ja="稀にトマトのように一つの花柄に複数の花をつけるが"
+[[operations]]
+op="edit"
+segment_id="1-s29"
+start=100.79
+ja="その場合でも基部の1個以外は結実しない"
+
+[[operations]]
+op="edit"
+segment_id="1-s30"
+end=111.99
+[[operations]]
+op="split"
+source_id="1-s30"
+gap=0.25
+replacements=[
+ {segment_id="1-s30",start=105.63,end=109.26,speaker="speaker_0",ja="果実は品種によって形も色も様々で"},
+ {segment_id="1-s30b",start=109.26,end=111.99,speaker="speaker_0",ja="色は普通紫色であるが"}
+]
+[[operations]]
+op="edit"
+segment_id="1-s31"
+start=112.19
+ja="中には緑色 白色のものがある"
+
+[[operations]]
+op="split"
+source_id="1-s32"
+gap=0.17
+replacements=[
+ {segment_id="1-s32",start=116.37,end=118.46,speaker="speaker_0",ja="果皮や花弁の紫色は"},
+ {segment_id="1-s32b",start=118.46,end=121.73,speaker="speaker_0",ja="アントシアニン色素のナスニンに由来する"}
+]
+
+[[operations]]
+op="edit"
+segment_id="1-s33"
+end=124.88
+ja="種子は短卵型で無毛"
+[[operations]]
+op="merge"
+source_ids=["1-s34","1-s35"]
+merged_id="1-s34"
+ja="大きさは3.5×3.0×1.0mm程度で"
+[[operations]]
+op="edit"
+segment_id="1-s36"
+start=132.47
+ja="千粒重は4g程度"
+[[operations]]
+op="edit"
+segment_id="1-s34"
+start=125.22
+end=132.16
+[[operations]]
+op="edit"
+segment_id="1-s37"
+ja="有胚乳種子"
+[[operations]]
+op="edit"
+segment_id="1-s38"
+ja="子葉は地上性で 種子の殻"
+[[operations]]
+op="edit"
+segment_id="1-s39"
+ja="外種皮を持ち上げて地上に出てくる"
+[[operations]]
+op="edit"
+segment_id="1-s40"
+ja="このタイプの子葉は胚乳の栄養を吸い取る吸器"
+[[operations]]
+op="split"
+source_id="1-s41"
+gap=0.16
+replacements=[
+ {segment_id="1-s41",start=149.73,end=152.92,speaker="speaker_0",ja="および最初に光合成を行う器官という"},
+ {segment_id="1-s41b",start=152.92,end=154.59,speaker="speaker_0",ja="2つの役割がある"}
+]
+
+[[operations]]
+op="edit"
+segment_id="1-s42"
+ja="生態"
+[[operations]]
+op="edit"
+segment_id="1-s45"
+ja="着花位置は温度や日長の影響を受けるという"
+[[operations]]
+op="edit"
+segment_id="1-s46"
+end=172.31
+ja="質の良い種子を得るためには"
+[[operations]]
+op="edit"
+segment_id="1-s47"
+start=172.47
+ja="果実の登熟期間中は高温が望ましい"
+
+[[operations]]
+op="edit"
+segment_id="1-s49"
+end=183.12
+ja="ナスの場合 高温環境や紫外線照射によって"
+[[operations]]
+op="edit"
+segment_id="1-s50"
+start=183.28
+ja="深い休眠が誘導される"
+[[operations]]
+op="edit"
+segment_id="1-s51"
+end=189.69
+ja="どのような条件で休眠が誘導されるのかは"
+[[operations]]
+op="edit"
+segment_id="1-s52"
+start=190.0
+ja="種によって様々である"
+
+[[operations]]
+op="split"
+source_id="1-s53"
+gap=0.16
+replacements=[
+ {segment_id="1-s53",start=192.65,end=195.99,speaker="speaker_0",ja="草本植物の種子の休眠についての"},
+ {segment_id="1-s53b",start=195.99,end=199.47,speaker="speaker_0",ja="総説論文に中村などがある"}
+]
+[[operations]]
+op="split"
+source_id="1-s54"
+gap=0.31
+replacements=[
+ {segment_id="1-s54",start=200.37,end=204.12,speaker="speaker_0",ja="発芽には25度以上の高温が望ましく"},
+ {segment_id="1-s54b",start=204.12,end=207.33,speaker="speaker_0",ja="低温での発芽率は低く遅い"}
+]
+[[operations]]
+op="split"
+source_id="1-s55"
+gap=0.16
+replacements=[
+ {segment_id="1-s55",start=207.95,end=210.1,speaker="speaker_0",ja="さらに恒温状態よりは"},
+ {segment_id="1-s55b",start=210.1,end=213.51,speaker="speaker_0",ja="夜はいくらか低くなる変温が望ましい"}
+]
+
+[[operations]]
+op="split"
+source_id="1-s59"
+gap=0.26
+replacements=[
+ {segment_id="1-s59",start=223.73,end=226.87,speaker="speaker_0",ja="春の気温が十分暖かくなってきたら"},
+ {segment_id="1-s59b",start=226.87,end=228.57,speaker="speaker_0",ja="苗を植えて育てる"}
+]
+[[operations]]
+op="split"
+source_id="1-s60"
+gap=0.16
+replacements=[
+ {segment_id="1-s60",start=229.57,end=233.15,speaker="speaker_0",ja="苗は一般の種から育てただけのものと"},
+ {segment_id="1-s60b",start=233.15,end=234.73,speaker="speaker_0",ja="接ぎ木苗があるが"}
+]
+[[operations]]
+op="edit"
+segment_id="1-s61"
+ja="耐病性に優れているのは接ぎ木苗の方である"
+[[operations]]
+op="edit"
+segment_id="1-s63"
+ja="5〜10月で 夏の暑さによく耐える"
+[[operations]]
+op="split"
+source_id="1-s64"
+gap=0.2
+replacements=[
+ {segment_id="1-s64",start=247.35,end=250.58,speaker="speaker_0",ja="果菜の中では高温を好む性質で"},
+ {segment_id="1-s64b",start=250.58,end=254.19,speaker="speaker_0",ja="栽培適温は昼温28〜30度"}
+]
+[[operations]]
+op="edit"
+segment_id="1-s65"
+ja="夜温15〜28度とされ"
+[[operations]]
+op="merge"
+source_ids=["1-s67","1-s68"]
+merged_id="1-s67"
+ja="早いものは初夏 6月頃から収穫が始まり"
+[[operations]]
+op="edit"
+segment_id="1-s70"
+end=274.41
+ja="良い実を収穫するには伸び始めのわき芽摘みと"
+[[operations]]
+op="edit"
+segment_id="1-s71"
+start=274.78
+ja="夏場の水やりと追肥が重要になってくる"
+[[operations]]
+op="edit"
+segment_id="1-s73"
+start=286.02
+ja="混み入った葉を除いて 光線に当てるようにする"
+[[operations]]
+op="edit"
+segment_id="1-s72"
+end=285.75
+[[operations]]
+op="split"
+source_id="1-s72"
+gap=0.21
+replacements=[
+ {segment_id="1-s72",start=279.35,end=282.16,speaker="speaker_0",ja="実の着色は光線に敏感であり"},
+ {segment_id="1-s72b",start=282.16,end=285.75,speaker="speaker_0",ja="光線不足は発色不良の原因となるので"}
+]
+[[operations]]
+op="edit"
+segment_id="1-s74"
+end=293.08
+ja="大型サイズのプランター"
+[[operations]]
+op="edit"
+segment_id="1-s75"
+start=293.31
+ja="コンテナを使っても栽培することができる"
+[[operations]]
+op="edit"
+segment_id="1-s76"
+end=301.43
+ja="連作障害が出やすいので 接ぎ木苗を使わない場合は"
+[[operations]]
+op="edit"
+segment_id="1-s77"
+start=301.59
+ja="3〜5年はナス科の野菜を作っていない畑で育てる"
+[[operations]]
+op="edit"
+segment_id="1-s78"
+end=309.74
+ja="根は深く張る方であるため"
+[[operations]]
+op="edit"
+segment_id="1-s79"
+start=309.94
+ja="畑の元肥は深い位置に入れて 根張りを良くすると良い"
+
+[[operations]]
+op="edit"
+segment_id="1-s80"
+end=321.12
+[[operations]]
+op="split"
+source_id="1-s80"
+gap=0.21
+replacements=[
+ {segment_id="1-s80",start=315.67,end=317.17,speaker="speaker_0",ja="苗を作る場合は"},
+ {segment_id="1-s80b",start=317.17,end=321.12,speaker="speaker_0",ja="育苗箱などに種を4〜5cm間隔で蒔き"}
+]
+[[operations]]
+op="edit"
+segment_id="1-s81"
+start=321.38
+end=326.21
+[[operations]]
+op="split"
+source_id="1-s81"
+gap=0.16
+replacements=[
+ {segment_id="1-s81",start=321.38,end=324.52,speaker="speaker_0",ja="地温28〜30度になるように"},
+ {segment_id="1-s81b",start=324.52,end=326.21,speaker="speaker_0",ja="保温養生をすると"}
+]
+[[operations]]
+op="edit"
+segment_id="1-s82"
+start=326.37
+[[operations]]
+op="split"
+source_id="1-s82"
+gap=0.3
+replacements=[
+ {segment_id="1-s82",start=326.37,end=328.79,speaker="speaker_0",ja="発芽するので間引きを行い"},
+ {segment_id="1-s82b",start=328.79,end=332.73,speaker="speaker_0",ja="葉が1枚になったら育苗ポットに鉢上げする"}
+]
+
+[[operations]]
+op="edit"
+segment_id="1-s83"
+end=336.54
+ja="ただし ナスが育成期に入った頃"
+[[operations]]
+op="edit"
+segment_id="1-s84"
+start=336.72
+ja="急にしおれて枯れてしまう青枯病"
+[[operations]]
+op="edit"
+segment_id="1-s85"
+end=344.03
+ja="半枯病などの萎縮性障害が出ることが多いため"
+[[operations]]
+op="edit"
+segment_id="1-s86"
+start=344.32
+[[operations]]
+op="split"
+source_id="1-s86"
+gap=0.16
+replacements=[
+ {segment_id="1-s86",start=344.32,end=347.85,speaker="speaker_0",ja="対策として台木専用種の「赤ナス」などの"},
+ {segment_id="1-s86b",start=347.85,end=350.07,speaker="speaker_0",ja="台木に接ぐのが一般的で"}
+]
+
+[[operations]]
+op="edit"
+segment_id="1-s88"
+end=357.04
+ja="人工的な種子の発芽促進として"
+[[operations]]
+op="edit"
+segment_id="1-s89"
+start=357.22
+ja="植物ホルモンのジベレリン処理が有効である"
+[[operations]]
+op="edit"
+segment_id="1-s90"
+ja="ポリエチレングリコール浸漬も効果がある"
+[[operations]]
+op="edit"
+segment_id="1-s91"
+end=369.42
+ja="最低気温が15度を下回らなくなってから"
+[[operations]]
+op="edit"
+segment_id="1-s92"
+start=369.73
+ja="地域の気候に適した品種の苗を植え付ける"
+[[operations]]
+op="split"
+source_id="1-s93"
+gap=0.16
+replacements=[
+ {segment_id="1-s93",start=373.97,end=375.52,speaker="speaker_0",ja="乾燥を嫌うため"},
+ {segment_id="1-s93b",start=375.52,end=379.07,speaker="speaker_0",ja="藁やビニールなどでマルチングをすると良い"}
+]
+[[operations]]
+op="split"
+source_id="1-s94"
+gap=0.26
+replacements=[
+ {segment_id="1-s94",start=379.91,end=381.6,speaker="speaker_0",ja="苗が伸びてきたら"},
+ {segment_id="1-s94b",start=381.6,end=385.29,speaker="speaker_0",ja="主枝とすぐ下の勢いがある枝を残して"}
+]
+[[operations]]
+op="split"
+source_id="1-s95"
+gap=0.16
+replacements=[
+ {segment_id="1-s95",start=385.75,end=388.83,speaker="speaker_0",ja="二本仕立て あるいは三本仕立てで"},
+ {segment_id="1-s95b",start=388.83,end=390.71,speaker="speaker_0",ja="育てるのが基本である"}
+]
+[[operations]]
+op="split"
+source_id="1-s96"
+gap=0.18
+replacements=[
+ {segment_id="1-s96",start=391.71,end=394.33,speaker="speaker_0",ja="1株に1本支柱を立てて"},
+ {segment_id="1-s96b",start=394.33,end=398.53,speaker="speaker_0",ja="主枝と支柱を紐で結んで支えてもよい"}
+]
+[[operations]]
+op="edit"
+segment_id="1-s97"
+end=402.83
+ja="はじめの枝が伸びて枝が充実してくると"
+[[operations]]
+op="edit"
+segment_id="1-s98"
+start=403.11
+end=407.82
+[[operations]]
+op="split"
+source_id="1-s98"
+gap=0.35
+replacements=[
+ {segment_id="1-s98",start=403.11,end=405.27,speaker="speaker_0",ja="開花して実がつき始めるが"},
+ {segment_id="1-s98b",start=405.27,end=407.82,speaker="speaker_0",ja="栄養分を奪われないように"}
+]
+[[operations]]
+op="edit"
+segment_id="1-s99"
+start=408.05
+[[operations]]
+op="split"
+source_id="1-s99"
+gap=0.24
+replacements=[
+ {segment_id="1-s99",start=408.05,end=410.47,speaker="speaker_0",ja="一番果は小さなうちに摘み取って"},
+ {segment_id="1-s99b",start=410.47,end=412.21,speaker="speaker_0",ja="株を充実させる"}
+]
+[[operations]]
+op="edit"
+segment_id="1-s100"
+end=416.93
+ja="気温が上がると次々と実がなるようになるので"
+[[operations]]
+op="edit"
+segment_id="1-s101"
+start=417.14
+ja="ヘタの上を切ってまめに収穫する"
+[[operations]]
+op="edit"
+segment_id="1-s103"
+end=429.26
+ja="ナスは栄養をたくさん必要とする野菜で"
+[[operations]]
+op="edit"
+segment_id="1-s104"
+start=429.54
+[[operations]]
+op="split"
+source_id="1-s104"
+gap=0.2
+replacements=[
+ {segment_id="1-s104",start=429.54,end=431.41,speaker="speaker_0",ja="栄養不足にならないよう"},
+ {segment_id="1-s104b",start=431.41,end=434.13,speaker="speaker_0",ja="こまめに追肥することが肝要になる"}
+]
+[[operations]]
+op="edit"
+segment_id="1-s105"
+end=438.78
+ja="雨が降らないときには実が硬くなってしまうため"
+[[operations]]
+op="edit"
+segment_id="1-s106"
+start=438.96
+ja="十分な水やりも必要になる"
+[[operations]]
+op="edit"
+segment_id="1-s107"
+ja="肥料の状態が悪いと着果前に落花したり"
+[[operations]]
+op="edit"
+segment_id="1-s108"
+end=450.56
+ja="着果しても肥大が停止する「石ナス果」となり"
+[[operations]]
+op="edit"
+segment_id="1-s109"
+start=450.77
+ja="生産現場では商品価値がないものとして廃棄される"
+
+[[operations]]
+op="edit"
+segment_id="1-s110"
+end=461.49
+ja="またナスの花の状態は育成状態のバロメーターとなり"
+[[operations]]
+op="edit"
+segment_id="1-s111"
+start=461.71
+end=466.53
+[[operations]]
+op="split"
+source_id="1-s111"
+gap=0.17
+replacements=[
+ {segment_id="1-s111",start=461.71,end=463.91,speaker="speaker_0",ja="栄養状態が良い場合には"},
+ {segment_id="1-s111b",start=463.91,end=466.53,speaker="speaker_0",ja="枝先から少し離れて花がつき"}
+]
+[[operations]]
+op="edit"
+segment_id="1-s112"
+start=466.87
+ja="花柱が葯と同等かそれより長くなる長花柱花"
+[[operations]]
+op="edit"
+segment_id="1-s114"
+ja="花柱が葯より短くなる短花柱花"
+[[operations]]
+op="edit"
+segment_id="1-s115"
+end=485.77
+ja="真夏になると 枝が混み合い生長が鈍り"
+[[operations]]
+op="edit"
+segment_id="1-s116"
+start=486.09
+ja="さらに枝の老化によって実付きが悪くなってくる"
+[[operations]]
+op="edit"
+segment_id="1-s117"
+end=493.17
+ja="そこで葉を2〜3枚残して"
+[[operations]]
+op="edit"
+segment_id="1-s118"
+start=493.37
+[[operations]]
+op="split"
+source_id="1-s118"
+gap=0.23
+replacements=[
+ {segment_id="1-s118",start=493.37,end=498.68,speaker="speaker_0",ja="地面から高さの約1/2から1/3くらいのところで"},
+ {segment_id="1-s118b",start=498.68,end=502.03,speaker="speaker_0",ja="枝を切り詰める切り返し剪定"}
+]
+[[operations]]
+op="edit"
+segment_id="1-s120"
+end=508.79
+ja="さらに剪定した株の周りの根を切って"
+[[operations]]
+op="edit"
+segment_id="1-s121"
+start=509.13
+end=517.06
+[[operations]]
+op="split"
+source_id="1-s121"
+gap=0.28
+replacements=[
+ {segment_id="1-s121",start=509.13,end=511.98,speaker="speaker_0",ja="肥料と水を十分与えておくと"},
+ {segment_id="1-s121b",start=511.98,end=514.12,speaker="speaker_0",ja="新しい枝や葉が伸びて"},
+ {segment_id="1-s121c",start=514.12,end=517.06,speaker="speaker_0",ja="約1か月後に再び実がつき"}
+]
+[[operations]]
+op="edit"
+segment_id="1-s122"
+start=517.3
+ja="10月頃まで秋ナスを収穫できるようになる"
+[[operations]]
+op="edit"
+segment_id="1-s123"
+end=525.23
+ja="ナスの代表的な病気に"
+[[operations]]
+op="edit"
+segment_id="1-s124"
+start=525.41
+end=533.76
+[[operations]]
+op="split"
+source_id="1-s124"
+gap=0.32
+replacements=[
+ {segment_id="1-s124",start=525.41,end=528.99,speaker="speaker_0",ja="葉が緑色のうちに急激にしおれてしまう"},
+ {segment_id="1-s124b",start=528.99,end=531.13,speaker="speaker_0",ja="青枯れ病があり"},
+ {segment_id="1-s124c",start=531.13,end=533.76,speaker="speaker_0",ja="梅雨明けから夏に発生しやすい"}
+]
+[[operations]]
+op="edit"
+segment_id="1-s125"
+start=534.17
+ja="害虫はアブラムシ"
+[[operations]]
+op="edit"
+segment_id="1-s126"
+ja="オオニジュウヤホシテントウ"
+[[operations]]
+op="edit"
+segment_id="1-s128"
+end=544.56
+ja="連作障害が出やすい植物なので"
+[[operations]]
+op="edit"
+segment_id="1-s129"
+end=551.61
+start=544.82
+[[operations]]
+op="split"
+source_id="1-s129"
+gap=0.22
+replacements=[
+ {segment_id="1-s129",start=544.82,end=547.76,speaker="speaker_0",ja="同じナス科のトマトやジャガイモ"},
+ {segment_id="1-s129b",start=547.76,end=551.61,speaker="speaker_0",ja="ピーマンを植えた場所では4〜5年ほど空けないと"}
+]
+[[operations]]
+op="edit"
+segment_id="1-s130"
+start=551.83
+end=559.02
+[[operations]]
+op="split"
+source_id="1-s130"
+gap=0.53
+replacements=[
+ {segment_id="1-s130",start=551.83,end=554.67,speaker="speaker_0",ja="土壌伝染する病気になりやすい"},
+ {segment_id="1-s130b",start=554.67,end=559.02,speaker="speaker_0",ja="害虫がつき始めたら葉の色に注意して"}
+]
+[[operations]]
+op="edit"
+segment_id="1-s131"
+start=559.27
+ja="葉の表裏に薬剤を散布して防除する"
+[[operations]]
+op="split"
+source_id="1-s136"
+gap=0.16
+replacements=[
+ {segment_id="1-s136",start=577.85,end=579.25,speaker="speaker_0",ja="マリーゴールドは"},
+ {segment_id="1-s136b",start=579.25,end=581.85,speaker="speaker_0",ja="土中のセンチュウ駆除や他の害虫除け"}
+]
+[[operations]]
+op="edit"
+segment_id="1-s137"
+end=584.13
+ja="バジルやナスタチウムは"
+[[operations]]
+op="edit"
+segment_id="1-s138"
+start=584.29
+ja="アブラムシをつきにくくする効果が期待できる"
+[[operations]]
+op="merge"
+source_ids=["1-s142","1-s143","1-s144"]
+merged_id="1-s142"
+ja="栃木県 福岡県 群馬県などが主産地である"
+[[operations]]
+op="merge"
+source_ids=["1-s146","1-s147","1-s148"]
+merged_id="1-s146"
+ja="岡山県 佐賀県 熊本県産"
+[[operations]]
+op="edit"
+segment_id="1-s150"
+end=621.64
+ja="夏野菜のため 出荷量のピークは6月であるが"
+[[operations]]
+op="edit"
+segment_id="1-s151"
+start=621.97
+ja="通年安定して出回っている"
+[[operations]]
+op="split"
+source_id="1-s152"
+gap=0.16
+replacements=[
+ {segment_id="1-s152",start=625.49,end=628.68,speaker="speaker_0",ja="日本へは韓国産やニュージーランド産が"},
+ {segment_id="1-s152b",start=628.68,end=630.29,speaker="speaker_0",ja="主に輸入されている"}
+]
+
+[[operations]]
+op="edit"
+segment_id="1-s34"
+skip_checks=[{code="ja_common_punctuation",reason="保留种子长宽厚数值中的小数点"}]
+
+[[operations]]
+op="merge"
+source_ids=["2-s1","2-s2"]
+merged_id="2-s1"
+ja="食用・薬用"
+[[operations]]
+op="merge"
+source_ids=["2-s3","2-s4","2-s5"]
+merged_id="2-s3"
+ja="ナス 果実 生"
+[[operations]]
+op="edit"
+segment_id="2-s6"
+ja="100gあたりの栄養価"
+[[operations]]
+op="merge"
+source_ids=["2-s7","2-s8","2-s9"]
+merged_id="2-s7"
+ja="エネルギー 92kJ（22kcal）"
+[[operations]]
+op="merge"
+source_ids=["2-s10","2-s11","2-s12"]
+merged_id="2-s10"
+ja="炭水化物 5.1g"
+[[operations]]
+op="edit"
+segment_id="2-s10"
+skip_checks=[{code="ja_common_punctuation",reason="保留碳水化合物含量的小数点"}]
+[[operations]]
+op="merge"
+source_ids=["2-s13","2-s14","2-s15"]
+merged_id="2-s13"
+ja="デンプン 2.6g"
+[[operations]]
+op="edit"
+segment_id="2-s13"
+skip_checks=[{code="ja_common_punctuation",reason="保留淀粉含量的小数点"}]
+[[operations]]
+op="merge"
+source_ids=["2-s16","2-s17","2-s18"]
+merged_id="2-s16"
+ja="食物繊維 2.2g"
+[[operations]]
+op="edit"
+segment_id="2-s16"
+skip_checks=[{code="ja_common_punctuation",reason="保留膳食纤维含量的小数点"}]
+[[operations]]
+op="merge"
+source_ids=["2-s19","2-s20","2-s21"]
+merged_id="2-s19"
+ja="脂肪 0.1g"
+[[operations]]
+op="edit"
+segment_id="2-s19"
+skip_checks=[{code="ja_common_punctuation",reason="保留脂肪含量的小数点"}]
+[[operations]]
+op="merge"
+source_ids=["2-s22","2-s23","2-s24"]
+merged_id="2-s22"
+ja="飽和脂肪酸 0.03g"
+[[operations]]
+op="edit"
+segment_id="2-s22"
+skip_checks=[{code="ja_common_punctuation",reason="保留饱和脂肪酸含量的小数点"}]
+[[operations]]
+op="merge"
+source_ids=["2-s25","2-s26","2-s27"]
+merged_id="2-s25"
+ja="タンパク質 1.1g"
+[[operations]]
+op="edit"
+segment_id="2-s25"
+skip_checks=[{code="ja_common_punctuation",reason="保留蛋白质含量的小数点"}]
+[[operations]]
+op="merge"
+source_ids=["2-s29","2-s30","2-s31"]
+merged_id="2-s29"
+ja="ビタミンA相当量 8μg 1%"
+[[operations]]
+op="merge"
+source_ids=["2-s32","2-s33"]
+merged_id="2-s32"
+ja="β-カロテン 100μg 1%"
+[[operations]]
+op="edit"
+segment_id="2-s34"
+start=687.22
+ja="チアミン B1 0.05mg 4%"
+skip_checks=[{code="ja_common_punctuation",reason="保留维生素B1含量的小数点"}]
+[[operations]]
+op="edit"
+segment_id="2-s32"
+end=686.6
+[[operations]]
+op="edit"
+segment_id="2-s35"
+start=693.67
+ja="リボフラビン B2 0.05mg 4%"
+skip_checks=[{code="ja_common_punctuation",reason="保留维生素B2含量的小数点"}]
+[[operations]]
+op="edit"
+segment_id="2-s34"
+end=692.98
+[[operations]]
+op="merge"
+source_ids=["2-s36","2-s37"]
+merged_id="2-s36"
+ja="ナイアシン B3 0.5mg 3%"
+[[operations]]
+op="edit"
+segment_id="2-s36"
+start=700.74
+skip_checks=[{code="ja_common_punctuation",reason="保留维生素B3含量的小数点"}]
+[[operations]]
+op="edit"
+segment_id="2-s35"
+end=699.99
+[[operations]]
+op="edit"
+segment_id="2-s38"
+ja="パントテン酸 B5 0.33mg 7%"
+skip_checks=[{code="ja_common_punctuation",reason="保留维生素B5含量的小数点"}]
+[[operations]]
+op="edit"
+segment_id="2-s39"
+start=715.28
+ja="ビタミンB6 0.05mg 4%"
+skip_checks=[{code="ja_common_punctuation",reason="保留维生素B6含量的小数点"}]
+[[operations]]
+op="edit"
+segment_id="2-s38"
+end=714.63
+[[operations]]
+op="merge"
+source_ids=["2-s40","2-s41"]
+merged_id="2-s40"
+ja="葉酸 B9 32μg 8%"
+[[operations]]
+op="edit"
+segment_id="2-s40"
+start=722.43
+[[operations]]
+op="edit"
+segment_id="2-s39"
+end=721.41
+[[operations]]
+op="merge"
+source_ids=["2-s43","2-s44"]
+merged_id="2-s43"
+ja="ビタミンE 0.3mg 2%"
+[[operations]]
+op="edit"
+segment_id="2-s43"
+skip_checks=[{code="ja_common_punctuation",reason="保留维生素E含量的小数点"}]
+[[operations]]
+op="edit"
+segment_id="2-s45"
+ja="ビタミンK 10μg 10%"
+[[operations]]
+op="edit"
+segment_id="2-s47"
+ja="カリウム 220mg 5%"
+[[operations]]
+op="edit"
+segment_id="2-s48"
+ja="カルシウム 18mg 2%"
+[[operations]]
+op="edit"
+segment_id="2-s49"
+end=766.4
+ja="マグネシウム 17mg 5%"
+[[operations]]
+op="edit"
+segment_id="2-s50"
+start=767.03
+ja="リン 30mg 4%"
+[[operations]]
+op="merge"
+source_ids=["2-s51","2-s52"]
+merged_id="2-s51"
+ja="鉄分 0.3mg 2%"
+[[operations]]
+op="edit"
+segment_id="2-s51"
+skip_checks=[{code="ja_common_punctuation",reason="保留铁含量的小数点"}]
+[[operations]]
+op="merge"
+source_ids=["2-s53","2-s54"]
+merged_id="2-s53"
+ja="亜鉛 0.2mg 2%"
+[[operations]]
+op="edit"
+segment_id="2-s53"
+skip_checks=[{code="ja_common_punctuation",reason="保留锌含量的小数点"}]
+[[operations]]
+op="merge"
+source_ids=["2-s55","2-s56"]
+merged_id="2-s55"
+ja="銅 0.06mg 3%"
+[[operations]]
+op="edit"
+segment_id="2-s55"
+end=788.74
+skip_checks=[{code="ja_common_punctuation",reason="保留铜含量的小数点"}]
+[[operations]]
+op="edit"
+segment_id="2-s57"
+start=789.49
+ja="マンガン 0.16mg 8%"
+skip_checks=[{code="ja_common_punctuation",reason="保留锰含量的小数点"}]
+
+[[operations]]
+op="insert"
+segment_id="2-s58a"
+start=798.18
+end=800.97
+speaker="speaker_0"
+ja="水分 93.2g"
+[[operations]]
+op="edit"
+segment_id="2-s58a"
+skip_checks=[{code="ja_common_punctuation",reason="保留水分含量的小数点"}]
+[[operations]]
+op="insert"
+segment_id="2-s58b"
+start=801.83
+end=804.35
+speaker="speaker_0"
+ja="コレステロール 1mg"
+[[operations]]
+op="insert"
+segment_id="2-s58c"
+start=805.47
+end=809.61
+speaker="speaker_0"
+ja="水溶性食物繊維 0.3g"
+[[operations]]
+op="edit"
+segment_id="2-s58c"
+skip_checks=[{code="ja_common_punctuation",reason="保留水溶性膳食纤维含量的小数点"}]
+[[operations]]
+op="insert"
+segment_id="2-s58d"
+start=810.51
+end=814.38
+speaker="speaker_0"
+ja="不溶性食物繊維 1.9g"
+[[operations]]
+op="edit"
+segment_id="2-s58d"
+skip_checks=[{code="ja_common_punctuation",reason="保留不溶性膳食纤维含量的小数点"}]
+[[operations]]
+op="insert"
+segment_id="2-s58e"
+start=815.27
+end=819.34
+speaker="speaker_0"
+ja="ビオチン B7 2.3μg"
+[[operations]]
+op="edit"
+segment_id="2-s58e"
+skip_checks=[{code="ja_common_punctuation",reason="保留生物素含量的小数点"}]
+[[operations]]
+op="insert"
+segment_id="2-s58f"
+start=820.42
+end=823.25
+speaker="speaker_0"
+ja="有機酸 0.4g"
+[[operations]]
+op="edit"
+segment_id="2-s58f"
+skip_checks=[{code="ja_common_punctuation",reason="保留有机酸含量的小数点"}]
+[[operations]]
+op="merge"
+source_ids=["2-s59","2-s60"]
+merged_id="2-s59"
+ja="廃棄部位 ヘタ"
+[[operations]]
+op="merge"
+source_ids=["2-s61","2-s62","2-s63"]
+merged_id="2-s61"
+ja="ナス類 漬物 ぬか味噌漬け"
+[[operations]]
+op="merge"
+source_ids=["2-s65","2-s66","2-s67"]
+merged_id="2-s65"
+ja="エネルギー 113kJ（27kcal）"
+[[operations]]
+op="merge"
+source_ids=["2-s68","2-s69"]
+merged_id="2-s68"
+ja="炭水化物 6.1g"
+[[operations]]
+op="edit"
+segment_id="2-s68"
+skip_checks=[{code="ja_common_punctuation",reason="保留碳水化合物含量的小数点"}]
+[[operations]]
+op="merge"
+source_ids=["2-s70","2-s71"]
+merged_id="2-s70"
+ja="食物繊維 2.7g"
+[[operations]]
+op="edit"
+segment_id="2-s70"
+skip_checks=[{code="ja_common_punctuation",reason="保留膳食纤维含量的小数点"}]
+[[operations]]
+op="merge"
+source_ids=["2-s72","2-s73"]
+merged_id="2-s72"
+ja="脂肪 0.1g"
+[[operations]]
+op="edit"
+segment_id="2-s72"
+skip_checks=[{code="ja_common_punctuation",reason="保留脂肪含量的小数点"}]
+[[operations]]
+op="merge"
+source_ids=["2-s74","2-s75"]
+merged_id="2-s74"
+ja="タンパク質 1.7g"
+[[operations]]
+op="edit"
+segment_id="2-s74"
+skip_checks=[{code="ja_common_punctuation",reason="保留蛋白质含量的小数点"}]
+[[operations]]
+op="edit"
+segment_id="2-s76"
+end=858.37
+ja="ビタミン"
+[[operations]]
+op="merge"
+source_ids=["2-s77","2-s78"]
+merged_id="2-s77"
+ja="ビタミンA相当量 2μg 0%"
+[[operations]]
+op="edit"
+segment_id="2-s77"
+start=858.94
+[[operations]]
+op="merge"
+source_ids=["2-s79","2-s80","2-s81","2-s82","2-s83"]
+merged_id="2-s79"
+ja="チアミン B1 0.10mg 9%"
+[[operations]]
+op="edit"
+segment_id="2-s79"
+end=872.85
+skip_checks=[{code="ja_common_punctuation",reason="保留维生素B1含量的小数点"}]
+[[operations]]
+op="merge"
+source_ids=["2-s84","2-s85","2-s86","2-s87"]
+merged_id="2-s84"
+ja="リボフラビン B2 0.04mg 3%"
+[[operations]]
+op="edit"
+segment_id="2-s84"
+skip_checks=[{code="ja_common_punctuation",reason="保留维生素B2含量的小数点"}]
+[[operations]]
+op="merge"
+source_ids=["2-s88","2-s89","2-s90"]
+merged_id="2-s88"
+ja="ナイアシン B3 1.0mg 7%"
+[[operations]]
+op="edit"
+segment_id="2-s91"
+start=888.27
+ja="パントテン酸 B5 0.67mg 13%"
+skip_checks=[{code="ja_common_punctuation",reason="保留维生素B5含量的小数点"}]
+[[operations]]
+op="edit"
+segment_id="2-s88"
+end=887.47
+skip_checks=[{code="ja_common_punctuation",reason="保留维生素B3含量的小数点"}]
+[[operations]]
+op="edit"
+segment_id="2-s92"
+start=896.21
+ja="ビタミンB6 0.15mg 12%"
+skip_checks=[{code="ja_common_punctuation",reason="保留维生素B6含量的小数点"}]
+[[operations]]
+op="edit"
+segment_id="2-s91"
+end=895.24
+[[operations]]
+op="edit"
+segment_id="2-s93"
+start=903.08
+ja="葉酸 B9 43μg 11%"
+[[operations]]
+op="edit"
+segment_id="2-s92"
+end=902.15
+[[operations]]
+op="merge"
+source_ids=["2-s94","2-s95"]
+merged_id="2-s94"
+ja="ビタミンB12 0μg 0%"
+[[operations]]
+op="edit"
+segment_id="2-s94"
+start=910.18
+[[operations]]
+op="edit"
+segment_id="2-s93"
+end=909.32
+[[operations]]
+op="merge"
+source_ids=["2-s97","2-s98"]
+merged_id="2-s97"
+ja="ビタミンD 0μg 0%"
+[[operations]]
+op="edit"
+segment_id="2-s97"
+start=922.69
+[[operations]]
+op="edit"
+segment_id="2-s96"
+end=921.98
+ja="ビタミンC 8mg 10%"
+[[operations]]
+op="merge"
+source_ids=["2-s99","2-s100"]
+merged_id="2-s99"
+ja="ビタミンE 0.3mg 2%"
+[[operations]]
+op="edit"
+segment_id="2-s99"
+skip_checks=[{code="ja_common_punctuation",reason="保留维生素E含量的小数点"}]
+[[operations]]
+op="merge"
+source_ids=["2-s101","2-s102","2-s103"]
+merged_id="2-s101"
+ja="ビタミンK 12μg 11%"
+[[operations]]
+op="edit"
+segment_id="2-s105"
+end=948.65
+ja="ナトリウム 990mg 66%"
+[[operations]]
+op="edit"
+segment_id="2-s106"
+start=949.39
+end=954.34
+ja="カリウム 430mg 9%"
+[[operations]]
+op="edit"
+segment_id="2-s107"
+start=955.03
+end=959.88
+ja="カルシウム 21mg 2%"
+[[operations]]
+op="edit"
+segment_id="2-s108"
+start=960.69
+ja="マグネシウム 33mg 9%"
+[[operations]]
+op="edit"
+segment_id="2-s109"
+end=971.63
+ja="リン 44mg 6%"
+[[operations]]
+op="insert"
+segment_id="2-s109a"
+start=972.54
+end=977.47
+speaker="speaker_0"
+ja="鉄分 0.5mg 4%"
+[[operations]]
+op="edit"
+segment_id="2-s109a"
+skip_checks=[{code="ja_common_punctuation",reason="保留铁含量的小数点"}]
+[[operations]]
+op="insert"
+segment_id="2-s109b"
+start=978.36
+end=983.27
+speaker="speaker_0"
+ja="亜鉛 0.2mg 2%"
+[[operations]]
+op="edit"
+segment_id="2-s109b"
+skip_checks=[{code="ja_common_punctuation",reason="保留锌含量的小数点"}]
+[[operations]]
+op="insert"
+segment_id="2-s109c"
+start=984.14
+end=989.2
+speaker="speaker_0"
+ja="マンガン 0.19mg 9%"
+[[operations]]
+op="edit"
+segment_id="2-s109c"
+skip_checks=[{code="ja_common_punctuation",reason="保留锰含量的小数点"}]
+[[operations]]
+op="insert"
+segment_id="2-s109d"
+start=990.09
+end=991.33
+speaker="speaker_0"
+ja="他の成分"
+[[operations]]
+op="insert"
+segment_id="2-s109e"
+start=991.92
+end=995.01
+speaker="speaker_0"
+ja="水分 88.7g"
+[[operations]]
+op="edit"
+segment_id="2-s109e"
+skip_checks=[{code="ja_common_punctuation",reason="保留水分含量的小数点"}]
+[[operations]]
+op="edit"
+segment_id="2-s110"
+end=1002.61
+[[operations]]
+op="split"
+source_id="2-s110"
+gap=0.21
+replacements=[
+ {segment_id="2-s110",start=996.1632815,end=997.96,speaker="speaker_0",ja="実際の栄養価は"},
+ {segment_id="2-s110b",start=997.96,end=1002.61,speaker="speaker_0",ja="栽培条件 育成環境 収穫時期"}
+]
+[[operations]]
+op="edit"
+segment_id="2-s111"
+start=1002.9
+end=1008.03
+[[operations]]
+op="split"
+source_id="2-s111"
+gap=0.23
+replacements=[
+ {segment_id="2-s111",start=1002.9,end=1005.11,speaker="speaker_0",ja="品種などで異なるため"},
+ {segment_id="2-s111b",start=1005.11,end=1008.03,speaker="speaker_0",ja="一覧表に記載されている値は代表値である"}
+]
+[[operations]]
+op="edit"
+segment_id="2-s112"
+start=1009.4
+[[operations]]
+op="split"
+source_id="2-s113"
+gap=0.16
+replacements=[
+ {segment_id="2-s113",start=1014.6632815,end=1017.29,speaker="speaker_0",ja="他の野菜と比べると低カロリーで"},
+ {segment_id="2-s113b",start=1017.29,end=1019.848281,speaker="speaker_0",ja="脂肪燃焼ビタミンと言われる"}
+]
+[[operations]]
+op="edit"
+segment_id="2-s114"
+ja="ビタミンB2などをバランスよく含んでいる"
+[[operations]]
+op="split"
+source_id="2-s115"
+gap=0.16
+replacements=[
+ {segment_id="2-s115",start=1025.1432815,end=1027.85,speaker="speaker_0",ja="ビタミン類はほとんど含まれていない"},
+ {segment_id="2-s115b",start=1027.85,end=1029.2432815000002,speaker="speaker_0",ja="とする意見はあるが"}
+]
+[[operations]]
+op="edit"
+segment_id="2-s117"
+end=1034.36
+ja="カルシウムなどのミネラル類は"
+[[operations]]
+op="edit"
+segment_id="2-s118"
+start=1034.62
+ja="比較的少ないながらも まんべんなく含まれている"
+[[operations]]
+op="edit"
+segment_id="2-s119"
+ja="食物繊維は淡色野菜としては平均的な量である"
+
+[[operations]]
+op="split"
+source_id="1-s28"
+gap=0.16
+replacements=[
+ {segment_id="1-s28",start=96.01,end=97.68,speaker="speaker_0",ja="稀にトマトのように"},
+ {segment_id="1-s28b",start=97.68,end=100.6,speaker="speaker_0",ja="一つの花柄に複数の花をつけるが"}
+]
+[[operations]]
+op="split"
+source_id="1-s40"
+gap=0.16
+replacements=[
+ {segment_id="1-s40",start=145.27,end=146.83,speaker="speaker_0",ja="このタイプの子葉は"},
+ {segment_id="1-s40b",start=146.83,end=149.49,speaker="speaker_0",ja="胚乳の栄養を吸い取る吸器"}
+]
+[[operations]]
+op="split"
+source_id="1-s70"
+gap=0.21
+replacements=[
+ {segment_id="1-s70",start=270.65,end=272.45,speaker="speaker_0",ja="良い実を収穫するには"},
+ {segment_id="1-s70b",start=272.45,end=274.41,speaker="speaker_0",ja="伸び始めのわき芽摘みと"}
+]
+[[operations]]
+op="split"
+source_id="1-s73"
+gap=0.23
+replacements=[
+ {segment_id="1-s73",start=286.02,end=287.93,speaker="speaker_0",ja="混み入った葉を除いて"},
+ {segment_id="1-s73b",start=287.93,end=289.85,speaker="speaker_0",ja="光線に当てるようにする"}
+]
+[[operations]]
+op="split"
+source_id="1-s76"
+gap=0.32
+replacements=[
+ {segment_id="1-s76",start=297.21,end=299.23,speaker="speaker_0",ja="連作障害が出やすいので"},
+ {segment_id="1-s76b",start=299.23,end=301.43,speaker="speaker_0",ja="接ぎ木苗を使わない場合は"}
+]
+[[operations]]
+op="split"
+source_id="1-s77"
+gap=0.16
+replacements=[
+ {segment_id="1-s77",start=301.59,end=304.54,speaker="speaker_0",ja="3〜5年はナス科の野菜を"},
+ {segment_id="1-s77b",start=304.54,end=306.61,speaker="speaker_0",ja="作っていない畑で育てる"}
+]
+[[operations]]
+op="split"
+source_id="1-s79"
+gap=0.18
+replacements=[
+ {segment_id="1-s79",start=309.94,end=312.52,speaker="speaker_0",ja="畑の元肥は深い位置に入れて"},
+ {segment_id="1-s79b",start=312.52,end=314.59,speaker="speaker_0",ja="根張りを良くすると良い"}
+]
+[[operations]]
+op="split"
+source_id="1-s85"
+gap=0.16
+replacements=[
+ {segment_id="1-s85",start=340.23,end=342.61,speaker="speaker_0",ja="半枯病などの萎縮性障害が"},
+ {segment_id="1-s85b",start=342.61,end=344.03,speaker="speaker_0",ja="出ることが多いため"}
+]
+[[operations]]
+op="split"
+source_id="1-s100"
+gap=0.16
+replacements=[
+ {segment_id="1-s100",start=413.09,end=414.21,speaker="speaker_0",ja="気温が上がると"},
+ {segment_id="1-s100b",start=414.21,end=416.93,speaker="speaker_0",ja="次々と実がなるようになるので"}
+]
+[[operations]]
+op="split"
+source_id="1-s102"
+gap=0.2
+replacements=[
+ {segment_id="1-s102",start=420.79,end=423.12,speaker="speaker_0",ja="実を長く株につけておくと"},
+ {segment_id="1-s102b",start=423.12,end=425.19,speaker="speaker_0",ja="実が固くなってくる"}
+]
+[[operations]]
+op="split"
+source_id="1-s105"
+gap=0.16
+replacements=[
+ {segment_id="1-s105",start=435.11,end=436.75,speaker="speaker_0",ja="雨が降らないときには"},
+ {segment_id="1-s105b",start=436.75,end=438.78,speaker="speaker_0",ja="実が硬くなってしまうため"}
+]
+[[operations]]
+op="split"
+source_id="1-s109"
+gap=0.16
+replacements=[
+ {segment_id="1-s109",start=450.77,end=452.11,speaker="speaker_0",ja="生産現場では"},
+ {segment_id="1-s109b",start=452.11,end=455.01,speaker="speaker_0",ja="商品価値がないものとして廃棄される"}
+]
+[[operations]]
+op="split"
+source_id="1-s110"
+gap=0.16
+replacements=[
+ {segment_id="1-s110",start=456.41,end=458.69,speaker="speaker_0",ja="またナスの花の状態は"},
+ {segment_id="1-s110b",start=458.69,end=461.49,speaker="speaker_0",ja="育成状態のバロメーターとなり"}
+]
+[[operations]]
+op="split"
+source_id="1-s116"
+gap=0.16
+replacements=[
+ {segment_id="1-s116",start=486.09,end=488.19,speaker="speaker_0",ja="さらに枝の老化によって"},
+ {segment_id="1-s116b",start=488.19,end=490.03,speaker="speaker_0",ja="実付きが悪くなってくる"}
+]
+[[operations]]
+op="split"
+source_id="1-s129b"
+gap=0.23
+replacements=[
+ {segment_id="1-s129b",start=547.87,end=549.83,speaker="speaker_0",ja="ピーマンを植えた場所では"},
+ {segment_id="1-s129c",start=549.83,end=551.61,speaker="speaker_0",ja="4〜5年ほど空けないと"}
+]
+[[operations]]
+op="split"
+source_id="1-s132"
+gap=0.2
+replacements=[
+ {segment_id="1-s132",start=563.97,end=565.49,speaker="speaker_0",ja="ネギやニラなど"},
+ {segment_id="1-s132b",start=565.49,end=568.41,speaker="speaker_0",ja="ネギ属植物を混植しておくことで"}
+]
+[[operations]]
+op="split"
+source_id="2-s118"
+gap=0.16
+replacements=[
+ {segment_id="2-s118",start=1034.62,end=1036.54,speaker="speaker_0",ja="比較的少ないながらも"},
+ {segment_id="2-s118b",start=1036.54,end=1038.3832815,speaker="speaker_0",ja="まんべんなく含まれている"}
+]
+[[operations]]
+op="split"
+source_id="2-s119"
+gap=0.17
+replacements=[
+ {segment_id="2-s119",start=1039.4432815,end=1040.94,speaker="speaker_0",ja="食物繊維は"},
+ {segment_id="2-s119b",start=1040.94,end=1044.0032815,speaker="speaker_0",ja="淡色野菜としては平均的な量である"}
+]
+[[operations]]
+op="edit"
+segment_id="2-s91"
+start=888.65
+end=895.64
+[[operations]]
+op="edit"
+segment_id="2-s92"
+start=896.52
+end=902.31
+[[operations]]
+op="edit"
+segment_id="2-s106"
+end=954.58
+[[operations]]
+op="edit"
+segment_id="2-s107"
+start=955.29
+end=960.27
+[[operations]]
+op="edit"
+segment_id="2-s108"
+start=961.13

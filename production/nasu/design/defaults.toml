@@ -1,0 +1,20 @@
+width = 1920
+height = 1080
+
+[default]
+font_role = "body"
+fontsize = 80
+source_line = {font_role = "round_bold", fontsize = 64, y = 939, outline = 4}
+x = 960
+y = 1021
+align = 2
+outline = 5
+shadow = 0
+color = "FFFFFF"
+outline_color = "000000"
+effect = "none"
+max_width = 1710
+source_style = "人物背后滚动百科原文，口播下方居中，日文在上，中文在下"
+source_boxes = []
+timing_status = "audio-aligned"
+evidence = ["transcript/raw/segments.toml"]

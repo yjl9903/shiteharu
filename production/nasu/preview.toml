@@ -1,0 +1,39 @@
+version = 1
+title = "初夢で絶対に茄子を見るための茄子情報朗読【睡眠導入】"
+fonts = "design/fonts.toml"
+thumbnail_width = 960
+duration_tolerance = 0.25
+
+[stills]
+forge = "forge.toml"
+
+[media]
+original = "../../downloads/iviuXYNb-Po.mkv"
+rendered = "deliverables/zh.performance.1080p.mp4"
+
+[timeline]
+file = "translation/work/segments.toml"
+collection = "segments"
+source_text = "ja"
+text = "zh"
+defaults = "design/defaults.toml"
+defaults_key = "default"
+overlays = ["design/cards.toml", "design/notes.toml", "design/repetitions.toml"]
+overlay_collection = "events"
+supplemental_flag = "supplemental"
+supplemental_source_text = "text_ja"
+supplemental_text = "text_zh"
+
+[labels]
+original = "../../downloads/iviuXYNb-Po.mkv"
+rendered = "中日双语预览"
+source_text = "日文"
+text = "中文"
+
+[content.video]
+channel = "してはる"
+channel_url = "https://www.youtube.com/channel/UCm9fknC7ObBFKCtEXN-6Hgg"
+published = "2026-12-30"
+url = "https://www.youtube.com/watch?v=iviuXYNb-Po"
+thumbnail = "https://i.ytimg.com/vi/iviuXYNb-Po/maxresdefault.jpg"
+description = "みなさま、初夢、まだ間に合いますよ。\n初夢に限らず、夢に茄子が必要な際などにぜひご活用ください。\n\n1点とは言わず6点ほど、堂々と読み間違いをしてございます。\n今年は大変お世話になりました。\n-----------------------------------\nグッズ販売してはる屋さん\nhttps://shiteharu.booth.pm\n\nLINEスタンプ屋さん\nhttps://store.line.me/stickershop/pro...\n\nツイッター屋さん\nhttps://x.com/popico_pi\n----------------------------------\n#vtuber #睡眠用BGM #朗読 #ナス"

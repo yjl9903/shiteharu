@@ -1,0 +1,26 @@
+created_by = "codex"
+start = 1045
+end = 3180
+summary = "按原声能量和换气间隔收紧句间留白。"
+operations = [
+ {op="edit",segment_id="2-s134",start=1100.77},
+ {op="edit",segment_id="2-s151.2",end=1170.51},
+ {op="edit",segment_id="2-s156.1",start=1189.26},
+ {op="edit",segment_id="3-s47.2",start=1416.06},
+ {op="edit",segment_id="3-s80",start=1532.5},
+ {op="edit",segment_id="3-s120",start=1706.85},
+ {op="edit",segment_id="3-s137",start=1759.19},
+ {op="edit",segment_id="3-s138",start=1763.93},
+ {op="edit",segment_id="3-s141",end=1784.42},
+ {op="edit",segment_id="4-s35.3",start=1948.03},
+ {op="edit",segment_id="4-s37",end=1962.09},
+ {op="edit",segment_id="4-s44",end=1984.77},
+ {op="edit",segment_id="4-s51.1",start=2003.73},
+ {op="edit",segment_id="4-s60.1",start=2044.62},
+ {op="edit",segment_id="5-s50",end=2588.69},
+ {op="edit",segment_id="5-s52",start=2590.16,end=2591.37},
+ {op="edit",segment_id="5-s114",start=2800.51},
+ {op="edit",segment_id="5-s165",start=2991.16,end=2994.22},
+ {op="edit",segment_id="6-s12",start=3051.91},
+ {op="edit",segment_id="6-s21",end=3083.45}
+]

@@ -1,0 +1,2536 @@
+version = 1
+status = "done"
+input_index = 7
+audio = "audio\\chunks\\chunk-007.m4a"
+start = 4269.5605
+end = 4430.037333
+provider = "openai"
+model = "whisper-1"
+segmenter = "integrated"
+started_at = "2026-12-30T16:40:17.505Z"
+completed_at = "2026-12-30T16:40:27.847Z"
+
+[response]
+language = "ja"
+duration = 160.4906875
+text = "茄子、ナスビ。なすび那須一輪、那須二輪、那須二輪、那須二輪、那須、那須、那須、那須、那須、那須、那須、那須、那須、那須、那須、那須、那須、那須、那須、那須、那須、那須、那須、那須、那須、那須、那須、那須、那須、那須、那須、那須、那須、那須、那須、那須、那須、那須、那須、那須、那須、那須、那須、那須、那須、那須、那須、那須、那須、那須、那須、那須、那須なしなしなしなしなしなしなしなしなしなしなしなしなしなしなしなしなしなしなしなしなしなしなしなしなしなしなしなしなしなしなしなしなしなしなしなしなしなしなしなしなしなしなしなしなしなしなしなしなしなしなしなしなしなしなしなしなしなしなしなしなしなしなしなしなしなしなしなしなしなしなしなしなしなしなしなしなしなしなしなしなしなしなしなしなしなしなしなしなしなしなしなしなしなしなしなしなしなしなしなしなしなしなしなしなしなしなしなしなしなしなしなしなしなしなしなしななす、なす、なす、なす、なす、なす、なす、なす、なす、なす、なす、なす、なす、なす、なす、なす、なす、なす、なす、なす、なす、なす、なす、なす、なす、なす、なす、なす、なす、なす、なす、なす、なす、なす、なす、なす、なす、なす、なす、なす、なす、なす、なす、なす、なす、なす、なす、なす、なす、なす、なす、なす、なす、なす、なす、なす、なす、なす、なす、なす、なす、なす、なす、なす、なす、なす、なす、なす、なす、なす、なす、なす、なす、なす、な"
+
+[[response.words]]
+word = "茄"
+start = 0
+end = 0.52
+
+[[response.words]]
+word = "子、"
+start = 0.52
+end = 0.6
+
+[[response.words]]
+word = "ナ"
+start = 1.04
+end = 1.64
+
+[[response.words]]
+word = "ス"
+start = 1.64
+end = 1.82
+
+[[response.words]]
+word = "ビ。"
+start = 1.82
+end = 2.02
+
+[[response.words]]
+word = "な"
+start = 30.26
+end = 30.62
+
+[[response.words]]
+word = "す"
+start = 30.62
+end = 30.8
+
+[[response.words]]
+word = "び"
+start = 30.8
+end = 30.98
+
+[[response.words]]
+word = "那"
+start = 60
+end = 60.28
+
+[[response.words]]
+word = "須"
+start = 60.28
+end = 60.38
+
+[[response.words]]
+word = "一"
+start = 60.38
+end = 60.58
+
+[[response.words]]
+word = "輪、"
+start = 60.58
+end = 61.3
+
+[[response.words]]
+word = "那"
+start = 62.42
+end = 62.54
+
+[[response.words]]
+word = "須"
+start = 62.54
+end = 62.6
+
+[[response.words]]
+word = "二"
+start = 62.6
+end = 62.78
+
+[[response.words]]
+word = "輪、"
+start = 62.78
+end = 62.88
+
+[[response.words]]
+word = "那"
+start = 63.3
+end = 63.66
+
+[[response.words]]
+word = "須"
+start = 63.66
+end = 63.74
+
+[[response.words]]
+word = "二"
+start = 63.74
+end = 63.92
+
+[[response.words]]
+word = "輪、"
+start = 63.92
+end = 64.06
+
+[[response.words]]
+word = "那"
+start = 64.82
+end = 64.82
+
+[[response.words]]
+word = "須"
+start = 64.82
+end = 64.82
+
+[[response.words]]
+word = "二"
+start = 64.82
+end = 64.82
+
+[[response.words]]
+word = "輪、"
+start = 64.82
+end = 64.82
+
+[[response.words]]
+word = "那"
+start = 64.84
+end = 64.84
+
+[[response.words]]
+word = "須、"
+start = 64.84
+end = 64.92
+
+[[response.words]]
+word = "那"
+start = 65.08
+end = 66.26
+
+[[response.words]]
+word = "須、"
+start = 66.26
+end = 66.48
+
+[[response.words]]
+word = "那"
+start = 66.64
+end = 67.08
+
+[[response.words]]
+word = "須、"
+start = 67.08
+end = 67.3
+
+[[response.words]]
+word = "那"
+start = 67.62
+end = 67.88
+
+[[response.words]]
+word = "須、"
+start = 67.88
+end = 68.08
+
+[[response.words]]
+word = "那"
+start = 69.12
+end = 69.54
+
+[[response.words]]
+word = "須、"
+start = 69.54
+end = 69.68
+
+[[response.words]]
+word = "那"
+start = 69.98
+end = 70.36
+
+[[response.words]]
+word = "須、"
+start = 70.36
+end = 70.54
+
+[[response.words]]
+word = "那"
+start = 70.9
+end = 71.22
+
+[[response.words]]
+word = "須、"
+start = 71.22
+end = 71.38
+
+[[response.words]]
+word = "那"
+start = 71.64
+end = 72.08
+
+[[response.words]]
+word = "須、"
+start = 72.08
+end = 72.24
+
+[[response.words]]
+word = "那"
+start = 72.42
+end = 72.92
+
+[[response.words]]
+word = "須、"
+start = 72.92
+end = 73.1
+
+[[response.words]]
+word = "那"
+start = 73.26
+end = 73.78
+
+[[response.words]]
+word = "須、"
+start = 73.78
+end = 73.94
+
+[[response.words]]
+word = "那"
+start = 74.08
+end = 74.68
+
+[[response.words]]
+word = "須、"
+start = 74.68
+end = 74.82
+
+[[response.words]]
+word = "那"
+start = 75.16
+end = 75.54
+
+[[response.words]]
+word = "須、"
+start = 75.54
+end = 75.66
+
+[[response.words]]
+word = "那"
+start = 75.82
+end = 76.34
+
+[[response.words]]
+word = "須、"
+start = 76.34
+end = 76.52
+
+[[response.words]]
+word = "那"
+start = 76.78
+end = 77.18
+
+[[response.words]]
+word = "須、"
+start = 77.18
+end = 77.36
+
+[[response.words]]
+word = "那"
+start = 77.58
+end = 78
+
+[[response.words]]
+word = "須、"
+start = 78
+end = 78.18
+
+[[response.words]]
+word = "那"
+start = 78.36
+end = 78.86
+
+[[response.words]]
+word = "須、"
+start = 78.86
+end = 79.04
+
+[[response.words]]
+word = "那"
+start = 79.22
+end = 79.7
+
+[[response.words]]
+word = "須、"
+start = 79.7
+end = 79.76
+
+[[response.words]]
+word = "那"
+start = 79.76
+end = 79.76
+
+[[response.words]]
+word = "須、"
+start = 79.76
+end = 79.86
+
+[[response.words]]
+word = "那"
+start = 80.22
+end = 80.52
+
+[[response.words]]
+word = "須、"
+start = 80.52
+end = 80.68
+
+[[response.words]]
+word = "那"
+start = 81.42
+end = 81.42
+
+[[response.words]]
+word = "須、"
+start = 81.42
+end = 81.48
+
+[[response.words]]
+word = "那"
+start = 82.94
+end = 83.04
+
+[[response.words]]
+word = "須、"
+start = 83.04
+end = 83.04
+
+[[response.words]]
+word = "那"
+start = 83.14
+end = 83.14
+
+[[response.words]]
+word = "須、"
+start = 83.14
+end = 83.2
+
+[[response.words]]
+word = "那"
+start = 83.8
+end = 83.9
+
+[[response.words]]
+word = "須、"
+start = 83.9
+end = 83.9
+
+[[response.words]]
+word = "那"
+start = 85.4
+end = 85.52
+
+[[response.words]]
+word = "須、"
+start = 85.52
+end = 85.7
+
+[[response.words]]
+word = "那"
+start = 86
+end = 86.32
+
+[[response.words]]
+word = "須、"
+start = 86.32
+end = 86.46
+
+[[response.words]]
+word = "那"
+start = 86.7
+end = 87.08
+
+[[response.words]]
+word = "須、"
+start = 87.08
+end = 87.24
+
+[[response.words]]
+word = "那"
+start = 87.52
+end = 87.84
+
+[[response.words]]
+word = "須、"
+start = 87.84
+end = 88.02
+
+[[response.words]]
+word = "那"
+start = 88.26
+end = 88.62
+
+[[response.words]]
+word = "須、"
+start = 88.62
+end = 88.62
+
+[[response.words]]
+word = "那"
+start = 88.62
+end = 88.66
+
+[[response.words]]
+word = "須、"
+start = 88.66
+end = 88.84
+
+[[response.words]]
+word = "那"
+start = 89.32
+end = 89.32
+
+[[response.words]]
+word = "須、"
+start = 89.32
+end = 89.32
+
+[[response.words]]
+word = "那"
+start = 89.32
+end = 89.32
+
+[[response.words]]
+word = "須、"
+start = 89.32
+end = 89.32
+
+[[response.words]]
+word = "那"
+start = 89.32
+end = 89.48
+
+[[response.words]]
+word = "須、"
+start = 89.48
+end = 89.5
+
+[[response.words]]
+word = "那"
+start = 89.5
+end = 89.5
+
+[[response.words]]
+word = "須、"
+start = 89.5
+end = 89.5
+
+[[response.words]]
+word = "那"
+start = 89.54
+end = 89.54
+
+[[response.words]]
+word = "須、"
+start = 89.54
+end = 89.54
+
+[[response.words]]
+word = "那"
+start = 89.54
+end = 89.54
+
+[[response.words]]
+word = "須、"
+start = 89.54
+end = 89.54
+
+[[response.words]]
+word = "那"
+start = 89.54
+end = 89.54
+
+[[response.words]]
+word = "須、"
+start = 89.54
+end = 89.54
+
+[[response.words]]
+word = "那"
+start = 89.54
+end = 89.54
+
+[[response.words]]
+word = "須、"
+start = 89.54
+end = 89.62
+
+[[response.words]]
+word = "那"
+start = 89.62
+end = 89.62
+
+[[response.words]]
+word = "須、"
+start = 89.62
+end = 89.62
+
+[[response.words]]
+word = "那"
+start = 89.64
+end = 89.64
+
+[[response.words]]
+word = "須、"
+start = 89.64
+end = 89.64
+
+[[response.words]]
+word = "那"
+start = 89.64
+end = 89.64
+
+[[response.words]]
+word = "須、"
+start = 89.64
+end = 89.64
+
+[[response.words]]
+word = "那"
+start = 89.64
+end = 89.64
+
+[[response.words]]
+word = "須、"
+start = 89.64
+end = 89.64
+
+[[response.words]]
+word = "那"
+start = 89.64
+end = 89.64
+
+[[response.words]]
+word = "須、"
+start = 89.64
+end = 89.64
+
+[[response.words]]
+word = "那"
+start = 89.64
+end = 89.64
+
+[[response.words]]
+word = "須、"
+start = 89.64
+end = 89.64
+
+[[response.words]]
+word = "那"
+start = 89.64
+end = 89.64
+
+[[response.words]]
+word = "須、"
+start = 89.64
+end = 89.64
+
+[[response.words]]
+word = "那"
+start = 89.64
+end = 89.64
+
+[[response.words]]
+word = "須、"
+start = 89.64
+end = 89.64
+
+[[response.words]]
+word = "那"
+start = 89.64
+end = 89.64
+
+[[response.words]]
+word = "須、"
+start = 89.64
+end = 89.64
+
+[[response.words]]
+word = "那"
+start = 89.64
+end = 89.64
+
+[[response.words]]
+word = "須、"
+start = 89.64
+end = 89.64
+
+[[response.words]]
+word = "那"
+start = 89.64
+end = 89.64
+
+[[response.words]]
+word = "須、"
+start = 89.64
+end = 89.64
+
+[[response.words]]
+word = "那"
+start = 89.64
+end = 89.64
+
+[[response.words]]
+word = "須"
+start = 89.64
+end = 89.64
+
+[[response.words]]
+word = "な"
+start = 89.64
+end = 90.26
+
+[[response.words]]
+word = "し"
+start = 90.26
+end = 90.48
+
+[[response.words]]
+word = "な"
+start = 90.48
+end = 91.08
+
+[[response.words]]
+word = "し"
+start = 91.08
+end = 91.36
+
+[[response.words]]
+word = "な"
+start = 91.36
+end = 92.7
+
+[[response.words]]
+word = "し"
+start = 92.7
+end = 92.92
+
+[[response.words]]
+word = "な"
+start = 92.92
+end = 93.38
+
+[[response.words]]
+word = "し"
+start = 93.38
+end = 93.62
+
+[[response.words]]
+word = "な"
+start = 93.62
+end = 94.18
+
+[[response.words]]
+word = "し"
+start = 94.18
+end = 94.38
+
+[[response.words]]
+word = "な"
+start = 119.64
+end = 119.88
+
+[[response.words]]
+word = "し"
+start = 119.88
+end = 120
+
+[[response.words]]
+word = "な"
+start = 120
+end = 120.58
+
+[[response.words]]
+word = "し"
+start = 120.58
+end = 120.88
+
+[[response.words]]
+word = "な"
+start = 120.88
+end = 122.1
+
+[[response.words]]
+word = "し"
+start = 122.1
+end = 122.4
+
+[[response.words]]
+word = "な"
+start = 122.4
+end = 122.88
+
+[[response.words]]
+word = "し"
+start = 122.88
+end = 123.18
+
+[[response.words]]
+word = "な"
+start = 123.18
+end = 123.68
+
+[[response.words]]
+word = "し"
+start = 123.68
+end = 123.96
+
+[[response.words]]
+word = "な"
+start = 123.96
+end = 124.54
+
+[[response.words]]
+word = "し"
+start = 124.54
+end = 124.72
+
+[[response.words]]
+word = "な"
+start = 124.72
+end = 125.36
+
+[[response.words]]
+word = "し"
+start = 125.36
+end = 125.48
+
+[[response.words]]
+word = "な"
+start = 125.48
+end = 126.78
+
+[[response.words]]
+word = "し"
+start = 126.78
+end = 126.96
+
+[[response.words]]
+word = "な"
+start = 126.96
+end = 127.54
+
+[[response.words]]
+word = "し"
+start = 127.54
+end = 127.8
+
+[[response.words]]
+word = "な"
+start = 127.8
+end = 128.26
+
+[[response.words]]
+word = "し"
+start = 128.26
+end = 128.54
+
+[[response.words]]
+word = "な"
+start = 128.54
+end = 129
+
+[[response.words]]
+word = "し"
+start = 129
+end = 129.26
+
+[[response.words]]
+word = "な"
+start = 129.26
+end = 129.78
+
+[[response.words]]
+word = "し"
+start = 129.78
+end = 130.04
+
+[[response.words]]
+word = "な"
+start = 130.04
+end = 130.54
+
+[[response.words]]
+word = "し"
+start = 130.54
+end = 131.1
+
+[[response.words]]
+word = "な"
+start = 131.1
+end = 131.3
+
+[[response.words]]
+word = "し"
+start = 131.3
+end = 131.52
+
+[[response.words]]
+word = "な"
+start = 131.52
+end = 131.52
+
+[[response.words]]
+word = "し"
+start = 131.52
+end = 131.6
+
+[[response.words]]
+word = "な"
+start = 131.6
+end = 132.06
+
+[[response.words]]
+word = "し"
+start = 132.06
+end = 132.3
+
+[[response.words]]
+word = "な"
+start = 132.3
+end = 132.3
+
+[[response.words]]
+word = "し"
+start = 132.3
+end = 132.34
+
+[[response.words]]
+word = "な"
+start = 132.34
+end = 132.54
+
+[[response.words]]
+word = "し"
+start = 132.54
+end = 132.66
+
+[[response.words]]
+word = "な"
+start = 132.66
+end = 132.88
+
+[[response.words]]
+word = "し"
+start = 132.88
+end = 133.16
+
+[[response.words]]
+word = "な"
+start = 133.16
+end = 133.16
+
+[[response.words]]
+word = "し"
+start = 133.16
+end = 133.5
+
+[[response.words]]
+word = "な"
+start = 133.5
+end = 133.74
+
+[[response.words]]
+word = "し"
+start = 133.74
+end = 133.94
+
+[[response.words]]
+word = "な"
+start = 133.94
+end = 133.98
+
+[[response.words]]
+word = "し"
+start = 133.98
+end = 133.98
+
+[[response.words]]
+word = "な"
+start = 133.98
+end = 135.26
+
+[[response.words]]
+word = "し"
+start = 135.26
+end = 135.54
+
+[[response.words]]
+word = "な"
+start = 135.54
+end = 136
+
+[[response.words]]
+word = "し"
+start = 136
+end = 136.36
+
+[[response.words]]
+word = "な"
+start = 136.36
+end = 136.46
+
+[[response.words]]
+word = "し"
+start = 136.46
+end = 136.64
+
+[[response.words]]
+word = "な"
+start = 136.64
+end = 136.74
+
+[[response.words]]
+word = "し"
+start = 136.74
+end = 137.36
+
+[[response.words]]
+word = "な"
+start = 137.36
+end = 137.48
+
+[[response.words]]
+word = "し"
+start = 137.48
+end = 137.8
+
+[[response.words]]
+word = "な"
+start = 137.8
+end = 138.14
+
+[[response.words]]
+word = "し"
+start = 138.14
+end = 138.14
+
+[[response.words]]
+word = "な"
+start = 138.14
+end = 139.46
+
+[[response.words]]
+word = "し"
+start = 139.46
+end = 139.56
+
+[[response.words]]
+word = "な"
+start = 139.56
+end = 141.36
+
+[[response.words]]
+word = "し"
+start = 141.36
+end = 141.36
+
+[[response.words]]
+word = "な"
+start = 141.36
+end = 141.36
+
+[[response.words]]
+word = "し"
+start = 141.36
+end = 141.36
+
+[[response.words]]
+word = "な"
+start = 141.36
+end = 143.2
+
+[[response.words]]
+word = "し"
+start = 143.2
+end = 144.84
+
+[[response.words]]
+word = "な"
+start = 144.84
+end = 146.16
+
+[[response.words]]
+word = "し"
+start = 146.16
+end = 146.4
+
+[[response.words]]
+word = "な"
+start = 146.4
+end = 146.7
+
+[[response.words]]
+word = "し"
+start = 146.7
+end = 146.7
+
+[[response.words]]
+word = "な"
+start = 146.7
+end = 146.88
+
+[[response.words]]
+word = "し"
+start = 146.88
+end = 146.88
+
+[[response.words]]
+word = "な"
+start = 146.88
+end = 146.88
+
+[[response.words]]
+word = "し"
+start = 146.88
+end = 147.18
+
+[[response.words]]
+word = "な"
+start = 147.18
+end = 147.22
+
+[[response.words]]
+word = "し"
+start = 147.22
+end = 147.22
+
+[[response.words]]
+word = "な"
+start = 147.22
+end = 147.22
+
+[[response.words]]
+word = "し"
+start = 147.22
+end = 147.22
+
+[[response.words]]
+word = "な"
+start = 147.22
+end = 147.48
+
+[[response.words]]
+word = "し"
+start = 147.48
+end = 147.48
+
+[[response.words]]
+word = "な"
+start = 147.48
+end = 147.5
+
+[[response.words]]
+word = "し"
+start = 147.5
+end = 147.5
+
+[[response.words]]
+word = "な"
+start = 147.5
+end = 147.64
+
+[[response.words]]
+word = "し"
+start = 147.64
+end = 147.66
+
+[[response.words]]
+word = "な"
+start = 147.66
+end = 147.66
+
+[[response.words]]
+word = "し"
+start = 147.66
+end = 147.82
+
+[[response.words]]
+word = "な"
+start = 147.82
+end = 147.82
+
+[[response.words]]
+word = "し"
+start = 147.82
+end = 147.92
+
+[[response.words]]
+word = "な"
+start = 147.92
+end = 148.22
+
+[[response.words]]
+word = "し"
+start = 148.22
+end = 148.22
+
+[[response.words]]
+word = "な"
+start = 148.22
+end = 148.26
+
+[[response.words]]
+word = "し"
+start = 148.26
+end = 148.26
+
+[[response.words]]
+word = "な"
+start = 148.26
+end = 148.26
+
+[[response.words]]
+word = "し"
+start = 148.26
+end = 148.26
+
+[[response.words]]
+word = "な"
+start = 148.26
+end = 148.32
+
+[[response.words]]
+word = "し"
+start = 148.32
+end = 148.32
+
+[[response.words]]
+word = "な"
+start = 148.32
+end = 148.42
+
+[[response.words]]
+word = "し"
+start = 148.42
+end = 148.42
+
+[[response.words]]
+word = "な"
+start = 148.42
+end = 148.42
+
+[[response.words]]
+word = "し"
+start = 148.42
+end = 148.48
+
+[[response.words]]
+word = "な"
+start = 148.48
+end = 148.48
+
+[[response.words]]
+word = "し"
+start = 148.48
+end = 148.48
+
+[[response.words]]
+word = "な"
+start = 148.48
+end = 148.48
+
+[[response.words]]
+word = "し"
+start = 148.48
+end = 148.58
+
+[[response.words]]
+word = "な"
+start = 148.58
+end = 148.58
+
+[[response.words]]
+word = "し"
+start = 148.58
+end = 148.64
+
+[[response.words]]
+word = "な"
+start = 148.64
+end = 148.64
+
+[[response.words]]
+word = "し"
+start = 148.64
+end = 148.64
+
+[[response.words]]
+word = "な"
+start = 148.64
+end = 148.96
+
+[[response.words]]
+word = "し"
+start = 148.96
+end = 148.96
+
+[[response.words]]
+word = "な"
+start = 148.96
+end = 148.96
+
+[[response.words]]
+word = "し"
+start = 148.96
+end = 148.96
+
+[[response.words]]
+word = "な"
+start = 148.96
+end = 149.02
+
+[[response.words]]
+word = "し"
+start = 149.02
+end = 149.02
+
+[[response.words]]
+word = "な"
+start = 149.02
+end = 149.02
+
+[[response.words]]
+word = "し"
+start = 149.02
+end = 149.02
+
+[[response.words]]
+word = "な"
+start = 149.02
+end = 149.06
+
+[[response.words]]
+word = "し"
+start = 149.06
+end = 149.06
+
+[[response.words]]
+word = "な"
+start = 149.06
+end = 149.06
+
+[[response.words]]
+word = "し"
+start = 149.06
+end = 149.06
+
+[[response.words]]
+word = "な"
+start = 149.06
+end = 149.06
+
+[[response.words]]
+word = "し"
+start = 149.06
+end = 149.06
+
+[[response.words]]
+word = "な"
+start = 149.06
+end = 149.18
+
+[[response.words]]
+word = "し"
+start = 149.18
+end = 149.32
+
+[[response.words]]
+word = "な"
+start = 149.32
+end = 149.32
+
+[[response.words]]
+word = "し"
+start = 149.32
+end = 149.32
+
+[[response.words]]
+word = "な"
+start = 149.32
+end = 149.32
+
+[[response.words]]
+word = "し"
+start = 149.32
+end = 149.32
+
+[[response.words]]
+word = "な"
+start = 149.32
+end = 149.32
+
+[[response.words]]
+word = "し"
+start = 149.32
+end = 149.32
+
+[[response.words]]
+word = "な"
+start = 149.32
+end = 149.32
+
+[[response.words]]
+word = "し"
+start = 149.32
+end = 149.32
+
+[[response.words]]
+word = "な"
+start = 149.32
+end = 149.32
+
+[[response.words]]
+word = "し"
+start = 149.32
+end = 149.32
+
+[[response.words]]
+word = "な"
+start = 149.32
+end = 149.32
+
+[[response.words]]
+word = "し"
+start = 149.32
+end = 149.32
+
+[[response.words]]
+word = "な"
+start = 149.32
+end = 149.32
+
+[[response.words]]
+word = "し"
+start = 149.32
+end = 149.34
+
+[[response.words]]
+word = "な"
+start = 149.34
+end = 149.38
+
+[[response.words]]
+word = "し"
+start = 149.38
+end = 149.38
+
+[[response.words]]
+word = "な"
+start = 149.38
+end = 149.38
+
+[[response.words]]
+word = "し"
+start = 149.38
+end = 149.38
+
+[[response.words]]
+word = "な"
+start = 149.38
+end = 149.38
+
+[[response.words]]
+word = "し"
+start = 149.38
+end = 149.38
+
+[[response.words]]
+word = "な"
+start = 149.38
+end = 149.38
+
+[[response.words]]
+word = "し"
+start = 149.38
+end = 149.38
+
+[[response.words]]
+word = "な"
+start = 149.38
+end = 149.38
+
+[[response.words]]
+word = "し"
+start = 149.38
+end = 149.38
+
+[[response.words]]
+word = "な"
+start = 149.38
+end = 149.38
+
+[[response.words]]
+word = "し"
+start = 149.38
+end = 149.38
+
+[[response.words]]
+word = "な"
+start = 149.38
+end = 149.38
+
+[[response.words]]
+word = "し"
+start = 149.38
+end = 149.38
+
+[[response.words]]
+word = "な"
+start = 149.38
+end = 149.38
+
+[[response.words]]
+word = "し"
+start = 149.38
+end = 149.38
+
+[[response.words]]
+word = "な"
+start = 149.38
+end = 149.38
+
+[[response.words]]
+word = "し"
+start = 149.38
+end = 149.38
+
+[[response.words]]
+word = "な"
+start = 149.38
+end = 149.6
+
+[[response.words]]
+word = "し"
+start = 149.6
+end = 149.6
+
+[[response.words]]
+word = "な"
+start = 149.6
+end = 149.6
+
+[[response.words]]
+word = "し"
+start = 149.6
+end = 149.6
+
+[[response.words]]
+word = "な"
+start = 149.6
+end = 149.6
+
+[[response.words]]
+word = "し"
+start = 149.6
+end = 149.6
+
+[[response.words]]
+word = "な"
+start = 149.6
+end = 149.6
+
+[[response.words]]
+word = "し"
+start = 149.6
+end = 149.6
+
+[[response.words]]
+word = "な"
+start = 149.6
+end = 149.6
+
+[[response.words]]
+word = "し"
+start = 149.6
+end = 149.6
+
+[[response.words]]
+word = "な"
+start = 149.6
+end = 149.6
+
+[[response.words]]
+word = "し"
+start = 149.6
+end = 149.6
+
+[[response.words]]
+word = "な"
+start = 149.6
+end = 149.6
+
+[[response.words]]
+word = "し"
+start = 149.6
+end = 149.6
+
+[[response.words]]
+word = "な"
+start = 149.6
+end = 149.6
+
+[[response.words]]
+word = "し"
+start = 149.6
+end = 149.6
+
+[[response.words]]
+word = "な"
+start = 149.6
+end = 149.6
+
+[[response.words]]
+word = "し"
+start = 149.6
+end = 149.6
+
+[[response.words]]
+word = "な"
+start = 149.6
+end = 149.6
+
+[[response.words]]
+word = "し"
+start = 149.6
+end = 149.6
+
+[[response.words]]
+word = "な"
+start = 149.6
+end = 149.6
+
+[[response.words]]
+word = "し"
+start = 149.6
+end = 149.6
+
+[[response.words]]
+word = "な"
+start = 149.6
+end = 149.6
+
+[[response.words]]
+word = "し"
+start = 149.6
+end = 149.6
+
+[[response.words]]
+word = "な"
+start = 149.6
+end = 149.6
+
+[[response.words]]
+word = "し"
+start = 149.6
+end = 149.6
+
+[[response.words]]
+word = "な"
+start = 149.6
+end = 149.6
+
+[[response.words]]
+word = "し"
+start = 149.6
+end = 149.6
+
+[[response.words]]
+word = "な"
+start = 149.6
+end = 149.6
+
+[[response.words]]
+word = "し"
+start = 149.6
+end = 149.6
+
+[[response.words]]
+word = "な"
+start = 149.6
+end = 149.6
+
+[[response.words]]
+word = "し"
+start = 149.6
+end = 149.6
+
+[[response.words]]
+word = "な"
+start = 149.6
+end = 149.6
+
+[[response.words]]
+word = "し"
+start = 149.6
+end = 149.6
+
+[[response.words]]
+word = "な"
+start = 149.6
+end = 149.6
+
+[[response.words]]
+word = "し"
+start = 149.6
+end = 149.6
+
+[[response.words]]
+word = "な"
+start = 149.6
+end = 149.6
+
+[[response.words]]
+word = "し"
+start = 149.6
+end = 149.6
+
+[[response.words]]
+word = "な"
+start = 149.6
+end = 149.6
+
+[[response.words]]
+word = "し"
+start = 149.6
+end = 149.6
+
+[[response.words]]
+word = "な"
+start = 149.6
+end = 149.6
+
+[[response.words]]
+word = "し"
+start = 149.6
+end = 149.6
+
+[[response.words]]
+word = "な"
+start = 149.6
+end = 149.6
+
+[[response.words]]
+word = "し"
+start = 149.6
+end = 149.6
+
+[[response.words]]
+word = "な"
+start = 149.6
+end = 149.6
+
+[[response.words]]
+word = "し"
+start = 149.6
+end = 149.6
+
+[[response.words]]
+word = "な"
+start = 149.6
+end = 149.6
+
+[[response.words]]
+word = "し"
+start = 149.6
+end = 149.6
+
+[[response.words]]
+word = "な"
+start = 149.6
+end = 149.6
+
+[[response.words]]
+word = "し"
+start = 149.6
+end = 149.6
+
+[[response.words]]
+word = "な"
+start = 149.6
+end = 149.6
+
+[[response.words]]
+word = "し"
+start = 149.6
+end = 149.6
+
+[[response.words]]
+word = "な"
+start = 149.6
+end = 149.6
+
+[[response.words]]
+word = "し"
+start = 149.6
+end = 149.6
+
+[[response.words]]
+word = "な"
+start = 149.6
+end = 149.6
+
+[[response.words]]
+word = "し"
+start = 149.6
+end = 149.6
+
+[[response.words]]
+word = "な"
+start = 149.6
+end = 149.6
+
+[[response.words]]
+word = "し"
+start = 149.6
+end = 149.6
+
+[[response.words]]
+word = "な"
+start = 149.6
+end = 149.6
+
+[[response.words]]
+word = "し"
+start = 149.6
+end = 149.6
+
+[[response.words]]
+word = "な"
+start = 149.6
+end = 149.6
+
+[[response.words]]
+word = "し"
+start = 149.6
+end = 149.6
+
+[[response.words]]
+word = "な"
+start = 149.6
+end = 149.6
+
+[[response.words]]
+word = "し"
+start = 149.6
+end = 149.6
+
+[[response.words]]
+word = "な"
+start = 149.6
+end = 149.6
+
+[[response.words]]
+word = "し"
+start = 149.6
+end = 149.6
+
+[[response.words]]
+word = "な"
+start = 149.6
+end = 149.6
+
+[[response.words]]
+word = "し"
+start = 149.6
+end = 149.6
+
+[[response.words]]
+word = "な"
+start = 149.6
+end = 149.62
+
+[[response.words]]
+word = "な"
+start = 149.62
+end = 149.92
+
+[[response.words]]
+word = "す、"
+start = 149.92
+end = 150.14
+
+[[response.words]]
+word = "な"
+start = 150.4
+end = 150.66
+
+[[response.words]]
+word = "す、"
+start = 150.66
+end = 150.94
+
+[[response.words]]
+word = "な"
+start = 151.1
+end = 151.46
+
+[[response.words]]
+word = "す、"
+start = 151.46
+end = 151.76
+
+[[response.words]]
+word = "な"
+start = 151.8
+end = 152.2
+
+[[response.words]]
+word = "す、"
+start = 152.2
+end = 152.5
+
+[[response.words]]
+word = "な"
+start = 152.72
+end = 152.94
+
+[[response.words]]
+word = "す、"
+start = 152.94
+end = 153.24
+
+[[response.words]]
+word = "な"
+start = 153.52
+end = 153.68
+
+[[response.words]]
+word = "す、"
+start = 153.68
+end = 153.98
+
+[[response.words]]
+word = "な"
+start = 154.02
+end = 154.46
+
+[[response.words]]
+word = "す、"
+start = 154.46
+end = 154.66
+
+[[response.words]]
+word = "な"
+start = 154.66
+end = 154.66
+
+[[response.words]]
+word = "す、"
+start = 154.66
+end = 155.08
+
+[[response.words]]
+word = "な"
+start = 155.08
+end = 155.2
+
+[[response.words]]
+word = "す、"
+start = 155.2
+end = 155.86
+
+[[response.words]]
+word = "な"
+start = 155.86
+end = 155.92
+
+[[response.words]]
+word = "す、"
+start = 155.92
+end = 156.02
+
+[[response.words]]
+word = "な"
+start = 156.02
+end = 156.02
+
+[[response.words]]
+word = "す、"
+start = 156.02
+end = 156.22
+
+[[response.words]]
+word = "な"
+start = 156.22
+end = 156.22
+
+[[response.words]]
+word = "す、"
+start = 156.22
+end = 156.22
+
+[[response.words]]
+word = "な"
+start = 156.22
+end = 156.22
+
+[[response.words]]
+word = "す、"
+start = 156.22
+end = 156.22
+
+[[response.words]]
+word = "な"
+start = 156.22
+end = 156.22
+
+[[response.words]]
+word = "す、"
+start = 156.22
+end = 156.22
+
+[[response.words]]
+word = "な"
+start = 156.22
+end = 156.22
+
+[[response.words]]
+word = "す、"
+start = 156.22
+end = 156.22
+
+[[response.words]]
+word = "な"
+start = 156.22
+end = 156.22
+
+[[response.words]]
+word = "す、"
+start = 156.22
+end = 156.22
+
+[[response.words]]
+word = "な"
+start = 156.22
+end = 156.22
+
+[[response.words]]
+word = "す、"
+start = 156.22
+end = 156.22
+
+[[response.words]]
+word = "な"
+start = 156.22
+end = 156.22
+
+[[response.words]]
+word = "す、"
+start = 156.22
+end = 156.22
+
+[[response.words]]
+word = "な"
+start = 156.22
+end = 156.22
+
+[[response.words]]
+word = "す、"
+start = 156.22
+end = 156.22
+
+[[response.words]]
+word = "な"
+start = 156.22
+end = 156.22
+
+[[response.words]]
+word = "す、"
+start = 156.22
+end = 156.22
+
+[[response.words]]
+word = "な"
+start = 156.22
+end = 156.22
+
+[[response.words]]
+word = "す、"
+start = 156.22
+end = 156.22
+
+[[response.words]]
+word = "な"
+start = 156.22
+end = 156.22
+
+[[response.words]]
+word = "す、"
+start = 156.22
+end = 156.22
+
+[[response.words]]
+word = "な"
+start = 156.22
+end = 156.22
+
+[[response.words]]
+word = "す、"
+start = 156.22
+end = 156.22
+
+[[response.words]]
+word = "な"
+start = 156.22
+end = 156.22
+
+[[response.words]]
+word = "す、"
+start = 156.22
+end = 156.22
+
+[[response.words]]
+word = "な"
+start = 156.22
+end = 156.22
+
+[[response.words]]
+word = "す、"
+start = 156.22
+end = 156.22
+
+[[response.words]]
+word = "な"
+start = 156.22
+end = 156.22
+
+[[response.words]]
+word = "す、"
+start = 156.22
+end = 156.22
+
+[[response.words]]
+word = "な"
+start = 156.24
+end = 156.24
+
+[[response.words]]
+word = "す、"
+start = 156.24
+end = 156.24
+
+[[response.words]]
+word = "な"
+start = 156.24
+end = 156.24
+
+[[response.words]]
+word = "す、"
+start = 156.24
+end = 156.24
+
+[[response.words]]
+word = "な"
+start = 156.24
+end = 156.24
+
+[[response.words]]
+word = "す、"
+start = 156.24
+end = 156.24
+
+[[response.words]]
+word = "な"
+start = 156.24
+end = 156.24
+
+[[response.words]]
+word = "す、"
+start = 156.24
+end = 156.24
+
+[[response.words]]
+word = "な"
+start = 156.24
+end = 156.24
+
+[[response.words]]
+word = "す、"
+start = 156.24
+end = 156.24
+
+[[response.words]]
+word = "な"
+start = 156.24
+end = 156.24
+
+[[response.words]]
+word = "す、"
+start = 156.24
+end = 156.24
+
+[[response.words]]
+word = "な"
+start = 156.24
+end = 156.24
+
+[[response.words]]
+word = "す、"
+start = 156.24
+end = 156.24
+
+[[response.words]]
+word = "な"
+start = 156.24
+end = 156.24
+
+[[response.words]]
+word = "す、"
+start = 156.24
+end = 156.24
+
+[[response.words]]
+word = "な"
+start = 156.24
+end = 156.24
+
+[[response.words]]
+word = "す、"
+start = 156.24
+end = 156.24
+
+[[response.words]]
+word = "な"
+start = 156.24
+end = 156.24
+
+[[response.words]]
+word = "す、"
+start = 156.24
+end = 156.24
+
+[[response.words]]
+word = "な"
+start = 156.24
+end = 156.24
+
+[[response.words]]
+word = "す、"
+start = 156.24
+end = 156.24
+
+[[response.words]]
+word = "な"
+start = 156.24
+end = 156.24
+
+[[response.words]]
+word = "す、"
+start = 156.24
+end = 156.24
+
+[[response.words]]
+word = "な"
+start = 156.24
+end = 156.24
+
+[[response.words]]
+word = "す、"
+start = 156.24
+end = 156.24
+
+[[response.words]]
+word = "な"
+start = 156.24
+end = 156.24
+
+[[response.words]]
+word = "す、"
+start = 156.24
+end = 156.24
+
+[[response.words]]
+word = "な"
+start = 156.24
+end = 156.24
+
+[[response.words]]
+word = "す、"
+start = 156.24
+end = 156.24
+
+[[response.words]]
+word = "な"
+start = 156.24
+end = 156.24
+
+[[response.words]]
+word = "す、"
+start = 156.24
+end = 156.24
+
+[[response.words]]
+word = "な"
+start = 156.24
+end = 156.24
+
+[[response.words]]
+word = "す、"
+start = 156.24
+end = 156.24
+
+[[response.words]]
+word = "な"
+start = 156.24
+end = 156.24
+
+[[response.words]]
+word = "す、"
+start = 156.24
+end = 156.24
+
+[[response.words]]
+word = "な"
+start = 156.24
+end = 156.24
+
+[[response.words]]
+word = "す、"
+start = 156.24
+end = 156.24
+
+[[response.words]]
+word = "な"
+start = 156.24
+end = 156.24
+
+[[response.words]]
+word = "す、"
+start = 156.24
+end = 156.24
+
+[[response.words]]
+word = "な"
+start = 156.24
+end = 156.24
+
+[[response.words]]
+word = "す、"
+start = 156.24
+end = 156.24
+
+[[response.words]]
+word = "な"
+start = 156.24
+end = 156.24
+
+[[response.words]]
+word = "す、"
+start = 156.24
+end = 156.24
+
+[[response.words]]
+word = "な"
+start = 156.24
+end = 156.24
+
+[[response.words]]
+word = "す、"
+start = 156.24
+end = 156.24
+
+[[response.words]]
+word = "な"
+start = 156.24
+end = 156.24
+
+[[response.words]]
+word = "す、"
+start = 156.24
+end = 156.24
+
+[[response.words]]
+word = "な"
+start = 156.24
+end = 156.24
+
+[[response.words]]
+word = "す、"
+start = 156.24
+end = 156.24
+
+[[response.words]]
+word = "な"
+start = 156.24
+end = 156.24
+
+[[response.words]]
+word = "す、"
+start = 156.24
+end = 156.24
+
+[[response.words]]
+word = "な"
+start = 156.24
+end = 156.24
+
+[[response.words]]
+word = "す、"
+start = 156.24
+end = 156.24
+
+[[response.words]]
+word = "な"
+start = 156.24
+end = 156.24
+
+[[response.words]]
+word = "す、"
+start = 156.24
+end = 156.24
+
+[[response.words]]
+word = "な"
+start = 156.24
+end = 156.24
+
+[[response.words]]
+word = "す、"
+start = 156.24
+end = 156.24
+
+[[response.words]]
+word = "な"
+start = 156.24
+end = 156.24
+
+[[response.words]]
+word = "す、"
+start = 156.24
+end = 156.24
+
+[[response.words]]
+word = "な"
+start = 156.24
+end = 156.24
+
+[[response.words]]
+word = "す、"
+start = 156.24
+end = 156.24
+
+[[response.words]]
+word = "な"
+start = 156.24
+end = 156.24
+
+[[response.words]]
+word = "す、"
+start = 156.24
+end = 156.24
+
+[[response.words]]
+word = "な"
+start = 156.24
+end = 156.24
+
+[[response.words]]
+word = "す、"
+start = 156.24
+end = 156.24
+
+[[response.words]]
+word = "な"
+start = 156.24
+end = 156.24
+
+[[response.words]]
+word = "す、"
+start = 156.24
+end = 156.24
+
+[[response.words]]
+word = "な"
+start = 156.24
+end = 156.24
+
+[[response.words]]
+word = "す、"
+start = 156.24
+end = 156.24
+
+[[response.words]]
+word = "な"
+start = 156.24
+end = 156.24
+
+[[response.words]]
+word = "す、"
+start = 156.24
+end = 156.24
+
+[[response.words]]
+word = "な"
+start = 156.24
+end = 156.24
+
+[[response.words]]
+word = "す、"
+start = 156.24
+end = 156.24
+
+[[response.words]]
+word = "な"
+start = 156.24
+end = 156.24
+
+[[response.words]]
+word = "す、"
+start = 156.24
+end = 156.24
+
+[[response.words]]
+word = "な"
+start = 156.24
+end = 156.24
+
+[[response.words]]
+word = "す、"
+start = 156.24
+end = 156.24
+
+[[response.words]]
+word = "な"
+start = 156.24
+end = 156.24
+
+[[response.words]]
+word = "す、"
+start = 156.24
+end = 156.24
+
+[[response.words]]
+word = "な"
+start = 156.24
+end = 156.24
+
+[[response.words]]
+word = "す、"
+start = 156.24
+end = 156.24
+
+[[response.words]]
+word = "な"
+start = 156.24
+end = 156.24
+
+[[response.words]]
+word = "す、"
+start = 156.24
+end = 156.24
+
+[[response.words]]
+word = "な"
+start = 156.24
+end = 156.24
+
+[[response.words]]
+word = "す、"
+start = 156.24
+end = 156.24
+
+[[response.words]]
+word = "な"
+start = 156.24
+end = 156.24
+
+[[response.words]]
+word = "す、"
+start = 156.24
+end = 156.24
+
+[[response.words]]
+word = "な"
+start = 156.24
+end = 156.24
+
+[[response.words]]
+word = "す、"
+start = 156.24
+end = 156.24
+
+[[response.words]]
+word = "な"
+start = 156.24
+end = 156.24
+
+[[response.words]]
+word = "す、"
+start = 156.24
+end = 156.24
+
+[[response.words]]
+word = "な"
+start = 156.46
+end = 156.56
+
+[[response.words]]
+word = "す、"
+start = 156.56
+end = 156.56
+
+[[response.words]]
+word = "な"
+start = 156.62
+end = 156.76
+
+[[response.words]]
+word = "す、"
+start = 156.76
+end = 156.94
+
+[[response.words]]
+word = "な"
+start = 157.4
+end = 157.4

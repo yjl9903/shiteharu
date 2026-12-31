@@ -1,0 +1,7756 @@
+version = 1
+status = "done"
+input_index = 1
+audio = "audio\\chunks\\chunk-001.m4a"
+start = 630.8632815000001
+end = 1255.428083
+provider = "openai"
+model = "whisper-1"
+segmenter = "integrated"
+started_at = "2026-12-30T16:38:12.945Z"
+completed_at = "2026-12-30T16:38:26.297Z"
+
+[response]
+language = "ja"
+duration = 624.576
+text = "食用、薬用。ナス、果実、生。100グラムあたりの栄養価。エネルギー、92キロジュール、22キロカロリー。炭水化物、5.1グラム。澱粉、2.6グラム。食物繊維、2.2グラム。脂肪、0.1g飽和脂肪酸、0.03gタンパク質、1.1gビタミン、ビタミンA相当量、8マイクログラム、1%ベータカロテン、100マイクログラム、1%チアミンB1 0.05mg 4%リボフラビンB2 0.05mg 4%ナイヤシンB3 0.5mg 3%パントテン酸B5 0.33mg 7%ビタミンB6 0.05mg 4%ヨウ酸 B9 32μg 8%ビタミンC 4mg 5%ビタミンE 0.3mg 2%ビタミンK 10マイクログラム 10%ミネラル カリウム 220ミリグラム 5%カルシウム 18ミリグラム 2%マグネシウム 17ミリグラム 5%瓶 30mg 4%鉄分 0.3mg 2%アエン 0.2mg 2%銅 0.06mg 3%マンガン 0.16mg 8%他の成分廃棄部位、ヘタ、ナス類、漬物、ぬか味噌漬け、100gあたりの栄養価、エネルギー、113kJ、27kcal、炭水化物 6.1g 食物繊維 2.7g 脂肪 0.1g タンパク質 1.7gビタミンビタミンA相当量2マイクログラム0%チアミンB10.10ミリグラム9%リボフラビンB20.04ミリグラム3%ナイヤシンB31.0ミリグラム7%パントテン酸B50.67mg13%ビタミンB60.15mg12%ヨウ酸B943mg11%ビタミンB120mg0%ビタミンC8mg10%ビタミンD0mg0%ビタミンE0.3mg2%ビタミンK12mg11%ミネラルナトリウム990mg 66%カリウム430mg 9%カルシウム21mg 2%マグネシウム33mg 9%リン44mg 6%鉄分実際の栄養価は栽培条件育成環境収穫時期品種などで異なるため一覧表に記載されている値は代表値である ナス果実の93%は水分である他の野菜と比べると低カロリーで脂肪燃焼ビタミンと言われるビタミン b 2などをバランスよく含んでいるビタミン類はほとんど含まれていないとする意見はあるが、ビタミンCやカリウム、カルシウムなどのミネラル類は比較的少ないながらもまんべんなく含まれている食物繊維は単食野菜としては平均的な量であるまた、ナスにはコリン、コリンエステルという機能性成分が含まれているこのコリンは無色の強アルカリ性物質で血圧やコレステロールを下げる動脈効果を防ぐ胃液の分泌を促す肝臓の働きを良くする気分改善効果などの作用が認められているナスコンと呼ばれるナスカヒのアンシ食の色素成分はポリフェノールの一種でアントシアニン系の色素ナスニンであるナスニンには抗酸化作用があり動脈効果予防や老化予防などに効果があるとされているまたナスニンは水溶性で化水分解によりデルフィニシンとなり鉄やニッケルイオンが存在すると安定した円を作るという特徴があるナスの漬物を作るときに鮮やかな色を保たせるためにナスと一緒に鉄釘などを入れるのはこのためである花肥の色素ナスニンは抗酸化作用があるアントシアニンの一種である果実は未熟で果肉や種子が柔らかいうちに回収し食用とする野菜としての旬は初夏から初春日本、6月から9月で花皮は変色がなく、張り艶があり、ヘタのトゲが鋭いものが良品とされる。ただし、学編のトゲに関しては、生産上、管理作業の妨げとなったり、輸送時に花皮を傷つける原因となるため、トゲなし製品種も育成されるようになっており、一般的になりつつある。ナスは味や香りに癖がないが皮の下の部分に苦味がある また産地や品種により悪の多い少ないに差がある料理は蒸し物煮物炒め物や漬物など幅広く使われている 特に油との相性が良く炒めたり揚げたりすると柔らかくなり美味しく食べられるナスは体を冷やす作用があることから夏に食べるのには向いている野菜と言えるが多く摂取すると体を冷やしすぎてしまうため生姜などの体を温める作用がある食材と一緒に食べると良いとされる焼く煮る揚げるなどあらゆる方法で調理される淡白な味で他の食材とも合わせやすくまた油をよく吸収し相性が良い野菜炒めなどで油を吸わせたくない場合は油を入れる前に茄子を少量の水で軽く煮るように炒めてスポンジ状の実に水分を含ませてやると油を吸いにくくなる皮も薄く柔らかいので剥がさずに調理されることが多い果実を切ったら切り口からアクが回って酸化が始まり放置すると次第に変色してくる"
+
+[[response.words]]
+word = "食"
+start = 0.5
+end = 1.12
+
+[[response.words]]
+word = "用、"
+start = 1.12
+end = 1.46
+
+[[response.words]]
+word = "薬"
+start = 1.74
+end = 2.18
+
+[[response.words]]
+word = "用。"
+start = 2.18
+end = 2.52
+
+[[response.words]]
+word = "ナ"
+start = 3.58
+end = 4.1
+
+[[response.words]]
+word = "ス、"
+start = 4.1
+end = 4.32
+
+[[response.words]]
+word = "果"
+start = 5.06
+end = 5.2
+
+[[response.words]]
+word = "実、"
+start = 5.2
+end = 5.5
+
+[[response.words]]
+word = "生。"
+start = 6.3
+end = 6.52
+
+[[response.words]]
+word = "100"
+start = 7.24
+end = 7.76
+
+[[response.words]]
+word = "グ"
+start = 7.76
+end = 7.98
+
+[[response.words]]
+word = "ラ"
+start = 7.98
+end = 8.08
+
+[[response.words]]
+word = "ム"
+start = 8.08
+end = 8.2
+
+[[response.words]]
+word = "あ"
+start = 8.2
+end = 8.44
+
+[[response.words]]
+word = "た"
+start = 8.44
+end = 8.52
+
+[[response.words]]
+word = "り"
+start = 8.52
+end = 8.62
+
+[[response.words]]
+word = "の"
+start = 8.62
+end = 8.8
+
+[[response.words]]
+word = "栄"
+start = 8.8
+end = 9.06
+
+[[response.words]]
+word = "養"
+start = 9.06
+end = 9.22
+
+[[response.words]]
+word = "価。"
+start = 9.22
+end = 9.48
+
+[[response.words]]
+word = "エ"
+start = 10.48
+end = 10.92
+
+[[response.words]]
+word = "ネル"
+start = 10.92
+end = 11.12
+
+[[response.words]]
+word = "ギ"
+start = 11.12
+end = 11.32
+
+[[response.words]]
+word = "ー、"
+start = 11.32
+end = 11.5
+
+[[response.words]]
+word = "92"
+start = 12.08
+end = 12.76
+
+[[response.words]]
+word = "キ"
+start = 12.76
+end = 13.28
+
+[[response.words]]
+word = "ロ"
+start = 13.28
+end = 13.38
+
+[[response.words]]
+word = "ジ"
+start = 13.38
+end = 13.62
+
+[[response.words]]
+word = "ュ"
+start = 13.62
+end = 13.7
+
+[[response.words]]
+word = "ール、"
+start = 13.7
+end = 13.82
+
+[[response.words]]
+word = "22"
+start = 14.52
+end = 15.14
+
+[[response.words]]
+word = "キ"
+start = 15.14
+end = 15.4
+
+[[response.words]]
+word = "ロ"
+start = 15.4
+end = 15.5
+
+[[response.words]]
+word = "カ"
+start = 15.5
+end = 15.72
+
+[[response.words]]
+word = "ロ"
+start = 15.72
+end = 15.8
+
+[[response.words]]
+word = "リ"
+start = 15.8
+end = 15.94
+
+[[response.words]]
+word = "ー。"
+start = 15.94
+end = 16.06
+
+[[response.words]]
+word = "炭"
+start = 17.18
+end = 17.5
+
+[[response.words]]
+word = "水"
+start = 17.5
+end = 17.72
+
+[[response.words]]
+word = "化"
+start = 17.72
+end = 17.94
+
+[[response.words]]
+word = "物、"
+start = 17.94
+end = 18.2
+
+[[response.words]]
+word = "5."
+start = 18.7
+end = 19.3
+
+[[response.words]]
+word = "1"
+start = 19.58
+end = 19.96
+
+[[response.words]]
+word = "グ"
+start = 19.96
+end = 20.18
+
+[[response.words]]
+word = "ラ"
+start = 20.18
+end = 20.26
+
+[[response.words]]
+word = "ム。"
+start = 20.26
+end = 20.38
+
+[[response.words]]
+word = "澱"
+start = 21.44
+end = 21.7
+
+[[response.words]]
+word = "粉、"
+start = 21.7
+end = 22
+
+[[response.words]]
+word = "2."
+start = 22.76
+end = 22.92
+
+[[response.words]]
+word = "6"
+start = 23.22
+end = 23.54
+
+[[response.words]]
+word = "グ"
+start = 23.54
+end = 23.8
+
+[[response.words]]
+word = "ラ"
+start = 23.8
+end = 23.88
+
+[[response.words]]
+word = "ム。"
+start = 23.88
+end = 24.02
+
+[[response.words]]
+word = "食"
+start = 24.96
+end = 25.46
+
+[[response.words]]
+word = "物"
+start = 25.46
+end = 25.82
+
+[[response.words]]
+word = "繊"
+start = 25.82
+end = 26.12
+
+[[response.words]]
+word = "維、"
+start = 26.12
+end = 26.26
+
+[[response.words]]
+word = "2."
+start = 27.02
+end = 27.42
+
+[[response.words]]
+word = "2"
+start = 27.7
+end = 27.98
+
+[[response.words]]
+word = "グ"
+start = 27.98
+end = 28.2
+
+[[response.words]]
+word = "ラ"
+start = 28.2
+end = 28.3
+
+[[response.words]]
+word = "ム。"
+start = 28.3
+end = 28.42
+
+[[response.words]]
+word = "脂"
+start = 29.32
+end = 29.84
+
+[[response.words]]
+word = "肪、"
+start = 29.84
+end = 30.1
+
+[[response.words]]
+word = "0."
+start = 30.58
+end = 31.3
+
+[[response.words]]
+word = "1"
+start = 31.56
+end = 31.96
+
+[[response.words]]
+word = "g"
+start = 31.96
+end = 32.32
+
+[[response.words]]
+word = "飽"
+start = 33.24
+end = 33.76
+
+[[response.words]]
+word = "和"
+start = 33.76
+end = 33.92
+
+[[response.words]]
+word = "脂"
+start = 33.92
+end = 34.12
+
+[[response.words]]
+word = "肪"
+start = 34.12
+end = 34.28
+
+[[response.words]]
+word = "酸、"
+start = 34.28
+end = 34.6
+
+[[response.words]]
+word = "0."
+start = 35.22
+end = 35.72
+
+[[response.words]]
+word = "03"
+start = 36.02
+end = 36.54
+
+[[response.words]]
+word = "g"
+start = 36.54
+end = 36.98
+
+[[response.words]]
+word = "タ"
+start = 37.82
+end = 38.34
+
+[[response.words]]
+word = "ンパ"
+start = 38.34
+end = 38.58
+
+[[response.words]]
+word = "ク"
+start = 38.58
+end = 38.72
+
+[[response.words]]
+word = "質、"
+start = 38.72
+end = 39.04
+
+[[response.words]]
+word = "1."
+start = 39.8
+end = 40.3
+
+[[response.words]]
+word = "1"
+start = 40.5
+end = 40.9
+
+[[response.words]]
+word = "g"
+start = 40.9
+end = 41.3
+
+[[response.words]]
+word = "ビ"
+start = 42.2
+end = 42.72
+
+[[response.words]]
+word = "タ"
+start = 42.72
+end = 42.88
+
+[[response.words]]
+word = "ミ"
+start = 42.88
+end = 43.06
+
+[[response.words]]
+word = "ン、"
+start = 43.06
+end = 43.28
+
+[[response.words]]
+word = "ビ"
+start = 43.88
+end = 44.46
+
+[[response.words]]
+word = "タ"
+start = 44.46
+end = 44.62
+
+[[response.words]]
+word = "ミ"
+start = 44.62
+end = 44.78
+
+[[response.words]]
+word = "ン"
+start = 44.78
+end = 44.96
+
+[[response.words]]
+word = "A"
+start = 44.96
+end = 45.2
+
+[[response.words]]
+word = "相"
+start = 45.2
+end = 45.54
+
+[[response.words]]
+word = "当"
+start = 45.54
+end = 45.78
+
+[[response.words]]
+word = "量、"
+start = 45.78
+end = 46.1
+
+[[response.words]]
+word = "8"
+start = 47.02
+end = 47.28
+
+[[response.words]]
+word = "マ"
+start = 47.28
+end = 47.44
+
+[[response.words]]
+word = "イ"
+start = 47.44
+end = 47.58
+
+[[response.words]]
+word = "ク"
+start = 47.58
+end = 47.66
+
+[[response.words]]
+word = "ロ"
+start = 47.66
+end = 47.8
+
+[[response.words]]
+word = "グ"
+start = 47.8
+end = 48
+
+[[response.words]]
+word = "ラ"
+start = 48
+end = 48.06
+
+[[response.words]]
+word = "ム、"
+start = 48.06
+end = 48.22
+
+[[response.words]]
+word = "1"
+start = 48.84
+end = 49.2
+
+[[response.words]]
+word = "%"
+start = 49.2
+end = 49.84
+
+[[response.words]]
+word = "ベ"
+start = 50.72
+end = 51.24
+
+[[response.words]]
+word = "ー"
+start = 51.24
+end = 51.4
+
+[[response.words]]
+word = "タ"
+start = 51.4
+end = 51.46
+
+[[response.words]]
+word = "カ"
+start = 51.46
+end = 51.66
+
+[[response.words]]
+word = "ロ"
+start = 51.66
+end = 51.74
+
+[[response.words]]
+word = "テ"
+start = 51.74
+end = 51.9
+
+[[response.words]]
+word = "ン、"
+start = 51.9
+end = 52.04
+
+[[response.words]]
+word = "100"
+start = 52.92
+end = 53.36
+
+[[response.words]]
+word = "マ"
+start = 53.36
+end = 53.58
+
+[[response.words]]
+word = "イ"
+start = 53.58
+end = 53.7
+
+[[response.words]]
+word = "ク"
+start = 53.7
+end = 53.78
+
+[[response.words]]
+word = "ロ"
+start = 53.78
+end = 53.9
+
+[[response.words]]
+word = "グ"
+start = 53.9
+end = 54.12
+
+[[response.words]]
+word = "ラ"
+start = 54.12
+end = 54.16
+
+[[response.words]]
+word = "ム、"
+start = 54.16
+end = 54.32
+
+[[response.words]]
+word = "1"
+start = 54.82
+end = 55.4
+
+[[response.words]]
+word = "%"
+start = 55.4
+end = 56
+
+[[response.words]]
+word = "チ"
+start = 56
+end = 57.34
+
+[[response.words]]
+word = "ア"
+start = 57.34
+end = 57.52
+
+[[response.words]]
+word = "ミ"
+start = 57.52
+end = 57.68
+
+[[response.words]]
+word = "ン"
+start = 57.68
+end = 57.78
+
+[[response.words]]
+word = "B"
+start = 57.78
+end = 58.08
+
+[[response.words]]
+word = "1"
+start = 58.08
+end = 58.42
+
+[[response.words]]
+word = " 0."
+start = 58.42
+end = 59.64
+
+[[response.words]]
+word = "05"
+start = 59.92
+end = 60.42
+
+[[response.words]]
+word = "m"
+start = 60.42
+end = 60.68
+
+[[response.words]]
+word = "g"
+start = 60.68
+end = 61.04
+
+[[response.words]]
+word = " 4"
+start = 61.04
+end = 62
+
+[[response.words]]
+word = "%"
+start = 62
+end = 62.7
+
+[[response.words]]
+word = "リ"
+start = 62.7
+end = 63.94
+
+[[response.words]]
+word = "ボ"
+start = 63.94
+end = 64.06
+
+[[response.words]]
+word = "フ"
+start = 64.06
+end = 64.24
+
+[[response.words]]
+word = "ラ"
+start = 64.24
+end = 64.34
+
+[[response.words]]
+word = "ビ"
+start = 64.34
+end = 64.52
+
+[[response.words]]
+word = "ン"
+start = 64.52
+end = 64.64
+
+[[response.words]]
+word = "B"
+start = 64.64
+end = 65.06
+
+[[response.words]]
+word = "2"
+start = 65.06
+end = 65.34
+
+[[response.words]]
+word = " 0."
+start = 65.34
+end = 66.46
+
+[[response.words]]
+word = "05"
+start = 66.76
+end = 67.22
+
+[[response.words]]
+word = "m"
+start = 67.22
+end = 67.5
+
+[[response.words]]
+word = "g"
+start = 67.5
+end = 67.92
+
+[[response.words]]
+word = " 4"
+start = 67.92
+end = 68.94
+
+[[response.words]]
+word = "%"
+start = 68.94
+end = 70.34
+
+[[response.words]]
+word = "ナ"
+start = 70.34
+end = 71.02
+
+[[response.words]]
+word = "イ"
+start = 71.02
+end = 71.16
+
+[[response.words]]
+word = "ヤ"
+start = 71.16
+end = 71.28
+
+[[response.words]]
+word = "シ"
+start = 71.28
+end = 71.48
+
+[[response.words]]
+word = "ン"
+start = 71.48
+end = 71.6
+
+[[response.words]]
+word = "B"
+start = 71.6
+end = 72.28
+
+[[response.words]]
+word = "3"
+start = 72.28
+end = 72.64
+
+[[response.words]]
+word = " 0."
+start = 72.64
+end = 73.56
+
+[[response.words]]
+word = "5"
+start = 73.82
+end = 74.08
+
+[[response.words]]
+word = "m"
+start = 74.08
+end = 74.26
+
+[[response.words]]
+word = "g"
+start = 74.26
+end = 74.66
+
+[[response.words]]
+word = " 3"
+start = 74.66
+end = 75.64
+
+[[response.words]]
+word = "%"
+start = 75.64
+end = 76.34
+
+[[response.words]]
+word = "パ"
+start = 77.1
+end = 77.78
+
+[[response.words]]
+word = "ント"
+start = 77.78
+end = 78
+
+[[response.words]]
+word = "テ"
+start = 78
+end = 78.22
+
+[[response.words]]
+word = "ン"
+start = 78.22
+end = 78.3
+
+[[response.words]]
+word = "酸"
+start = 78.3
+end = 78.58
+
+[[response.words]]
+word = "B"
+start = 78.58
+end = 79.42
+
+[[response.words]]
+word = "5"
+start = 79.42
+end = 79.76
+
+[[response.words]]
+word = " 0."
+start = 79.76
+end = 80.78
+
+[[response.words]]
+word = "33"
+start = 81.08
+end = 81.58
+
+[[response.words]]
+word = "m"
+start = 81.58
+end = 81.82
+
+[[response.words]]
+word = "g"
+start = 81.82
+end = 82.2
+
+[[response.words]]
+word = " 7"
+start = 82.2
+end = 83.16
+
+[[response.words]]
+word = "%"
+start = 83.16
+end = 83.82
+
+[[response.words]]
+word = "ビ"
+start = 83.82
+end = 85.16
+
+[[response.words]]
+word = "タ"
+start = 85.16
+end = 85.32
+
+[[response.words]]
+word = "ミ"
+start = 85.32
+end = 85.46
+
+[[response.words]]
+word = "ン"
+start = 85.46
+end = 85.58
+
+[[response.words]]
+word = "B"
+start = 85.58
+end = 85.78
+
+[[response.words]]
+word = "6"
+start = 85.78
+end = 86.14
+
+[[response.words]]
+word = " 0."
+start = 86.14
+end = 87.14
+
+[[response.words]]
+word = "05"
+start = 87.42
+end = 87.9
+
+[[response.words]]
+word = "m"
+start = 87.9
+end = 88.16
+
+[[response.words]]
+word = "g"
+start = 88.16
+end = 88.52
+
+[[response.words]]
+word = " 4"
+start = 88.52
+end = 89.62
+
+[[response.words]]
+word = "%"
+start = 89.62
+end = 90.52
+
+[[response.words]]
+word = "ヨ"
+start = 90.52
+end = 91.94
+
+[[response.words]]
+word = "ウ"
+start = 91.94
+end = 92.04
+
+[[response.words]]
+word = "酸"
+start = 92.04
+end = 92.32
+
+[[response.words]]
+word = " B"
+start = 92.32
+end = 93.28
+
+[[response.words]]
+word = "9"
+start = 93.28
+end = 93.68
+
+[[response.words]]
+word = " 32"
+start = 93.68
+end = 95.32
+
+[[response.words]]
+word = "μ"
+start = 95.32
+end = 95.9
+
+[[response.words]]
+word = "g"
+start = 95.9
+end = 96.34
+
+[[response.words]]
+word = " 8"
+start = 96.34
+end = 97.38
+
+[[response.words]]
+word = "%"
+start = 97.38
+end = 98.06
+
+[[response.words]]
+word = "ビ"
+start = 98.9
+end = 99.62
+
+[[response.words]]
+word = "タ"
+start = 99.62
+end = 99.8
+
+[[response.words]]
+word = "ミ"
+start = 99.8
+end = 99.92
+
+[[response.words]]
+word = "ン"
+start = 99.92
+end = 100.02
+
+[[response.words]]
+word = "C"
+start = 100.02
+end = 100.34
+
+[[response.words]]
+word = " 4"
+start = 100.34
+end = 101.42
+
+[[response.words]]
+word = "m"
+start = 101.42
+end = 101.62
+
+[[response.words]]
+word = "g"
+start = 101.62
+end = 101.94
+
+[[response.words]]
+word = " 5"
+start = 101.94
+end = 103.06
+
+[[response.words]]
+word = "%"
+start = 103.06
+end = 103.72
+
+[[response.words]]
+word = "ビ"
+start = 104.48
+end = 105.2
+
+[[response.words]]
+word = "タ"
+start = 105.2
+end = 105.36
+
+[[response.words]]
+word = "ミ"
+start = 105.36
+end = 105.5
+
+[[response.words]]
+word = "ン"
+start = 105.5
+end = 105.66
+
+[[response.words]]
+word = "E"
+start = 105.66
+end = 105.98
+
+[[response.words]]
+word = " 0."
+start = 105.98
+end = 106.94
+
+[[response.words]]
+word = "3"
+start = 107.18
+end = 107.52
+
+[[response.words]]
+word = "m"
+start = 107.52
+end = 107.7
+
+[[response.words]]
+word = "g"
+start = 107.7
+end = 108.02
+
+[[response.words]]
+word = " 2"
+start = 108.02
+end = 109.22
+
+[[response.words]]
+word = "%"
+start = 109.22
+end = 109.84
+
+[[response.words]]
+word = "ビ"
+start = 110.98
+end = 111.34
+
+[[response.words]]
+word = "タ"
+start = 111.34
+end = 111.52
+
+[[response.words]]
+word = "ミ"
+start = 111.52
+end = 111.68
+
+[[response.words]]
+word = "ン"
+start = 111.68
+end = 111.78
+
+[[response.words]]
+word = "K"
+start = 111.78
+end = 112.08
+
+[[response.words]]
+word = " 10"
+start = 112.08
+end = 113.16
+
+[[response.words]]
+word = "マ"
+start = 113.16
+end = 113.34
+
+[[response.words]]
+word = "イ"
+start = 113.34
+end = 113.46
+
+[[response.words]]
+word = "ク"
+start = 113.46
+end = 113.54
+
+[[response.words]]
+word = "ロ"
+start = 113.54
+end = 113.66
+
+[[response.words]]
+word = "グ"
+start = 113.66
+end = 113.82
+
+[[response.words]]
+word = "ラ"
+start = 113.82
+end = 113.9
+
+[[response.words]]
+word = "ム"
+start = 113.9
+end = 114.08
+
+[[response.words]]
+word = " 10"
+start = 114.08
+end = 115.02
+
+[[response.words]]
+word = "%"
+start = 115.02
+end = 115.76
+
+[[response.words]]
+word = "ミ"
+start = 117.14
+end = 117.5
+
+[[response.words]]
+word = "ネ"
+start = 117.5
+end = 117.64
+
+[[response.words]]
+word = "ラ"
+start = 117.64
+end = 117.8
+
+[[response.words]]
+word = "ル"
+start = 117.8
+end = 117.96
+
+[[response.words]]
+word = " カ"
+start = 118.6
+end = 119.22
+
+[[response.words]]
+word = "リ"
+start = 119.22
+end = 119.38
+
+[[response.words]]
+word = "ウ"
+start = 119.38
+end = 119.5
+
+[[response.words]]
+word = "ム"
+start = 119.5
+end = 119.68
+
+[[response.words]]
+word = " 220"
+start = 119.68
+end = 120.92
+
+[[response.words]]
+word = "ミ"
+start = 120.92
+end = 121.58
+
+[[response.words]]
+word = "リ"
+start = 121.58
+end = 121.64
+
+[[response.words]]
+word = "グ"
+start = 121.64
+end = 121.86
+
+[[response.words]]
+word = "ラ"
+start = 121.86
+end = 121.92
+
+[[response.words]]
+word = "ム"
+start = 121.92
+end = 122.06
+
+[[response.words]]
+word = " 5"
+start = 122.06
+end = 123.08
+
+[[response.words]]
+word = "%"
+start = 123.08
+end = 123.7
+
+[[response.words]]
+word = "カ"
+start = 124.7
+end = 125.06
+
+[[response.words]]
+word = "ル"
+start = 125.06
+end = 125.18
+
+[[response.words]]
+word = "シ"
+start = 125.18
+end = 125.36
+
+[[response.words]]
+word = "ウ"
+start = 125.36
+end = 125.5
+
+[[response.words]]
+word = "ム"
+start = 125.5
+end = 125.64
+
+[[response.words]]
+word = " 18"
+start = 125.64
+end = 126.88
+
+[[response.words]]
+word = "ミ"
+start = 126.88
+end = 127.2
+
+[[response.words]]
+word = "リ"
+start = 127.2
+end = 127.28
+
+[[response.words]]
+word = "グ"
+start = 127.28
+end = 127.46
+
+[[response.words]]
+word = "ラ"
+start = 127.46
+end = 127.52
+
+[[response.words]]
+word = "ム"
+start = 127.52
+end = 127.64
+
+[[response.words]]
+word = " 2"
+start = 127.64
+end = 128.62
+
+[[response.words]]
+word = "%"
+start = 128.62
+end = 129.26
+
+[[response.words]]
+word = "マ"
+start = 130.32
+end = 130.68
+
+[[response.words]]
+word = "グ"
+start = 130.68
+end = 130.8
+
+[[response.words]]
+word = "ネ"
+start = 130.8
+end = 130.92
+
+[[response.words]]
+word = "シ"
+start = 130.92
+end = 131.16
+
+[[response.words]]
+word = "ウ"
+start = 131.16
+end = 131.3
+
+[[response.words]]
+word = "ム"
+start = 131.3
+end = 131.46
+
+[[response.words]]
+word = " 17"
+start = 131.46
+end = 132.78
+
+[[response.words]]
+word = "ミ"
+start = 132.78
+end = 133.08
+
+[[response.words]]
+word = "リ"
+start = 133.08
+end = 133.14
+
+[[response.words]]
+word = "グ"
+start = 133.14
+end = 133.34
+
+[[response.words]]
+word = "ラ"
+start = 133.34
+end = 133.4
+
+[[response.words]]
+word = "ム"
+start = 133.4
+end = 133.54
+
+[[response.words]]
+word = " 5"
+start = 133.54
+end = 134.5
+
+[[response.words]]
+word = "%"
+start = 134.5
+end = 135.34
+
+[[response.words]]
+word = "瓶"
+start = 135.34
+end = 136.76
+
+[[response.words]]
+word = " 30"
+start = 136.76
+end = 137.92
+
+[[response.words]]
+word = "m"
+start = 137.92
+end = 138.24
+
+[[response.words]]
+word = "g"
+start = 138.24
+end = 138.58
+
+[[response.words]]
+word = " 4"
+start = 138.58
+end = 139.56
+
+[[response.words]]
+word = "%"
+start = 139.56
+end = 140.3
+
+[[response.words]]
+word = "鉄"
+start = 141.18
+end = 142
+
+[[response.words]]
+word = "分"
+start = 142
+end = 142.3
+
+[[response.words]]
+word = " 0."
+start = 142.3
+end = 143.16
+
+[[response.words]]
+word = "3"
+start = 143.42
+end = 143.72
+
+[[response.words]]
+word = "m"
+start = 143.72
+end = 143.92
+
+[[response.words]]
+word = "g"
+start = 143.92
+end = 144.3
+
+[[response.words]]
+word = " 2"
+start = 144.3
+end = 145.46
+
+[[response.words]]
+word = "%"
+start = 145.46
+end = 146.34
+
+[[response.words]]
+word = "ア"
+start = 147.4
+end = 147.56
+
+[[response.words]]
+word = "エ"
+start = 147.56
+end = 147.7
+
+[[response.words]]
+word = "ン"
+start = 147.7
+end = 147.84
+
+[[response.words]]
+word = " 0."
+start = 147.84
+end = 148.84
+
+[[response.words]]
+word = "2"
+start = 149.14
+end = 149.36
+
+[[response.words]]
+word = "m"
+start = 149.36
+end = 149.54
+
+[[response.words]]
+word = "g"
+start = 149.54
+end = 149.98
+
+[[response.words]]
+word = " 2"
+start = 149.98
+end = 151.2
+
+[[response.words]]
+word = "%"
+start = 151.2
+end = 152.02
+
+[[response.words]]
+word = "銅"
+start = 152.88
+end = 153.3
+
+[[response.words]]
+word = " 0."
+start = 153.3
+end = 154.26
+
+[[response.words]]
+word = "06"
+start = 154.56
+end = 154.98
+
+[[response.words]]
+word = "m"
+start = 154.98
+end = 155.26
+
+[[response.words]]
+word = "g"
+start = 155.26
+end = 155.66
+
+[[response.words]]
+word = " 3"
+start = 155.66
+end = 156.86
+
+[[response.words]]
+word = "%"
+start = 156.86
+end = 158.06
+
+[[response.words]]
+word = "マ"
+start = 158.06
+end = 158.94
+
+[[response.words]]
+word = "ン"
+start = 158.94
+end = 159.06
+
+[[response.words]]
+word = "ガ"
+start = 159.06
+end = 159.2
+
+[[response.words]]
+word = "ン"
+start = 159.2
+end = 159.32
+
+[[response.words]]
+word = " 0."
+start = 159.32
+end = 160.04
+
+[[response.words]]
+word = "16"
+start = 160.3
+end = 160.8
+
+[[response.words]]
+word = "m"
+start = 160.8
+end = 161.06
+
+[[response.words]]
+word = "g"
+start = 161.06
+end = 161.38
+
+[[response.words]]
+word = " 8"
+start = 161.38
+end = 162.88
+
+[[response.words]]
+word = "%"
+start = 162.88
+end = 163.5
+
+[[response.words]]
+word = "他"
+start = 165
+end = 165.58
+
+[[response.words]]
+word = "の"
+start = 165.58
+end = 165.9
+
+[[response.words]]
+word = "成"
+start = 165.9
+end = 166.1
+
+[[response.words]]
+word = "分"
+start = 166.1
+end = 166.36
+
+[[response.words]]
+word = "廃"
+start = 193.5
+end = 193.94
+
+[[response.words]]
+word = "棄"
+start = 193.94
+end = 194.12
+
+[[response.words]]
+word = "部"
+start = 194.12
+end = 194.28
+
+[[response.words]]
+word = "位、"
+start = 194.28
+end = 194.42
+
+[[response.words]]
+word = "ヘ"
+start = 195.14
+end = 195.26
+
+[[response.words]]
+word = "タ、"
+start = 195.26
+end = 195.42
+
+[[response.words]]
+word = "ナ"
+start = 196.7
+end = 196.78
+
+[[response.words]]
+word = "ス"
+start = 196.78
+end = 197
+
+[[response.words]]
+word = "類、"
+start = 197
+end = 197.22
+
+[[response.words]]
+word = "漬"
+start = 197.82
+end = 197.96
+
+[[response.words]]
+word = "物、"
+start = 197.96
+end = 198.32
+
+[[response.words]]
+word = "ぬ"
+start = 198.98
+end = 199.1
+
+[[response.words]]
+word = "か"
+start = 199.1
+end = 199.22
+
+[[response.words]]
+word = "味"
+start = 199.22
+end = 199.38
+
+[[response.words]]
+word = "噌"
+start = 199.38
+end = 199.58
+
+[[response.words]]
+word = "漬"
+start = 199.58
+end = 199.76
+
+[[response.words]]
+word = "け、"
+start = 199.76
+end = 199.94
+
+[[response.words]]
+word = "100"
+start = 201.1
+end = 201.38
+
+[[response.words]]
+word = "g"
+start = 201.38
+end = 201.64
+
+[[response.words]]
+word = "あ"
+start = 201.64
+end = 202
+
+[[response.words]]
+word = "た"
+start = 202
+end = 202.08
+
+[[response.words]]
+word = "り"
+start = 202.08
+end = 202.18
+
+[[response.words]]
+word = "の"
+start = 202.18
+end = 202.36
+
+[[response.words]]
+word = "栄"
+start = 202.36
+end = 202.6
+
+[[response.words]]
+word = "養"
+start = 202.6
+end = 202.82
+
+[[response.words]]
+word = "価、"
+start = 202.82
+end = 203.06
+
+[[response.words]]
+word = "エ"
+start = 204.28
+end = 204.52
+
+[[response.words]]
+word = "ネル"
+start = 204.52
+end = 204.72
+
+[[response.words]]
+word = "ギ"
+start = 204.72
+end = 204.92
+
+[[response.words]]
+word = "ー、"
+start = 204.92
+end = 205.12
+
+[[response.words]]
+word = "11"
+start = 205.74
+end = 206.04
+
+[[response.words]]
+word = "3"
+start = 206.04
+end = 206.64
+
+[[response.words]]
+word = "k"
+start = 206.64
+end = 206.84
+
+[[response.words]]
+word = "J、"
+start = 206.84
+end = 207.12
+
+[[response.words]]
+word = "27"
+start = 207.94
+end = 208.78
+
+[[response.words]]
+word = "k"
+start = 208.78
+end = 209.1
+
+[[response.words]]
+word = "cal、"
+start = 209.1
+end = 209.42
+
+[[response.words]]
+word = "炭"
+start = 210.68
+end = 211.28
+
+[[response.words]]
+word = "水"
+start = 211.28
+end = 211.5
+
+[[response.words]]
+word = "化"
+start = 211.5
+end = 211.76
+
+[[response.words]]
+word = "物"
+start = 211.76
+end = 212.02
+
+[[response.words]]
+word = " 6."
+start = 212.02
+end = 212.98
+
+[[response.words]]
+word = "1"
+start = 213.28
+end = 213.64
+
+[[response.words]]
+word = "g"
+start = 213.64
+end = 213.94
+
+[[response.words]]
+word = " 食"
+start = 215.24
+end = 215.36
+
+[[response.words]]
+word = "物"
+start = 215.36
+end = 215.72
+
+[[response.words]]
+word = "繊"
+start = 215.72
+end = 216.02
+
+[[response.words]]
+word = "維"
+start = 216.02
+end = 216.18
+
+[[response.words]]
+word = " 2."
+start = 216.18
+end = 217.14
+
+[[response.words]]
+word = "7"
+start = 217.44
+end = 217.8
+
+[[response.words]]
+word = "g"
+start = 217.8
+end = 218.16
+
+[[response.words]]
+word = " 脂"
+start = 219.5
+end = 219.62
+
+[[response.words]]
+word = "肪"
+start = 219.62
+end = 219.82
+
+[[response.words]]
+word = " 0."
+start = 219.82
+end = 220.72
+
+[[response.words]]
+word = "1"
+start = 221.02
+end = 221.38
+
+[[response.words]]
+word = "g"
+start = 221.38
+end = 221.76
+
+[[response.words]]
+word = " タ"
+start = 223.04
+end = 223.1
+
+[[response.words]]
+word = "ンパ"
+start = 223.1
+end = 223.32
+
+[[response.words]]
+word = "ク"
+start = 223.32
+end = 223.44
+
+[[response.words]]
+word = "質"
+start = 223.44
+end = 223.72
+
+[[response.words]]
+word = " 1."
+start = 223.72
+end = 224.68
+
+[[response.words]]
+word = "7"
+start = 224.94
+end = 225.26
+
+[[response.words]]
+word = "g"
+start = 225.26
+end = 225.66
+
+[[response.words]]
+word = "ビ"
+start = 226.62
+end = 227.02
+
+[[response.words]]
+word = "タ"
+start = 227.02
+end = 227.22
+
+[[response.words]]
+word = "ミ"
+start = 227.22
+end = 227.36
+
+[[response.words]]
+word = "ン"
+start = 227.36
+end = 227.96
+
+[[response.words]]
+word = "ビ"
+start = 227.96
+end = 228.54
+
+[[response.words]]
+word = "タ"
+start = 228.54
+end = 228.72
+
+[[response.words]]
+word = "ミ"
+start = 228.72
+end = 228.88
+
+[[response.words]]
+word = "ン"
+start = 228.88
+end = 229
+
+[[response.words]]
+word = "A"
+start = 229
+end = 229.24
+
+[[response.words]]
+word = "相"
+start = 229.24
+end = 229.74
+
+[[response.words]]
+word = "当"
+start = 229.74
+end = 229.96
+
+[[response.words]]
+word = "量"
+start = 229.96
+end = 230.28
+
+[[response.words]]
+word = "2"
+start = 230.98
+end = 231.38
+
+[[response.words]]
+word = "マ"
+start = 231.38
+end = 231.74
+
+[[response.words]]
+word = "イ"
+start = 231.74
+end = 231.86
+
+[[response.words]]
+word = "ク"
+start = 231.86
+end = 231.96
+
+[[response.words]]
+word = "ロ"
+start = 231.96
+end = 232.08
+
+[[response.words]]
+word = "グ"
+start = 232.08
+end = 232.24
+
+[[response.words]]
+word = "ラ"
+start = 232.24
+end = 232.32
+
+[[response.words]]
+word = "ム"
+start = 232.32
+end = 232.5
+
+[[response.words]]
+word = "0"
+start = 233.38
+end = 233.78
+
+[[response.words]]
+word = "%"
+start = 233.78
+end = 234.18
+
+[[response.words]]
+word = "チ"
+start = 235
+end = 235.4
+
+[[response.words]]
+word = "ア"
+start = 235.4
+end = 235.56
+
+[[response.words]]
+word = "ミ"
+start = 235.56
+end = 235.7
+
+[[response.words]]
+word = "ン"
+start = 235.7
+end = 235.86
+
+[[response.words]]
+word = "B"
+start = 236.3
+end = 236.7
+
+[[response.words]]
+word = "1"
+start = 236.7
+end = 237.04
+
+[[response.words]]
+word = "0."
+start = 238.2
+end = 238.6
+
+[[response.words]]
+word = "10"
+start = 238.9
+end = 239.3
+
+[[response.words]]
+word = "ミ"
+start = 239.3
+end = 239.64
+
+[[response.words]]
+word = "リ"
+start = 239.64
+end = 239.7
+
+[[response.words]]
+word = "グ"
+start = 239.7
+end = 239.9
+
+[[response.words]]
+word = "ラ"
+start = 239.9
+end = 239.98
+
+[[response.words]]
+word = "ム"
+start = 239.98
+end = 240.14
+
+[[response.words]]
+word = "9"
+start = 241.24
+end = 241.64
+
+[[response.words]]
+word = "%"
+start = 241.64
+end = 242.04
+
+[[response.words]]
+word = "リ"
+start = 242.8
+end = 243.2
+
+[[response.words]]
+word = "ボ"
+start = 243.2
+end = 243.32
+
+[[response.words]]
+word = "フ"
+start = 243.32
+end = 243.5
+
+[[response.words]]
+word = "ラ"
+start = 243.5
+end = 243.58
+
+[[response.words]]
+word = "ビ"
+start = 243.58
+end = 243.76
+
+[[response.words]]
+word = "ン"
+start = 243.76
+end = 243.9
+
+[[response.words]]
+word = "B"
+start = 243.9
+end = 244.6
+
+[[response.words]]
+word = "2"
+start = 244.6
+end = 244.94
+
+[[response.words]]
+word = "0."
+start = 245.64
+end = 246.04
+
+[[response.words]]
+word = "04"
+start = 246.42
+end = 246.82
+
+[[response.words]]
+word = "ミ"
+start = 246.82
+end = 247.12
+
+[[response.words]]
+word = "リ"
+start = 247.12
+end = 247.18
+
+[[response.words]]
+word = "グ"
+start = 247.18
+end = 247.36
+
+[[response.words]]
+word = "ラ"
+start = 247.36
+end = 247.4
+
+[[response.words]]
+word = "ム"
+start = 247.4
+end = 247.56
+
+[[response.words]]
+word = "3"
+start = 248.58
+end = 248.98
+
+[[response.words]]
+word = "%"
+start = 248.98
+end = 249.38
+
+[[response.words]]
+word = "ナ"
+start = 250.2
+end = 250.6
+
+[[response.words]]
+word = "イ"
+start = 250.6
+end = 250.72
+
+[[response.words]]
+word = "ヤ"
+start = 250.72
+end = 250.86
+
+[[response.words]]
+word = "シ"
+start = 250.86
+end = 251.04
+
+[[response.words]]
+word = "ン"
+start = 251.04
+end = 251.16
+
+[[response.words]]
+word = "B"
+start = 251.72
+end = 252.12
+
+[[response.words]]
+word = "3"
+start = 252.12
+end = 252.5
+
+[[response.words]]
+word = "1."
+start = 253.48
+end = 253.88
+
+[[response.words]]
+word = "0"
+start = 254.08
+end = 254.42
+
+[[response.words]]
+word = "ミ"
+start = 254.42
+end = 254.64
+
+[[response.words]]
+word = "リ"
+start = 254.64
+end = 254.7
+
+[[response.words]]
+word = "グ"
+start = 254.7
+end = 254.86
+
+[[response.words]]
+word = "ラ"
+start = 254.86
+end = 254.94
+
+[[response.words]]
+word = "ム"
+start = 254.94
+end = 255.06
+
+[[response.words]]
+word = "7"
+start = 255.06
+end = 256.08
+
+[[response.words]]
+word = "%"
+start = 256.08
+end = 256.8
+
+[[response.words]]
+word = "パ"
+start = 256.8
+end = 258.2
+
+[[response.words]]
+word = "ント"
+start = 258.2
+end = 258.42
+
+[[response.words]]
+word = "テ"
+start = 258.42
+end = 258.64
+
+[[response.words]]
+word = "ン"
+start = 258.64
+end = 258.7
+
+[[response.words]]
+word = "酸"
+start = 258.7
+end = 259.02
+
+[[response.words]]
+word = "B"
+start = 259.02
+end = 259.74
+
+[[response.words]]
+word = "5"
+start = 259.74
+end = 260.04
+
+[[response.words]]
+word = "0."
+start = 260.04
+end = 261.5
+
+[[response.words]]
+word = "67"
+start = 261.74
+end = 262.32
+
+[[response.words]]
+word = "m"
+start = 262.32
+end = 262.58
+
+[[response.words]]
+word = "g"
+start = 262.58
+end = 262.98
+
+[[response.words]]
+word = "13"
+start = 262.98
+end = 264.24
+
+[[response.words]]
+word = "%"
+start = 264.24
+end = 265.3
+
+[[response.words]]
+word = "ビ"
+start = 265.3
+end = 266.42
+
+[[response.words]]
+word = "タ"
+start = 266.42
+end = 266.56
+
+[[response.words]]
+word = "ミ"
+start = 266.56
+end = 266.7
+
+[[response.words]]
+word = "ン"
+start = 266.7
+end = 266.8
+
+[[response.words]]
+word = "B"
+start = 266.8
+end = 267.08
+
+[[response.words]]
+word = "6"
+start = 267.08
+end = 267.38
+
+[[response.words]]
+word = "0."
+start = 267.38
+end = 268.56
+
+[[response.words]]
+word = "15"
+start = 268.84
+end = 269.24
+
+[[response.words]]
+word = "m"
+start = 269.24
+end = 269.6
+
+[[response.words]]
+word = "g"
+start = 269.6
+end = 270
+
+[[response.words]]
+word = "12"
+start = 270
+end = 271.22
+
+[[response.words]]
+word = "%"
+start = 271.22
+end = 272.58
+
+[[response.words]]
+word = "ヨ"
+start = 272.58
+end = 273.26
+
+[[response.words]]
+word = "ウ"
+start = 273.26
+end = 273.38
+
+[[response.words]]
+word = "酸"
+start = 273.38
+end = 273.66
+
+[[response.words]]
+word = "B"
+start = 273.66
+end = 274.24
+
+[[response.words]]
+word = "9"
+start = 274.24
+end = 274.62
+
+[[response.words]]
+word = "43"
+start = 274.62
+end = 276.18
+
+[[response.words]]
+word = "m"
+start = 276.18
+end = 276.44
+
+[[response.words]]
+word = "g"
+start = 276.44
+end = 277
+
+[[response.words]]
+word = "11"
+start = 277
+end = 278.22
+
+[[response.words]]
+word = "%"
+start = 278.22
+end = 278.94
+
+[[response.words]]
+word = "ビ"
+start = 278.94
+end = 280.42
+
+[[response.words]]
+word = "タ"
+start = 280.42
+end = 280.6
+
+[[response.words]]
+word = "ミ"
+start = 280.6
+end = 280.72
+
+[[response.words]]
+word = "ン"
+start = 280.72
+end = 280.84
+
+[[response.words]]
+word = "B"
+start = 280.84
+end = 281.08
+
+[[response.words]]
+word = "12"
+start = 281.08
+end = 281.6
+
+[[response.words]]
+word = "0"
+start = 281.6
+end = 282.92
+
+[[response.words]]
+word = "m"
+start = 282.92
+end = 283.14
+
+[[response.words]]
+word = "g"
+start = 283.14
+end = 283.66
+
+[[response.words]]
+word = "0"
+start = 283.66
+end = 284.78
+
+[[response.words]]
+word = "%"
+start = 284.78
+end = 285.32
+
+[[response.words]]
+word = "ビ"
+start = 286.42
+end = 287.02
+
+[[response.words]]
+word = "タ"
+start = 287.02
+end = 287.18
+
+[[response.words]]
+word = "ミ"
+start = 287.18
+end = 287.32
+
+[[response.words]]
+word = "ン"
+start = 287.32
+end = 287.46
+
+[[response.words]]
+word = "C"
+start = 287.46
+end = 287.76
+
+[[response.words]]
+word = "8"
+start = 288.6
+end = 289.2
+
+[[response.words]]
+word = "m"
+start = 289.2
+end = 289.4
+
+[[response.words]]
+word = "g"
+start = 289.4
+end = 289.76
+
+[[response.words]]
+word = "10"
+start = 289.76
+end = 290.82
+
+[[response.words]]
+word = "%"
+start = 290.82
+end = 291.62
+
+[[response.words]]
+word = "ビ"
+start = 291.62
+end = 292.8
+
+[[response.words]]
+word = "タ"
+start = 292.8
+end = 292.96
+
+[[response.words]]
+word = "ミ"
+start = 292.96
+end = 293.1
+
+[[response.words]]
+word = "ン"
+start = 293.1
+end = 293.22
+
+[[response.words]]
+word = "D"
+start = 293.22
+end = 293.54
+
+[[response.words]]
+word = "0"
+start = 293.54
+end = 294.56
+
+[[response.words]]
+word = "m"
+start = 294.56
+end = 294.78
+
+[[response.words]]
+word = "g"
+start = 294.78
+end = 295.4
+
+[[response.words]]
+word = "0"
+start = 295.4
+end = 296.42
+
+[[response.words]]
+word = "%"
+start = 296.42
+end = 297.12
+
+[[response.words]]
+word = "ビ"
+start = 297.96
+end = 298.56
+
+[[response.words]]
+word = "タ"
+start = 298.56
+end = 298.72
+
+[[response.words]]
+word = "ミ"
+start = 298.72
+end = 298.86
+
+[[response.words]]
+word = "ン"
+start = 298.86
+end = 298.98
+
+[[response.words]]
+word = "E"
+start = 298.98
+end = 299.28
+
+[[response.words]]
+word = "0."
+start = 299.28
+end = 300.38
+
+[[response.words]]
+word = "3"
+start = 300.62
+end = 300.98
+
+[[response.words]]
+word = "m"
+start = 300.98
+end = 301.16
+
+[[response.words]]
+word = "g"
+start = 301.16
+end = 301.54
+
+[[response.words]]
+word = "2"
+start = 301.54
+end = 302.62
+
+[[response.words]]
+word = "%"
+start = 302.62
+end = 303.26
+
+[[response.words]]
+word = "ビ"
+start = 304.14
+end = 304.74
+
+[[response.words]]
+word = "タ"
+start = 304.74
+end = 304.88
+
+[[response.words]]
+word = "ミ"
+start = 304.88
+end = 305.04
+
+[[response.words]]
+word = "ン"
+start = 305.04
+end = 305.16
+
+[[response.words]]
+word = "K"
+start = 305.16
+end = 305.4
+
+[[response.words]]
+word = "12"
+start = 306.1
+end = 306.7
+
+[[response.words]]
+word = "m"
+start = 306.7
+end = 306.9
+
+[[response.words]]
+word = "g"
+start = 306.9
+end = 307.48
+
+[[response.words]]
+word = "11"
+start = 308.28
+end = 308.88
+
+[[response.words]]
+word = "%"
+start = 308.88
+end = 309.48
+
+[[response.words]]
+word = "ミ"
+start = 310.36
+end = 310.96
+
+[[response.words]]
+word = "ネ"
+start = 310.96
+end = 311.1
+
+[[response.words]]
+word = "ラ"
+start = 311.1
+end = 311.26
+
+[[response.words]]
+word = "ル"
+start = 311.26
+end = 311.4
+
+[[response.words]]
+word = "ナ"
+start = 312.02
+end = 312.62
+
+[[response.words]]
+word = "ト"
+start = 312.62
+end = 312.76
+
+[[response.words]]
+word = "リ"
+start = 312.76
+end = 312.9
+
+[[response.words]]
+word = "ウ"
+start = 312.9
+end = 313.02
+
+[[response.words]]
+word = "ム"
+start = 313.02
+end = 313.18
+
+[[response.words]]
+word = "9"
+start = 313.18
+end = 314.22
+
+[[response.words]]
+word = "90"
+start = 314.22
+end = 315.06
+
+[[response.words]]
+word = "m"
+start = 315.06
+end = 315.34
+
+[[response.words]]
+word = "g"
+start = 315.34
+end = 315.7
+
+[[response.words]]
+word = " 66"
+start = 315.7
+end = 316.98
+
+[[response.words]]
+word = "%"
+start = 316.98
+end = 317.96
+
+[[response.words]]
+word = "カ"
+start = 317.96
+end = 319.42
+
+[[response.words]]
+word = "リ"
+start = 319.42
+end = 319.54
+
+[[response.words]]
+word = "ウ"
+start = 319.54
+end = 319.66
+
+[[response.words]]
+word = "ム"
+start = 319.66
+end = 319.8
+
+[[response.words]]
+word = "4"
+start = 319.8
+end = 320.86
+
+[[response.words]]
+word = "30"
+start = 320.86
+end = 321.64
+
+[[response.words]]
+word = "m"
+start = 321.64
+end = 321.94
+
+[[response.words]]
+word = "g"
+start = 321.94
+end = 322.34
+
+[[response.words]]
+word = " 9"
+start = 322.34
+end = 323.32
+
+[[response.words]]
+word = "%"
+start = 323.32
+end = 324.04
+
+[[response.words]]
+word = "カ"
+start = 324.04
+end = 325.28
+
+[[response.words]]
+word = "ル"
+start = 325.28
+end = 325.4
+
+[[response.words]]
+word = "シ"
+start = 325.4
+end = 325.58
+
+[[response.words]]
+word = "ウ"
+start = 325.58
+end = 325.7
+
+[[response.words]]
+word = "ム"
+start = 325.7
+end = 325.86
+
+[[response.words]]
+word = "21"
+start = 325.86
+end = 327.26
+
+[[response.words]]
+word = "m"
+start = 327.26
+end = 327.58
+
+[[response.words]]
+word = "g"
+start = 327.58
+end = 327.98
+
+[[response.words]]
+word = " 2"
+start = 327.98
+end = 328.88
+
+[[response.words]]
+word = "%"
+start = 328.88
+end = 329.54
+
+[[response.words]]
+word = "マ"
+start = 329.54
+end = 330.82
+
+[[response.words]]
+word = "グ"
+start = 330.82
+end = 330.94
+
+[[response.words]]
+word = "ネ"
+start = 330.94
+end = 331.08
+
+[[response.words]]
+word = "シ"
+start = 331.08
+end = 331.3
+
+[[response.words]]
+word = "ウ"
+start = 331.3
+end = 331.42
+
+[[response.words]]
+word = "ム"
+start = 331.42
+end = 331.56
+
+[[response.words]]
+word = "33"
+start = 331.56
+end = 332.78
+
+[[response.words]]
+word = "m"
+start = 332.78
+end = 333.36
+
+[[response.words]]
+word = "g"
+start = 333.36
+end = 333.76
+
+[[response.words]]
+word = " 9"
+start = 333.76
+end = 334.76
+
+[[response.words]]
+word = "%"
+start = 334.76
+end = 335.58
+
+[[response.words]]
+word = "リ"
+start = 336.1
+end = 336.94
+
+[[response.words]]
+word = "ン"
+start = 336.94
+end = 337.1
+
+[[response.words]]
+word = "44"
+start = 337.1
+end = 338.28
+
+[[response.words]]
+word = "m"
+start = 338.28
+end = 338.8
+
+[[response.words]]
+word = "g"
+start = 338.8
+end = 339.18
+
+[[response.words]]
+word = " 6"
+start = 339.18
+end = 340.3
+
+[[response.words]]
+word = "%"
+start = 340.3
+end = 341
+
+[[response.words]]
+word = "鉄"
+start = 341
+end = 342.4
+
+[[response.words]]
+word = "分"
+start = 342.4
+end = 342.7
+
+[[response.words]]
+word = "実"
+start = 365.3
+end = 365.82
+
+[[response.words]]
+word = "際"
+start = 365.82
+end = 366.34
+
+[[response.words]]
+word = "の"
+start = 366.34
+end = 366.52
+
+[[response.words]]
+word = "栄"
+start = 366.52
+end = 366.76
+
+[[response.words]]
+word = "養"
+start = 366.76
+end = 366.88
+
+[[response.words]]
+word = "価"
+start = 366.88
+end = 367.1
+
+[[response.words]]
+word = "は"
+start = 367.1
+end = 367.34
+
+[[response.words]]
+word = "栽"
+start = 367.34
+end = 367.98
+
+[[response.words]]
+word = "培"
+start = 367.98
+end = 368.18
+
+[[response.words]]
+word = "条"
+start = 368.18
+end = 368.4
+
+[[response.words]]
+word = "件"
+start = 368.4
+end = 368.7
+
+[[response.words]]
+word = "育"
+start = 368.7
+end = 369.28
+
+[[response.words]]
+word = "成"
+start = 369.28
+end = 369.54
+
+[[response.words]]
+word = "環"
+start = 369.54
+end = 369.94
+
+[[response.words]]
+word = "境"
+start = 369.94
+end = 370.1
+
+[[response.words]]
+word = "収"
+start = 370.1
+end = 370.86
+
+[[response.words]]
+word = "穫"
+start = 370.86
+end = 371.12
+
+[[response.words]]
+word = "時"
+start = 371.12
+end = 371.38
+
+[[response.words]]
+word = "期"
+start = 371.38
+end = 371.58
+
+[[response.words]]
+word = "品"
+start = 371.58
+end = 372.34
+
+[[response.words]]
+word = "種"
+start = 372.34
+end = 372.56
+
+[[response.words]]
+word = "な"
+start = 372.56
+end = 372.74
+
+[[response.words]]
+word = "ど"
+start = 372.74
+end = 372.84
+
+[[response.words]]
+word = "で"
+start = 372.84
+end = 373
+
+[[response.words]]
+word = "異"
+start = 373
+end = 373.28
+
+[[response.words]]
+word = "なる"
+start = 373.28
+end = 373.52
+
+[[response.words]]
+word = "ため"
+start = 373.52
+end = 373.84
+
+[[response.words]]
+word = "一"
+start = 373.84
+end = 374.56
+
+[[response.words]]
+word = "覧"
+start = 374.56
+end = 374.74
+
+[[response.words]]
+word = "表"
+start = 374.74
+end = 374.98
+
+[[response.words]]
+word = "に"
+start = 374.98
+end = 375.16
+
+[[response.words]]
+word = "記"
+start = 375.16
+end = 375.38
+
+[[response.words]]
+word = "載"
+start = 375.38
+end = 375.5
+
+[[response.words]]
+word = "さ"
+start = 375.5
+end = 375.68
+
+[[response.words]]
+word = "れて"
+start = 375.68
+end = 375.88
+
+[[response.words]]
+word = "いる"
+start = 375.88
+end = 376.12
+
+[[response.words]]
+word = "値"
+start = 376.12
+end = 376.34
+
+[[response.words]]
+word = "は"
+start = 376.34
+end = 376.6
+
+[[response.words]]
+word = "代"
+start = 376.6
+end = 376.84
+
+[[response.words]]
+word = "表"
+start = 376.84
+end = 377.1
+
+[[response.words]]
+word = "値"
+start = 377.1
+end = 377.28
+
+[[response.words]]
+word = "で"
+start = 377.28
+end = 377.42
+
+[[response.words]]
+word = "ある"
+start = 377.42
+end = 377.7
+
+[[response.words]]
+word = " ナ"
+start = 377.7
+end = 379.14
+
+[[response.words]]
+word = "ス"
+start = 379.14
+end = 379.3
+
+[[response.words]]
+word = "果"
+start = 379.3
+end = 379.48
+
+[[response.words]]
+word = "実"
+start = 379.48
+end = 379.66
+
+[[response.words]]
+word = "の"
+start = 379.66
+end = 379.9
+
+[[response.words]]
+word = "93"
+start = 379.9
+end = 380.58
+
+[[response.words]]
+word = "%"
+start = 380.58
+end = 381.06
+
+[[response.words]]
+word = "は"
+start = 381.06
+end = 381.56
+
+[[response.words]]
+word = "水"
+start = 381.56
+end = 382.08
+
+[[response.words]]
+word = "分"
+start = 382.08
+end = 382.3
+
+[[response.words]]
+word = "で"
+start = 382.3
+end = 382.46
+
+[[response.words]]
+word = "ある"
+start = 382.46
+end = 382.7
+
+[[response.words]]
+word = "他"
+start = 383.8
+end = 384.2
+
+[[response.words]]
+word = "の"
+start = 384.2
+end = 384.4
+
+[[response.words]]
+word = "野"
+start = 384.4
+end = 384.56
+
+[[response.words]]
+word = "菜"
+start = 384.56
+end = 384.7
+
+[[response.words]]
+word = "と"
+start = 384.7
+end = 384.88
+
+[[response.words]]
+word = "比"
+start = 384.88
+end = 385.12
+
+[[response.words]]
+word = "べ"
+start = 385.12
+end = 385.26
+
+[[response.words]]
+word = "る"
+start = 385.26
+end = 385.38
+
+[[response.words]]
+word = "と"
+start = 385.38
+end = 385.54
+
+[[response.words]]
+word = "低"
+start = 385.54
+end = 385.82
+
+[[response.words]]
+word = "カ"
+start = 385.82
+end = 386.04
+
+[[response.words]]
+word = "ロ"
+start = 386.04
+end = 386.12
+
+[[response.words]]
+word = "リ"
+start = 386.12
+end = 386.24
+
+[[response.words]]
+word = "ー"
+start = 386.24
+end = 386.28
+
+[[response.words]]
+word = "で"
+start = 386.28
+end = 386.56
+
+[[response.words]]
+word = "脂"
+start = 386.56
+end = 387.36
+
+[[response.words]]
+word = "肪"
+start = 387.36
+end = 387.48
+
+[[response.words]]
+word = "燃"
+start = 387.48
+end = 387.72
+
+[[response.words]]
+word = "焼"
+start = 387.72
+end = 387.92
+
+[[response.words]]
+word = "ビ"
+start = 387.92
+end = 388.16
+
+[[response.words]]
+word = "タ"
+start = 388.16
+end = 388.26
+
+[[response.words]]
+word = "ミ"
+start = 388.26
+end = 388.38
+
+[[response.words]]
+word = "ン"
+start = 388.38
+end = 388.46
+
+[[response.words]]
+word = "と"
+start = 388.46
+end = 388.6
+
+[[response.words]]
+word = "言"
+start = 388.6
+end = 388.74
+
+[[response.words]]
+word = "わ"
+start = 388.74
+end = 388.86
+
+[[response.words]]
+word = "れる"
+start = 388.86
+end = 389.06
+
+[[response.words]]
+word = "ビ"
+start = 389.06
+end = 389.56
+
+[[response.words]]
+word = "タ"
+start = 389.56
+end = 389.7
+
+[[response.words]]
+word = "ミ"
+start = 389.7
+end = 389.86
+
+[[response.words]]
+word = "ン"
+start = 389.86
+end = 389.96
+
+[[response.words]]
+word = " b"
+start = 389.96
+end = 390.22
+
+[[response.words]]
+word = " 2"
+start = 390.22
+end = 390.52
+
+[[response.words]]
+word = "な"
+start = 390.52
+end = 390.78
+
+[[response.words]]
+word = "ど"
+start = 390.78
+end = 390.9
+
+[[response.words]]
+word = "を"
+start = 390.9
+end = 391.12
+
+[[response.words]]
+word = "バ"
+start = 391.12
+end = 391.52
+
+[[response.words]]
+word = "ラ"
+start = 391.52
+end = 391.6
+
+[[response.words]]
+word = "ン"
+start = 391.6
+end = 391.66
+
+[[response.words]]
+word = "ス"
+start = 391.66
+end = 391.78
+
+[[response.words]]
+word = "よ"
+start = 391.78
+end = 391.96
+
+[[response.words]]
+word = "く"
+start = 391.96
+end = 392.12
+
+[[response.words]]
+word = "含"
+start = 392.12
+end = 392.36
+
+[[response.words]]
+word = "んで"
+start = 392.36
+end = 392.62
+
+[[response.words]]
+word = "いる"
+start = 392.62
+end = 392.84
+
+[[response.words]]
+word = "ビ"
+start = 394.28
+end = 394.68
+
+[[response.words]]
+word = "タ"
+start = 394.68
+end = 394.82
+
+[[response.words]]
+word = "ミ"
+start = 394.82
+end = 394.96
+
+[[response.words]]
+word = "ン"
+start = 394.96
+end = 395.04
+
+[[response.words]]
+word = "類"
+start = 395.04
+end = 395.18
+
+[[response.words]]
+word = "は"
+start = 395.18
+end = 395.4
+
+[[response.words]]
+word = "ほ"
+start = 395.4
+end = 395.66
+
+[[response.words]]
+word = "と"
+start = 395.66
+end = 395.72
+
+[[response.words]]
+word = "ん"
+start = 395.72
+end = 395.84
+
+[[response.words]]
+word = "ど"
+start = 395.84
+end = 395.9
+
+[[response.words]]
+word = "含"
+start = 395.9
+end = 396.14
+
+[[response.words]]
+word = "ま"
+start = 396.14
+end = 396.3
+
+[[response.words]]
+word = "れて"
+start = 396.3
+end = 396.54
+
+[[response.words]]
+word = "い"
+start = 396.54
+end = 396.72
+
+[[response.words]]
+word = "ない"
+start = 396.72
+end = 396.88
+
+[[response.words]]
+word = "と"
+start = 396.88
+end = 397.06
+
+[[response.words]]
+word = "する"
+start = 397.06
+end = 397.28
+
+[[response.words]]
+word = "意"
+start = 397.28
+end = 397.5
+
+[[response.words]]
+word = "見"
+start = 397.5
+end = 397.62
+
+[[response.words]]
+word = "は"
+start = 397.62
+end = 397.82
+
+[[response.words]]
+word = "ある"
+start = 397.82
+end = 398.08
+
+[[response.words]]
+word = "が、"
+start = 398.08
+end = 398.38
+
+[[response.words]]
+word = "ビ"
+start = 398.94
+end = 398.94
+
+[[response.words]]
+word = "タ"
+start = 398.94
+end = 399.12
+
+[[response.words]]
+word = "ミ"
+start = 399.12
+end = 399.28
+
+[[response.words]]
+word = "ン"
+start = 399.28
+end = 399.4
+
+[[response.words]]
+word = "C"
+start = 399.4
+end = 399.62
+
+[[response.words]]
+word = "や"
+start = 399.62
+end = 399.94
+
+[[response.words]]
+word = "カ"
+start = 399.94
+end = 400.4
+
+[[response.words]]
+word = "リ"
+start = 400.4
+end = 400.56
+
+[[response.words]]
+word = "ウ"
+start = 400.56
+end = 400.66
+
+[[response.words]]
+word = "ム、"
+start = 400.66
+end = 400.84
+
+[[response.words]]
+word = "カ"
+start = 401.16
+end = 401.58
+
+[[response.words]]
+word = "ル"
+start = 401.58
+end = 401.68
+
+[[response.words]]
+word = "シ"
+start = 401.68
+end = 401.84
+
+[[response.words]]
+word = "ウ"
+start = 401.84
+end = 401.96
+
+[[response.words]]
+word = "ム"
+start = 401.96
+end = 402.1
+
+[[response.words]]
+word = "な"
+start = 402.1
+end = 402.26
+
+[[response.words]]
+word = "ど"
+start = 402.26
+end = 402.4
+
+[[response.words]]
+word = "の"
+start = 402.4
+end = 402.54
+
+[[response.words]]
+word = "ミ"
+start = 402.54
+end = 402.7
+
+[[response.words]]
+word = "ネ"
+start = 402.7
+end = 402.8
+
+[[response.words]]
+word = "ラ"
+start = 402.8
+end = 402.92
+
+[[response.words]]
+word = "ル"
+start = 402.92
+end = 403.04
+
+[[response.words]]
+word = "類"
+start = 403.04
+end = 403.26
+
+[[response.words]]
+word = "は"
+start = 403.26
+end = 403.5
+
+[[response.words]]
+word = "比較"
+start = 403.5
+end = 404.1
+
+[[response.words]]
+word = "的"
+start = 404.1
+end = 404.5
+
+[[response.words]]
+word = "少"
+start = 404.5
+end = 404.76
+
+[[response.words]]
+word = "ない"
+start = 404.76
+end = 405.06
+
+[[response.words]]
+word = "な"
+start = 405.06
+end = 405.24
+
+[[response.words]]
+word = "が"
+start = 405.24
+end = 405.32
+
+[[response.words]]
+word = "ら"
+start = 405.32
+end = 405.42
+
+[[response.words]]
+word = "も"
+start = 405.42
+end = 405.66
+
+[[response.words]]
+word = "ま"
+start = 405.66
+end = 406.02
+
+[[response.words]]
+word = "ん"
+start = 406.02
+end = 406.12
+
+[[response.words]]
+word = "べ"
+start = 406.12
+end = 406.24
+
+[[response.words]]
+word = "んな"
+start = 406.24
+end = 406.44
+
+[[response.words]]
+word = "く"
+start = 406.44
+end = 406.62
+
+[[response.words]]
+word = "含"
+start = 406.62
+end = 406.88
+
+[[response.words]]
+word = "ま"
+start = 406.88
+end = 407.06
+
+[[response.words]]
+word = "れて"
+start = 407.06
+end = 407.28
+
+[[response.words]]
+word = "いる"
+start = 407.28
+end = 407.52
+
+[[response.words]]
+word = "食"
+start = 408.58
+end = 408.98
+
+[[response.words]]
+word = "物"
+start = 408.98
+end = 409.32
+
+[[response.words]]
+word = "繊"
+start = 409.32
+end = 409.58
+
+[[response.words]]
+word = "維"
+start = 409.58
+end = 409.64
+
+[[response.words]]
+word = "は"
+start = 409.64
+end = 409.96
+
+[[response.words]]
+word = "単"
+start = 409.96
+end = 410.38
+
+[[response.words]]
+word = "食"
+start = 410.38
+end = 410.6
+
+[[response.words]]
+word = "野"
+start = 410.6
+end = 410.86
+
+[[response.words]]
+word = "菜"
+start = 410.86
+end = 411
+
+[[response.words]]
+word = "と"
+start = 411
+end = 411.2
+
+[[response.words]]
+word = "して"
+start = 411.2
+end = 411.38
+
+[[response.words]]
+word = "は"
+start = 411.38
+end = 411.54
+
+[[response.words]]
+word = "平"
+start = 411.54
+end = 411.86
+
+[[response.words]]
+word = "均"
+start = 411.86
+end = 412.06
+
+[[response.words]]
+word = "的"
+start = 412.06
+end = 412.28
+
+[[response.words]]
+word = "な"
+start = 412.28
+end = 412.52
+
+[[response.words]]
+word = "量"
+start = 412.52
+end = 412.74
+
+[[response.words]]
+word = "で"
+start = 412.74
+end = 412.9
+
+[[response.words]]
+word = "ある"
+start = 412.9
+end = 413.14
+
+[[response.words]]
+word = "また、"
+start = 414.78
+end = 415.18
+
+[[response.words]]
+word = "ナ"
+start = 415.72
+end = 415.8
+
+[[response.words]]
+word = "ス"
+start = 415.8
+end = 415.98
+
+[[response.words]]
+word = "には"
+start = 415.98
+end = 416.3
+
+[[response.words]]
+word = "コ"
+start = 416.3
+end = 416.58
+
+[[response.words]]
+word = "リ"
+start = 416.58
+end = 416.72
+
+[[response.words]]
+word = "ン、"
+start = 416.72
+end = 416.82
+
+[[response.words]]
+word = "コ"
+start = 417.22
+end = 417.56
+
+[[response.words]]
+word = "リ"
+start = 417.56
+end = 417.7
+
+[[response.words]]
+word = "ン"
+start = 417.7
+end = 417.82
+
+[[response.words]]
+word = "エ"
+start = 417.82
+end = 417.98
+
+[[response.words]]
+word = "ス"
+start = 417.98
+end = 418.06
+
+[[response.words]]
+word = "テ"
+start = 418.06
+end = 418.14
+
+[[response.words]]
+word = "ル"
+start = 418.14
+end = 418.26
+
+[[response.words]]
+word = "という"
+start = 418.26
+end = 418.66
+
+[[response.words]]
+word = "機"
+start = 418.66
+end = 418.96
+
+[[response.words]]
+word = "能"
+start = 418.96
+end = 419.14
+
+[[response.words]]
+word = "性"
+start = 419.14
+end = 419.42
+
+[[response.words]]
+word = "成"
+start = 419.42
+end = 419.62
+
+[[response.words]]
+word = "分"
+start = 419.62
+end = 419.84
+
+[[response.words]]
+word = "が"
+start = 419.84
+end = 420.06
+
+[[response.words]]
+word = "含"
+start = 420.06
+end = 420.3
+
+[[response.words]]
+word = "ま"
+start = 420.3
+end = 420.46
+
+[[response.words]]
+word = "れて"
+start = 420.46
+end = 420.7
+
+[[response.words]]
+word = "いる"
+start = 420.7
+end = 420.92
+
+[[response.words]]
+word = "この"
+start = 421.98
+end = 422.38
+
+[[response.words]]
+word = "コ"
+start = 422.38
+end = 422.62
+
+[[response.words]]
+word = "リ"
+start = 422.62
+end = 422.76
+
+[[response.words]]
+word = "ン"
+start = 422.76
+end = 422.84
+
+[[response.words]]
+word = "は"
+start = 422.84
+end = 423.1
+
+[[response.words]]
+word = "無"
+start = 423.1
+end = 423.84
+
+[[response.words]]
+word = "色"
+start = 423.84
+end = 424.04
+
+[[response.words]]
+word = "の"
+start = 424.04
+end = 424.32
+
+[[response.words]]
+word = "強"
+start = 424.32
+end = 424.58
+
+[[response.words]]
+word = "ア"
+start = 424.58
+end = 424.76
+
+[[response.words]]
+word = "ル"
+start = 424.76
+end = 424.84
+
+[[response.words]]
+word = "カ"
+start = 424.84
+end = 424.96
+
+[[response.words]]
+word = "リ"
+start = 424.96
+end = 425.1
+
+[[response.words]]
+word = "性"
+start = 425.1
+end = 425.36
+
+[[response.words]]
+word = "物"
+start = 425.36
+end = 425.6
+
+[[response.words]]
+word = "質"
+start = 425.6
+end = 425.78
+
+[[response.words]]
+word = "で"
+start = 425.78
+end = 426.1
+
+[[response.words]]
+word = "血"
+start = 426.1
+end = 426.82
+
+[[response.words]]
+word = "圧"
+start = 426.82
+end = 427.08
+
+[[response.words]]
+word = "や"
+start = 427.08
+end = 427.38
+
+[[response.words]]
+word = "コ"
+start = 427.38
+end = 427.72
+
+[[response.words]]
+word = "レ"
+start = 427.72
+end = 427.8
+
+[[response.words]]
+word = "ス"
+start = 427.8
+end = 427.92
+
+[[response.words]]
+word = "テ"
+start = 427.92
+end = 428.06
+
+[[response.words]]
+word = "ロ"
+start = 428.06
+end = 428.18
+
+[[response.words]]
+word = "ール"
+start = 428.18
+end = 428.32
+
+[[response.words]]
+word = "を"
+start = 428.32
+end = 428.5
+
+[[response.words]]
+word = "下"
+start = 428.5
+end = 428.68
+
+[[response.words]]
+word = "げ"
+start = 428.68
+end = 428.82
+
+[[response.words]]
+word = "る"
+start = 428.82
+end = 429.02
+
+[[response.words]]
+word = "動"
+start = 429.7
+end = 430.1
+
+[[response.words]]
+word = "脈"
+start = 430.1
+end = 430.34
+
+[[response.words]]
+word = "効"
+start = 430.34
+end = 430.66
+
+[[response.words]]
+word = "果"
+start = 430.66
+end = 430.8
+
+[[response.words]]
+word = "を"
+start = 430.8
+end = 430.98
+
+[[response.words]]
+word = "防"
+start = 430.98
+end = 431.2
+
+[[response.words]]
+word = "ぐ"
+start = 431.2
+end = 431.48
+
+[[response.words]]
+word = "胃"
+start = 432.04
+end = 432.44
+
+[[response.words]]
+word = "液"
+start = 432.44
+end = 432.58
+
+[[response.words]]
+word = "の"
+start = 432.58
+end = 432.82
+
+[[response.words]]
+word = "分"
+start = 432.82
+end = 433.06
+
+[[response.words]]
+word = "泌"
+start = 433.06
+end = 433.2
+
+[[response.words]]
+word = "を"
+start = 433.2
+end = 433.52
+
+[[response.words]]
+word = "促"
+start = 433.52
+end = 433.8
+
+[[response.words]]
+word = "す"
+start = 433.8
+end = 434.18
+
+[[response.words]]
+word = "肝"
+start = 434.86
+end = 435.26
+
+[[response.words]]
+word = "臓"
+start = 435.26
+end = 435.44
+
+[[response.words]]
+word = "の"
+start = 435.44
+end = 435.68
+
+[[response.words]]
+word = "働"
+start = 435.68
+end = 436.02
+
+[[response.words]]
+word = "き"
+start = 436.02
+end = 436.2
+
+[[response.words]]
+word = "を"
+start = 436.2
+end = 436.38
+
+[[response.words]]
+word = "良"
+start = 436.38
+end = 436.56
+
+[[response.words]]
+word = "く"
+start = 436.56
+end = 436.72
+
+[[response.words]]
+word = "する"
+start = 436.72
+end = 437.04
+
+[[response.words]]
+word = "気"
+start = 437.64
+end = 438.04
+
+[[response.words]]
+word = "分"
+start = 438.04
+end = 438.24
+
+[[response.words]]
+word = "改"
+start = 438.24
+end = 438.6
+
+[[response.words]]
+word = "善"
+start = 438.6
+end = 438.78
+
+[[response.words]]
+word = "効"
+start = 438.78
+end = 439.1
+
+[[response.words]]
+word = "果"
+start = 439.1
+end = 439.32
+
+[[response.words]]
+word = "な"
+start = 439.32
+end = 440.08
+
+[[response.words]]
+word = "ど"
+start = 440.08
+end = 440.2
+
+[[response.words]]
+word = "の"
+start = 440.2
+end = 440.36
+
+[[response.words]]
+word = "作"
+start = 440.36
+end = 440.58
+
+[[response.words]]
+word = "用"
+start = 440.58
+end = 440.72
+
+[[response.words]]
+word = "が"
+start = 440.72
+end = 440.9
+
+[[response.words]]
+word = "認"
+start = 440.9
+end = 441.12
+
+[[response.words]]
+word = "め"
+start = 441.12
+end = 441.32
+
+[[response.words]]
+word = "ら"
+start = 441.32
+end = 441.48
+
+[[response.words]]
+word = "れて"
+start = 441.48
+end = 441.7
+
+[[response.words]]
+word = "いる"
+start = 441.7
+end = 441.96
+
+[[response.words]]
+word = "ナ"
+start = 443.14
+end = 443.54
+
+[[response.words]]
+word = "ス"
+start = 443.54
+end = 443.72
+
+[[response.words]]
+word = "コ"
+start = 443.72
+end = 443.9
+
+[[response.words]]
+word = "ン"
+start = 443.9
+end = 444.02
+
+[[response.words]]
+word = "と"
+start = 444.02
+end = 444.66
+
+[[response.words]]
+word = "呼"
+start = 444.66
+end = 444.86
+
+[[response.words]]
+word = "ば"
+start = 444.86
+end = 444.98
+
+[[response.words]]
+word = "れる"
+start = 444.98
+end = 445.22
+
+[[response.words]]
+word = "ナ"
+start = 445.22
+end = 445.44
+
+[[response.words]]
+word = "ス"
+start = 445.44
+end = 445.64
+
+[[response.words]]
+word = "カ"
+start = 445.64
+end = 445.78
+
+[[response.words]]
+word = "ヒ"
+start = 445.78
+end = 445.92
+
+[[response.words]]
+word = "の"
+start = 445.92
+end = 446.1
+
+[[response.words]]
+word = "ア"
+start = 446.1
+end = 446.32
+
+[[response.words]]
+word = "ン"
+start = 446.32
+end = 446.4
+
+[[response.words]]
+word = "シ"
+start = 446.4
+end = 446.5
+
+[[response.words]]
+word = "食"
+start = 446.5
+end = 446.68
+
+[[response.words]]
+word = "の"
+start = 446.68
+end = 446.96
+
+[[response.words]]
+word = "色"
+start = 446.96
+end = 447.16
+
+[[response.words]]
+word = "素"
+start = 447.16
+end = 447.38
+
+[[response.words]]
+word = "成"
+start = 447.38
+end = 447.6
+
+[[response.words]]
+word = "分"
+start = 447.6
+end = 447.8
+
+[[response.words]]
+word = "は"
+start = 447.8
+end = 448.1
+
+[[response.words]]
+word = "ポ"
+start = 448.1
+end = 448.56
+
+[[response.words]]
+word = "リ"
+start = 448.56
+end = 448.7
+
+[[response.words]]
+word = "フ"
+start = 448.7
+end = 448.86
+
+[[response.words]]
+word = "ェ"
+start = 448.86
+end = 448.9
+
+[[response.words]]
+word = "ノ"
+start = 448.9
+end = 449.04
+
+[[response.words]]
+word = "ール"
+start = 449.04
+end = 449.2
+
+[[response.words]]
+word = "の"
+start = 449.2
+end = 449.36
+
+[[response.words]]
+word = "一"
+start = 449.36
+end = 449.62
+
+[[response.words]]
+word = "種"
+start = 449.62
+end = 449.74
+
+[[response.words]]
+word = "で"
+start = 449.74
+end = 450.04
+
+[[response.words]]
+word = "ア"
+start = 450.04
+end = 450.54
+
+[[response.words]]
+word = "ント"
+start = 450.54
+end = 450.74
+
+[[response.words]]
+word = "シ"
+start = 450.74
+end = 450.9
+
+[[response.words]]
+word = "ア"
+start = 450.9
+end = 451.04
+
+[[response.words]]
+word = "ニ"
+start = 451.04
+end = 451.2
+
+[[response.words]]
+word = "ン"
+start = 451.2
+end = 451.28
+
+[[response.words]]
+word = "系"
+start = 451.28
+end = 451.48
+
+[[response.words]]
+word = "の"
+start = 451.48
+end = 451.74
+
+[[response.words]]
+word = "色"
+start = 451.74
+end = 451.9
+
+[[response.words]]
+word = "素"
+start = 451.9
+end = 452.16
+
+[[response.words]]
+word = "ナ"
+start = 452.16
+end = 452.68
+
+[[response.words]]
+word = "ス"
+start = 452.68
+end = 452.86
+
+[[response.words]]
+word = "ニ"
+start = 452.86
+end = 453.02
+
+[[response.words]]
+word = "ン"
+start = 453.02
+end = 453.08
+
+[[response.words]]
+word = "で"
+start = 453.08
+end = 453.22
+
+[[response.words]]
+word = "ある"
+start = 453.22
+end = 453.48
+
+[[response.words]]
+word = "ナ"
+start = 454.54
+end = 454.94
+
+[[response.words]]
+word = "ス"
+start = 454.94
+end = 455.1
+
+[[response.words]]
+word = "ニ"
+start = 455.1
+end = 455.26
+
+[[response.words]]
+word = "ン"
+start = 455.26
+end = 455.3
+
+[[response.words]]
+word = "には"
+start = 455.3
+end = 455.6
+
+[[response.words]]
+word = "抗"
+start = 455.6
+end = 455.94
+
+[[response.words]]
+word = "酸"
+start = 455.94
+end = 456.18
+
+[[response.words]]
+word = "化"
+start = 456.18
+end = 456.36
+
+[[response.words]]
+word = "作"
+start = 456.36
+end = 456.56
+
+[[response.words]]
+word = "用"
+start = 456.56
+end = 456.7
+
+[[response.words]]
+word = "が"
+start = 456.7
+end = 456.88
+
+[[response.words]]
+word = "あり"
+start = 456.88
+end = 457.2
+
+[[response.words]]
+word = "動"
+start = 457.2
+end = 457.96
+
+[[response.words]]
+word = "脈"
+start = 457.96
+end = 458.2
+
+[[response.words]]
+word = "効"
+start = 458.2
+end = 458.48
+
+[[response.words]]
+word = "果"
+start = 458.48
+end = 458.62
+
+[[response.words]]
+word = "予"
+start = 458.62
+end = 458.84
+
+[[response.words]]
+word = "防"
+start = 458.84
+end = 458.98
+
+[[response.words]]
+word = "や"
+start = 458.98
+end = 459.36
+
+[[response.words]]
+word = "老"
+start = 459.36
+end = 459.86
+
+[[response.words]]
+word = "化"
+start = 459.86
+end = 460.04
+
+[[response.words]]
+word = "予"
+start = 460.04
+end = 460.28
+
+[[response.words]]
+word = "防"
+start = 460.28
+end = 460.42
+
+[[response.words]]
+word = "な"
+start = 460.42
+end = 460.62
+
+[[response.words]]
+word = "ど"
+start = 460.62
+end = 460.74
+
+[[response.words]]
+word = "に"
+start = 460.74
+end = 460.9
+
+[[response.words]]
+word = "効"
+start = 460.9
+end = 461.22
+
+[[response.words]]
+word = "果"
+start = 461.22
+end = 461.36
+
+[[response.words]]
+word = "が"
+start = 461.36
+end = 461.54
+
+[[response.words]]
+word = "ある"
+start = 461.54
+end = 461.78
+
+[[response.words]]
+word = "と"
+start = 461.78
+end = 461.92
+
+[[response.words]]
+word = "さ"
+start = 461.92
+end = 462.1
+
+[[response.words]]
+word = "れて"
+start = 462.1
+end = 462.3
+
+[[response.words]]
+word = "いる"
+start = 462.3
+end = 462.58
+
+[[response.words]]
+word = "また"
+start = 463.58
+end = 463.98
+
+[[response.words]]
+word = "ナ"
+start = 463.98
+end = 464.38
+
+[[response.words]]
+word = "ス"
+start = 464.38
+end = 464.54
+
+[[response.words]]
+word = "ニ"
+start = 464.54
+end = 464.7
+
+[[response.words]]
+word = "ン"
+start = 464.7
+end = 464.76
+
+[[response.words]]
+word = "は"
+start = 464.76
+end = 464.94
+
+[[response.words]]
+word = "水"
+start = 464.94
+end = 465.22
+
+[[response.words]]
+word = "溶"
+start = 465.22
+end = 465.4
+
+[[response.words]]
+word = "性"
+start = 465.4
+end = 465.68
+
+[[response.words]]
+word = "で"
+start = 465.68
+end = 466.1
+
+[[response.words]]
+word = "化"
+start = 466.1
+end = 466.78
+
+[[response.words]]
+word = "水"
+start = 466.78
+end = 466.96
+
+[[response.words]]
+word = "分"
+start = 466.96
+end = 467.18
+
+[[response.words]]
+word = "解"
+start = 467.18
+end = 467.4
+
+[[response.words]]
+word = "に"
+start = 467.4
+end = 467.62
+
+[[response.words]]
+word = "よ"
+start = 467.62
+end = 467.76
+
+[[response.words]]
+word = "り"
+start = 467.76
+end = 467.96
+
+[[response.words]]
+word = "デ"
+start = 467.96
+end = 468.28
+
+[[response.words]]
+word = "ル"
+start = 468.28
+end = 468.38
+
+[[response.words]]
+word = "フ"
+start = 468.38
+end = 468.52
+
+[[response.words]]
+word = "ィ"
+start = 468.52
+end = 468.56
+
+[[response.words]]
+word = "ニ"
+start = 468.56
+end = 468.68
+
+[[response.words]]
+word = "シ"
+start = 468.68
+end = 468.88
+
+[[response.words]]
+word = "ン"
+start = 468.88
+end = 468.94
+
+[[response.words]]
+word = "と"
+start = 468.94
+end = 469.12
+
+[[response.words]]
+word = "な"
+start = 469.12
+end = 469.3
+
+[[response.words]]
+word = "り"
+start = 469.3
+end = 469.5
+
+[[response.words]]
+word = "鉄"
+start = 469.5
+end = 470.24
+
+[[response.words]]
+word = "や"
+start = 470.24
+end = 470.5
+
+[[response.words]]
+word = "ニ"
+start = 470.5
+end = 470.72
+
+[[response.words]]
+word = "ッ"
+start = 470.72
+end = 470.88
+
+[[response.words]]
+word = "ケ"
+start = 470.88
+end = 470.96
+
+[[response.words]]
+word = "ル"
+start = 470.96
+end = 471.08
+
+[[response.words]]
+word = "イ"
+start = 471.08
+end = 471.26
+
+[[response.words]]
+word = "オ"
+start = 471.26
+end = 471.36
+
+[[response.words]]
+word = "ン"
+start = 471.36
+end = 471.42
+
+[[response.words]]
+word = "が"
+start = 471.42
+end = 471.56
+
+[[response.words]]
+word = "存"
+start = 471.56
+end = 471.86
+
+[[response.words]]
+word = "在"
+start = 471.86
+end = 472.02
+
+[[response.words]]
+word = "する"
+start = 472.02
+end = 472.3
+
+[[response.words]]
+word = "と"
+start = 472.3
+end = 472.58
+
+[[response.words]]
+word = "安"
+start = 472.58
+end = 473.1
+
+[[response.words]]
+word = "定"
+start = 473.1
+end = 473.36
+
+[[response.words]]
+word = "した"
+start = 473.36
+end = 473.64
+
+[[response.words]]
+word = "円"
+start = 473.64
+end = 473.84
+
+[[response.words]]
+word = "を"
+start = 473.84
+end = 474.08
+
+[[response.words]]
+word = "作"
+start = 474.08
+end = 474.34
+
+[[response.words]]
+word = "る"
+start = 474.34
+end = 474.48
+
+[[response.words]]
+word = "という"
+start = 474.48
+end = 474.86
+
+[[response.words]]
+word = "特"
+start = 474.86
+end = 475.14
+
+[[response.words]]
+word = "徴"
+start = 475.14
+end = 475.32
+
+[[response.words]]
+word = "が"
+start = 475.32
+end = 475.56
+
+[[response.words]]
+word = "ある"
+start = 475.56
+end = 475.84
+
+[[response.words]]
+word = "ナ"
+start = 477.08
+end = 477.48
+
+[[response.words]]
+word = "ス"
+start = 477.48
+end = 477.64
+
+[[response.words]]
+word = "の"
+start = 477.64
+end = 477.8
+
+[[response.words]]
+word = "漬"
+start = 477.8
+end = 478.06
+
+[[response.words]]
+word = "物"
+start = 478.06
+end = 478.34
+
+[[response.words]]
+word = "を"
+start = 478.34
+end = 478.56
+
+[[response.words]]
+word = "作"
+start = 478.56
+end = 478.74
+
+[[response.words]]
+word = "る"
+start = 478.74
+end = 478.9
+
+[[response.words]]
+word = "と"
+start = 478.9
+end = 479.04
+
+[[response.words]]
+word = "き"
+start = 479.04
+end = 479.18
+
+[[response.words]]
+word = "に"
+start = 479.18
+end = 479.58
+
+[[response.words]]
+word = "鮮"
+start = 479.58
+end = 480.14
+
+[[response.words]]
+word = "や"
+start = 480.14
+end = 480.28
+
+[[response.words]]
+word = "かな"
+start = 480.28
+end = 480.5
+
+[[response.words]]
+word = "色"
+start = 480.5
+end = 480.76
+
+[[response.words]]
+word = "を"
+start = 480.76
+end = 480.96
+
+[[response.words]]
+word = "保"
+start = 480.96
+end = 481.14
+
+[[response.words]]
+word = "た"
+start = 481.14
+end = 481.32
+
+[[response.words]]
+word = "せ"
+start = 481.32
+end = 481.46
+
+[[response.words]]
+word = "る"
+start = 481.46
+end = 481.6
+
+[[response.words]]
+word = "ため"
+start = 481.6
+end = 481.82
+
+[[response.words]]
+word = "に"
+start = 481.82
+end = 482.12
+
+[[response.words]]
+word = "ナ"
+start = 482.12
+end = 482.66
+
+[[response.words]]
+word = "ス"
+start = 482.66
+end = 482.78
+
+[[response.words]]
+word = "と"
+start = 482.78
+end = 482.92
+
+[[response.words]]
+word = "一"
+start = 482.92
+end = 483.12
+
+[[response.words]]
+word = "緒"
+start = 483.12
+end = 483.24
+
+[[response.words]]
+word = "に"
+start = 483.24
+end = 483.44
+
+[[response.words]]
+word = "鉄"
+start = 483.44
+end = 483.7
+
+[[response.words]]
+word = "釘"
+start = 483.7
+end = 483.9
+
+[[response.words]]
+word = "な"
+start = 483.9
+end = 484.14
+
+[[response.words]]
+word = "ど"
+start = 484.14
+end = 484.28
+
+[[response.words]]
+word = "を"
+start = 484.28
+end = 484.42
+
+[[response.words]]
+word = "入"
+start = 484.42
+end = 484.52
+
+[[response.words]]
+word = "れる"
+start = 484.52
+end = 484.68
+
+[[response.words]]
+word = "のは"
+start = 484.68
+end = 484.98
+
+[[response.words]]
+word = "この"
+start = 484.98
+end = 485.64
+
+[[response.words]]
+word = "ため"
+start = 485.64
+end = 485.9
+
+[[response.words]]
+word = "で"
+start = 485.9
+end = 486.08
+
+[[response.words]]
+word = "ある"
+start = 486.08
+end = 486.34
+
+[[response.words]]
+word = "花"
+start = 487.46
+end = 487.86
+
+[[response.words]]
+word = "肥"
+start = 487.86
+end = 487.94
+
+[[response.words]]
+word = "の"
+start = 487.94
+end = 488.16
+
+[[response.words]]
+word = "色"
+start = 488.16
+end = 488.36
+
+[[response.words]]
+word = "素"
+start = 488.36
+end = 488.58
+
+[[response.words]]
+word = "ナ"
+start = 488.58
+end = 488.8
+
+[[response.words]]
+word = "ス"
+start = 488.8
+end = 488.98
+
+[[response.words]]
+word = "ニ"
+start = 488.98
+end = 489.14
+
+[[response.words]]
+word = "ン"
+start = 489.14
+end = 489.2
+
+[[response.words]]
+word = "は"
+start = 489.2
+end = 489.48
+
+[[response.words]]
+word = "抗"
+start = 489.48
+end = 490.06
+
+[[response.words]]
+word = "酸"
+start = 490.06
+end = 490.28
+
+[[response.words]]
+word = "化"
+start = 490.28
+end = 490.46
+
+[[response.words]]
+word = "作"
+start = 490.46
+end = 490.66
+
+[[response.words]]
+word = "用"
+start = 490.66
+end = 490.8
+
+[[response.words]]
+word = "が"
+start = 490.8
+end = 490.98
+
+[[response.words]]
+word = "ある"
+start = 490.98
+end = 491.26
+
+[[response.words]]
+word = "ア"
+start = 491.26
+end = 491.76
+
+[[response.words]]
+word = "ント"
+start = 491.76
+end = 491.96
+
+[[response.words]]
+word = "シ"
+start = 491.96
+end = 492.12
+
+[[response.words]]
+word = "ア"
+start = 492.12
+end = 492.28
+
+[[response.words]]
+word = "ニ"
+start = 492.28
+end = 492.44
+
+[[response.words]]
+word = "ン"
+start = 492.44
+end = 492.48
+
+[[response.words]]
+word = "の"
+start = 492.48
+end = 492.66
+
+[[response.words]]
+word = "一"
+start = 492.66
+end = 492.92
+
+[[response.words]]
+word = "種"
+start = 492.92
+end = 493.02
+
+[[response.words]]
+word = "で"
+start = 493.02
+end = 493.18
+
+[[response.words]]
+word = "ある"
+start = 493.18
+end = 493.48
+
+[[response.words]]
+word = "果"
+start = 494.38
+end = 494.78
+
+[[response.words]]
+word = "実"
+start = 494.78
+end = 494.96
+
+[[response.words]]
+word = "は"
+start = 494.96
+end = 495.4
+
+[[response.words]]
+word = "未"
+start = 495.4
+end = 496
+
+[[response.words]]
+word = "熟"
+start = 496
+end = 496.18
+
+[[response.words]]
+word = "で"
+start = 496.18
+end = 496.42
+
+[[response.words]]
+word = "果"
+start = 496.42
+end = 496.62
+
+[[response.words]]
+word = "肉"
+start = 496.62
+end = 496.8
+
+[[response.words]]
+word = "や"
+start = 496.8
+end = 497.1
+
+[[response.words]]
+word = "種"
+start = 497.1
+end = 497.24
+
+[[response.words]]
+word = "子"
+start = 497.24
+end = 497.34
+
+[[response.words]]
+word = "が"
+start = 497.34
+end = 497.56
+
+[[response.words]]
+word = "柔"
+start = 497.56
+end = 497.88
+
+[[response.words]]
+word = "ら"
+start = 497.88
+end = 498.04
+
+[[response.words]]
+word = "か"
+start = 498.04
+end = 498.22
+
+[[response.words]]
+word = "いう"
+start = 498.22
+end = 498.36
+
+[[response.words]]
+word = "ち"
+start = 498.36
+end = 498.54
+
+[[response.words]]
+word = "に"
+start = 498.54
+end = 498.74
+
+[[response.words]]
+word = "回"
+start = 498.74
+end = 498.92
+
+[[response.words]]
+word = "収"
+start = 498.92
+end = 499.12
+
+[[response.words]]
+word = "し"
+start = 499.12
+end = 499.5
+
+[[response.words]]
+word = "食"
+start = 499.5
+end = 500.12
+
+[[response.words]]
+word = "用"
+start = 500.12
+end = 500.4
+
+[[response.words]]
+word = "と"
+start = 500.4
+end = 500.6
+
+[[response.words]]
+word = "する"
+start = 500.6
+end = 500.88
+
+[[response.words]]
+word = "野"
+start = 502.12
+end = 502.52
+
+[[response.words]]
+word = "菜"
+start = 502.52
+end = 502.7
+
+[[response.words]]
+word = "と"
+start = 502.7
+end = 502.9
+
+[[response.words]]
+word = "して"
+start = 502.9
+end = 503.1
+
+[[response.words]]
+word = "の"
+start = 503.1
+end = 503.3
+
+[[response.words]]
+word = "旬"
+start = 503.3
+end = 503.5
+
+[[response.words]]
+word = "は"
+start = 503.5
+end = 503.84
+
+[[response.words]]
+word = "初"
+start = 503.84
+end = 504.32
+
+[[response.words]]
+word = "夏"
+start = 504.32
+end = 504.44
+
+[[response.words]]
+word = "から"
+start = 504.44
+end = 504.76
+
+[[response.words]]
+word = "初"
+start = 504.76
+end = 505.02
+
+[[response.words]]
+word = "春"
+start = 505.02
+end = 505.26
+
+[[response.words]]
+word = "日本、"
+start = 505.26
+end = 505.26
+
+[[response.words]]
+word = "6"
+start = 506.04
+end = 506.2
+
+[[response.words]]
+word = "月"
+start = 506.2
+end = 506.5
+
+[[response.words]]
+word = "から"
+start = 506.5
+end = 506.8
+
+[[response.words]]
+word = "9"
+start = 506.8
+end = 507.06
+
+[[response.words]]
+word = "月"
+start = 507.06
+end = 507.36
+
+[[response.words]]
+word = "で"
+start = 507.36
+end = 507.72
+
+[[response.words]]
+word = "花"
+start = 507.72
+end = 508.38
+
+[[response.words]]
+word = "皮"
+start = 508.38
+end = 508.48
+
+[[response.words]]
+word = "は"
+start = 508.48
+end = 508.68
+
+[[response.words]]
+word = "変"
+start = 508.68
+end = 508.92
+
+[[response.words]]
+word = "色"
+start = 508.92
+end = 509.16
+
+[[response.words]]
+word = "が"
+start = 509.16
+end = 509.42
+
+[[response.words]]
+word = "なく、"
+start = 509.42
+end = 509.74
+
+[[response.words]]
+word = "張"
+start = 510.08
+end = 510.36
+
+[[response.words]]
+word = "り"
+start = 510.36
+end = 510.54
+
+[[response.words]]
+word = "艶"
+start = 510.54
+end = 510.66
+
+[[response.words]]
+word = "が"
+start = 510.66
+end = 510.96
+
+[[response.words]]
+word = "あり、"
+start = 510.96
+end = 511.24
+
+[[response.words]]
+word = "ヘ"
+start = 512
+end = 512.1
+
+[[response.words]]
+word = "タ"
+start = 512.1
+end = 512.24
+
+[[response.words]]
+word = "の"
+start = 512.24
+end = 512.46
+
+[[response.words]]
+word = "ト"
+start = 512.46
+end = 512.56
+
+[[response.words]]
+word = "ゲ"
+start = 512.56
+end = 512.66
+
+[[response.words]]
+word = "が"
+start = 512.66
+end = 512.84
+
+[[response.words]]
+word = "鋭"
+start = 512.84
+end = 513.16
+
+[[response.words]]
+word = "い"
+start = 513.16
+end = 513.42
+
+[[response.words]]
+word = "もの"
+start = 513.42
+end = 513.62
+
+[[response.words]]
+word = "が"
+start = 513.62
+end = 513.92
+
+[[response.words]]
+word = "良"
+start = 513.92
+end = 514.16
+
+[[response.words]]
+word = "品"
+start = 514.16
+end = 514.44
+
+[[response.words]]
+word = "と"
+start = 514.44
+end = 514.64
+
+[[response.words]]
+word = "さ"
+start = 514.64
+end = 514.8
+
+[[response.words]]
+word = "れる。"
+start = 514.8
+end = 515.06
+
+[[response.words]]
+word = "ただ"
+start = 516.1
+end = 516.54
+
+[[response.words]]
+word = "し、"
+start = 516.54
+end = 516.88
+
+[[response.words]]
+word = "学"
+start = 517.24
+end = 517.48
+
+[[response.words]]
+word = "編"
+start = 517.48
+end = 517.7
+
+[[response.words]]
+word = "の"
+start = 517.7
+end = 517.94
+
+[[response.words]]
+word = "ト"
+start = 517.94
+end = 518.1
+
+[[response.words]]
+word = "ゲ"
+start = 518.1
+end = 518.2
+
+[[response.words]]
+word = "に"
+start = 518.2
+end = 518.36
+
+[[response.words]]
+word = "関"
+start = 518.36
+end = 518.64
+
+[[response.words]]
+word = "して"
+start = 518.64
+end = 518.84
+
+[[response.words]]
+word = "は、"
+start = 518.84
+end = 519.34
+
+[[response.words]]
+word = "生"
+start = 519.48
+end = 519.72
+
+[[response.words]]
+word = "産"
+start = 519.72
+end = 520.02
+
+[[response.words]]
+word = "上、"
+start = 520.02
+end = 520.26
+
+[[response.words]]
+word = "管"
+start = 520.9
+end = 521.18
+
+[[response.words]]
+word = "理"
+start = 521.18
+end = 521.38
+
+[[response.words]]
+word = "作"
+start = 521.38
+end = 521.56
+
+[[response.words]]
+word = "業"
+start = 521.56
+end = 521.74
+
+[[response.words]]
+word = "の"
+start = 521.74
+end = 521.94
+
+[[response.words]]
+word = "妨"
+start = 521.94
+end = 522.28
+
+[[response.words]]
+word = "げ"
+start = 522.28
+end = 522.46
+
+[[response.words]]
+word = "と"
+start = 522.46
+end = 522.66
+
+[[response.words]]
+word = "な"
+start = 522.66
+end = 522.84
+
+[[response.words]]
+word = "った"
+start = 522.84
+end = 523
+
+[[response.words]]
+word = "り、"
+start = 523
+end = 523.22
+
+[[response.words]]
+word = "輸"
+start = 523.66
+end = 523.86
+
+[[response.words]]
+word = "送"
+start = 523.86
+end = 524.06
+
+[[response.words]]
+word = "時"
+start = 524.06
+end = 524.22
+
+[[response.words]]
+word = "に"
+start = 524.22
+end = 524.44
+
+[[response.words]]
+word = "花"
+start = 524.44
+end = 524.64
+
+[[response.words]]
+word = "皮"
+start = 524.64
+end = 524.74
+
+[[response.words]]
+word = "を"
+start = 524.74
+end = 524.9
+
+[[response.words]]
+word = "傷"
+start = 524.9
+end = 525.16
+
+[[response.words]]
+word = "つ"
+start = 525.16
+end = 525.4
+
+[[response.words]]
+word = "ける"
+start = 525.4
+end = 525.6
+
+[[response.words]]
+word = "原因"
+start = 525.6
+end = 526
+
+[[response.words]]
+word = "と"
+start = 526
+end = 526.24
+
+[[response.words]]
+word = "なる"
+start = 526.24
+end = 526.48
+
+[[response.words]]
+word = "ため、"
+start = 526.48
+end = 526.78
+
+[[response.words]]
+word = "ト"
+start = 527.34
+end = 527.5
+
+[[response.words]]
+word = "ゲ"
+start = 527.5
+end = 527.64
+
+[[response.words]]
+word = "な"
+start = 527.64
+end = 527.8
+
+[[response.words]]
+word = "し"
+start = 527.8
+end = 527.98
+
+[[response.words]]
+word = "製"
+start = 527.98
+end = 528.16
+
+[[response.words]]
+word = "品"
+start = 528.16
+end = 528.44
+
+[[response.words]]
+word = "種"
+start = 528.44
+end = 528.62
+
+[[response.words]]
+word = "も"
+start = 528.62
+end = 528.8
+
+[[response.words]]
+word = "育"
+start = 528.8
+end = 529.1
+
+[[response.words]]
+word = "成"
+start = 529.1
+end = 529.3
+
+[[response.words]]
+word = "さ"
+start = 529.3
+end = 529.5
+
+[[response.words]]
+word = "れる"
+start = 529.5
+end = 529.72
+
+[[response.words]]
+word = "よう"
+start = 529.72
+end = 529.94
+
+[[response.words]]
+word = "にな"
+start = 529.94
+end = 530.2
+
+[[response.words]]
+word = "って"
+start = 530.2
+end = 530.42
+
+[[response.words]]
+word = "お"
+start = 530.42
+end = 530.56
+
+[[response.words]]
+word = "り、"
+start = 530.56
+end = 530.72
+
+[[response.words]]
+word = "一"
+start = 531.2
+end = 531.38
+
+[[response.words]]
+word = "般"
+start = 531.38
+end = 531.6
+
+[[response.words]]
+word = "的"
+start = 531.6
+end = 531.9
+
+[[response.words]]
+word = "にな"
+start = 531.9
+end = 532.16
+
+[[response.words]]
+word = "り"
+start = 532.16
+end = 532.32
+
+[[response.words]]
+word = "つ"
+start = 532.32
+end = 532.48
+
+[[response.words]]
+word = "つ"
+start = 532.48
+end = 532.68
+
+[[response.words]]
+word = "ある。"
+start = 532.68
+end = 532.94
+
+[[response.words]]
+word = "ナ"
+start = 533.86
+end = 534.3
+
+[[response.words]]
+word = "ス"
+start = 534.3
+end = 534.46
+
+[[response.words]]
+word = "は"
+start = 534.46
+end = 534.68
+
+[[response.words]]
+word = "味"
+start = 534.68
+end = 534.96
+
+[[response.words]]
+word = "や"
+start = 534.96
+end = 535.18
+
+[[response.words]]
+word = "香"
+start = 535.18
+end = 535.44
+
+[[response.words]]
+word = "り"
+start = 535.44
+end = 535.6
+
+[[response.words]]
+word = "に"
+start = 535.6
+end = 535.8
+
+[[response.words]]
+word = "癖"
+start = 535.8
+end = 535.98
+
+[[response.words]]
+word = "が"
+start = 535.98
+end = 536.18
+
+[[response.words]]
+word = "ない"
+start = 536.18
+end = 536.4
+
+[[response.words]]
+word = "が"
+start = 536.4
+end = 536.68
+
+[[response.words]]
+word = "皮"
+start = 536.68
+end = 537.28
+
+[[response.words]]
+word = "の"
+start = 537.28
+end = 537.52
+
+[[response.words]]
+word = "下"
+start = 537.52
+end = 537.74
+
+[[response.words]]
+word = "の"
+start = 537.74
+end = 537.96
+
+[[response.words]]
+word = "部分"
+start = 537.96
+end = 538.26
+
+[[response.words]]
+word = "に"
+start = 538.26
+end = 538.54
+
+[[response.words]]
+word = "苦"
+start = 538.54
+end = 538.8
+
+[[response.words]]
+word = "味"
+start = 538.8
+end = 539
+
+[[response.words]]
+word = "が"
+start = 539
+end = 539.16
+
+[[response.words]]
+word = "ある"
+start = 539.16
+end = 539.44
+
+[[response.words]]
+word = " ま"
+start = 539.44
+end = 540.86
+
+[[response.words]]
+word = "た"
+start = 540.86
+end = 541.02
+
+[[response.words]]
+word = "産"
+start = 541.02
+end = 541.68
+
+[[response.words]]
+word = "地"
+start = 541.68
+end = 541.86
+
+[[response.words]]
+word = "や"
+start = 541.86
+end = 542.04
+
+[[response.words]]
+word = "品"
+start = 542.04
+end = 542.3
+
+[[response.words]]
+word = "種"
+start = 542.3
+end = 542.46
+
+[[response.words]]
+word = "に"
+start = 542.46
+end = 542.66
+
+[[response.words]]
+word = "よ"
+start = 542.66
+end = 542.78
+
+[[response.words]]
+word = "り"
+start = 542.78
+end = 543.18
+
+[[response.words]]
+word = "悪"
+start = 543.18
+end = 543.58
+
+[[response.words]]
+word = "の"
+start = 543.58
+end = 543.84
+
+[[response.words]]
+word = "多"
+start = 543.84
+end = 544.16
+
+[[response.words]]
+word = "い"
+start = 544.16
+end = 544.32
+
+[[response.words]]
+word = "少"
+start = 544.32
+end = 544.76
+
+[[response.words]]
+word = "ない"
+start = 544.76
+end = 545.1
+
+[[response.words]]
+word = "に"
+start = 545.1
+end = 545.26
+
+[[response.words]]
+word = "差"
+start = 545.26
+end = 545.46
+
+[[response.words]]
+word = "が"
+start = 545.46
+end = 545.68
+
+[[response.words]]
+word = "ある"
+start = 545.68
+end = 545.98
+
+[[response.words]]
+word = "料"
+start = 547.3
+end = 547.74
+
+[[response.words]]
+word = "理"
+start = 547.74
+end = 547.88
+
+[[response.words]]
+word = "は"
+start = 547.88
+end = 548.2
+
+[[response.words]]
+word = "蒸"
+start = 548.2
+end = 548.68
+
+[[response.words]]
+word = "し"
+start = 548.68
+end = 548.8
+
+[[response.words]]
+word = "物"
+start = 548.8
+end = 549.04
+
+[[response.words]]
+word = "煮"
+start = 549.04
+end = 549.64
+
+[[response.words]]
+word = "物"
+start = 549.64
+end = 549.92
+
+[[response.words]]
+word = "炒"
+start = 549.92
+end = 550.76
+
+[[response.words]]
+word = "め"
+start = 550.76
+end = 550.94
+
+[[response.words]]
+word = "物"
+start = 550.94
+end = 551.18
+
+[[response.words]]
+word = "や"
+start = 551.18
+end = 551.42
+
+[[response.words]]
+word = "漬"
+start = 551.42
+end = 551.66
+
+[[response.words]]
+word = "物"
+start = 551.66
+end = 551.94
+
+[[response.words]]
+word = "な"
+start = 551.94
+end = 552.2
+
+[[response.words]]
+word = "ど"
+start = 552.2
+end = 552.36
+
+[[response.words]]
+word = "幅"
+start = 552.36
+end = 553.16
+
+[[response.words]]
+word = "広"
+start = 553.16
+end = 553.46
+
+[[response.words]]
+word = "く"
+start = 553.46
+end = 553.66
+
+[[response.words]]
+word = "使"
+start = 553.66
+end = 553.92
+
+[[response.words]]
+word = "わ"
+start = 553.92
+end = 554.12
+
+[[response.words]]
+word = "れて"
+start = 554.12
+end = 554.32
+
+[[response.words]]
+word = "いる"
+start = 554.32
+end = 554.6
+
+[[response.words]]
+word = " 特"
+start = 555.8
+end = 555.92
+
+[[response.words]]
+word = "に"
+start = 555.92
+end = 556.16
+
+[[response.words]]
+word = "油"
+start = 556.16
+end = 556.46
+
+[[response.words]]
+word = "と"
+start = 556.46
+end = 556.74
+
+[[response.words]]
+word = "の"
+start = 556.74
+end = 556.9
+
+[[response.words]]
+word = "相"
+start = 556.9
+end = 557.12
+
+[[response.words]]
+word = "性"
+start = 557.12
+end = 557.34
+
+[[response.words]]
+word = "が"
+start = 557.34
+end = 557.56
+
+[[response.words]]
+word = "良"
+start = 557.56
+end = 557.7
+
+[[response.words]]
+word = "く"
+start = 557.7
+end = 558
+
+[[response.words]]
+word = "炒"
+start = 558
+end = 558.7
+
+[[response.words]]
+word = "め"
+start = 558.7
+end = 558.86
+
+[[response.words]]
+word = "た"
+start = 558.86
+end = 559.04
+
+[[response.words]]
+word = "り"
+start = 559.04
+end = 559.18
+
+[[response.words]]
+word = "揚"
+start = 559.18
+end = 559.38
+
+[[response.words]]
+word = "げ"
+start = 559.38
+end = 559.46
+
+[[response.words]]
+word = "た"
+start = 559.46
+end = 559.62
+
+[[response.words]]
+word = "り"
+start = 559.62
+end = 559.74
+
+[[response.words]]
+word = "する"
+start = 559.74
+end = 560
+
+[[response.words]]
+word = "と"
+start = 560
+end = 560.2
+
+[[response.words]]
+word = "柔"
+start = 560.2
+end = 560.5
+
+[[response.words]]
+word = "ら"
+start = 560.5
+end = 560.62
+
+[[response.words]]
+word = "か"
+start = 560.62
+end = 560.76
+
+[[response.words]]
+word = "く"
+start = 560.76
+end = 560.94
+
+[[response.words]]
+word = "な"
+start = 560.94
+end = 561.08
+
+[[response.words]]
+word = "り"
+start = 561.08
+end = 561.22
+
+[[response.words]]
+word = "美味"
+start = 561.22
+end = 561.78
+
+[[response.words]]
+word = "しく"
+start = 561.78
+end = 562.02
+
+[[response.words]]
+word = "食べ"
+start = 562.02
+end = 562.28
+
+[[response.words]]
+word = "ら"
+start = 562.28
+end = 562.46
+
+[[response.words]]
+word = "れる"
+start = 562.46
+end = 562.66
+
+[[response.words]]
+word = "ナ"
+start = 563.76
+end = 564.16
+
+[[response.words]]
+word = "ス"
+start = 564.16
+end = 564.32
+
+[[response.words]]
+word = "は"
+start = 564.32
+end = 564.52
+
+[[response.words]]
+word = "体"
+start = 564.52
+end = 564.84
+
+[[response.words]]
+word = "を"
+start = 564.84
+end = 565.14
+
+[[response.words]]
+word = "冷"
+start = 565.14
+end = 565.28
+
+[[response.words]]
+word = "や"
+start = 565.28
+end = 565.38
+
+[[response.words]]
+word = "す"
+start = 565.38
+end = 565.54
+
+[[response.words]]
+word = "作"
+start = 565.54
+end = 565.76
+
+[[response.words]]
+word = "用"
+start = 565.76
+end = 565.9
+
+[[response.words]]
+word = "が"
+start = 565.9
+end = 566.08
+
+[[response.words]]
+word = "ある"
+start = 566.08
+end = 566.32
+
+[[response.words]]
+word = "こと"
+start = 566.32
+end = 566.56
+
+[[response.words]]
+word = "から"
+start = 566.56
+end = 566.94
+
+[[response.words]]
+word = "夏"
+start = 566.94
+end = 567.6
+
+[[response.words]]
+word = "に"
+start = 567.6
+end = 567.84
+
+[[response.words]]
+word = "食べ"
+start = 567.84
+end = 568.12
+
+[[response.words]]
+word = "る"
+start = 568.12
+end = 568.28
+
+[[response.words]]
+word = "の"
+start = 568.28
+end = 568.42
+
+[[response.words]]
+word = "には"
+start = 568.42
+end = 568.66
+
+[[response.words]]
+word = "向"
+start = 568.66
+end = 568.84
+
+[[response.words]]
+word = "いて"
+start = 568.84
+end = 569.08
+
+[[response.words]]
+word = "いる"
+start = 569.08
+end = 569.28
+
+[[response.words]]
+word = "野"
+start = 569.28
+end = 569.48
+
+[[response.words]]
+word = "菜"
+start = 569.48
+end = 569.64
+
+[[response.words]]
+word = "と"
+start = 569.64
+end = 569.82
+
+[[response.words]]
+word = "言"
+start = 569.82
+end = 569.98
+
+[[response.words]]
+word = "える"
+start = 569.98
+end = 570.14
+
+[[response.words]]
+word = "が"
+start = 570.14
+end = 570.4
+
+[[response.words]]
+word = "多"
+start = 570.4
+end = 571.06
+
+[[response.words]]
+word = "く"
+start = 571.06
+end = 571.24
+
+[[response.words]]
+word = "摂"
+start = 571.24
+end = 571.46
+
+[[response.words]]
+word = "取"
+start = 571.46
+end = 571.62
+
+[[response.words]]
+word = "する"
+start = 571.62
+end = 571.92
+
+[[response.words]]
+word = "と"
+start = 571.92
+end = 572.08
+
+[[response.words]]
+word = "体"
+start = 572.08
+end = 572.38
+
+[[response.words]]
+word = "を"
+start = 572.38
+end = 572.64
+
+[[response.words]]
+word = "冷"
+start = 572.64
+end = 572.82
+
+[[response.words]]
+word = "や"
+start = 572.82
+end = 572.94
+
+[[response.words]]
+word = "し"
+start = 572.94
+end = 573.06
+
+[[response.words]]
+word = "す"
+start = 573.06
+end = 573.2
+
+[[response.words]]
+word = "ぎ"
+start = 573.2
+end = 573.32
+
+[[response.words]]
+word = "て"
+start = 573.32
+end = 573.48
+
+[[response.words]]
+word = "しま"
+start = 573.48
+end = 573.74
+
+[[response.words]]
+word = "う"
+start = 573.74
+end = 573.88
+
+[[response.words]]
+word = "ため"
+start = 573.88
+end = 574.16
+
+[[response.words]]
+word = "生"
+start = 574.16
+end = 574.9
+
+[[response.words]]
+word = "姜"
+start = 574.9
+end = 575.12
+
+[[response.words]]
+word = "な"
+start = 575.12
+end = 575.3
+
+[[response.words]]
+word = "ど"
+start = 575.3
+end = 575.42
+
+[[response.words]]
+word = "の"
+start = 575.42
+end = 575.6
+
+[[response.words]]
+word = "体"
+start = 575.6
+end = 575.9
+
+[[response.words]]
+word = "を"
+start = 575.9
+end = 576.2
+
+[[response.words]]
+word = "温"
+start = 576.2
+end = 576.46
+
+[[response.words]]
+word = "め"
+start = 576.46
+end = 576.68
+
+[[response.words]]
+word = "る"
+start = 576.68
+end = 576.8
+
+[[response.words]]
+word = "作"
+start = 576.8
+end = 577.04
+
+[[response.words]]
+word = "用"
+start = 577.04
+end = 577.18
+
+[[response.words]]
+word = "が"
+start = 577.18
+end = 577.36
+
+[[response.words]]
+word = "ある"
+start = 577.36
+end = 577.62
+
+[[response.words]]
+word = "食"
+start = 577.62
+end = 577.84
+
+[[response.words]]
+word = "材"
+start = 577.84
+end = 578.12
+
+[[response.words]]
+word = "と"
+start = 578.12
+end = 578.34
+
+[[response.words]]
+word = "一"
+start = 578.34
+end = 578.56
+
+[[response.words]]
+word = "緒"
+start = 578.56
+end = 578.68
+
+[[response.words]]
+word = "に"
+start = 578.68
+end = 578.84
+
+[[response.words]]
+word = "食べ"
+start = 578.84
+end = 579.06
+
+[[response.words]]
+word = "る"
+start = 579.06
+end = 579.22
+
+[[response.words]]
+word = "と"
+start = 579.22
+end = 579.38
+
+[[response.words]]
+word = "良"
+start = 579.38
+end = 579.58
+
+[[response.words]]
+word = "い"
+start = 579.58
+end = 579.7
+
+[[response.words]]
+word = "と"
+start = 579.7
+end = 579.84
+
+[[response.words]]
+word = "さ"
+start = 579.84
+end = 580.04
+
+[[response.words]]
+word = "れる"
+start = 580.04
+end = 580.26
+
+[[response.words]]
+word = "焼"
+start = 581.08
+end = 581.48
+
+[[response.words]]
+word = "く"
+start = 581.48
+end = 581.7
+
+[[response.words]]
+word = "煮"
+start = 581.7
+end = 582.34
+
+[[response.words]]
+word = "る"
+start = 582.34
+end = 582.58
+
+[[response.words]]
+word = "揚"
+start = 582.58
+end = 583.18
+
+[[response.words]]
+word = "げ"
+start = 583.18
+end = 583.3
+
+[[response.words]]
+word = "る"
+start = 583.3
+end = 583.42
+
+[[response.words]]
+word = "な"
+start = 583.42
+end = 583.56
+
+[[response.words]]
+word = "ど"
+start = 583.56
+end = 583.74
+
+[[response.words]]
+word = "あ"
+start = 583.74
+end = 584.22
+
+[[response.words]]
+word = "ら"
+start = 584.22
+end = 584.28
+
+[[response.words]]
+word = "ゆ"
+start = 584.28
+end = 584.48
+
+[[response.words]]
+word = "る"
+start = 584.48
+end = 584.56
+
+[[response.words]]
+word = "方"
+start = 584.56
+end = 584.84
+
+[[response.words]]
+word = "法"
+start = 584.84
+end = 585
+
+[[response.words]]
+word = "で"
+start = 585
+end = 585.2
+
+[[response.words]]
+word = "調"
+start = 585.2
+end = 585.42
+
+[[response.words]]
+word = "理"
+start = 585.42
+end = 585.6
+
+[[response.words]]
+word = "さ"
+start = 585.6
+end = 585.8
+
+[[response.words]]
+word = "れる"
+start = 585.8
+end = 586.04
+
+[[response.words]]
+word = "淡"
+start = 586.96
+end = 587.36
+
+[[response.words]]
+word = "白"
+start = 587.36
+end = 587.54
+
+[[response.words]]
+word = "な"
+start = 587.54
+end = 587.78
+
+[[response.words]]
+word = "味"
+start = 587.78
+end = 587.98
+
+[[response.words]]
+word = "で"
+start = 587.98
+end = 588.14
+
+[[response.words]]
+word = "他"
+start = 588.14
+end = 588.38
+
+[[response.words]]
+word = "の"
+start = 588.38
+end = 588.58
+
+[[response.words]]
+word = "食"
+start = 588.58
+end = 588.8
+
+[[response.words]]
+word = "材"
+start = 588.8
+end = 589.06
+
+[[response.words]]
+word = "と"
+start = 589.06
+end = 589.26
+
+[[response.words]]
+word = "も"
+start = 589.26
+end = 589.4
+
+[[response.words]]
+word = "合"
+start = 589.4
+end = 589.62
+
+[[response.words]]
+word = "わ"
+start = 589.62
+end = 589.7
+
+[[response.words]]
+word = "せ"
+start = 589.7
+end = 589.82
+
+[[response.words]]
+word = "や"
+start = 589.82
+end = 589.98
+
+[[response.words]]
+word = "す"
+start = 589.98
+end = 590.08
+
+[[response.words]]
+word = "く"
+start = 590.08
+end = 590.3
+
+[[response.words]]
+word = "また"
+start = 590.3
+end = 591.1
+
+[[response.words]]
+word = "油"
+start = 591.1
+end = 591.44
+
+[[response.words]]
+word = "を"
+start = 591.44
+end = 591.66
+
+[[response.words]]
+word = "よ"
+start = 591.66
+end = 591.8
+
+[[response.words]]
+word = "く"
+start = 591.8
+end = 591.98
+
+[[response.words]]
+word = "吸"
+start = 591.98
+end = 592.22
+
+[[response.words]]
+word = "収"
+start = 592.22
+end = 592.48
+
+[[response.words]]
+word = "し"
+start = 592.48
+end = 592.82
+
+[[response.words]]
+word = "相"
+start = 592.82
+end = 593.24
+
+[[response.words]]
+word = "性"
+start = 593.24
+end = 593.48
+
+[[response.words]]
+word = "が"
+start = 593.48
+end = 593.7
+
+[[response.words]]
+word = "良"
+start = 593.7
+end = 593.86
+
+[[response.words]]
+word = "い"
+start = 593.86
+end = 594.06
+
+[[response.words]]
+word = "野"
+start = 594.62
+end = 595.02
+
+[[response.words]]
+word = "菜"
+start = 595.02
+end = 595.26
+
+[[response.words]]
+word = "炒"
+start = 595.26
+end = 595.5
+
+[[response.words]]
+word = "め"
+start = 595.5
+end = 595.66
+
+[[response.words]]
+word = "な"
+start = 595.66
+end = 595.82
+
+[[response.words]]
+word = "ど"
+start = 595.82
+end = 595.94
+
+[[response.words]]
+word = "で"
+start = 595.94
+end = 596.08
+
+[[response.words]]
+word = "油"
+start = 596.08
+end = 596.36
+
+[[response.words]]
+word = "を"
+start = 596.36
+end = 596.62
+
+[[response.words]]
+word = "吸"
+start = 596.62
+end = 596.76
+
+[[response.words]]
+word = "わ"
+start = 596.76
+end = 596.84
+
+[[response.words]]
+word = "せ"
+start = 596.84
+end = 597
+
+[[response.words]]
+word = "た"
+start = 597
+end = 597.14
+
+[[response.words]]
+word = "く"
+start = 597.14
+end = 597.26
+
+[[response.words]]
+word = "ない"
+start = 597.26
+end = 597.48
+
+[[response.words]]
+word = "場"
+start = 597.48
+end = 597.72
+
+[[response.words]]
+word = "合"
+start = 597.72
+end = 597.86
+
+[[response.words]]
+word = "は"
+start = 597.86
+end = 598.16
+
+[[response.words]]
+word = "油"
+start = 598.16
+end = 598.9
+
+[[response.words]]
+word = "を"
+start = 598.9
+end = 599.18
+
+[[response.words]]
+word = "入"
+start = 599.18
+end = 599.36
+
+[[response.words]]
+word = "れる"
+start = 599.36
+end = 599.54
+
+[[response.words]]
+word = "前"
+start = 599.54
+end = 599.8
+
+[[response.words]]
+word = "に"
+start = 599.8
+end = 600.12
+
+[[response.words]]
+word = "茄"
+start = 600.12
+end = 600.5
+
+[[response.words]]
+word = "子"
+start = 600.5
+end = 600.64
+
+[[response.words]]
+word = "を"
+start = 600.64
+end = 600.84
+
+[[response.words]]
+word = "少"
+start = 600.84
+end = 601.04
+
+[[response.words]]
+word = "量"
+start = 601.04
+end = 601.3
+
+[[response.words]]
+word = "の"
+start = 601.3
+end = 601.48
+
+[[response.words]]
+word = "水"
+start = 601.48
+end = 601.68
+
+[[response.words]]
+word = "で"
+start = 601.68
+end = 601.88
+
+[[response.words]]
+word = "軽"
+start = 601.88
+end = 602.14
+
+[[response.words]]
+word = "く"
+start = 602.14
+end = 602.36
+
+[[response.words]]
+word = "煮"
+start = 602.36
+end = 602.52
+
+[[response.words]]
+word = "る"
+start = 602.52
+end = 602.66
+
+[[response.words]]
+word = "ように"
+start = 602.66
+end = 603
+
+[[response.words]]
+word = "炒"
+start = 603
+end = 603.28
+
+[[response.words]]
+word = "めて"
+start = 603.28
+end = 603.56
+
+[[response.words]]
+word = "ス"
+start = 603.56
+end = 604.3
+
+[[response.words]]
+word = "ポ"
+start = 604.3
+end = 604.44
+
+[[response.words]]
+word = "ン"
+start = 604.44
+end = 604.54
+
+[[response.words]]
+word = "ジ"
+start = 604.54
+end = 604.64
+
+[[response.words]]
+word = "状"
+start = 604.64
+end = 604.9
+
+[[response.words]]
+word = "の"
+start = 604.9
+end = 605.08
+
+[[response.words]]
+word = "実"
+start = 605.08
+end = 605.24
+
+[[response.words]]
+word = "に"
+start = 605.24
+end = 605.42
+
+[[response.words]]
+word = "水"
+start = 605.42
+end = 605.76
+
+[[response.words]]
+word = "分"
+start = 605.76
+end = 605.96
+
+[[response.words]]
+word = "を"
+start = 605.96
+end = 606.14
+
+[[response.words]]
+word = "含"
+start = 606.14
+end = 606.36
+
+[[response.words]]
+word = "ませ"
+start = 606.36
+end = 606.66
+
+[[response.words]]
+word = "て"
+start = 606.66
+end = 606.82
+
+[[response.words]]
+word = "や"
+start = 606.82
+end = 606.96
+
+[[response.words]]
+word = "る"
+start = 606.96
+end = 607.08
+
+[[response.words]]
+word = "と"
+start = 607.08
+end = 607.28
+
+[[response.words]]
+word = "油"
+start = 607.28
+end = 608
+
+[[response.words]]
+word = "を"
+start = 608
+end = 608.24
+
+[[response.words]]
+word = "吸"
+start = 608.24
+end = 608.46
+
+[[response.words]]
+word = "い"
+start = 608.46
+end = 608.56
+
+[[response.words]]
+word = "に"
+start = 608.56
+end = 608.7
+
+[[response.words]]
+word = "く"
+start = 608.7
+end = 608.8
+
+[[response.words]]
+word = "く"
+start = 608.8
+end = 609
+
+[[response.words]]
+word = "なる"
+start = 609
+end = 609.26
+
+[[response.words]]
+word = "皮"
+start = 610.22
+end = 610.62
+
+[[response.words]]
+word = "も"
+start = 610.62
+end = 610.86
+
+[[response.words]]
+word = "薄"
+start = 610.86
+end = 611.1
+
+[[response.words]]
+word = "く"
+start = 611.1
+end = 611.3
+
+[[response.words]]
+word = "柔"
+start = 611.3
+end = 611.6
+
+[[response.words]]
+word = "ら"
+start = 611.6
+end = 611.72
+
+[[response.words]]
+word = "か"
+start = 611.72
+end = 611.88
+
+[[response.words]]
+word = "い"
+start = 611.88
+end = 612
+
+[[response.words]]
+word = "ので"
+start = 612
+end = 612.26
+
+[[response.words]]
+word = "剥"
+start = 612.26
+end = 612.9
+
+[[response.words]]
+word = "が"
+start = 612.9
+end = 613
+
+[[response.words]]
+word = "さ"
+start = 613
+end = 613.18
+
+[[response.words]]
+word = "ず"
+start = 613.18
+end = 613.34
+
+[[response.words]]
+word = "に"
+start = 613.34
+end = 613.5
+
+[[response.words]]
+word = "調"
+start = 613.5
+end = 613.72
+
+[[response.words]]
+word = "理"
+start = 613.72
+end = 613.86
+
+[[response.words]]
+word = "さ"
+start = 613.86
+end = 614.04
+
+[[response.words]]
+word = "れる"
+start = 614.04
+end = 614.26
+
+[[response.words]]
+word = "こと"
+start = 614.26
+end = 614.52
+
+[[response.words]]
+word = "が"
+start = 614.52
+end = 614.76
+
+[[response.words]]
+word = "多"
+start = 614.76
+end = 615.04
+
+[[response.words]]
+word = "い"
+start = 615.04
+end = 615.2
+
+[[response.words]]
+word = "果"
+start = 615.74
+end = 616.22
+
+[[response.words]]
+word = "実"
+start = 616.22
+end = 616.44
+
+[[response.words]]
+word = "を"
+start = 616.44
+end = 616.66
+
+[[response.words]]
+word = "切"
+start = 616.66
+end = 616.86
+
+[[response.words]]
+word = "った"
+start = 616.86
+end = 617.1
+
+[[response.words]]
+word = "ら"
+start = 617.1
+end = 617.36
+
+[[response.words]]
+word = "切"
+start = 617.36
+end = 617.78
+
+[[response.words]]
+word = "り"
+start = 617.78
+end = 617.94
+
+[[response.words]]
+word = "口"
+start = 617.94
+end = 618.12
+
+[[response.words]]
+word = "から"
+start = 618.12
+end = 618.44
+
+[[response.words]]
+word = "ア"
+start = 618.44
+end = 618.58
+
+[[response.words]]
+word = "ク"
+start = 618.58
+end = 618.72
+
+[[response.words]]
+word = "が"
+start = 618.72
+end = 618.9
+
+[[response.words]]
+word = "回"
+start = 618.9
+end = 619.06
+
+[[response.words]]
+word = "って"
+start = 619.06
+end = 619.38
+
+[[response.words]]
+word = "酸"
+start = 619.38
+end = 619.66
+
+[[response.words]]
+word = "化"
+start = 619.66
+end = 619.8
+
+[[response.words]]
+word = "が"
+start = 619.8
+end = 619.96
+
+[[response.words]]
+word = "始"
+start = 619.96
+end = 620.22
+
+[[response.words]]
+word = "まり"
+start = 620.22
+end = 620.54
+
+[[response.words]]
+word = "放"
+start = 620.54
+end = 621.06
+
+[[response.words]]
+word = "置"
+start = 621.06
+end = 621.3
+
+[[response.words]]
+word = "する"
+start = 621.3
+end = 621.6
+
+[[response.words]]
+word = "と"
+start = 621.6
+end = 621.86
+
+[[response.words]]
+word = "次"
+start = 621.86
+end = 622.24
+
+[[response.words]]
+word = "第"
+start = 622.24
+end = 622.46
+
+[[response.words]]
+word = "に"
+start = 622.46
+end = 622.7
+
+[[response.words]]
+word = "変"
+start = 622.7
+end = 622.8
+
+[[response.words]]
+word = "色"
+start = 622.8
+end = 623.08
+
+[[response.words]]
+word = "して"
+start = 623.08
+end = 623.4
+
+[[response.words]]
+word = "く"
+start = 623.4
+end = 623.56
+
+[[response.words]]
+word = "る"
+start = 623.56
+end = 623.72

@@ -1,0 +1,50 @@
+[video]
+file = "deliverables/zh.performance.1080p.mp4"
+
+[cover]
+file = "deliverables/cover.jpg"
+standard_position = [100, 50]
+
+[info]
+title = "【熟肉】为了让你在新年的第一个梦里梦见茄子，给你念点茄子知识【助眠】 してはる"
+category = "动画"
+tags = ["してはる", "VTuber", "助眠", "朗读", "茄子", "初梦", "新年", "日语", "中文字幕"]
+declaration = "内容无需标注"
+description = '''
+各位，新年的第一个梦还来得及哦。
+也不限于新年的第一个梦，凡是梦里需要茄子的时候，都请尽管拿来用。
+
+我念错的地方可不止一处，大概有六处吧，还都念得理直气壮。
+这一年承蒙大家关照了。
+
+原视频：してはる 初夢で絶対に茄子を見るための茄子情報朗読【睡眠導入】 https://www.youtube.com/watch?v=iviuXYNb-Po
+翻译和字幕制作：GPT-6.3 Astra high effort by codex
+制作工作流开源：https://github.com/yjl9903/rajio https://github.com/yjl9903/shiteharu
+
+简介：
+みなさま、初夢、まだ間に合いますよ。
+初夢に限らず、夢に茄子が必要な際などにぜひご活用ください。
+
+1点とは言わず6点ほど、堂々と読み間違いをしてございます。
+今年は大変お世話になりました。
+-----------------------------------
+グッズ販売してはる屋さん
+https://shiteharu.booth.pm
+
+LINEスタンプ屋さん
+https://store.line.me/stickershop/pro...
+
+ツイッター屋さん
+https://x.com/popico_pi
+----------------------------------
+#vtuber #睡眠用BGM #朗読 #ナス
+'''
+
+[interaction]
+dynamic = "为了让你在新年的第一个梦里梦见茄子，给你念点茄子知识【助眠】"
+comments = true
+danmaku = true
+selected_comments = false
+
+[publish]
+collection = "してはる"

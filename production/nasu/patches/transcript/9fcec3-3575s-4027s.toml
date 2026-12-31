@@ -1,0 +1,972 @@
+created_by = "9fcec3"
+start = 3575
+end = 4027
+
+[[operations]]
+op = "edit"
+segment_id = "6-s174"
+start = 3575.54
+end = 3577.63
+
+[[operations]]
+op = "edit"
+segment_id = "6-s175"
+start = 3578.35
+end = 3580.35
+
+[[operations]]
+op = "edit"
+segment_id = "6-s176"
+start = 3581.14
+end = 3583.27
+
+[[operations]]
+op = "edit"
+segment_id = "6-s177"
+start = 3583.98
+end = 3586.13
+
+[[operations]]
+op = "edit"
+segment_id = "6-s178"
+start = 3587.04
+end = 3589.09
+
+[[operations]]
+op = "edit"
+segment_id = "6-s179"
+start = 3589.92
+end = 3591.96
+
+[[operations]]
+op = "edit"
+segment_id = "6-s180"
+start = 3592.70
+end = 3594.83
+
+[[operations]]
+op = "edit"
+segment_id = "6-s181"
+start = 3595.59
+end = 3597.64
+
+[[operations]]
+op = "edit"
+segment_id = "6-s182"
+start = 3598.40
+end = 3600.47
+
+[[operations]]
+op = "edit"
+segment_id = "6-s183"
+start = 3601.59
+end = 3603.52
+
+[[operations]]
+op = "edit"
+segment_id = "6-s184"
+start = 3604.58
+end = 3606.64
+
+[[operations]]
+op = "edit"
+segment_id = "6-s185"
+start = 3607.32
+end = 3609.40
+
+[[operations]]
+op = "edit"
+segment_id = "6-s186"
+start = 3610.25
+end = 3612.48
+
+[[operations]]
+op = "edit"
+segment_id = "6-s187"
+start = 3613.25
+end = 3615.43
+
+[[operations]]
+op = "edit"
+segment_id = "6-s188"
+start = 3616.18
+end = 3618.28
+
+[[operations]]
+op = "edit"
+segment_id = "6-s189"
+start = 3619.11
+end = 3621.24
+
+[[operations]]
+op = "edit"
+segment_id = "6-s190"
+start = 3621.98
+end = 3624.15
+
+[[operations]]
+op = "edit"
+segment_id = "6-s191"
+start = 3625.07
+end = 3627.21
+
+[[operations]]
+op = "edit"
+segment_id = "6-s192"
+start = 3627.95
+end = 3630.22
+
+[[operations]]
+op = "edit"
+segment_id = "6-s193"
+start = 3630.92
+end = 3632.90
+
+[[operations]]
+op = "edit"
+segment_id = "6-s194"
+start = 3633.83
+end = 3636.00
+ja = "ナスビが171匹"
+
+[[operations]]
+op = "edit"
+segment_id = "6-s195"
+start = 3642.59
+end = 3644.78
+ja = "ナスビが174匹"
+
+[[operations]]
+op = "insert"
+segment_id = "6-s194.2"
+start = 3636.74
+end = 3638.81
+speaker = "speaker_0"
+ja = "ナスビが172匹"
+
+[[operations]]
+op = "insert"
+segment_id = "6-s194.3"
+start = 3639.58
+end = 3641.78
+speaker = "speaker_0"
+ja = "ナスビが173匹"
+
+[[operations]]
+op = "edit"
+segment_id = "7-s1"
+start = 3645.66
+end = 3647.76
+
+[[operations]]
+op = "edit"
+segment_id = "7-s2"
+start = 3648.64
+end = 3650.82
+
+[[operations]]
+op = "edit"
+segment_id = "7-s3"
+start = 3651.63
+end = 3653.83
+
+[[operations]]
+op = "edit"
+segment_id = "7-s4"
+start = 3654.56
+end = 3656.77
+
+[[operations]]
+op = "edit"
+segment_id = "7-s5"
+start = 3657.54
+end = 3659.75
+
+[[operations]]
+op = "edit"
+segment_id = "7-s6"
+start = 3660.52
+end = 3662.50
+
+[[operations]]
+op = "edit"
+segment_id = "7-s7"
+start = 3663.47
+end = 3665.66
+
+[[operations]]
+op = "edit"
+segment_id = "7-s8"
+start = 3666.40
+end = 3668.58
+
+[[operations]]
+op = "edit"
+segment_id = "7-s9"
+start = 3669.27
+end = 3671.47
+
+[[operations]]
+op = "edit"
+segment_id = "7-s10"
+start = 3672.19
+end = 3674.39
+ja = "ナスビが184匹"
+
+[[operations]]
+op = "insert"
+segment_id = "7-s10.2"
+start = 3675.24
+end = 3677.37
+speaker = "speaker_0"
+ja = "ナスビが185匹"
+
+[[operations]]
+op = "edit"
+segment_id = "7-s11"
+start = 3678.24
+end = 3680.40
+ja = "ナスビが186匹"
+
+[[operations]]
+op = "insert"
+segment_id = "7-s11.2"
+start = 3681.40
+end = 3683.61
+speaker = "speaker_0"
+ja = "ナスビが187匹"
+
+[[operations]]
+op = "edit"
+segment_id = "7-s12"
+start = 3687.58
+end = 3689.84
+ja = "ナスビが189匹"
+
+[[operations]]
+op = "insert"
+segment_id = "7-s11.3"
+start = 3684.57
+end = 3686.69
+speaker = "speaker_0"
+ja = "ナスビが188匹"
+
+[[operations]]
+op = "insert"
+segment_id = "7-s12.2"
+start = 3690.71
+end = 3692.69
+speaker = "speaker_0"
+ja = "ナスビが190匹"
+
+[[operations]]
+op = "edit"
+segment_id = "7-s13"
+start = 3693.58
+end = 3695.72
+ja = "ナスビが191匹"
+
+[[operations]]
+op = "edit"
+segment_id = "7-s14"
+start = 3696.74
+end = 3698.85
+ja = "ナスビが192匹"
+
+[[operations]]
+op = "insert"
+segment_id = "7-s14.2"
+start = 3699.69
+end = 3701.90
+speaker = "speaker_0"
+ja = "ナスビが193匹"
+
+[[operations]]
+op = "edit"
+segment_id = "7-s15"
+start = 3702.66
+end = 3704.90
+
+[[operations]]
+op = "edit"
+segment_id = "7-s16"
+start = 3705.75
+end = 3707.88
+
+[[operations]]
+op = "edit"
+segment_id = "7-s17"
+start = 3708.70
+end = 3710.87
+
+[[operations]]
+op = "edit"
+segment_id = "7-s18"
+start = 3711.67
+end = 3713.88
+
+[[operations]]
+op = "edit"
+segment_id = "7-s19"
+start = 3714.73
+end = 3716.96
+
+[[operations]]
+op = "edit"
+segment_id = "7-s20"
+start = 3717.69
+end = 3719.97
+
+[[operations]]
+op = "edit"
+segment_id = "7-s21"
+start = 3720.88
+end = 3722.43
+
+[[operations]]
+op = "edit"
+segment_id = "7-s22"
+start = 3723.66
+end = 3725.52
+
+[[operations]]
+op = "edit"
+segment_id = "7-s23"
+start = 3726.20
+end = 3727.95
+
+[[operations]]
+op = "edit"
+segment_id = "7-s24"
+start = 3728.79
+end = 3730.70
+
+[[operations]]
+op = "edit"
+segment_id = "7-s25"
+start = 3731.49
+end = 3733.40
+
+[[operations]]
+op = "edit"
+segment_id = "7-s26"
+start = 3734.18
+end = 3735.99
+
+[[operations]]
+op = "edit"
+segment_id = "7-s27"
+start = 3736.78
+end = 3738.68
+
+[[operations]]
+op = "edit"
+segment_id = "7-s28"
+start = 3739.54
+end = 3741.49
+
+[[operations]]
+op = "edit"
+segment_id = "7-s29"
+start = 3742.27
+end = 3744.21
+
+[[operations]]
+op = "edit"
+segment_id = "7-s30"
+start = 3745.04
+end = 3746.94
+
+[[operations]]
+op = "edit"
+segment_id = "7-s31"
+start = 3747.71
+end = 3749.61
+
+[[operations]]
+op = "edit"
+segment_id = "7-s32"
+start = 3750.57
+end = 3752.75
+
+[[operations]]
+op = "edit"
+segment_id = "7-s33"
+start = 3753.45
+end = 3755.45
+
+[[operations]]
+op = "edit"
+segment_id = "7-s34"
+start = 3756.22
+end = 3758.34
+
+[[operations]]
+op = "edit"
+segment_id = "7-s35"
+start = 3759.07
+end = 3761.25
+
+[[operations]]
+op = "edit"
+segment_id = "7-s36"
+start = 3762.26
+end = 3764.27
+
+[[operations]]
+op = "edit"
+segment_id = "7-s37"
+start = 3765.05
+end = 3767.21
+
+[[operations]]
+op = "edit"
+segment_id = "7-s38"
+start = 3768.01
+end = 3770.14
+
+[[operations]]
+op = "edit"
+segment_id = "7-s39"
+start = 3770.99
+end = 3773.13
+
+[[operations]]
+op = "edit"
+segment_id = "7-s40"
+start = 3773.98
+end = 3776.14
+
+[[operations]]
+op = "edit"
+segment_id = "7-s41"
+start = 3776.95
+end = 3778.95
+
+[[operations]]
+op = "edit"
+segment_id = "7-s42"
+start = 3779.99
+end = 3782.14
+
+[[operations]]
+op = "edit"
+segment_id = "7-s43"
+start = 3782.83
+end = 3784.96
+
+[[operations]]
+op = "edit"
+segment_id = "7-s44"
+start = 3785.73
+end = 3787.92
+ja = "ナスビが223匹"
+
+[[operations]]
+op = "insert"
+segment_id = "7-s44.2"
+start = 3788.65
+end = 3790.87
+speaker = "speaker_0"
+ja = "ナスビが224匹"
+
+[[operations]]
+op = "edit"
+segment_id = "7-s45"
+start = 3791.69
+end = 3793.88
+
+[[operations]]
+op = "edit"
+segment_id = "7-s46"
+start = 3794.70
+end = 3796.96
+
+[[operations]]
+op = "edit"
+segment_id = "7-s47"
+start = 3797.72
+end = 3800.05
+
+[[operations]]
+op = "edit"
+segment_id = "7-s48"
+start = 3800.96
+end = 3803.22
+
+[[operations]]
+op = "edit"
+segment_id = "7-s49"
+start = 3804.00
+end = 3806.26
+
+[[operations]]
+op = "edit"
+segment_id = "7-s50"
+start = 3807.25
+end = 3809.33
+
+[[operations]]
+op = "edit"
+segment_id = "7-s51"
+start = 3810.17
+end = 3812.48
+ja = "ナスビが231匹"
+
+[[operations]]
+op = "insert"
+segment_id = "7-s51.2"
+start = 3813.15
+end = 3815.49
+speaker = "speaker_0"
+ja = "ナスビが232匹"
+
+[[operations]]
+op = "edit"
+segment_id = "7-s52"
+start = 3816.29
+end = 3818.70
+ja = "ナスビが233匹"
+
+[[operations]]
+op = "insert"
+segment_id = "7-s52.2"
+start = 3819.46
+end = 3821.79
+speaker = "speaker_0"
+ja = "ナスビが234匹"
+
+[[operations]]
+op = "edit"
+segment_id = "7-s53"
+start = 3822.72
+end = 3824.99
+
+[[operations]]
+op = "edit"
+segment_id = "7-s54"
+start = 3825.83
+end = 3828.14
+
+[[operations]]
+op = "edit"
+segment_id = "7-s55"
+start = 3829.00
+end = 3831.33
+
+[[operations]]
+op = "edit"
+segment_id = "7-s56"
+start = 3832.22
+end = 3834.50
+
+[[operations]]
+op = "edit"
+segment_id = "7-s57"
+start = 3835.35
+end = 3837.72
+
+[[operations]]
+op = "edit"
+segment_id = "7-s58"
+start = 3838.55
+end = 3840.67
+
+[[operations]]
+op = "edit"
+segment_id = "7-s59"
+start = 3841.66
+end = 3844.00
+ja = "ナスビが241匹"
+
+[[operations]]
+op = "insert"
+segment_id = "7-s59.2"
+start = 3844.71
+end = 3846.97
+speaker = "speaker_0"
+ja = "ナスビが242匹"
+
+[[operations]]
+op = "edit"
+segment_id = "7-s60"
+start = 3847.89
+end = 3850.20
+
+[[operations]]
+op = "edit"
+segment_id = "7-s61"
+start = 3851.09
+end = 3853.40
+
+[[operations]]
+op = "edit"
+segment_id = "7-s62"
+start = 3854.09
+end = 3856.38
+
+[[operations]]
+op = "edit"
+segment_id = "7-s63"
+start = 3857.14
+end = 3859.41
+
+[[operations]]
+op = "edit"
+segment_id = "7-s64"
+start = 3860.39
+end = 3862.72
+
+[[operations]]
+op = "edit"
+segment_id = "7-s65"
+start = 3863.57
+end = 3865.90
+
+[[operations]]
+op = "edit"
+segment_id = "7-s66"
+start = 3866.81
+end = 3869.26
+
+[[operations]]
+op = "edit"
+segment_id = "7-s67"
+start = 3870.10
+end = 3872.07
+
+[[operations]]
+op = "edit"
+segment_id = "7-s68"
+start = 3873.00
+end = 3875.21
+
+[[operations]]
+op = "edit"
+segment_id = "7-s69"
+start = 3875.94
+end = 3878.05
+
+[[operations]]
+op = "edit"
+segment_id = "7-s70"
+start = 3878.88
+end = 3881.10
+
+[[operations]]
+op = "edit"
+segment_id = "7-s71"
+start = 3881.79
+end = 3884.02
+
+[[operations]]
+op = "edit"
+segment_id = "7-s72"
+start = 3884.85
+end = 3887.00
+
+[[operations]]
+op = "edit"
+segment_id = "7-s73"
+start = 3887.76
+end = 3890.02
+
+[[operations]]
+op = "edit"
+segment_id = "7-s74"
+start = 3890.88
+end = 3893.13
+
+[[operations]]
+op = "edit"
+segment_id = "7-s75"
+start = 3893.91
+end = 3896.12
+
+[[operations]]
+op = "edit"
+segment_id = "7-s76"
+start = 3896.93
+end = 3899.14
+ja = "ナスビが259匹"
+
+[[operations]]
+op = "edit"
+segment_id = "7-s77"
+start = 3903.07
+end = 3905.34
+
+[[operations]]
+op = "insert"
+segment_id = "7-s76.2"
+start = 3899.96
+end = 3902.10
+speaker = "speaker_0"
+ja = "ナスビが260匹"
+
+[[operations]]
+op = "edit"
+segment_id = "7-s78"
+start = 3906.07
+end = 3908.32
+
+[[operations]]
+op = "edit"
+segment_id = "7-s79"
+start = 3909.09
+end = 3911.41
+
+[[operations]]
+op = "edit"
+segment_id = "7-s80"
+start = 3912.22
+end = 3914.59
+
+[[operations]]
+op = "edit"
+segment_id = "7-s81"
+start = 3915.47
+end = 3917.71
+
+[[operations]]
+op = "edit"
+segment_id = "7-s82"
+start = 3918.70
+end = 3921.00
+
+[[operations]]
+op = "edit"
+segment_id = "7-s83"
+start = 3921.79
+end = 3924.08
+
+[[operations]]
+op = "edit"
+segment_id = "7-s84"
+start = 3924.93
+end = 3927.25
+
+[[operations]]
+op = "edit"
+segment_id = "7-s85"
+start = 3928.13
+end = 3930.44
+
+[[operations]]
+op = "edit"
+segment_id = "7-s86"
+start = 3931.25
+end = 3933.35
+ja = "ナスビが270匹"
+
+[[operations]]
+op = "insert"
+segment_id = "7-s86.2"
+start = 3934.39
+end = 3936.73
+speaker = "speaker_0"
+ja = "ナスビが271匹"
+
+[[operations]]
+op = "edit"
+segment_id = "7-s87"
+start = 3937.42
+end = 3939.67
+ja = "ナスビが272匹"
+
+[[operations]]
+op = "insert"
+segment_id = "7-s87.2"
+start = 3940.43
+end = 3942.80
+speaker = "speaker_0"
+ja = "ナスビが273匹"
+
+[[operations]]
+op = "edit"
+segment_id = "7-s88"
+start = 3943.59
+end = 3945.89
+ja = "ナスビが274匹"
+
+[[operations]]
+op = "edit"
+segment_id = "7-s89"
+start = 3946.77
+end = 3948.99
+
+[[operations]]
+op = "edit"
+segment_id = "7-s90"
+start = 3949.78
+end = 3952.06
+
+[[operations]]
+op = "edit"
+segment_id = "7-s91"
+start = 3952.85
+end = 3955.15
+
+[[operations]]
+op = "edit"
+segment_id = "7-s92"
+start = 3956.08
+end = 3958.34
+ja = "ナスビが278匹"
+
+[[operations]]
+op = "insert"
+segment_id = "7-s92.2"
+start = 3959.14
+end = 3961.54
+speaker = "speaker_0"
+ja = "ナスビが279匹"
+
+[[operations]]
+op = "edit"
+segment_id = "7-s93"
+start = 3962.24
+end = 3964.31
+ja = "ナスビが280匹"
+
+[[operations]]
+op = "edit"
+segment_id = "7-s94"
+start = 3965.27
+end = 3967.60
+ja = "ナスビが281匹"
+
+[[operations]]
+op = "insert"
+segment_id = "7-s94.2"
+start = 3968.37
+end = 3970.62
+speaker = "speaker_0"
+ja = "ナスビが282匹"
+
+[[operations]]
+op = "edit"
+segment_id = "7-s95"
+start = 3971.46
+end = 3973.83
+
+[[operations]]
+op = "edit"
+segment_id = "7-s96"
+start = 3974.65
+end = 3977.01
+ja = "ナスビが284匹"
+
+[[operations]]
+op = "insert"
+segment_id = "7-s96.2"
+start = 3977.72
+end = 3979.94
+speaker = "speaker_0"
+ja = "ナスビが285匹"
+
+[[operations]]
+op = "edit"
+segment_id = "7-s97"
+start = 3980.79
+end = 3983.14
+ja = "ナスビが286匹"
+
+[[operations]]
+op = "insert"
+segment_id = "7-s97.2"
+start = 3983.92
+end = 3986.31
+speaker = "speaker_0"
+ja = "ナスビが287匹"
+
+[[operations]]
+op = "edit"
+segment_id = "7-s98"
+start = 3987.00
+end = 3989.41
+ja = "ナスビが288匹"
+
+[[operations]]
+op = "insert"
+segment_id = "7-s98.2"
+start = 3990.25
+end = 3992.63
+speaker = "speaker_0"
+ja = "ナスビが289匹"
+
+[[operations]]
+op = "edit"
+segment_id = "7-s99"
+start = 3993.44
+end = 3995.52
+ja = "ナスビが290匹"
+
+[[operations]]
+op = "edit"
+segment_id = "7-s100"
+start = 3996.48
+end = 3998.87
+ja = "ナスビが291匹"
+
+[[operations]]
+op = "insert"
+segment_id = "7-s100.2"
+start = 3999.56
+end = 4001.88
+speaker = "speaker_0"
+ja = "ナスビが292匹"
+
+[[operations]]
+op = "edit"
+segment_id = "7-s101"
+start = 4002.69
+end = 4005.15
+ja = "ナスビが293匹"
+
+[[operations]]
+op = "insert"
+segment_id = "7-s101.2"
+start = 4005.97
+end = 4008.34
+speaker = "speaker_0"
+ja = "ナスビが294匹"
+
+[[operations]]
+op = "edit"
+segment_id = "7-s102"
+start = 4009.24
+end = 4011.54
+ja = "ナスビが295匹"
+
+[[operations]]
+op = "insert"
+segment_id = "7-s102.2"
+start = 4012.19
+end = 4014.53
+speaker = "speaker_0"
+ja = "ナスビが296匹"
+
+[[operations]]
+op = "edit"
+segment_id = "7-s103"
+start = 4015.24
+end = 4017.66
+
+[[operations]]
+op = "edit"
+segment_id = "7-s104"
+start = 4018.41
+end = 4020.76
+
+[[operations]]
+op = "edit"
+segment_id = "7-s105"
+start = 4021.62
+end = 4024.11
+
+[[operations]]
+op = "edit"
+segment_id = "7-s106"
+start = 4024.88
+end = 4026.54

@@ -1,0 +1,390 @@
+version = 1
+
+[source]
+kind = "transcript"
+generated_at = "2026-12-30T16:48:03.805Z"
+
+[[segments]]
+id = "1-s1"
+start = 1094.02
+end = 1094.7
+speaker = "speaker_0"
+ja = "また、"
+
+[[segments.words]]
+text = "また、"
+start = 1094.02
+end = 1094.7
+speaker = "speaker_0"
+type = "word"
+
+[[segments]]
+id = "1-s2"
+start = 1095.18
+end = 1096.96
+speaker = "speaker_0"
+ja = "ナスニンは水溶性で、"
+
+[[segments.words]]
+text = "ナ"
+start = 1095.18
+end = 1095.24
+speaker = "speaker_0"
+type = "word"
+
+[[segments.words]]
+text = "ス"
+start = 1095.24
+end = 1095.42
+speaker = "speaker_0"
+type = "word"
+
+[[segments.words]]
+text = "ニ"
+start = 1095.42
+end = 1095.56
+speaker = "speaker_0"
+type = "word"
+
+[[segments.words]]
+text = "ン"
+start = 1095.56
+end = 1095.64
+speaker = "speaker_0"
+type = "word"
+
+[[segments.words]]
+text = "は"
+start = 1095.64
+end = 1095.78
+speaker = "speaker_0"
+type = "word"
+
+[[segments.words]]
+text = "水"
+start = 1095.78
+end = 1096.06
+speaker = "speaker_0"
+type = "word"
+
+[[segments.words]]
+text = "溶"
+start = 1096.06
+end = 1096.3
+speaker = "speaker_0"
+type = "word"
+
+[[segments.words]]
+text = "性"
+start = 1096.3
+end = 1096.54
+speaker = "speaker_0"
+type = "word"
+
+[[segments.words]]
+text = "で、"
+start = 1096.54
+end = 1096.96
+speaker = "speaker_0"
+type = "word"
+
+[[segments]]
+id = "1-s3"
+start = 1097.46
+end = 1100.36
+speaker = "speaker_0"
+ja = "化水分解によりデルフィニシンとなり、"
+
+[[segments.words]]
+text = "化"
+start = 1097.46
+end = 1097.62
+speaker = "speaker_0"
+type = "word"
+
+[[segments.words]]
+text = "水"
+start = 1097.62
+end = 1097.84
+speaker = "speaker_0"
+type = "word"
+
+[[segments.words]]
+text = "分"
+start = 1097.84
+end = 1098.04
+speaker = "speaker_0"
+type = "word"
+
+[[segments.words]]
+text = "解"
+start = 1098.04
+end = 1098.28
+speaker = "speaker_0"
+type = "word"
+
+[[segments.words]]
+text = "に"
+start = 1098.28
+end = 1098.46
+speaker = "speaker_0"
+type = "word"
+
+[[segments.words]]
+text = "よ"
+start = 1098.46
+end = 1098.62
+speaker = "speaker_0"
+type = "word"
+
+[[segments.words]]
+text = "り"
+start = 1098.62
+end = 1098.84
+speaker = "speaker_0"
+type = "word"
+
+[[segments.words]]
+text = "デ"
+start = 1098.84
+end = 1099.12
+speaker = "speaker_0"
+type = "word"
+
+[[segments.words]]
+text = "ル"
+start = 1099.12
+end = 1099.24
+speaker = "speaker_0"
+type = "word"
+
+[[segments.words]]
+text = "フ"
+start = 1099.24
+end = 1099.38
+speaker = "speaker_0"
+type = "word"
+
+[[segments.words]]
+text = "ィ"
+start = 1099.38
+end = 1099.44
+speaker = "speaker_0"
+type = "word"
+
+[[segments.words]]
+text = "ニ"
+start = 1099.44
+end = 1099.56
+speaker = "speaker_0"
+type = "word"
+
+[[segments.words]]
+text = "シ"
+start = 1099.56
+end = 1099.74
+speaker = "speaker_0"
+type = "word"
+
+[[segments.words]]
+text = "ン"
+start = 1099.74
+end = 1099.84
+speaker = "speaker_0"
+type = "word"
+
+[[segments.words]]
+text = "と"
+start = 1099.84
+end = 1099.98
+speaker = "speaker_0"
+type = "word"
+
+[[segments.words]]
+text = "な"
+start = 1099.98
+end = 1100.16
+speaker = "speaker_0"
+type = "word"
+
+[[segments.words]]
+text = "り、"
+start = 1100.16
+end = 1100.36
+speaker = "speaker_0"
+type = "word"
+
+[[segments]]
+id = "1-s4"
+start = 1100.88
+end = 1105.98
+speaker = "speaker_0"
+ja = "鉄やニッケルイオンが存在すると安定した円を作るという特徴。"
+
+[[segments.words]]
+text = "鉄"
+start = 1100.88
+end = 1101.06
+speaker = "speaker_0"
+type = "word"
+
+[[segments.words]]
+text = "や"
+start = 1101.06
+end = 1101.38
+speaker = "speaker_0"
+type = "word"
+
+[[segments.words]]
+text = "ニ"
+start = 1101.38
+end = 1101.58
+speaker = "speaker_0"
+type = "word"
+
+[[segments.words]]
+text = "ッ"
+start = 1101.58
+end = 1101.7
+speaker = "speaker_0"
+type = "word"
+
+[[segments.words]]
+text = "ケ"
+start = 1101.7
+end = 1101.82
+speaker = "speaker_0"
+type = "word"
+
+[[segments.words]]
+text = "ル"
+start = 1101.82
+end = 1101.96
+speaker = "speaker_0"
+type = "word"
+
+[[segments.words]]
+text = "イ"
+start = 1101.96
+end = 1102.1
+speaker = "speaker_0"
+type = "word"
+
+[[segments.words]]
+text = "オ"
+start = 1102.1
+end = 1102.22
+speaker = "speaker_0"
+type = "word"
+
+[[segments.words]]
+text = "ン"
+start = 1102.22
+end = 1102.32
+speaker = "speaker_0"
+type = "word"
+
+[[segments.words]]
+text = "が"
+start = 1102.32
+end = 1102.42
+speaker = "speaker_0"
+type = "word"
+
+[[segments.words]]
+text = "存"
+start = 1102.42
+end = 1102.66
+speaker = "speaker_0"
+type = "word"
+
+[[segments.words]]
+text = "在"
+start = 1102.66
+end = 1102.9
+speaker = "speaker_0"
+type = "word"
+
+[[segments.words]]
+text = "する"
+start = 1102.9
+end = 1103.16
+speaker = "speaker_0"
+type = "word"
+
+[[segments.words]]
+text = "と"
+start = 1103.16
+end = 1103.46
+speaker = "speaker_0"
+type = "word"
+
+[[segments.words]]
+text = "安"
+start = 1103.46
+end = 1103.94
+speaker = "speaker_0"
+type = "word"
+
+[[segments.words]]
+text = "定"
+start = 1103.94
+end = 1104.24
+speaker = "speaker_0"
+type = "word"
+
+[[segments.words]]
+text = "した"
+start = 1104.24
+end = 1104.5
+speaker = "speaker_0"
+type = "word"
+
+[[segments.words]]
+text = "円"
+start = 1104.5
+end = 1104.7
+speaker = "speaker_0"
+type = "word"
+
+[[segments.words]]
+text = "を"
+start = 1104.7
+end = 1104.96
+speaker = "speaker_0"
+type = "word"
+
+[[segments.words]]
+text = "作"
+start = 1104.96
+end = 1105.2
+speaker = "speaker_0"
+type = "word"
+
+[[segments.words]]
+text = "る"
+start = 1105.2
+end = 1105.38
+speaker = "speaker_0"
+type = "word"
+
+[[segments.words]]
+text = "という"
+start = 1105.38
+end = 1105.68
+speaker = "speaker_0"
+type = "word"
+
+[[segments.words]]
+text = "特"
+start = 1105.68
+end = 1105.9
+speaker = "speaker_0"
+type = "word"
+
+[[segments.words]]
+text = "徴。"
+start = 1105.9
+end = 1105.98
+speaker = "speaker_0"
+type = "word"

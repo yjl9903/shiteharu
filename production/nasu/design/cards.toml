@@ -1,0 +1,38 @@
+[[events]]
+id = "intro"
+supplemental = true
+start = 0
+end = 8.61
+text_ja = "本動画は夢で茄子を見たい人のための、\n聴覚占拠茄子情報朗読睡眠導入音声です。"
+text_zh = "这是为想梦见茄子的人准备的，\n用茄子知识朗读占领听觉的助眠音频。"
+x = 608
+y = 613
+align = 7
+fontsize = 58
+font_role = "round_bold"
+color = "E4E4E4"
+outline = 0
+extra_tags = "\\fad(2300,2490)"
+source_style = "黑底说明两行左齐，译文置于原字下方"
+source_boxes = [[600,490,1330,598]]
+timing_status = "frame-confirmed"
+evidence = ["frames/cards/index.json"]
+
+[[events]]
+id = "goodnight"
+supplemental = true
+start = 4418.46
+end = 4428.58
+text_ja = "おナスみなさい"
+text_zh = "晚安，做个茄梦"
+x = 960
+y = 587
+align = 8
+fontsize = 78
+color = "E4E4E4"
+outline = 0
+extra_tags = "\\fad(3700,3000)"
+source_style = "黑底晚安谐音，中文在原字下方居中，随原字明灭"
+source_boxes = [[742,502,1178,577]]
+timing_status = "frame-confirmed"
+evidence = ["frames/cards/index.json"]

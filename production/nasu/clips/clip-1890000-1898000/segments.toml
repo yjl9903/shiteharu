@@ -1,0 +1,201 @@
+version = 1
+
+[source]
+kind = "transcript"
+generated_at = "2026-12-30T16:54:36.221Z"
+
+[[segments]]
+id = "1-s1"
+start = 1890.11
+end = 1893.17
+speaker = "speaker_0"
+ja = "実際にここに近い地域では、"
+
+[[segments.words]]
+text = "実"
+start = 1890.11
+end = 1890.69
+speaker = "speaker_0"
+type = "word"
+
+[[segments.words]]
+text = "際"
+start = 1890.69
+end = 1890.95
+speaker = "speaker_0"
+type = "word"
+
+[[segments.words]]
+text = "に"
+start = 1890.95
+end = 1891.21
+speaker = "speaker_0"
+type = "word"
+
+[[segments.words]]
+text = "ここ"
+start = 1891.21
+end = 1891.79
+speaker = "speaker_0"
+type = "word"
+
+[[segments.words]]
+text = "に"
+start = 1891.79
+end = 1892.01
+speaker = "speaker_0"
+type = "word"
+
+[[segments.words]]
+text = "近"
+start = 1892.01
+end = 1892.25
+speaker = "speaker_0"
+type = "word"
+
+[[segments.words]]
+text = "い"
+start = 1892.25
+end = 1892.57
+speaker = "speaker_0"
+type = "word"
+
+[[segments.words]]
+text = "地"
+start = 1892.57
+end = 1892.65
+speaker = "speaker_0"
+type = "word"
+
+[[segments.words]]
+text = "域"
+start = 1892.65
+end = 1892.87
+speaker = "speaker_0"
+type = "word"
+
+[[segments.words]]
+text = "では、"
+start = 1892.87
+end = 1893.17
+speaker = "speaker_0"
+type = "word"
+
+[[segments]]
+id = "1-s2"
+start = 1893.35
+end = 1896.97
+speaker = "speaker_0"
+ja = "多様なナス類と美容文化が見られるという。"
+
+[[segments.words]]
+text = "多"
+start = 1893.35
+end = 1893.89
+speaker = "speaker_0"
+type = "word"
+
+[[segments.words]]
+text = "様"
+start = 1893.89
+end = 1894.13
+speaker = "speaker_0"
+type = "word"
+
+[[segments.words]]
+text = "な"
+start = 1894.13
+end = 1894.35
+speaker = "speaker_0"
+type = "word"
+
+[[segments.words]]
+text = "ナ"
+start = 1894.35
+end = 1894.45
+speaker = "speaker_0"
+type = "word"
+
+[[segments.words]]
+text = "ス"
+start = 1894.45
+end = 1894.67
+speaker = "speaker_0"
+type = "word"
+
+[[segments.words]]
+text = "類"
+start = 1894.67
+end = 1894.81
+speaker = "speaker_0"
+type = "word"
+
+[[segments.words]]
+text = "と"
+start = 1894.81
+end = 1895.05
+speaker = "speaker_0"
+type = "word"
+
+[[segments.words]]
+text = "美"
+start = 1895.05
+end = 1895.39
+speaker = "speaker_0"
+type = "word"
+
+[[segments.words]]
+text = "容"
+start = 1895.39
+end = 1895.57
+speaker = "speaker_0"
+type = "word"
+
+[[segments.words]]
+text = "文"
+start = 1895.57
+end = 1895.77
+speaker = "speaker_0"
+type = "word"
+
+[[segments.words]]
+text = "化"
+start = 1895.77
+end = 1895.97
+speaker = "speaker_0"
+type = "word"
+
+[[segments.words]]
+text = "が"
+start = 1895.97
+end = 1896.11
+speaker = "speaker_0"
+type = "word"
+
+[[segments.words]]
+text = "見"
+start = 1896.11
+end = 1896.27
+speaker = "speaker_0"
+type = "word"
+
+[[segments.words]]
+text = "ら"
+start = 1896.27
+end = 1896.45
+speaker = "speaker_0"
+type = "word"
+
+[[segments.words]]
+text = "れる"
+start = 1896.45
+end = 1896.63
+speaker = "speaker_0"
+type = "word"
+
+[[segments.words]]
+text = "という。"
+start = 1896.63
+end = 1896.97
+speaker = "speaker_0"
+type = "word"

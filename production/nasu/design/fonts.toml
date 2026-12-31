@@ -1,0 +1,15 @@
+[body]
+family = "Resource Han Rounded CN Heavy"
+file = "../../fonts/round/ResourceHanRoundedCN-Heavy.ttf"
+bold = false
+
+[round_bold]
+family = "Resource Han Rounded CN"
+file = "../../fonts/round/ResourceHanRoundedCN-Bold.ttf"
+weight = 700
+bold = true
+
+[jp]
+family = "Source Han Sans"
+file = "../../fonts/gothic/SourceHanSans-Bold.otf"
+bold = true

@@ -1,0 +1,146 @@
+version = 1
+status = "done"
+input_index = 0
+audio = "chunks\\chunk-000.m4a"
+start = 1890
+end = 1898
+provider = "openai"
+model = "whisper-1"
+segmenter = "integrated"
+started_at = "2026-12-30T16:54:35.513Z"
+completed_at = "2026-12-30T16:54:36.217Z"
+
+[response]
+language = "ja"
+duration = 8
+text = "実際にここに近い地域では、多様なナス類と美容文化が見られるという。"
+
+[[response.words]]
+word = "実"
+start = 0.11
+end = 0.69
+
+[[response.words]]
+word = "際"
+start = 0.69
+end = 0.95
+
+[[response.words]]
+word = "に"
+start = 0.95
+end = 1.21
+
+[[response.words]]
+word = "ここ"
+start = 1.21
+end = 1.79
+
+[[response.words]]
+word = "に"
+start = 1.79
+end = 2.01
+
+[[response.words]]
+word = "近"
+start = 2.01
+end = 2.25
+
+[[response.words]]
+word = "い"
+start = 2.25
+end = 2.57
+
+[[response.words]]
+word = "地"
+start = 2.57
+end = 2.65
+
+[[response.words]]
+word = "域"
+start = 2.65
+end = 2.87
+
+[[response.words]]
+word = "では、"
+start = 2.87
+end = 3.17
+
+[[response.words]]
+word = "多"
+start = 3.35
+end = 3.89
+
+[[response.words]]
+word = "様"
+start = 3.89
+end = 4.13
+
+[[response.words]]
+word = "な"
+start = 4.13
+end = 4.35
+
+[[response.words]]
+word = "ナ"
+start = 4.35
+end = 4.45
+
+[[response.words]]
+word = "ス"
+start = 4.45
+end = 4.67
+
+[[response.words]]
+word = "類"
+start = 4.67
+end = 4.81
+
+[[response.words]]
+word = "と"
+start = 4.81
+end = 5.05
+
+[[response.words]]
+word = "美"
+start = 5.05
+end = 5.39
+
+[[response.words]]
+word = "容"
+start = 5.39
+end = 5.57
+
+[[response.words]]
+word = "文"
+start = 5.57
+end = 5.77
+
+[[response.words]]
+word = "化"
+start = 5.77
+end = 5.97
+
+[[response.words]]
+word = "が"
+start = 5.97
+end = 6.11
+
+[[response.words]]
+word = "見"
+start = 6.11
+end = 6.27
+
+[[response.words]]
+word = "ら"
+start = 6.27
+end = 6.45
+
+[[response.words]]
+word = "れる"
+start = 6.45
+end = 6.63
+
+[[response.words]]
+word = "という。"
+start = 6.63
+end = 6.97

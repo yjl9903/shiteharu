@@ -1,0 +1,65 @@
+name = "Long segment split suggestions"
+summary = "Split long Japanese transcript segments into reviewable subtitle units. Chunk 000 covers 0s-630.863s."
+created_by = "rajio"
+start = 0
+end = 630.8632815000001
+
+[[operations]]
+op = "split"
+reason = "Low-confidence long segment split at punctuation/whitespace boundaries; review timing and meaning before applying."
+confidence = "low"
+source_id = "1-s80"
+
+[[operations.replacements]]
+segment_id = "1-s80.1"
+start = 315.67
+end = 319.653448
+speaker = "speaker_0"
+ja = "苗を作る場合は育苗箱などに種を4"
+
+[[operations.replacements]]
+segment_id = "1-s80.2"
+start = 319.653448
+end = 322.89
+speaker = "speaker_0"
+ja = "5センチ間隔で巻き地温28度"
+
+[[operations]]
+op = "split"
+reason = "Low-confidence long segment split at punctuation/whitespace boundaries; review timing and meaning before applying."
+confidence = "low"
+source_id = "1-s117"
+
+[[operations.replacements]]
+segment_id = "1-s117.1"
+start = 490.79
+end = 492.172069
+speaker = "speaker_0"
+ja = "そこで葉を2"
+
+[[operations.replacements]]
+segment_id = "1-s117.2"
+start = 492.172069
+end = 497.47
+speaker = "speaker_0"
+ja = "3枚残して地面から高さの約1分の2から1分の3"
+
+[[operations]]
+op = "split"
+reason = "Low-confidence long segment split at punctuation/whitespace boundaries; review timing and meaning before applying."
+confidence = "low"
+source_id = "1-s129"
+
+[[operations.replacements]]
+segment_id = "1-s129.1"
+start = 547.17
+end = 550.027931
+speaker = "speaker_0"
+ja = "モ ピーマンを植えた場所では4"
+
+[[operations.replacements]]
+segment_id = "1-s129.2"
+start = 550.027931
+end = 553.09
+speaker = "speaker_0"
+ja = "5年ほど空けないと土壌伝染する"

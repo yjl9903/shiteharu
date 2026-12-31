@@ -1,0 +1,5661 @@
+version = 1
+status = "done"
+input_index = 6
+audio = "audio\\chunks\\chunk-006.m4a"
+start = 3645.217802
+end = 4269.5605
+provider = "openai"
+model = "whisper-1"
+segmenter = "integrated"
+started_at = "2026-12-30T16:39:43.773Z"
+completed_at = "2026-12-30T16:40:17.502Z"
+
+[response]
+language = "ja"
+duration = 624.3626875
+text = "ナスビが175匹。ナスビが176匹。ナスビが177匹。ナスビが178匹。ナスビが179匹。ナスビが180匹。ナスビが181匹。ナスビが182匹。ナスビが183匹。ナスビが184匹。ナスビが185匹ナスビが186匹ナスビが187匹ナスビが188匹ナスビが189匹ナスビが190匹ナスビが191匹ナスビが192匹ナスビが193匹ナスビが194匹ナスビが195匹ナスビが196匹ナスビが197匹ナスビが198匹ナスビが199匹ナスビが200匹ナスビが201匹ナスビが202匹ナスビが203匹ナスビが204匹ナスビが205匹ナスビが206匹ナスビが207匹ナスビが208匹ナスビが209匹ナスビが210匹ナスビが211匹ナスビが212匹ナスビが213匹ナスビが214匹ナスビが215匹ナスビが216匹ナスビが217匹ナスビが218匹ナスビが219匹ナスビが220匹ナスビが221匹ナスビが222匹ナスビが223匹ナスビが224匹ナスビが225匹ナスビが226匹ナスビが227匹ナスビが228匹ナスビが229匹ナスビが230匹ナスビが231匹ナスビが232匹ナスビが233匹ナスビが234匹ナスビが235匹ナスビが236匹ナスビが237匹ナスビが238匹ナスビが239匹ナスビが240匹ナスビが241匹ナスビが242匹。ナスビが243匹。ナスビが244匹。ナスビが245匹。ナスビが246匹。ナスビが247匹。ナスビが248匹。ナスビが249匹。ナスビが250匹。ナスビが251匹。ナスビが252匹。ナスビが253匹。ナスビが254匹。ナスビが255匹。ナスビが256匹。ナスビが257匹。ナスビが258匹。ナスビが259匹。ナスビが260匹、ナスビが261匹、ナスビが262匹、ナスビが263匹、ナスビが264匹、ナスビが265匹、ナスビが266匹、ナスビが267匹、ナスビが268匹。ナスビが269匹ナスビが270匹ナスビが271匹ナスビが272匹ナスビが273匹ナスビが274匹ナスビが275匹ナスビが276匹ナスビが277匹ナスビが278匹ナスビが279匹ナスビが280匹ナスビが281匹ナスビが282匹ナスビが283匹ナスビが284匹ナスビが285匹ナスビが286匹ナスビが287匹ナスビが288匹ナスビが289匹ナスビが290匹ナスビが291匹ナスビが292匹ナスビが293匹ナスビが294匹ナスビが295匹ナスビが296匹。ナスビが297匹。ナスビが298匹。ナスビが299匹。ナスビが300匹。なすびなすびなすびなすびなすびナスビなすびなすびなすびなすびなすびなすびなすびなすびなすびなすびなすびなすびなすびなすびなすびなすびなすびなすびなすびなすびなすびなすびなすびなすびなすびなすびなすびなすびなすびなすびなすびなすびなすびなすびなすびなすびなすびなすびなすびなすびなすびなすびなすびなすびなすびなすびなすびなすびなすびなすびなすびなすびなすびなすびなすびなすびなすびなすびなすびなすびなすびなすびなすびなすびなすびなすびなすびなすびなすびなすびなすびなすびなすびなすびな。なすびなすびなすび"
+
+[[response.words]]
+word = "ナ"
+start = 0.08
+end = 0.6
+
+[[response.words]]
+word = "ス"
+start = 0.6
+end = 0.74
+
+[[response.words]]
+word = "ビ"
+start = 0.74
+end = 0.86
+
+[[response.words]]
+word = "が"
+start = 0.86
+end = 1.04
+
+[[response.words]]
+word = "17"
+start = 1.04
+end = 1.5
+
+[[response.words]]
+word = "5"
+start = 1.5
+end = 2.1
+
+[[response.words]]
+word = "匹。"
+start = 2.1
+end = 2.3
+
+[[response.words]]
+word = "ナ"
+start = 2.9
+end = 3.54
+
+[[response.words]]
+word = "ス"
+start = 3.54
+end = 3.7
+
+[[response.words]]
+word = "ビ"
+start = 3.7
+end = 3.84
+
+[[response.words]]
+word = "が"
+start = 3.84
+end = 4.02
+
+[[response.words]]
+word = "17"
+start = 4.02
+end = 4.48
+
+[[response.words]]
+word = "6"
+start = 4.48
+end = 5.08
+
+[[response.words]]
+word = "匹。"
+start = 5.08
+end = 5.36
+
+[[response.words]]
+word = "ナ"
+start = 5.92
+end = 6.56
+
+[[response.words]]
+word = "ス"
+start = 6.56
+end = 6.7
+
+[[response.words]]
+word = "ビ"
+start = 6.7
+end = 6.82
+
+[[response.words]]
+word = "が"
+start = 6.82
+end = 6.96
+
+[[response.words]]
+word = "17"
+start = 6.96
+end = 7.46
+
+[[response.words]]
+word = "7"
+start = 7.46
+end = 8.1
+
+[[response.words]]
+word = "匹。"
+start = 8.1
+end = 8.34
+
+[[response.words]]
+word = "ナ"
+start = 8.86
+end = 9.5
+
+[[response.words]]
+word = "ス"
+start = 9.5
+end = 9.62
+
+[[response.words]]
+word = "ビ"
+start = 9.62
+end = 9.76
+
+[[response.words]]
+word = "が"
+start = 9.76
+end = 9.94
+
+[[response.words]]
+word = "17"
+start = 9.94
+end = 10.42
+
+[[response.words]]
+word = "8"
+start = 10.42
+end = 11.02
+
+[[response.words]]
+word = "匹。"
+start = 11.02
+end = 11.3
+
+[[response.words]]
+word = "ナ"
+start = 11.84
+end = 12.48
+
+[[response.words]]
+word = "ス"
+start = 12.48
+end = 12.6
+
+[[response.words]]
+word = "ビ"
+start = 12.6
+end = 12.72
+
+[[response.words]]
+word = "が"
+start = 12.72
+end = 12.92
+
+[[response.words]]
+word = "17"
+start = 12.92
+end = 13.38
+
+[[response.words]]
+word = "9"
+start = 13.38
+end = 14.04
+
+[[response.words]]
+word = "匹。"
+start = 14.04
+end = 14.28
+
+[[response.words]]
+word = "ナ"
+start = 14.84
+end = 15.48
+
+[[response.words]]
+word = "ス"
+start = 15.48
+end = 15.62
+
+[[response.words]]
+word = "ビ"
+start = 15.62
+end = 15.74
+
+[[response.words]]
+word = "が"
+start = 15.74
+end = 15.92
+
+[[response.words]]
+word = "180"
+start = 15.92
+end = 16.5
+
+[[response.words]]
+word = "匹。"
+start = 16.5
+end = 17.04
+
+[[response.words]]
+word = "ナ"
+start = 17.76
+end = 18.4
+
+[[response.words]]
+word = "ス"
+start = 18.4
+end = 18.56
+
+[[response.words]]
+word = "ビ"
+start = 18.56
+end = 18.68
+
+[[response.words]]
+word = "が"
+start = 18.68
+end = 18.86
+
+[[response.words]]
+word = "18"
+start = 18.86
+end = 19.32
+
+[[response.words]]
+word = "1"
+start = 19.32
+end = 19.9
+
+[[response.words]]
+word = "匹。"
+start = 19.9
+end = 20.2
+
+[[response.words]]
+word = "ナ"
+start = 20.7
+end = 21.34
+
+[[response.words]]
+word = "ス"
+start = 21.34
+end = 21.48
+
+[[response.words]]
+word = "ビ"
+start = 21.48
+end = 21.6
+
+[[response.words]]
+word = "が"
+start = 21.6
+end = 21.8
+
+[[response.words]]
+word = "18"
+start = 21.8
+end = 22.32
+
+[[response.words]]
+word = "2"
+start = 22.32
+end = 22.9
+
+[[response.words]]
+word = "匹。"
+start = 22.9
+end = 23.12
+
+[[response.words]]
+word = "ナ"
+start = 23.58
+end = 24.22
+
+[[response.words]]
+word = "ス"
+start = 24.22
+end = 24.36
+
+[[response.words]]
+word = "ビ"
+start = 24.36
+end = 24.48
+
+[[response.words]]
+word = "が"
+start = 24.48
+end = 24.64
+
+[[response.words]]
+word = "18"
+start = 24.64
+end = 25.12
+
+[[response.words]]
+word = "3"
+start = 25.12
+end = 25.72
+
+[[response.words]]
+word = "匹。"
+start = 25.72
+end = 26.02
+
+[[response.words]]
+word = "ナ"
+start = 26.5
+end = 27.14
+
+[[response.words]]
+word = "ス"
+start = 27.14
+end = 27.28
+
+[[response.words]]
+word = "ビ"
+start = 27.28
+end = 27.4
+
+[[response.words]]
+word = "が"
+start = 27.4
+end = 27.56
+
+[[response.words]]
+word = "18"
+start = 27.56
+end = 28
+
+[[response.words]]
+word = "4"
+start = 28
+end = 28.58
+
+[[response.words]]
+word = "匹。"
+start = 28.58
+end = 28.9
+
+[[response.words]]
+word = "ナ"
+start = 28.9
+end = 30.14
+
+[[response.words]]
+word = "ス"
+start = 30.14
+end = 30.3
+
+[[response.words]]
+word = "ビ"
+start = 30.3
+end = 30.44
+
+[[response.words]]
+word = "が"
+start = 30.44
+end = 30.6
+
+[[response.words]]
+word = "18"
+start = 30.6
+end = 31.06
+
+[[response.words]]
+word = "5"
+start = 31.06
+end = 31.62
+
+[[response.words]]
+word = "匹"
+start = 31.62
+end = 31.88
+
+[[response.words]]
+word = "ナ"
+start = 31.88
+end = 33.14
+
+[[response.words]]
+word = "ス"
+start = 33.14
+end = 33.3
+
+[[response.words]]
+word = "ビ"
+start = 33.3
+end = 33.44
+
+[[response.words]]
+word = "が"
+start = 33.44
+end = 33.6
+
+[[response.words]]
+word = "18"
+start = 33.6
+end = 34.06
+
+[[response.words]]
+word = "6"
+start = 34.06
+end = 34.62
+
+[[response.words]]
+word = "匹"
+start = 34.62
+end = 35
+
+[[response.words]]
+word = "ナ"
+start = 35
+end = 35.82
+
+[[response.words]]
+word = "ス"
+start = 35.82
+end = 36.46
+
+[[response.words]]
+word = "ビ"
+start = 36.46
+end = 36.58
+
+[[response.words]]
+word = "が"
+start = 36.58
+end = 36.74
+
+[[response.words]]
+word = "18"
+start = 36.74
+end = 37.22
+
+[[response.words]]
+word = "7"
+start = 37.22
+end = 37.84
+
+[[response.words]]
+word = "匹"
+start = 37.84
+end = 38.18
+
+[[response.words]]
+word = "ナ"
+start = 38.18
+end = 39.5
+
+[[response.words]]
+word = "ス"
+start = 39.5
+end = 39.64
+
+[[response.words]]
+word = "ビ"
+start = 39.64
+end = 39.78
+
+[[response.words]]
+word = "が"
+start = 39.78
+end = 39.96
+
+[[response.words]]
+word = "18"
+start = 39.96
+end = 40.4
+
+[[response.words]]
+word = "8"
+start = 40.4
+end = 40.94
+
+[[response.words]]
+word = "匹"
+start = 40.94
+end = 41.28
+
+[[response.words]]
+word = "ナ"
+start = 41.28
+end = 42.5
+
+[[response.words]]
+word = "ス"
+start = 42.5
+end = 42.66
+
+[[response.words]]
+word = "ビ"
+start = 42.66
+end = 42.8
+
+[[response.words]]
+word = "が"
+start = 42.8
+end = 42.96
+
+[[response.words]]
+word = "18"
+start = 42.96
+end = 43.44
+
+[[response.words]]
+word = "9"
+start = 43.44
+end = 44.08
+
+[[response.words]]
+word = "匹"
+start = 44.08
+end = 44.42
+
+[[response.words]]
+word = "ナ"
+start = 44.42
+end = 45.64
+
+[[response.words]]
+word = "ス"
+start = 45.64
+end = 45.78
+
+[[response.words]]
+word = "ビ"
+start = 45.78
+end = 45.92
+
+[[response.words]]
+word = "が"
+start = 45.92
+end = 46.1
+
+[[response.words]]
+word = "19"
+start = 46.1
+end = 46.42
+
+[[response.words]]
+word = "0"
+start = 46.42
+end = 46.96
+
+[[response.words]]
+word = "匹"
+start = 46.96
+end = 47.28
+
+[[response.words]]
+word = "ナ"
+start = 47.28
+end = 48.5
+
+[[response.words]]
+word = "ス"
+start = 48.5
+end = 48.64
+
+[[response.words]]
+word = "ビ"
+start = 48.64
+end = 48.76
+
+[[response.words]]
+word = "が"
+start = 48.76
+end = 48.92
+
+[[response.words]]
+word = "19"
+start = 48.92
+end = 49.38
+
+[[response.words]]
+word = "1"
+start = 49.38
+end = 49.94
+
+[[response.words]]
+word = "匹"
+start = 49.94
+end = 50.32
+
+[[response.words]]
+word = "ナ"
+start = 51.02
+end = 51.7
+
+[[response.words]]
+word = "ス"
+start = 51.7
+end = 51.82
+
+[[response.words]]
+word = "ビ"
+start = 51.82
+end = 51.94
+
+[[response.words]]
+word = "が"
+start = 51.94
+end = 52.12
+
+[[response.words]]
+word = "19"
+start = 52.12
+end = 52.58
+
+[[response.words]]
+word = "2"
+start = 52.58
+end = 53.14
+
+[[response.words]]
+word = "匹"
+start = 53.14
+end = 53.44
+
+[[response.words]]
+word = "ナ"
+start = 53.44
+end = 54.64
+
+[[response.words]]
+word = "ス"
+start = 54.64
+end = 54.76
+
+[[response.words]]
+word = "ビ"
+start = 54.76
+end = 54.88
+
+[[response.words]]
+word = "が"
+start = 54.88
+end = 55.04
+
+[[response.words]]
+word = "19"
+start = 55.04
+end = 55.52
+
+[[response.words]]
+word = "3"
+start = 55.52
+end = 56.1
+
+[[response.words]]
+word = "匹"
+start = 56.1
+end = 56.46
+
+[[response.words]]
+word = "ナ"
+start = 57.06
+end = 57.58
+
+[[response.words]]
+word = "ス"
+start = 57.58
+end = 57.74
+
+[[response.words]]
+word = "ビ"
+start = 57.74
+end = 57.88
+
+[[response.words]]
+word = "が"
+start = 57.88
+end = 58.04
+
+[[response.words]]
+word = "19"
+start = 58.04
+end = 58.5
+
+[[response.words]]
+word = "4"
+start = 58.5
+end = 59.12
+
+[[response.words]]
+word = "匹"
+start = 59.12
+end = 59.44
+
+[[response.words]]
+word = "ナ"
+start = 60.14
+end = 60.66
+
+[[response.words]]
+word = "ス"
+start = 60.66
+end = 60.82
+
+[[response.words]]
+word = "ビ"
+start = 60.82
+end = 60.98
+
+[[response.words]]
+word = "が"
+start = 60.98
+end = 61.14
+
+[[response.words]]
+word = "19"
+start = 61.14
+end = 61.62
+
+[[response.words]]
+word = "5"
+start = 61.62
+end = 62.18
+
+[[response.words]]
+word = "匹"
+start = 62.18
+end = 62.44
+
+[[response.words]]
+word = "ナ"
+start = 63.08
+end = 63.6
+
+[[response.words]]
+word = "ス"
+start = 63.6
+end = 63.76
+
+[[response.words]]
+word = "ビ"
+start = 63.76
+end = 63.9
+
+[[response.words]]
+word = "が"
+start = 63.9
+end = 64.06
+
+[[response.words]]
+word = "19"
+start = 64.06
+end = 64.48
+
+[[response.words]]
+word = "6"
+start = 64.48
+end = 65.06
+
+[[response.words]]
+word = "匹"
+start = 65.06
+end = 65.42
+
+[[response.words]]
+word = "ナ"
+start = 66.06
+end = 66.58
+
+[[response.words]]
+word = "ス"
+start = 66.58
+end = 66.72
+
+[[response.words]]
+word = "ビ"
+start = 66.72
+end = 66.86
+
+[[response.words]]
+word = "が"
+start = 66.86
+end = 67.04
+
+[[response.words]]
+word = "19"
+start = 67.04
+end = 67.48
+
+[[response.words]]
+word = "7"
+start = 67.48
+end = 68.1
+
+[[response.words]]
+word = "匹"
+start = 68.1
+end = 68.44
+
+[[response.words]]
+word = "ナ"
+start = 69.12
+end = 69.64
+
+[[response.words]]
+word = "ス"
+start = 69.64
+end = 69.8
+
+[[response.words]]
+word = "ビ"
+start = 69.8
+end = 69.94
+
+[[response.words]]
+word = "が"
+start = 69.94
+end = 70.12
+
+[[response.words]]
+word = "19"
+start = 70.12
+end = 70.6
+
+[[response.words]]
+word = "8"
+start = 70.6
+end = 71.2
+
+[[response.words]]
+word = "匹"
+start = 71.2
+end = 71.54
+
+[[response.words]]
+word = "ナ"
+start = 72.1
+end = 72.62
+
+[[response.words]]
+word = "ス"
+start = 72.62
+end = 72.76
+
+[[response.words]]
+word = "ビ"
+start = 72.76
+end = 72.9
+
+[[response.words]]
+word = "が"
+start = 72.9
+end = 73.06
+
+[[response.words]]
+word = "19"
+start = 73.06
+end = 73.52
+
+[[response.words]]
+word = "9"
+start = 73.52
+end = 74.18
+
+[[response.words]]
+word = "匹"
+start = 74.18
+end = 74.52
+
+[[response.words]]
+word = "ナ"
+start = 75.28
+end = 75.8
+
+[[response.words]]
+word = "ス"
+start = 75.8
+end = 75.94
+
+[[response.words]]
+word = "ビ"
+start = 75.94
+end = 76.08
+
+[[response.words]]
+word = "が"
+start = 76.08
+end = 76.28
+
+[[response.words]]
+word = "200"
+start = 76.28
+end = 76.54
+
+[[response.words]]
+word = "匹"
+start = 76.54
+end = 77.04
+
+[[response.words]]
+word = "ナ"
+start = 78.06
+end = 78.58
+
+[[response.words]]
+word = "ス"
+start = 78.58
+end = 78.72
+
+[[response.words]]
+word = "ビ"
+start = 78.72
+end = 78.84
+
+[[response.words]]
+word = "が"
+start = 78.84
+end = 79.04
+
+[[response.words]]
+word = "20"
+start = 79.04
+end = 79.26
+
+[[response.words]]
+word = "1"
+start = 79.26
+end = 79.74
+
+[[response.words]]
+word = "匹"
+start = 79.74
+end = 80.1
+
+[[response.words]]
+word = "ナ"
+start = 80.64
+end = 81.16
+
+[[response.words]]
+word = "ス"
+start = 81.16
+end = 81.3
+
+[[response.words]]
+word = "ビ"
+start = 81.3
+end = 81.42
+
+[[response.words]]
+word = "が"
+start = 81.42
+end = 81.6
+
+[[response.words]]
+word = "20"
+start = 81.6
+end = 81.84
+
+[[response.words]]
+word = "2"
+start = 81.84
+end = 82.24
+
+[[response.words]]
+word = "匹"
+start = 82.24
+end = 82.52
+
+[[response.words]]
+word = "ナ"
+start = 83.2
+end = 83.72
+
+[[response.words]]
+word = "ス"
+start = 83.72
+end = 83.86
+
+[[response.words]]
+word = "ビ"
+start = 83.86
+end = 83.98
+
+[[response.words]]
+word = "が"
+start = 83.98
+end = 84.16
+
+[[response.words]]
+word = "20"
+start = 84.16
+end = 84.4
+
+[[response.words]]
+word = "3"
+start = 84.4
+end = 84.88
+
+[[response.words]]
+word = "匹"
+start = 84.88
+end = 85.24
+
+[[response.words]]
+word = "ナ"
+start = 85.88
+end = 86.4
+
+[[response.words]]
+word = "ス"
+start = 86.4
+end = 86.56
+
+[[response.words]]
+word = "ビ"
+start = 86.56
+end = 86.7
+
+[[response.words]]
+word = "が"
+start = 86.7
+end = 86.86
+
+[[response.words]]
+word = "20"
+start = 86.86
+end = 87.12
+
+[[response.words]]
+word = "4"
+start = 87.12
+end = 87.68
+
+[[response.words]]
+word = "匹"
+start = 87.68
+end = 87.96
+
+[[response.words]]
+word = "ナ"
+start = 88.58
+end = 89.1
+
+[[response.words]]
+word = "ス"
+start = 89.1
+end = 89.24
+
+[[response.words]]
+word = "ビ"
+start = 89.24
+end = 89.38
+
+[[response.words]]
+word = "が"
+start = 89.38
+end = 89.54
+
+[[response.words]]
+word = "20"
+start = 89.54
+end = 89.82
+
+[[response.words]]
+word = "5"
+start = 89.82
+end = 90.28
+
+[[response.words]]
+word = "匹"
+start = 90.28
+end = 90.54
+
+[[response.words]]
+word = "ナ"
+start = 91.18
+end = 91.7
+
+[[response.words]]
+word = "ス"
+start = 91.7
+end = 91.88
+
+[[response.words]]
+word = "ビ"
+start = 91.88
+end = 92.04
+
+[[response.words]]
+word = "が"
+start = 92.04
+end = 92.22
+
+[[response.words]]
+word = "20"
+start = 92.22
+end = 92.44
+
+[[response.words]]
+word = "6"
+start = 92.44
+end = 92.94
+
+[[response.words]]
+word = "匹"
+start = 92.94
+end = 93.26
+
+[[response.words]]
+word = "ナ"
+start = 93.94
+end = 94.46
+
+[[response.words]]
+word = "ス"
+start = 94.46
+end = 94.62
+
+[[response.words]]
+word = "ビ"
+start = 94.62
+end = 94.74
+
+[[response.words]]
+word = "が"
+start = 94.74
+end = 94.94
+
+[[response.words]]
+word = "20"
+start = 94.94
+end = 95.2
+
+[[response.words]]
+word = "7"
+start = 95.2
+end = 95.74
+
+[[response.words]]
+word = "匹"
+start = 95.74
+end = 96.06
+
+[[response.words]]
+word = "ナ"
+start = 96.66
+end = 97.18
+
+[[response.words]]
+word = "ス"
+start = 97.18
+end = 97.34
+
+[[response.words]]
+word = "ビ"
+start = 97.34
+end = 97.46
+
+[[response.words]]
+word = "が"
+start = 97.46
+end = 97.66
+
+[[response.words]]
+word = "20"
+start = 97.66
+end = 97.9
+
+[[response.words]]
+word = "8"
+start = 97.9
+end = 98.36
+
+[[response.words]]
+word = "匹"
+start = 98.36
+end = 98.76
+
+[[response.words]]
+word = "ナ"
+start = 99.46
+end = 99.98
+
+[[response.words]]
+word = "ス"
+start = 99.98
+end = 100.14
+
+[[response.words]]
+word = "ビ"
+start = 100.14
+end = 100.28
+
+[[response.words]]
+word = "が"
+start = 100.28
+end = 100.46
+
+[[response.words]]
+word = "20"
+start = 100.46
+end = 100.72
+
+[[response.words]]
+word = "9"
+start = 100.72
+end = 101.2
+
+[[response.words]]
+word = "匹"
+start = 101.2
+end = 101.5
+
+[[response.words]]
+word = "ナ"
+start = 102.12
+end = 102.64
+
+[[response.words]]
+word = "ス"
+start = 102.64
+end = 102.8
+
+[[response.words]]
+word = "ビ"
+start = 102.8
+end = 102.94
+
+[[response.words]]
+word = "が"
+start = 102.94
+end = 103.16
+
+[[response.words]]
+word = "2"
+start = 103.16
+end = 103.32
+
+[[response.words]]
+word = "10"
+start = 103.32
+end = 103.78
+
+[[response.words]]
+word = "匹"
+start = 103.78
+end = 104.2
+
+[[response.words]]
+word = "ナ"
+start = 104.98
+end = 105.5
+
+[[response.words]]
+word = "ス"
+start = 105.5
+end = 105.66
+
+[[response.words]]
+word = "ビ"
+start = 105.66
+end = 105.8
+
+[[response.words]]
+word = "が"
+start = 105.8
+end = 106.02
+
+[[response.words]]
+word = "21"
+start = 106.02
+end = 106.3
+
+[[response.words]]
+word = "1"
+start = 106.3
+end = 106.96
+
+[[response.words]]
+word = "匹"
+start = 106.96
+end = 107.3
+
+[[response.words]]
+word = "ナ"
+start = 107.84
+end = 108.36
+
+[[response.words]]
+word = "ス"
+start = 108.36
+end = 108.52
+
+[[response.words]]
+word = "ビ"
+start = 108.52
+end = 108.64
+
+[[response.words]]
+word = "が"
+start = 108.64
+end = 108.84
+
+[[response.words]]
+word = "21"
+start = 108.84
+end = 109.12
+
+[[response.words]]
+word = "2"
+start = 109.12
+end = 109.78
+
+[[response.words]]
+word = "匹"
+start = 109.78
+end = 110.02
+
+[[response.words]]
+word = "ナ"
+start = 110.64
+end = 111.16
+
+[[response.words]]
+word = "ス"
+start = 111.16
+end = 111.3
+
+[[response.words]]
+word = "ビ"
+start = 111.3
+end = 111.4
+
+[[response.words]]
+word = "が"
+start = 111.4
+end = 111.58
+
+[[response.words]]
+word = "21"
+start = 111.58
+end = 111.84
+
+[[response.words]]
+word = "3"
+start = 111.84
+end = 112.54
+
+[[response.words]]
+word = "匹"
+start = 112.54
+end = 112.9
+
+[[response.words]]
+word = "ナ"
+start = 113.48
+end = 113.98
+
+[[response.words]]
+word = "ス"
+start = 113.98
+end = 114.14
+
+[[response.words]]
+word = "ビ"
+start = 114.14
+end = 114.3
+
+[[response.words]]
+word = "が"
+start = 114.3
+end = 114.46
+
+[[response.words]]
+word = "21"
+start = 114.46
+end = 114.76
+
+[[response.words]]
+word = "4"
+start = 114.76
+end = 115.5
+
+[[response.words]]
+word = "匹"
+start = 115.5
+end = 115.82
+
+[[response.words]]
+word = "ナ"
+start = 116.66
+end = 117.16
+
+[[response.words]]
+word = "ス"
+start = 117.16
+end = 117.34
+
+[[response.words]]
+word = "ビ"
+start = 117.34
+end = 117.48
+
+[[response.words]]
+word = "が"
+start = 117.48
+end = 117.64
+
+[[response.words]]
+word = "21"
+start = 117.64
+end = 117.94
+
+[[response.words]]
+word = "5"
+start = 117.94
+end = 118.58
+
+[[response.words]]
+word = "匹"
+start = 118.58
+end = 118.82
+
+[[response.words]]
+word = "ナ"
+start = 119.48
+end = 119.98
+
+[[response.words]]
+word = "ス"
+start = 119.98
+end = 120.14
+
+[[response.words]]
+word = "ビ"
+start = 120.14
+end = 120.28
+
+[[response.words]]
+word = "が"
+start = 120.28
+end = 120.48
+
+[[response.words]]
+word = "21"
+start = 120.48
+end = 120.72
+
+[[response.words]]
+word = "6"
+start = 120.72
+end = 121.42
+
+[[response.words]]
+word = "匹"
+start = 121.42
+end = 121.76
+
+[[response.words]]
+word = "ナ"
+start = 122.44
+end = 122.94
+
+[[response.words]]
+word = "ス"
+start = 122.94
+end = 123.06
+
+[[response.words]]
+word = "ビ"
+start = 123.06
+end = 123.2
+
+[[response.words]]
+word = "が"
+start = 123.2
+end = 123.4
+
+[[response.words]]
+word = "21"
+start = 123.4
+end = 123.66
+
+[[response.words]]
+word = "7"
+start = 123.66
+end = 124.38
+
+[[response.words]]
+word = "匹"
+start = 124.38
+end = 124.7
+
+[[response.words]]
+word = "ナ"
+start = 125.42
+end = 125.92
+
+[[response.words]]
+word = "ス"
+start = 125.92
+end = 126.06
+
+[[response.words]]
+word = "ビ"
+start = 126.06
+end = 126.18
+
+[[response.words]]
+word = "が"
+start = 126.18
+end = 126.34
+
+[[response.words]]
+word = "21"
+start = 126.34
+end = 126.64
+
+[[response.words]]
+word = "8"
+start = 126.64
+end = 127.32
+
+[[response.words]]
+word = "匹"
+start = 127.32
+end = 127.7
+
+[[response.words]]
+word = "ナ"
+start = 128.42
+end = 128.92
+
+[[response.words]]
+word = "ス"
+start = 128.92
+end = 129.06
+
+[[response.words]]
+word = "ビ"
+start = 129.06
+end = 129.2
+
+[[response.words]]
+word = "が"
+start = 129.2
+end = 129.38
+
+[[response.words]]
+word = "2"
+start = 129.38
+end = 129.56
+
+[[response.words]]
+word = "19"
+start = 129.56
+end = 130.14
+
+[[response.words]]
+word = "匹"
+start = 130.14
+end = 130.7
+
+[[response.words]]
+word = "ナ"
+start = 131.38
+end = 131.88
+
+[[response.words]]
+word = "ス"
+start = 131.88
+end = 132.02
+
+[[response.words]]
+word = "ビ"
+start = 132.02
+end = 132.16
+
+[[response.words]]
+word = "が"
+start = 132.16
+end = 132.38
+
+[[response.words]]
+word = "2"
+start = 132.38
+end = 132.54
+
+[[response.words]]
+word = "20"
+start = 132.54
+end = 133.1
+
+[[response.words]]
+word = "匹"
+start = 133.1
+end = 133.52
+
+[[response.words]]
+word = "ナ"
+start = 134.4
+end = 134.9
+
+[[response.words]]
+word = "ス"
+start = 134.9
+end = 135.04
+
+[[response.words]]
+word = "ビ"
+start = 135.04
+end = 135.18
+
+[[response.words]]
+word = "が"
+start = 135.18
+end = 135.4
+
+[[response.words]]
+word = "2"
+start = 135.4
+end = 135.54
+
+[[response.words]]
+word = "21"
+start = 135.54
+end = 136.08
+
+[[response.words]]
+word = "匹"
+start = 136.08
+end = 136.7
+
+[[response.words]]
+word = "ナ"
+start = 137.28
+end = 137.78
+
+[[response.words]]
+word = "ス"
+start = 137.78
+end = 137.9
+
+[[response.words]]
+word = "ビ"
+start = 137.9
+end = 138.04
+
+[[response.words]]
+word = "が"
+start = 138.04
+end = 138.24
+
+[[response.words]]
+word = "22"
+start = 138.24
+end = 138.6
+
+[[response.words]]
+word = "2"
+start = 138.6
+end = 139.26
+
+[[response.words]]
+word = "匹"
+start = 139.26
+end = 139.52
+
+[[response.words]]
+word = "ナ"
+start = 140.16
+end = 140.66
+
+[[response.words]]
+word = "ス"
+start = 140.66
+end = 140.78
+
+[[response.words]]
+word = "ビ"
+start = 140.78
+end = 140.92
+
+[[response.words]]
+word = "が"
+start = 140.92
+end = 141.08
+
+[[response.words]]
+word = "22"
+start = 141.08
+end = 141.44
+
+[[response.words]]
+word = "3"
+start = 141.44
+end = 142.1
+
+[[response.words]]
+word = "匹"
+start = 142.1
+end = 142.5
+
+[[response.words]]
+word = "ナ"
+start = 142.5
+end = 143.56
+
+[[response.words]]
+word = "ス"
+start = 143.56
+end = 143.72
+
+[[response.words]]
+word = "ビ"
+start = 143.72
+end = 143.86
+
+[[response.words]]
+word = "が"
+start = 143.86
+end = 144.04
+
+[[response.words]]
+word = "22"
+start = 144.04
+end = 144.3
+
+[[response.words]]
+word = "4"
+start = 144.3
+end = 145.14
+
+[[response.words]]
+word = "匹"
+start = 145.14
+end = 145.44
+
+[[response.words]]
+word = "ナ"
+start = 146.02
+end = 146.58
+
+[[response.words]]
+word = "ス"
+start = 146.58
+end = 146.74
+
+[[response.words]]
+word = "ビ"
+start = 146.74
+end = 146.9
+
+[[response.words]]
+word = "が"
+start = 146.9
+end = 147.08
+
+[[response.words]]
+word = "2"
+start = 147.08
+end = 147.28
+
+[[response.words]]
+word = "25"
+start = 147.28
+end = 147.9
+
+[[response.words]]
+word = "匹"
+start = 147.9
+end = 148.4
+
+[[response.words]]
+word = "ナ"
+start = 149.08
+end = 149.64
+
+[[response.words]]
+word = "ス"
+start = 149.64
+end = 149.78
+
+[[response.words]]
+word = "ビ"
+start = 149.78
+end = 149.92
+
+[[response.words]]
+word = "が"
+start = 149.92
+end = 150.12
+
+[[response.words]]
+word = "22"
+start = 150.12
+end = 150.44
+
+[[response.words]]
+word = "6"
+start = 150.44
+end = 151.2
+
+[[response.words]]
+word = "匹"
+start = 151.2
+end = 151.5
+
+[[response.words]]
+word = "ナ"
+start = 152.1
+end = 152.66
+
+[[response.words]]
+word = "ス"
+start = 152.66
+end = 152.8
+
+[[response.words]]
+word = "ビ"
+start = 152.8
+end = 152.92
+
+[[response.words]]
+word = "が"
+start = 152.92
+end = 153.12
+
+[[response.words]]
+word = "22"
+start = 153.12
+end = 153.38
+
+[[response.words]]
+word = "7"
+start = 153.38
+end = 154.28
+
+[[response.words]]
+word = "匹"
+start = 154.28
+end = 154.66
+
+[[response.words]]
+word = "ナ"
+start = 155.32
+end = 155.88
+
+[[response.words]]
+word = "ス"
+start = 155.88
+end = 156.02
+
+[[response.words]]
+word = "ビ"
+start = 156.02
+end = 156.16
+
+[[response.words]]
+word = "が"
+start = 156.16
+end = 156.34
+
+[[response.words]]
+word = "22"
+start = 156.34
+end = 156.62
+
+[[response.words]]
+word = "8"
+start = 156.62
+end = 157.4
+
+[[response.words]]
+word = "匹"
+start = 157.4
+end = 157.78
+
+[[response.words]]
+word = "ナ"
+start = 158.36
+end = 158.92
+
+[[response.words]]
+word = "ス"
+start = 158.92
+end = 159.06
+
+[[response.words]]
+word = "ビ"
+start = 159.06
+end = 159.2
+
+[[response.words]]
+word = "が"
+start = 159.2
+end = 159.38
+
+[[response.words]]
+word = "22"
+start = 159.38
+end = 159.7
+
+[[response.words]]
+word = "9"
+start = 159.7
+end = 160.46
+
+[[response.words]]
+word = "匹"
+start = 160.46
+end = 160.82
+
+[[response.words]]
+word = "ナ"
+start = 161.62
+end = 162.18
+
+[[response.words]]
+word = "ス"
+start = 162.18
+end = 162.32
+
+[[response.words]]
+word = "ビ"
+start = 162.32
+end = 162.46
+
+[[response.words]]
+word = "が"
+start = 162.46
+end = 162.66
+
+[[response.words]]
+word = "2"
+start = 162.66
+end = 162.84
+
+[[response.words]]
+word = "30"
+start = 162.84
+end = 163.46
+
+[[response.words]]
+word = "匹"
+start = 163.46
+end = 163.9
+
+[[response.words]]
+word = "ナ"
+start = 164.52
+end = 165.08
+
+[[response.words]]
+word = "ス"
+start = 165.08
+end = 165.24
+
+[[response.words]]
+word = "ビ"
+start = 165.24
+end = 165.36
+
+[[response.words]]
+word = "が"
+start = 165.36
+end = 165.56
+
+[[response.words]]
+word = "23"
+start = 165.56
+end = 166.14
+
+[[response.words]]
+word = "1"
+start = 166.14
+end = 166.74
+
+[[response.words]]
+word = "匹"
+start = 166.74
+end = 167.06
+
+[[response.words]]
+word = "ナ"
+start = 167.06
+end = 168.08
+
+[[response.words]]
+word = "ス"
+start = 168.08
+end = 168.2
+
+[[response.words]]
+word = "ビ"
+start = 168.2
+end = 168.34
+
+[[response.words]]
+word = "が"
+start = 168.34
+end = 168.52
+
+[[response.words]]
+word = "23"
+start = 168.52
+end = 168.86
+
+[[response.words]]
+word = "2"
+start = 168.86
+end = 169.78
+
+[[response.words]]
+word = "匹"
+start = 169.78
+end = 170.06
+
+[[response.words]]
+word = "ナ"
+start = 170.64
+end = 171.2
+
+[[response.words]]
+word = "ス"
+start = 171.2
+end = 171.36
+
+[[response.words]]
+word = "ビ"
+start = 171.36
+end = 171.48
+
+[[response.words]]
+word = "が"
+start = 171.48
+end = 171.66
+
+[[response.words]]
+word = "23"
+start = 171.66
+end = 171.96
+
+[[response.words]]
+word = "3"
+start = 171.96
+end = 172.94
+
+[[response.words]]
+word = "匹"
+start = 172.94
+end = 173.24
+
+[[response.words]]
+word = "ナ"
+start = 173.24
+end = 174.36
+
+[[response.words]]
+word = "ス"
+start = 174.36
+end = 174.5
+
+[[response.words]]
+word = "ビ"
+start = 174.5
+end = 174.64
+
+[[response.words]]
+word = "が"
+start = 174.64
+end = 174.82
+
+[[response.words]]
+word = "23"
+start = 174.82
+end = 175.42
+
+[[response.words]]
+word = "4"
+start = 175.42
+end = 176.02
+
+[[response.words]]
+word = "匹"
+start = 176.02
+end = 176.36
+
+[[response.words]]
+word = "ナ"
+start = 177.08
+end = 177.64
+
+[[response.words]]
+word = "ス"
+start = 177.64
+end = 177.78
+
+[[response.words]]
+word = "ビ"
+start = 177.78
+end = 177.92
+
+[[response.words]]
+word = "が"
+start = 177.92
+end = 178.12
+
+[[response.words]]
+word = "2"
+start = 178.12
+end = 178.28
+
+[[response.words]]
+word = "35"
+start = 178.28
+end = 179.02
+
+[[response.words]]
+word = "匹"
+start = 179.02
+end = 179.52
+
+[[response.words]]
+word = "ナ"
+start = 180.2
+end = 180.76
+
+[[response.words]]
+word = "ス"
+start = 180.76
+end = 180.9
+
+[[response.words]]
+word = "ビ"
+start = 180.9
+end = 181.06
+
+[[response.words]]
+word = "が"
+start = 181.06
+end = 181.26
+
+[[response.words]]
+word = "23"
+start = 181.26
+end = 181.54
+
+[[response.words]]
+word = "6"
+start = 181.54
+end = 182.38
+
+[[response.words]]
+word = "匹"
+start = 182.38
+end = 182.7
+
+[[response.words]]
+word = "ナ"
+start = 183.36
+end = 183.92
+
+[[response.words]]
+word = "ス"
+start = 183.92
+end = 184.06
+
+[[response.words]]
+word = "ビ"
+start = 184.06
+end = 184.2
+
+[[response.words]]
+word = "が"
+start = 184.2
+end = 184.38
+
+[[response.words]]
+word = "23"
+start = 184.38
+end = 184.68
+
+[[response.words]]
+word = "7"
+start = 184.68
+end = 185.56
+
+[[response.words]]
+word = "匹"
+start = 185.56
+end = 185.92
+
+[[response.words]]
+word = "ナ"
+start = 186.56
+end = 187.12
+
+[[response.words]]
+word = "ス"
+start = 187.12
+end = 187.26
+
+[[response.words]]
+word = "ビ"
+start = 187.26
+end = 187.4
+
+[[response.words]]
+word = "が"
+start = 187.4
+end = 187.58
+
+[[response.words]]
+word = "23"
+start = 187.58
+end = 187.88
+
+[[response.words]]
+word = "8"
+start = 187.88
+end = 188.74
+
+[[response.words]]
+word = "匹"
+start = 188.74
+end = 189.12
+
+[[response.words]]
+word = "ナ"
+start = 189.72
+end = 190.28
+
+[[response.words]]
+word = "ス"
+start = 190.28
+end = 190.42
+
+[[response.words]]
+word = "ビ"
+start = 190.42
+end = 190.56
+
+[[response.words]]
+word = "が"
+start = 190.56
+end = 190.74
+
+[[response.words]]
+word = "23"
+start = 190.74
+end = 191.02
+
+[[response.words]]
+word = "9"
+start = 191.02
+end = 191.9
+
+[[response.words]]
+word = "匹"
+start = 191.9
+end = 192.26
+
+[[response.words]]
+word = "ナ"
+start = 192.92
+end = 193.48
+
+[[response.words]]
+word = "ス"
+start = 193.48
+end = 193.6
+
+[[response.words]]
+word = "ビ"
+start = 193.6
+end = 193.74
+
+[[response.words]]
+word = "が"
+start = 193.74
+end = 193.96
+
+[[response.words]]
+word = "2"
+start = 193.96
+end = 194.12
+
+[[response.words]]
+word = "40"
+start = 194.12
+end = 194.78
+
+[[response.words]]
+word = "匹"
+start = 194.78
+end = 195.24
+
+[[response.words]]
+word = "ナ"
+start = 196.02
+end = 196.58
+
+[[response.words]]
+word = "ス"
+start = 196.58
+end = 196.72
+
+[[response.words]]
+word = "ビ"
+start = 196.72
+end = 196.86
+
+[[response.words]]
+word = "が"
+start = 196.86
+end = 197.06
+
+[[response.words]]
+word = "24"
+start = 197.06
+end = 197.38
+
+[[response.words]]
+word = "1"
+start = 197.38
+end = 198.24
+
+[[response.words]]
+word = "匹"
+start = 198.24
+end = 198.52
+
+[[response.words]]
+word = "ナ"
+start = 198.52
+end = 199.62
+
+[[response.words]]
+word = "ス"
+start = 199.62
+end = 199.78
+
+[[response.words]]
+word = "ビ"
+start = 199.78
+end = 199.92
+
+[[response.words]]
+word = "が"
+start = 199.92
+end = 200.08
+
+[[response.words]]
+word = "24"
+start = 200.08
+end = 200.38
+
+[[response.words]]
+word = "2"
+start = 200.38
+end = 201.24
+
+[[response.words]]
+word = "匹。"
+start = 201.24
+end = 201.5
+
+[[response.words]]
+word = "ナ"
+start = 202.24
+end = 202.8
+
+[[response.words]]
+word = "ス"
+start = 202.8
+end = 202.94
+
+[[response.words]]
+word = "ビ"
+start = 202.94
+end = 203.08
+
+[[response.words]]
+word = "が"
+start = 203.08
+end = 203.26
+
+[[response.words]]
+word = "24"
+start = 203.26
+end = 203.84
+
+[[response.words]]
+word = "3"
+start = 203.84
+end = 204.52
+
+[[response.words]]
+word = "匹。"
+start = 204.52
+end = 204.76
+
+[[response.words]]
+word = "ナ"
+start = 205.44
+end = 206
+
+[[response.words]]
+word = "ス"
+start = 206
+end = 206.16
+
+[[response.words]]
+word = "ビ"
+start = 206.16
+end = 206.3
+
+[[response.words]]
+word = "が"
+start = 206.3
+end = 206.46
+
+[[response.words]]
+word = "24"
+start = 206.46
+end = 207.04
+
+[[response.words]]
+word = "4"
+start = 207.04
+end = 207.64
+
+[[response.words]]
+word = "匹。"
+start = 207.64
+end = 207.92
+
+[[response.words]]
+word = "ナ"
+start = 208.44
+end = 209
+
+[[response.words]]
+word = "ス"
+start = 209
+end = 209.16
+
+[[response.words]]
+word = "ビ"
+start = 209.16
+end = 209.28
+
+[[response.words]]
+word = "が"
+start = 209.28
+end = 209.48
+
+[[response.words]]
+word = "24"
+start = 209.48
+end = 209.8
+
+[[response.words]]
+word = "5"
+start = 209.8
+end = 210.66
+
+[[response.words]]
+word = "匹。"
+start = 210.66
+end = 210.88
+
+[[response.words]]
+word = "ナ"
+start = 211.5
+end = 212.06
+
+[[response.words]]
+word = "ス"
+start = 212.06
+end = 212.22
+
+[[response.words]]
+word = "ビ"
+start = 212.22
+end = 212.34
+
+[[response.words]]
+word = "が"
+start = 212.34
+end = 212.54
+
+[[response.words]]
+word = "24"
+start = 212.54
+end = 212.82
+
+[[response.words]]
+word = "6"
+start = 212.82
+end = 213.68
+
+[[response.words]]
+word = "匹。"
+start = 213.68
+end = 213.94
+
+[[response.words]]
+word = "ナ"
+start = 214.74
+end = 215.3
+
+[[response.words]]
+word = "ス"
+start = 215.3
+end = 215.48
+
+[[response.words]]
+word = "ビ"
+start = 215.48
+end = 215.6
+
+[[response.words]]
+word = "が"
+start = 215.6
+end = 215.76
+
+[[response.words]]
+word = "24"
+start = 215.76
+end = 216.08
+
+[[response.words]]
+word = "7"
+start = 216.08
+end = 216.98
+
+[[response.words]]
+word = "匹。"
+start = 216.98
+end = 217.24
+
+[[response.words]]
+word = "ナ"
+start = 217.92
+end = 218.48
+
+[[response.words]]
+word = "ス"
+start = 218.48
+end = 218.66
+
+[[response.words]]
+word = "ビ"
+start = 218.66
+end = 218.78
+
+[[response.words]]
+word = "が"
+start = 218.78
+end = 218.96
+
+[[response.words]]
+word = "24"
+start = 218.96
+end = 219.3
+
+[[response.words]]
+word = "8"
+start = 219.3
+end = 220.12
+
+[[response.words]]
+word = "匹。"
+start = 220.12
+end = 220.44
+
+[[response.words]]
+word = "ナ"
+start = 221.16
+end = 221.72
+
+[[response.words]]
+word = "ス"
+start = 221.72
+end = 221.88
+
+[[response.words]]
+word = "ビ"
+start = 221.88
+end = 222
+
+[[response.words]]
+word = "が"
+start = 222
+end = 222.22
+
+[[response.words]]
+word = "24"
+start = 222.22
+end = 222.52
+
+[[response.words]]
+word = "9"
+start = 222.52
+end = 223.44
+
+[[response.words]]
+word = "匹。"
+start = 223.44
+end = 223.78
+
+[[response.words]]
+word = "ナ"
+start = 224.48
+end = 225.04
+
+[[response.words]]
+word = "ス"
+start = 225.04
+end = 225.18
+
+[[response.words]]
+word = "ビ"
+start = 225.18
+end = 225.3
+
+[[response.words]]
+word = "が"
+start = 225.3
+end = 225.5
+
+[[response.words]]
+word = "250"
+start = 225.5
+end = 225.9
+
+[[response.words]]
+word = "匹。"
+start = 225.9
+end = 226.58
+
+[[response.words]]
+word = "ナ"
+start = 227.3
+end = 227.9
+
+[[response.words]]
+word = "ス"
+start = 227.9
+end = 228.06
+
+[[response.words]]
+word = "ビ"
+start = 228.06
+end = 228.2
+
+[[response.words]]
+word = "が"
+start = 228.2
+end = 228.38
+
+[[response.words]]
+word = "25"
+start = 228.38
+end = 228.66
+
+[[response.words]]
+word = "1"
+start = 228.66
+end = 229.44
+
+[[response.words]]
+word = "匹。"
+start = 229.44
+end = 229.78
+
+[[response.words]]
+word = "ナ"
+start = 230.26
+end = 230.86
+
+[[response.words]]
+word = "ス"
+start = 230.86
+end = 231
+
+[[response.words]]
+word = "ビ"
+start = 231
+end = 231.12
+
+[[response.words]]
+word = "が"
+start = 231.12
+end = 231.3
+
+[[response.words]]
+word = "25"
+start = 231.3
+end = 231.86
+
+[[response.words]]
+word = "2"
+start = 231.86
+end = 232.34
+
+[[response.words]]
+word = "匹。"
+start = 232.34
+end = 232.58
+
+[[response.words]]
+word = "ナ"
+start = 233.2
+end = 233.8
+
+[[response.words]]
+word = "ス"
+start = 233.8
+end = 233.96
+
+[[response.words]]
+word = "ビ"
+start = 233.96
+end = 234.08
+
+[[response.words]]
+word = "が"
+start = 234.08
+end = 234.26
+
+[[response.words]]
+word = "25"
+start = 234.26
+end = 234.6
+
+[[response.words]]
+word = "3"
+start = 234.6
+end = 235.32
+
+[[response.words]]
+word = "匹。"
+start = 235.32
+end = 235.62
+
+[[response.words]]
+word = "ナ"
+start = 236.12
+end = 236.72
+
+[[response.words]]
+word = "ス"
+start = 236.72
+end = 236.88
+
+[[response.words]]
+word = "ビ"
+start = 236.88
+end = 237
+
+[[response.words]]
+word = "が"
+start = 237
+end = 237.2
+
+[[response.words]]
+word = "25"
+start = 237.2
+end = 237.52
+
+[[response.words]]
+word = "4"
+start = 237.52
+end = 238.24
+
+[[response.words]]
+word = "匹。"
+start = 238.24
+end = 238.56
+
+[[response.words]]
+word = "ナ"
+start = 239.16
+end = 239.76
+
+[[response.words]]
+word = "ス"
+start = 239.76
+end = 239.92
+
+[[response.words]]
+word = "ビ"
+start = 239.92
+end = 240.04
+
+[[response.words]]
+word = "が"
+start = 240.04
+end = 240.22
+
+[[response.words]]
+word = "25"
+start = 240.22
+end = 240.52
+
+[[response.words]]
+word = "5"
+start = 240.52
+end = 241.28
+
+[[response.words]]
+word = "匹。"
+start = 241.28
+end = 241.5
+
+[[response.words]]
+word = "ナ"
+start = 242.06
+end = 242.66
+
+[[response.words]]
+word = "ス"
+start = 242.66
+end = 242.82
+
+[[response.words]]
+word = "ビ"
+start = 242.82
+end = 242.96
+
+[[response.words]]
+word = "が"
+start = 242.96
+end = 243.16
+
+[[response.words]]
+word = "25"
+start = 243.16
+end = 243.48
+
+[[response.words]]
+word = "6"
+start = 243.48
+end = 244.22
+
+[[response.words]]
+word = "匹。"
+start = 244.22
+end = 244.56
+
+[[response.words]]
+word = "ナ"
+start = 245.2
+end = 245.8
+
+[[response.words]]
+word = "ス"
+start = 245.8
+end = 245.94
+
+[[response.words]]
+word = "ビ"
+start = 245.94
+end = 246.06
+
+[[response.words]]
+word = "が"
+start = 246.06
+end = 246.24
+
+[[response.words]]
+word = "25"
+start = 246.24
+end = 246.56
+
+[[response.words]]
+word = "7"
+start = 246.56
+end = 247.4
+
+[[response.words]]
+word = "匹。"
+start = 247.4
+end = 247.7
+
+[[response.words]]
+word = "ナ"
+start = 248.22
+end = 248.82
+
+[[response.words]]
+word = "ス"
+start = 248.82
+end = 248.98
+
+[[response.words]]
+word = "ビ"
+start = 248.98
+end = 249.1
+
+[[response.words]]
+word = "が"
+start = 249.1
+end = 249.28
+
+[[response.words]]
+word = "25"
+start = 249.28
+end = 249.6
+
+[[response.words]]
+word = "8"
+start = 249.6
+end = 250.36
+
+[[response.words]]
+word = "匹。"
+start = 250.36
+end = 250.66
+
+[[response.words]]
+word = "ナ"
+start = 251.24
+end = 251.84
+
+[[response.words]]
+word = "ス"
+start = 251.84
+end = 252
+
+[[response.words]]
+word = "ビ"
+start = 252
+end = 252.1
+
+[[response.words]]
+word = "が"
+start = 252.1
+end = 252.3
+
+[[response.words]]
+word = "25"
+start = 252.3
+end = 252.6
+
+[[response.words]]
+word = "9"
+start = 252.6
+end = 253.36
+
+[[response.words]]
+word = "匹。"
+start = 253.36
+end = 253.68
+
+[[response.words]]
+word = "ナ"
+start = 253.68
+end = 254.86
+
+[[response.words]]
+word = "ス"
+start = 254.86
+end = 255.04
+
+[[response.words]]
+word = "ビ"
+start = 255.04
+end = 255.18
+
+[[response.words]]
+word = "が"
+start = 255.18
+end = 255.34
+
+[[response.words]]
+word = "2"
+start = 255.34
+end = 255.5
+
+[[response.words]]
+word = "60"
+start = 255.5
+end = 256.24
+
+[[response.words]]
+word = "匹、"
+start = 256.24
+end = 256.68
+
+[[response.words]]
+word = "ナ"
+start = 256.9
+end = 258.02
+
+[[response.words]]
+word = "ス"
+start = 258.02
+end = 258.18
+
+[[response.words]]
+word = "ビ"
+start = 258.18
+end = 258.3
+
+[[response.words]]
+word = "が"
+start = 258.3
+end = 258.48
+
+[[response.words]]
+word = "26"
+start = 258.48
+end = 259.02
+
+[[response.words]]
+word = "1"
+start = 259.02
+end = 259.58
+
+[[response.words]]
+word = "匹、"
+start = 259.58
+end = 259.94
+
+[[response.words]]
+word = "ナ"
+start = 260.5
+end = 261
+
+[[response.words]]
+word = "ス"
+start = 261
+end = 261.14
+
+[[response.words]]
+word = "ビ"
+start = 261.14
+end = 261.28
+
+[[response.words]]
+word = "が"
+start = 261.28
+end = 261.48
+
+[[response.words]]
+word = "26"
+start = 261.48
+end = 261.8
+
+[[response.words]]
+word = "2"
+start = 261.8
+end = 262.64
+
+[[response.words]]
+word = "匹、"
+start = 262.64
+end = 262.9
+
+[[response.words]]
+word = "ナ"
+start = 263.56
+end = 264.02
+
+[[response.words]]
+word = "ス"
+start = 264.02
+end = 264.16
+
+[[response.words]]
+word = "ビ"
+start = 264.16
+end = 264.28
+
+[[response.words]]
+word = "が"
+start = 264.28
+end = 264.5
+
+[[response.words]]
+word = "26"
+start = 264.5
+end = 265.02
+
+[[response.words]]
+word = "3"
+start = 265.02
+end = 265.68
+
+[[response.words]]
+word = "匹、"
+start = 265.68
+end = 265.98
+
+[[response.words]]
+word = "ナ"
+start = 266.66
+end = 267.16
+
+[[response.words]]
+word = "ス"
+start = 267.16
+end = 267.3
+
+[[response.words]]
+word = "ビ"
+start = 267.3
+end = 267.44
+
+[[response.words]]
+word = "が"
+start = 267.44
+end = 267.64
+
+[[response.words]]
+word = "26"
+start = 267.64
+end = 267.94
+
+[[response.words]]
+word = "4"
+start = 267.94
+end = 268.82
+
+[[response.words]]
+word = "匹、"
+start = 268.82
+end = 269.14
+
+[[response.words]]
+word = "ナ"
+start = 269.84
+end = 270.4
+
+[[response.words]]
+word = "ス"
+start = 270.4
+end = 270.54
+
+[[response.words]]
+word = "ビ"
+start = 270.54
+end = 270.68
+
+[[response.words]]
+word = "が"
+start = 270.68
+end = 270.86
+
+[[response.words]]
+word = "26"
+start = 270.86
+end = 271.16
+
+[[response.words]]
+word = "5"
+start = 271.16
+end = 271.98
+
+[[response.words]]
+word = "匹、"
+start = 271.98
+end = 272.22
+
+[[response.words]]
+word = "ナ"
+start = 273
+end = 273.62
+
+[[response.words]]
+word = "ス"
+start = 273.62
+end = 273.78
+
+[[response.words]]
+word = "ビ"
+start = 273.78
+end = 273.9
+
+[[response.words]]
+word = "が"
+start = 273.9
+end = 274.12
+
+[[response.words]]
+word = "26"
+start = 274.12
+end = 274.4
+
+[[response.words]]
+word = "6"
+start = 274.4
+end = 275.2
+
+[[response.words]]
+word = "匹、"
+start = 275.2
+end = 275.56
+
+[[response.words]]
+word = "ナ"
+start = 275.98
+end = 276.7
+
+[[response.words]]
+word = "ス"
+start = 276.7
+end = 276.86
+
+[[response.words]]
+word = "ビ"
+start = 276.86
+end = 276.96
+
+[[response.words]]
+word = "が"
+start = 276.96
+end = 277.16
+
+[[response.words]]
+word = "26"
+start = 277.16
+end = 277.46
+
+[[response.words]]
+word = "7"
+start = 277.46
+end = 278.34
+
+[[response.words]]
+word = "匹、"
+start = 278.34
+end = 278.66
+
+[[response.words]]
+word = "ナ"
+start = 279.36
+end = 279.86
+
+[[response.words]]
+word = "ス"
+start = 279.86
+end = 280
+
+[[response.words]]
+word = "ビ"
+start = 280
+end = 280.12
+
+[[response.words]]
+word = "が"
+start = 280.12
+end = 280.32
+
+[[response.words]]
+word = "26"
+start = 280.32
+end = 280.6
+
+[[response.words]]
+word = "8"
+start = 280.6
+end = 281.44
+
+[[response.words]]
+word = "匹。"
+start = 281.44
+end = 281.78
+
+[[response.words]]
+word = "ナ"
+start = 282.48
+end = 283.04
+
+[[response.words]]
+word = "ス"
+start = 283.04
+end = 283.2
+
+[[response.words]]
+word = "ビ"
+start = 283.2
+end = 283.32
+
+[[response.words]]
+word = "が"
+start = 283.32
+end = 283.5
+
+[[response.words]]
+word = "26"
+start = 283.5
+end = 283.78
+
+[[response.words]]
+word = "9"
+start = 283.78
+end = 284.72
+
+[[response.words]]
+word = "匹"
+start = 284.72
+end = 285
+
+[[response.words]]
+word = "ナ"
+start = 285.58
+end = 286.14
+
+[[response.words]]
+word = "ス"
+start = 286.14
+end = 286.3
+
+[[response.words]]
+word = "ビ"
+start = 286.3
+end = 286.44
+
+[[response.words]]
+word = "が"
+start = 286.44
+end = 286.62
+
+[[response.words]]
+word = "2"
+start = 286.62
+end = 286.84
+
+[[response.words]]
+word = "70"
+start = 286.84
+end = 287.52
+
+[[response.words]]
+word = "匹"
+start = 287.52
+end = 287.92
+
+[[response.words]]
+word = "ナ"
+start = 287.92
+end = 288.7
+
+[[response.words]]
+word = "ス"
+start = 288.7
+end = 289.46
+
+[[response.words]]
+word = "ビ"
+start = 289.46
+end = 289.6
+
+[[response.words]]
+word = "が"
+start = 289.6
+end = 289.8
+
+[[response.words]]
+word = "27"
+start = 289.8
+end = 290.14
+
+[[response.words]]
+word = "1"
+start = 290.14
+end = 290.98
+
+[[response.words]]
+word = "匹"
+start = 290.98
+end = 291.34
+
+[[response.words]]
+word = "ナ"
+start = 291.34
+end = 292.34
+
+[[response.words]]
+word = "ス"
+start = 292.34
+end = 292.48
+
+[[response.words]]
+word = "ビ"
+start = 292.48
+end = 292.62
+
+[[response.words]]
+word = "が"
+start = 292.62
+end = 292.8
+
+[[response.words]]
+word = "27"
+start = 292.8
+end = 293.12
+
+[[response.words]]
+word = "2"
+start = 293.12
+end = 293.96
+
+[[response.words]]
+word = "匹"
+start = 293.96
+end = 294.24
+
+[[response.words]]
+word = "ナ"
+start = 294.24
+end = 295.36
+
+[[response.words]]
+word = "ス"
+start = 295.36
+end = 295.48
+
+[[response.words]]
+word = "ビ"
+start = 295.48
+end = 295.62
+
+[[response.words]]
+word = "が"
+start = 295.62
+end = 295.78
+
+[[response.words]]
+word = "27"
+start = 295.78
+end = 296.1
+
+[[response.words]]
+word = "3"
+start = 296.1
+end = 297
+
+[[response.words]]
+word = "匹"
+start = 297
+end = 297.4
+
+[[response.words]]
+word = "ナ"
+start = 297.4
+end = 298.5
+
+[[response.words]]
+word = "ス"
+start = 298.5
+end = 298.64
+
+[[response.words]]
+word = "ビ"
+start = 298.64
+end = 298.78
+
+[[response.words]]
+word = "が"
+start = 298.78
+end = 298.96
+
+[[response.words]]
+word = "27"
+start = 298.96
+end = 299.28
+
+[[response.words]]
+word = "4"
+start = 299.28
+end = 300.12
+
+[[response.words]]
+word = "匹"
+start = 300.12
+end = 300.46
+
+[[response.words]]
+word = "ナ"
+start = 301.14
+end = 301.7
+
+[[response.words]]
+word = "ス"
+start = 301.7
+end = 301.84
+
+[[response.words]]
+word = "ビ"
+start = 301.84
+end = 301.96
+
+[[response.words]]
+word = "が"
+start = 301.96
+end = 302.16
+
+[[response.words]]
+word = "27"
+start = 302.16
+end = 302.44
+
+[[response.words]]
+word = "5"
+start = 302.44
+end = 303.28
+
+[[response.words]]
+word = "匹"
+start = 303.28
+end = 303.56
+
+[[response.words]]
+word = "ナ"
+start = 304.14
+end = 304.7
+
+[[response.words]]
+word = "ス"
+start = 304.7
+end = 304.84
+
+[[response.words]]
+word = "ビ"
+start = 304.84
+end = 304.98
+
+[[response.words]]
+word = "が"
+start = 304.98
+end = 305.14
+
+[[response.words]]
+word = "27"
+start = 305.14
+end = 305.46
+
+[[response.words]]
+word = "6"
+start = 305.46
+end = 306.26
+
+[[response.words]]
+word = "匹"
+start = 306.26
+end = 306.64
+
+[[response.words]]
+word = "ナ"
+start = 307.22
+end = 307.78
+
+[[response.words]]
+word = "ス"
+start = 307.78
+end = 307.9
+
+[[response.words]]
+word = "ビ"
+start = 307.9
+end = 308.02
+
+[[response.words]]
+word = "が"
+start = 308.02
+end = 308.18
+
+[[response.words]]
+word = "27"
+start = 308.18
+end = 308.5
+
+[[response.words]]
+word = "7"
+start = 308.5
+end = 309.38
+
+[[response.words]]
+word = "匹"
+start = 309.38
+end = 309.7
+
+[[response.words]]
+word = "ナ"
+start = 310.42
+end = 310.98
+
+[[response.words]]
+word = "ス"
+start = 310.98
+end = 311.14
+
+[[response.words]]
+word = "ビ"
+start = 311.14
+end = 311.28
+
+[[response.words]]
+word = "が"
+start = 311.28
+end = 311.44
+
+[[response.words]]
+word = "27"
+start = 311.44
+end = 311.7
+
+[[response.words]]
+word = "8"
+start = 311.7
+end = 312.6
+
+[[response.words]]
+word = "匹"
+start = 312.6
+end = 312.94
+
+[[response.words]]
+word = "ナ"
+start = 312.94
+end = 314.06
+
+[[response.words]]
+word = "ス"
+start = 314.06
+end = 314.24
+
+[[response.words]]
+word = "ビ"
+start = 314.24
+end = 314.38
+
+[[response.words]]
+word = "が"
+start = 314.38
+end = 314.56
+
+[[response.words]]
+word = "27"
+start = 314.56
+end = 314.86
+
+[[response.words]]
+word = "9"
+start = 314.86
+end = 315.76
+
+[[response.words]]
+word = "匹"
+start = 315.76
+end = 316.08
+
+[[response.words]]
+word = "ナ"
+start = 316.08
+end = 317.16
+
+[[response.words]]
+word = "ス"
+start = 317.16
+end = 317.28
+
+[[response.words]]
+word = "ビ"
+start = 317.28
+end = 317.44
+
+[[response.words]]
+word = "が"
+start = 317.44
+end = 317.64
+
+[[response.words]]
+word = "2"
+start = 317.64
+end = 317.82
+
+[[response.words]]
+word = "80"
+start = 317.82
+end = 318.46
+
+[[response.words]]
+word = "匹"
+start = 318.46
+end = 318.88
+
+[[response.words]]
+word = "ナ"
+start = 319.64
+end = 320.2
+
+[[response.words]]
+word = "ス"
+start = 320.2
+end = 320.34
+
+[[response.words]]
+word = "ビ"
+start = 320.34
+end = 320.48
+
+[[response.words]]
+word = "が"
+start = 320.48
+end = 320.68
+
+[[response.words]]
+word = "28"
+start = 320.68
+end = 320.98
+
+[[response.words]]
+word = "1"
+start = 320.98
+end = 321.82
+
+[[response.words]]
+word = "匹"
+start = 321.82
+end = 322.16
+
+[[response.words]]
+word = "ナ"
+start = 322.16
+end = 323.28
+
+[[response.words]]
+word = "ス"
+start = 323.28
+end = 323.42
+
+[[response.words]]
+word = "ビ"
+start = 323.42
+end = 323.56
+
+[[response.words]]
+word = "が"
+start = 323.56
+end = 323.76
+
+[[response.words]]
+word = "28"
+start = 323.76
+end = 324.08
+
+[[response.words]]
+word = "2"
+start = 324.08
+end = 324.92
+
+[[response.words]]
+word = "匹"
+start = 324.92
+end = 325.18
+
+[[response.words]]
+word = "ナ"
+start = 325.82
+end = 326.38
+
+[[response.words]]
+word = "ス"
+start = 326.38
+end = 326.52
+
+[[response.words]]
+word = "ビ"
+start = 326.52
+end = 326.66
+
+[[response.words]]
+word = "が"
+start = 326.66
+end = 326.82
+
+[[response.words]]
+word = "28"
+start = 326.82
+end = 327.16
+
+[[response.words]]
+word = "3"
+start = 327.16
+end = 328
+
+[[response.words]]
+word = "匹"
+start = 328
+end = 328.4
+
+[[response.words]]
+word = "ナ"
+start = 329.02
+end = 329.58
+
+[[response.words]]
+word = "ス"
+start = 329.58
+end = 329.72
+
+[[response.words]]
+word = "ビ"
+start = 329.72
+end = 329.86
+
+[[response.words]]
+word = "が"
+start = 329.86
+end = 330.08
+
+[[response.words]]
+word = "28"
+start = 330.08
+end = 330.38
+
+[[response.words]]
+word = "4"
+start = 330.38
+end = 331.24
+
+[[response.words]]
+word = "匹"
+start = 331.24
+end = 331.58
+
+[[response.words]]
+word = "ナ"
+start = 331.58
+end = 332.66
+
+[[response.words]]
+word = "ス"
+start = 332.66
+end = 332.78
+
+[[response.words]]
+word = "ビ"
+start = 332.78
+end = 332.9
+
+[[response.words]]
+word = "が"
+start = 332.9
+end = 333.1
+
+[[response.words]]
+word = "28"
+start = 333.1
+end = 333.38
+
+[[response.words]]
+word = "5"
+start = 333.38
+end = 334.24
+
+[[response.words]]
+word = "匹"
+start = 334.24
+end = 334.5
+
+[[response.words]]
+word = "ナ"
+start = 335.16
+end = 335.72
+
+[[response.words]]
+word = "ス"
+start = 335.72
+end = 335.84
+
+[[response.words]]
+word = "ビ"
+start = 335.84
+end = 335.98
+
+[[response.words]]
+word = "が"
+start = 335.98
+end = 336.18
+
+[[response.words]]
+word = "28"
+start = 336.18
+end = 336.46
+
+[[response.words]]
+word = "6"
+start = 336.46
+end = 337.32
+
+[[response.words]]
+word = "匹"
+start = 337.32
+end = 337.7
+
+[[response.words]]
+word = "ナ"
+start = 337.7
+end = 338.82
+
+[[response.words]]
+word = "ス"
+start = 338.82
+end = 338.96
+
+[[response.words]]
+word = "ビ"
+start = 338.96
+end = 339.1
+
+[[response.words]]
+word = "が"
+start = 339.1
+end = 339.26
+
+[[response.words]]
+word = "28"
+start = 339.26
+end = 339.58
+
+[[response.words]]
+word = "7"
+start = 339.58
+end = 340.52
+
+[[response.words]]
+word = "匹"
+start = 340.52
+end = 340.84
+
+[[response.words]]
+word = "ナ"
+start = 340.84
+end = 341.9
+
+[[response.words]]
+word = "ス"
+start = 341.9
+end = 342.06
+
+[[response.words]]
+word = "ビ"
+start = 342.06
+end = 342.2
+
+[[response.words]]
+word = "が"
+start = 342.2
+end = 342.36
+
+[[response.words]]
+word = "28"
+start = 342.36
+end = 342.7
+
+[[response.words]]
+word = "8"
+start = 342.7
+end = 343.58
+
+[[response.words]]
+word = "匹"
+start = 343.58
+end = 343.94
+
+[[response.words]]
+word = "ナ"
+start = 343.94
+end = 345.14
+
+[[response.words]]
+word = "ス"
+start = 345.14
+end = 345.28
+
+[[response.words]]
+word = "ビ"
+start = 345.28
+end = 345.44
+
+[[response.words]]
+word = "が"
+start = 345.44
+end = 345.64
+
+[[response.words]]
+word = "28"
+start = 345.64
+end = 345.94
+
+[[response.words]]
+word = "9"
+start = 345.94
+end = 346.84
+
+[[response.words]]
+word = "匹"
+start = 346.84
+end = 347.16
+
+[[response.words]]
+word = "ナ"
+start = 347.16
+end = 348.36
+
+[[response.words]]
+word = "ス"
+start = 348.36
+end = 348.52
+
+[[response.words]]
+word = "ビ"
+start = 348.52
+end = 348.66
+
+[[response.words]]
+word = "が"
+start = 348.66
+end = 348.86
+
+[[response.words]]
+word = "2"
+start = 348.86
+end = 349.02
+
+[[response.words]]
+word = "90"
+start = 349.02
+end = 349.68
+
+[[response.words]]
+word = "匹"
+start = 349.68
+end = 350.08
+
+[[response.words]]
+word = "ナ"
+start = 350.78
+end = 351.38
+
+[[response.words]]
+word = "ス"
+start = 351.38
+end = 351.52
+
+[[response.words]]
+word = "ビ"
+start = 351.52
+end = 351.66
+
+[[response.words]]
+word = "が"
+start = 351.66
+end = 351.84
+
+[[response.words]]
+word = "29"
+start = 351.84
+end = 352.16
+
+[[response.words]]
+word = "1"
+start = 352.16
+end = 353.1
+
+[[response.words]]
+word = "匹"
+start = 353.1
+end = 353.46
+
+[[response.words]]
+word = "ナ"
+start = 353.46
+end = 354.5
+
+[[response.words]]
+word = "ス"
+start = 354.5
+end = 354.64
+
+[[response.words]]
+word = "ビ"
+start = 354.64
+end = 354.78
+
+[[response.words]]
+word = "が"
+start = 354.78
+end = 354.96
+
+[[response.words]]
+word = "29"
+start = 354.96
+end = 355.56
+
+[[response.words]]
+word = "2"
+start = 355.56
+end = 356.16
+
+[[response.words]]
+word = "匹"
+start = 356.16
+end = 356.46
+
+[[response.words]]
+word = "ナ"
+start = 356.46
+end = 357.62
+
+[[response.words]]
+word = "ス"
+start = 357.62
+end = 357.76
+
+[[response.words]]
+word = "ビ"
+start = 357.76
+end = 357.88
+
+[[response.words]]
+word = "が"
+start = 357.88
+end = 358.08
+
+[[response.words]]
+word = "29"
+start = 358.08
+end = 358.42
+
+[[response.words]]
+word = "3"
+start = 358.42
+end = 359.34
+
+[[response.words]]
+word = "匹"
+start = 359.34
+end = 359.74
+
+[[response.words]]
+word = "ナ"
+start = 359.74
+end = 360.9
+
+[[response.words]]
+word = "ス"
+start = 360.9
+end = 361.02
+
+[[response.words]]
+word = "ビ"
+start = 361.02
+end = 361.16
+
+[[response.words]]
+word = "が"
+start = 361.16
+end = 361.34
+
+[[response.words]]
+word = "29"
+start = 361.34
+end = 361.66
+
+[[response.words]]
+word = "4"
+start = 361.66
+end = 362.58
+
+[[response.words]]
+word = "匹"
+start = 362.58
+end = 362.92
+
+[[response.words]]
+word = "ナ"
+start = 363.58
+end = 364.18
+
+[[response.words]]
+word = "ス"
+start = 364.18
+end = 364.3
+
+[[response.words]]
+word = "ビ"
+start = 364.3
+end = 364.44
+
+[[response.words]]
+word = "が"
+start = 364.44
+end = 364.64
+
+[[response.words]]
+word = "29"
+start = 364.64
+end = 364.92
+
+[[response.words]]
+word = "5"
+start = 364.92
+end = 365.78
+
+[[response.words]]
+word = "匹"
+start = 365.78
+end = 366.08
+
+[[response.words]]
+word = "ナ"
+start = 366.08
+end = 367.14
+
+[[response.words]]
+word = "ス"
+start = 367.14
+end = 367.28
+
+[[response.words]]
+word = "ビ"
+start = 367.28
+end = 367.44
+
+[[response.words]]
+word = "が"
+start = 367.44
+end = 367.56
+
+[[response.words]]
+word = "29"
+start = 367.56
+end = 367.86
+
+[[response.words]]
+word = "6"
+start = 367.86
+end = 368.78
+
+[[response.words]]
+word = "匹。"
+start = 368.78
+end = 369.12
+
+[[response.words]]
+word = "ナ"
+start = 369.54
+end = 370.14
+
+[[response.words]]
+word = "ス"
+start = 370.14
+end = 370.28
+
+[[response.words]]
+word = "ビ"
+start = 370.28
+end = 370.4
+
+[[response.words]]
+word = "が"
+start = 370.4
+end = 370.58
+
+[[response.words]]
+word = "29"
+start = 370.58
+end = 370.88
+
+[[response.words]]
+word = "7"
+start = 370.88
+end = 371.86
+
+[[response.words]]
+word = "匹。"
+start = 371.86
+end = 372.16
+
+[[response.words]]
+word = "ナ"
+start = 372.72
+end = 373.32
+
+[[response.words]]
+word = "ス"
+start = 373.32
+end = 373.48
+
+[[response.words]]
+word = "ビ"
+start = 373.48
+end = 373.6
+
+[[response.words]]
+word = "が"
+start = 373.6
+end = 373.78
+
+[[response.words]]
+word = "29"
+start = 373.78
+end = 374.1
+
+[[response.words]]
+word = "8"
+start = 374.1
+end = 374.98
+
+[[response.words]]
+word = "匹。"
+start = 374.98
+end = 375.28
+
+[[response.words]]
+word = "ナ"
+start = 375.94
+end = 376.54
+
+[[response.words]]
+word = "ス"
+start = 376.54
+end = 376.7
+
+[[response.words]]
+word = "ビ"
+start = 376.7
+end = 376.82
+
+[[response.words]]
+word = "が"
+start = 376.82
+end = 377.04
+
+[[response.words]]
+word = "2"
+start = 377.04
+end = 377.16
+
+[[response.words]]
+word = "99"
+start = 377.16
+end = 377.96
+
+[[response.words]]
+word = "匹。"
+start = 377.96
+end = 378.62
+
+[[response.words]]
+word = "ナ"
+start = 379.2
+end = 379.8
+
+[[response.words]]
+word = "ス"
+start = 379.8
+end = 379.94
+
+[[response.words]]
+word = "ビ"
+start = 379.94
+end = 380.08
+
+[[response.words]]
+word = "が"
+start = 380.08
+end = 380.26
+
+[[response.words]]
+word = "300"
+start = 380.26
+end = 380.64
+
+[[response.words]]
+word = "匹。"
+start = 380.64
+end = 381.08
+
+[[response.words]]
+word = "な"
+start = 382.08
+end = 382.6
+
+[[response.words]]
+word = "す"
+start = 382.6
+end = 382.86
+
+[[response.words]]
+word = "び"
+start = 382.86
+end = 383.04
+
+[[response.words]]
+word = "な"
+start = 411.18
+end = 411.54
+
+[[response.words]]
+word = "す"
+start = 411.54
+end = 411.72
+
+[[response.words]]
+word = "び"
+start = 411.72
+end = 411.88
+
+[[response.words]]
+word = "な"
+start = 441.2
+end = 441.52
+
+[[response.words]]
+word = "す"
+start = 441.52
+end = 441.68
+
+[[response.words]]
+word = "び"
+start = 441.68
+end = 441.84
+
+[[response.words]]
+word = "な"
+start = 499.66
+end = 501.06
+
+[[response.words]]
+word = "す"
+start = 501.06
+end = 501.06
+
+[[response.words]]
+word = "び"
+start = 501.06
+end = 501.06
+
+[[response.words]]
+word = "な"
+start = 530.18
+end = 530.54
+
+[[response.words]]
+word = "す"
+start = 530.54
+end = 530.7
+
+[[response.words]]
+word = "び"
+start = 530.7
+end = 530.88
+
+[[response.words]]
+word = "ナ"
+start = 531.08
+end = 531.74
+
+[[response.words]]
+word = "ス"
+start = 531.74
+end = 531.84
+
+[[response.words]]
+word = "ビ"
+start = 531.84
+end = 532.06
+
+[[response.words]]
+word = "な"
+start = 561.08
+end = 561.4
+
+[[response.words]]
+word = "す"
+start = 561.4
+end = 561.56
+
+[[response.words]]
+word = "び"
+start = 561.56
+end = 561.74
+
+[[response.words]]
+word = "な"
+start = 561.74
+end = 562.52
+
+[[response.words]]
+word = "す"
+start = 562.52
+end = 562.66
+
+[[response.words]]
+word = "び"
+start = 562.66
+end = 562.94
+
+[[response.words]]
+word = "な"
+start = 562.94
+end = 564.8
+
+[[response.words]]
+word = "す"
+start = 564.8
+end = 564.96
+
+[[response.words]]
+word = "び"
+start = 564.96
+end = 565.22
+
+[[response.words]]
+word = "な"
+start = 565.22
+end = 565.9
+
+[[response.words]]
+word = "す"
+start = 565.9
+end = 566.1
+
+[[response.words]]
+word = "び"
+start = 566.1
+end = 566.38
+
+[[response.words]]
+word = "な"
+start = 566.38
+end = 567.12
+
+[[response.words]]
+word = "す"
+start = 567.12
+end = 567.3
+
+[[response.words]]
+word = "び"
+start = 567.3
+end = 567.56
+
+[[response.words]]
+word = "な"
+start = 567.56
+end = 568.24
+
+[[response.words]]
+word = "す"
+start = 568.24
+end = 568.42
+
+[[response.words]]
+word = "び"
+start = 568.42
+end = 568.68
+
+[[response.words]]
+word = "な"
+start = 568.68
+end = 569.46
+
+[[response.words]]
+word = "す"
+start = 569.46
+end = 569.62
+
+[[response.words]]
+word = "び"
+start = 569.62
+end = 569.92
+
+[[response.words]]
+word = "な"
+start = 569.92
+end = 570.64
+
+[[response.words]]
+word = "す"
+start = 570.64
+end = 570.8
+
+[[response.words]]
+word = "び"
+start = 570.8
+end = 571.08
+
+[[response.words]]
+word = "な"
+start = 571.08
+end = 571.84
+
+[[response.words]]
+word = "す"
+start = 571.84
+end = 572.04
+
+[[response.words]]
+word = "び"
+start = 572.04
+end = 572.32
+
+[[response.words]]
+word = "な"
+start = 572.32
+end = 573.04
+
+[[response.words]]
+word = "す"
+start = 573.04
+end = 573.2
+
+[[response.words]]
+word = "び"
+start = 573.2
+end = 573.48
+
+[[response.words]]
+word = "な"
+start = 573.48
+end = 574.28
+
+[[response.words]]
+word = "す"
+start = 574.28
+end = 574.42
+
+[[response.words]]
+word = "び"
+start = 574.42
+end = 574.66
+
+[[response.words]]
+word = "な"
+start = 574.66
+end = 575.48
+
+[[response.words]]
+word = "す"
+start = 575.48
+end = 575.62
+
+[[response.words]]
+word = "び"
+start = 575.62
+end = 575.84
+
+[[response.words]]
+word = "な"
+start = 575.84
+end = 576.62
+
+[[response.words]]
+word = "す"
+start = 576.62
+end = 576.76
+
+[[response.words]]
+word = "び"
+start = 576.76
+end = 577.02
+
+[[response.words]]
+word = "な"
+start = 577.02
+end = 577.76
+
+[[response.words]]
+word = "す"
+start = 577.76
+end = 577.94
+
+[[response.words]]
+word = "び"
+start = 577.94
+end = 578.2
+
+[[response.words]]
+word = "な"
+start = 578.2
+end = 579
+
+[[response.words]]
+word = "す"
+start = 579
+end = 579.14
+
+[[response.words]]
+word = "び"
+start = 579.14
+end = 579.38
+
+[[response.words]]
+word = "な"
+start = 579.38
+end = 580.16
+
+[[response.words]]
+word = "す"
+start = 580.16
+end = 580.32
+
+[[response.words]]
+word = "び"
+start = 580.32
+end = 580.5
+
+[[response.words]]
+word = "な"
+start = 580.5
+end = 582.46
+
+[[response.words]]
+word = "す"
+start = 582.46
+end = 582.64
+
+[[response.words]]
+word = "び"
+start = 582.64
+end = 582.64
+
+[[response.words]]
+word = "な"
+start = 582.64
+end = 584.88
+
+[[response.words]]
+word = "す"
+start = 584.88
+end = 585.04
+
+[[response.words]]
+word = "び"
+start = 585.04
+end = 585.1
+
+[[response.words]]
+word = "な"
+start = 585.1
+end = 586.14
+
+[[response.words]]
+word = "す"
+start = 586.14
+end = 586.26
+
+[[response.words]]
+word = "び"
+start = 586.26
+end = 586.46
+
+[[response.words]]
+word = "な"
+start = 586.46
+end = 587.32
+
+[[response.words]]
+word = "す"
+start = 587.32
+end = 587.46
+
+[[response.words]]
+word = "び"
+start = 587.46
+end = 587.62
+
+[[response.words]]
+word = "な"
+start = 587.62
+end = 587.62
+
+[[response.words]]
+word = "す"
+start = 587.62
+end = 587.62
+
+[[response.words]]
+word = "び"
+start = 587.62
+end = 587.66
+
+[[response.words]]
+word = "な"
+start = 587.66
+end = 588.48
+
+[[response.words]]
+word = "す"
+start = 588.48
+end = 588.64
+
+[[response.words]]
+word = "び"
+start = 588.64
+end = 588.7
+
+[[response.words]]
+word = "な"
+start = 588.7
+end = 588.7
+
+[[response.words]]
+word = "す"
+start = 588.7
+end = 588.7
+
+[[response.words]]
+word = "び"
+start = 588.7
+end = 588.82
+
+[[response.words]]
+word = "な"
+start = 588.82
+end = 588.82
+
+[[response.words]]
+word = "す"
+start = 588.82
+end = 588.82
+
+[[response.words]]
+word = "び"
+start = 588.82
+end = 588.82
+
+[[response.words]]
+word = "な"
+start = 588.82
+end = 588.96
+
+[[response.words]]
+word = "す"
+start = 588.96
+end = 588.96
+
+[[response.words]]
+word = "び"
+start = 588.96
+end = 588.96
+
+[[response.words]]
+word = "な"
+start = 588.96
+end = 589.64
+
+[[response.words]]
+word = "す"
+start = 589.64
+end = 589.64
+
+[[response.words]]
+word = "び"
+start = 589.64
+end = 589.64
+
+[[response.words]]
+word = "な"
+start = 589.64
+end = 589.64
+
+[[response.words]]
+word = "す"
+start = 589.64
+end = 589.78
+
+[[response.words]]
+word = "び"
+start = 589.78
+end = 589.84
+
+[[response.words]]
+word = "な"
+start = 589.84
+end = 589.84
+
+[[response.words]]
+word = "す"
+start = 589.84
+end = 589.84
+
+[[response.words]]
+word = "び"
+start = 589.84
+end = 590
+
+[[response.words]]
+word = "な"
+start = 590
+end = 590
+
+[[response.words]]
+word = "す"
+start = 590
+end = 590
+
+[[response.words]]
+word = "び"
+start = 590
+end = 590
+
+[[response.words]]
+word = "な"
+start = 590
+end = 590
+
+[[response.words]]
+word = "す"
+start = 590
+end = 590
+
+[[response.words]]
+word = "び"
+start = 590
+end = 590
+
+[[response.words]]
+word = "な"
+start = 590
+end = 590
+
+[[response.words]]
+word = "す"
+start = 590
+end = 590
+
+[[response.words]]
+word = "び"
+start = 590
+end = 590
+
+[[response.words]]
+word = "な"
+start = 590
+end = 590.04
+
+[[response.words]]
+word = "す"
+start = 590.04
+end = 590.04
+
+[[response.words]]
+word = "び"
+start = 590.04
+end = 590.04
+
+[[response.words]]
+word = "な"
+start = 590.04
+end = 590.66
+
+[[response.words]]
+word = "す"
+start = 590.66
+end = 590.66
+
+[[response.words]]
+word = "び"
+start = 590.66
+end = 590.66
+
+[[response.words]]
+word = "な"
+start = 590.66
+end = 590.84
+
+[[response.words]]
+word = "す"
+start = 590.84
+end = 590.84
+
+[[response.words]]
+word = "び"
+start = 590.84
+end = 590.84
+
+[[response.words]]
+word = "な"
+start = 590.84
+end = 590.84
+
+[[response.words]]
+word = "す"
+start = 590.84
+end = 591.02
+
+[[response.words]]
+word = "び"
+start = 591.02
+end = 591.02
+
+[[response.words]]
+word = "な"
+start = 591.02
+end = 591.06
+
+[[response.words]]
+word = "す"
+start = 591.06
+end = 591.06
+
+[[response.words]]
+word = "び"
+start = 591.06
+end = 591.06
+
+[[response.words]]
+word = "な"
+start = 591.06
+end = 591.06
+
+[[response.words]]
+word = "す"
+start = 591.06
+end = 591.06
+
+[[response.words]]
+word = "び"
+start = 591.06
+end = 591.06
+
+[[response.words]]
+word = "な"
+start = 591.06
+end = 591.06
+
+[[response.words]]
+word = "す"
+start = 591.06
+end = 591.06
+
+[[response.words]]
+word = "び"
+start = 591.06
+end = 591.06
+
+[[response.words]]
+word = "な"
+start = 591.06
+end = 591.06
+
+[[response.words]]
+word = "す"
+start = 591.06
+end = 591.06
+
+[[response.words]]
+word = "び"
+start = 591.06
+end = 591.06
+
+[[response.words]]
+word = "な"
+start = 591.06
+end = 591.06
+
+[[response.words]]
+word = "す"
+start = 591.06
+end = 591.06
+
+[[response.words]]
+word = "び"
+start = 591.06
+end = 591.06
+
+[[response.words]]
+word = "な"
+start = 591.06
+end = 591.06
+
+[[response.words]]
+word = "す"
+start = 591.06
+end = 591.06
+
+[[response.words]]
+word = "び"
+start = 591.06
+end = 591.06
+
+[[response.words]]
+word = "な"
+start = 591.06
+end = 591.06
+
+[[response.words]]
+word = "す"
+start = 591.06
+end = 591.06
+
+[[response.words]]
+word = "び"
+start = 591.06
+end = 591.06
+
+[[response.words]]
+word = "な"
+start = 591.06
+end = 591.06
+
+[[response.words]]
+word = "す"
+start = 591.06
+end = 591.06
+
+[[response.words]]
+word = "び"
+start = 591.06
+end = 591.06
+
+[[response.words]]
+word = "な"
+start = 591.06
+end = 591.06
+
+[[response.words]]
+word = "す"
+start = 591.06
+end = 591.06
+
+[[response.words]]
+word = "び"
+start = 591.06
+end = 591.06
+
+[[response.words]]
+word = "な"
+start = 591.06
+end = 591.06
+
+[[response.words]]
+word = "す"
+start = 591.06
+end = 591.06
+
+[[response.words]]
+word = "び"
+start = 591.06
+end = 591.06
+
+[[response.words]]
+word = "な"
+start = 591.06
+end = 591.06
+
+[[response.words]]
+word = "す"
+start = 591.06
+end = 591.06
+
+[[response.words]]
+word = "び"
+start = 591.06
+end = 591.06
+
+[[response.words]]
+word = "な"
+start = 591.06
+end = 591.06
+
+[[response.words]]
+word = "す"
+start = 591.06
+end = 591.06
+
+[[response.words]]
+word = "び"
+start = 591.06
+end = 591.06
+
+[[response.words]]
+word = "な"
+start = 591.06
+end = 591.06
+
+[[response.words]]
+word = "す"
+start = 591.06
+end = 591.06
+
+[[response.words]]
+word = "び"
+start = 591.06
+end = 591.06
+
+[[response.words]]
+word = "な"
+start = 591.06
+end = 591.06
+
+[[response.words]]
+word = "す"
+start = 591.06
+end = 591.06
+
+[[response.words]]
+word = "び"
+start = 591.06
+end = 591.06
+
+[[response.words]]
+word = "な"
+start = 591.06
+end = 591.06
+
+[[response.words]]
+word = "す"
+start = 591.06
+end = 591.06
+
+[[response.words]]
+word = "び"
+start = 591.06
+end = 591.06
+
+[[response.words]]
+word = "な"
+start = 591.06
+end = 591.06
+
+[[response.words]]
+word = "す"
+start = 591.06
+end = 591.06
+
+[[response.words]]
+word = "び"
+start = 591.06
+end = 591.06
+
+[[response.words]]
+word = "な"
+start = 591.06
+end = 591.06
+
+[[response.words]]
+word = "す"
+start = 591.06
+end = 591.06
+
+[[response.words]]
+word = "び"
+start = 591.06
+end = 591.06
+
+[[response.words]]
+word = "な"
+start = 591.06
+end = 591.06
+
+[[response.words]]
+word = "す"
+start = 591.06
+end = 591.06
+
+[[response.words]]
+word = "び"
+start = 591.06
+end = 591.06
+
+[[response.words]]
+word = "な"
+start = 591.06
+end = 591.06
+
+[[response.words]]
+word = "す"
+start = 591.06
+end = 591.06
+
+[[response.words]]
+word = "び"
+start = 591.06
+end = 591.06
+
+[[response.words]]
+word = "な"
+start = 591.06
+end = 591.06
+
+[[response.words]]
+word = "す"
+start = 591.06
+end = 591.06
+
+[[response.words]]
+word = "び"
+start = 591.06
+end = 591.06
+
+[[response.words]]
+word = "な"
+start = 591.06
+end = 591.06
+
+[[response.words]]
+word = "す"
+start = 591.06
+end = 591.06
+
+[[response.words]]
+word = "び"
+start = 591.06
+end = 591.06
+
+[[response.words]]
+word = "な"
+start = 591.06
+end = 591.06
+
+[[response.words]]
+word = "す"
+start = 591.06
+end = 591.06
+
+[[response.words]]
+word = "び"
+start = 591.06
+end = 591.06
+
+[[response.words]]
+word = "な"
+start = 591.06
+end = 591.06
+
+[[response.words]]
+word = "す"
+start = 591.06
+end = 591.06
+
+[[response.words]]
+word = "び"
+start = 591.06
+end = 591.06
+
+[[response.words]]
+word = "な"
+start = 591.06
+end = 591.06
+
+[[response.words]]
+word = "す"
+start = 591.06
+end = 591.06
+
+[[response.words]]
+word = "び"
+start = 591.06
+end = 591.06
+
+[[response.words]]
+word = "な"
+start = 591.06
+end = 591.06
+
+[[response.words]]
+word = "す"
+start = 591.06
+end = 591.06
+
+[[response.words]]
+word = "び"
+start = 591.06
+end = 591.06
+
+[[response.words]]
+word = "な"
+start = 591.06
+end = 591.06
+
+[[response.words]]
+word = "す"
+start = 591.06
+end = 591.06
+
+[[response.words]]
+word = "び"
+start = 591.06
+end = 591.06
+
+[[response.words]]
+word = "な"
+start = 591.06
+end = 591.06
+
+[[response.words]]
+word = "す"
+start = 591.06
+end = 591.06
+
+[[response.words]]
+word = "び"
+start = 591.06
+end = 591.06
+
+[[response.words]]
+word = "な"
+start = 591.06
+end = 591.06
+
+[[response.words]]
+word = "す"
+start = 591.06
+end = 591.06
+
+[[response.words]]
+word = "び"
+start = 591.06
+end = 591.06
+
+[[response.words]]
+word = "な"
+start = 591.06
+end = 591.06
+
+[[response.words]]
+word = "す"
+start = 591.06
+end = 591.06
+
+[[response.words]]
+word = "び"
+start = 591.06
+end = 591.06
+
+[[response.words]]
+word = "な"
+start = 591.06
+end = 591.06
+
+[[response.words]]
+word = "す"
+start = 591.06
+end = 591.06
+
+[[response.words]]
+word = "び"
+start = 591.06
+end = 591.06
+
+[[response.words]]
+word = "な"
+start = 591.06
+end = 591.06
+
+[[response.words]]
+word = "す"
+start = 591.06
+end = 591.06
+
+[[response.words]]
+word = "び"
+start = 591.06
+end = 591.06
+
+[[response.words]]
+word = "な"
+start = 591.06
+end = 591.06
+
+[[response.words]]
+word = "す"
+start = 591.06
+end = 591.06
+
+[[response.words]]
+word = "び"
+start = 591.06
+end = 591.06
+
+[[response.words]]
+word = "な"
+start = 591.06
+end = 591.06
+
+[[response.words]]
+word = "す"
+start = 591.06
+end = 591.06
+
+[[response.words]]
+word = "び"
+start = 591.06
+end = 591.06
+
+[[response.words]]
+word = "な"
+start = 591.06
+end = 591.06
+
+[[response.words]]
+word = "す"
+start = 591.06
+end = 591.06
+
+[[response.words]]
+word = "び"
+start = 591.06
+end = 591.06
+
+[[response.words]]
+word = "な"
+start = 591.06
+end = 591.06
+
+[[response.words]]
+word = "す"
+start = 591.06
+end = 591.06
+
+[[response.words]]
+word = "び"
+start = 591.06
+end = 591.06
+
+[[response.words]]
+word = "な"
+start = 591.06
+end = 591.06
+
+[[response.words]]
+word = "す"
+start = 591.06
+end = 591.06
+
+[[response.words]]
+word = "び"
+start = 591.06
+end = 591.06
+
+[[response.words]]
+word = "な"
+start = 591.06
+end = 591.06
+
+[[response.words]]
+word = "す"
+start = 591.06
+end = 591.06
+
+[[response.words]]
+word = "び"
+start = 591.06
+end = 591.06
+
+[[response.words]]
+word = "な"
+start = 591.06
+end = 591.06
+
+[[response.words]]
+word = "す"
+start = 591.06
+end = 591.06
+
+[[response.words]]
+word = "び"
+start = 591.06
+end = 591.06
+
+[[response.words]]
+word = "な"
+start = 591.06
+end = 591.06
+
+[[response.words]]
+word = "す"
+start = 591.06
+end = 591.06
+
+[[response.words]]
+word = "び"
+start = 591.06
+end = 591.06
+
+[[response.words]]
+word = "な"
+start = 591.06
+end = 591.06
+
+[[response.words]]
+word = "。"
+start = 594.5
+end = 595.9
+
+[[response.words]]
+word = "な"
+start = 621.06
+end = 621.38
+
+[[response.words]]
+word = "す"
+start = 621.38
+end = 621.56
+
+[[response.words]]
+word = "び"
+start = 621.56
+end = 621.76
+
+[[response.words]]
+word = "な"
+start = 621.76
+end = 622.48
+
+[[response.words]]
+word = "す"
+start = 622.48
+end = 622.66
+
+[[response.words]]
+word = "び"
+start = 622.66
+end = 622.94
+
+[[response.words]]
+word = "な"
+start = 622.94
+end = 623.64
+
+[[response.words]]
+word = "す"
+start = 623.64
+end = 623.8
+
+[[response.words]]
+word = "び"
+start = 623.8
+end = 623.98

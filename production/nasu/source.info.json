@@ -1,0 +1,62 @@
+{
+  "id": "iviuXYNb-Po",
+  "title": "初夢で絶対に茄子を見るための茄子情報朗読【睡眠導入】",
+  "channel": "してはる ",
+  "channel_id": "UCm9fknC7ObBFKCtEXN-6Hgg",
+  "channel_url": "https://www.youtube.com/channel/UCm9fknC7ObBFKCtEXN-6Hgg",
+  "webpage_url": "https://www.youtube.com/watch?v=iviuXYNb-Po",
+  "upload_date": "20261230",
+  "duration": 4430,
+  "description": "みなさま、初夢、まだ間に合いますよ。\n初夢に限らず、夢に茄子が必要な際などにぜひご活用ください。\n\n1点とは言わず6点ほど、堂々と読み間違いをしてございます。\n今年は大変お世話になりました。\n-----------------------------------\nグッズ販売してはる屋さん\nhttps://shiteharu.booth.pm\n\nLINEスタンプ屋さん\nhttps://store.line.me/stickershop/pro...\n\nツイッター屋さん\nhttps://x.com/popico_pi\n----------------------------------\n#vtuber #睡眠用BGM #朗読 #ナス",
+  "thumbnail": "https://i.ytimg.com/vi/iviuXYNb-Po/maxresdefault.jpg",
+  "published_at": "2026-12-30T20:08:49+08:00",
+  "download": {
+    "format_id": "399+251",
+    "media": "../../downloads/iviuXYNb-Po.mkv",
+    "media_bytes": 730611918,
+    "media_sha256": "a78319ce994ecc7fede9dbb294da6a80bebbac2bf75054e029ad22e8f643a7da",
+    "streams": [
+      {
+        "media": "../../downloads/media/399.mp4",
+        "media_bytes": 659289936,
+        "media_sha256": "d067153309fe4feaeb2eb888217a7599d8958d210f6b9249fd1dc731632c2640"
+      },
+      {
+        "media": "../../downloads/media/251.webm",
+        "media_bytes": 71832114,
+        "media_sha256": "59097bd588c3ebf38762aa6fdccafdd6ed533aad73df4d5839997230250b1069"
+      }
+    ],
+    "probe": {
+      "streams": [
+        {
+          "index": 0,
+          "codec_name": "av1",
+          "codec_type": "video",
+          "width": 1920,
+          "height": 1080,
+          "pix_fmt": "yuv420p",
+          "r_frame_rate": "30000/1001",
+          "avg_frame_rate": "30000/1001",
+          "time_base": "1/1000",
+          "start_time": "0.000000"
+        },
+        {
+          "index": 1,
+          "codec_name": "opus",
+          "codec_type": "audio",
+          "sample_rate": "48000",
+          "channels": 2,
+          "r_frame_rate": "0/0",
+          "avg_frame_rate": "0/0",
+          "time_base": "1/1000",
+          "start_time": "0.000000"
+        }
+      ],
+      "format": {
+        "duration": "4430.061000",
+        "size": "730611918"
+      }
+    }
+  }
+}

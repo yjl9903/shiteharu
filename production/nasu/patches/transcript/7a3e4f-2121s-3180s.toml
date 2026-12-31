@@ -1,0 +1,1382 @@
+created_by = "7a3e4f"
+start = 2121
+end = 3180
+
+[[operations]]
+op = "edit"
+segment_id = "4-s76"
+end = 2127.31
+ja = "品種は数が多く産地によっても様々で"
+
+[[operations]]
+op = "edit"
+segment_id = "4-s77"
+start = 2127.55
+ja = "日本ではおおむね70種類ほどある"
+
+[[operations]]
+op = "edit"
+segment_id = "4-s79"
+end = 2137.63
+ja = "賀茂ナスなどの一部例外もあるが"
+
+[[operations]]
+op = "edit"
+segment_id = "4-s80"
+start = 2143.19
+ja = "北方ほど早生の小実品種となる"
+
+[[operations]]
+op = "insert"
+segment_id = "4-s79.2"
+start = 2137.85
+end = 2139.15
+speaker = "speaker_0"
+ja = "日本においては"
+
+[[operations]]
+op = "insert"
+segment_id = "4-s79.3"
+start = 2139.43
+end = 2142.98
+speaker = "speaker_0"
+ja = "南方ほど晩生の長実または大長実で"
+
+[[operations]]
+op = "split"
+source_id = "4-s81"
+gap = 0.16
+replacements = [
+  {segment_id="4-s81",start=2146.447042,end=2148.43,speaker="speaker_0",ja="本州の中間地では"},
+  {segment_id="4-s81.2",start=2148.43,end=2151.827042,speaker="speaker_0",ja="中間的な中長品種が栽培されてきた"}
+]
+
+[[operations]]
+op = "edit"
+segment_id = "4-s82"
+end = 2156.56
+ja = "これは寒い地域では栽培期間が短く"
+
+[[operations]]
+op = "edit"
+segment_id = "4-s83"
+start = 2156.86
+ja = "大きな実を収穫することが難しい上に"
+
+[[operations]]
+op = "edit"
+segment_id = "4-s84"
+end = 2164.02
+ja = "冬季の保存食として小さい実の方が"
+
+[[operations]]
+op = "edit"
+segment_id = "4-s85"
+start = 2164.18
+ja = "漬物に加工しやすいからである"
+
+[[operations]]
+op = "split"
+source_id = "4-s86"
+gap = 0.16
+replacements = [
+  {segment_id="4-s86",start=2167.4270420000003,end=2170.21,speaker="speaker_0",ja="日本で一般に流通している品種は"},
+  {segment_id="4-s86.2",start=2170.21,end=2173.047042,speaker="speaker_0",ja="中長品種が中長ナスである"}
+]
+
+[[operations]]
+op = "edit"
+segment_id = "4-s87"
+end = 2177.46
+ja = "日本で栽培される栽培品種のほとんどは"
+
+[[operations]]
+op = "edit"
+segment_id = "4-s88"
+start = 2177.69
+ja = "果皮が紫色または黒紫色である"
+
+[[operations]]
+op = "edit"
+segment_id = "4-s89"
+end = 2184.77
+ja = "しかしヨーロッパやアメリカなどでは"
+
+[[operations]]
+op = "edit"
+segment_id = "4-s90"
+start = 2184.94
+
+[[operations]]
+op = "merge"
+source_ids = ["4-s90","4-s91"]
+merged_id = "4-s90.1"
+ja = "白・黄緑色・明るい紫"
+
+[[operations]]
+op = "edit"
+segment_id = "4-s92"
+ja = "さらに縞模様の品種も広く栽培される"
+
+[[operations]]
+op = "split"
+source_id = "4-s93"
+gap = 0.18
+replacements = [
+  {segment_id="4-s93",start=2193.387042,end=2195.93,speaker="speaker_0",ja="果実の形態による分類は"},
+  {segment_id="4-s93.2",start=2195.93,end=2197.587042,speaker="speaker_0",ja="以下のようなものがある"}
+]
+
+[[operations]]
+op = "merge"
+source_ids = ["4-s94","4-s95"]
+merged_id = "4-s94"
+ja = "小丸ナス（小ナス）"
+
+[[operations]]
+op = "edit"
+segment_id = "4-s97"
+ja = "従来品種では京都の椀ぎ"
+
+[[operations]]
+op = "merge"
+source_ids = ["4-s98","4-s99"]
+merged_id = "4-s98"
+ja = "東北の民田 山形の出羽がある"
+
+[[operations]]
+op = "split"
+source_id = "4-s101"
+gap = 0.26
+replacements = [
+  {segment_id="4-s101",start=2216.487042,end=2218.51,speaker="speaker_0",ja="扁球形の果実は"},
+  {segment_id="4-s101.2",start=2218.51,end=2222.4270420000003,speaker="speaker_0",ja="皮が硬めで果肉が緻密なのが特徴"}
+]
+
+[[operations]]
+op = "edit"
+segment_id = "4-s102"
+ja = "煮崩れしにくく田楽などに使われる"
+
+[[operations]]
+op = "merge"
+source_ids = ["4-s103","4-s104"]
+merged_id = "4-s103"
+ja = "信越地方・関西"
+
+[[operations]]
+op = "edit"
+segment_id = "4-s105"
+ja = "京野菜の賀茂ナスなどがよく知られる"
+
+[[operations]]
+op = "edit"
+segment_id = "4-s106"
+ja = "トキタ種苗の「グリルでイタリア」"
+
+[[operations]]
+op = "edit"
+segment_id = "4-s107"
+end = 2239.04
+ja = "家庭菜園向けの"
+
+[[operations]]
+op = "edit"
+segment_id = "4-s108"
+start = 2241.82
+ja = "「とろとろ炒めナス」などもある"
+
+[[operations]]
+op = "insert"
+segment_id = "4-s107.2"
+start = 2239.21
+end = 2241.6
+speaker = "speaker_0"
+ja = "サントリー本気野菜シリーズの"
+
+[[operations]]
+op = "edit"
+segment_id = "4-s109"
+ja = "卵形ナス"
+
+[[operations]]
+op = "edit"
+segment_id = "4-s111"
+ja = "代表種は「真黒」で現在は流通していない"
+
+[[operations]]
+op = "split"
+source_id = "4-s112"
+gap = 0.8
+replacements = [
+  {segment_id="4-s112.1",start=2257.527042,end=2259.09,speaker="speaker_0",ja="千両ナス"},
+  {segment_id="4-s112",start=2259.09,end=2264.387042,speaker="speaker_0",ja="卵形ナスと中長ナスの交雑による改良品種"}
+]
+
+[[operations]]
+op = "edit"
+segment_id = "4-s115"
+ja = "タキイ種苗が開発した「千両」とその改良種"
+
+[[operations]]
+op = "edit"
+segment_id = "4-s116"
+end = 2280.59
+ja = "「千両二号」は長卵形の好まれる形と"
+
+[[operations]]
+op = "edit"
+segment_id = "4-s117"
+start = 2283.44
+
+[[operations]]
+op = "insert"
+segment_id = "4-s116.2"
+start = 2280.8
+end = 2283.23
+speaker = "speaker_0"
+ja = "黒く柔らかい果皮が好まれて"
+
+[[operations]]
+op = "edit"
+segment_id = "4-s118"
+ja = "中長ナス"
+
+[[operations]]
+op = "merge"
+source_ids = ["4-s120","4-s121"]
+merged_id = "4-s120"
+ja = "皮・果肉とも柔らかく調理法を選ばず使える"
+
+[[operations]]
+op = "edit"
+segment_id = "4-s122"
+ja = "サカタのタネが開発した「黒福」などがある"
+
+[[operations]]
+op = "split"
+source_id = "4-s124"
+gap = 0.3
+replacements = [
+  {segment_id="4-s124",start=2304.367042,end=2308.26,speaker="speaker_0",ja="果実の長さが20〜30cmあり"},
+  {segment_id="4-s124.2",start=2308.26,end=2310.707042,speaker="speaker_0",ja="果肉が柔らかいのが特徴"}
+]
+
+[[operations]]
+op = "split"
+source_id = "4-s125"
+gap = 0.22
+replacements = [
+  {segment_id="4-s125",start=2311.407042,end=2313.43,speaker="speaker_0",ja="やや水分が多く"},
+  {segment_id="4-s125.2",start=2313.43,end=2316.51,speaker="speaker_0",ja="調理法は蒸したり焼いたりしたり"},
+  {segment_id="4-s125.3",start=2316.51,end=2317.967042,speaker="speaker_0",ja="塩揉みに向く"}
+]
+
+[[operations]]
+op = "edit"
+segment_id = "4-s126"
+ja = "代表品種の黒陽・PC筑陽があるほか"
+
+[[operations]]
+op = "merge"
+source_ids = ["4-s127","4-s128"]
+merged_id = "4-s127"
+ja = "西日本の津田長・博多長"
+
+[[operations]]
+op = "merge"
+source_ids = ["4-s129","4-s130"]
+merged_id = "4-s129"
+ja = "東北の仙台長・南部長などがある"
+
+[[operations]]
+op = "edit"
+segment_id = "4-s131"
+ja = "洋種ではブルネットなど"
+
+[[operations]]
+op = "edit"
+segment_id = "4-s132"
+end = 2338.72
+ja = "大長ナスでは長さ30〜40cmになる"
+
+[[operations]]
+op = "edit"
+segment_id = "4-s133"
+start = 2338.91
+ja = "庄屋大長（タキイ種苗）などが知られる"
+
+[[operations]]
+op = "merge"
+source_ids = ["4-s134","4-s135"]
+merged_id = "4-s134"
+ja = "米ナス（アメリカナス）"
+
+[[operations]]
+op = "split"
+source_id = "4-s136"
+gap = 0.16
+replacements = [
+  {segment_id="4-s136",start=2347.807042,end=2350.79,speaker="speaker_0",ja="アメリカ品種ブラックビューティーを"},
+  {segment_id="4-s136.2",start=2350.79,end=2352.912042,speaker="speaker_0",ja="日本で改良した大型種で"}
+]
+
+[[operations]]
+op = "edit"
+segment_id = "4-s138"
+end = 2357.78
+ja = "果肉は締まっていて"
+
+[[operations]]
+op = "edit"
+segment_id = "4-s139"
+start = 2358.06
+
+[[operations]]
+op = "merge"
+source_ids = ["4-s139","4-s140"]
+merged_id = "4-s139.1"
+ja = "焼き物・炒め物・煮物などの果肉調理に向く"
+
+[[operations]]
+op = "edit"
+segment_id = "4-s141"
+ja = "「くろわし」などがある"
+
+[[operations]]
+op = "edit"
+segment_id = "4-s143"
+end = 2372.81
+ja = "丸ナスの一種で小ぶりな丸く潰れた巾着型で"
+
+[[operations]]
+op = "edit"
+segment_id = "4-s144"
+start = 2375.01
+ja = "果肉がしっかり詰まって硬いのが特徴"
+
+[[operations]]
+op = "insert"
+segment_id = "4-s143.2"
+start = 2373.05
+end = 2374.61
+speaker = "speaker_0"
+ja = "皮が柔らかく"
+
+[[operations]]
+op = "edit"
+segment_id = "4-s145"
+end = 2381.44
+ja = "加熱しても煮崩れしにくく"
+
+[[operations]]
+op = "edit"
+segment_id = "4-s146"
+start = 2381.72
+
+[[operations]]
+op = "merge"
+source_ids = ["4-s146","4-s147"]
+merged_id = "4-s146.1"
+ja = "煮物・揚げ物・漬物に使われる"
+
+[[operations]]
+op = "edit"
+segment_id = "4-s148"
+ja = "新潟・魚沼産の長岡巾着"
+
+[[operations]]
+op = "edit"
+segment_id = "4-s149"
+ja = "（中島巾着）がよく知られる"
+
+[[operations]]
+op = "merge"
+source_ids = ["4-s155","4-s156"]
+merged_id = "4-s155"
+ja = "ホワイトベル・越後白ナスなどがある"
+
+[[operations]]
+op = "edit"
+segment_id = "4-s157"
+ja = "白長ナス"
+
+[[operations]]
+op = "edit"
+segment_id = "4-s158"
+ja = "実が20〜23cmほどの大長タイプの白ナス"
+
+[[operations]]
+op = "edit"
+segment_id = "4-s159"
+ja = "淡緑色でヘタが小さい"
+
+[[operations]]
+op = "delete"
+segment_id = "4-s160"
+
+[[operations]]
+op = "merge"
+source_ids = ["5-s1","5-s2"]
+merged_id = "5-s1"
+ja = "実は皮が硬いが果肉が柔らかく"
+
+[[operations]]
+op = "merge"
+source_ids = ["5-s4","5-s5"]
+merged_id = "5-s4"
+ja = "味しらかわ（丸種種苗）などがある"
+
+[[operations]]
+op = "edit"
+segment_id = "5-s6"
+ja = "緑ナス"
+
+[[operations]]
+op = "edit"
+segment_id = "5-s7"
+ja = "埼玉県などで栽培される緑色のナス"
+
+[[operations]]
+op = "edit"
+segment_id = "5-s8"
+ja = "加熱すると身は柔らかくなり"
+
+[[operations]]
+op = "merge"
+source_ids = ["5-s9","5-s10","5-s11"]
+merged_id = "5-s9"
+ja = "焼き物・炒め物・揚げ物に向く"
+
+[[operations]]
+op = "edit"
+segment_id = "5-s12"
+ja = "長さ30cmになる緑色の大長ナス"
+
+[[operations]]
+op = "edit"
+segment_id = "5-s13"
+ja = "「緑美」などもある"
+
+[[operations]]
+op = "edit"
+segment_id = "5-s15"
+ja = "長さ25〜30cm"
+
+[[operations]]
+op = "merge"
+source_ids = ["5-s16","5-s17"]
+merged_id = "5-s16"
+ja = "太さ2〜2.5cmの細身な果実が特徴"
+
+[[operations]]
+op = "edit"
+segment_id = "5-s16"
+skip_checks = [{code="ja_common_punctuation",reason="2.5cm の小数点は太さを正確に示すために必要"}]
+
+[[operations]]
+op = "edit"
+segment_id = "5-s18"
+ja = "果皮は濃い紫色で"
+
+[[operations]]
+op = "edit"
+segment_id = "5-s19"
+ja = "果皮や果肉も柔らかくて甘い"
+
+[[operations]]
+op = "edit"
+segment_id = "5-s25"
+ja = "北部で丸・卵形の小・中型品種"
+
+[[operations]]
+op = "merge"
+source_ids = ["5-s26","5-s27"]
+merged_id = "5-s26"
+ja = "中部が卵形・中長形の品種"
+
+[[operations]]
+op = "merge"
+source_ids = ["5-s28","5-s29"]
+merged_id = "5-s28"
+ja = "南部では長形・大型品種が多い傾向がある"
+
+[[operations]]
+op = "edit"
+segment_id = "5-s31"
+ja = "山形の民田なす"
+
+[[operations]]
+op = "edit"
+segment_id = "5-s32"
+ja = "京都の賀茂ナス"
+
+[[operations]]
+op = "edit"
+segment_id = "5-s33"
+ja = "大阪・泉州の水なす"
+
+[[operations]]
+op = "edit"
+segment_id = "5-s34"
+ja = "九州の大長ナスなどがよく知られる"
+
+[[operations]]
+op = "merge"
+source_ids = ["5-s35","5-s36"]
+merged_id = "5-s35"
+ja = "民田なす（民田小なす）"
+
+[[operations]]
+op = "split"
+source_id = "5-s37"
+gap = 0.34
+replacements = [
+  {segment_id="5-s37",start=2523.9756455,end=2527.28,speaker="speaker_0",ja="山形県鶴岡市民田に由来する"},
+  {segment_id="5-s37.2",start=2527.28,end=2529.8356455000003,speaker="speaker_0",ja="江戸時代から続く伝統品種"}
+]
+
+[[operations]]
+op = "split"
+source_id = "5-s38"
+gap = 0.32
+replacements = [
+  {segment_id="5-s38",start=2530.5556455,end=2534.18,speaker="speaker_0",ja="果実は15〜20gと小さく"},
+  {segment_id="5-s38.2",start=2534.18,end=2536.3756455000002,speaker="speaker_0",ja="辛子漬けなどに使われる"}
+]
+
+[[operations]]
+op = "edit"
+segment_id = "5-s39"
+end = 2540.91
+ja = "松尾芭蕉が『おくのほそ道』で詠んだ"
+
+[[operations]]
+op = "edit"
+segment_id = "5-s40"
+start = 2546.65
+ja = "民田なすだと伝わる"
+
+[[operations]]
+op = "insert"
+segment_id = "5-s39.2"
+start = 2541.28
+end = 2546.46
+speaker = "speaker_0"
+ja = "「めずらしや 山をいで羽の 初茄子」は"
+
+[[operations]]
+op = "edit"
+segment_id = "5-s41"
+ja = "早生真黒茄子"
+
+[[operations]]
+op = "split"
+source_id = "5-s43"
+gap = 0.24
+replacements = [
+  {segment_id="5-s43",start=2556.5756455,end=2558.23,speaker="speaker_0",ja="やや小ぶりで"},
+  {segment_id="5-s43.2",start=2558.23,end=2562.9556455,speaker="speaker_0",ja="現在の中長ナス交配品種の原型と言われている"}
+]
+
+[[operations]]
+op = "edit"
+segment_id = "5-s44"
+ja = "埼玉青なす"
+
+[[operations]]
+op = "edit"
+segment_id = "5-s45"
+end = 2569.24
+ja = "明治期に埼玉県に導入された"
+
+[[operations]]
+op = "insert"
+segment_id = "5-s45.2"
+start = 2569.41
+end = 2571.74
+speaker = "speaker_0"
+ja = "淡緑色の巾着型ナス"
+
+[[operations]]
+op = "edit"
+segment_id = "5-s46"
+start = 2572.15
+ja = "果重200〜300gと大きい"
+
+[[operations]]
+op = "edit"
+segment_id = "5-s47"
+ja = "蔓細千成なす"
+
+[[operations]]
+op = "edit"
+segment_id = "5-s49"
+ja = "やきなす"
+
+[[operations]]
+op = "merge"
+source_ids = ["5-s50","5-s51"]
+merged_id = "5-s50"
+ja = "新潟県豊栄市（現・新潟市北区）"
+
+[[operations]]
+op = "edit"
+segment_id = "5-s52"
+ja = "十全なす"
+
+[[operations]]
+op = "split"
+source_id = "5-s53"
+gap = 0.3
+replacements = [
+  {segment_id="5-s53",start=2592.0756455,end=2594.34,speaker="speaker_0",ja="泉州水なす系の一種で"},
+  {segment_id="5-s53.2",start=2594.34,end=2598.7756455,speaker="speaker_0",ja="昭和初期に新潟県中蒲原郡十全村"}
+]
+
+[[operations]]
+op = "edit"
+segment_id = "5-s54"
+ja = "（現・五泉市）で栽培したのが始まり"
+
+[[operations]]
+op = "edit"
+segment_id = "5-s55"
+ja = "深雪なす"
+
+[[operations]]
+op = "edit"
+segment_id = "5-s58"
+ja = "煮崩れしにくい"
+
+[[operations]]
+op = "edit"
+segment_id = "5-s59"
+ja = "梨なす"
+
+[[operations]]
+op = "edit"
+segment_id = "5-s62"
+ja = "小布施丸ナス"
+
+[[operations]]
+op = "edit"
+segment_id = "5-s63"
+ja = "長野県の大型の丸ナスで"
+
+[[operations]]
+op = "edit"
+segment_id = "5-s64"
+ja = "実は大きく400gほどになるものもある"
+
+[[operations]]
+op = "merge"
+source_ids = ["5-s65","5-s66"]
+merged_id = "5-s65"
+ja = "郷土食「おやき」の具材にするなど"
+
+[[operations]]
+op = "edit"
+segment_id = "5-s68"
+ja = "ていざなす"
+
+[[operations]]
+op = "edit"
+segment_id = "5-s69"
+ja = "長野県天龍村の巨大なナスで"
+
+[[operations]]
+op = "merge"
+source_ids = ["5-s70","5-s71"]
+merged_id = "5-s70"
+ja = "長さ25cm 果重400g以上になる"
+
+[[operations]]
+op = "edit"
+segment_id = "5-s72"
+end = 2656.54
+ja = "1887年頃に"
+
+[[operations]]
+op = "edit"
+segment_id = "5-s73"
+start = 2659.39
+ja = "巾着型のナスが起源とされる"
+
+[[operations]]
+op = "insert"
+segment_id = "5-s72.2"
+start = 2656.75
+end = 2659.17
+speaker = "speaker_0"
+ja = "東京の種苗店から取り寄せた"
+
+[[operations]]
+op = "edit"
+segment_id = "5-s74"
+ja = "折戸なす"
+
+[[operations]]
+op = "split"
+source_id = "5-s75"
+gap = 0.4
+replacements = [
+  {segment_id="5-s75",start=2664.6956455,end=2667.88,speaker="speaker_0",ja="静岡県清水区の伝統野菜で"},
+  {segment_id="5-s75.2",start=2667.88,end=2669.7156455,speaker="speaker_0",ja="2000年代に復活"}
+]
+
+[[operations]]
+op = "edit"
+segment_id = "5-s76"
+end = 2673.02
+ja = "初夢で縁起がいいとされる"
+
+[[operations]]
+op = "edit"
+segment_id = "5-s77"
+start = 2673.31
+ja = "「一富士二鷹三茄子」の由来と伝わっている"
+
+[[operations]]
+op = "edit"
+segment_id = "5-s78"
+ja = "奥三河天狗茄子"
+
+[[operations]]
+op = "split"
+source_id = "5-s79"
+gap = 0.26
+replacements = [
+  {segment_id="5-s79",start=2680.9756455,end=2683.04,speaker="speaker_0",ja="愛知県北設楽郡"},
+  {segment_id="5-s79.2",start=2683.04,end=2686.0756455,speaker="speaker_0",ja="奥三河で栽培されてきた伝統野菜"}
+]
+
+[[operations]]
+op = "edit"
+segment_id = "5-s80"
+end = 2689.98
+ja = "天狗の鼻のような奇形果ができやすく"
+
+[[operations]]
+op = "edit"
+segment_id = "5-s81"
+start = 2690.28
+ja = "長さ25cm〜30cmになる大型品種"
+
+[[operations]]
+op = "edit"
+segment_id = "5-s82"
+ja = "くぼ丸なす"
+
+[[operations]]
+op = "edit"
+segment_id = "5-s83"
+ja = "福井県美浜町久保地区"
+
+[[operations]]
+op = "edit"
+segment_id = "5-s84"
+ja = "下田なす"
+
+[[operations]]
+op = "split"
+source_id = "5-s85"
+gap = 0.23
+replacements = [
+  {segment_id="5-s85",start=2704.2956455000003,end=2707.64,speaker="speaker_0",ja="滋賀県湖南市下田地区で栽培され"},
+  {segment_id="5-s85.2",start=2707.64,end=2710.3156455,speaker="speaker_0",ja="小ぶりで柔らかくアクがない"}
+]
+
+[[operations]]
+op = "edit"
+segment_id = "5-s86"
+ja = "杉谷なすび"
+
+[[operations]]
+op = "edit"
+segment_id = "5-s87"
+end = 2718.12
+ja = "滋賀県甲賀市甲南町杉谷地区で栽培され"
+
+[[operations]]
+op = "edit"
+segment_id = "5-s88"
+start = 2718.42
+
+[[operations]]
+op = "merge"
+source_ids = ["5-s88","5-s89"]
+merged_id = "5-s88.1"
+ja = "浅漬け・田楽・煮物などに使われる丸ナス"
+
+[[operations]]
+op = "edit"
+segment_id = "5-s90"
+ja = "高月丸なす"
+
+[[operations]]
+op = "edit"
+segment_id = "5-s91"
+end = 2730.44
+ja = "滋賀県長浜市高月地区で栽培され"
+
+[[operations]]
+op = "edit"
+segment_id = "5-s92"
+start = 2730.69
+
+[[operations]]
+op = "merge"
+source_ids = ["5-s92","5-s93"]
+merged_id = "5-s92.1"
+ja = "煮物・田楽・浅漬けなどに使われる丸ナス"
+
+[[operations]]
+op = "edit"
+segment_id = "5-s94"
+ja = "山科なす"
+
+[[operations]]
+op = "merge"
+source_ids = ["5-s95","5-s96"]
+merged_id = "5-s95"
+ja = "京都府（山科周辺）"
+
+[[operations]]
+op = "edit"
+segment_id = "5-s97"
+ja = "賀茂ナス"
+
+[[operations]]
+op = "split"
+source_id = "5-s98"
+gap = 0.26
+replacements = [
+  {segment_id="5-s98",start=2744.9356455,end=2749.55,speaker="speaker_0",ja="京都府の北山周辺で栽培される伝統野菜で"},
+  {segment_id="5-s98.2",start=2749.55,end=2751.8956455000002,speaker="speaker_0",ja="直径20〜15cm"}
+]
+
+[[operations]]
+op = "edit"
+segment_id = "5-s99"
+ja = "重さ300gにもなる"
+
+[[operations]]
+op = "merge"
+source_ids = ["5-s100","5-s101"]
+merged_id = "5-s100"
+ja = "田楽・煮物などに使われる丸ナス"
+
+[[operations]]
+op = "edit"
+segment_id = "5-s102"
+ja = "別名 大芹川"
+
+[[operations]]
+op = "edit"
+segment_id = "5-s103"
+ja = "「京の伝統野菜」に認定されている"
+
+[[operations]]
+op = "edit"
+segment_id = "5-s104"
+ja = "大和丸なす"
+
+[[operations]]
+op = "edit"
+segment_id = "5-s106"
+ja = "水なす（泉州水なす）"
+
+[[operations]]
+op = "split"
+source_id = "5-s107"
+gap = 0.2
+replacements = [
+  {segment_id="5-s107",start=2776.5156455,end=2780.78,speaker="speaker_0",ja="大阪府泉州地域で栽培される特産品で"},
+  {segment_id="5-s107.2",start=2780.78,end=2782.8156455,speaker="speaker_0",ja="水分の多い丸ナス"}
+]
+
+[[operations]]
+op = "edit"
+segment_id = "5-s108"
+end = 2786.44
+ja = "現在は各地でも生産されている"
+
+[[operations]]
+op = "edit"
+segment_id = "5-s109"
+start = 2786.84
+ja = "皮も身も柔らかくアクも少ないので"
+
+[[operations]]
+op = "merge"
+source_ids = ["5-s111","5-s112"]
+merged_id = "5-s111"
+ja = "大阪・泉州のぬか漬けが有名"
+
+[[operations]]
+op = "edit"
+segment_id = "5-s113"
+ja = "鳥飼茄子"
+
+[[operations]]
+op = "merge"
+source_ids = ["5-s114","5-s115"]
+merged_id = "5-s114"
+ja = "大阪府摂津市"
+
+[[operations]]
+op = "edit"
+segment_id = "5-s116"
+ja = "田屋なす"
+
+[[operations]]
+op = "merge"
+source_ids = ["5-s117","5-s118","5-s119"]
+merged_id = "5-s117"
+ja = "山口県（長門市・萩市）"
+
+[[operations]]
+op = "edit"
+segment_id = "5-s122"
+ja = "「萩たまげなす」"
+
+[[operations]]
+op = "edit"
+segment_id = "5-s123"
+ja = "三豊なす"
+
+[[operations]]
+op = "merge"
+source_ids = ["5-s124","5-s125","5-s126"]
+merged_id = "5-s124"
+ja = "香川県（三豊市・観音寺市・高松市）"
+
+[[operations]]
+op = "edit"
+segment_id = "5-s127"
+ja = "水なすの一種で果重300〜600g"
+
+[[operations]]
+op = "edit"
+segment_id = "5-s129"
+end = 2837.14
+ja = "皮も身も柔らかく甘みがあり"
+
+[[operations]]
+op = "insert"
+segment_id = "5-s129.2"
+start = 2837.51
+end = 2839.12
+speaker = "speaker_0"
+ja = "アクが少ないので"
+
+[[operations]]
+op = "edit"
+segment_id = "5-s130"
+start = 2839.33
+ja = "辛子漬けなどにして生食できる"
+
+[[operations]]
+op = "edit"
+segment_id = "5-s131"
+ja = "十市なす"
+
+[[operations]]
+op = "edit"
+segment_id = "5-s132"
+ja = "高知県南国市で生産されている卵形の小ナス"
+
+[[operations]]
+op = "edit"
+segment_id = "5-s133"
+ja = "色形が良く京都の料亭などでも使われている"
+
+[[operations]]
+op = "edit"
+segment_id = "5-s134"
+ja = "黒びかり博多長なす"
+
+[[operations]]
+op = "edit"
+segment_id = "5-s135"
+ja = "福岡県・博多野菜の一つ"
+
+[[operations]]
+op = "edit"
+segment_id = "5-s136"
+ja = "実は長くて35〜38cmにもなり"
+
+[[operations]]
+op = "split"
+source_id = "5-s138"
+gap = 0.21
+replacements = [
+  {segment_id="5-s138",start=2873.4056455,end=2877.78,speaker="speaker_0",ja="生育旺盛で低温期でも弱ることなく"},
+  {segment_id="5-s138.2",start=2877.78,end=2879.4256455,speaker="speaker_0",ja="晩秋まで実をつける"}
+]
+
+[[operations]]
+op = "edit"
+segment_id = "5-s139"
+ja = "大長ナス"
+
+[[operations]]
+op = "edit"
+segment_id = "5-s140"
+ja = "熊本県旧鹿本郡"
+
+[[operations]]
+op = "edit"
+segment_id = "5-s142"
+start = 2889.21
+ja = "九州地方で多く栽培されている"
+
+[[operations]]
+op = "edit"
+segment_id = "5-s141"
+end = 2888.96
+ja = "（山鹿市・熊本市）など"
+
+[[operations]]
+op = "split"
+source_id = "5-s143"
+gap = 0.23
+replacements = [
+  {segment_id="5-s143",start=2892.6656455,end=2896.41,speaker="speaker_0",ja="長さ40cm〜50cmと長大で"},
+  {segment_id="5-s143.2",start=2896.41,end=2899.1456455000002,speaker="speaker_0",ja="皮が硬いが果肉は柔らかい"}
+]
+
+[[operations]]
+op = "edit"
+segment_id = "5-s146"
+start = 2904.01
+ja = "皮が硬いため漬物には向かない"
+
+[[operations]]
+op = "edit"
+segment_id = "5-s145"
+end = 2903.82
+
+[[operations]]
+op = "merge"
+source_ids = ["5-s144","5-s145"]
+merged_id = "5-s144"
+ja = "焼き物・煮物・炒め物に向くが"
+
+[[operations]]
+op = "edit"
+segment_id = "5-s148"
+ja = "長ナス系の早生種で熊本県の在来種"
+
+[[operations]]
+op = "edit"
+segment_id = "5-s149"
+ja = "果皮が赤紫色で果肉が柔らかく種が少ない"
+
+[[operations]]
+op = "edit"
+segment_id = "5-s151"
+ja = "肥後紫なす"
+
+[[operations]]
+op = "split"
+source_id = "5-s154"
+gap = 1.25
+replacements = [
+  {segment_id="5-s154",start=2936.9856455,end=2939.98,speaker="speaker_0",ja="アクが少なくて柔らかい"},
+  {segment_id="5-s154.2",start=2939.98,end=2941.9256455,speaker="speaker_0",ja="佐土原なす"}
+]
+
+[[operations]]
+op = "edit"
+segment_id = "5-s155"
+end = 2946.96
+ja = "宮崎県宮崎市佐土原町原産で"
+
+[[operations]]
+op = "edit"
+segment_id = "5-s156"
+start = 2947.16
+ja = "江戸時代から栽培されてきた在来種"
+
+[[operations]]
+op = "edit"
+segment_id = "5-s157"
+end = 2952.17
+ja = "2000年から"
+
+[[operations]]
+op = "insert"
+segment_id = "5-s157.2"
+start = 2952.34
+end = 2956.08
+speaker = "speaker_0"
+ja = "保管されていた種から復活する研究が始まり"
+
+[[operations]]
+op = "edit"
+segment_id = "5-s158"
+start = 2956.36
+ja = "生産者も生産・販売の取り組みが行われている"
+
+[[operations]]
+op = "edit"
+segment_id = "5-s159"
+ja = "薩摩白丸なす"
+
+[[operations]]
+op = "split"
+source_id = "5-s160"
+gap = 0.25
+replacements = [
+  {segment_id="5-s160",start=2963.8856455,end=2966.19,speaker="speaker_0",ja="紫色の色素がなく"},
+  {segment_id="5-s160.2",start=2966.19,end=2970.3656455,speaker="speaker_0",ja="ヘタも実も淡緑色の大型の白丸ナス"}
+]
+
+[[operations]]
+op = "edit"
+segment_id = "5-s161"
+ja = "皮は硬いが加熱すると身は柔らかくなる"
+
+[[operations]]
+op = "split"
+source_id = "5-s163"
+gap = 0.27
+replacements = [
+  {segment_id="5-s163",start=2979.0456455000003,end=2982.35,speaker="speaker_0",ja="鹿児島県で栽培されている白ナスで"},
+  {segment_id="5-s163.2",start=2982.35,end=2985.0056455,speaker="speaker_0",ja="在来種の薩摩白なすの系統"}
+]
+
+[[operations]]
+op = "edit"
+segment_id = "5-s164"
+ja = "果実が薄緑色で「青なす」の名で売られている"
+
+[[operations]]
+op = "merge"
+source_ids = ["5-s167","5-s168"]
+merged_id = "5-s167"
+ja = "ローザビアンカ（ロッサビアンコ）"
+
+[[operations]]
+op = "edit"
+segment_id = "5-s169"
+ja = "イタリアナスの品種"
+
+[[operations]]
+op = "edit"
+segment_id = "5-s170"
+end = 3008.27
+ja = "紫と白のやや縦縞模様で"
+
+[[operations]]
+op = "edit"
+segment_id = "5-s171"
+start = 3011.12
+ja = "皮・身とも硬く締まり焼き物・煮込み料理に向く"
+
+[[operations]]
+op = "insert"
+segment_id = "5-s170.2"
+start = 3008.48
+end = 3010.55
+speaker = "speaker_0"
+ja = "直径10cmほどになる"
+
+[[operations]]
+op = "merge"
+source_ids = ["6-s3","6-s4"]
+merged_id = "6-s3"
+ja = "皮は硬く身は柔らかい"
+
+[[operations]]
+op = "split"
+source_id = "6-s5"
+gap = 0.19
+replacements = [
+  {segment_id="6-s5",start=3028.6147915,end=3029.8,speaker="speaker_0",ja="ゼブラナスは"},
+  {segment_id="6-s5.2",start=3029.8,end=3033.2747915,speaker="speaker_0",ja="紫色の縞模様があるナスの総称で"}
+]
+
+[[operations]]
+op = "merge"
+source_ids = ["6-s6","6-s7","6-s8"]
+merged_id = "6-s6"
+ja = "ゼブラのほか カプリス フェアリー・テイル"
+
+[[operations]]
+op = "edit"
+segment_id = "6-s9"
+ja = "リスターダ・デ・ガンディアなどの品種がある"
+
+[[operations]]
+op = "edit"
+segment_id = "6-s11"
+ja = "イタリア系のゼブラ模様の長さ7〜8cm"
+
+[[operations]]
+op = "edit"
+segment_id = "6-s12"
+ja = "50gほどになる小ナス"
+
+[[operations]]
+op = "edit"
+segment_id = "6-s14"
+end = 3060.56
+ja = "イタリアのトスカーナ地方の伝統品種で"
+
+[[operations]]
+op = "edit"
+segment_id = "6-s15"
+start = 3060.77
+ja = "直径15cmにもなる大型の丸ナス"
+
+[[operations]]
+op = "edit"
+segment_id = "6-s20"
+ja = "赤紫と白の縦縞のまだら模様をしている"
+
+[[operations]]
+op = "edit"
+segment_id = "6-s22"
+ja = "マクワポ（マクアポ）"
+
+[[operations]]
+op = "split"
+source_id = "6-s24"
+gap = 0.3
+replacements = [
+  {segment_id="6-s24",start=3089.6547915,end=3092.89,speaker="speaker_0",ja="果実が卵形で白いことから"},
+  {segment_id="6-s24.2",start=3092.89,end=3095.0147915000002,speaker="speaker_0",ja="「卵なす」とも呼ばれている"}
+]
+
+[[operations]]
+op = "edit"
+segment_id = "6-s25"
+ja = "観賞用にされることも多い"
+
+[[operations]]
+op = "edit"
+segment_id = "6-s26"
+end = 3101.66
+ja = "タイの食卓では一般的な小ナスで"
+
+[[operations]]
+op = "edit"
+segment_id = "6-s27"
+start = 3101.84
+ja = "グリーンカレーの具材にも適している"
+
+[[operations]]
+op = "split"
+source_id = "6-s28"
+gap = 0.9
+replacements = [
+  {segment_id="6-s28",start=3106.0747915,end=3108.39,speaker="speaker_0",ja="マクアポー・ピンポン"},
+  {segment_id="6-s28.2",start=3108.39,end=3110.2547915,speaker="speaker_0",ja="タイナスの品種"}
+]
+
+[[operations]]
+op = "edit"
+segment_id = "6-s29"
+ja = "ピンポン玉大と小ぶりの丸ナスで緑色"
+
+[[operations]]
+op = "edit"
+segment_id = "6-s30"
+end = 3118.63
+ja = "歯ごたえがありタイでは生のまま食べたり"
+
+[[operations]]
+op = "edit"
+segment_id = "6-s31"
+start = 3118.82
+ja = "カレーなどに使われる"
+
+[[operations]]
+op = "edit"
+segment_id = "6-s33"
+ja = "和名ナスの語源については諸説あり"
+
+[[operations]]
+op = "edit"
+segment_id = "6-s34"
+ja = "実の味から「中酸実（なかすみ）」の略であるとする説"
+
+[[operations]]
+op = "edit"
+segment_id = "6-s35"
+end = 3137.0
+ja = "夏に実がなるので「夏実（なつみ）」と呼んだが"
+
+[[operations]]
+op = "edit"
+segment_id = "6-s36"
+start = 3138.49
+ja = "「なすび」と呼ばれたとする説がある"
+
+[[operations]]
+op = "insert"
+segment_id = "6-s35.2"
+start = 3137.17
+end = 3138.31
+speaker = "speaker_0"
+ja = "それが訛って"
+
+[[operations]]
+op = "edit"
+segment_id = "6-s37"
+end = 3144.01
+ja = "室町時代頃に"
+
+[[operations]]
+op = "edit"
+segment_id = "6-s38"
+start = 3148.88
+ja = "その呼称が定着した"
+
+[[operations]]
+op = "insert"
+segment_id = "6-s37.2"
+start = 3144.22
+end = 3148.7
+speaker = "speaker_0"
+ja = "宮廷の女官が女房言葉として「おなす」と呼び"
+
+[[operations]]
+op = "merge"
+source_ids = ["6-s39","6-s40"]
+merged_id = "6-s39"
+ja = "英名はオーバァジーン（主に英国）"
+
+[[operations]]
+op = "merge"
+source_ids = ["6-s41","6-s42"]
+merged_id = "6-s41"
+ja = "またはエッグプラント（主に北米）で"
+
+[[operations]]
+op = "edit"
+segment_id = "6-s44"
+ja = "伊名はメランザーナ"
+
+[[operations]]
+op = "edit"
+segment_id = "6-s45"
+ja = "漢名では茄（チェ）"
+
+[[operations]]
+op = "edit"
+segment_id = "6-s46"
+ja = "もしくは茄子（チェーツ）の名で広く栽培される"
+
+[[operations]]
+op = "edit"
+segment_id = "6-s47"
+ja = "「茄」は植物を指し"
+
+[[operations]]
+op = "edit"
+segment_id = "6-s48"
+ja = "「茄子」は果実を指すとも言われている"
