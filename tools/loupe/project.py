@@ -7,7 +7,7 @@ import json
 import math
 import subprocess
 import tomllib
-from fonts import font_runs
+from fonts import event_runs
 from ffmpeg_args import media_path
 from captions import render_asset_paths
 
@@ -146,7 +146,7 @@ class Project:
             if not all(isinstance(event[k], str) for k in ("text", "source_text")):
                 raise ValueError(f"字幕必须是文本：{event['id']}")
             event['font_roles'] = sorted({run['font_role'] for run in
-                font_runs(event['text'], event['style'], None, event['id']) if run['font_role']})
+                event_runs(event, None) if run['font_role']})
             events.append(event)
         return sorted(events, key=lambda e: (e["start"], e["id"]))
 

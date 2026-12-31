@@ -4,7 +4,15 @@ from pathlib import Path
 import sys
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
-from captions import font_runs
+from captions import font_runs, source_line_style
+
+
+def event_runs(event, fonts):
+    style = event['style']
+    runs = font_runs(event['text'], style, fonts, event['id'])
+    if source := source_line_style(style):
+        runs.extend(font_runs(event['source_text'], source, fonts, event['id']))
+    return runs
 
 
 def export_fonts(project, config, events, folder):
@@ -15,7 +23,7 @@ def export_fonts(project, config, events, folder):
     except ImportError as exc:
         raise ValueError("字体检查需要 fonttools；请在仓库根目录运行 uv sync --locked，并通过 uv run --locked python 启动") from exc
     folder.mkdir(parents=True, exist_ok=True)
-    spans = {event['id']: font_runs(event['text'], event['style'], config, event['id'])
+    spans = {event['id']: event_runs(event, config)
              for event in events}
     faces = []
     font_digests = {}

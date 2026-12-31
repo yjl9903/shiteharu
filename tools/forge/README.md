@@ -68,6 +68,8 @@ uv run --locked python tools/forge/forge.py --config production/shingouki/forge.
 
 混合字体使用 `text_runs = [{length = 3, font_role = "brush"}, ...]`，只指定连续字符数量和字体角色，不复制正文。数量之和必须等于译文长度，不能同时使用逐行布局、竖排或逐字动画。`typewriter` 可用 `reveal_ms` 为每个非换行字符提供递增的出现时刻；未指定时继续使用 `char_ms`。这些参数必须有原片依据。
 
+双语口播在默认样式中用 `source_line` 指定原文行的 `font_role`、`fontsize`、`outline` 和 `y`。原文和译文共用起止时间，独立的 SRT 和日文审阅轨保持单语。补充事件不加原文行。双语 `typewriter` 用 `word_reveal_ms` 按词定时，两行用单个半角空格分词，词数与时间点数须一致。双语口播不使用单语的 `reveal_ms`、`text_runs` 或 `line_breaks`。
+
 双轮廓使用 `outer_outline = {width = 9, color = "FFFFFF"}`，总宽度须大于 `outline`；内外描边共享字面、时间、裁切与运动。可同时使用 `soft_shadow`，叠放顺序为柔影、外描边、内描边与字面。
 
 原画文字无需重复叠加时，事件设置 `source_only = true`：中文 ASS/SRT 不输出该条，日文审阅轨与工作时间轴保留。

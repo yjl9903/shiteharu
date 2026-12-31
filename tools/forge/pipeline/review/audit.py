@@ -9,7 +9,7 @@ import tomllib
 from fontTools.ttLib import TTFont, TTCollection
 from ..paths import PROJECT, CONFIG, is_relative, setting_path
 from ..subtitles.build import load
-from captions import font_runs
+from captions import font_runs, source_line_style
 
 
 def glyphs(path, spec):
@@ -47,6 +47,9 @@ def main():
     missing_evidence = []
     for e in events:
         targets=[('ja',CONFIG['review']['font'],e['ja'],bool(CONFIG['ass_style']['bold']))]
+        if source := source_line_style(e):
+            targets.extend(('ja', run['font_role'], run['text'], run['bold'])
+                           for run in font_runs(e['ja'], source, fonts, e['id']))
         targets.extend(('zh',run['font_role'],run['text'],run['bold'])
                        for run in font_runs(e['zh'],e,fonts,e['id']))
         for language,role,content,bold in targets:

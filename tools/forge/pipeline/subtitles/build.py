@@ -3,7 +3,7 @@
 import argparse, html, json, math, re, subprocess
 from ..paths import PROJECT, CONFIG, setting_path, design_files, read_config, path
 from pathlib import Path
-from captions import font_runs
+from captions import font_runs, source_line_style
 ROOT = PROJECT
 
 def ass_time(t):
@@ -137,6 +137,15 @@ def render_ink_track(e, fonts, text, layer):
 def render_event(e,fonts):
     if e.get('source_only'):
         return ''
+    source = source_line_style(e)
+    if source:
+        if any(k in e for k in ('text_runs', 'line_breaks', 'reveal_ms')):
+            raise ValueError(f'Character-specific layout cannot be shared by source_line in {e["id"]}')
+        base = e.copy()
+        del base['source_line']
+        original = {**base, **source, 'zh': e['ja']}
+        original.pop('bold', None)
+        return render_event(original, fonts) + render_event(base, fonts)
     if 'text_runs' in e and ('line_breaks' in e or 'line_advance' in e or e.get('text_layout')=='vertical'):
         raise ValueError(f'text_runs cannot combine with per-row layout in {e["id"]}')
     if 'line_breaks' in e:
@@ -218,6 +227,13 @@ def render_event(e,fonts):
         if 'text_runs' in e: raise ValueError('text_runs and typewriter cannot be combined')
         ms=e.get('char_ms',70);vis=0; txt=''
         schedule=e.get('reveal_ms')
+        if 'word_reveal_ms' in e:
+            times = e['word_reveal_ms']
+            words = e['zh'].split(' ')
+            if schedule is not None or not all(words) or '\n' in e['zh'] or len(words) != len(times):
+                raise ValueError(f'Invalid word_reveal_ms for {e["id"]}')
+            schedule = [t for i, (word, t) in enumerate(zip(words, times))
+                        for _ in range(len(word) + int(i > 0))]
         if schedule is not None and (len(schedule)!=len(e['zh'].replace('\n','')) or schedule!=sorted(schedule) or any(t<0 for t in schedule)):
             raise ValueError(f'Invalid reveal_ms for {e["id"]}')
         for ch in e['zh']:
@@ -291,6 +307,8 @@ def load():
         if not isinstance(e.get('source_only',False),bool):raise ValueError(f'Invalid source_only in {e["id"]}')
         if e['font_role'] not in fonts:raise ValueError(f'Unknown font role {e["font_role"]}')
         font_runs(e['zh'],e,fonts,e['id'])
+        if source := source_line_style(e):
+            font_runs(e['ja'], source, fonts, e['id'])
         if not e.get('ja') or not e.get('zh'):raise ValueError(f'Missing bilingual text {e["id"]}')
         if e.get('effect','none') not in ['none','fade','pop','slide','shake','pulse','typewriter','wipe','glow','distress']:raise ValueError(f'Unknown effect in {e["id"]}')
         if e.get('text_layout','horizontal') not in ['horizontal','vertical']:raise ValueError(f'Unknown text layout in {e["id"]}')
@@ -302,7 +320,7 @@ def main(output=None):
     (out/CONFIG['performance_ass']).write_text(header(fonts[CONFIG['default_font']]['family'])+''.join(render_with_shadow(e,fonts,render_event) for e in events), encoding='utf-8', newline='\n')
     ja=[]; review_slots=[]; review=CONFIG['review']; fs=review['fontsize']
     for e in events:
-        # Japanese review is independently toggleable, and never burned into Chinese preview.
+        # The standalone Japanese review track has its own layout.
         sx=min(100,100*review['max_width']/max(1,max(len(x) for x in e['ja'].splitlines())*fs))
         # Concurrent balloons/labels must also remain readable in the separate
         # review track. Reuse vertical space only after a prior event ends.

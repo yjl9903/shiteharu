@@ -21,6 +21,16 @@ def render_asset_paths(defaults, rows, overlays):
     return sorted(paths)
 
 
+def source_line_style(style):
+    """A second line for spoken captions shares timing and effects with the translation."""
+    if 'source_line' not in style or style.get('supplemental') or style.get('source_only'):
+        return None
+    line = style['source_line']
+    if not isinstance(line, dict) or set(line) != {'font_role', 'fontsize', 'outline', 'y'}:
+        raise ValueError('source_line requires font_role, fontsize, outline and y')
+    return line
+
+
 def font_runs(text, style, fonts, event_id):
     """Resolve character-count spans using the same roles and bold defaults."""
     runs = style.get('text_runs')

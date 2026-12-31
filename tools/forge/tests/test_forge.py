@@ -375,6 +375,32 @@ class ForgeTests(unittest.TestCase):
         write_data(self.project/'events.toml',events)
         self.command('build',success=False)
 
+    def test_source_line_shares_word_onsets_and_skips_supplemental_text(self):
+        rows = json.loads((self.project/'timeline.json').read_bytes())
+        rows[1].update(source='AB A', translation='B BA')
+        write_data(self.project/'timeline.json', rows)
+        defaults = tomllib.loads((self.project/'defaults.toml').read_text(encoding='utf-8'))
+        defaults['default']['source_line'] = dict(font_role='plain', fontsize=17, y=180, outline=1)
+        write_data(self.project/'defaults.toml', defaults)
+        events = [dict(id='second', effect='typewriter', word_reveal_ms=[0, 470]),
+                  dict(id='card', supplemental=True, start=0, end=1, text_ja='BA', text_zh='AB')]
+        write_data(self.project/'events.toml', {'events': events})
+        self.command('build')
+        output = self.project/'output'
+        ass = (output/'translated.ass').read_text(encoding='utf-8').splitlines()
+        first = [line for line in ass if ',first,' in line]
+        self.assertEqual([line.split('}')[-1] for line in first], ['A', 'B'])
+        self.assertIn(r'\pos(160,180)', first[0])
+        self.assertIn(r'\pos(160,210)', first[1])
+        second = [line for line in ass if ',second,' in line]
+        self.assertEqual([line.count(r'\t(470,471,') for line in second], [2, 3])
+        self.assertEqual([line.split('}')[-1] for line in ass if ',card,' in line], ['AB'])
+        self.assertIn('AB A', (output/'source.srt').read_text(encoding='utf-8'))
+        self.assertNotIn('AB A', (output/'translated.srt').read_text(encoding='utf-8'))
+        rows[1]['source'] = 'ABA'
+        write_data(self.project/'timeline.json', rows)
+        self.assertIn('word_reveal_ms', self.command('build', success=False).stderr)
+
     def test_distress_only_during_observed_windows(self):
         style = dict(id='first', effect='distress', glitch_windows_ms=[[200, 300], [500, 600]])
         write_data(self.project/'events.toml', {'events': [style]})

@@ -86,6 +86,20 @@ class FontSpans(unittest.TestCase):
         self.assertEqual(faces[1]['missing'], [{'id': 'mixed', 'characters': 'B'}])
         self.assertEqual(faces[0]['missing'], [])
 
+    def test_source_line_checks_original_in_its_own_face(self):
+        style = dict(font_role='translation', source_line=dict(font_role='original', fontsize=14, y=100, outline=1))
+        rows = [dict(id='pair', start=0, end=1, source_text='A', text='B', style=style),
+                dict(id='card', start=1, end=2, source_text='C', text='B', style=style, supplemental=True)]
+        (self.root/'timeline.json').write_text(json.dumps(rows), encoding='utf-8')
+        project = Project(self.root/'preview.toml')
+        events = project.timeline()
+        self.assertEqual(events[0]['font_roles'], ['original', 'translation'])
+        self.assertEqual(events[1]['font_roles'], ['translation'])
+        fonts = {'translation': self.font('translation', 'B'), 'original': self.font('original', 'B')}
+        faces = export_fonts(project, fonts, events, self.root/'export')
+        self.assertEqual(faces[0]['missing'], [])
+        self.assertEqual(faces[1]['missing'], [{'id': 'pair', 'characters': 'A'}])
+
     def test_malformed_or_unknown_font_runs_fail(self):
         for runs in ([], [{'length': 1}], [{'length': True}, {'length': 1}],
                      [{'length': -1}, {'length': 3}]):
